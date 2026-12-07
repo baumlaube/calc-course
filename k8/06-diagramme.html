@@ -22,13 +22,15 @@
 <link rel="icon" href="../favicon.ico" sizes="any">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-<link rel="stylesheet" href="../assets/kurs.css?v=e2d3e120aa">
+<link rel="stylesheet" href="../assets/kurs.css?v=0c8cb06ccf">
 <script src="../assets/i18n.js?v=e2dd6b353a" data-page="k8-06-diagramme" data-langs="de,en,uk,ar,ru,tr,fa,ro,sq,pl,vi,fr,es,bs"></script>
 <script src="../assets/kurs.js?v=4ec772a703"></script>
 <script src="../assets/minicalc.js?v=5ec8dedc65" defer></script>
 <script src="../assets/wdh.js?v=5e83a5da7d" defer></script>
 <script src="../assets/minichart.js?v=8eed7d4abd" defer></script>
 <script src="../assets/register.js?v=164e7bb627" defer></script>
+<script src="../assets/anim.js?v=01869e7fce" defer></script>
+<script src="../assets/spiel.js?v=3c16c9bae5" defer></script>
 </head>
 <body>
 
@@ -62,7 +64,6 @@
       <span class="chip">⏱ ca. 37 Minuten</span>
       <span class="chip">Vorwissen: Tabellen markieren</span>
     </div>
-    <p class="erklaerung">Viele Zahlen in einer Liste sind schwer zu lesen. Ein Diagramm zeigt sie als Bild. Dann siehst du sofort, was größer ist. Du lernst, wann eine Säule, ein Kreis oder eine Linie passt. Diagramme siehst du oft, zum Beispiel im Wetterbericht.</p>
   </section>
 
   <!-- Calc-Wörter: kleine Wortliste (DaZ) -->
@@ -84,6 +85,25 @@
 
   <!-- Lernschritte als Register (register.js) -->
   <div id="lernen">
+  <!-- 1 · Vorhersage -->
+  <section class="card" id="problem" data-tab="Start" data-wait>
+    <h2><span class="step-no">1</span> Emres Highscore <span class="chip">4 Min</span></h2>
+    <p class="lead">🎮 Emre spielt ein Jump'n'Run. Jeden Abend schreibt er seinen besten Punktestand auf. Er will wissen: Werde ich besser? Dafür hat er ein Diagramm gemacht. Du musst nichts eintippen.</p>
+    <div class="bild-wrap" id="bild1"></div>
+    <div class="side">
+      <div class="chart-box" id="chart1a"></div>
+      <div class="chart-box" id="chart1b" hidden></div>
+    </div>
+    <p><strong>Überleg:</strong> Was ist das Problem?</p>
+    <div class="choices" id="predict">
+      <button type="button" class="choice" data-v="zahlen">Die Zahlen sind zu groß für ein Diagramm.</button>
+      <button type="button" class="choice" data-v="kreis">Ein Kreis zeigt Teile von einem Ganzen. Die Punkte von sieben Abenden sind aber kein Ganzes.</button>
+      <button type="button" class="choice" data-v="farben">Die Farben sind zu bunt.</button>
+    </div>
+    <p class="fb" id="fb1" aria-live="polite"></p>
+    <p class="note">🏁 Heute lernst du, welches Diagramm passt: Säule, Kreis oder Linie. Am Ende des Lernblocks wartet ein Minispiel auf dich.</p>
+  </section>
+
   <!-- 0 · Weißt du noch? -->
   <section class="card wdh" id="wdh" data-tab="Weißt du noch?" data-wait>
     <h2><span class="step-no">↺</span> Weißt du noch? <span class="chip">2 Min</span></h2>
@@ -91,30 +111,10 @@
     <div id="wdh-box"></div>
   </section>
 
-  <!-- 1 · Vorhersage -->
-  <section class="card" id="problem" data-tab="Das Problem" data-wait>
-    <h2><span class="step-no">1</span> Das Problem <span class="chip">5 Min</span></h2>
-    <p class="lead">Jonas hat die Temperaturen einer Woche in ein Diagramm verwandelt. Irgendwas stimmt da nicht …</p>
-    <div class="side">
-      <div class="chart-box" id="chart1a"></div>
-      <div class="chart-box" id="chart1b" hidden></div>
-    </div>
-    <p><strong>Überleg:</strong> Was ist das Problem?</p>
-    <div class="choices" id="predict">
-      <button type="button" class="choice" data-v="legende">Die Legende ist zu lang.</button>
-      <button type="button" class="choice" data-v="kreis">Ein Kreis zeigt Teile von einem Ganzen. Temperaturen sind aber kein Ganzes.</button>
-      <button type="button" class="choice" data-v="farben">Die Farben passen nicht zum Wetter.</button>
-    </div>
-    <p class="fb" id="fb1" aria-live="polite"></p>
-  </section>
-
   <!-- 2 · Erklärung -->
-  <section class="card" id="erklaerung" data-tab="Diagrammarten">
-    <h2><span class="step-no">2</span> Welches Diagramm passt? <span class="chip">5 Min</span></h2>
-    <figure class="video">
-      <video controls playsinline muted preload="metadata" src="../videos/k8-06-diagramme.mp4"></video>
-      <figcaption><strong>Kurzvideo:</strong> In 4 Schritten zum Diagramm</figcaption>
-    </figure>
+  <section class="card" id="erklaerung" data-tab="Diagrammarten" data-wait>
+    <h2><span class="step-no">2</span> Welches Diagramm passt? <span class="chip">6 Min</span></h2>
+    <div id="anim1"></div>
     <div class="types">
       <div>
         <svg viewBox="0 0 64 48" aria-hidden="true"><rect x="6" y="20" width="12" height="26" rx="2" fill="var(--ch1)"/><rect x="26" y="8" width="12" height="38" rx="2" fill="var(--ch1)"/><rect x="46" y="28" width="12" height="18" rx="2" fill="var(--ch1)"/></svg>
@@ -160,8 +160,15 @@
   <!-- 4 · Kurz-Check -->
   <section class="card" id="check" data-tab="Kurz-Check" data-wait>
     <h2><span class="step-no">4</span> Kurz-Check <span class="chip">5 Min</span></h2>
-    <p class="lead">Vier Fragen. Hast du es verstanden? Dann geht es weiter in Calc.</p>
+    <p class="lead">Vier Fragen. Hast du es verstanden? Dann wartet das Minispiel.</p>
     <div id="quiz"></div>
+  </section>
+
+  <!-- 5 · Belohnung -->
+  <section class="card" id="spiel" data-tab="Spiel">
+    <h2><span class="step-no">★</span> Minispiel <span class="chip">5 Min</span></h2>
+    <p class="lead">Geschafft! Du hast <strong>5 Minuten</strong> Spielzeit. Danach geht es in Calc weiter.</p>
+    <div id="spiel1"></div>
   </section>
   </div>
 
@@ -169,6 +176,11 @@
   <section class="card calc-block" id="ueben">
     <h2><span class="step-no">5</span> Jetzt in LibreOffice Calc <span class="chip">15 Min</span></h2>
     <p class="lead">Jede Aufgabe ist eine eigene Datei. Oben in der Datei steht <strong>✔ FERTIG!</strong>, wenn alles stimmt. Zeig es deiner Lehrkraft.</p>
+    <h3 class="sub">🎬 So geht es in Calc</h3>
+    <figure class="video">
+      <video controls playsinline muted preload="metadata" src="../videos/k8-06-diagramme.mp4"></video>
+      <figcaption><strong>Kurzvideo:</strong> In 4 Schritten zum Diagramm</figcaption>
+    </figure>
     <h3 class="sub"><span class="badge basis">Pflicht</span> Das machen alle</h3>
     <div class="dl">
       <a href="../downloads/k8-06-diagramme-1.ods" download>
@@ -248,15 +260,21 @@
 
 <script>
 document.addEventListener("DOMContentLoaded", () => {
-  const { feedback, quiz } = window.Kurs;
+  const { feedback, quiz, bild } = window.Kurs;
   const T = (x) => (window.T ? window.T(x) : x);
   const C = window.MiniChart;
 
   /* ---------- 1 · Vorhersage ---------- */
+  // Emres Punkte: dieselbe Tabelle im Start, in der Animation und in den Rettungsfragen
   const tage = ["Mo", "Di", "Mi", "Do", "Fr", "Sa", "So"];
-  const temp = [14, 17, 19, 16, 21, 23, 20];
-  const renderA = () => C.render(document.getElementById("chart1a"), { type: "pie", title: T("Wetterwoche (°C)"), labels: tage, values: temp });
-  renderA();
+  const punkte = [1200, 1350, 1300, 1600, 1750, 1900, 2100];
+  const tabelle = () => {
+    const cells = { A1: "Tag", B1: "Punkte" };
+    tage.forEach((t, i) => { cells["A" + (i + 2)] = t; cells["B" + (i + 2)] = punkte[i]; });
+    return { cols: 2, rows: 8, cells, styles: { A1: "head", B1: "head" } };
+  };
+  bild(document.getElementById("bild1"), tabelle());
+  C.render(document.getElementById("chart1a"), { type: "pie", title: T("Emres Punkte"), labels: tage, values: punkte });
   const fb1 = document.getElementById("fb1");
   const predict = document.getElementById("predict");
   predict.addEventListener("click", (ev) => {
@@ -267,12 +285,46 @@ document.addEventListener("DOMContentLoaded", () => {
     if (b.dataset.v !== "kreis") b.classList.add("wrong");
     const box = document.getElementById("chart1b");
     box.hidden = false;
-    C.render(box, { type: "line", title: T("Wetterwoche – besser so"), labels: tage, values: temp, yTitle: "°C" });
+    C.render(box, { type: "line", title: T("Emres Punkte – besser so"), labels: tage, values: punkte, yTitle: T("Punkte") });
     feedback(fb1, (b.dataset.v === "kreis" ? T("✔ Genau!") + " " : "") +
-      T("Was sollen „11 % Montag“ bedeuten? Die Temperaturen ändern sich von Tag zu Tag. Das ist ein <strong>Verlauf</strong>, und dafür passt eine <strong>Linie</strong>.") + " " +
-      T("Rechts siehst du sofort: Am Samstag war es am wärmsten."), b.dataset.v === "kreis" ? "ok" : "hint");
+      T("Was sollen „11 % Montag“ bedeuten? Emres Punkte ändern sich von Abend zu Abend. Das ist ein <strong>Verlauf</strong>, und dafür passt eine <strong>Linie</strong>.") + " " +
+      T("Rechts siehst du sofort: Emre wird fast jeden Abend besser."), b.dataset.v === "kreis" ? "ok" : "hint");
     Register.done("problem");
   });
+
+  /* ---------- 2 · Erklär-Animation an derselben Tabelle ---------- */
+  const animEl = document.getElementById("anim1");
+  const animChart = document.createElement("div");
+  const zeichne = (h, type) => {
+    const werte = [2, 3, 4, 5, 6, 7, 8].map((r) => Number(h.c.get("B" + r)) || 0);
+    animChart.innerHTML = "";
+    C.render(animChart, { type, title: T("Emres Punkte"), labels: tage, values: werte, yTitle: T("Punkte") });
+  };
+  const bereich = (h, an) => {   // A1:B8 farbig umrahmen – so wie Calc eine Markierung zeigt
+    Object.entries(h.c.tds).forEach(([a, td]) => {
+      if (an) { td.setAttribute("data-ref", ""); td.style.setProperty("--refc", "var(--accent)"); }
+      else { td.removeAttribute("data-ref"); td.style.removeProperty("--refc"); }
+    });
+  };
+  Anim(animEl, {
+    calc: tabelle(),
+    intro: "Schau zu: Welches Diagramm passt zu Emres Punkten? Klick auf Start.",
+    steps: [
+      { say: "Emre markiert die Tabelle <strong>mit den Überschriften</strong>: A1 bis B8.",
+        run: async (h) => { animChart.innerHTML = ""; bereich(h, true); await h.wait(900); } },
+      { say: "<strong>Einfügen → Diagramm …</strong> Zuerst probiert er eine <strong>Säule</strong>. Säulen vergleichen: Am Sonntag hat er die meisten Punkte.",
+        run: async (h) => { zeichne(h, "bar"); await h.wait(600); } },
+      { say: "Jetzt ein <strong>Kreis</strong>. Ein Kreis zeigt Anteile von einem Ganzen. Aber die Punkte von sieben Abenden ergeben kein Ganzes. ✘",
+        run: async (h) => { zeichne(h, "pie"); await h.wait(600); } },
+      { say: "Eine <strong>Linie</strong> zeigt einen Verlauf über die Zeit. Jetzt sieht Emre auf einen Blick: Er wird besser! ✔",
+        run: async (h) => { zeichne(h, "line"); await h.wait(600); } },
+      { say: "Am Sonntag schafft er noch einen Rekord: 2500. Er ändert nur B8 – das Diagramm zeichnet sich sofort neu. 🎉",
+        run: async (h) => { bereich(h, false); await h.type("B8", "2500"); zeichne(h, "line"); } },
+    ],
+    onDone: () => Register.done("erklaerung"),
+  });
+  animEl.querySelector(".anim-calc").after(animChart);
+  animChart.className = "chart-box anim-chart";
 
   /* ---------- 3 · Ausprobieren ---------- */
   const fb2 = document.getElementById("fb2");
@@ -322,8 +374,8 @@ document.addEventListener("DOMContentLoaded", () => {
     Register.done("ausprobieren");
   });
 
-  /* ---------- 5 · Quiz ---------- */
-  quiz(document.getElementById("quiz"), [
+  /* ---------- 4 · Quiz ---------- */
+  const check = [
     { q: "Du misst 6 Wochen lang, wie groß deine Pflanze ist. Welches Diagramm passt?",
       options: ["Kreis", "Linie", "gar keins"], right: 1,
       why: "Die Größe ändert sich über die Zeit. Das ist ein Verlauf, also eine Linie.",
@@ -340,7 +392,26 @@ document.addEventListener("DOMContentLoaded", () => {
       options: ["Die Tabelle mit den Überschriften", "Nur die Zahlen", "Gar nichts"], right: 0,
       why: "Aus den Überschriften macht Calc die Beschriftungen, z. B. Bus, Fahrrad …",
       miss: [null, "Ohne Überschriften fehlen im Diagramm die Beschriftungen.", "Dann muss Calc raten, welche Daten du meinst. Das geht oft schief."] },
-  ], { onDone: () => Register.done("check") });
+  ];
+  quiz(document.getElementById("quiz"), check, { onDone: () => Register.done("check") });
+
+  /* ---------- ★ · Minispiel als Belohnung ---------- */
+  // Rettungsfragen: der Kurz-Check plus neue Fragen zur Lektion
+  const rettung = check.concat([
+    { q: "Emre will sehen, ob er von Abend zu Abend besser wird. Welches Diagramm passt?",
+      options: ["Linie", "Kreis", "gar keins"], right: 0,
+      why: "Die Punkte ändern sich über die Zeit. Einen Verlauf zeigt die Linie." },
+    { q: "Was zeigt ein Kreisdiagramm?",
+      options: ["Anteile von einem Ganzen", "einen Verlauf über die Zeit", "nur ganze Zahlen"], right: 0,
+      why: "Alle Stücke zusammen sind das Ganze, zum Beispiel die ganze Klasse." },
+    { q: "Welche Schulfächer mag die Klasse am liebsten? Du willst die Stimmen vergleichen. Was passt gut?",
+      options: ["Säule", "Linie", "gar keins"], right: 0,
+      why: "Säulen vergleichen Werte nebeneinander. Zwischen Mathe und Sport gibt es keinen Verlauf." },
+    { q: "Du änderst eine Zahl in der Tabelle. Was passiert mit dem Diagramm?",
+      options: ["Es ändert sich mit.", "Nichts – du musst es neu machen.", "Es wird gelöscht."], right: 0,
+      why: "Das Diagramm holt seine Zahlen aus der Tabelle. Tabelle ändern – Diagramm zieht mit." },
+  ]);
+  Spiel(document.getElementById("spiel1"), { key: "k8-06", minuten: 5, nachfuellen: "check", after: "ueben", fragen: rettung });
 });
 </script>
 <script>

@@ -516,6 +516,7 @@ details.woerter td { text-align: start; }
 .anim-dots i { width: 10px; height: 10px; border-radius: 50%; background: var(--line); }
 .anim-dots i.on { background: var(--accent); }
 .mc-input.anim-typing { outline: 2px solid var(--accent); }
+.anim-chart:empty { display: none; }
 
 /* Belohnungs-Minispiel (spiel.js) */
 .spiel-top { display: flex; flex-wrap: wrap; gap: 6px 18px; font-weight: 700; margin-bottom: 8px; font-variant-numeric: tabular-nums; }
