@@ -27,6 +27,8 @@
 <script src="../assets/kurs.js?v=4ec772a703"></script>
 <script src="../assets/minicalc.js?v=5ec8dedc65" defer></script>
 <script src="../assets/register.js?v=164e7bb627" defer></script>
+<script src="../assets/anim.js?v=01869e7fce" defer></script>
+<script src="../assets/spiel.js?v=3c16c9bae5" defer></script>
 <script src="../assets/wdh.js?v=5e83a5da7d" defer></script>
 </head>
 <body>
@@ -61,7 +63,6 @@
       <span class="chip">⏱ ca. 37 Minuten</span>
       <span class="chip">Vorwissen: Formeln mit Zellen</span>
     </div>
-    <p class="erklaerung">Fünf Zahlen kannst du mit <code>+</code> zusammenzählen. Aber 30 Noten? Oder 365 Tage? Das dauert zu lange. Eine Funktion wie <code>SUMME</code> rechnet viele Zellen auf einmal. Mit <code>MITTELWERT</code> rechnest du zum Beispiel deinen Notenschnitt aus.</p>
   </section>
 
   <!-- Calc-Wörter: kleine Wortliste (DaZ) -->
@@ -83,16 +84,9 @@
 
   <!-- Lernschritte als Register (register.js) -->
   <div id="lernen">
-  <!-- 0 · Weißt du noch? -->
-  <section class="card wdh" id="wdh" data-tab="Weißt du noch?" data-wait>
-    <h2><span class="step-no">↺</span> Weißt du noch? <span class="chip">2 Min</span></h2>
-    <p class="lead">Zwei Aufgaben zu früheren Bausteinen. Ohne Nachschauen!</p>
-    <div id="wdh-box"></div>
-  </section>
-
   <!-- 1 · Vorhersage -->
-  <section class="card" id="problem" data-tab="Das Problem" data-wait>
-    <h2><span class="step-no">1</span> Das Problem <span class="chip">5 Min</span></h2>
+  <section class="card" id="problem" data-tab="Start" data-wait>
+    <h2><span class="step-no">1</span> 👟 Schritte-Challenge <span class="chip">4 Min</span></h2>
     <p class="lead">💡 <strong>Du kennst das schon:</strong> <code>=B2+B3+B4+B5+B6</code> zählt fünf Tage zusammen. Aber was ist bei 365 Tagen? Dafür gibt es <strong>Funktionen</strong>.</p>
     <p>In B7 steht diese Formel. Du musst nichts eintippen.</p>
     <div class="bild-wrap" id="bild1"></div>
@@ -105,15 +99,20 @@
       <button type="button" class="choice" data-v="geteilt">B2 geteilt durch B6</button>
     </div>
     <p class="fb" id="fb1" aria-live="polite"></p>
+    <p class="note">🏁 Heute rechnest du mit Funktionen: SUMME, MITTELWERT, MIN und MAX – egal wie lang die Liste ist. Am Ende des Lernblocks wartet ein Minispiel auf dich.</p>
+  </section>
+
+  <!-- 0 · Weißt du noch? -->
+  <section class="card wdh" id="wdh" data-tab="Weißt du noch?" data-wait>
+    <h2><span class="step-no">↺</span> Weißt du noch? <span class="chip">2 Min</span></h2>
+    <p class="lead">Zwei Aufgaben zu früheren Bausteinen. Ohne Nachschauen!</p>
+    <div id="wdh-box"></div>
   </section>
 
   <!-- 2 · Erklärung -->
-  <section class="card" id="erklaerung" data-tab="Funktionen">
-    <h2><span class="step-no">2</span> Die vier wichtigsten Funktionen <span class="chip">5 Min</span></h2>
-    <figure class="video">
-      <video controls playsinline muted preload="metadata" src="../videos/k8-03-funktionen.mp4"></video>
-      <figcaption><strong>Kurzvideo:</strong> SUMME mit der Maus</figcaption>
-    </figure>
+  <section class="card" id="erklaerung" data-tab="Funktionen" data-wait>
+    <h2><span class="step-no">2</span> Die vier wichtigsten Funktionen <span class="chip">6 Min</span></h2>
+    <div id="anim1"></div>
     <div class="rule"><code>=SUMME(B2:B6)</code><br>Name · Klammer · Bereich. Der Doppelpunkt heißt <strong>„bis“</strong>.</div>
 
     <div class="compare">
@@ -171,8 +170,15 @@
   <!-- 5 · Kurz-Check -->
   <section class="card" id="check" data-tab="Kurz-Check" data-wait>
     <h2><span class="step-no">5</span> Kurz-Check <span class="chip">5 Min</span></h2>
-    <p class="lead">Vier Fragen. Hast du es verstanden? Dann geht es weiter in Calc.</p>
+    <p class="lead">Vier Fragen. Hast du es verstanden? Dann wartet das Minispiel.</p>
     <div id="quiz"></div>
+  </section>
+
+  <!-- ★ · Belohnung -->
+  <section class="card" id="spiel" data-tab="Spiel">
+    <h2><span class="step-no">★</span> Minispiel <span class="chip">5 Min</span></h2>
+    <p class="lead">Geschafft! Du hast <strong>5 Minuten</strong> Spielzeit. Danach geht es in Calc weiter.</p>
+    <div id="spiel1"></div>
   </section>
   </div>
 
@@ -180,6 +186,11 @@
   <section class="card calc-block" id="ueben">
     <h2><span class="step-no">6</span> Jetzt in LibreOffice Calc <span class="chip">15 Min</span></h2>
     <p class="lead">Jede Aufgabe ist eine eigene Datei. Oben in der Datei steht <strong>✔ FERTIG!</strong>, wenn alles stimmt. Zeig es deiner Lehrkraft.</p>
+    <h3 class="sub">🎬 So geht es in Calc</h3>
+    <figure class="video">
+      <video controls playsinline muted preload="metadata" src="../videos/k8-03-funktionen.mp4"></video>
+      <figcaption><strong>Kurzvideo:</strong> SUMME mit der Maus</figcaption>
+    </figure>
     <h3 class="sub"><span class="badge basis">Pflicht</span> Das machen alle</h3>
     <div class="dl">
       <a href="../downloads/k8-03-funktionen-1.ods" download>
@@ -317,6 +328,28 @@ document.addEventListener("DOMContentLoaded", () => {
       b.dataset.v === "bis" ? "ok" : "hint");
   });
 
+  /* ---------- 2 · Erklär-Animation an derselben Schritte-Tabelle ---------- */
+  Anim(document.getElementById("anim1"), {
+    calc: { cols: 2, rows: 10, cells: Object.assign({ A7: "ganze Woche", A8: "Durchschnitt", A9: "wenigste", A10: "meiste" }, woche),
+            styles: Object.assign({ A7: "label", A8: "label", A9: "label", A10: "label" }, wocheStyles), select: "A1" },
+    intro: "Schau zu: Vier Funktionen rechnen die ganze Woche auf einmal aus. Klick auf Start.",
+    steps: [
+      { say: "B7 anklicken und <code>=SUMME(</code> tippen.",
+        run: async (h) => { h.select("B7"); await h.wait(300); h.c.input.classList.add("anim-typing"); h.c.input.value = "=SUMME("; await h.wait(700); } },
+      { say: "Mit gedrückter Maus von B2 bis B6 ziehen. Calc schreibt <code>B2:B6</code>. Der Doppelpunkt heißt <strong>„bis“</strong>.",
+        run: async (h) => { h.c.input.value = "=SUMME(B2:B6"; h.c.showRefs("=SUMME(B2:B6"); await h.wait(900); } },
+      { say: "<code>)</code> und <kbd>Enter</kbd>: 37.000 Schritte in der ganzen Woche.",
+        run: async (h) => { h.c.input.classList.remove("anim-typing"); h.set("B7", "=SUMME(B2:B6)"); h.select("B7"); h.flash(["B7"]); await h.wait(700); } },
+      { say: "<code>MITTELWERT</code> rechnet den Durchschnitt: 7.400 Schritte pro Tag.",
+        run: async (h) => { await h.type("B8", "=MITTELWERT(B2:B6)"); } },
+      { say: "<code>MIN</code> findet den kleinsten Wert, <code>MAX</code> den größten.",
+        run: async (h) => { await h.type("B9", "=MIN(B2:B6)"); await h.type("B10", "=MAX(B2:B6)"); } },
+      { say: "Am Mittwoch läufst du noch eine Runde: 6.900 statt 4.900. Alle vier Formeln rechnen neu. 🎉",
+        run: async (h) => { await h.type("B4", "6900"); h.flash(["B7", "B8", "B9", "B10"]); await h.wait(700); } },
+    ],
+    onDone: () => Register.done("erklaerung"),
+  });
+
   /* ---------- 4 · Ausprobieren ---------- */
   const fb2 = document.getElementById("fb2");
   let done = false;
@@ -364,7 +397,7 @@ document.addEventListener("DOMContentLoaded", () => {
   });
 
   /* ---------- 5 · Quiz ---------- */
-  quiz(document.getElementById("quiz"), [
+  const checkFragen = [
     { q: "<code>B5:B9</code> bedeutet …",
       options: ["B5 bis B9", "B5 und B9", "B5 geteilt durch B9"], right: 0,
       why: "Der Doppelpunkt heißt „bis“: B5, B6, B7, B8 und B9.",
@@ -381,7 +414,26 @@ document.addEventListener("DOMContentLoaded", () => {
       options: ["<code>=SUMME(B5;B9)</code>", "<code>=SUMME(B5+B9)</code>", "<code>=SUMME(B5:B9)</code>"], right: 2,
       why: "Nur der Doppelpunkt nimmt alle Zellen dazwischen. Mit ; oder + wären es nur B5 und B9.",
       miss: ["Das Semikolon trennt einzelne Zellen. Das sind nur B5 und B9.", "<code>B5+B9</code> rechnet nur zwei Zellen zusammen.", null] },
-  ], { onDone: () => Register.done("check") });
+  ];
+  quiz(document.getElementById("quiz"), checkFragen, { onDone: () => Register.done("check") });
+
+  /* ---------- ★ · Minispiel als Belohnung ---------- */
+  // Rettungsfragen: der Kurz-Check plus neue Fragen zur Lektion
+  const rettung = checkFragen.concat([
+    { q: "Was bedeutet der Doppelpunkt in <code>B2:B6</code>?",
+      options: ["„bis“: B2 bis B6", "„und“: nur B2 und B6", "„geteilt durch“"], right: 0,
+      why: "Ein Bereich: alle Zellen von B2 bis B6." },
+    { q: "Welche Funktion findet den <strong>größten</strong> Wert?",
+      options: ["<code>MAX</code>", "<code>MIN</code>", "<code>SUMME</code>"], right: 0,
+      why: "MAX = Maximum = der größte Wert. MIN ist der kleinste." },
+    { q: "Was rechnet <code>=MITTELWERT(B2:B6)</code>?",
+      options: ["Den Durchschnitt der fünf Zellen", "Den Wert in der Mitte, also B4", "Die Summe geteilt durch 2"], right: 0,
+      why: "Alle Werte zusammen, geteilt durch ihre Anzahl." },
+    { q: "Du tippst <code>=SUMM(B2:B6)</code>. Was zeigt Calc?",
+      options: ["<code>#NAME?</code>", "Die richtige Summe", "<code>###</code>"], right: 0,
+      why: "Den Namen SUMM kennt Calc nicht. Das heißt: Tippfehler im Funktionsnamen." },
+  ]);
+  Spiel(document.getElementById("spiel1"), { key: "k8-03", minuten: 5, nachfuellen: "check", after: "ueben", fragen: rettung });
 
   /* ---------- 3 · Vorsicht: Σ rät nur ---------- */
   const fbSigma = document.getElementById("fbSigma");
