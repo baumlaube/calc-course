@@ -129,6 +129,22 @@
   const reiter = location.pathname.match(/\/(k\d|extra)\/[^/]+\.html$/);
   if (reiter) store.set("calc-klasse", reiter[1] === "extra" ? "mehr" : reiter[1]);
 
+  /* Sprunglink „Zum Lerninhalt“: erstes Element der Seite, nur sichtbar beim Tab-Drücken.
+     Für Tastatur und Screenreader – sie müssen nicht jedes Mal durch den Kopfbereich. */
+  document.addEventListener("DOMContentLoaded", () => {
+    const main = document.querySelector("main");
+    if (!main || document.querySelector(".skip-link")) return;
+    if (!main.id) main.id = "inhalt";
+    main.setAttribute("tabindex", "-1");
+    const a = document.createElement("a");
+    a.className = "skip-link";
+    a.href = "#" + main.id;
+    a.textContent = T("Zum Lerninhalt");
+    a.setAttribute("data-tr", "");
+    a.addEventListener("click", (ev) => { ev.preventDefault(); main.focus(); main.scrollIntoView(); });
+    document.body.prepend(a);
+  });
+
   /* Calc-Wörter: Wer die Sprachhilfe benutzt, sieht die Wortliste gleich aufgeklappt. */
   document.addEventListener("DOMContentLoaded", () => {
     if (document.documentElement.lang && document.documentElement.lang !== "de") {
