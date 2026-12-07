@@ -14,8 +14,6 @@
  "=HEUTE() ist das heutige Datum. Tage bis zu einem Termin: =B5-HEUTE()": "<code>=HEUTE()</code> – це сьогоднішня дата. Дні до події: <code>=B5-HEUTE()</code>",
  "Datum + Zahl = neues Datum: =B5+14": "Дата + число = нова дата: <code>=B5+14</code>",
  "Zahl statt Datum? Rechtsklick → Zellen formatieren … → Datum.": "Число замість дати? Правий клік → Zellen formatieren … → Datum.",
- "← SVERWEIS": "← SVERWEIS",
- "Text-Tricks →": "Хитрощі з текстом →",
  "Datum minus Datum ergibt die Anzahl der Tage dazwischen: 44 Tage bis zu den Ferien.": "Дата мінус дата дає <strong>кількість днів</strong> між ними: 44 дні до канікул.",
  "=HEUTE() – das Datum von heute. Morgen steht hier automatisch ein anderes.": "<code>=HEUTE()</code> – сьогоднішня дата. Завтра тут автоматично з'явиться інша.",
  "24.12.2026 – eingetippt. Hinter den Kulissen ist das die Zahl 46380.": "<code>24.12.2026</code> – введено вручну. Насправді це число 46380.",
@@ -40,5 +38,6 @@
  "Ein Text": "Текст",
  "Neu tippen": "Ввести заново",
  "Eine Formel": "Формула",
- "Wie viele Tage sind es noch bis zu den Ferien? Für Calc ist ein Datum eine Zahl. Darum kann Calc mit einem Datum rechnen. Mit HEUTE() rechnet Calc immer vom heutigen Tag aus.": "Скільки днів залишилося до канікул? Для Calc дата – це число. Тому Calc може рахувати з датою. З <code>HEUTE()</code> (СЬОГОДНІ) Calc завжди рахує від сьогоднішнього дня."
+ "Wie viele Tage sind es noch bis zu den Ferien? Für Calc ist ein Datum eine Zahl. Darum kann Calc mit einem Datum rechnen. Mit HEUTE() rechnet Calc immer vom heutigen Tag aus.": "Скільки днів залишилося до канікул? Для Calc дата – це число. Тому Calc може рахувати з датою. З <code>HEUTE()</code> (СЬОГОДНІ) Calc завжди рахує від сьогоднішнього дня.",
+ "ZÄHLENWENN →": "ZÄHLENWENN →"
 }

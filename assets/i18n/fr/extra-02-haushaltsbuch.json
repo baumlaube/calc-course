@@ -17,8 +17,6 @@
  "Status mit WENN: =WENN(B10<0;\"Minus!\";\"im Plus\")": "Statut avec WENN : <code class=\"long\">=WENN(B10&lt;0;\"Minus!\";\"im Plus\")</code> (dans le rouge / dans le vert)",
  "Sparplan: Sparstand = Vormonat + Sparrate – =B5+$B$3 nach unten ausfüllen.": "Plan d'épargne : épargne = mois précédent + montant épargné – recopie <code>=B5+$B$3</code> vers le bas.",
  "50-30-20-Regel: 50 % Bedürfnisse · 30 % Wünsche · 20 % Sparen.": "Règle 50-30-20 : 50 % besoins · 30 % envies · 20 % épargne.",
- "← ZÄHLENWENN": "← ZÄHLENWENN",
- "Sortieren & Filtern →": "Sortieren &amp; Filtern (trier et filtrer) →",
  "Zusammen sind es 67 € – 7 € mehr als das Taschengeld. Im Kopf merkt man das leicht nicht. Ein Haushaltsbuch zeigt es sofort.": "Ensemble, ça fait <strong>67 €</strong> – 7 € de plus que l'argent de poche. De tête, on peut facilement le rater. Un budget le montre tout de suite.",
  "=SUMME(B2:B3) – alle Einnahmen zusammen.": "<code>=SUMME(B2:B3)</code> – toutes les recettes ensemble.",
  "=SUMME(B6:B8) – alle Ausgaben zusammen.": "<code>=SUMME(B6:B8)</code> – toutes les dépenses ensemble.",
@@ -39,5 +37,6 @@
  "Der Vormonat soll mitwandern, die Sparrate bleibt fest.": "Le mois précédent doit se déplacer, le montant épargné reste fixe.",
  "Nach der 50-30-20-Regel: Wie viel sparst du von 850 €?": "Avec la règle 50-30-20 : combien épargnes-tu sur 850 € ?",
  "20 % von 850 € = 170 €.": "20 % de 850 € = 170 €.",
- "Am Ende vom Monat ist das Geld weg. Aber wofür? In einem Haushaltsbuch schreibst du auf, was du bekommst und was du ausgibst. Dann siehst du sofort, ob das Geld reicht. Das brauchst du spätestens mit dem ersten Lohn in der Ausbildung.": "À la fin du mois, l’argent a disparu. Mais pour quoi ? Dans un carnet de budget, tu notes ce que tu reçois et ce que tu dépenses. Tu vois alors tout de suite si l’argent suffit. Tu en auras besoin au plus tard avec ton premier salaire d’apprenti."
+ "Am Ende vom Monat ist das Geld weg. Aber wofür? In einem Haushaltsbuch schreibst du auf, was du bekommst und was du ausgibst. Dann siehst du sofort, ob das Geld reicht. Das brauchst du spätestens mit dem ersten Lohn in der Ausbildung.": "À la fin du mois, l’argent a disparu. Mais pour quoi ? Dans un carnet de budget, tu notes ce que tu reçois et ce que tu dépenses. Tu vois alors tout de suite si l’argent suffit. Tu en auras besoin au plus tard avec ton premier salaire d’apprenti.",
+ "Drucken wie ein Profi →": "Imprimer comme un pro →"
 }

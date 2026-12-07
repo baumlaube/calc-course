@@ -17,8 +17,6 @@
  "Netto = Brutto − Summe der Abzüge.": "Net = brut − suma reținerilor.",
  "Kurzform: =Brutto*(1-Gesamtsatz) – wie beim Rabatt.": "Varianta scurtă: <code>=Brutto*(1-Gesamtsatz)</code> (brut · (1 − cota totală)) – ca o reducere.",
  "Die echten Werte stehen auf deinem Lohnzettel vom Betrieb.": "Valorile reale sunt pe fluturașul tău de la firmă.",
- "← Drucken wie ein Profi": "← Tipărire ca un profesionist",
- "Handyvertrag-Vergleich →": "Comparație abonamente de telefon →",
  "Vom Brutto gehen etwa 21 % für Rente, Kranken-, Pflege- und Arbeitslosenversicherung weg. Es bleiben rund 828 €. Unten siehst du, wie Calc das ausrechnet.": "Cam 21 % din salariul brut merge la asigurarea de pensie, sănătate, îngrijire și șomaj. Rămân cam <strong>828 €</strong>. Mai jos vezi cum calculează Calc.",
  "=$B$1*B4 – Brutto · Rentensatz. Das $ hält B1 fest, wenn du nach unten ausfüllst.": "<code>=$B$1*B4</code> – brut · cota de pensie. $ ține B1 fix când umpli în jos.",
  "=SUMME(C4:C7) – alle Abzüge zusammen.": "<code>=SUMME(C4:C7)</code> – toate reținerile împreună.",
@@ -40,5 +38,7 @@
  "100 % − 21 % = 79 % bleiben – wie beim Rabatt.": "100 % − 21 % = rămân 79 % – ca o reducere.",
  "Brutto 1.000 €, Abzüge 21 %. Wie viel Netto?": "Brut 1.000 €, rețineri 21 %. Cât e netul?",
  "Im Ausbildungsvertrag steht ein Lohn. Auf dem Konto kommt aber weniger an. Du lernst, was Brutto und Netto heißt und was abgezogen wird. Dann rechnest du aus, wie viel Geld dir wirklich bleibt.": "În contractul de ucenicie scrie un salariu. Dar în cont ajung mai puțini bani. Înveți ce înseamnă Brutto și Netto (brut și net) și ce se reține. Apoi calculezi câți bani îți rămân cu adevărat.",
- "Kranken – genauso": "Asigurarea de sănătate – la fel"
+ "Kranken – genauso": "Asigurarea de sănătate – la fel",
+ "← ZÄHLENWENN": "← ZÄHLENWENN",
+ "Sortieren & Filtern →": "Sortieren &amp; Filtern (sortare și filtrare) →"
 }

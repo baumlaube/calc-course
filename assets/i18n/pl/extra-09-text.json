@@ -15,8 +15,6 @@
  "=KLEIN(…) alles klein · =GROSS(…) alles groß": "<code>=KLEIN(…)</code> wszystko małymi literami · <code>=GROSS(…)</code> wszystko wielkimi literami",
  "=WECHSELN(Text;\"ü\";\"ue\") ersetzt Zeichen.": "<code>=WECHSELN(Text;\"ü\";\"ue\")</code> zamienia znaki.",
  "Funktionen ineinander: =KLEIN(LINKS(A5;1)&B5) – von innen nach außen lesen.": "Funkcje w funkcjach: <code class=\"long\">=KLEIN(LINKS(A5;1)&amp;B5)</code> – czytaj od środka na zewnątrz.",
- "← Datum & Zeit": "← Data i czas",
- "Zufall & Spiele →": "Los i gry →",
  "& klebt genau das zusammen, was da steht – ohne Leerzeichen. Das Leerzeichen musst du selbst dazukleben: =A2&\" \"&B2": "&amp; łączy dokładnie to, co jest – bez spacji. Spację trzeba dodać samemu: <code>=A2&amp;\" \"&amp;B2</code>",
  "=A2&\" \"&A3 – Vorname, Leerzeichen, Nachname.": "<code>=A2&amp;\" \"&amp;A3</code> – imię, spacja, nazwisko.",
  "=LINKS(A2;1) – der erste Buchstabe.": "<code>=LINKS(A2;1)</code> – pierwsza litera.",
@@ -41,5 +39,6 @@
  "Gar nicht": "Nijak",
  "Benutzernamen für 25 Schüler von Hand tippen? Das dauert lange, und man vertippt sich leicht. Calc baut solche Namen selbst aus Vorname und Nachname, mit &, LINKS und KLEIN. So machen es auch Schulen und Firmen.": "Wpisywać ręcznie nazwy użytkowników dla 25 uczniów? To trwa długo i łatwo o literówkę. Calc sam tworzy takie nazwy z imienia i nazwiska za pomocą <code>&amp;</code>, <code>LINKS</code> (LEWY) i <code>KLEIN</code> (LITERY.MAŁE). Tak robią też szkoły i firmy.",
  "Calc": "Calc",
- "Lea & Müller": "Lea & Müller"
+ "Lea & Müller": "Lea & Müller",
+ "← Sortieren & Filtern": "← Sortieren &amp; Filtern"
 }

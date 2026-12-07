@@ -17,8 +17,6 @@
  "Netto = Brutto − Summe der Abzüge.": "Нетто = брутто − сума відрахувань.",
  "Kurzform: =Brutto*(1-Gesamtsatz) – wie beim Rabatt.": "Коротко: <code>=Brutto*(1-Gesamtsatz)</code> (брутто · (1 − загальна ставка)) – як знижка.",
  "Die echten Werte stehen auf deinem Lohnzettel vom Betrieb.": "Справжні значення – у твоєму розрахунковому листку від фірми.",
- "← Drucken wie ein Profi": "← Друкувати як профі",
- "Handyvertrag-Vergleich →": "Порівняння мобільних тарифів →",
  "Vom Brutto gehen etwa 21 % für Rente, Kranken-, Pflege- und Arbeitslosenversicherung weg. Es bleiben rund 828 €. Unten siehst du, wie Calc das ausrechnet.": "Близько 21 % брутто йде на пенсійне, медичне страхування, страхування догляду і на випадок безробіття. Залишається близько <strong>828 €</strong>. Нижче видно, як рахує Calc.",
  "=$B$1*B4 – Brutto · Rentensatz. Das $ hält B1 fest, wenn du nach unten ausfüllst.": "<code>=$B$1*B4</code> – брутто · пенсійна ставка. $ тримає B1 на місці, коли заповнюєш вниз.",
  "=SUMME(C4:C7) – alle Abzüge zusammen.": "<code>=SUMME(C4:C7)</code> – усі відрахування разом.",
@@ -40,5 +38,7 @@
  "100 % − 21 % = 79 % bleiben – wie beim Rabatt.": "100 % − 21 % = залишається 79 % – як знижка.",
  "Brutto 1.000 €, Abzüge 21 %. Wie viel Netto?": "Брутто 1000 €, відрахування 21 %. Скільки нетто?",
  "Im Ausbildungsvertrag steht ein Lohn. Auf dem Konto kommt aber weniger an. Du lernst, was Brutto und Netto heißt und was abgezogen wird. Dann rechnest du aus, wie viel Geld dir wirklich bleibt.": "У договорі про навчання вказана зарплата. Але на рахунок надходить менше. Ти дізнаєшся, що означають Brutto і Netto (до і після утримань) і що утримують. Потім обчислюєш, скільки грошей справді залишається.",
- "Kranken – genauso": "Медичне страхування – так само"
+ "Kranken – genauso": "Медичне страхування – так само",
+ "← ZÄHLENWENN": "← ZÄHLENWENN",
+ "Sortieren & Filtern →": "Sortieren &amp; Filtern (сортування і фільтр) →"
 }

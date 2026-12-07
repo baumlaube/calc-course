@@ -17,8 +17,6 @@
  "Vergleiche stehen bei ZÄHLENWENN in Anführungszeichen – anders als bei WENN!": "در ZÄHLENWENN مقایسه‌ها <strong>داخل</strong> گیومه هستند – برخلاف WENN!",
  "Kriterium aus einer Zelle: =ZÄHLENWENN($B$4:$B$23;D5) – Bereich mit $.": "معیار از یک خانه: <code class=\"long\">=ZÄHLENWENN($B$4:$B$23;D5)</code> – محدوده با <code>$</code>.",
  "=SUMMEWENN(Bereich; Kriterium; Summenbereich) addiert nur passende Beträge.": "<code class=\"long\">=SUMMEWENN(Bereich; Kriterium; Summenbereich)</code> فقط مبلغ‌های جور را جمع می‌زند.",
- "← Übersicht": "← نمای کلی",
- "Haushaltsbuch →": "دفتر خرج →",
  "ZÄHLENWENN geht B2 bis B9 durch und zählt jede Zelle, in der „Sport“ steht: Zeile 2, 5 und 8 – also 3.": "ZÄHLENWENN از B2 تا B9 می‌رود و هر خانه‌ای را که „Sport“ دارد می‌شمارد: ردیف‌های 2، 5 و 8 – پس <strong>3</strong>.",
  "Bei 8 wären alle gezählt – das macht ANZAHL2.": "8 یعنی همه را شمردن – این کار ANZAHL2 (شمارش خانه‌های پر) است.",
  "\">=4\": Wer ist mindestens 4 m gesprungen? Ali und Emre → 2.": "<code>\"&gt;=4\"</code>: چه کسی حداقل 4 متر پرید؟ علی و امره → <strong>2</strong>.",
@@ -50,5 +48,7 @@
  "Gesucht wird in B, addiert wird aus C.": "در B جستجو می‌کند و از C جمع می‌زند.",
  "Anführungszeichen um D5": "گیومه دور D5",
  "Ein $ bei D5": "یک $ در D5",
- "Wie viele in der Klasse mögen Sport am liebsten? ZÄHLENWENN zählt nur die Zellen, die passen. SUMMEWENN zählt nur passende Beträge zusammen, zum Beispiel alles, was du für Essen ausgegeben hast.": "چند نفر در کلاس ورزش را بیشتر از همه دوست دارند؟ <code>ZÄHLENWENN</code> (COUNTIF) فقط خانه‌هایی را می‌شمارد که جور هستند. <code>SUMMEWENN</code> (SUMIF) فقط مبلغ‌های جور را جمع می‌کند، مثلاً همهٔ پولی که برای غذا خرج کرده‌ای."
+ "Wie viele in der Klasse mögen Sport am liebsten? ZÄHLENWENN zählt nur die Zellen, die passen. SUMMEWENN zählt nur passende Beträge zusammen, zum Beispiel alles, was du für Essen ausgegeben hast.": "چند نفر در کلاس ورزش را بیشتر از همه دوست دارند؟ <code>ZÄHLENWENN</code> (COUNTIF) فقط خانه‌هایی را می‌شمارد که جور هستند. <code>SUMMEWENN</code> (SUMIF) فقط مبلغ‌های جور را جمع می‌کند، مثلاً همهٔ پولی که برای غذا خرج کرده‌ای.",
+ "← Datum & Zeit": "← تاریخ و زمان",
+ "Brutto und Netto →": "Brutto و Netto (ناخالص و خالص) →"
 }

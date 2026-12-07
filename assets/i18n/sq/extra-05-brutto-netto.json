@@ -17,8 +17,6 @@
  "Netto = Brutto − Summe der Abzüge.": "Neto = bruto − shuma e zbritjeve.",
  "Kurzform: =Brutto*(1-Gesamtsatz) – wie beim Rabatt.": "Mënyra e shkurtër: <code>=Brutto*(1-Gesamtsatz)</code> (bruto · (1 − norma totale)) – si një zbritje çmimi.",
  "Die echten Werte stehen auf deinem Lohnzettel vom Betrieb.": "Vlerat e vërteta janë në fletën e pagës nga firma.",
- "← Drucken wie ein Profi": "← Printo si profesionist",
- "Handyvertrag-Vergleich →": "Krahasimi i kontratave të celularit →",
  "Vom Brutto gehen etwa 21 % für Rente, Kranken-, Pflege- und Arbeitslosenversicherung weg. Es bleiben rund 828 €. Unten siehst du, wie Calc das ausrechnet.": "Rreth 21 % e pagës bruto shkon për sigurimin pensional, shëndetësor, të kujdesit dhe të papunësisë. Mbeten rreth <strong>828 €</strong>. Më poshtë sheh si llogarit Calc.",
  "=$B$1*B4 – Brutto · Rentensatz. Das $ hält B1 fest, wenn du nach unten ausfüllst.": "<code>=$B$1*B4</code> – bruto · norma e pensionit. $ e mban B1 fiks kur plotëson poshtë.",
  "=SUMME(C4:C7) – alle Abzüge zusammen.": "<code>=SUMME(C4:C7)</code> – të gjitha zbritjet bashkë.",
@@ -40,5 +38,7 @@
  "100 % − 21 % = 79 % bleiben – wie beim Rabatt.": "100 % − 21 % = mbeten 79 % – si një zbritje çmimi.",
  "Brutto 1.000 €, Abzüge 21 %. Wie viel Netto?": "Bruto 1.000 €, zbritje 21 %. Sa është neto?",
  "Im Ausbildungsvertrag steht ein Lohn. Auf dem Konto kommt aber weniger an. Du lernst, was Brutto und Netto heißt und was abgezogen wird. Dann rechnest du aus, wie viel Geld dir wirklich bleibt.": "Në kontratën e formimit profesional shkruhet një rrogë. Por në llogari vjen më pak. Mëson çfarë do të thotë Brutto dhe Netto (bruto dhe neto) dhe çfarë zbritet. Pastaj llogarit sa para të mbeten vërtet.",
- "Kranken – genauso": "Sigurimi shëndetësor – njësoj"
+ "Kranken – genauso": "Sigurimi shëndetësor – njësoj",
+ "← ZÄHLENWENN": "← ZÄHLENWENN",
+ "Sortieren & Filtern →": "Sortieren &amp; Filtern (renditje dhe filtrim) →"
 }

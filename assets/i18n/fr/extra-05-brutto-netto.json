@@ -17,8 +17,6 @@
  "Netto = Brutto − Summe der Abzüge.": "Net = brut − somme des retenues.",
  "Kurzform: =Brutto*(1-Gesamtsatz) – wie beim Rabatt.": "Version courte : <code>=Brutto*(1-Gesamtsatz)</code> (brut · (1 − taux total)) – comme une remise.",
  "Die echten Werte stehen auf deinem Lohnzettel vom Betrieb.": "Les vraies valeurs sont sur ta fiche de paie de l'entreprise.",
- "← Drucken wie ein Profi": "← Imprimer comme un pro",
- "Handyvertrag-Vergleich →": "Comparer des forfaits mobiles →",
  "Vom Brutto gehen etwa 21 % für Rente, Kranken-, Pflege- und Arbeitslosenversicherung weg. Es bleiben rund 828 €. Unten siehst du, wie Calc das ausrechnet.": "Environ 21 % du brut vont à l'assurance retraite, maladie, dépendance et chômage. Il reste environ <strong>828 €</strong>. Ci-dessous, tu vois comment Calc le calcule.",
  "=$B$1*B4 – Brutto · Rentensatz. Das $ hält B1 fest, wenn du nach unten ausfüllst.": "<code>=$B$1*B4</code> – brut · taux de retraite. Le $ garde B1 fixe quand tu recopies vers le bas.",
  "=SUMME(C4:C7) – alle Abzüge zusammen.": "<code>=SUMME(C4:C7)</code> – toutes les retenues ensemble.",
@@ -40,5 +38,7 @@
  "100 % − 21 % = 79 % bleiben – wie beim Rabatt.": "100 % − 21 % = il reste 79 % – comme une remise.",
  "Brutto 1.000 €, Abzüge 21 %. Wie viel Netto?": "Brut 1 000 €, retenues 21 %. Combien de net ?",
  "Im Ausbildungsvertrag steht ein Lohn. Auf dem Konto kommt aber weniger an. Du lernst, was Brutto und Netto heißt und was abgezogen wird. Dann rechnest du aus, wie viel Geld dir wirklich bleibt.": "Dans le contrat d’apprentissage, il y a un salaire. Mais moins arrive sur le compte. Tu apprends ce que veulent dire Brutto et Netto (brut et net) et ce qui est retenu. Puis tu calcules combien d’argent il te reste vraiment.",
- "Kranken – genauso": "Assurance maladie – pareil"
+ "Kranken – genauso": "Assurance maladie – pareil",
+ "← ZÄHLENWENN": "← ZÄHLENWENN",
+ "Sortieren & Filtern →": "Sortieren &amp; Filtern (trier et filtrer) →"
 }

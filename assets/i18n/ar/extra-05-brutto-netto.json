@@ -17,8 +17,6 @@
  "Netto = Brutto − Summe der Abzüge.": "الصافي = الإجمالي − مجموع الاقتطاعات.",
  "Kurzform: =Brutto*(1-Gesamtsatz) – wie beim Rabatt.": "باختصار: <code>=Brutto*(1-Gesamtsatz)</code> (الإجمالي · (1 − النسبة الكلية)) – مثل الخصم.",
  "Die echten Werte stehen auf deinem Lohnzettel vom Betrieb.": "القيم الحقيقية موجودة في كشف راتبك من الشركة.",
- "← Drucken wie ein Profi": "← اطبع كالمحترفين",
- "Handyvertrag-Vergleich →": "مقارنة عقود الهاتف →",
  "Vom Brutto gehen etwa 21 % für Rente, Kranken-, Pflege- und Arbeitslosenversicherung weg. Es bleiben rund 828 €. Unten siehst du, wie Calc das ausrechnet.": "حوالي 21 % من الإجمالي تذهب إلى التأمين التقاعدي والصحي وتأمين الرعاية والبطالة. يبقى حوالي <strong>828 €</strong>. في الأسفل ترى كيف يحسب Calc ذلك.",
  "=$B$1*B4 – Brutto · Rentensatz. Das $ hält B1 fest, wenn du nach unten ausfüllst.": "<code>=$B$1*B4</code> – الإجمالي · نسبة التقاعد. الـ $ تُثبّت B1 عند التعبئة إلى الأسفل.",
  "=SUMME(C4:C7) – alle Abzüge zusammen.": "<code>=SUMME(C4:C7)</code> – كل الاقتطاعات معًا.",
@@ -40,5 +38,7 @@
  "100 % − 21 % = 79 % bleiben – wie beim Rabatt.": "100 % − 21 % = يبقى 79 % – مثل الخصم.",
  "Brutto 1.000 €, Abzüge 21 %. Wie viel Netto?": "الإجمالي 1000 €، الاقتطاعات 21 %. كم الصافي؟",
  "Im Ausbildungsvertrag steht ein Lohn. Auf dem Konto kommt aber weniger an. Du lernst, was Brutto und Netto heißt und was abgezogen wird. Dann rechnest du aus, wie viel Geld dir wirklich bleibt.": "في عقد التدريب المهني يُكتب أجر. لكن يصل إلى الحساب أقل منه. تتعلم معنى Brutto وNetto (الإجمالي والصافي) وما الذي يُقتطع. ثم تحسب كم يبقى لك من المال فعلًا.",
- "Kranken – genauso": "التأمين الصحي – بالطريقة نفسها"
+ "Kranken – genauso": "التأمين الصحي – بالطريقة نفسها",
+ "← ZÄHLENWENN": "← ZÄHLENWENN",
+ "Sortieren & Filtern →": "Sortieren &amp; Filtern (فرز وتصفية) →"
 }

@@ -26,8 +26,6 @@
  "Liste mit $ festhalten: $A$4:$C$9": "فهرست را با <code>$</code> ثابت کن: <code>$A$4:$C$9</code>",
  "Spalte: die wievielte Spalte der Liste – nicht der Buchstabe!": "ستون: چندمین ستون فهرست – نه حرف ستون!",
  "0 = genau suchen. #NV = nicht gefunden.": "<code>0</code> = جستجوی دقیق. <code>#NV</code> = پیدا نشد.",
- "← Handyvertrag": "← قرارداد موبایل",
- "Datum & Zeit →": "تاریخ و زمان →",
  "SVERWEIS sucht 103 in der ersten Spalte (A), findet sie in Zeile 4 und gibt Spalte 3 der Liste zurück: den Preis 1,20 €.": "SVERWEIS عدد 103 را در ستون اول (A) جستجو می‌کند، در ردیف 4 پیدا می‌کند و ستون <strong>3</strong> فهرست را برمی‌گرداند: قیمت <strong>1,20 €</strong>.",
  "Mit 2 statt 3 käme „Kakao“ heraus.": "با 2 به جای 3 کلمهٔ „Kakao“ را می‌گرفتی.",
  "Artikel zur Nummer in E2": "جنس برای شمارهٔ E2",
@@ -53,5 +51,6 @@
  "Irgendwo": "هر جایی",
  "Null zurückgeben": "صفر برگرداند",
  "Das = fehlt": "= جا افتاده است",
- "Am Kiosk oder im Online-Shop hat jeder Artikel eine Nummer. SVERWEIS sucht die Nummer in einer Liste. Dann holt Calc den passenden Namen oder Preis. Du musst nicht mehr selbst suchen.": "در دکه یا فروشگاه اینترنتی هر کالا یک شماره دارد. <code>SVERWEIS</code> (VLOOKUP) شماره را در یک فهرست پیدا می‌کند. بعد Calc نام یا قیمت مربوط را می‌آورد. دیگر لازم نیست خودت بگردی."
+ "Am Kiosk oder im Online-Shop hat jeder Artikel eine Nummer. SVERWEIS sucht die Nummer in einer Liste. Dann holt Calc den passenden Namen oder Preis. Du musst nicht mehr selbst suchen.": "در دکه یا فروشگاه اینترنتی هر کالا یک شماره دارد. <code>SVERWEIS</code> (VLOOKUP) شماره را در یک فهرست پیدا می‌کند. بعد Calc نام یا قیمت مربوط را می‌آورد. دیگر لازم نیست خودت بگردی.",
+ "← Handyvertrag-Vergleich": "← مقایسهٔ قرارداد موبایل"
 }

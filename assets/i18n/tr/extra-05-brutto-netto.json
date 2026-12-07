@@ -17,8 +17,6 @@
  "Netto = Brutto − Summe der Abzüge.": "Net = brüt − kesintilerin toplamı.",
  "Kurzform: =Brutto*(1-Gesamtsatz) – wie beim Rabatt.": "Kısa yol: <code>=Brutto*(1-Gesamtsatz)</code> (brüt · (1 − toplam oran)) – indirim gibi.",
  "Die echten Werte stehen auf deinem Lohnzettel vom Betrieb.": "Gerçek değerler işyerinden aldığın bordroda yazar.",
- "← Drucken wie ein Profi": "← Uzman gibi yazdır",
- "Handyvertrag-Vergleich →": "Telefon tarifesi karşılaştırması →",
  "Vom Brutto gehen etwa 21 % für Rente, Kranken-, Pflege- und Arbeitslosenversicherung weg. Es bleiben rund 828 €. Unten siehst du, wie Calc das ausrechnet.": "Brüt maaşın yaklaşık %21'i emeklilik, sağlık, bakım ve işsizlik sigortasına gider. Yaklaşık <strong>828 €</strong> kalır. Aşağıda Calc'ın bunu nasıl hesapladığını görürsün.",
  "=$B$1*B4 – Brutto · Rentensatz. Das $ hält B1 fest, wenn du nach unten ausfüllst.": "<code>=$B$1*B4</code> – brüt · emeklilik oranı. Aşağı doldururken $ B1'i sabit tutar.",
  "=SUMME(C4:C7) – alle Abzüge zusammen.": "<code>=SUMME(C4:C7)</code> – bütün kesintiler birlikte.",
@@ -40,5 +38,7 @@
  "100 % − 21 % = 79 % bleiben – wie beim Rabatt.": "%100 − %21 = %79 kalır – indirim gibi.",
  "Brutto 1.000 €, Abzüge 21 %. Wie viel Netto?": "Brüt 1.000 €, kesintiler %21. Net ne kadar?",
  "Im Ausbildungsvertrag steht ein Lohn. Auf dem Konto kommt aber weniger an. Du lernst, was Brutto und Netto heißt und was abgezogen wird. Dann rechnest du aus, wie viel Geld dir wirklich bleibt.": "Çıraklık sözleşmesinde bir maaş yazar. Ama hesaba daha azı gelir. Brutto ve Netto’nun (brüt ve net) ne demek olduğunu ve neyin kesildiğini öğrenirsin. Sonra sana gerçekten ne kadar para kaldığını hesaplarsın.",
- "Kranken – genauso": "Sağlık sigortası – aynı şekilde"
+ "Kranken – genauso": "Sağlık sigortası – aynı şekilde",
+ "← ZÄHLENWENN": "← ZÄHLENWENN",
+ "Sortieren & Filtern →": "Sortieren &amp; Filtern (sırala ve filtrele) →"
 }

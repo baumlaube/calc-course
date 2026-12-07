@@ -26,8 +26,6 @@
  "Liste mit $ festhalten: $A$4:$C$9": "Закрепи список знаком <code>$</code>: <code>$A$4:$C$9</code>",
  "Spalte: die wievielte Spalte der Liste – nicht der Buchstabe!": "Столбец: какой по счёту столбец списка – а не буква!",
  "0 = genau suchen. #NV = nicht gefunden.": "<code>0</code> = искать точно. <code>#NV</code> = не найдено.",
- "← Handyvertrag": "← Мобильный тариф",
- "Datum & Zeit →": "Дата и время →",
  "SVERWEIS sucht 103 in der ersten Spalte (A), findet sie in Zeile 4 und gibt Spalte 3 der Liste zurück: den Preis 1,20 €.": "SVERWEIS ищет 103 в первом столбце (A), находит в строке 4 и возвращает столбец <strong>3</strong> списка: цену <strong>1,20 €</strong>.",
  "Mit 2 statt 3 käme „Kakao“ heraus.": "С 2 вместо 3 ты получил(а) бы „Kakao“.",
  "Artikel zur Nummer in E2": "Товар для номера в E2",
@@ -53,5 +51,6 @@
  "Irgendwo": "Где угодно",
  "Null zurückgeben": "Вернуть ноль",
  "Das = fehlt": "Не хватает =",
- "Am Kiosk oder im Online-Shop hat jeder Artikel eine Nummer. SVERWEIS sucht die Nummer in einer Liste. Dann holt Calc den passenden Namen oder Preis. Du musst nicht mehr selbst suchen.": "В киоске или в интернет-магазине у каждого товара есть номер. <code>SVERWEIS</code> (ВПР) ищет номер в списке. Потом Calc берёт подходящее название или цену. Тебе больше не нужно искать самому."
+ "Am Kiosk oder im Online-Shop hat jeder Artikel eine Nummer. SVERWEIS sucht die Nummer in einer Liste. Dann holt Calc den passenden Namen oder Preis. Du musst nicht mehr selbst suchen.": "В киоске или в интернет-магазине у каждого товара есть номер. <code>SVERWEIS</code> (ВПР) ищет номер в списке. Потом Calc берёт подходящее название или цену. Тебе больше не нужно искать самому.",
+ "← Handyvertrag-Vergleich": "← Сравнение мобильных тарифов"
 }

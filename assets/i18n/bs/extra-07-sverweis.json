@@ -26,8 +26,6 @@
  "Liste mit $ festhalten: $A$4:$C$9": "Listu drži fiksnom sa <code>$</code>: <code>$A$4:$C$9</code>",
  "Spalte: die wievielte Spalte der Liste – nicht der Buchstabe!": "Kolona: koja je po redu kolona liste – ne slovo!",
  "0 = genau suchen. #NV = nicht gefunden.": "<code>0</code> = traži tačno. <code>#NV</code> = nije pronađeno.",
- "← Handyvertrag": "← Mobilna tarifa",
- "Datum & Zeit →": "Datum i vrijeme →",
  "SVERWEIS sucht 103 in der ersten Spalte (A), findet sie in Zeile 4 und gibt Spalte 3 der Liste zurück: den Preis 1,20 €.": "SVERWEIS traži 103 u prvoj koloni (A), nađe ga u redu 4 i vrati kolonu <strong>3</strong> liste: cijenu <strong>1,20 €</strong>.",
  "Mit 2 statt 3 käme „Kakao“ heraus.": "Sa 2 umjesto 3 izašao bi „Kakao“.",
  "Artikel zur Nummer in E2": "Artikal za broj u E2",
@@ -53,5 +51,6 @@
  "Irgendwo": "Bilo gdje",
  "Null zurückgeben": "Vratiti nulu",
  "Das = fehlt": "Nedostaje =",
- "Am Kiosk oder im Online-Shop hat jeder Artikel eine Nummer. SVERWEIS sucht die Nummer in einer Liste. Dann holt Calc den passenden Namen oder Preis. Du musst nicht mehr selbst suchen.": "Na kiosku ili u online prodavnici svaki artikal ima broj. <code>SVERWEIS</code> (VLOOKUP) traži broj u listi. Onda Calc donese odgovarajući naziv ili cijenu. Više ne moraš sam tražiti."
+ "Am Kiosk oder im Online-Shop hat jeder Artikel eine Nummer. SVERWEIS sucht die Nummer in einer Liste. Dann holt Calc den passenden Namen oder Preis. Du musst nicht mehr selbst suchen.": "Na kiosku ili u online prodavnici svaki artikal ima broj. <code>SVERWEIS</code> (VLOOKUP) traži broj u listi. Onda Calc donese odgovarajući naziv ili cijenu. Više ne moraš sam tražiti.",
+ "← Handyvertrag-Vergleich": "← Poređenje mobilnih tarifa"
 }

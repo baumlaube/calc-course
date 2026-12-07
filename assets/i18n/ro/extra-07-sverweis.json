@@ -26,8 +26,6 @@
  "Liste mit $ festhalten: $A$4:$C$9": "Fixează lista cu <code>$</code>: <code>$A$4:$C$9</code>",
  "Spalte: die wievielte Spalte der Liste – nicht der Buchstabe!": "Coloana: a câta coloană din listă – nu litera!",
  "0 = genau suchen. #NV = nicht gefunden.": "<code>0</code> = căutare exactă. <code>#NV</code> = negăsit.",
- "← Handyvertrag": "← Abonament de telefon",
- "Datum & Zeit →": "Dată și oră →",
  "SVERWEIS sucht 103 in der ersten Spalte (A), findet sie in Zeile 4 und gibt Spalte 3 der Liste zurück: den Preis 1,20 €.": "SVERWEIS caută 103 în prima coloană (A), îl găsește în rândul 4 și dă înapoi coloana <strong>3</strong> din listă: prețul <strong>1,20 €</strong>.",
  "Mit 2 statt 3 käme „Kakao“ heraus.": "Cu 2 în loc de 3 ai primi „Kakao”.",
  "Artikel zur Nummer in E2": "Produsul pentru numărul din E2",
@@ -53,5 +51,6 @@
  "Irgendwo": "Oriunde",
  "Null zurückgeben": "Returnează zero",
  "Das = fehlt": "Lipsește =",
- "Am Kiosk oder im Online-Shop hat jeder Artikel eine Nummer. SVERWEIS sucht die Nummer in einer Liste. Dann holt Calc den passenden Namen oder Preis. Du musst nicht mehr selbst suchen.": "La chioșc sau în magazinul online, fiecare produs are un număr. <code>SVERWEIS</code> (VLOOKUP) caută numărul într-o listă. Apoi Calc aduce numele sau prețul potrivit. Nu mai trebuie să cauți singur."
+ "Am Kiosk oder im Online-Shop hat jeder Artikel eine Nummer. SVERWEIS sucht die Nummer in einer Liste. Dann holt Calc den passenden Namen oder Preis. Du musst nicht mehr selbst suchen.": "La chioșc sau în magazinul online, fiecare produs are un număr. <code>SVERWEIS</code> (VLOOKUP) caută numărul într-o listă. Apoi Calc aduce numele sau prețul potrivit. Nu mai trebuie să cauți singur.",
+ "← Handyvertrag-Vergleich": "← Comparație abonamente de telefon"
 }

@@ -15,8 +15,6 @@
  "=KLEIN(…) alles klein · =GROSS(…) alles groß": "<code>=KLEIN(…)</code> all lower case · <code>=GROSS(…)</code> all upper case",
  "=WECHSELN(Text;\"ü\";\"ue\") ersetzt Zeichen.": "<code>=WECHSELN(Text;\"ü\";\"ue\")</code> replaces characters.",
  "Funktionen ineinander: =KLEIN(LINKS(A5;1)&B5) – von innen nach außen lesen.": "Functions inside each other: <code class=\"long\">=KLEIN(LINKS(A5;1)&amp;B5)</code> – read from the inside out.",
- "← Datum & Zeit": "← Date &amp; time",
- "Zufall & Spiele →": "Chance &amp; games →",
  "& klebt genau das zusammen, was da steht – ohne Leerzeichen. Das Leerzeichen musst du selbst dazukleben: =A2&\" \"&B2": "&amp; joins exactly what is there – without a space. You have to add the space yourself: <code>=A2&amp;\" \"&amp;B2</code>",
  "=A2&\" \"&A3 – Vorname, Leerzeichen, Nachname.": "<code>=A2&amp;\" \"&amp;A3</code> – first name, space, last name.",
  "=LINKS(A2;1) – der erste Buchstabe.": "<code>=LINKS(A2;1)</code> – the first letter.",
@@ -41,5 +39,6 @@
  "Gar nicht": "Not at all",
  "Benutzernamen für 25 Schüler von Hand tippen? Das dauert lange, und man vertippt sich leicht. Calc baut solche Namen selbst aus Vorname und Nachname, mit &, LINKS und KLEIN. So machen es auch Schulen und Firmen.": "Type user names for 25 students by hand? That takes a long time, and it’s easy to make typos. Calc builds such names itself from first name and surname, with <code>&amp;</code>, <code>LINKS</code> (LEFT) and <code>KLEIN</code> (LOWER). Schools and companies do it this way too.",
  "Calc": "Calc",
- "Lea & Müller": "Lea & Müller"
+ "Lea & Müller": "Lea & Müller",
+ "← Sortieren & Filtern": "← Sortieren &amp; Filtern"
 }

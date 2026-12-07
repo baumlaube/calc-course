@@ -26,8 +26,6 @@
  "Liste mit $ festhalten: $A$4:$C$9": "ثبّت القائمة بـ <code>$</code>: <code>$A$4:$C$9</code>",
  "Spalte: die wievielte Spalte der Liste – nicht der Buchstabe!": "العمود: رقم العمود في القائمة – وليس الحرف!",
  "0 = genau suchen. #NV = nicht gefunden.": "<code>0</code> = ابحث بدقّة. <code>#NV</code> = غير موجود.",
- "← Handyvertrag": "← عقد الهاتف",
- "Datum & Zeit →": "التاريخ والوقت →",
  "SVERWEIS sucht 103 in der ersten Spalte (A), findet sie in Zeile 4 und gibt Spalte 3 der Liste zurück: den Preis 1,20 €.": "SVERWEIS تبحث عن 103 في العمود الأول (A)، فتجده في الصف 4 وتعيد العمود <strong>3</strong> من القائمة: السعر <strong>1,20 €</strong>.",
  "Mit 2 statt 3 käme „Kakao“ heraus.": "مع 2 بدل 3 ستحصل على „Kakao“.",
  "Artikel zur Nummer in E2": "الصنف للرقم في E2",
@@ -53,5 +51,6 @@
  "Irgendwo": "في أي مكان",
  "Null zurückgeben": "إرجاع صفر",
  "Das = fehlt": "علامة = ناقصة",
- "Am Kiosk oder im Online-Shop hat jeder Artikel eine Nummer. SVERWEIS sucht die Nummer in einer Liste. Dann holt Calc den passenden Namen oder Preis. Du musst nicht mehr selbst suchen.": "في الكشك أو في المتجر الإلكتروني لكل منتج رقم. <code>SVERWEIS</code> (VLOOKUP) يبحث عن الرقم في قائمة. ثم يجلب Calc الاسم أو السعر المناسب. لم تعد بحاجة إلى البحث بنفسك."
+ "Am Kiosk oder im Online-Shop hat jeder Artikel eine Nummer. SVERWEIS sucht die Nummer in einer Liste. Dann holt Calc den passenden Namen oder Preis. Du musst nicht mehr selbst suchen.": "في الكشك أو في المتجر الإلكتروني لكل منتج رقم. <code>SVERWEIS</code> (VLOOKUP) يبحث عن الرقم في قائمة. ثم يجلب Calc الاسم أو السعر المناسب. لم تعد بحاجة إلى البحث بنفسك.",
+ "← Handyvertrag-Vergleich": "← مقارنة عقود الهاتف"
 }

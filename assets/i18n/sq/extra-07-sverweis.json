@@ -26,8 +26,6 @@
  "Liste mit $ festhalten: $A$4:$C$9": "Fikso listën me <code>$</code>: <code>$A$4:$C$9</code>",
  "Spalte: die wievielte Spalte der Liste – nicht der Buchstabe!": "Kolona: e sata kolonë e listës – jo shkronja!",
  "0 = genau suchen. #NV = nicht gefunden.": "<code>0</code> = kërko saktësisht. <code>#NV</code> = nuk u gjet.",
- "← Handyvertrag": "← Kontrata e celularit",
- "Datum & Zeit →": "Data dhe ora →",
  "SVERWEIS sucht 103 in der ersten Spalte (A), findet sie in Zeile 4 und gibt Spalte 3 der Liste zurück: den Preis 1,20 €.": "SVERWEIS kërkon 103 në kolonën e parë (A), e gjen në rreshtin 4 dhe kthen kolonën <strong>3</strong> të listës: çmimin <strong>1,20 €</strong>.",
  "Mit 2 statt 3 käme „Kakao“ heraus.": "Me 2 në vend të 3 do të merrje „Kakao”.",
  "Artikel zur Nummer in E2": "Artikulli për numrin në E2",
@@ -53,5 +51,6 @@
  "Irgendwo": "Kudo",
  "Null zurückgeben": "Kthen zero",
  "Das = fehlt": "Mungon =",
- "Am Kiosk oder im Online-Shop hat jeder Artikel eine Nummer. SVERWEIS sucht die Nummer in einer Liste. Dann holt Calc den passenden Namen oder Preis. Du musst nicht mehr selbst suchen.": "Në kiosk ose në dyqanin online çdo artikull ka një numër. <code>SVERWEIS</code> (VLOOKUP) e kërkon numrin në një listë. Pastaj Calc merr emrin ose çmimin përkatës. Nuk ke më nevojë të kërkosh vetë."
+ "Am Kiosk oder im Online-Shop hat jeder Artikel eine Nummer. SVERWEIS sucht die Nummer in einer Liste. Dann holt Calc den passenden Namen oder Preis. Du musst nicht mehr selbst suchen.": "Në kiosk ose në dyqanin online çdo artikull ka një numër. <code>SVERWEIS</code> (VLOOKUP) e kërkon numrin në një listë. Pastaj Calc merr emrin ose çmimin përkatës. Nuk ke më nevojë të kërkosh vetë.",
+ "← Handyvertrag-Vergleich": "← Krahasimi i kontratave të celularit"
 }

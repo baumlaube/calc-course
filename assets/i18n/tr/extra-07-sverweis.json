@@ -26,8 +26,6 @@
  "Liste mit $ festhalten: $A$4:$C$9": "Listeyi <code>$</code> ile sabitle: <code>$A$4:$C$9</code>",
  "Spalte: die wievielte Spalte der Liste – nicht der Buchstabe!": "Sütun: listenin kaçıncı sütunu – harf değil!",
  "0 = genau suchen. #NV = nicht gefunden.": "<code>0</code> = tam ara. <code>#NV</code> = bulunamadı.",
- "← Handyvertrag": "← Telefon tarifesi",
- "Datum & Zeit →": "Tarih ve saat →",
  "SVERWEIS sucht 103 in der ersten Spalte (A), findet sie in Zeile 4 und gibt Spalte 3 der Liste zurück: den Preis 1,20 €.": "SVERWEIS 103'ü ilk sütunda (A) arar, 4. satırda bulur ve listenin <strong>3.</strong> sütununu döndürür: fiyat <strong>1,20 €</strong>.",
  "Mit 2 statt 3 käme „Kakao“ heraus.": "3 yerine 2 ile „Kakao“ alırdın.",
  "Artikel zur Nummer in E2": "E2'deki numaranın ürünü",
@@ -53,5 +51,6 @@
  "Irgendwo": "Herhangi bir yerde",
  "Null zurückgeben": "Sıfır döndür",
  "Das = fehlt": "= eksik",
- "Am Kiosk oder im Online-Shop hat jeder Artikel eine Nummer. SVERWEIS sucht die Nummer in einer Liste. Dann holt Calc den passenden Namen oder Preis. Du musst nicht mehr selbst suchen.": "Kantinde ya da online mağazada her ürünün bir numarası vardır. <code>SVERWEIS</code> (DÜŞEYARA) numarayı bir listede arar. Sonra Calc uygun adı ya da fiyatı getirir. Artık kendin aramak zorunda değilsin."
+ "Am Kiosk oder im Online-Shop hat jeder Artikel eine Nummer. SVERWEIS sucht die Nummer in einer Liste. Dann holt Calc den passenden Namen oder Preis. Du musst nicht mehr selbst suchen.": "Kantinde ya da online mağazada her ürünün bir numarası vardır. <code>SVERWEIS</code> (DÜŞEYARA) numarayı bir listede arar. Sonra Calc uygun adı ya da fiyatı getirir. Artık kendin aramak zorunda değilsin.",
+ "← Handyvertrag-Vergleich": "← Telefon tarifesi karşılaştırması"
 }

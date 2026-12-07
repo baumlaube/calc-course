@@ -14,8 +14,6 @@
  "=HEUTE() ist das heutige Datum. Tage bis zu einem Termin: =B5-HEUTE()": "<code>=HEUTE()</code> je današnji datum. Dani do termina: <code>=B5-HEUTE()</code>",
  "Datum + Zahl = neues Datum: =B5+14": "Datum + broj = novi datum: <code>=B5+14</code>",
  "Zahl statt Datum? Rechtsklick → Zellen formatieren … → Datum.": "Broj umjesto datuma? Desni klik → Zellen formatieren … → Datum.",
- "← SVERWEIS": "← SVERWEIS",
- "Text-Tricks →": "Trikovi s tekstom →",
  "Datum minus Datum ergibt die Anzahl der Tage dazwischen: 44 Tage bis zu den Ferien.": "Datum minus datum daje <strong>broj dana</strong> između: 44 dana do raspusta.",
  "=HEUTE() – das Datum von heute. Morgen steht hier automatisch ein anderes.": "<code>=HEUTE()</code> – današnji datum. Sutra ovdje automatski stoji drugi.",
  "24.12.2026 – eingetippt. Hinter den Kulissen ist das die Zahl 46380.": "<code>24.12.2026</code> – upisano. Iza kulisa to je broj 46380.",
@@ -40,5 +38,6 @@
  "Ein Text": "Tekst",
  "Neu tippen": "Ponovo ukucati",
  "Eine Formel": "Formula",
- "Wie viele Tage sind es noch bis zu den Ferien? Für Calc ist ein Datum eine Zahl. Darum kann Calc mit einem Datum rechnen. Mit HEUTE() rechnet Calc immer vom heutigen Tag aus.": "Koliko je dana još do raspusta? Za Calc je datum broj. Zato Calc može računati s datumom. Sa <code>HEUTE()</code> (TODAY) Calc uvijek računa od današnjeg dana."
+ "Wie viele Tage sind es noch bis zu den Ferien? Für Calc ist ein Datum eine Zahl. Darum kann Calc mit einem Datum rechnen. Mit HEUTE() rechnet Calc immer vom heutigen Tag aus.": "Koliko je dana još do raspusta? Za Calc je datum broj. Zato Calc može računati s datumom. Sa <code>HEUTE()</code> (TODAY) Calc uvijek računa od današnjeg dana.",
+ "ZÄHLENWENN →": "ZÄHLENWENN →"
 }

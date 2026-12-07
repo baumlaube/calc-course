@@ -14,8 +14,6 @@
  "=HEUTE() ist das heutige Datum. Tage bis zu einem Termin: =B5-HEUTE()": "<code>=HEUTE()</code> là ngày hôm nay. Số ngày đến một hẹn: <code>=B5-HEUTE()</code>",
  "Datum + Zahl = neues Datum: =B5+14": "Ngày tháng + số = ngày tháng mới: <code>=B5+14</code>",
  "Zahl statt Datum? Rechtsklick → Zellen formatieren … → Datum.": "Số thay vì ngày tháng? Bấm chuột phải → Zellen formatieren … → Datum.",
- "← SVERWEIS": "← SVERWEIS",
- "Text-Tricks →": "Mẹo với chữ →",
  "Datum minus Datum ergibt die Anzahl der Tage dazwischen: 44 Tage bis zu den Ferien.": "Ngày trừ ngày cho ra <strong>số ngày</strong> ở giữa: còn 44 ngày đến kỳ nghỉ.",
  "=HEUTE() – das Datum von heute. Morgen steht hier automatisch ein anderes.": "<code>=HEUTE()</code> – ngày hôm nay. Ngày mai ở đây sẽ tự động là một ngày khác.",
  "24.12.2026 – eingetippt. Hinter den Kulissen ist das die Zahl 46380.": "<code>24.12.2026</code> – được gõ tay. Thật ra bên trong đó là số 46380.",
@@ -40,5 +38,6 @@
  "Ein Text": "Một đoạn chữ",
  "Neu tippen": "Gõ lại",
  "Eine Formel": "Một công thức",
- "Wie viele Tage sind es noch bis zu den Ferien? Für Calc ist ein Datum eine Zahl. Darum kann Calc mit einem Datum rechnen. Mit HEUTE() rechnet Calc immer vom heutigen Tag aus.": "Còn bao nhiêu ngày nữa đến kỳ nghỉ? Với Calc, ngày tháng là một con số. Vì vậy Calc tính được với ngày tháng. Với <code>HEUTE()</code> (HÔM NAY), Calc luôn tính từ ngày hôm nay."
+ "Wie viele Tage sind es noch bis zu den Ferien? Für Calc ist ein Datum eine Zahl. Darum kann Calc mit einem Datum rechnen. Mit HEUTE() rechnet Calc immer vom heutigen Tag aus.": "Còn bao nhiêu ngày nữa đến kỳ nghỉ? Với Calc, ngày tháng là một con số. Vì vậy Calc tính được với ngày tháng. Với <code>HEUTE()</code> (HÔM NAY), Calc luôn tính từ ngày hôm nay.",
+ "ZÄHLENWENN →": "ZÄHLENWENN →"
 }

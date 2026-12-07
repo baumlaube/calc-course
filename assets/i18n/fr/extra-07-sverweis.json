@@ -26,8 +26,6 @@
  "Liste mit $ festhalten: $A$4:$C$9": "Fixe la liste avec <code>$</code> : <code>$A$4:$C$9</code>",
  "Spalte: die wievielte Spalte der Liste – nicht der Buchstabe!": "Colonne : quelle colonne de la liste – pas la lettre !",
  "0 = genau suchen. #NV = nicht gefunden.": "<code>0</code> = chercher exactement. <code>#NV</code> = pas trouvé.",
- "← Handyvertrag": "← Forfait mobile",
- "Datum & Zeit →": "Date et heure →",
  "SVERWEIS sucht 103 in der ersten Spalte (A), findet sie in Zeile 4 und gibt Spalte 3 der Liste zurück: den Preis 1,20 €.": "SVERWEIS cherche 103 dans la première colonne (A), le trouve à la ligne 4 et renvoie la colonne <strong>3</strong> de la liste : le prix <strong>1,20 €</strong>.",
  "Mit 2 statt 3 käme „Kakao“ heraus.": "Avec 2 au lieu de 3, tu obtiendrais „Kakao“.",
  "Artikel zur Nummer in E2": "Article pour le numéro dans E2",
@@ -53,5 +51,6 @@
  "Irgendwo": "N’importe où",
  "Null zurückgeben": "Renvoyer zéro",
  "Das = fehlt": "Il manque le =",
- "Am Kiosk oder im Online-Shop hat jeder Artikel eine Nummer. SVERWEIS sucht die Nummer in einer Liste. Dann holt Calc den passenden Namen oder Preis. Du musst nicht mehr selbst suchen.": "Au kiosque ou dans une boutique en ligne, chaque article a un numéro. <code>SVERWEIS</code> (RECHERCHEV) cherche le numéro dans une liste. Puis Calc va chercher le nom ou le prix correspondant. Tu n’as plus besoin de chercher toi-même."
+ "Am Kiosk oder im Online-Shop hat jeder Artikel eine Nummer. SVERWEIS sucht die Nummer in einer Liste. Dann holt Calc den passenden Namen oder Preis. Du musst nicht mehr selbst suchen.": "Au kiosque ou dans une boutique en ligne, chaque article a un numéro. <code>SVERWEIS</code> (RECHERCHEV) cherche le numéro dans une liste. Puis Calc va chercher le nom ou le prix correspondant. Tu n’as plus besoin de chercher toi-même.",
+ "← Handyvertrag-Vergleich": "← Comparer des forfaits mobiles"
 }

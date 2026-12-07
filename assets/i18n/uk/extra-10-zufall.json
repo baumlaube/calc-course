@@ -17,7 +17,6 @@
  "=ZUFALLSZAHL() gibt eine Kommazahl zwischen 0 und 1.": "<code>=ZUFALLSZAHL()</code> дає десятковий дріб між 0 і 1.",
  "Münzwurf: =WENN(ZUFALLSZAHL()<0,5;\"Kopf\";\"Zahl\")": "Кидок монетки: <code class=\"long\">=WENN(ZUFALLSZAHL()&lt;0,5;\"Kopf\";\"Zahl\")</code> (орел; решка)",
  "Je öfter man würfelt, desto näher kommt jede Zahl an 1/6 ≈ 16,7 %.": "Що частіше кидаєш, то ближче кожне число до 1/6 ≈ 16,7 %.",
- "← Text-Tricks": "← Хитрощі з текстом",
  "So wäre es „gerecht“: jede Zahl 10-mal": "Так було б «чесно»: кожне число 10 разів",
  "60 Würfe – Versuch {}": "60 кидків – спроба {}",
  "Diesmal kam die 6 {}-mal. Würfle nochmal – es ist fast nie genau 10!": "Цього разу 6 випала <strong>{} разів</strong>. Кинь ще раз – рівно 10 майже ніколи не буває!",

@@ -17,8 +17,6 @@
  "Netto = Brutto − Summe der Abzüge.": "Нетто = брутто − сумма вычетов.",
  "Kurzform: =Brutto*(1-Gesamtsatz) – wie beim Rabatt.": "Коротко: <code>=Brutto*(1-Gesamtsatz)</code> (брутто · (1 − общая ставка)) – как скидка.",
  "Die echten Werte stehen auf deinem Lohnzettel vom Betrieb.": "Настоящие значения – в твоём расчётном листке от фирмы.",
- "← Drucken wie ein Profi": "← Печатать как профи",
- "Handyvertrag-Vergleich →": "Сравнение мобильных тарифов →",
  "Vom Brutto gehen etwa 21 % für Rente, Kranken-, Pflege- und Arbeitslosenversicherung weg. Es bleiben rund 828 €. Unten siehst du, wie Calc das ausrechnet.": "Около 21 % брутто уходит на пенсионное, медицинское страхование, страхование по уходу и по безработице. Остаётся около <strong>828 €</strong>. Ниже видно, как считает Calc.",
  "=$B$1*B4 – Brutto · Rentensatz. Das $ hält B1 fest, wenn du nach unten ausfüllst.": "<code>=$B$1*B4</code> – брутто · пенсионная ставка. $ держит B1 на месте при заполнении вниз.",
  "=SUMME(C4:C7) – alle Abzüge zusammen.": "<code>=SUMME(C4:C7)</code> – все вычеты вместе.",
@@ -40,5 +38,7 @@
  "100 % − 21 % = 79 % bleiben – wie beim Rabatt.": "100 % − 21 % = остаётся 79 % – как скидка.",
  "Brutto 1.000 €, Abzüge 21 %. Wie viel Netto?": "Брутто 1000 €, вычеты 21 %. Сколько нетто?",
  "Im Ausbildungsvertrag steht ein Lohn. Auf dem Konto kommt aber weniger an. Du lernst, was Brutto und Netto heißt und was abgezogen wird. Dann rechnest du aus, wie viel Geld dir wirklich bleibt.": "В договоре об обучении указана зарплата. Но на счёт приходит меньше. Ты узнаешь, что значат Brutto и Netto (до и после вычетов) и что вычитается. Потом считаешь, сколько денег действительно остаётся.",
- "Kranken – genauso": "Медицинская страховка – так же"
+ "Kranken – genauso": "Медицинская страховка – так же",
+ "← ZÄHLENWENN": "← ZÄHLENWENN",
+ "Sortieren & Filtern →": "Sortieren &amp; Filtern (сортировка и фильтр) →"
 }

@@ -17,8 +17,6 @@
  "Vergleiche stehen bei ZÄHLENWENN in Anführungszeichen – anders als bei WENN!": "У ZÄHLENWENN порівняння стоять <strong>усередині</strong> лапок – не так, як у WENN!",
  "Kriterium aus einer Zelle: =ZÄHLENWENN($B$4:$B$23;D5) – Bereich mit $.": "Критерій із клітинки: <code class=\"long\">=ZÄHLENWENN($B$4:$B$23;D5)</code> – діапазон зі знаком <code>$</code>.",
  "=SUMMEWENN(Bereich; Kriterium; Summenbereich) addiert nur passende Beträge.": "<code class=\"long\">=SUMMEWENN(Bereich; Kriterium; Summenbereich)</code> додає лише відповідні суми.",
- "← Übersicht": "← Огляд",
- "Haushaltsbuch →": "Домашній бюджет →",
  "ZÄHLENWENN geht B2 bis B9 durch und zählt jede Zelle, in der „Sport“ steht: Zeile 2, 5 und 8 – also 3.": "ZÄHLENWENN проходить від B2 до B9 і рахує кожну клітинку, де стоїть „Sport“: рядки 2, 5 і 8 – отже <strong>3</strong>.",
  "Bei 8 wären alle gezählt – das macht ANZAHL2.": "8 – це підрахунок усіх клітинок; так робить ANZAHL2 (ПІДРАХУВАТИ ЗНАЧЕННЯ).",
  "\">=4\": Wer ist mindestens 4 m gesprungen? Ali und Emre → 2.": "<code>\"&gt;=4\"</code>: хто стрибнув щонайменше на 4 м? Алі й Емре → <strong>2</strong>.",
@@ -50,5 +48,7 @@
  "Gesucht wird in B, addiert wird aus C.": "Вона шукає в B і додає з C.",
  "Anführungszeichen um D5": "Лапки навколо D5",
  "Ein $ bei D5": "$ біля D5",
- "Wie viele in der Klasse mögen Sport am liebsten? ZÄHLENWENN zählt nur die Zellen, die passen. SUMMEWENN zählt nur passende Beträge zusammen, zum Beispiel alles, was du für Essen ausgegeben hast.": "Скільки учнів у класі найбільше люблять фізкультуру? <code>ZÄHLENWENN</code> (ЛІЧИЛЬНИК.ЯКЩО) рахує лише клітинки, які підходять. <code>SUMMEWENN</code> (СУМ.ЯКЩО) додає лише потрібні суми, наприклад усе, що ти витратив на їжу."
+ "Wie viele in der Klasse mögen Sport am liebsten? ZÄHLENWENN zählt nur die Zellen, die passen. SUMMEWENN zählt nur passende Beträge zusammen, zum Beispiel alles, was du für Essen ausgegeben hast.": "Скільки учнів у класі найбільше люблять фізкультуру? <code>ZÄHLENWENN</code> (ЛІЧИЛЬНИК.ЯКЩО) рахує лише клітинки, які підходять. <code>SUMMEWENN</code> (СУМ.ЯКЩО) додає лише потрібні суми, наприклад усе, що ти витратив на їжу.",
+ "← Datum & Zeit": "← Дата і час",
+ "Brutto und Netto →": "Brutto і Netto →"
 }

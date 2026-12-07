@@ -17,8 +17,6 @@
  "Vergleiche stehen bei ZÄHLENWENN in Anführungszeichen – anders als bei WENN!": "В ZÄHLENWENN сравнения стоят <strong>внутри</strong> кавычек – не так, как в WENN!",
  "Kriterium aus einer Zelle: =ZÄHLENWENN($B$4:$B$23;D5) – Bereich mit $.": "Критерий из ячейки: <code class=\"long\">=ZÄHLENWENN($B$4:$B$23;D5)</code> – диапазон со знаком <code>$</code>.",
  "=SUMMEWENN(Bereich; Kriterium; Summenbereich) addiert nur passende Beträge.": "<code class=\"long\">=SUMMEWENN(Bereich; Kriterium; Summenbereich)</code> складывает только подходящие суммы.",
- "← Übersicht": "← Обзор",
- "Haushaltsbuch →": "Домашний бюджет →",
  "ZÄHLENWENN geht B2 bis B9 durch und zählt jede Zelle, in der „Sport“ steht: Zeile 2, 5 und 8 – also 3.": "ZÄHLENWENN проходит от B2 до B9 и считает каждую ячейку, где стоит „Sport“: строки 2, 5 и 8 – значит <strong>3</strong>.",
  "Bei 8 wären alle gezählt – das macht ANZAHL2.": "8 – это подсчёт всех ячеек; так делает ANZAHL2 (СЧЁТЗ).",
  "\">=4\": Wer ist mindestens 4 m gesprungen? Ali und Emre → 2.": "<code>\"&gt;=4\"</code>: кто прыгнул не меньше чем на 4 м? Али и Эмре → <strong>2</strong>.",
@@ -50,5 +48,7 @@
  "Gesucht wird in B, addiert wird aus C.": "Она ищет в B и складывает из C.",
  "Anführungszeichen um D5": "Кавычки вокруг D5",
  "Ein $ bei D5": "$ у D5",
- "Wie viele in der Klasse mögen Sport am liebsten? ZÄHLENWENN zählt nur die Zellen, die passen. SUMMEWENN zählt nur passende Beträge zusammen, zum Beispiel alles, was du für Essen ausgegeben hast.": "Сколько учеников в классе больше всего любят физкультуру? <code>ZÄHLENWENN</code> (СЧЁТЕСЛИ) считает только подходящие ячейки. <code>SUMMEWENN</code> (СУММЕСЛИ) складывает только подходящие суммы, например всё, что ты потратил на еду."
+ "Wie viele in der Klasse mögen Sport am liebsten? ZÄHLENWENN zählt nur die Zellen, die passen. SUMMEWENN zählt nur passende Beträge zusammen, zum Beispiel alles, was du für Essen ausgegeben hast.": "Сколько учеников в классе больше всего любят физкультуру? <code>ZÄHLENWENN</code> (СЧЁТЕСЛИ) считает только подходящие ячейки. <code>SUMMEWENN</code> (СУММЕСЛИ) складывает только подходящие суммы, например всё, что ты потратил на еду.",
+ "← Datum & Zeit": "← Дата и время",
+ "Brutto und Netto →": "Brutto и Netto →"
 }

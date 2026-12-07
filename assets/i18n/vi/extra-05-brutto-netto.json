@@ -17,8 +17,6 @@
  "Netto = Brutto − Summe der Abzüge.": "Netto = Brutto − tổng các khoản khấu trừ.",
  "Kurzform: =Brutto*(1-Gesamtsatz) – wie beim Rabatt.": "Cách viết ngắn: <code>=Brutto*(1-Gesamtsatz)</code> (Brutto · (1 − tổng tỉ lệ)) – giống như giảm giá.",
  "Die echten Werte stehen auf deinem Lohnzettel vom Betrieb.": "Các con số thật nằm trên phiếu lương của bạn từ công ty.",
- "← Drucken wie ein Profi": "← In như dân chuyên",
- "Handyvertrag-Vergleich →": "So sánh hợp đồng điện thoại →",
  "Vom Brutto gehen etwa 21 % für Rente, Kranken-, Pflege- und Arbeitslosenversicherung weg. Es bleiben rund 828 €. Unten siehst du, wie Calc das ausrechnet.": "Khoảng 21 % Brutto được trừ cho bảo hiểm hưu trí, bảo hiểm y tế, bảo hiểm chăm sóc và bảo hiểm thất nghiệp. Còn lại khoảng <strong>828 €</strong>. Ở dưới bạn thấy Calc tính như thế nào.",
  "=$B$1*B4 – Brutto · Rentensatz. Das $ hält B1 fest, wenn du nach unten ausfüllst.": "<code>=$B$1*B4</code> – Brutto · tỉ lệ hưu trí. Dấu $ giữ cố định B1 khi bạn điền xuống dưới.",
  "=SUMME(C4:C7) – alle Abzüge zusammen.": "<code>=SUMME(C4:C7)</code> – tất cả các khoản khấu trừ cộng lại.",
@@ -40,5 +38,7 @@
  "100 % − 21 % = 79 % bleiben – wie beim Rabatt.": "100 % − 21 % = còn lại 79 % – giống như giảm giá.",
  "Brutto 1.000 €, Abzüge 21 %. Wie viel Netto?": "Brutto 1.000 €, khấu trừ 21 %. Netto là bao nhiêu?",
  "Im Ausbildungsvertrag steht ein Lohn. Auf dem Konto kommt aber weniger an. Du lernst, was Brutto und Netto heißt und was abgezogen wird. Dann rechnest du aus, wie viel Geld dir wirklich bleibt.": "Trong hợp đồng học nghề có ghi một mức lương. Nhưng vào tài khoản lại ít hơn. Bạn học Brutto và Netto (lương trước và sau khấu trừ) có nghĩa là gì và cái gì bị trừ. Rồi bạn tính xem thật sự còn lại bao nhiêu tiền.",
- "Kranken – genauso": "Bảo hiểm y tế – tương tự"
+ "Kranken – genauso": "Bảo hiểm y tế – tương tự",
+ "← ZÄHLENWENN": "← ZÄHLENWENN",
+ "Sortieren & Filtern →": "Sortieren &amp; Filtern (sắp xếp và lọc) →"
 }

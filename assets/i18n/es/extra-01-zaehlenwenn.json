@@ -17,8 +17,6 @@
  "Vergleiche stehen bei ZÄHLENWENN in Anführungszeichen – anders als bei WENN!": "En ZÄHLENWENN las comparaciones van <strong>dentro</strong> de las comillas, ¡a diferencia de WENN!",
  "Kriterium aus einer Zelle: =ZÄHLENWENN($B$4:$B$23;D5) – Bereich mit $.": "Criterio desde una celda: <code class=\"long\">=ZÄHLENWENN($B$4:$B$23;D5)</code> – rango con <code>$</code>.",
  "=SUMMEWENN(Bereich; Kriterium; Summenbereich) addiert nur passende Beträge.": "<code class=\"long\">=SUMMEWENN(Bereich; Kriterium; Summenbereich)</code> suma solo los importes que encajan.",
- "← Übersicht": "← Vista general",
- "Haushaltsbuch →": "Libro de cuentas →",
  "ZÄHLENWENN geht B2 bis B9 durch und zählt jede Zelle, in der „Sport“ steht: Zeile 2, 5 und 8 – also 3.": "ZÄHLENWENN recorre de B2 a B9 y cuenta cada celda que contiene „Sport“: filas 2, 5 y 8, o sea, <strong>3</strong>.",
  "Bei 8 wären alle gezählt – das macht ANZAHL2.": "8 contaría todas: eso lo hace ANZAHL2 (CONTARA).",
  "\">=4\": Wer ist mindestens 4 m gesprungen? Ali und Emre → 2.": "<code>\"&gt;=4\"</code>: ¿quién saltó como mínimo 4 m? Ali y Emre → <strong>2</strong>.",
@@ -50,5 +48,7 @@
  "Gesucht wird in B, addiert wird aus C.": "Busca en B y suma de C.",
  "Anführungszeichen um D5": "Comillas alrededor de D5",
  "Ein $ bei D5": "Un $ en D5",
- "Wie viele in der Klasse mögen Sport am liebsten? ZÄHLENWENN zählt nur die Zellen, die passen. SUMMEWENN zählt nur passende Beträge zusammen, zum Beispiel alles, was du für Essen ausgegeben hast.": "¿Cuántos en la clase prefieren el deporte? <code>ZÄHLENWENN</code> (CONTAR.SI) cuenta solo las celdas que encajan. <code>SUMMEWENN</code> (SUMAR.SI) suma solo los importes que encajan, por ejemplo todo lo que has gastado en comida."
+ "Wie viele in der Klasse mögen Sport am liebsten? ZÄHLENWENN zählt nur die Zellen, die passen. SUMMEWENN zählt nur passende Beträge zusammen, zum Beispiel alles, was du für Essen ausgegeben hast.": "¿Cuántos en la clase prefieren el deporte? <code>ZÄHLENWENN</code> (CONTAR.SI) cuenta solo las celdas que encajan. <code>SUMMEWENN</code> (SUMAR.SI) suma solo los importes que encajan, por ejemplo todo lo que has gastado en comida.",
+ "← Datum & Zeit": "← Fecha y hora",
+ "Brutto und Netto →": "Brutto y Netto (bruto y neto) →"
 }

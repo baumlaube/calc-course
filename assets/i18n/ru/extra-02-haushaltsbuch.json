@@ -17,8 +17,6 @@
  "Status mit WENN: =WENN(B10<0;\"Minus!\";\"im Plus\")": "Статус с помощью WENN: <code class=\"long\">=WENN(B10&lt;0;\"Minus!\";\"im Plus\")</code> (минус / в плюсе)",
  "Sparplan: Sparstand = Vormonat + Sparrate – =B5+$B$3 nach unten ausfüllen.": "План накоплений: накоплено = прошлый месяц + сумма накопления – заполни <code>=B5+$B$3</code> вниз.",
  "50-30-20-Regel: 50 % Bedürfnisse · 30 % Wünsche · 20 % Sparen.": "Правило 50-30-20: 50 % потребности · 30 % желания · 20 % накопления.",
- "← ZÄHLENWENN": "← ZÄHLENWENN",
- "Sortieren & Filtern →": "Sortieren &amp; Filtern (сортировка и фильтр) →",
  "Zusammen sind es 67 € – 7 € mehr als das Taschengeld. Im Kopf merkt man das leicht nicht. Ein Haushaltsbuch zeigt es sofort.": "Вместе это <strong>67 €</strong> – на 7 € больше, чем карманные. В голове это легко пропустить. Домашний бюджет показывает это сразу.",
  "=SUMME(B2:B3) – alle Einnahmen zusammen.": "<code>=SUMME(B2:B3)</code> – все доходы вместе.",
  "=SUMME(B6:B8) – alle Ausgaben zusammen.": "<code>=SUMME(B6:B8)</code> – все расходы вместе.",
@@ -39,5 +37,6 @@
  "Der Vormonat soll mitwandern, die Sparrate bleibt fest.": "Прошлый месяц должен сдвигаться, сумма накопления остаётся на месте.",
  "Nach der 50-30-20-Regel: Wie viel sparst du von 850 €?": "По правилу 50-30-20: сколько ты откладываешь из 850 €?",
  "20 % von 850 € = 170 €.": "20 % от 850 € = 170 €.",
- "Am Ende vom Monat ist das Geld weg. Aber wofür? In einem Haushaltsbuch schreibst du auf, was du bekommst und was du ausgibst. Dann siehst du sofort, ob das Geld reicht. Das brauchst du spätestens mit dem ersten Lohn in der Ausbildung.": "В конце месяца денег нет. Но на что они ушли? В книге бюджета ты записываешь, что получаешь и что тратишь. Тогда сразу видно, хватает ли денег. Это понадобится тебе самое позднее с первой зарплатой на обучении."
+ "Am Ende vom Monat ist das Geld weg. Aber wofür? In einem Haushaltsbuch schreibst du auf, was du bekommst und was du ausgibst. Dann siehst du sofort, ob das Geld reicht. Das brauchst du spätestens mit dem ersten Lohn in der Ausbildung.": "В конце месяца денег нет. Но на что они ушли? В книге бюджета ты записываешь, что получаешь и что тратишь. Тогда сразу видно, хватает ли денег. Это понадобится тебе самое позднее с первой зарплатой на обучении.",
+ "Drucken wie ein Profi →": "Печатать как профи →"
 }

@@ -17,8 +17,6 @@
  "Vergleiche stehen bei ZÄHLENWENN in Anführungszeichen – anders als bei WENN!": "La ZÄHLENWENN comparațiile stau <strong>în interiorul</strong> ghilimelelor – spre deosebire de WENN!",
  "Kriterium aus einer Zelle: =ZÄHLENWENN($B$4:$B$23;D5) – Bereich mit $.": "Criteriu dintr-o celulă: <code class=\"long\">=ZÄHLENWENN($B$4:$B$23;D5)</code> – zona cu <code>$</code>.",
  "=SUMMEWENN(Bereich; Kriterium; Summenbereich) addiert nur passende Beträge.": "<code class=\"long\">=SUMMEWENN(Bereich; Kriterium; Summenbereich)</code> adună doar sumele potrivite.",
- "← Übersicht": "← Prezentare generală",
- "Haushaltsbuch →": "Caietul de buget →",
  "ZÄHLENWENN geht B2 bis B9 durch und zählt jede Zelle, in der „Sport“ steht: Zeile 2, 5 und 8 – also 3.": "ZÄHLENWENN trece de la B2 la B9 și numără fiecare celulă care conține „Sport”: rândurile 2, 5 și 8 – deci <strong>3</strong>.",
  "Bei 8 wären alle gezählt – das macht ANZAHL2.": "8 ar număra totul – asta face ANZAHL2 (COUNTA).",
  "\">=4\": Wer ist mindestens 4 m gesprungen? Ali und Emre → 2.": "<code>\"&gt;=4\"</code>: Cine a sărit cel puțin 4 m? Ali și Emre → <strong>2</strong>.",
@@ -50,5 +48,7 @@
  "Gesucht wird in B, addiert wird aus C.": "Caută în B și adună din C.",
  "Anführungszeichen um D5": "Ghilimele în jurul lui D5",
  "Ein $ bei D5": "Un $ la D5",
- "Wie viele in der Klasse mögen Sport am liebsten? ZÄHLENWENN zählt nur die Zellen, die passen. SUMMEWENN zählt nur passende Beträge zusammen, zum Beispiel alles, was du für Essen ausgegeben hast.": "Câți din clasă preferă sportul? <code>ZÄHLENWENN</code> (COUNTIF) numără doar celulele care se potrivesc. <code>SUMMEWENN</code> (SUMIF) adună doar sumele potrivite, de exemplu tot ce ai cheltuit pe mâncare."
+ "Wie viele in der Klasse mögen Sport am liebsten? ZÄHLENWENN zählt nur die Zellen, die passen. SUMMEWENN zählt nur passende Beträge zusammen, zum Beispiel alles, was du für Essen ausgegeben hast.": "Câți din clasă preferă sportul? <code>ZÄHLENWENN</code> (COUNTIF) numără doar celulele care se potrivesc. <code>SUMMEWENN</code> (SUMIF) adună doar sumele potrivite, de exemplu tot ce ai cheltuit pe mâncare.",
+ "← Datum & Zeit": "← Dată și oră",
+ "Brutto und Netto →": "Brutto și Netto (brut și net) →"
 }

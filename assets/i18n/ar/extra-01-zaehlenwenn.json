@@ -17,8 +17,6 @@
  "Vergleiche stehen bei ZÄHLENWENN in Anführungszeichen – anders als bei WENN!": "في ZÄHLENWENN توضع المقارنات <strong>داخل</strong> علامتي التنصيص – بخلاف WENN!",
  "Kriterium aus einer Zelle: =ZÄHLENWENN($B$4:$B$23;D5) – Bereich mit $.": "المعيار من خلية: <code class=\"long\">=ZÄHLENWENN($B$4:$B$23;D5)</code> – النطاق مع <code>$</code>.",
  "=SUMMEWENN(Bereich; Kriterium; Summenbereich) addiert nur passende Beträge.": "<code class=\"long\">=SUMMEWENN(Bereich; Kriterium; Summenbereich)</code> تجمع المبالغ المناسبة فقط.",
- "← Übersicht": "← نظرة عامة",
- "Haushaltsbuch →": "دفتر الميزانية →",
  "ZÄHLENWENN geht B2 bis B9 durch und zählt jede Zelle, in der „Sport“ steht: Zeile 2, 5 und 8 – also 3.": "ZÄHLENWENN تمرّ على B2 حتى B9 وتعدّ كل خلية فيها „Sport“: الصفوف 2 و5 و8 – إذن <strong>3</strong>.",
  "Bei 8 wären alle gezählt – das macht ANZAHL2.": "مع 8 تكون كل الخلايا معدودة – هذا ما تفعله ANZAHL2 (عدّ القيم).",
  "\">=4\": Wer ist mindestens 4 m gesprungen? Ali und Emre → 2.": "<code>\"&gt;=4\"</code>: من قفز 4 م على الأقل؟ علي وإمره → <strong>2</strong>.",
@@ -50,5 +48,7 @@
  "Gesucht wird in B, addiert wird aus C.": "تبحث في B وتجمع من C.",
  "Anführungszeichen um D5": "علامات اقتباس حول D5",
  "Ein $ bei D5": "علامة $ عند D5",
- "Wie viele in der Klasse mögen Sport am liebsten? ZÄHLENWENN zählt nur die Zellen, die passen. SUMMEWENN zählt nur passende Beträge zusammen, zum Beispiel alles, was du für Essen ausgegeben hast.": "كم طالبًا في الصف يحب الرياضة أكثر؟ <code>ZÄHLENWENN</code> (COUNTIF) يعدّ فقط الخلايا المناسبة. <code>SUMMEWENN</code> (SUMIF) يجمع فقط المبالغ المناسبة، مثل كل ما صرفته على الطعام."
+ "Wie viele in der Klasse mögen Sport am liebsten? ZÄHLENWENN zählt nur die Zellen, die passen. SUMMEWENN zählt nur passende Beträge zusammen, zum Beispiel alles, was du für Essen ausgegeben hast.": "كم طالبًا في الصف يحب الرياضة أكثر؟ <code>ZÄHLENWENN</code> (COUNTIF) يعدّ فقط الخلايا المناسبة. <code>SUMMEWENN</code> (SUMIF) يجمع فقط المبالغ المناسبة، مثل كل ما صرفته على الطعام.",
+ "← Datum & Zeit": "← التاريخ والوقت",
+ "Brutto und Netto →": "Brutto وNetto (الإجمالي والصافي) →"
 }

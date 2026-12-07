@@ -17,7 +17,6 @@
  "=ZUFALLSZAHL() gibt eine Kommazahl zwischen 0 und 1.": "<code>=ZUFALLSZAHL()</code> donne un nombre décimal entre 0 et 1.",
  "Münzwurf: =WENN(ZUFALLSZAHL()<0,5;\"Kopf\";\"Zahl\")": "Pile ou face : <code class=\"long\">=WENN(ZUFALLSZAHL()&lt;0,5;\"Kopf\";\"Zahl\")</code> (face ; pile)",
  "Je öfter man würfelt, desto näher kommt jede Zahl an 1/6 ≈ 16,7 %.": "Plus tu lances souvent, plus chaque nombre se rapproche de 1/6 ≈ 16,7 %.",
- "← Text-Tricks": "← Astuces de texte",
  "So wäre es „gerecht“: jede Zahl 10-mal": "Ce serait « juste » : chaque nombre 10 fois",
  "60 Würfe – Versuch {}": "60 lancers – essai {}",
  "Diesmal kam die 6 {}-mal. Würfle nochmal – es ist fast nie genau 10!": "Cette fois, le 6 est sorti <strong>{} fois</strong>. Relance – ce n'est presque jamais exactement 10 !",

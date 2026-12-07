@@ -14,8 +14,6 @@
  "=HEUTE() ist das heutige Datum. Tage bis zu einem Termin: =B5-HEUTE()": "<code>=HEUTE()</code> تاریخ امروز است. روزها تا یک رویداد: <code>=B5-HEUTE()</code>",
  "Datum + Zahl = neues Datum: =B5+14": "تاریخ + عدد = تاریخ جدید: <code>=B5+14</code>",
  "Zahl statt Datum? Rechtsklick → Zellen formatieren … → Datum.": "عدد به جای تاریخ؟ کلیک راست → Zellen formatieren … → Datum.",
- "← SVERWEIS": "← SVERWEIS",
- "Text-Tricks →": "ترفندهای متن →",
  "Datum minus Datum ergibt die Anzahl der Tage dazwischen: 44 Tage bis zu den Ferien.": "تاریخ منهای تاریخ <strong>تعداد روزهای</strong> بینشان را می‌دهد: 44 روز تا تعطیلات.",
  "=HEUTE() – das Datum von heute. Morgen steht hier automatisch ein anderes.": "<code>=HEUTE()</code> – تاریخ امروز. فردا خودکار تاریخ دیگری اینجا می‌آید.",
  "24.12.2026 – eingetippt. Hinter den Kulissen ist das die Zahl 46380.": "<code>24.12.2026</code> – تایپ شده. پشت صحنه عدد 46380 است.",
@@ -40,5 +38,6 @@
  "Ein Text": "یک متن",
  "Neu tippen": "دوباره تایپ کردن",
  "Eine Formel": "یک فرمول",
- "Wie viele Tage sind es noch bis zu den Ferien? Für Calc ist ein Datum eine Zahl. Darum kann Calc mit einem Datum rechnen. Mit HEUTE() rechnet Calc immer vom heutigen Tag aus.": "چند روز تا تعطیلات مانده؟ برای Calc تاریخ یک عدد است. برای همین Calc می‌تواند با تاریخ حساب کند. با <code>HEUTE()</code> (TODAY) Calc همیشه از روز امروز حساب می‌کند."
+ "Wie viele Tage sind es noch bis zu den Ferien? Für Calc ist ein Datum eine Zahl. Darum kann Calc mit einem Datum rechnen. Mit HEUTE() rechnet Calc immer vom heutigen Tag aus.": "چند روز تا تعطیلات مانده؟ برای Calc تاریخ یک عدد است. برای همین Calc می‌تواند با تاریخ حساب کند. با <code>HEUTE()</code> (TODAY) Calc همیشه از روز امروز حساب می‌کند.",
+ "ZÄHLENWENN →": "ZÄHLENWENN →"
 }

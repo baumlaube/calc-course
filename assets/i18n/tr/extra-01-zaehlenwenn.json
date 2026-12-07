@@ -17,8 +17,6 @@
  "Vergleiche stehen bei ZÄHLENWENN in Anführungszeichen – anders als bei WENN!": "ZÄHLENWENN'de karşılaştırmalar tırnağın <strong>içine</strong> yazılır – WENN'den farklı!",
  "Kriterium aus einer Zelle: =ZÄHLENWENN($B$4:$B$23;D5) – Bereich mit $.": "Hücreden ölçüt: <code class=\"long\">=ZÄHLENWENN($B$4:$B$23;D5)</code> – aralık <code>$</code> ile.",
  "=SUMMEWENN(Bereich; Kriterium; Summenbereich) addiert nur passende Beträge.": "<code class=\"long\">=SUMMEWENN(Bereich; Kriterium; Summenbereich)</code> sadece uyan tutarları toplar.",
- "← Übersicht": "← Genel bakış",
- "Haushaltsbuch →": "Ev bütçesi →",
  "ZÄHLENWENN geht B2 bis B9 durch und zählt jede Zelle, in der „Sport“ steht: Zeile 2, 5 und 8 – also 3.": "ZÄHLENWENN B2'den B9'a gider ve „Sport“ olan her hücreyi sayar: 2., 5. ve 8. satırlar – yani <strong>3</strong>.",
  "Bei 8 wären alle gezählt – das macht ANZAHL2.": "8 hepsini sayardı – bunu ANZAHL2 (BAĞ_DEĞ_DOLU_SAY) yapar.",
  "\">=4\": Wer ist mindestens 4 m gesprungen? Ali und Emre → 2.": "<code>\"&gt;=4\"</code>: Kim en az 4 m atladı? Ali ve Emre → <strong>2</strong>.",
@@ -50,5 +48,7 @@
  "Gesucht wird in B, addiert wird aus C.": "B'de arar ve C'den toplar.",
  "Anführungszeichen um D5": "D5 etrafında tırnak işareti",
  "Ein $ bei D5": "D5’te bir $",
- "Wie viele in der Klasse mögen Sport am liebsten? ZÄHLENWENN zählt nur die Zellen, die passen. SUMMEWENN zählt nur passende Beträge zusammen, zum Beispiel alles, was du für Essen ausgegeben hast.": "Sınıfta kaç kişi en çok beden eğitimini seviyor? <code>ZÄHLENWENN</code> (EĞERSAY) yalnızca uyan hücreleri sayar. <code>SUMMEWENN</code> (ETOPLA) yalnızca uyan tutarları toplar, örneğin yemeğe harcadığın her şeyi."
+ "Wie viele in der Klasse mögen Sport am liebsten? ZÄHLENWENN zählt nur die Zellen, die passen. SUMMEWENN zählt nur passende Beträge zusammen, zum Beispiel alles, was du für Essen ausgegeben hast.": "Sınıfta kaç kişi en çok beden eğitimini seviyor? <code>ZÄHLENWENN</code> (EĞERSAY) yalnızca uyan hücreleri sayar. <code>SUMMEWENN</code> (ETOPLA) yalnızca uyan tutarları toplar, örneğin yemeğe harcadığın her şeyi.",
+ "← Datum & Zeit": "← Tarih ve saat",
+ "Brutto und Netto →": "Brutto ve Netto (brüt ve net) →"
 }

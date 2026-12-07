@@ -15,8 +15,6 @@
  "=KLEIN(…) alles klein · =GROSS(…) alles groß": "<code>=KLEIN(…)</code> كل الأحرف صغيرة · <code>=GROSS(…)</code> كل الأحرف كبيرة",
  "=WECHSELN(Text;\"ü\";\"ue\") ersetzt Zeichen.": "<code>=WECHSELN(Text;\"ü\";\"ue\")</code> يستبدل الأحرف.",
  "Funktionen ineinander: =KLEIN(LINKS(A5;1)&B5) – von innen nach außen lesen.": "دوال داخل بعضها: <code class=\"long\">=KLEIN(LINKS(A5;1)&amp;B5)</code> – اقرأ من الداخل إلى الخارج.",
- "← Datum & Zeit": "← التاريخ والوقت",
- "Zufall & Spiele →": "الصدفة والألعاب →",
  "& klebt genau das zusammen, was da steht – ohne Leerzeichen. Das Leerzeichen musst du selbst dazukleben: =A2&\" \"&B2": "&amp; يربط بالضبط ما هو موجود – بدون مسافة. المسافة يجب أن تضيفها بنفسك: <code>=A2&amp;\" \"&amp;B2</code>",
  "=A2&\" \"&A3 – Vorname, Leerzeichen, Nachname.": "<code>=A2&amp;\" \"&amp;A3</code> – الاسم، مسافة، اسم العائلة.",
  "=LINKS(A2;1) – der erste Buchstabe.": "<code>=LINKS(A2;1)</code> – الحرف الأول.",
@@ -41,5 +39,6 @@
  "Gar nicht": "لا يمكن",
  "Benutzernamen für 25 Schüler von Hand tippen? Das dauert lange, und man vertippt sich leicht. Calc baut solche Namen selbst aus Vorname und Nachname, mit &, LINKS und KLEIN. So machen es auch Schulen und Firmen.": "هل تكتب أسماء المستخدمين لـ 25 طالبًا باليد؟ هذا يأخذ وقتًا طويلًا ومن السهل أن تخطئ. Calc يبني هذه الأسماء بنفسه من الاسم الأول واسم العائلة، باستخدام <code>&amp;</code> و<code>LINKS</code> (LEFT) و<code>KLEIN</code> (LOWER). هكذا تفعل المدارس والشركات أيضًا.",
  "Calc": "Calc",
- "Lea & Müller": "Lea & Müller"
+ "Lea & Müller": "Lea & Müller",
+ "← Sortieren & Filtern": "← Sortieren &amp; Filtern"
 }

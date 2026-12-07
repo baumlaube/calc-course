@@ -15,8 +15,6 @@
  "=KLEIN(…) alles klein · =GROSS(…) alles groß": "<code>=KLEIN(…)</code> gjithçka me shkronja të vogla · <code>=GROSS(…)</code> gjithçka me shkronja të mëdha",
  "=WECHSELN(Text;\"ü\";\"ue\") ersetzt Zeichen.": "<code>=WECHSELN(Text;\"ü\";\"ue\")</code> zëvendëson shenja.",
  "Funktionen ineinander: =KLEIN(LINKS(A5;1)&B5) – von innen nach außen lesen.": "Funksione brenda njëri-tjetrit: <code class=\"long\">=KLEIN(LINKS(A5;1)&amp;B5)</code> – lexo nga brenda jashtë.",
- "← Datum & Zeit": "← Data dhe ora",
- "Zufall & Spiele →": "Rasti dhe lojërat →",
  "& klebt genau das zusammen, was da steht – ohne Leerzeichen. Das Leerzeichen musst du selbst dazukleben: =A2&\" \"&B2": "&amp; bashkon saktësisht atë që është – pa hapësirë. Hapësirën duhet ta shtosh vetë: <code>=A2&amp;\" \"&amp;B2</code>",
  "=A2&\" \"&A3 – Vorname, Leerzeichen, Nachname.": "<code>=A2&amp;\" \"&amp;A3</code> – emri, hapësirë, mbiemri.",
  "=LINKS(A2;1) – der erste Buchstabe.": "<code>=LINKS(A2;1)</code> – shkronja e parë.",
@@ -41,5 +39,6 @@
  "Gar nicht": "Aspak",
  "Benutzernamen für 25 Schüler von Hand tippen? Das dauert lange, und man vertippt sich leicht. Calc baut solche Namen selbst aus Vorname und Nachname, mit &, LINKS und KLEIN. So machen es auch Schulen und Firmen.": "T’i shkruash me dorë emrat e përdoruesve për 25 nxënës? Kjo zgjat shumë dhe gabon lehtë. Calc i ndërton vetë këta emra nga emri dhe mbiemri, me <code>&amp;</code>, <code>LINKS</code> (LEFT) dhe <code>KLEIN</code> (LOWER). Kështu bëjnë edhe shkollat dhe firmat.",
  "Calc": "Calc",
- "Lea & Müller": "Lea & Müller"
+ "Lea & Müller": "Lea & Müller",
+ "← Sortieren & Filtern": "← Sortieren &amp; Filtern"
 }

@@ -17,8 +17,6 @@
  "Vergleiche stehen bei ZÄHLENWENN in Anführungszeichen – anders als bei WENN!": "Avec ZÄHLENWENN, les comparaisons se mettent <strong>dans</strong> les guillemets – contrairement à WENN !",
  "Kriterium aus einer Zelle: =ZÄHLENWENN($B$4:$B$23;D5) – Bereich mit $.": "Critère tiré d'une cellule : <code class=\"long\">=ZÄHLENWENN($B$4:$B$23;D5)</code> – plage avec <code>$</code>.",
  "=SUMMEWENN(Bereich; Kriterium; Summenbereich) addiert nur passende Beträge.": "<code class=\"long\">=SUMMEWENN(Bereich; Kriterium; Summenbereich)</code> additionne seulement les montants qui correspondent.",
- "← Übersicht": "← Vue d'ensemble",
- "Haushaltsbuch →": "Budget →",
  "ZÄHLENWENN geht B2 bis B9 durch und zählt jede Zelle, in der „Sport“ steht: Zeile 2, 5 und 8 – also 3.": "ZÄHLENWENN parcourt B2 à B9 et compte chaque cellule qui contient „Sport“ : lignes 2, 5 et 8 – donc <strong>3</strong>.",
  "Bei 8 wären alle gezählt – das macht ANZAHL2.": "8 compterait toutes les cellules – c'est ce que fait ANZAHL2 (NBVAL).",
  "\">=4\": Wer ist mindestens 4 m gesprungen? Ali und Emre → 2.": "<code>\"&gt;=4\"</code> : qui a sauté au moins 4 m ? Ali et Emre → <strong>2</strong>.",
@@ -50,5 +48,7 @@
  "Gesucht wird in B, addiert wird aus C.": "Elle cherche dans B et additionne dans C.",
  "Anführungszeichen um D5": "Des guillemets autour de D5",
  "Ein $ bei D5": "Un $ à D5",
- "Wie viele in der Klasse mögen Sport am liebsten? ZÄHLENWENN zählt nur die Zellen, die passen. SUMMEWENN zählt nur passende Beträge zusammen, zum Beispiel alles, was du für Essen ausgegeben hast.": "Combien d’élèves de la classe préfèrent le sport ? <code>ZÄHLENWENN</code> (NB.SI) compte seulement les cellules qui correspondent. <code>SUMMEWENN</code> (SOMME.SI) additionne seulement les montants qui correspondent, par exemple tout ce que tu as dépensé pour manger."
+ "Wie viele in der Klasse mögen Sport am liebsten? ZÄHLENWENN zählt nur die Zellen, die passen. SUMMEWENN zählt nur passende Beträge zusammen, zum Beispiel alles, was du für Essen ausgegeben hast.": "Combien d’élèves de la classe préfèrent le sport ? <code>ZÄHLENWENN</code> (NB.SI) compte seulement les cellules qui correspondent. <code>SUMMEWENN</code> (SOMME.SI) additionne seulement les montants qui correspondent, par exemple tout ce que tu as dépensé pour manger.",
+ "← Datum & Zeit": "← Date et heure",
+ "Brutto und Netto →": "Brutto et Netto (brut et net) →"
 }

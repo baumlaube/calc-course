@@ -17,7 +17,6 @@
  "=ZUFALLSZAHL() gibt eine Kommazahl zwischen 0 und 1.": "<code>=ZUFALLSZAHL()</code> يعطي رقمًا عشريًا بين 0 و1.",
  "Münzwurf: =WENN(ZUFALLSZAHL()<0,5;\"Kopf\";\"Zahl\")": "قلب العملة: <code class=\"long\">=WENN(ZUFALLSZAHL()&lt;0,5;\"Kopf\";\"Zahl\")</code> (صورة؛ كتابة)",
  "Je öfter man würfelt, desto näher kommt jede Zahl an 1/6 ≈ 16,7 %.": "كلما رميت أكثر، اقترب كل رقم من 1/6 ≈ 16,7 %.",
- "← Text-Tricks": "← حيل النص",
  "So wäre es „gerecht“: jede Zahl 10-mal": "هكذا سيكون «عادلًا»: كل رقم 10 مرات",
  "60 Würfe – Versuch {}": "60 رمية – المحاولة {}",
  "Diesmal kam die 6 {}-mal. Würfle nochmal – es ist fast nie genau 10!": "هذه المرة ظهر الرقم 6 <strong>{} مرة</strong>. ارمِ مرة أخرى – نادرًا جدًا ما يكون 10 بالضبط!",

@@ -14,8 +14,6 @@
  "=HEUTE() ist das heutige Datum. Tage bis zu einem Termin: =B5-HEUTE()": "<code>=HEUTE()</code> e data de azi. Zile până la un eveniment: <code>=B5-HEUTE()</code>",
  "Datum + Zahl = neues Datum: =B5+14": "Dată + număr = dată nouă: <code>=B5+14</code>",
  "Zahl statt Datum? Rechtsklick → Zellen formatieren … → Datum.": "Număr în loc de dată? Clic dreapta → Zellen formatieren … → Datum.",
- "← SVERWEIS": "← SVERWEIS",
- "Text-Tricks →": "Trucuri cu text →",
  "Datum minus Datum ergibt die Anzahl der Tage dazwischen: 44 Tage bis zu den Ferien.": "Dată minus dată dă <strong>numărul de zile</strong> dintre ele: 44 de zile până la vacanță.",
  "=HEUTE() – das Datum von heute. Morgen steht hier automatisch ein anderes.": "<code>=HEUTE()</code> – data de azi. Mâine apare aici automat altă dată.",
  "24.12.2026 – eingetippt. Hinter den Kulissen ist das die Zahl 46380.": "<code>24.12.2026</code> – scrisă de mână. În spate e numărul 46380.",
@@ -40,5 +38,6 @@
  "Ein Text": "Un text",
  "Neu tippen": "Tastează din nou",
  "Eine Formel": "O formulă",
- "Wie viele Tage sind es noch bis zu den Ferien? Für Calc ist ein Datum eine Zahl. Darum kann Calc mit einem Datum rechnen. Mit HEUTE() rechnet Calc immer vom heutigen Tag aus.": "Câte zile mai sunt până la vacanță? Pentru Calc, o dată este un număr. De aceea Calc poate calcula cu o dată. Cu <code>HEUTE()</code> (TODAY), Calc calculează mereu de la ziua de azi."
+ "Wie viele Tage sind es noch bis zu den Ferien? Für Calc ist ein Datum eine Zahl. Darum kann Calc mit einem Datum rechnen. Mit HEUTE() rechnet Calc immer vom heutigen Tag aus.": "Câte zile mai sunt până la vacanță? Pentru Calc, o dată este un număr. De aceea Calc poate calcula cu o dată. Cu <code>HEUTE()</code> (TODAY), Calc calculează mereu de la ziua de azi.",
+ "ZÄHLENWENN →": "ZÄHLENWENN →"
 }

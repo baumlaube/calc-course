@@ -15,8 +15,6 @@
  "=KLEIN(…) alles klein · =GROSS(…) alles groß": "<code>=KLEIN(…)</code> totul cu litere mici · <code>=GROSS(…)</code> totul cu litere mari",
  "=WECHSELN(Text;\"ü\";\"ue\") ersetzt Zeichen.": "<code>=WECHSELN(Text;\"ü\";\"ue\")</code> înlocuiește caractere.",
  "Funktionen ineinander: =KLEIN(LINKS(A5;1)&B5) – von innen nach außen lesen.": "Funcții una în alta: <code class=\"long\">=KLEIN(LINKS(A5;1)&amp;B5)</code> – citește din interior spre exterior.",
- "← Datum & Zeit": "← Dată și oră",
- "Zufall & Spiele →": "Noroc și jocuri →",
  "& klebt genau das zusammen, was da steht – ohne Leerzeichen. Das Leerzeichen musst du selbst dazukleben: =A2&\" \"&B2": "&amp; lipește exact ce e acolo – fără spațiu. Spațiul trebuie să-l adaugi tu: <code>=A2&amp;\" \"&amp;B2</code>",
  "=A2&\" \"&A3 – Vorname, Leerzeichen, Nachname.": "<code>=A2&amp;\" \"&amp;A3</code> – prenume, spațiu, nume.",
  "=LINKS(A2;1) – der erste Buchstabe.": "<code>=LINKS(A2;1)</code> – prima literă.",
@@ -41,5 +39,6 @@
  "Gar nicht": "Deloc",
  "Benutzernamen für 25 Schüler von Hand tippen? Das dauert lange, und man vertippt sich leicht. Calc baut solche Namen selbst aus Vorname und Nachname, mit &, LINKS und KLEIN. So machen es auch Schulen und Firmen.": "Să scrii de mână numele de utilizator pentru 25 de elevi? Durează mult și greșești ușor. Calc construiește singur aceste nume din prenume și nume, cu <code>&amp;</code>, <code>LINKS</code> (LEFT) și <code>KLEIN</code> (LOWER). Așa fac și școlile și firmele.",
  "Calc": "Calc",
- "Lea & Müller": "Lea & Müller"
+ "Lea & Müller": "Lea & Müller",
+ "← Sortieren & Filtern": "← Sortieren &amp; Filtern"
 }

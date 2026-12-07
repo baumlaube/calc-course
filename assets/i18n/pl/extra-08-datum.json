@@ -14,8 +14,6 @@
  "=HEUTE() ist das heutige Datum. Tage bis zu einem Termin: =B5-HEUTE()": "<code>=HEUTE()</code> to dzisiejsza data. Dni do wydarzenia: <code>=B5-HEUTE()</code>",
  "Datum + Zahl = neues Datum: =B5+14": "Data + liczba = nowa data: <code>=B5+14</code>",
  "Zahl statt Datum? Rechtsklick → Zellen formatieren … → Datum.": "Liczba zamiast daty? Prawy przycisk → Zellen formatieren … → Datum.",
- "← SVERWEIS": "← SVERWEIS",
- "Text-Tricks →": "Sztuczki z tekstem →",
  "Datum minus Datum ergibt die Anzahl der Tage dazwischen: 44 Tage bis zu den Ferien.": "Data minus data daje <strong>liczbę dni</strong> pomiędzy: 44 dni do ferii.",
  "=HEUTE() – das Datum von heute. Morgen steht hier automatisch ein anderes.": "<code>=HEUTE()</code> – dzisiejsza data. Jutro pojawi się tu automatycznie inna.",
  "24.12.2026 – eingetippt. Hinter den Kulissen ist das die Zahl 46380.": "<code>24.12.2026</code> – wpisana ręcznie. Pod spodem to liczba 46380.",
@@ -40,5 +38,6 @@
  "Ein Text": "Tekst",
  "Neu tippen": "Wpisać od nowa",
  "Eine Formel": "Formuła",
- "Wie viele Tage sind es noch bis zu den Ferien? Für Calc ist ein Datum eine Zahl. Darum kann Calc mit einem Datum rechnen. Mit HEUTE() rechnet Calc immer vom heutigen Tag aus.": "Ile dni zostało do wakacji? Dla Calc data jest liczbą. Dlatego Calc może liczyć z datą. Z <code>HEUTE()</code> (DZIŚ) Calc zawsze liczy od dzisiejszego dnia."
+ "Wie viele Tage sind es noch bis zu den Ferien? Für Calc ist ein Datum eine Zahl. Darum kann Calc mit einem Datum rechnen. Mit HEUTE() rechnet Calc immer vom heutigen Tag aus.": "Ile dni zostało do wakacji? Dla Calc data jest liczbą. Dlatego Calc może liczyć z datą. Z <code>HEUTE()</code> (DZIŚ) Calc zawsze liczy od dzisiejszego dnia.",
+ "ZÄHLENWENN →": "ZÄHLENWENN →"
 }

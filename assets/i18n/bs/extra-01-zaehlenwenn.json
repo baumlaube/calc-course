@@ -17,8 +17,6 @@
  "Vergleiche stehen bei ZÄHLENWENN in Anführungszeichen – anders als bei WENN!": "Poređenja kod ZÄHLENWENN stoje <strong>pod</strong> navodnicima – drugačije nego kod WENN!",
  "Kriterium aus einer Zelle: =ZÄHLENWENN($B$4:$B$23;D5) – Bereich mit $.": "Kriterij iz ćelije: <code class=\"long\">=ZÄHLENWENN($B$4:$B$23;D5)</code> – raspon sa <code>$</code>.",
  "=SUMMEWENN(Bereich; Kriterium; Summenbereich) addiert nur passende Beträge.": "<code class=\"long\">=SUMMEWENN(Bereich; Kriterium; Summenbereich)</code> sabira samo odgovarajuće iznose.",
- "← Übersicht": "← Pregled",
- "Haushaltsbuch →": "Kućni budžet →",
  "ZÄHLENWENN geht B2 bis B9 durch und zählt jede Zelle, in der „Sport“ steht: Zeile 2, 5 und 8 – also 3.": "ZÄHLENWENN prolazi kroz B2 do B9 i broji svaku ćeliju u kojoj stoji „Sport“: red 2, 5 i 8 – dakle <strong>3</strong>.",
  "Bei 8 wären alle gezählt – das macht ANZAHL2.": "Kod 8 bi sve bile prebrojane – to radi ANZAHL2 (COUNTA).",
  "\">=4\": Wer ist mindestens 4 m gesprungen? Ali und Emre → 2.": "<code>\"&gt;=4\"</code>: ko je skočio najmanje 4 m? Ali i Emre → <strong>2</strong>.",
@@ -50,5 +48,7 @@
  "Gesucht wird in B, addiert wird aus C.": "Traži se u B, sabira se iz C.",
  "Anführungszeichen um D5": "Navodnici oko D5",
  "Ein $ bei D5": "Jedan $ kod D5",
- "Wie viele in der Klasse mögen Sport am liebsten? ZÄHLENWENN zählt nur die Zellen, die passen. SUMMEWENN zählt nur passende Beträge zusammen, zum Beispiel alles, was du für Essen ausgegeben hast.": "Koliko učenika u razredu najviše voli fizičko? <code>ZÄHLENWENN</code> (COUNTIF) broji samo ćelije koje odgovaraju. <code>SUMMEWENN</code> (SUMIF) sabira samo odgovarajuće iznose, na primjer sve što si potrošio na hranu."
+ "Wie viele in der Klasse mögen Sport am liebsten? ZÄHLENWENN zählt nur die Zellen, die passen. SUMMEWENN zählt nur passende Beträge zusammen, zum Beispiel alles, was du für Essen ausgegeben hast.": "Koliko učenika u razredu najviše voli fizičko? <code>ZÄHLENWENN</code> (COUNTIF) broji samo ćelije koje odgovaraju. <code>SUMMEWENN</code> (SUMIF) sabira samo odgovarajuće iznose, na primjer sve što si potrošio na hranu.",
+ "← Datum & Zeit": "← Datum i vrijeme",
+ "Brutto und Netto →": "Bruto i neto →"
 }

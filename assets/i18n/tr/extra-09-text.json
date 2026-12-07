@@ -15,8 +15,6 @@
  "=KLEIN(…) alles klein · =GROSS(…) alles groß": "<code>=KLEIN(…)</code> hepsi küçük harf · <code>=GROSS(…)</code> hepsi büyük harf",
  "=WECHSELN(Text;\"ü\";\"ue\") ersetzt Zeichen.": "<code>=WECHSELN(Text;\"ü\";\"ue\")</code> karakterleri değiştirir.",
  "Funktionen ineinander: =KLEIN(LINKS(A5;1)&B5) – von innen nach außen lesen.": "İç içe fonksiyonlar: <code class=\"long\">=KLEIN(LINKS(A5;1)&amp;B5)</code> – içeriden dışarıya oku.",
- "← Datum & Zeit": "← Tarih ve saat",
- "Zufall & Spiele →": "Şans ve oyunlar →",
  "& klebt genau das zusammen, was da steht – ohne Leerzeichen. Das Leerzeichen musst du selbst dazukleben: =A2&\" \"&B2": "&amp; tam olarak orada olanı birleştirir – boşluksuz. Boşluğu kendin eklemen gerekir: <code>=A2&amp;\" \"&amp;B2</code>",
  "=A2&\" \"&A3 – Vorname, Leerzeichen, Nachname.": "<code>=A2&amp;\" \"&amp;A3</code> – ad, boşluk, soyad.",
  "=LINKS(A2;1) – der erste Buchstabe.": "<code>=LINKS(A2;1)</code> – ilk harf.",
@@ -41,5 +39,6 @@
  "Gar nicht": "Hiçbir şekilde",
  "Benutzernamen für 25 Schüler von Hand tippen? Das dauert lange, und man vertippt sich leicht. Calc baut solche Namen selbst aus Vorname und Nachname, mit &, LINKS und KLEIN. So machen es auch Schulen und Firmen.": "25 öğrencinin kullanıcı adlarını elle mi yazacaksın? Bu uzun sürer ve kolayca yanlış yazarsın. Calc bu adları ad ve soyaddan kendisi oluşturur: <code>&amp;</code>, <code>LINKS</code> (SOLDAN) ve <code>KLEIN</code> (KÜÇÜKHARF) ile. Okullar ve şirketler de böyle yapar.",
  "Calc": "Calc",
- "Lea & Müller": "Lea & Müller"
+ "Lea & Müller": "Lea & Müller",
+ "← Sortieren & Filtern": "← Sortieren &amp; Filtern"
 }

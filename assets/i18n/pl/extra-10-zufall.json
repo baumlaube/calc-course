@@ -17,7 +17,6 @@
  "=ZUFALLSZAHL() gibt eine Kommazahl zwischen 0 und 1.": "<code>=ZUFALLSZAHL()</code> daje liczbę dziesiętną między 0 a 1.",
  "Münzwurf: =WENN(ZUFALLSZAHL()<0,5;\"Kopf\";\"Zahl\")": "Rzut monetą: <code class=\"long\">=WENN(ZUFALLSZAHL()&lt;0,5;\"Kopf\";\"Zahl\")</code> (orzeł; reszka)",
  "Je öfter man würfelt, desto näher kommt jede Zahl an 1/6 ≈ 16,7 %.": "Im częściej rzucasz, tym bardziej każda liczba zbliża się do 1/6 ≈ 16,7 %.",
- "← Text-Tricks": "← Sztuczki z tekstem",
  "So wäre es „gerecht“: jede Zahl 10-mal": "Tak byłoby „sprawiedliwie”: każda liczba 10 razy",
  "60 Würfe – Versuch {}": "60 rzutów – próba {}",
  "Diesmal kam die 6 {}-mal. Würfle nochmal – es ist fast nie genau 10!": "Tym razem 6 wypadło <strong>{} razy</strong>. Rzuć jeszcze raz – prawie nigdy nie jest dokładnie 10!",

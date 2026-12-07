@@ -26,8 +26,6 @@
  "Liste mit $ festhalten: $A$4:$C$9": "Giữ cố định danh sách bằng <code>$</code>: <code>$A$4:$C$9</code>",
  "Spalte: die wievielte Spalte der Liste – nicht der Buchstabe!": "Cột: cột thứ mấy của danh sách – không phải chữ cái!",
  "0 = genau suchen. #NV = nicht gefunden.": "<code>0</code> = tìm chính xác. <code>#NV</code> = không tìm thấy.",
- "← Handyvertrag": "← Hợp đồng điện thoại",
- "Datum & Zeit →": "Ngày &amp; giờ →",
  "SVERWEIS sucht 103 in der ersten Spalte (A), findet sie in Zeile 4 und gibt Spalte 3 der Liste zurück: den Preis 1,20 €.": "SVERWEIS tìm 103 trong cột đầu tiên (A), thấy nó ở hàng 4 và trả về cột <strong>3</strong> của danh sách: giá <strong>1,20 €</strong>.",
  "Mit 2 statt 3 käme „Kakao“ heraus.": "Với 2 thay vì 3 thì sẽ ra „Kakao“.",
  "Artikel zur Nummer in E2": "Tên hàng của số trong E2",
@@ -53,5 +51,6 @@
  "Irgendwo": "Ở đâu cũng được",
  "Null zurückgeben": "Trả về số 0",
  "Das = fehlt": "Thiếu dấu =",
- "Am Kiosk oder im Online-Shop hat jeder Artikel eine Nummer. SVERWEIS sucht die Nummer in einer Liste. Dann holt Calc den passenden Namen oder Preis. Du musst nicht mehr selbst suchen.": "Ở quầy bán hàng hay ở cửa hàng trực tuyến, mỗi món hàng có một số. <code>SVERWEIS</code> (TRA CỨU DỌC) tìm số đó trong một danh sách. Rồi Calc lấy ra tên hoặc giá phù hợp. Bạn không phải tự tìm nữa."
+ "Am Kiosk oder im Online-Shop hat jeder Artikel eine Nummer. SVERWEIS sucht die Nummer in einer Liste. Dann holt Calc den passenden Namen oder Preis. Du musst nicht mehr selbst suchen.": "Ở quầy bán hàng hay ở cửa hàng trực tuyến, mỗi món hàng có một số. <code>SVERWEIS</code> (TRA CỨU DỌC) tìm số đó trong một danh sách. Rồi Calc lấy ra tên hoặc giá phù hợp. Bạn không phải tự tìm nữa.",
+ "← Handyvertrag-Vergleich": "← So sánh hợp đồng điện thoại"
 }

@@ -15,8 +15,6 @@
  "=KLEIN(…) alles klein · =GROSS(…) alles groß": "<code>=KLEIN(…)</code> sve malim slovima · <code>=GROSS(…)</code> sve velikim slovima",
  "=WECHSELN(Text;\"ü\";\"ue\") ersetzt Zeichen.": "<code>=WECHSELN(Text;\"ü\";\"ue\")</code> zamjenjuje znakove.",
  "Funktionen ineinander: =KLEIN(LINKS(A5;1)&B5) – von innen nach außen lesen.": "Funkcije jedna u drugoj: <code class=\"long\">=KLEIN(LINKS(A5;1)&amp;B5)</code> – čitaj iznutra prema van.",
- "← Datum & Zeit": "← Datum i vrijeme",
- "Zufall & Spiele →": "Slučajnost i igre →",
  "& klebt genau das zusammen, was da steht – ohne Leerzeichen. Das Leerzeichen musst du selbst dazukleben: =A2&\" \"&B2": "&amp; lijepi tačno ono što stoji – bez razmaka. Razmak moraš sam/a dolijepiti: <code>=A2&amp;\" \"&amp;B2</code>",
  "=A2&\" \"&A3 – Vorname, Leerzeichen, Nachname.": "<code>=A2&amp;\" \"&amp;A3</code> – ime, razmak, prezime.",
  "=LINKS(A2;1) – der erste Buchstabe.": "<code>=LINKS(A2;1)</code> – prvo slovo.",
@@ -40,5 +38,6 @@
  "Erst LINKS, dann &, zum Schluss KLEIN.": "Prvo LINKS, onda &amp;, na kraju KLEIN.",
  "Benutzernamen für 25 Schüler von Hand tippen? Das dauert lange, und man vertippt sich leicht. Calc baut solche Namen selbst aus Vorname und Nachname, mit &, LINKS und KLEIN. So machen es auch Schulen und Firmen.": "Ručno kucati korisnička imena za 25 učenika? To dugo traje i lako se pogriješi. Calc sam pravi takva imena od imena i prezimena, pomoću <code>&amp;</code>, <code>LINKS</code> (LEFT) i <code>KLEIN</code> (LOWER). Tako rade i škole i firme.",
  "Calc": "Calc",
- "Lea & Müller": "Lea & Müller"
+ "Lea & Müller": "Lea & Müller",
+ "← Sortieren & Filtern": "← Sortiranje i filtriranje"
 }

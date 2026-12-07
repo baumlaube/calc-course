@@ -26,8 +26,6 @@
  "Liste mit $ festhalten: $A$4:$C$9": "Fix the list with <code>$</code>: <code>$A$4:$C$9</code>",
  "Spalte: die wievielte Spalte der Liste – nicht der Buchstabe!": "Column: which column of the list – not the letter!",
  "0 = genau suchen. #NV = nicht gefunden.": "<code>0</code> = search exactly. <code>#NV</code> = not found.",
- "← Handyvertrag": "← Mobile contract",
- "Datum & Zeit →": "Date &amp; time →",
  "SVERWEIS sucht 103 in der ersten Spalte (A), findet sie in Zeile 4 und gibt Spalte 3 der Liste zurück: den Preis 1,20 €.": "SVERWEIS searches 103 in the first column (A), finds it in row 4 and returns column <strong>3</strong> of the list: the price <strong>1.20 €</strong>.",
  "Mit 2 statt 3 käme „Kakao“ heraus.": "With 2 instead of 3 you would get „Kakao“.",
  "Artikel zur Nummer in E2": "Item for the number in E2",
@@ -53,5 +51,6 @@
  "Irgendwo": "Anywhere",
  "Null zurückgeben": "Return zero",
  "Das = fehlt": "The = is missing",
- "Am Kiosk oder im Online-Shop hat jeder Artikel eine Nummer. SVERWEIS sucht die Nummer in einer Liste. Dann holt Calc den passenden Namen oder Preis. Du musst nicht mehr selbst suchen.": "At the kiosk or in an online shop, every item has a number. <code>SVERWEIS</code> (VLOOKUP) looks for the number in a list. Then Calc fetches the matching name or price. You don’t have to search yourself any more."
+ "Am Kiosk oder im Online-Shop hat jeder Artikel eine Nummer. SVERWEIS sucht die Nummer in einer Liste. Dann holt Calc den passenden Namen oder Preis. Du musst nicht mehr selbst suchen.": "At the kiosk or in an online shop, every item has a number. <code>SVERWEIS</code> (VLOOKUP) looks for the number in a list. Then Calc fetches the matching name or price. You don’t have to search yourself any more.",
+ "← Handyvertrag-Vergleich": "← Mobile contract comparison"
 }

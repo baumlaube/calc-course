@@ -14,8 +14,6 @@
  "=HEUTE() ist das heutige Datum. Tage bis zu einem Termin: =B5-HEUTE()": "<code>=HEUTE()</code> është data e sotme. Ditë deri në një ngjarje: <code>=B5-HEUTE()</code>",
  "Datum + Zahl = neues Datum: =B5+14": "Data + numër = datë e re: <code>=B5+14</code>",
  "Zahl statt Datum? Rechtsklick → Zellen formatieren … → Datum.": "Numër në vend të datës? Klik i djathtë → Zellen formatieren … → Datum.",
- "← SVERWEIS": "← SVERWEIS",
- "Text-Tricks →": "Truke me tekst →",
  "Datum minus Datum ergibt die Anzahl der Tage dazwischen: 44 Tage bis zu den Ferien.": "Data minus data jep <strong>numrin e ditëve</strong> ndërmjet: 44 ditë deri në pushime.",
  "=HEUTE() – das Datum von heute. Morgen steht hier automatisch ein anderes.": "<code>=HEUTE()</code> – data e sotme. Nesër këtu del automatikisht një tjetër.",
  "24.12.2026 – eingetippt. Hinter den Kulissen ist das die Zahl 46380.": "<code>24.12.2026</code> – e shkruar me dorë. Në prapaskenë është numri 46380.",
@@ -40,5 +38,6 @@
  "Ein Text": "Një tekst",
  "Neu tippen": "Shkruaje përsëri",
  "Eine Formel": "Një formulë",
- "Wie viele Tage sind es noch bis zu den Ferien? Für Calc ist ein Datum eine Zahl. Darum kann Calc mit einem Datum rechnen. Mit HEUTE() rechnet Calc immer vom heutigen Tag aus.": "Sa ditë kanë mbetur deri në pushime? Për Calc një datë është një numër. Prandaj Calc mund të llogarisë me një datë. Me <code>HEUTE()</code> (TODAY) Calc llogarit gjithmonë nga dita e sotme."
+ "Wie viele Tage sind es noch bis zu den Ferien? Für Calc ist ein Datum eine Zahl. Darum kann Calc mit einem Datum rechnen. Mit HEUTE() rechnet Calc immer vom heutigen Tag aus.": "Sa ditë kanë mbetur deri në pushime? Për Calc një datë është një numër. Prandaj Calc mund të llogarisë me një datë. Me <code>HEUTE()</code> (TODAY) Calc llogarit gjithmonë nga dita e sotme.",
+ "ZÄHLENWENN →": "ZÄHLENWENN →"
 }

@@ -15,8 +15,6 @@
  "=KLEIN(…) alles klein · =GROSS(…) alles groß": "<code>=KLEIN(…)</code> همه حروف کوچک · <code>=GROSS(…)</code> همه حروف بزرگ",
  "=WECHSELN(Text;\"ü\";\"ue\") ersetzt Zeichen.": "<code>=WECHSELN(Text;\"ü\";\"ue\")</code> نویسه‌ها را جایگزین می‌کند.",
  "Funktionen ineinander: =KLEIN(LINKS(A5;1)&B5) – von innen nach außen lesen.": "تابع‌های تودرتو: <code class=\"long\">=KLEIN(LINKS(A5;1)&amp;B5)</code> – از داخل به بیرون بخوان.",
- "← Datum & Zeit": "← تاریخ و زمان",
- "Zufall & Spiele →": "شانس و بازی →",
  "& klebt genau das zusammen, was da steht – ohne Leerzeichen. Das Leerzeichen musst du selbst dazukleben: =A2&\" \"&B2": "&amp; دقیقاً همان چیزی را که هست وصل می‌کند – بدون فاصله. فاصله را باید خودت اضافه کنی: <code>=A2&amp;\" \"&amp;B2</code>",
  "=A2&\" \"&A3 – Vorname, Leerzeichen, Nachname.": "<code>=A2&amp;\" \"&amp;A3</code> – اسم، فاصله، نام خانوادگی.",
  "=LINKS(A2;1) – der erste Buchstabe.": "<code>=LINKS(A2;1)</code> – حرف اول.",
@@ -41,5 +39,6 @@
  "Gar nicht": "به هیچ وجه",
  "Benutzernamen für 25 Schüler von Hand tippen? Das dauert lange, und man vertippt sich leicht. Calc baut solche Namen selbst aus Vorname und Nachname, mit &, LINKS und KLEIN. So machen es auch Schulen und Firmen.": "نام کاربری ۲۵ دانش‌آموز را با دست تایپ کنی؟ وقت زیادی می‌گیرد و راحت غلط تایپ می‌کنی. Calc خودش این نام‌ها را از نام و نام خانوادگی می‌سازد، با <code>&amp;</code>، <code>LINKS</code> (LEFT) و <code>KLEIN</code> (LOWER). مدرسه‌ها و شرکت‌ها هم همین کار را می‌کنند.",
  "Calc": "Calc",
- "Lea & Müller": "Lea & Müller"
+ "Lea & Müller": "Lea & Müller",
+ "← Sortieren & Filtern": "← Sortieren &amp; Filtern"
 }

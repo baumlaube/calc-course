@@ -17,8 +17,6 @@
  "Vergleiche stehen bei ZÄHLENWENN in Anführungszeichen – anders als bei WENN!": "With ZÄHLENWENN comparisons go <strong>inside</strong> quotation marks – unlike WENN!",
  "Kriterium aus einer Zelle: =ZÄHLENWENN($B$4:$B$23;D5) – Bereich mit $.": "Criterion from a cell: <code class=\"long\">=ZÄHLENWENN($B$4:$B$23;D5)</code> – range with <code>$</code>.",
  "=SUMMEWENN(Bereich; Kriterium; Summenbereich) addiert nur passende Beträge.": "<code class=\"long\">=SUMMEWENN(Bereich; Kriterium; Summenbereich)</code> adds only matching amounts.",
- "← Übersicht": "← Overview",
- "Haushaltsbuch →": "Household budget →",
  "ZÄHLENWENN geht B2 bis B9 durch und zählt jede Zelle, in der „Sport“ steht: Zeile 2, 5 und 8 – also 3.": "ZÄHLENWENN goes through B2 to B9 and counts every cell that contains „Sport“: rows 2, 5 and 8 – so <strong>3</strong>.",
  "Bei 8 wären alle gezählt – das macht ANZAHL2.": "8 would count all of them – that is what ANZAHL2 (COUNTA) does.",
  "\">=4\": Wer ist mindestens 4 m gesprungen? Ali und Emre → 2.": "<code>\"&gt;=4\"</code>: Who jumped at least 4 m? Ali and Emre → <strong>2</strong>.",
@@ -50,5 +48,7 @@
  "Gesucht wird in B, addiert wird aus C.": "It searches in B and adds from C.",
  "Anführungszeichen um D5": "Quotation marks around D5",
  "Ein $ bei D5": "A $ at D5",
- "Wie viele in der Klasse mögen Sport am liebsten? ZÄHLENWENN zählt nur die Zellen, die passen. SUMMEWENN zählt nur passende Beträge zusammen, zum Beispiel alles, was du für Essen ausgegeben hast.": "How many people in the class like PE best? <code>ZÄHLENWENN</code> (COUNTIF) counts only the cells that match. <code>SUMMEWENN</code> (SUMIF) adds up only the matching amounts, for example everything you spent on food."
+ "Wie viele in der Klasse mögen Sport am liebsten? ZÄHLENWENN zählt nur die Zellen, die passen. SUMMEWENN zählt nur passende Beträge zusammen, zum Beispiel alles, was du für Essen ausgegeben hast.": "How many people in the class like PE best? <code>ZÄHLENWENN</code> (COUNTIF) counts only the cells that match. <code>SUMMEWENN</code> (SUMIF) adds up only the matching amounts, for example everything you spent on food.",
+ "← Datum & Zeit": "← Date &amp; time",
+ "Brutto und Netto →": "Brutto and Netto (gross and net) →"
 }

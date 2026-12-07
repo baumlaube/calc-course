@@ -17,8 +17,6 @@
  "Netto = Brutto − Summe der Abzüge.": "Netto = brutto − suma potrąceń.",
  "Kurzform: =Brutto*(1-Gesamtsatz) – wie beim Rabatt.": "Skrót: <code>=Brutto*(1-Gesamtsatz)</code> (brutto · (1 − łączna stawka)) – jak rabat.",
  "Die echten Werte stehen auf deinem Lohnzettel vom Betrieb.": "Prawdziwe wartości są na twoim pasku wypłaty z firmy.",
- "← Drucken wie ein Profi": "← Drukuj jak zawodowiec",
- "Handyvertrag-Vergleich →": "Porównanie abonamentów →",
  "Vom Brutto gehen etwa 21 % für Rente, Kranken-, Pflege- und Arbeitslosenversicherung weg. Es bleiben rund 828 €. Unten siehst du, wie Calc das ausrechnet.": "Około 21 % brutto idzie na ubezpieczenie emerytalne, zdrowotne, pielęgnacyjne i od bezrobocia. Zostaje około <strong>828 €</strong>. Poniżej widać, jak Calc to liczy.",
  "=$B$1*B4 – Brutto · Rentensatz. Das $ hält B1 fest, wenn du nach unten ausfüllst.": "<code>=$B$1*B4</code> – brutto · stawka emerytalna. $ trzyma B1 w miejscu przy wypełnianiu w dół.",
  "=SUMME(C4:C7) – alle Abzüge zusammen.": "<code>=SUMME(C4:C7)</code> – wszystkie potrącenia razem.",
@@ -40,5 +38,7 @@
  "100 % − 21 % = 79 % bleiben – wie beim Rabatt.": "100 % − 21 % = zostaje 79 % – jak rabat.",
  "Brutto 1.000 €, Abzüge 21 %. Wie viel Netto?": "Brutto 1.000 €, potrącenia 21 %. Ile netto?",
  "Im Ausbildungsvertrag steht ein Lohn. Auf dem Konto kommt aber weniger an. Du lernst, was Brutto und Netto heißt und was abgezogen wird. Dann rechnest du aus, wie viel Geld dir wirklich bleibt.": "W umowie o naukę zawodu jest pensja. Ale na konto przychodzi mniej. Dowiesz się, co znaczą Brutto i Netto i co jest potrącane. Potem liczysz, ile pieniędzy naprawdę zostaje.",
- "Kranken – genauso": "Ubezpieczenie zdrowotne – tak samo"
+ "Kranken – genauso": "Ubezpieczenie zdrowotne – tak samo",
+ "← ZÄHLENWENN": "← ZÄHLENWENN",
+ "Sortieren & Filtern →": "Sortieren &amp; Filtern (sortowanie i filtrowanie) →"
 }

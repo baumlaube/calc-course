@@ -15,8 +15,6 @@
  "=KLEIN(…) alles klein · =GROSS(…) alles groß": "<code>=KLEIN(…)</code> усе малими літерами · <code>=GROSS(…)</code> усе великими",
  "=WECHSELN(Text;\"ü\";\"ue\") ersetzt Zeichen.": "<code>=WECHSELN(Text;\"ü\";\"ue\")</code> замінює символи.",
  "Funktionen ineinander: =KLEIN(LINKS(A5;1)&B5) – von innen nach außen lesen.": "Функції одна в одній: <code class=\"long\">=KLEIN(LINKS(A5;1)&amp;B5)</code> – читай зсередини назовні.",
- "← Datum & Zeit": "← Дата і час",
- "Zufall & Spiele →": "Випадковість та ігри →",
  "& klebt genau das zusammen, was da steht – ohne Leerzeichen. Das Leerzeichen musst du selbst dazukleben: =A2&\" \"&B2": "&amp; з'єднує точно те, що є, – без пробілу. Пробіл треба додати самому: <code>=A2&amp;\" \"&amp;B2</code>",
  "=A2&\" \"&A3 – Vorname, Leerzeichen, Nachname.": "<code>=A2&amp;\" \"&amp;A3</code> – ім'я, пробіл, прізвище.",
  "=LINKS(A2;1) – der erste Buchstabe.": "<code>=LINKS(A2;1)</code> – перша літера.",
@@ -41,5 +39,6 @@
  "Gar nicht": "Ніяк",
  "Benutzernamen für 25 Schüler von Hand tippen? Das dauert lange, und man vertippt sich leicht. Calc baut solche Namen selbst aus Vorname und Nachname, mit &, LINKS und KLEIN. So machen es auch Schulen und Firmen.": "Вводити вручну імена користувачів для 25 учнів? Це довго, і легко помилитися. Calc сам складає такі імена з імені й прізвища за допомогою <code>&amp;</code>, <code>LINKS</code> (ЛІВСИМВ) і <code>KLEIN</code> (НИЖНІЙ). Так роблять і школи, і фірми.",
  "Calc": "Calc",
- "Lea & Müller": "Lea & Müller"
+ "Lea & Müller": "Lea & Müller",
+ "← Sortieren & Filtern": "← Sortieren &amp; Filtern"
 }

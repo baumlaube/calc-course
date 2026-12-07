@@ -17,8 +17,6 @@
  "Vergleiche stehen bei ZÄHLENWENN in Anführungszeichen – anders als bei WENN!": "Ở ZÄHLENWENN, phép so sánh nằm <strong>bên trong</strong> dấu ngoặc kép – khác với WENN!",
  "Kriterium aus einer Zelle: =ZÄHLENWENN($B$4:$B$23;D5) – Bereich mit $.": "Tiêu chí lấy từ một ô: <code class=\"long\">=ZÄHLENWENN($B$4:$B$23;D5)</code> – vùng ô có <code>$</code>.",
  "=SUMMEWENN(Bereich; Kriterium; Summenbereich) addiert nur passende Beträge.": "<code class=\"long\">=SUMMEWENN(Bereich; Kriterium; Summenbereich)</code> chỉ cộng những số tiền phù hợp.",
- "← Übersicht": "← Tổng quan",
- "Haushaltsbuch →": "Sổ chi tiêu →",
  "ZÄHLENWENN geht B2 bis B9 durch und zählt jede Zelle, in der „Sport“ steht: Zeile 2, 5 und 8 – also 3.": "ZÄHLENWENN đi qua B2 đến B9 và đếm mỗi ô có chữ „Sport“: hàng 2, 5 và 8 – tức là <strong>3</strong>.",
  "Bei 8 wären alle gezählt – das macht ANZAHL2.": "Nếu là 8 thì tất cả đều được đếm – đó là việc của ANZAHL2 (ĐẾM Ô KHÔNG TRỐNG).",
  "\">=4\": Wer ist mindestens 4 m gesprungen? Ali und Emre → 2.": "<code>\"&gt;=4\"</code>: Ai nhảy được ít nhất 4 m? Ali và Emre → <strong>2</strong>.",
@@ -50,5 +48,7 @@
  "Gesucht wird in B, addiert wird aus C.": "Tìm trong B, cộng từ C.",
  "Anführungszeichen um D5": "Dấu ngoặc kép quanh D5",
  "Ein $ bei D5": "Một dấu $ ở D5",
- "Wie viele in der Klasse mögen Sport am liebsten? ZÄHLENWENN zählt nur die Zellen, die passen. SUMMEWENN zählt nur passende Beträge zusammen, zum Beispiel alles, was du für Essen ausgegeben hast.": "Trong lớp có bao nhiêu bạn thích môn thể dục nhất? <code>ZÄHLENWENN</code> (ĐẾM NẾU) chỉ đếm những ô phù hợp. <code>SUMMEWENN</code> (TỔNG NẾU) chỉ cộng những số tiền phù hợp, ví dụ tất cả tiền bạn đã tiêu cho ăn uống."
+ "Wie viele in der Klasse mögen Sport am liebsten? ZÄHLENWENN zählt nur die Zellen, die passen. SUMMEWENN zählt nur passende Beträge zusammen, zum Beispiel alles, was du für Essen ausgegeben hast.": "Trong lớp có bao nhiêu bạn thích môn thể dục nhất? <code>ZÄHLENWENN</code> (ĐẾM NẾU) chỉ đếm những ô phù hợp. <code>SUMMEWENN</code> (TỔNG NẾU) chỉ cộng những số tiền phù hợp, ví dụ tất cả tiền bạn đã tiêu cho ăn uống.",
+ "← Datum & Zeit": "← Ngày &amp; giờ",
+ "Brutto und Netto →": "Brutto và Netto →"
 }

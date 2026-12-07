@@ -17,7 +17,6 @@
  "=ZUFALLSZAHL() gibt eine Kommazahl zwischen 0 und 1.": "<code>=ZUFALLSZAHL()</code> dă un număr zecimal între 0 și 1.",
  "Münzwurf: =WENN(ZUFALLSZAHL()<0,5;\"Kopf\";\"Zahl\")": "Dat cu banul: <code class=\"long\">=WENN(ZUFALLSZAHL()&lt;0,5;\"Kopf\";\"Zahl\")</code> (cap; pajură)",
  "Je öfter man würfelt, desto näher kommt jede Zahl an 1/6 ≈ 16,7 %.": "Cu cât arunci mai des, cu atât fiecare număr se apropie de 1/6 ≈ 16,7 %.",
- "← Text-Tricks": "← Trucuri cu text",
  "So wäre es „gerecht“: jede Zahl 10-mal": "Așa ar fi „corect”: fiecare număr de 10 ori",
  "60 Würfe – Versuch {}": "60 de aruncări – încercarea {}",
  "Diesmal kam die 6 {}-mal. Würfle nochmal – es ist fast nie genau 10!": "De data asta 6 a ieșit de <strong>{} ori</strong>. Aruncă din nou – aproape niciodată nu e exact 10!",

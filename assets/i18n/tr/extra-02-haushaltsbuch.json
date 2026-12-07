@@ -17,8 +17,6 @@
  "Status mit WENN: =WENN(B10<0;\"Minus!\";\"im Plus\")": "WENN ile durum: <code class=\"long\">=WENN(B10&lt;0;\"Minus!\";\"im Plus\")</code> (eksi / artıda)",
  "Sparplan: Sparstand = Vormonat + Sparrate – =B5+$B$3 nach unten ausfüllen.": "Tasarruf planı: birikim = geçen ay + tasarruf miktarı – <code>=B5+$B$3</code> aşağı doldur.",
  "50-30-20-Regel: 50 % Bedürfnisse · 30 % Wünsche · 20 % Sparen.": "50-30-20 kuralı: %50 ihtiyaçlar · %30 istekler · %20 tasarruf.",
- "← ZÄHLENWENN": "← ZÄHLENWENN",
- "Sortieren & Filtern →": "Sortieren &amp; Filtern (sırala ve filtrele) →",
  "Zusammen sind es 67 € – 7 € mehr als das Taschengeld. Im Kopf merkt man das leicht nicht. Ein Haushaltsbuch zeigt es sofort.": "Hepsi birlikte <strong>67 €</strong> – harçlıktan 7 € fazla. Kafadan bunu kolayca gözden kaçırabilirsin. Ev bütçesi bunu hemen gösterir.",
  "=SUMME(B2:B3) – alle Einnahmen zusammen.": "<code>=SUMME(B2:B3)</code> – bütün gelirler birlikte.",
  "=SUMME(B6:B8) – alle Ausgaben zusammen.": "<code>=SUMME(B6:B8)</code> – bütün harcamalar birlikte.",
@@ -39,5 +37,6 @@
  "Der Vormonat soll mitwandern, die Sparrate bleibt fest.": "Geçen ay birlikte kaymalı, tasarruf miktarı sabit kalmalı.",
  "Nach der 50-30-20-Regel: Wie viel sparst du von 850 €?": "50-30-20 kuralıyla 850 €'dan ne kadar biriktirirsin?",
  "20 % von 850 € = 170 €.": "850 €'nun %20'si = 170 €.",
- "Am Ende vom Monat ist das Geld weg. Aber wofür? In einem Haushaltsbuch schreibst du auf, was du bekommst und was du ausgibst. Dann siehst du sofort, ob das Geld reicht. Das brauchst du spätestens mit dem ersten Lohn in der Ausbildung.": "Ay sonunda para bitmiş. Ama nereye gitti? Bütçe defterine ne aldığını ve ne harcadığını yazarsın. O zaman paranın yetip yetmediğini hemen görürsün. Buna en geç çıraklıktaki ilk maaşınla ihtiyacın olacak."
+ "Am Ende vom Monat ist das Geld weg. Aber wofür? In einem Haushaltsbuch schreibst du auf, was du bekommst und was du ausgibst. Dann siehst du sofort, ob das Geld reicht. Das brauchst du spätestens mit dem ersten Lohn in der Ausbildung.": "Ay sonunda para bitmiş. Ama nereye gitti? Bütçe defterine ne aldığını ve ne harcadığını yazarsın. O zaman paranın yetip yetmediğini hemen görürsün. Buna en geç çıraklıktaki ilk maaşınla ihtiyacın olacak.",
+ "Drucken wie ein Profi →": "Uzman gibi yazdır →"
 }

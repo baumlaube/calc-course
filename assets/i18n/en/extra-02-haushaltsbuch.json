@@ -17,8 +17,6 @@
  "Status mit WENN: =WENN(B10<0;\"Minus!\";\"im Plus\")": "Status with WENN: <code class=\"long\">=WENN(B10&lt;0;\"Minus!\";\"im Plus\")</code> (minus / in plus)",
  "Sparplan: Sparstand = Vormonat + Sparrate – =B5+$B$3 nach unten ausfüllen.": "Savings plan: savings = last month + savings rate – fill <code>=B5+$B$3</code> down.",
  "50-30-20-Regel: 50 % Bedürfnisse · 30 % Wünsche · 20 % Sparen.": "50-30-20 rule: 50 % needs · 30 % wants · 20 % savings.",
- "← ZÄHLENWENN": "← ZÄHLENWENN",
- "Sortieren & Filtern →": "Sortieren &amp; Filtern (sort &amp; filter) →",
  "Zusammen sind es 67 € – 7 € mehr als das Taschengeld. Im Kopf merkt man das leicht nicht. Ein Haushaltsbuch zeigt es sofort.": "Together it is <strong>67 €</strong> – 7 € more than the pocket money. In your head you can easily miss that. A household budget shows it at once.",
  "=SUMME(B2:B3) – alle Einnahmen zusammen.": "<code>=SUMME(B2:B3)</code> – all income together.",
  "=SUMME(B6:B8) – alle Ausgaben zusammen.": "<code>=SUMME(B6:B8)</code> – all spending together.",
@@ -39,5 +37,6 @@
  "Der Vormonat soll mitwandern, die Sparrate bleibt fest.": "Last month should move along, the savings rate stays fixed.",
  "Nach der 50-30-20-Regel: Wie viel sparst du von 850 €?": "With the 50-30-20 rule: how much do you save of 850 €?",
  "20 % von 850 € = 170 €.": "20 % of 850 € = 170 €.",
- "Am Ende vom Monat ist das Geld weg. Aber wofür? In einem Haushaltsbuch schreibst du auf, was du bekommst und was du ausgibst. Dann siehst du sofort, ob das Geld reicht. Das brauchst du spätestens mit dem ersten Lohn in der Ausbildung.": "At the end of the month the money is gone. But what for? In a household budget you write down what you get and what you spend. Then you see straight away whether the money is enough. You will need this at the latest with your first apprentice pay."
+ "Am Ende vom Monat ist das Geld weg. Aber wofür? In einem Haushaltsbuch schreibst du auf, was du bekommst und was du ausgibst. Dann siehst du sofort, ob das Geld reicht. Das brauchst du spätestens mit dem ersten Lohn in der Ausbildung.": "At the end of the month the money is gone. But what for? In a household budget you write down what you get and what you spend. Then you see straight away whether the money is enough. You will need this at the latest with your first apprentice pay.",
+ "Drucken wie ein Profi →": "Print like a pro →"
 }

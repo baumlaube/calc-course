@@ -26,8 +26,6 @@
  "Liste mit $ festhalten: $A$4:$C$9": "Unieruchom listę za pomocą <code>$</code>: <code>$A$4:$C$9</code>",
  "Spalte: die wievielte Spalte der Liste – nicht der Buchstabe!": "Kolumna: która z kolei kolumna listy – nie litera!",
  "0 = genau suchen. #NV = nicht gefunden.": "<code>0</code> = szukaj dokładnie. <code>#NV</code> = nie znaleziono.",
- "← Handyvertrag": "← Abonament",
- "Datum & Zeit →": "Data i czas →",
  "SVERWEIS sucht 103 in der ersten Spalte (A), findet sie in Zeile 4 und gibt Spalte 3 der Liste zurück: den Preis 1,20 €.": "SVERWEIS szuka 103 w pierwszej kolumnie (A), znajduje w wierszu 4 i zwraca kolumnę <strong>3</strong> listy: cenę <strong>1,20 €</strong>.",
  "Mit 2 statt 3 käme „Kakao“ heraus.": "Z 2 zamiast 3 dostałoby się „Kakao”.",
  "Artikel zur Nummer in E2": "Produkt dla numeru z E2",
@@ -53,5 +51,6 @@
  "Irgendwo": "Gdziekolwiek",
  "Null zurückgeben": "Zwrócić zero",
  "Das = fehlt": "Brakuje =",
- "Am Kiosk oder im Online-Shop hat jeder Artikel eine Nummer. SVERWEIS sucht die Nummer in einer Liste. Dann holt Calc den passenden Namen oder Preis. Du musst nicht mehr selbst suchen.": "W sklepiku albo w sklepie internetowym każdy produkt ma numer. <code>SVERWEIS</code> (WYSZUKAJ.PIONOWO) szuka numeru na liście. Potem Calc pobiera pasującą nazwę albo cenę. Nie trzeba już szukać samemu."
+ "Am Kiosk oder im Online-Shop hat jeder Artikel eine Nummer. SVERWEIS sucht die Nummer in einer Liste. Dann holt Calc den passenden Namen oder Preis. Du musst nicht mehr selbst suchen.": "W sklepiku albo w sklepie internetowym każdy produkt ma numer. <code>SVERWEIS</code> (WYSZUKAJ.PIONOWO) szuka numeru na liście. Potem Calc pobiera pasującą nazwę albo cenę. Nie trzeba już szukać samemu.",
+ "← Handyvertrag-Vergleich": "← Porównanie abonamentów"
 }

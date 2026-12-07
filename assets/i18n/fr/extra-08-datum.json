@@ -14,8 +14,6 @@
  "=HEUTE() ist das heutige Datum. Tage bis zu einem Termin: =B5-HEUTE()": "<code>=HEUTE()</code> est la date du jour. Jours jusqu'à un événement : <code>=B5-HEUTE()</code>",
  "Datum + Zahl = neues Datum: =B5+14": "Date + nombre = nouvelle date : <code>=B5+14</code>",
  "Zahl statt Datum? Rechtsklick → Zellen formatieren … → Datum.": "Un nombre au lieu d'une date ? Clic droit → Zellen formatieren … → Datum.",
- "← SVERWEIS": "← SVERWEIS",
- "Text-Tricks →": "Astuces de texte →",
  "Datum minus Datum ergibt die Anzahl der Tage dazwischen: 44 Tage bis zu den Ferien.": "Date moins date donne le <strong>nombre de jours</strong> entre les deux : 44 jours jusqu'aux vacances.",
  "=HEUTE() – das Datum von heute. Morgen steht hier automatisch ein anderes.": "<code>=HEUTE()</code> – la date du jour. Demain, une autre date apparaîtra ici automatiquement.",
  "24.12.2026 – eingetippt. Hinter den Kulissen ist das die Zahl 46380.": "<code>24.12.2026</code> – tapé. En coulisses, c'est le nombre 46380.",
@@ -40,5 +38,6 @@
  "Ein Text": "Un texte",
  "Neu tippen": "Retaper",
  "Eine Formel": "Une formule",
- "Wie viele Tage sind es noch bis zu den Ferien? Für Calc ist ein Datum eine Zahl. Darum kann Calc mit einem Datum rechnen. Mit HEUTE() rechnet Calc immer vom heutigen Tag aus.": "Combien de jours reste-t-il avant les vacances ? Pour Calc, une date est un nombre. C’est pourquoi Calc peut calculer avec une date. Avec <code>HEUTE()</code> (AUJOURDHUI), Calc calcule toujours à partir d’aujourd’hui."
+ "Wie viele Tage sind es noch bis zu den Ferien? Für Calc ist ein Datum eine Zahl. Darum kann Calc mit einem Datum rechnen. Mit HEUTE() rechnet Calc immer vom heutigen Tag aus.": "Combien de jours reste-t-il avant les vacances ? Pour Calc, une date est un nombre. C’est pourquoi Calc peut calculer avec une date. Avec <code>HEUTE()</code> (AUJOURDHUI), Calc calcule toujours à partir d’aujourd’hui.",
+ "ZÄHLENWENN →": "ZÄHLENWENN →"
 }

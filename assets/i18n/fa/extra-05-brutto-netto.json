@@ -17,8 +17,6 @@
  "Netto = Brutto − Summe der Abzüge.": "خالص = ناخالص − جمع کسورات.",
  "Kurzform: =Brutto*(1-Gesamtsatz) – wie beim Rabatt.": "روش کوتاه: <code>=Brutto*(1-Gesamtsatz)</code> (ناخالص · (1 − نرخ کل)) – مثل تخفیف.",
  "Die echten Werte stehen auf deinem Lohnzettel vom Betrieb.": "مقدارهای واقعی در فیش حقوقی شرکت است.",
- "← Drucken wie ein Profi": "← چاپ حرفه‌ای",
- "Handyvertrag-Vergleich →": "مقایسهٔ قرارداد موبایل →",
  "Vom Brutto gehen etwa 21 % für Rente, Kranken-, Pflege- und Arbeitslosenversicherung weg. Es bleiben rund 828 €. Unten siehst du, wie Calc das ausrechnet.": "حدود 21 % حقوق ناخالص به بیمهٔ بازنشستگی، درمان، مراقبت و بیکاری می‌رود. حدود <strong>828 €</strong> می‌ماند. پایین می‌بینی Calc چطور حساب می‌کند.",
  "=$B$1*B4 – Brutto · Rentensatz. Das $ hält B1 fest, wenn du nach unten ausfüllst.": "<code>=$B$1*B4</code> – ناخالص · نرخ بازنشستگی. موقع پر کردن به پایین $ خانهٔ B1 را ثابت نگه می‌دارد.",
  "=SUMME(C4:C7) – alle Abzüge zusammen.": "<code>=SUMME(C4:C7)</code> – همهٔ کسورات با هم.",
@@ -40,5 +38,7 @@
  "100 % − 21 % = 79 % bleiben – wie beim Rabatt.": "100 % − 21 % = 79 % می‌ماند – مثل تخفیف.",
  "Brutto 1.000 €, Abzüge 21 %. Wie viel Netto?": "ناخالص 1.000 €، کسورات 21 %. خالص چقدر است؟",
  "Im Ausbildungsvertrag steht ein Lohn. Auf dem Konto kommt aber weniger an. Du lernst, was Brutto und Netto heißt und was abgezogen wird. Dann rechnest du aus, wie viel Geld dir wirklich bleibt.": "در قرارداد کارآموزی یک حقوق نوشته شده. ولی کمتر به حساب می‌آید. یاد می‌گیری Brutto و Netto (ناخالص و خالص) یعنی چه و چه چیزی کسر می‌شود. بعد حساب می‌کنی واقعاً چقدر پول برایت می‌ماند.",
- "Kranken – genauso": "بیمهٔ درمانی – همین‌طور"
+ "Kranken – genauso": "بیمهٔ درمانی – همین‌طور",
+ "← ZÄHLENWENN": "← ZÄHLENWENN",
+ "Sortieren & Filtern →": "Sortieren &amp; Filtern (مرتب‌سازی و فیلتر) →"
 }

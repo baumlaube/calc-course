@@ -17,8 +17,6 @@
  "Vergleiche stehen bei ZÄHLENWENN in Anführungszeichen – anders als bei WENN!": "Te ZÄHLENWENN krahasimet shkojnë <strong>brenda</strong> thonjëzave – ndryshe nga WENN!",
  "Kriterium aus einer Zelle: =ZÄHLENWENN($B$4:$B$23;D5) – Bereich mit $.": "Kriter nga një qelizë: <code class=\"long\">=ZÄHLENWENN($B$4:$B$23;D5)</code> – zona me <code>$</code>.",
  "=SUMMEWENN(Bereich; Kriterium; Summenbereich) addiert nur passende Beträge.": "<code class=\"long\">=SUMMEWENN(Bereich; Kriterium; Summenbereich)</code> mbledh vetëm shumat që përputhen.",
- "← Übersicht": "← Përmbledhja",
- "Haushaltsbuch →": "Libri i buxhetit →",
  "ZÄHLENWENN geht B2 bis B9 durch und zählt jede Zelle, in der „Sport“ steht: Zeile 2, 5 und 8 – also 3.": "ZÄHLENWENN kalon nga B2 te B9 dhe numëron çdo qelizë që ka „Sport”: rreshtat 2, 5 dhe 8 – pra <strong>3</strong>.",
  "Bei 8 wären alle gezählt – das macht ANZAHL2.": "8 do t'i numëronte të gjitha – këtë e bën ANZAHL2 (COUNTA).",
  "\">=4\": Wer ist mindestens 4 m gesprungen? Ali und Emre → 2.": "<code>\"&gt;=4\"</code>: Kush kërceu të paktën 4 m? Aliu dhe Emre → <strong>2</strong>.",
@@ -50,5 +48,7 @@
  "Gesucht wird in B, addiert wird aus C.": "Kërkon në B dhe mbledh nga C.",
  "Anführungszeichen um D5": "Thonjëza rreth D5",
  "Ein $ bei D5": "Një $ te D5",
- "Wie viele in der Klasse mögen Sport am liebsten? ZÄHLENWENN zählt nur die Zellen, die passen. SUMMEWENN zählt nur passende Beträge zusammen, zum Beispiel alles, was du für Essen ausgegeben hast.": "Sa veta në klasë e pëlqejnë më shumë sportin? <code>ZÄHLENWENN</code> (COUNTIF) numëron vetëm qelizat që përputhen. <code>SUMMEWENN</code> (SUMIF) mbledh vetëm shumat që përputhen, për shembull gjithçka që ke shpenzuar për ushqim."
+ "Wie viele in der Klasse mögen Sport am liebsten? ZÄHLENWENN zählt nur die Zellen, die passen. SUMMEWENN zählt nur passende Beträge zusammen, zum Beispiel alles, was du für Essen ausgegeben hast.": "Sa veta në klasë e pëlqejnë më shumë sportin? <code>ZÄHLENWENN</code> (COUNTIF) numëron vetëm qelizat që përputhen. <code>SUMMEWENN</code> (SUMIF) mbledh vetëm shumat që përputhen, për shembull gjithçka që ke shpenzuar për ushqim.",
+ "← Datum & Zeit": "← Data dhe ora",
+ "Brutto und Netto →": "Brutto dhe Netto (bruto dhe neto) →"
 }

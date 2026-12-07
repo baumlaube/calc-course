@@ -17,7 +17,6 @@
  "=ZUFALLSZAHL() gibt eine Kommazahl zwischen 0 und 1.": "<code>=ZUFALLSZAHL()</code> یک عدد اعشاری بین 0 و 1 می‌دهد.",
  "Münzwurf: =WENN(ZUFALLSZAHL()<0,5;\"Kopf\";\"Zahl\")": "شیر یا خط: <code class=\"long\">=WENN(ZUFALLSZAHL()&lt;0,5;\"Kopf\";\"Zahl\")</code> (شیر؛ خط)",
  "Je öfter man würfelt, desto näher kommt jede Zahl an 1/6 ≈ 16,7 %.": "هر چه بیشتر بیندازی، هر عدد به 1/6 ≈ 16,7 % نزدیک‌تر می‌شود.",
- "← Text-Tricks": "← ترفندهای متن",
  "So wäre es „gerecht“: jede Zahl 10-mal": "«منصفانه» این می‌شد: هر عدد 10 بار",
  "60 Würfe – Versuch {}": "60 پرتاب – تلاش {}",
  "Diesmal kam die 6 {}-mal. Würfle nochmal – es ist fast nie genau 10!": "این بار 6 <strong>{} بار</strong> آمد. دوباره بینداز – تقریباً هیچ‌وقت دقیقاً 10 نیست!",
