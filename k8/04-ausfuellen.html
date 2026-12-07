@@ -27,6 +27,8 @@
 <script src="../assets/kurs.js?v=4ec772a703"></script>
 <script src="../assets/minicalc.js?v=5ec8dedc65" defer></script>
 <script src="../assets/register.js?v=164e7bb627" defer></script>
+<script src="../assets/anim.js?v=01869e7fce" defer></script>
+<script src="../assets/spiel.js?v=3c16c9bae5" defer></script>
 <script src="../assets/wdh.js?v=5e83a5da7d" defer></script>
 </head>
 <body>
@@ -61,7 +63,6 @@
       <span class="chip">⏱ ca. 37 Minuten</span>
       <span class="chip">Vorwissen: Formeln, SUMME</span>
     </div>
-    <p class="erklaerung">Oft rechnest du in jeder Zeile das Gleiche: für jeden Artikel, für jeden Tag. Du schreibst die Formel nur einmal. Dann ziehst du sie nach unten. Calc passt die Formel in jeder Zeile selbst an. So tippst du weniger und machst weniger Fehler.</p>
   </section>
 
   <!-- Calc-Wörter: kleine Wortliste (DaZ) -->
@@ -83,16 +84,9 @@
 
   <!-- Lernschritte als Register (register.js) -->
   <div id="lernen">
-  <!-- 0 · Weißt du noch? -->
-  <section class="card wdh" id="wdh" data-tab="Weißt du noch?" data-wait>
-    <h2><span class="step-no">↺</span> Weißt du noch? <span class="chip">2 Min</span></h2>
-    <p class="lead">Zwei Aufgaben zu früheren Bausteinen. Ohne Nachschauen!</p>
-    <div id="wdh-box"></div>
-  </section>
-
   <!-- 1 · Vorhersage -->
-  <section class="card" id="problem" data-tab="Das Problem" data-wait>
-    <h2><span class="step-no">1</span> Das Problem <span class="chip">5 Min</span></h2>
+  <section class="card" id="problem" data-tab="Start" data-wait>
+    <h2><span class="step-no">1</span> 🎉 Einkauf für die Klassenparty <span class="chip">4 Min</span></h2>
     <p class="lead">Ihr kauft für die Klassenparty ein. In D2 steht schon die Formel <code>=B2*C2</code> → 4 × 1,50 € = 6,00 €.<br>Für die anderen Zeilen tippst du nicht alles neu, du <strong>ziehst</strong> die Formel einfach nach unten. Du musst nichts eintippen.</p>
     <div class="bild-wrap" id="bild1"></div>
     <div id="calc1" hidden></div>
@@ -104,15 +98,20 @@
       <button type="button" class="choice" data-v="?">Keine Ahnung – zeig's mir!</button>
     </div>
     <p class="fb" id="fb1" aria-live="polite"></p>
+    <p class="note">🏁 Heute schreibst du eine Formel nur einmal – und ziehst sie für alle Zeilen nach unten. Am Ende des Lernblocks wartet ein Minispiel auf dich.</p>
+  </section>
+
+  <!-- 0 · Weißt du noch? -->
+  <section class="card wdh" id="wdh" data-tab="Weißt du noch?" data-wait>
+    <h2><span class="step-no">↺</span> Weißt du noch? <span class="chip">2 Min</span></h2>
+    <p class="lead">Zwei Aufgaben zu früheren Bausteinen. Ohne Nachschauen!</p>
+    <div id="wdh-box"></div>
   </section>
 
   <!-- 2 · So geht's -->
-  <section class="card" id="erklaerung" data-tab="Ausfüllen">
-    <h2><span class="step-no">2</span> So funktioniert Ausfüllen <span class="chip">5 Min</span></h2>
-    <figure class="video">
-      <video controls playsinline muted preload="metadata" src="../videos/k8-04-ausfuellen.mp4"></video>
-      <figcaption><strong>Kurzvideo:</strong> Das Ausfüllkästchen in 30 Sekunden</figcaption>
-    </figure>
+  <section class="card" id="erklaerung" data-tab="Ausfüllen" data-wait>
+    <h2><span class="step-no">2</span> So funktioniert Ausfüllen <span class="chip">6 Min</span></h2>
+    <div id="anim1"></div>
     <div class="rule">Calc kopiert den <strong>Rechenweg</strong>, nicht das Ergebnis.<br>Die Zellbezüge zählen dabei mit.</div>
 
     <h3 class="sub">So ziehst du eine Formel</h3>
@@ -177,8 +176,15 @@
   <!-- 4 · Kurz-Check -->
   <section class="card" id="check" data-tab="Kurz-Check" data-wait>
     <h2><span class="step-no">4</span> Kurz-Check <span class="chip">5 Min</span></h2>
-    <p class="lead">Vier Fragen. Hast du es verstanden? Dann geht es weiter in Calc.</p>
+    <p class="lead">Vier Fragen. Hast du es verstanden? Dann wartet das Minispiel.</p>
     <div id="quiz"></div>
+  </section>
+
+  <!-- ★ · Belohnung -->
+  <section class="card" id="spiel" data-tab="Spiel">
+    <h2><span class="step-no">★</span> Minispiel <span class="chip">5 Min</span></h2>
+    <p class="lead">Geschafft! Du hast <strong>5 Minuten</strong> Spielzeit. Danach geht es in Calc weiter.</p>
+    <div id="spiel1"></div>
   </section>
   </div>
 
@@ -186,6 +192,11 @@
   <section class="card calc-block" id="ueben">
     <h2><span class="step-no">5</span> Jetzt in LibreOffice Calc <span class="chip">15 Min</span></h2>
     <p class="lead">Jede Aufgabe ist eine eigene Datei. Oben in der Datei steht <strong>✔ FERTIG!</strong>, wenn alles stimmt. Zeig es deiner Lehrkraft.</p>
+    <h3 class="sub">🎬 So geht es in Calc</h3>
+    <figure class="video">
+      <video controls playsinline muted preload="metadata" src="../videos/k8-04-ausfuellen.mp4"></video>
+      <figcaption><strong>Kurzvideo:</strong> Das Ausfüllkästchen in 30 Sekunden</figcaption>
+    </figure>
     <h3 class="sub"><span class="badge basis">Pflicht</span> Das machen alle</h3>
     <div class="dl">
       <a href="../downloads/k8-04-ausfuellen-1.ods" download>
@@ -337,6 +348,25 @@ document.addEventListener("DOMContentLoaded", () => {
       b.dataset.v === "ok" ? "ok" : "hint");
   });
 
+  /* ---------- 2 · Erklär-Animation an derselben Party-Tabelle ---------- */
+  Anim(document.getElementById("anim1"), {
+    calc: Object.assign(party("=B2*C2"), { select: "A1" }),
+    intro: "Schau zu: Eine Formel – fünf Zeilen. Klick auf Start.",
+    steps: [
+      { say: "In D2 steht <code>=B2*C2</code>: 4 Tüten Chips × 1,50 € = 6,00 €.",
+        run: async (h) => { h.select("D2"); h.flash(["D2"]); await h.wait(800); } },
+      { say: "Unten rechts an der Zelle sitzt das kleine <strong>Ausfüllkästchen</strong>. Daran ziehst du nach unten bis D6.",
+        run: async (h) => { await h.fill("D2", down); } },
+      { say: "Klick D4 an: Dort steht <code>=B4*C4</code>. Die Zeilennummern zählen mit – jede Zeile rechnet mit ihren eigenen Zahlen.",
+        run: async (h) => { h.select("D4"); h.flash(["B4", "C4", "D4"]); await h.wait(900); } },
+      { say: "Zum Schluss die Summe in D7.",
+        run: async (h) => { await h.type("D7", "=SUMME(D2:D6)"); } },
+      { say: "Es kommen noch 2 Pizzen dazu: 7 statt 5. D4 und die Summe rechnen von selbst neu. 🎉",
+        run: async (h) => { await h.type("B4", "7"); h.flash(["D4", "D7"]); await h.wait(700); } },
+    ],
+    onDone: () => Register.done("erklaerung"),
+  });
+
   /* ---------- 3 · Ausprobieren ---------- */
   const fb2 = document.getElementById("fb2");
   let filled = false, solved = false, summed = false;
@@ -414,7 +444,7 @@ document.addEventListener("DOMContentLoaded", () => {
   });
 
   /* ---------- 5 · Quiz ---------- */
-  quiz(document.getElementById("quiz"), [
+  const checkFragen = [
     { q: "In D5 steht <code>=B5*C5</code>. Du ziehst bis D7. Was steht in D7?",
       options: ["<code>=B5*C5</code>", "<code>=B6*C6</code>", "<code>=B7*C7</code>"], right: 2,
       why: "Zwei Zeilen tiefer → beide Zeilennummern zählen um 2 weiter: 5 → 7.",
@@ -431,7 +461,26 @@ document.addEventListener("DOMContentLoaded", () => {
       options: ["Ecke unten rechts an der markierten Zelle", "In der Symbolleiste oben", "Im Rechtsklick-Menü"], right: 0,
       why: "Zeigst du darauf, wird der Mauszeiger zum +. Dann ziehen.",
       miss: [null, "Das Kästchen ist kein Menüpunkt. Es hängt direkt an der markierten Zelle.", "Das Kästchen ist kein Menüpunkt. Es hängt direkt an der markierten Zelle."] },
-  ], { onDone: () => Register.done("check") });
+  ];
+  quiz(document.getElementById("quiz"), checkFragen, { onDone: () => Register.done("check") });
+
+  /* ---------- ★ · Minispiel als Belohnung ---------- */
+  // Rettungsfragen: der Kurz-Check plus neue Fragen zur Lektion
+  const rettung = checkFragen.concat([
+    { q: "Du ziehst eine Formel nach unten. Was kopiert Calc?",
+      options: ["Den Rechenweg – die Zellbezüge zählen mit.", "Nur das Ergebnis", "Gar nichts, es bleibt leer."], right: 0,
+      why: "Darum rechnet jede Zeile mit ihren eigenen Zahlen." },
+    { q: "In D2 steht <code>=B2*C2</code>. Du ziehst bis D4. Was steht in D4?",
+      options: ["<code>=B4*C4</code>", "<code>=B2*C2</code>", "<code>=B3*C3</code>"], right: 0,
+      why: "Zwei Zeilen tiefer → die Zeilennummern zählen um 2 weiter: 2 → 4." },
+    { q: "In B1 steht <code>Montag</code>. Du ziehst eine Zelle nach rechts. Was steht in C1?",
+      options: ["Dienstag", "Montag", "Montag1"], right: 0,
+      why: "Calc kennt die Wochentage und zählt weiter." },
+    { q: "Die Formel in D2 soll auch in D3 bis D6 rechnen. Was geht am schnellsten?",
+      options: ["Am Ausfüllkästchen nach unten ziehen", "Jede Formel neu tippen", "Die Ergebnisse im Kopf rechnen und eintippen"], right: 0,
+      why: "Einmal schreiben, dann ziehen: weniger tippen, weniger Fehler." },
+  ]);
+  Spiel(document.getElementById("spiel1"), { key: "k8-04", minuten: 5, nachfuellen: "check", after: "ueben", fragen: rettung });
 
   /* ---------- 2 · Ausfüll-Orakel ---------- */
   quiz(document.getElementById("orakel"), [
