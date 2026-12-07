@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Projekt Klassenfahrt · Calc-Kurs Klasse 8</title>
-<meta name="description" content="Abschlussprojekt Klasse 8: Eine Klassenfahrt mit LibreOffice Calc planen – Kostenplan, Finanzierung, Diagramm und Entscheidung. Mit Bewertungsraster.">
+<meta name="description" content="Abschlussprojekt Klasse 8: Eine Klassenfahrt mit LibreOffice Calc planen – Kostenplan, Finanzierung, Diagramm und Entscheidung. Mit Selbstcheck.">
 <link rel="canonical" href="https://calc.herrseibert.de/k8/07-projekt-klassenfahrt.html">
 <!-- vorschau -->
 <meta property="og:type" content="website">
@@ -12,7 +12,7 @@
 <meta property="og:locale" content="de_DE">
 <meta property="og:url" content="https://calc.herrseibert.de/k8/07-projekt-klassenfahrt.html">
 <meta property="og:title" content="Projekt Klassenfahrt · Calc-Kurs Klasse 8">
-<meta property="og:description" content="Abschlussprojekt Klasse 8: Eine Klassenfahrt mit LibreOffice Calc planen – Kostenplan, Finanzierung, Diagramm und Entscheidung. Mit Bewertungsraster.">
+<meta property="og:description" content="Abschlussprojekt Klasse 8: Eine Klassenfahrt mit LibreOffice Calc planen – Kostenplan, Finanzierung, Diagramm und Entscheidung. Mit Selbstcheck.">
 <meta property="og:image" content="https://calc.herrseibert.de/vorschau.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -22,10 +22,12 @@
 <link rel="icon" href="../favicon.ico" sizes="any">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-<link rel="stylesheet" href="../assets/kurs.css?v=0c8cb06ccf">
+<link rel="stylesheet" href="../assets/kurs.css?v=b5243f7c0c">
 <script src="../assets/i18n.js?v=e2dd6b353a" data-page="k8-07-projekt-klassenfahrt" data-langs="de,en,uk,ar,ru,tr,fa,ro,sq,pl,vi,fr,es,bs"></script>
 <script src="../assets/kurs.js?v=4ec772a703"></script>
-<script src="../assets/minichart.js?v=8eed7d4abd" defer></script>
+<script src="../assets/minicalc.js?v=5ec8dedc65" defer></script>
+<script src="../assets/register.js?v=164e7bb627" defer></script>
+<script src="../assets/wdh.js?v=5e83a5da7d" defer></script>
 </head>
 <body>
 
@@ -59,7 +61,6 @@
       <span class="chip">⏱ 2 × 35 Minuten</span>
       <span class="chip">Vorwissen: Baustein 1–6</span>
     </div>
-    <p class="erklaerung">Jetzt braucht ihr alles aus Klasse 8. Ihr plant eine Klassenfahrt: Ihr rechnet die Kosten pro Person aus, vergleicht Angebote und zeigt eure Entscheidung in einem Diagramm. So eine Rechnung braucht jede echte Klassenfahrt. Das Projekt wird benotet.</p>
   </section>
 
   <!-- Calc-Wörter: kleine Wortliste (DaZ) -->
@@ -79,44 +80,120 @@
     </table>
   </details>
 
-  <!-- Auftrag -->
-  <section class="card" id="auftrag">
-    <h2><span class="step-no">🎒</span> Euer Auftrag</h2>
-    <div class="rule">Eure Klasse fährt 3 Tage weg. Ihr seid das <strong>Planungsteam</strong>.<br>Was kostet die Fahrt? Wie viel zahlt jeder selbst? Welches Ziel ist besser?</div>
-    <p class="note">Ihr arbeitet allein oder zu zweit. Die Projektdatei zeigt euch auf dem Startblatt, welche Meilensteine schon geschafft sind. Das Projekt wird <strong>benotet</strong>. Was dafür zählt, steht unten bei <a href="#bewertung">So wird bewertet</a>.</p>
-    <div class="dl">
-      <a href="../downloads/k8-07-projekt-klassenfahrt.ods" download>
-        <span class="ico" aria-hidden="true">ODS</span>
-        <span><strong>Projektdatei</strong><small>k8-07-projekt-klassenfahrt.ods</small></span>
-      </a>
-      <a class="sol" href="../downloads/k8-07-projekt-klassenfahrt-BEISPIEL.ods" download>
-        <span class="ico" aria-hidden="true">ODS</span>
-        <span><strong>Beispiel-Lösung</strong><small>zum Vergleichen nach der Abgabe</small></span>
-      </a>
+  <!-- Projektschritte als Register (register.js) -->
+  <div id="lernen">
+  <!-- 1 · Start: Bauchgefühl -->
+  <section class="card" id="problem" data-tab="Start" data-wait>
+    <h2><span class="step-no">1</span> 🚌 Drei Tage Bodensee <span class="chip">3 Min</span></h2>
+    <p class="lead">Eure Klasse fährt 3 Tage an den Bodensee. Ihr seid das <strong>Planungsteam</strong>. Mehr als <strong>250 € pro Person</strong> soll niemand zahlen. Du musst nichts eintippen.</p>
+    <div class="bild-wrap" id="bild1"></div>
+    <p><strong>Überleg:</strong> Bleibt die Fahrt unter 250 € pro Person? Was sagt dein Bauchgefühl?</p>
+    <div class="choices" id="predict">
+      <button type="button" class="choice" data-v="locker">Ja, locker.</button>
+      <button type="button" class="choice" data-v="knapp">Ja, aber nur knapp.</button>
+      <button type="button" class="choice" data-v="teuer">Nein, das wird zu teuer.</button>
     </div>
+    <p class="fb" id="fb1" aria-live="polite"></p>
+    <p class="note">🏁 In zwei Stunden plant ihr die Fahrt mit allem, was ihr in Klasse 8 gelernt habt. Dann wisst ihr es genau.</p>
   </section>
 
-  <!-- Fahrplan -->
-  <section class="card" id="fahrplan">
-    <h2><span class="step-no">1</span> Stunde 1 · Was kostet die Fahrt? <span class="chip">35 Min</span></h2>
+  <!-- 2 · Werkzeugkiste: eine Aufgabe zu jeder Lektion -->
+  <section class="card wdh" id="wdh" data-tab="Werkzeugkiste" data-wait>
+    <h2><span class="step-no">2</span> 🧰 Werkzeugkiste <span class="chip">5 Min</span></h2>
+    <p class="lead">Sechs Aufgaben, eine aus jeder Lektion. Genau das braucht ihr gleich im Projekt. Es zählt der <strong>erste</strong> Versuch.</p>
+    <div id="wdh-box"></div>
+  </section>
+
+  <!-- 3 · Stunde 1 -->
+  <section class="card" id="stunde1" data-tab="Stunde 1">
+    <h2><span class="step-no">3</span> Stunde 1 · Was kostet die Fahrt? <span class="chip">27 Min</span></h2>
+    <p class="lead">Öffnet unten die <strong>Projektdatei</strong> (Pflicht). Alles steht auf einem Blatt. Oben in der Datei seht ihr, wie viel schon stimmt.</p>
     <ul class="tasks">
       <li><span class="badge basis">Meilenstein 1</span><span><strong>Kostenplan:</strong> Gesamtkosten für jeden Posten, dann Summe und Kosten pro Person.<br><small class="note">Ihr braucht: <a href="02-erste-formeln.html">Formeln</a> · <a href="03-funktionen.html">SUMME</a> · <a href="04-ausfuellen.html">Ausfüllen</a> · <a href="05-absolute-bezuege.html">$-Anker</a></small></span></li>
       <li><span class="badge basis">Meilenstein 2</span><span><strong>Finanzierung:</strong> Was bleibt nach Zuschuss und Klassenkasse? Wie viel zahlt jeder selbst?<br><small class="note">Ihr braucht: <a href="02-erste-formeln.html">Formeln</a></small></span></li>
     </ul>
+    <p class="note">💾 Speichert die Datei am Ende der Stunde. In Stunde 2 macht ihr in derselben Datei weiter.</p>
   </section>
 
-  <section class="card">
-    <h2><span class="step-no">2</span> Stunde 2 · Zeigen und entscheiden <span class="chip">35 Min</span></h2>
+  <!-- 4 · Stunde 2 -->
+  <section class="card" id="stunde2" data-tab="Stunde 2">
+    <h2><span class="step-no">4</span> Stunde 2 · Zeigen und entscheiden <span class="chip">28 Min</span></h2>
+    <p class="lead">Weiter in derselben Projektdatei. Jetzt wird der Plan schön – und ihr seht, ob euer Bauchgefühl gestimmt hat.</p>
     <ul class="tasks">
-      <li><span class="badge basis">Meilenstein 3</span><span><strong>Diagramm &amp; Design:</strong> Den Plan übersichtlich formatieren, ein Kreisdiagramm „Wofür geht das Geld drauf?“ erstellen.<br><small class="note">Ihr braucht: <a href="01-erste-schritte.html">Formatieren</a> · <a href="06-diagramme.html">Diagramme</a></small></span></li>
-      <li><span class="badge plus">Plus</span><span><strong>Angebot B:</strong> Ein zweites Ziel durchrechnen, vergleichen und eine Empfehlung begründen.</span></li>
-      <li><span class="badge expedition">★ Expedition</span><span><strong>Was wäre, wenn …</strong> mehr oder weniger mitfahren? Unten könnt ihr es schon ausprobieren. (<a href="#freiwillig">ganz unten</a>)</span></li>
+      <li><span class="badge basis">Meilenstein 3</span><span><strong>Diagramm &amp; Design:</strong> Ein Kreisdiagramm „Wofür geht das Geld drauf?“, zwei Fragen dazu, den Plan übersichtlich formatieren.<br><small class="note">Ihr braucht: <a href="01-erste-schritte.html">Formatieren</a> · <a href="06-diagramme.html">Diagramme</a></small></span></li>
+      <li><span class="badge plus">Plus</span><span><strong>Angebot B:</strong> Der Bayerische Wald als zweites Ziel. Durchrechnen, vergleichen und eine Empfehlung begründen.</span></li>
     </ul>
+    <div class="btn-row"><button class="btn secondary" type="button" id="aufloesen">🎯 Hat mein Bauchgefühl gestimmt?</button></div>
+    <p class="fb" id="fb3" aria-live="polite"></p>
   </section>
 
-  <!-- Spickzettel -->
-  <section class="card" id="spick">
-    <h2><span class="step-no">💡</span> Spickzettel</h2>
+  <!-- 5 · Selbstcheck -->
+  <section class="card" id="selbst" data-tab="Selbstcheck" data-wait>
+    <h2><span class="step-no">5</span> Selbstcheck <span class="chip">5 Min</span></h2>
+    <p class="lead">Wo steht ihr? Klickt in jeder Zeile an, was auf euer Ergebnis passt. Seid ehrlich – so seht ihr, was noch fehlt.</p>
+    <div class="tbl-scroll">
+      <table class="plain rubrik" id="rubrik">
+        <thead><tr><th>Kriterium</th><th>★ Anfänger</th><th>★★ Könner</th><th>★★★ Profi</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Formeln</strong></td><td>einige Ergebnisse stimmen</td><td>alle Ergebnisse stimmen</td><td>überall Zellbezüge, keine getippten Zahlen</td></tr>
+          <tr><td><strong>SUMME &amp; Ausfüllen</strong></td><td>Summe per Hand addiert</td><td>SUMME benutzt</td><td>eine Formel geschrieben und ausgefüllt</td></tr>
+          <tr><td><strong>$-Anker</strong></td><td>Teilnehmerzahl als Zahl getippt</td><td>Bezug auf B2</td><td><code>$B$2</code>, der Test „23 Teilnehmende“ klappt</td></tr>
+          <tr><td><strong>Gestaltung</strong></td><td>kaum formatiert</td><td>Währung und Überschrift</td><td>übersichtlich wie eine Präsentation</td></tr>
+          <tr><td><strong>Diagramm</strong></td><td>Diagramm vorhanden</td><td>passender Typ und Titel</td><td>mit Prozenten, richtig abgelesen</td></tr>
+          <tr class="plus-zeile"><td><strong>Entscheidung</strong> <span class="badge plus">Plus</span></td><td>Ziel genannt</td><td>mit Zahlen begründet</td><td>Zahlen und weitere Gründe abgewogen</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="fb" id="fb4" aria-live="polite"></p>
+    <div class="btn-row"><button class="btn secondary" type="button" onclick="window.print()">🖨 Raster drucken</button></div>
+  </section>
+  </div>
+
+  <!-- In Calc: Pflicht, Plus, Freiwillig – eine Aufgabe = eine Datei mit FERTIG-Feld -->
+  <section class="card calc-block" id="ueben">
+    <h2><span class="step-no">6</span> Jetzt in LibreOffice Calc <span class="chip">2 × 27 Min</span></h2>
+    <p class="lead">Jede Aufgabe ist eine eigene Datei. Oben in der Datei steht <strong>✔ FERTIG!</strong>, wenn alles stimmt. Zeig es deiner Lehrkraft.</p>
+    <h3 class="sub"><span class="badge basis">Pflicht</span> Das machen alle</h3>
+    <div class="dl">
+      <a href="../downloads/k8-07-projekt-klassenfahrt-1.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Projektdatei · Klassenfahrt Bodensee</strong><small>k8-07-projekt-klassenfahrt-1.ods</small></span>
+      </a>
+      <a class="sol" href="../downloads/k8-07-projekt-klassenfahrt-1-LOESUNG.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Lösung</strong><small>Erst selbst probieren, dann vergleichen!</small></span>
+      </a>
+    </div>
+    <h3 class="sub"><span class="badge plus">Plus</span> Nur wenn du mit Pflicht fertig bist</h3>
+    <div class="dl plus">
+      <a href="../downloads/k8-07-projekt-klassenfahrt-2.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Angebot B · Bayerischer Wald</strong><small>k8-07-projekt-klassenfahrt-2.ods</small></span>
+      </a>
+      <a class="sol" href="../downloads/k8-07-projekt-klassenfahrt-2-LOESUNG.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Lösung</strong><small>Erst selbst probieren, dann vergleichen!</small></span>
+      </a>
+    </div>
+
+    <div class="frei-box" id="freiwillig">
+      <h3 class="frei-titel"><span class="badge expedition">Freiwillig</span> Für alle, die mehr wollen</h3>
+      <div class="dl frei">
+        <a href="../downloads/k8-07-projekt-klassenfahrt-mehr-was-waere-wenn.ods" download>
+          <span class="ico" aria-hidden="true">ODS</span>
+          <span><strong>★ Expedition: Was wäre, wenn mehr mitfahren?</strong><small>k8-07-projekt-klassenfahrt-mehr-was-waere-wenn.ods</small></span>
+        </a>
+        <a class="sol" href="../downloads/k8-07-projekt-klassenfahrt-mehr-was-waere-wenn-LOESUNG.ods" download>
+          <span class="ico" aria-hidden="true">ODS</span>
+          <span><strong>Lösung</strong><small>Erst selbst probieren, dann vergleichen!</small></span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Merke = Spickzettel -->
+  <section class="card merke print-keep" id="merke">
+    <h2>💡 Spickzettel</h2>
     <div class="tbl-scroll">
       <table class="plain">
         <thead><tr><th>Ich will …</th><th>So geht's</th><th>Baustein</th></tr></thead>
@@ -130,48 +207,8 @@
         </tbody>
       </table>
     </div>
+    <div class="btn-row"><button class="btn secondary" type="button" onclick="window.print()">🖨 Spickzettel drucken</button></div>
   </section>
-
-  <!-- Expedition-Vorschau -->
-  <!-- Bewertung -->
-  <section class="card print-keep" id="bewertung">
-    <h2><span class="step-no">✓</span> So wird bewertet</h2>
-    <p class="lead">Schaut vorher, was zählt. Kreuzt am Ende selbst an, wo ihr steht.</p>
-    <div class="tbl-scroll">
-      <table class="plain">
-        <thead><tr><th>Kriterium</th><th>★ Anfänger</th><th>★★ Könner</th><th>★★★ Profi</th></tr></thead>
-        <tbody>
-          <tr><td><strong>Formeln</strong></td><td>einige Ergebnisse stimmen</td><td>alle Ergebnisse stimmen</td><td>überall Zellbezüge, keine getippten Zahlen</td></tr>
-          <tr><td><strong>SUMME &amp; Ausfüllen</strong></td><td>Summe per Hand addiert</td><td>SUMME benutzt</td><td>eine Formel geschrieben und ausgefüllt</td></tr>
-          <tr><td><strong>$-Anker</strong></td><td>Teilnehmerzahl als Zahl getippt</td><td>Bezug auf B2</td><td><code>$B$2</code>, der Test „23 Teilnehmende“ klappt</td></tr>
-          <tr><td><strong>Gestaltung</strong></td><td>kaum formatiert</td><td>Währung und Überschrift</td><td>übersichtlich wie eine Präsentation</td></tr>
-          <tr><td><strong>Diagramm</strong></td><td>Diagramm vorhanden</td><td>passender Typ und Titel</td><td>mit Prozenten, richtig abgelesen</td></tr>
-          <tr><td><strong>Entscheidung</strong> <span class="badge plus">Plus</span></td><td>Ziel genannt</td><td>mit Zahlen begründet</td><td>Zahlen und weitere Gründe abgewogen</td></tr>
-        </tbody>
-      </table>
-    </div>
-    <p class="note">Punkte: ★ = 1, ★★ = 2, ★★★ = 3 je Zeile. Ohne Plus gibt es höchstens 15 Punkte, mit Plus 18.</p>
-    <div class="btn-row"><button class="btn secondary" type="button" onclick="window.print()">🖨 Raster drucken</button></div>
-  </section>
-
-  <!-- Freiwillig: Üben + ★ Expedition -->
-  <section class="card frei" id="freiwillig">
-    <h2><span class="step-no">+</span> Freiwillig <span class="badge expedition">für alle, die mehr wollen</span></h2>
-    <h3 class="sub"><span class="badge expedition">★ Expedition</span> Was wäre, wenn …?</h3>
-    <p class="lead">Der Bus kostet immer <strong>1.450 €</strong>, egal wie viele mitfahren. Alles andere kostet <strong>186,50 € pro Person</strong>. Was heißt das für den Preis pro Kopf?</p>
-    <div class="slider">
-      <label for="anzahl"><strong class="t">Teilnehmende:</strong> <span id="anzahlval">25</span></label>
-      <input type="range" id="anzahl" min="15" max="30" step="1" value="25">
-    </div>
-    <div class="rule" id="preis">244,50 € pro Person</div>
-    <div class="chart-box" id="chartx"></div>
-    <p class="note">In der Projektdatei rechnet ihr diese Tabelle selbst aus, mit einer einzigen Formel und dem $-Anker.</p>
-  </section>
-
-  <nav class="pager" aria-label="Weiter im Lernpfad">
-    <a href="06-diagramme.html">← 6 · Diagramme</a>
-    <a href="../k9/01-fehlerdetektiv.html">Klasse 9 · Fehlerdetektiv →</a>
-  </nav>
 </main>
 
 <footer>
@@ -182,28 +219,121 @@
 
 <script>
 document.addEventListener("DOMContentLoaded", () => {
+  const { feedback, store, bild } = window.Kurs;
   const T = (x) => (window.T ? window.T(x) : x);
-  const BUS = 1450, PP = 186.5;
-  const eur = (x) => x.toLocaleString("de-DE", { style: "currency", currency: "EUR" });
-  const ns = Array.from({ length: 16 }, (_, i) => 15 + i);
-  const slider = document.getElementById("anzahl");
-  const draw = () => {
-    const n = Number(slider.value);
-    document.getElementById("anzahlval").textContent = n;
-    const p = (BUS + PP * n) / n;
-    document.getElementById("preis").innerHTML = T(`<strong>${eur(p)}</strong> pro Person`) +
-      (p < 250 ? T(" · unter 250 € 🎉") : "");
-    MiniChart.render(document.getElementById("chartx"), {
-      type: "line", title: T("Preis pro Person"), yMin: 0, yTitle: "€", valueLabels: false,
-      labels: ns.map((x) => (x % 5 === 0 || x === n ? String(x) : "")),
-      values: ns.map((x) => Math.round((BUS + PP * x) / x)),
-    });
-    const dots = document.querySelectorAll("#chartx circle");
-    if (dots[n - 15]) { dots[n - 15].setAttribute("r", 9); dots[n - 15].setAttribute("fill", "var(--ch2)"); }
+
+  /* ---------- 1 · Start: Bauchgefühl (Auflösung in Stunde 2) ---------- */
+  const fb1 = document.getElementById("fb1");
+  const predict = document.getElementById("predict");
+  const BKEY = "calc-k8-07-bauch";
+  bild(document.getElementById("bild1"), { cols: 2, rows: 8,
+    cells: { A1: "Teilnehmende", B1: 25, A2: "Posten", B2: "Preis",
+             A3: "Busfahrt (für alle zusammen)", B3: "1.450,00 €", A4: "Unterkunft (3 Nächte)", B4: "84,00 € pro Person",
+             A5: "Verpflegung", B5: "66,00 € pro Person", A6: "Kletterwald", B6: "22,00 € pro Person",
+             A7: "Zeppelin-Museum", B7: "8,50 € pro Person", A8: "Stadtführung", B8: "6,00 € pro Person" },
+    styles: { A1: "label", A2: "head", B2: "head", B1: "num", B3: "num", B4: "num", B5: "num", B6: "num", B7: "num", B8: "num" } });
+  const zeigeWahl = (v) => {
+    predict.querySelectorAll(".choice").forEach((x) => { x.disabled = true; x.classList.toggle("picked", x.dataset.v === v); });
   };
-  slider.addEventListener("input", draw);
-  draw();
-  document.addEventListener("i18n-ready", draw);
+  predict.addEventListener("click", (ev) => {
+    const b = ev.target.closest(".choice");
+    if (!b || b.disabled) return;
+    store.set(BKEY, b.dataset.v);
+    zeigeWahl(b.dataset.v);
+    Register.done("problem");
+    feedback(fb1, T("Gemerkt! Ob du recht hast, rechnet ihr in der Projektdatei selbst aus. In Stunde 2 löst ihr es hier auf."), "ok");
+  });
+  if (store.get(BKEY)) zeigeWahl(store.get(BKEY));
+
+  /* ---------- 4 · Stunde 2: Auflösung ---------- */
+  document.getElementById("aufloesen").addEventListener("click", () => {
+    const v = store.get(BKEY);
+    const fakt = T("Mit allen Formeln kommt ihr auf <strong>244,50 € pro Person</strong>. Das ist unter 250 € – aber nur ganz knapp.");
+    const satz = v === "knapp" ? T("✔ Dein Bauchgefühl war richtig!")
+      : v === "locker" ? T("Du hast „locker“ geschätzt. Es sind nur 5,50 € Luft – gut, dass ihr nachgerechnet habt!")
+      : v === "teuer" ? T("Du hast „zu teuer“ geschätzt. Es passt doch – aber nur knapp. Rechnen schlägt Raten!")
+      : T("Du hast noch nicht geschätzt.");
+    feedback(document.getElementById("fb3"), satz + " " + fakt + " " +
+      T("Habt ihr in C13 etwas anderes? Dann prüft eure Formeln mit dem FERTIG-Feld."), v === "knapp" ? "ok" : "info");
+  });
+
+  /* ---------- 5 · Selbstcheck: Raster zum Anklicken ---------- */
+  const rubrik = document.getElementById("rubrik");
+  const fb4 = document.getElementById("fb4");
+  const wahl = {};
+  const zeilen = [...rubrik.tBodies[0].rows];
+  zeilen.forEach((tr, i) => {
+    [...tr.cells].slice(1).forEach((td, k) => {
+      td.classList.add("waehlbar");
+      td.tabIndex = 0;
+      td.setAttribute("role", "button");
+      const pick = () => {
+        [...tr.cells].forEach((x) => x.classList.remove("on"));
+        td.classList.add("on");
+        wahl[i] = k + 1;
+        auswerten();
+      };
+      td.addEventListener("click", pick);
+      td.addEventListener("keydown", (ev) => { if (ev.key === "Enter" || ev.key === " ") { ev.preventDefault(); pick(); } });
+    });
+  });
+  function auswerten() {
+    const pflicht = zeilen.slice(0, 5).every((_, i) => wahl[i]);
+    if (!pflicht) { feedback(fb4, T("<strong>Noch nicht fertig:</strong> Wählt in jeder Zeile ohne Plus ein Feld."), "info"); return; }
+    const punkte = Object.values(wahl).reduce((a, b) => a + b, 0);
+    const max = wahl[5] ? 18 : 15;
+    const schwach = zeilen.slice(0, 5).map((tr, i) => (wahl[i] === 1 ? tr.cells[0].textContent.trim() : null)).filter(Boolean);
+    feedback(fb4, T(`Ihr kommt auf <strong>${punkte} von ${max}</strong> Sternen.`) + " " +
+      (schwach.length ? T("Hier lohnt sich noch ein Blick:") + " " + schwach.map(T).join(", ") + "." : T("Stark! Zeigt euer Ergebnis eurer Lehrkraft.")), "ok");
+    Register.done("selbst");
+  }
+});
+</script>
+<script>
+/* 2 · Werkzeugkiste – eine Aufgabe zu jeder Lektion, am Ende die Liste zum Wiederholen */
+document.addEventListener("DOMContentLoaded", () => {
+  Wdh(document.getElementById("wdh-box"), [
+    { type: "wahl", href: "01-erste-schritte.html", title: "1 · Erste Schritte",
+      q: "Die Busfahrt kostet 1.450 €. Was tippst du in die Zelle?",
+      options: ["<code>1450</code>", "<code>1450 €</code>", "<code>1.450 Euro</code>"], right: 0,
+      why: "Nur die Zahl. Das € kommt beim Formatieren dazu.",
+      miss: [null, "Mit € getippt wird es Text. Das € kommt beim Formatieren dazu.", "Ein Wort in der Zelle macht alles zu Text."] },
+    { type: "tippen", href: "02-erste-formeln.html", title: "2 · Erste Formeln",
+      q: "Wie viel kostet der Kletterwald für alle? Rechne in C2.",
+      table: { cols: 3, rows: 2, cells: { A1: "Teilnehmende", B1: "Preis", C1: "Gesamt", A2: 25, B2: 22 },
+        styles: { A1: "head", B1: "head", C1: "head" }, formats: { B: "eur", C: "eur" } },
+      cell: "C2", solution: "=A2*B2", check: Wdh.checks.formel({ refs: ["A2", "B2"], value: 550 }),
+      why: "Teilnehmende mal Preis: 25 · 22 € = 550 €." },
+    { type: "tippen", href: "03-funktionen.html", title: "3 · Funktionen",
+      q: "Zähle in B5 alle Kosten zusammen. Nimm eine <strong>Funktion</strong>.",
+      table: { cols: 2, rows: 5, cells: { A1: "Posten", B1: "Kosten", A2: "Bus", B2: 1450, A3: "Unterkunft", B3: 2100, A4: "Essen", B4: 1650, A5: "zusammen" },
+        styles: { A1: "head", B1: "head", A5: "label" }, formats: { B: "eur" } },
+      cell: "B5", solution: "=SUMME(B2:B4)", check: Wdh.checks.funktion({ fn: "SUMME", en: "SUM", value: 5200 }),
+      why: "SUMME zählt den ganzen Bereich von B2 bis B4 zusammen." },
+    { type: "wahl", href: "04-ausfuellen.html", title: "4 · Ausfüllen",
+      q: "In C6 steht <code>=B6*D6</code>. Du ziehst nach unten bis C10. Was steht in C9?",
+      options: ["<code>=B9*D9</code>", "<code>=B6*D6</code>", "<code>=B10*D10</code>"], right: 0,
+      why: "Drei Zeilen tiefer → beide Zeilennummern zählen um 3 weiter: 6 → 9.",
+      miss: [null, "Beim Ziehen wandert die Formel mit. Sie bleibt nicht gleich.", "C10 wäre vier Zeilen tiefer. C9 ist drei Zeilen tiefer."] },
+    { type: "wahl", href: "05-absolute-bezuege.html", title: "5 · Absolute Bezüge",
+      q: "Die Teilnehmerzahl steht nur in <code>B2</code>. Welche Formel in C6 kannst du nach unten ziehen?",
+      options: ["<code>=B6*B2</code>", "<code>=B6*$B$2</code>", "<code>=$B$6*$B$2</code>"], right: 1,
+      why: "B6 soll mitwandern, B2 nicht. Darum bekommt nur B2 den Anker.",
+      miss: ["Beim Ziehen wird aus B2 dann B3, B4 … – und dort steht keine Teilnehmerzahl.", null, "Mit <code>$B$6</code> rechnet jede Zeile mit dem Preis aus Zeile 6."] },
+    { type: "wahl", href: "06-diagramme.html", title: "6 · Diagramme",
+      q: "Ihr wollt zeigen: Wofür geht das Geld drauf? Welches Diagramm passt?",
+      options: ["Kreis", "Linie", "gar keins"], right: 0,
+      why: "Alle Kosten zusammen sind das Ganze. Anteile vom Ganzen zeigt der Kreis.",
+      miss: [null, "Eine Linie zeigt einen Verlauf über die Zeit. Hier gibt es keine Zeit.", "Ein Diagramm zeigt auf einen Blick, welcher Posten am meisten kostet."] },
+  ], { mode: "diagnose", key: "k8-07-kiste", allGood: "🏆 Eure Werkzeugkiste ist voll. Los geht's mit dem Projekt!",
+       tip: "Schaut euch dort das Merke an. Den Spickzettel findet ihr ganz unten.",
+       onDone: () => Register.done("wdh") });
+});
+</script>
+<script>
+/* Register erst bauen, wenn alle Übungen fertig aufgebaut sind */
+document.addEventListener("DOMContentLoaded", () => {
+  Register(document.getElementById("lernen"), { key: "k8-07", after: "ueben", nr: "8.7" });
 });
 </script>
 </body>
