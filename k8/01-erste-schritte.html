@@ -26,6 +26,8 @@
 <script src="../assets/i18n.js?v=e2dd6b353a" data-page="k8-01-erste-schritte" data-langs="de,en,uk,ar,ru,tr,fa,ro,sq,pl,vi,fr,es,bs"></script>
 <script src="../assets/kurs.js?v=4ec772a703"></script>
 <script src="../assets/register.js?v=164e7bb627" defer></script>
+<script src="../assets/anim.js?v=01869e7fce" defer></script>
+<script src="../assets/spiel.js?v=3c16c9bae5" defer></script>
 <script src="../assets/minicalc.js?v=5ec8dedc65" defer></script>
 </head>
 <body>
@@ -60,7 +62,6 @@
       <span class="chip">⏱ ca. 35 Minuten</span>
       <span class="chip">Vorwissen: keins</span>
     </div>
-    <p class="erklaerung">Eine Tabelle besteht aus vielen Kästchen. Jedes Kästchen heißt Zelle und hat eine Adresse, zum Beispiel <code>C4</code>. Hier lernst du, Zellen zu finden und Text und Zahlen richtig einzutippen. Das brauchst du für alles, was danach kommt. Tabellen wie diese gibt es in fast jedem Beruf.</p>
   </section>
 
   <!-- Calc-Wörter: kleine Wortliste (DaZ) -->
@@ -83,21 +84,19 @@
   <!-- Lernschritte als Register (register.js) -->
   <div id="lernen">
   <!-- 1 · Zellen-Jagd -->
-  <section class="card" id="problem" data-tab="Zellen-Jagd" data-wait>
+  <section class="card" id="problem" data-tab="Start" data-wait>
     <h2><span class="step-no">1</span> Zellen-Jagd <span class="chip">5 Min</span></h2>
     <div id="calc1"></div>
     <p class="lead">Eine Tabelle ist wie das Spielfeld bei „Schiffe versenken“: Jedes Kästchen hat eine Adresse. Findest du sie?</p>
     <p><strong class="t">Klick auf:</strong> <span class="target" id="target">C4</span> <span class="note t" id="round">Runde 1 von 6</span></p>
     <p class="fb" id="fb1" aria-live="polite"></p>
+    <p class="note">🏁 Heute findest du dich in Calc zurecht: Adressen lesen, Text und Zahlen richtig eintippen. Am Ende des Lernblocks wartet ein Minispiel auf dich.</p>
   </section>
 
   <!-- 2 · Erklärung -->
-  <section class="card" id="erklaerung" data-tab="Aufbau">
-    <h2><span class="step-no">2</span> So ist Calc aufgebaut <span class="chip">5 Min</span></h2>
-    <figure class="video">
-      <video controls playsinline muted preload="metadata" src="../videos/k8-01-erste-schritte.mp4"></video>
-      <figcaption><strong>Kurzvideo:</strong> Calc in 60 Sekunden</figcaption>
-    </figure>
+  <section class="card" id="erklaerung" data-tab="Aufbau" data-wait>
+    <h2><span class="step-no">2</span> So ist Calc aufgebaut <span class="chip">6 Min</span></h2>
+    <div id="anim1"></div>
     <div class="rule">Jede Zelle hat eine <strong>Adresse</strong>:<br>erst die <strong>Spalte</strong> (Buchstabe), dann die <strong>Zeile</strong> (Zahl). → <code>C4</code></div>
 
     <div class="ui" aria-label="Schema des Calc-Fensters">
@@ -172,8 +171,15 @@
   <!-- 6 · Kurz-Check -->
   <section class="card" id="check" data-tab="Kurz-Check" data-wait>
     <h2><span class="step-no">6</span> Kurz-Check <span class="chip">5 Min</span></h2>
-    <p class="lead">Vier Fragen. Hast du es verstanden? Dann geht es weiter in Calc.</p>
+    <p class="lead">Vier Fragen. Hast du es verstanden? Dann wartet das Minispiel.</p>
     <div id="quiz"></div>
+  </section>
+
+  <!-- ★ · Belohnung -->
+  <section class="card" id="spiel" data-tab="Spiel">
+    <h2><span class="step-no">★</span> Minispiel <span class="chip">5 Min</span></h2>
+    <p class="lead">Geschafft! Du hast <strong>5 Minuten</strong> Spielzeit. Danach geht es in Calc weiter.</p>
+    <div id="spiel1"></div>
   </section>
   </div>
 
@@ -181,6 +187,11 @@
   <section class="card calc-block" id="ueben">
     <h2><span class="step-no">7</span> Jetzt in LibreOffice Calc <span class="chip">15 Min</span></h2>
     <p class="lead">Jede Aufgabe ist eine eigene Datei. Oben in der Datei steht <strong>✔ FERTIG!</strong>, wenn alles stimmt. Zeig es deiner Lehrkraft.</p>
+    <h3 class="sub">🎬 So geht es in Calc</h3>
+    <figure class="video">
+      <video controls playsinline muted preload="metadata" src="../videos/k8-01-erste-schritte.mp4"></video>
+      <figcaption><strong>Kurzvideo:</strong> Calc in 60 Sekunden</figcaption>
+    </figure>
     <h3 class="sub"><span class="badge basis">Pflicht</span> Das machen alle</h3>
     <div class="dl">
       <a href="../downloads/k8-01-erste-schritte-1.ods" download>
@@ -319,6 +330,25 @@ document.addEventListener("DOMContentLoaded", () => {
     }
   });
 
+  /* ---------- 2 · Erklär-Animation: dasselbe Spielfeld wie bei der Zellen-Jagd ---------- */
+  Anim(document.getElementById("anim1"), {
+    calc: { cols: 6, rows: 7, select: "A1", decimal: "comma" },
+    intro: "Schau zu: Wie findest du eine Zelle – und wie tippst du etwas hinein? Klick auf Start.",
+    steps: [
+      { say: "Klick auf eine Zelle: Sie bekommt einen Rahmen. Oben links im <strong>Namenfeld</strong> steht ihre Adresse: <code>C4</code>.",
+        run: async (h) => { h.select("C4"); h.flash(["C4"]); await h.wait(900); } },
+      { say: "Erst die <strong>Spalte</strong> (Buchstabe C), dann die <strong>Zeile</strong> (Zahl 4).",
+        run: async (h) => { h.flash(["C1", "C2", "C3", "C5", "C6", "C7"]); await h.wait(900); h.flash(["A4", "B4", "D4", "E4", "F4"]); await h.wait(900); } },
+      { say: "Jetzt wird getippt. Was du tippst, steht auch oben in der <strong>Eingabezeile</strong>. Mit <kbd>Enter</kbd> ist es fertig.",
+        run: async (h) => { await h.type("A2", "Brezel"); } },
+      { say: "Text steht in der Zelle <strong>links</strong>.",
+        run: async (h) => { h.flash(["A2"]); await h.wait(700); } },
+      { say: "Jetzt ein Preis in B2: nur die Zahl, mit <strong>Komma</strong> und ohne €. Zahlen stehen <strong>rechts</strong>. 🎉",
+        run: async (h) => { await h.type("B2", "0,85"); } },
+    ],
+    onDone: () => Register.done("erklaerung"),
+  });
+
   /* ---------- 5 · Ausprobieren ---------- */
   const fb2 = document.getElementById("fb2");
   const calc2 = new MiniCalc(document.getElementById("calc2"), {
@@ -369,7 +399,7 @@ document.addEventListener("DOMContentLoaded", () => {
   });
 
   /* ---------- 5 · Quiz ---------- */
-  quiz(document.getElementById("quiz"), [
+  const check = [
     { q: "Die Zelle liegt in der 4. Spalte und in der 7. Zeile. Wie heißt sie?",
       options: ["<code>7D</code>", "<code>G4</code>", "<code>D7</code>"], right: 2,
       why: "Erst der Buchstabe der Spalte, dann die Zahl der Zeile.",
@@ -386,7 +416,26 @@ document.addEventListener("DOMContentLoaded", () => {
       options: ["<kbd>Tab</kbd>", "<kbd>Enter</kbd>", "<kbd>Leertaste</kbd>"], right: 0,
       why: "Tab geht nach rechts, Enter nach unten.",
       miss: [null, "Enter springt nach unten.", "Die Leertaste schreibt ein Leerzeichen in die Zelle. Sie springt nicht weiter."] },
-  ], { onDone: () => Register.done("check") });
+  ];
+  quiz(document.getElementById("quiz"), check, { onDone: () => Register.done("check") });
+
+  /* ---------- ★ · Minispiel als Belohnung ---------- */
+  // Rettungsfragen: der Kurz-Check plus neue Fragen zur Lektion
+  const rettung = check.concat([
+    { q: "Wo siehst du die Adresse der Zelle, die du gerade angeklickt hast?",
+      options: ["Oben links im Namenfeld", "In der Eingabezeile", "Unten am Tabellenreiter"], right: 0,
+      why: "Das Namenfeld oben links zeigt immer die Adresse, z. B. C4." },
+    { q: "Du tippst <code>0.85</code> mit Punkt. Was passiert?",
+      options: ["Calc speichert es als Text. Es steht links.", "Calc rechnet ganz normal damit.", "Calc zeigt <code>###</code>."], right: 0,
+      why: "Im deutschen Calc schreibst du ein Komma: <code>0,85</code>." },
+    { q: "Wohin gehört die Einheit km/h?",
+      options: ["In die Überschrift: <code>Tempo in km/h</code>", "In jede Zelle hinter die Zahl", "Nirgends, sie ist egal."], right: 0,
+      why: "In den Zellen stehen nur Zahlen. Dann kann Calc damit rechnen." },
+    { q: "Die Zelle zeigt <strong>1</strong>, oben in der Eingabezeile steht <code>0,85</code>. Warum?",
+      options: ["Die Zelle zeigt keine Nachkommastelle. Gespeichert ist 0,85.", "Calc hat falsch gerechnet.", "In der Zelle steht wirklich 1."], right: 0,
+      why: "Die Zelle rundet nur die Anzeige. Mit „Nachkommastelle hinzufügen“ siehst du die Cent." },
+  ]);
+  Spiel(document.getElementById("spiel1"), { key: "k8-01", minuten: 5, nachfuellen: "check", after: "ueben", fragen: rettung });
 
   /* ---------- 4 · Wohin mit der Einheit? ---------- */
   const fbAuf = document.getElementById("fbAuf");
