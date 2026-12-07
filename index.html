@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Calc-Kurs · Tabellenkalkulation lernen</title>
-<meta name="description" content="Freier Lernpfad (OER) für LibreOffice Calc – Schritt für Schritt, mit Übungsdateien, Selbstkontrolle und Sprachhilfe in 13 Sprachen. Entwickelt für Klasse 8 und 9, geeignet für alle.">
+<meta name="description" content="Freier Lernpfad (OER) für LibreOffice Calc – Schritt für Schritt, mit Übungsdateien, Selbstkontrolle und Sprachhilfe in 13 Sprachen. Entwickelt für Klasse 8 bis 10, geeignet für alle.">
 <link rel="canonical" href="https://calc.herrseibert.de/">
 <!-- vorschau -->
 <meta property="og:type" content="website">
@@ -12,7 +12,7 @@
 <meta property="og:locale" content="de_DE">
 <meta property="og:url" content="https://calc.herrseibert.de/">
 <meta property="og:title" content="Calc-Kurs · Tabellenkalkulation lernen">
-<meta property="og:description" content="Freier Lernpfad (OER) für LibreOffice Calc – Schritt für Schritt, mit Übungsdateien, Selbstkontrolle und Sprachhilfe in 13 Sprachen. Entwickelt für Klasse 8 und 9, geeignet für alle.">
+<meta property="og:description" content="Freier Lernpfad (OER) für LibreOffice Calc – Schritt für Schritt, mit Übungsdateien, Selbstkontrolle und Sprachhilfe in 13 Sprachen. Entwickelt für Klasse 8 bis 10, geeignet für alle.">
 <meta property="og:image" content="https://calc.herrseibert.de/vorschau.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -22,9 +22,9 @@
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="stylesheet" href="assets/kurs.css?v=b5243f7c0c">
+<link rel="stylesheet" href="assets/kurs.css?v=2ffaf5a38b">
 <script src="assets/i18n.js?v=e2dd6b353a" data-page="index" data-langs="de,en,uk,ar,ru,tr,fa,ro,sq,pl,vi,fr,es,bs"></script>
-<script src="assets/kurs.js?v=4ec772a703"></script>
+<script src="assets/kurs.js?v=248cd96a78"></script>
 <script src="assets/start.js?v=2bb21b0843"></script>
 <style>
   .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; margin-top: 10px; }
@@ -35,9 +35,12 @@
   .unit small { display: block; color: var(--muted); }
   .unit.soon { opacity: .6; }
   /* Zusatzmodule: lila wie die Expeditionen */
-  #zusatz .unit { border-color: color-mix(in srgb, var(--expedition) 45%, var(--line)); }
-  #zusatz a.unit:hover { border-color: var(--expedition); }
-  #zusatz a.unit .no { background: var(--expedition); }
+  .wik-block, .frei-block { scroll-margin-top: 70px; margin-top: 26px; padding-top: 18px; border-top: 2px dashed color-mix(in srgb, var(--c) 45%, var(--line)); }
+  .wik-block h3, .frei-block h3 { margin: 0 0 4px; color: var(--c); font-size: 19px; }
+  .wik-tag { display: inline-block; margin-inline-start: 6px; padding: 1px 8px; border-radius: 999px; background: var(--c); color: #fff; font-size: 12.5px; vertical-align: 2px; }
+  .wik-block .unit, .frei-block .unit { border-color: color-mix(in srgb, var(--c) 45%, var(--line)); }
+  .wik-block a.unit .no, .frei-block a.unit .no { background: var(--c); }
+  #jg-k10 > .wik-block:first-of-type { margin-top: 8px; padding-top: 0; border-top: 0; }
   /* Reiter: Klasse 8 · Klasse 9 · ★ Mehr. Ohne JavaScript stehen alle Blöcke untereinander (auch für Suchmaschinen). */
   .jg-tabs { --band: var(--navy); position: sticky; top: 0; z-index: 20; display: flex; align-items: flex-end; gap: 5px;
     margin: 26px 0 0; padding: 8px 8px 0; border-radius: 14px 14px 0 0; background: var(--band);
@@ -118,15 +121,16 @@
   /* ---------- Lektionskarten mit Bild ---------- */
   #jg-k8 { --c: var(--basis); }
   #jg-k9 { --c: var(--accent); }
-  #zusatz { --c: var(--expedition); }
+  .wik-block { --c: var(--wik); }
+  .frei-block { --c: var(--expedition); }
   .unit { position: relative; min-height: 76px; padding-inline-start: 80px; align-items: center; transition: transform .12s, box-shadow .12s, border-color .12s; }
   a.unit:hover { border-color: var(--c); transform: translateY(-2px); box-shadow: var(--shadow); }
   .unit::before, .unit::after { content: ""; position: absolute; inset-inline-start: 12px; top: 50%; width: 52px; height: 52px; margin-top: -26px; border-radius: 14px; }
   .unit::before { background: color-mix(in srgb, var(--c) 13%, var(--surface)); }
   .unit::after { background: var(--c); -webkit-mask: var(--ico) center / 30px no-repeat; mask: var(--ico) center / 30px no-repeat; }
-  .unit .no, a.unit .no, #zusatz a.unit .no { position: absolute; inset-inline-start: 5px; top: 50%; margin-top: 11px; z-index: 1; width: auto; min-width: 22px; height: 22px;
+  .unit .no, a.unit .no, .wik-block a.unit .no, .frei-block a.unit .no { position: absolute; inset-inline-start: 5px; top: 50%; margin-top: 11px; z-index: 1; width: auto; min-width: 22px; height: 22px;
     padding: 0 5px; border-radius: 11px; font-size: 12.5px; background: var(--c); color: var(--surface); border: 2px solid var(--surface); box-sizing: content-box; }
-  #zusatz a.unit .no { font-size: 11px; }
+  .wik-block a.unit .no, .frei-block a.unit .no { font-size: 11px; }
   .unit strong { font-size: 16.5px; }
   .unit.spiel strong::after { content: " 🎮"; font-size: 14px; }
   /* Fortschritt (nur wenn der Browser sich etwas gemerkt hat) */
@@ -176,7 +180,7 @@
       <h1>Tabellenkalkulation lernen – Schritt für Schritt</h1>
       <p class="lead">Calc rechnet für dich – du musst ihm nur sagen, wie. Hier lernst du das Schritt für Schritt: mit Übungen im Browser und Übungsdateien, die dir selbst zeigen, ob du richtig liegst.</p>
       <div class="chips">
-        <span class="chip">Klasse 8 und 9</span>
+        <span class="chip">Klasse 8 bis 10</span>
         <span class="chip">läuft im Browser, auch am Handy</span>
         <span class="chip">🎮 Minispiel als Belohnung</span>
       </div>
@@ -211,7 +215,7 @@
     <span role="tablist" aria-label="Klassen" style="display:contents">
     <button class="jg-tab" type="button" role="tab" data-jg="k8"><span class="voll">Klasse </span>8</button>
     <button class="jg-tab" type="button" role="tab" data-jg="k9"><span class="voll">Klasse </span>9</button>
-    <button class="jg-tab mehr" type="button" role="tab" data-jg="mehr">★ <span class="voll">Mehr</span></button>
+    <button class="jg-tab" type="button" role="tab" data-jg="k10"><span class="voll">Klasse </span>10</button>
     </span>
   </nav>
 
@@ -225,6 +229,15 @@
       <a class="unit spiel" data-ico="anker" data-key="k8-05" href="k8/05-absolute-bezuege.html"><span class="no">5</span><span><strong>Absolute Bezüge</strong><small>Das $ als Anker</small></span></a>
       <a class="unit" data-ico="diagramm" data-key="k8-06" href="k8/06-diagramme.html"><span class="no">6</span><span><strong>Diagramme</strong><small>Das passende Diagramm wählen</small></span></a>
       <a class="unit" data-ico="bus" data-key="k8-07" href="k8/07-projekt-klassenfahrt.html"><span class="no">7–8</span><span><strong>Projekt</strong><small>Klassenfahrt planen</small></span></a>
+    </div>
+    <!-- WiK-Block: Wirtschaft und Kommunikation, baut auf den Informatik-Lektionen auf (Konzept: docs/wik.md) -->
+    <div class="wik-block" id="k8-wik">
+      <h3>Wirtschaft &amp; Büro <span class="wik-tag">WiK</span></h3>
+      <p class="lead">Für das Fach WiK. Baut auf den Lektionen 1–7 auf. Weitere Module kommen dazu.</p>
+      <div class="grid">
+        <a class="unit" data-ico="geldbeutel" href="extra/02-haushaltsbuch.html"><span class="no">W</span><span class="t"><strong>Haushaltsbuch</strong><small>Mein Geld im Griff</small></span></a>
+        <a class="unit" data-ico="drucker" href="extra/04-drucken.html"><span class="no">W</span><span class="t"><strong>Drucken wie ein Profi</strong><small>Alles auf eine Seite</small></span></a>
+      </div>
     </div>
   </section>
 
@@ -240,25 +253,40 @@
       <a class="unit spiel" data-ico="ampel" data-key="k9-07" href="k9/07-bedingte-formatierung-2.html"><span class="no">7</span><span class="t"><strong>Bedingte Formatierung 2</strong><small>Ampel, Text, Grenzen</small></span></a>
       <a class="unit spiel" data-ico="probe" data-key="k9-08" href="k9/08-fit-fuer-die-probe.html"><span class="no">8</span><span class="t"><strong>Fit für die Probe</strong><small>Übungsprobe, Aufgaben-Würfel</small></span></a>
     </div>
-  </section>
-
-  <!-- Zusatzmodule: neue Module einfach als weitere Karte in .grid ergänzen (Seiten liegen in extra/) -->
-  <section class="card jg" id="zusatz" role="tabpanel" data-jg="mehr">
-    <h2>Zusatzmodule · freiwillig</h2>
-    <p class="lead">Für alle, die mehr wollen – nach Klasse 9 oder zwischendurch. Jedes Modul steht für sich.</p>
-    <div class="grid">
-      <a class="unit" data-ico="striche" href="extra/01-zaehlenwenn.html"><span class="no">★</span><span class="t"><strong>ZÄHLENWENN</strong><small>Zählen, was passt</small></span></a>
-      <a class="unit" data-ico="geldbeutel" href="extra/02-haushaltsbuch.html"><span class="no">★</span><span class="t"><strong>Haushaltsbuch</strong><small>Mein Geld im Griff</small></span></a>
-      <a class="unit" data-ico="trichter" href="extra/03-sortieren-filtern.html"><span class="no">★</span><span class="t"><strong>Sortieren &amp; Filtern</strong><small>Große Tabellen bändigen</small></span></a>
-      <a class="unit" data-ico="drucker" href="extra/04-drucken.html"><span class="no">★</span><span class="t"><strong>Drucken wie ein Profi</strong><small>Alles auf eine Seite</small></span></a>
-      <a class="unit" data-ico="schein" href="extra/05-brutto-netto.html"><span class="no">★</span><span class="t"><strong>Brutto und Netto</strong><small>Was bleibt vom Ausbildungsgehalt?</small></span></a>
-      <a class="unit" data-ico="handy" href="extra/06-handyvertrag.html"><span class="no">★</span><span class="t"><strong>Handyvertrag-Vergleich</strong><small>Projekt: Welcher Tarif passt?</small></span></a>
-      <a class="unit" data-ico="nachschlagen" href="extra/07-sverweis.html"><span class="no">★</span><span class="t"><strong>SVERWEIS</strong><small>Calc schlägt nach</small></span></a>
-      <a class="unit" data-ico="kalender" href="extra/08-datum.html"><span class="no">★</span><span class="t"><strong>Datum &amp; Zeit</strong><small>Wie viele Tage bis zu den Ferien?</small></span></a>
-      <a class="unit" data-ico="text" href="extra/09-text.html"><span class="no">★</span><span class="t"><strong>Text-Tricks</strong><small>Namen und E-Mail-Adressen bauen</small></span></a>
-      <a class="unit" data-ico="wuerfel" href="extra/10-zufall.html"><span class="no">★</span><span class="t"><strong>Zufall &amp; Spiele</strong><small>Würfel, Glücksrad, Lotto</small></span></a>
+    <!-- WiK-Block: Wirtschaft und Kommunikation, baut auf den Informatik-Lektionen auf (Konzept: docs/wik.md) -->
+    <div class="wik-block" id="k9-wik">
+      <h3>Wirtschaft &amp; Büro <span class="wik-tag">WiK</span></h3>
+      <p class="lead">Für das Fach WiK. Baut auf Klasse 8 und 9 auf. Weitere Module kommen dazu.</p>
+      <div class="grid">
+        <a class="unit" data-ico="kalender" href="extra/08-datum.html"><span class="no">W</span><span class="t"><strong>Datum &amp; Zeit</strong><small>Wie viele Tage bis zu den Ferien?</small></span></a>
+        <a class="unit" data-ico="striche" href="extra/01-zaehlenwenn.html"><span class="no">W</span><span class="t"><strong>ZÄHLENWENN</strong><small>Zählen, was passt</small></span></a>
+        <a class="unit" data-ico="schein" href="extra/05-brutto-netto.html"><span class="no">W</span><span class="t"><strong>Brutto und Netto</strong><small>Was bleibt vom Ausbildungsgehalt?</small></span></a>
+        <a class="unit" data-ico="trichter" href="extra/03-sortieren-filtern.html"><span class="no">W</span><span class="t"><strong>Sortieren &amp; Filtern</strong><small>Große Tabellen bändigen</small></span></a>
+        <a class="unit" data-ico="text" href="extra/09-text.html"><span class="no">W</span><span class="t"><strong>Text-Tricks</strong><small>Namen und E-Mail-Adressen bauen</small></span></a>
+      </div>
+    </div>
+    <div class="frei-block" id="k9-frei">
+      <h3>★ Einfach so · freiwillig</h3>
+      <p class="lead">Zum Ausprobieren – sobald du WENN kannst.</p>
+      <div class="grid">
+        <a class="unit" data-ico="wuerfel" href="extra/10-zufall.html"><span class="no">★</span><span class="t"><strong>Zufall &amp; Spiele</strong><small>Würfel, Glücksrad, Lotto</small></span></a>
+      </div>
     </div>
   </section>
+
+  <section class="card jg" id="jg-k10" role="tabpanel" data-jg="k10">
+    <h2>Klasse 10</h2>
+    <!-- WiK-Block: Wirtschaft und Kommunikation, baut auf den Informatik-Lektionen auf (Konzept: docs/wik.md) -->
+    <div class="wik-block" id="k10-wik">
+      <h3>Wirtschaft &amp; Büro <span class="wik-tag">WiK</span></h3>
+      <p class="lead">Für das Fach WiK in Klasse 10. Die Grundlagen findest du in Klasse 8 und 9.</p>
+      <div class="grid">
+        <a class="unit" data-ico="handy" href="extra/06-handyvertrag.html"><span class="no">W</span><span class="t"><strong>Handyvertrag-Vergleich</strong><small>Projekt: Welcher Tarif passt?</small></span></a>
+        <a class="unit" data-ico="nachschlagen" href="extra/07-sverweis.html"><span class="no">W</span><span class="t"><strong>SVERWEIS</strong><small>Calc schlägt nach</small></span></a>
+      </div>
+    </div>
+  </section>
+
     <p class="note after-units">Die Übungen hier im Browser gehen sofort, ohne etwas zu installieren. Für die Übungsdateien brauchst du LibreOffice – kostenlos für Windows, Mac und Linux auf <a href="https://de.libreoffice.org/download/download/">libreoffice.org</a>.</p>
 </main>
 <footer>
@@ -267,7 +295,7 @@
   <div class="wrap legal"><a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a></div>
 </footer>
 <script>
-/* Reiter Klasse 8 · Klasse 9 · ★ Mehr. Wahl: Adresse (#k9) → zuletzt besuchte Klasse → Klasse 8.
+/* Reiter Klasse 8 · 9 · 10. Wahl: Adresse (#k9, #k9-wik) → zuletzt besuchte Klasse → Klasse 8.
    Gemerkt wird nur im Browser (localStorage), nichts wird gesendet. */
 (function () {
   const S = window.Kurs.store;
@@ -302,10 +330,17 @@
     });
   });
   panels.forEach((p) => p.setAttribute("aria-labelledby", "tab-" + p.dataset.jg));
-  const fromHash = () => { const h = location.hash.slice(1); return h === "zusatz" ? "mehr" : h; };   // alte Links ../index.html#zusatz
-  window.addEventListener("popstate", () => show(fromHash() || S.get("calc-klasse"), false));
-  window.addEventListener("hashchange", () => show(fromHash(), false));
-  show(ids.includes(fromHash()) ? fromHash() : S.get("calc-klasse"), false);
+  // #k9-wik → Reiter k9 und dorthin scrollen. Alte Adressen #mehr/#zusatz (Reiter „Mehr“ bis 12/2026) → WiK-Block Kl. 9.
+  const alt = (h) => (h === "mehr" || h === "zusatz" ? "k9-wik" : h);
+  const fromHash = () => alt(location.hash.slice(1)).split("-")[0];
+  const zumAbschnitt = () => {
+    const el = document.getElementById(alt(location.hash.slice(1)));
+    if (el && el.closest(".jg") && !el.classList.contains("jg")) el.scrollIntoView({ block: "start" });
+  };
+  window.addEventListener("popstate", () => show(fromHash() || alt(S.get("calc-klasse") || "").split("-")[0], false));
+  window.addEventListener("hashchange", () => { show(fromHash(), false); zumAbschnitt(); });
+  show(ids.includes(fromHash()) ? fromHash() : alt(S.get("calc-klasse") || "").split("-")[0], false);
+  zumAbschnitt();
 })();
 </script>
 </body>

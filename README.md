@@ -2,7 +2,7 @@
 
 🇩🇪 [Deutsche Version](README.de.md)
 
-A free learning path for **LibreOffice Calc**, made for lower secondary school (Mittelschule) in Bavaria, Germany, grades 8 and 9.
+A free learning path for **LibreOffice Calc**, made for lower secondary school (Mittelschule) in Bavaria, Germany, grades 8 and 9 (computer science), plus modules for the subject *Wirtschaft und Kommunikation* (WiK, business and communication) in grades 8 to 10.
 
 **Live:** https://calc.herrseibert.de
 
@@ -16,7 +16,7 @@ A free learning path for **LibreOffice Calc**, made for lower secondary school (
 | `index.html` | Course overview |
 | `k8/` | Grade 8: first steps, formulas, functions, fill handle, absolute references, charts, project "class trip" |
 | `k9/` | Grade 9: error detective, percentages, IF (3 parts), conditional formatting (2 parts), exam preparation |
-| `extra/` | Optional add-on modules (e.g. COUNTIF, VLOOKUP, dates, text, random numbers) |
+| `extra/` | Add-on modules, now assigned to the WiK block of a grade (e.g. household budget, printing, COUNTIF, VLOOKUP, dates); random numbers & games stays optional |
 | `downloads/` | Exercise files (`.ods`) with matching solutions (`-LOESUNG.ods`) |
 | `assets/` | Styles, scripts (mini spreadsheet, charts, quizzes) and language support |
 

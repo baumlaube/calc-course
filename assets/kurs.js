@@ -126,8 +126,10 @@
   }
 
   /* Die Startseite öffnet beim nächsten Mal gleich den Reiter der zuletzt besuchten Seite. */
-  const reiter = location.pathname.match(/\/(k\d|extra)\/[^/]+\.html$/);
-  if (reiter) store.set("calc-klasse", reiter[1] === "extra" ? "mehr" : reiter[1]);
+  /* Zusatzmodule (extra/) gehören seit 12/2026 zu einem Jahrgang – siehe docs/wik.md. */
+  const EXTRA_JG = { "01": "k9", "02": "k8", "03": "k9", "04": "k8", "05": "k9", "06": "k10", "07": "k10", "08": "k9", "09": "k9", "10": "k9" };
+  const reiter = location.pathname.match(/\/(k\d+|extra)\/(\d\d)?[^/]*\.html$/);
+  if (reiter) store.set("calc-klasse", reiter[1] === "extra" ? (EXTRA_JG[reiter[2]] || "k9") : reiter[1]);
 
   /* Sprunglink „Zum Lerninhalt“: erstes Element der Seite, nur sichtbar beim Tab-Drücken.
      Für Tastatur und Screenreader – sie müssen nicht jedes Mal durch den Kopfbereich. */

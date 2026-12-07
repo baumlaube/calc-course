@@ -2,7 +2,7 @@
 
 🇬🇧 [English version](README.md)
 
-Freier Lernpfad für **LibreOffice Calc** an der Mittelschule in Bayern, Jahrgangsstufe 8 und 9.
+Freier Lernpfad für **LibreOffice Calc** an der Mittelschule in Bayern, Jahrgangsstufe 8 und 9 (Informatik), dazu Module für das Fach Wirtschaft und Kommunikation (WiK) in Klasse 8 bis 10.
 
 **Live:** https://calc.herrseibert.de
 
@@ -13,7 +13,7 @@ Freier Lernpfad für **LibreOffice Calc** an der Mittelschule in Bayern, Jahrgan
 | `index.html` | Kursübersicht |
 | `k8/` | Klasse 8: erste Schritte, Formeln, Funktionen, Ausfüllen, absolute Bezüge, Diagramme, Projekt Klassenfahrt |
 | `k9/` | Klasse 9: Fehlerdetektiv, Prozentrechnung, WENN (3 Teile), bedingte Formatierung (2 Teile), Fit für die Probe |
-| `extra/` | Freiwillige Zusatzmodule (z. B. ZÄHLENWENN, SVERWEIS, Datum, Text, Zufall) |
+| `extra/` | Zusatzmodule, jetzt dem WiK-Block eines Jahrgangs zugeordnet (z. B. Haushaltsbuch, Drucken, ZÄHLENWENN, SVERWEIS, Datum); Zufall & Spiele bleibt freiwillig |
 | `downloads/` | Übungsdateien (`.ods`) mit passenden Lösungen (`-LOESUNG.ods`) |
 | `assets/` | Stil, Skripte (Mini-Tabelle, Diagramme, Fragen) und Sprachhilfen |
 
