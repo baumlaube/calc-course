@@ -96,7 +96,8 @@
   };
 
   /* ---------- eine Aufgabe zeichnen ---------- */
-  function renderItem(item, host, diag, onResult) {
+  function renderItem(item, host, diag, onResult, mem) {
+    const rec = (ev) => { if (mem) mem.save(ev); };
     const { feedback } = window.Kurs;
     const wrap = el("div", "wdh-item");
     wrap.appendChild(el("p", "wdh-q", (item.from ? `<span class="chip">${T(item.from)}</span> ` : "") + `<span>${T(item.q)}</span>`));
@@ -118,6 +119,7 @@
         const b = el("button", "choice", T(opt));
         b.type = "button";
         b.addEventListener("click", () => {
+          rec({ k: "wahl", oi });
           const ok = oi === item.right;
           if (diag && !ok) {
             // Start-Check/Selbsttest: zählt als „noch nicht sicher“, aber man darf eine andere Antwort wählen
@@ -137,6 +139,7 @@
       });
       wrap.append(box, fb);
       host.appendChild(wrap);
+      if (mem && mem.ev && mem.ev.k === "wahl") { const b = box.querySelectorAll("button")[mem.ev.oi]; if (b) b.click(); }
       return;
     }
 
@@ -154,6 +157,7 @@
     };
     const giveUp = (c) => {
       if (locked) return;
+      rec({ k: "loesung" });
       if (item.type === "tippen") c.set(item.cell, item.solution, "solution");
       lock(c);
       feedback(fb, T(item.type === "tippen" ? "So geht es:" : "Gesucht war:") + ` <code>${esc(item.type === "tippen" ? item.solution : item.cell)}</code>. ` + T(item.why || "") + more(), "info");
@@ -166,6 +170,7 @@
       onSelect: (c, a) => {
         if (item.type !== "zelle" || !armed || locked) return;
         if (a === item.cell) {
+          rec({ k: "zelle" });
           lock(c);
           feedback(fb, T("✔ Richtig!") + " " + T(item.why || ""), "ok");
           finish(true);
@@ -180,6 +185,7 @@
     if (item.type === "tippen") {
       calc.on((c, src) => {
         if (src !== "edit" || locked) return;
+        rec({ k: "tippen", raw: c.getRaw(item.cell) });
         const raw = clean(c.getRaw(item.cell));
         if (!raw) return;
         const r = item.check(c, raw, c.get(item.cell));
@@ -196,6 +202,12 @@
         }
       });
     }
+    // Zwischenstand wiederherstellen (nach Sprachwechsel/F5)
+    const ev = mem && mem.ev;
+    if (!ev) return;
+    if (ev.k === "loesung") giveUp(calc);
+    else if (ev.k === "zelle") calc.select(item.cell, false);
+    else if (ev.k === "tippen" && ev.raw) calc.set(item.cell, ev.raw, "edit");
   }
 
   /**
@@ -207,15 +219,17 @@
    */
   function Wdh(box, items, opts = {}) {
     const store = window.Kurs.store;
+    const mem = window.Kurs.sitzung("wdh:" + (box.id || opts.key || "1"));
     if (opts.mode !== "diagnose") {
       let open = items.length;
       const end = el("p", "wdh-end");
-      items.forEach((item) => renderItem(item, box, false, () => {
+      const evs = (mem.get() || {}).evs || [];
+      items.forEach((item, k) => renderItem(item, box, false, () => {
         if (--open === 0) {
           end.innerHTML = T(opts.done || "Weiter geht es mit Schritt 1.");
           if (opts.onDone) opts.onDone();
         }
-      }));
+      }, { ev: evs[k], save: (ev) => { evs[k] = ev; mem.set({ evs }); } }));
       box.appendChild(end);
       return;
     }
@@ -242,11 +256,12 @@
       }
       const again = el("button", "btn secondary", T("↺ Noch einmal testen"));
       again.type = "button";
-      again.addEventListener("click", () => { store.set(key, ""); step(0, []); });
+      again.addEventListener("click", () => { store.set(key, ""); mem.set(null); step(0, []); });
       box.appendChild(again);
       if (opts.onDone) opts.onDone();
     };
     const step = (i, wrong) => {
+      mem.set({ i, wrong });
       box.innerHTML = "";
       box.appendChild(el("p", "wdh-step", T(`Aufgabe ${i + 1} von ${n}`)));
       const row = el("div", "btn-row");
@@ -266,7 +281,9 @@
     };
     let saved = null;
     try { saved = JSON.parse(store.get(key) || "null"); } catch (e) { saved = null; }
+    const halb = mem.get();
     if (Array.isArray(saved) && saved.every((i) => Number.isInteger(i) && i >= 0 && i < n)) result(saved);
+    else if (halb && Number.isInteger(halb.i) && halb.i > 0 && halb.i < n && Array.isArray(halb.wrong)) step(halb.i, halb.wrong.slice());
     else step(0, []);
   }
 

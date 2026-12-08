@@ -22,7 +22,10 @@
     const done = new Set((saved.done || []).filter((id) => wait.has(id)));
     panels.forEach((p) => { if (!wait.has(p.id)) done.add(p.id); });
     let reached = Math.min(Math.max(saved.reached || 0, 0), panels.length - 1);   // weitester Reiter
-    let cur = reached;
+    const memTab = window.Kurs.sitzung("reiter");
+    const memPred = window.Kurs.sitzung("vorhersage");
+    const alt = memTab.get();
+    let cur = Number.isInteger(alt) && alt >= 0 && alt <= reached ? alt : reached;   // nach Sprachwechsel/F5: derselbe Reiter
 
     // n und fertig liest die Startseite (Fortschritt auf den Karten, „Weiter, wo du warst“).
     // Gespeichert wird erst, wenn man wirklich weiterkommt – ein Browser ohne Gedächtnis zeigt dort nichts.
@@ -105,6 +108,7 @@
 
     function show(i, scroll) {
       cur = i;
+      memTab.set(i);
       refresh();
       tabs[i].b.scrollIntoView({ block: "nearest", inline: "nearest" });
       if (scroll && bar.getBoundingClientRect().top < 0) bar.scrollIntoView({ behavior: "smooth", block: "start" });
@@ -125,6 +129,21 @@
       save();
       refresh();
     });
+
+    // Vorhersage (#predict): die gewählte Antwort merken und nach dem Neuladen noch einmal „anklicken“ –
+    // dann läuft der Code der Seite genau wie beim ersten Mal.
+    const pred = document.getElementById("predict");
+    if (pred) {
+      const v = memPred.get();
+      if (v !== null) {
+        const b = Array.from(pred.querySelectorAll(".choice")).find((x) => x.dataset.v === v);
+        if (b && !b.disabled) b.click();
+      }
+      pred.addEventListener("click", (ev) => {
+        const b = ev.target.closest(".choice");
+        if (b && b.dataset.v !== undefined) memPred.set(b.dataset.v);
+      });
+    }
 
     show(cur, false);
     if (hadState) save();   // ältere Stände um n/fertig ergänzen, diese Lektion als zuletzt besucht merken

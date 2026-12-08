@@ -37,7 +37,11 @@
    * Ablauf: Antworten wählen (änderbar) → „Prüfen“. Richtige werden fest, falsche bleiben offen
    * und können verbessert werden → „Nochmal prüfen“. Gezählt wird das erste Prüfen.
    */
+  let quizNr = 0;
   function quiz(el, questions, opts = {}) {
+    // Zwischenstand: Jeder Klick kommt ins Protokoll; nach dem Neuladen werden die Klicks einfach wiederholt.
+    const mem = sitzung("quiz:" + (el.id || ++quizNr));
+    const log = [];
     const pick = questions.map(() => null);
     const done = questions.map(() => false);
     let first = null;                       // Punkte beim ersten Prüfen
@@ -60,6 +64,7 @@
         b.setAttribute("aria-pressed", "false");
         b.addEventListener("click", () => {
           if (done[qi]) return;
+          log.push([qi, oi]); mem.set(log);
           pick[qi] = oi;
           btns.forEach((x, xi) => {
             x.classList.toggle("picked", xi === oi);
@@ -90,6 +95,7 @@
     el.appendChild(score);
 
     check.addEventListener("click", () => {
+      log.push(["c"]); mem.set(log);
       const open = pick.map((p, i) => (p === null && !done[i] ? i + 1 : 0)).filter(Boolean);
       if (open.length) {
         score.innerHTML = T(open.length === 1
@@ -122,6 +128,12 @@
         check.textContent = T("Nochmal prüfen");
         score.innerHTML = T(`${correct} von ${n} richtig. Ändere die markierten Antworten und prüfe noch einmal.`);
       }
+    });
+
+    const alt = mem.get();
+    if (Array.isArray(alt)) alt.forEach(([a, b]) => {
+      if (a === "c") check.click();
+      else if (parts[a] && parts[a].btns[b]) parts[a].btns[b].click();
     });
   }
 
@@ -175,5 +187,19 @@
     el.innerHTML = h + "</tbody></table>";
   }
 
-  window.Kurs = { feedback, quiz, store, bild };
+  /* Zwischenstand der Übungen, solange der Tab offen ist (sessionStorage): übersteht Sprachwechsel und F5,
+     am nächsten Tag ist alles frisch. Ein Schlüssel je Seite und Übung; ?lang=… zählt nicht mit. */
+  const PRE = () => "sitzung:" + location.pathname + ":";
+  function sitzung(name) {
+    const k = PRE() + name;
+    return {
+      get() { try { return JSON.parse(sessionStorage.getItem(k) || "null"); } catch (e) { return null; } },
+      set(v) { try { sessionStorage.setItem(k, JSON.stringify(v)); } catch (e) { /* egal */ } },
+    };
+  }
+  sitzung.clear = () => {
+    try { Object.keys(sessionStorage).filter((k) => k.startsWith(PRE())).forEach((k) => sessionStorage.removeItem(k)); } catch (e) { /* egal */ }
+  };
+
+  window.Kurs = { feedback, quiz, store, bild, sitzung };
 })();

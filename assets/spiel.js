@@ -325,6 +325,7 @@
       } else if (ev.target.closest(".spiel-neu")) {
         st.redo = true; save();
         store.set("register:" + opts.key, "{}");
+        window.Kurs.sitzung.clear();
         location.hash = "";
         window.scrollTo(0, 0);
         location.reload();

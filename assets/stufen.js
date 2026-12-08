@@ -19,6 +19,7 @@
   function Stufen(box, fbEl, levels, opts = {}) {
     const { feedback } = window.Kurs;
     let i = 0, calc = null, filled = false, solved = false;
+    const mem = window.Kurs.sitzung("stufen:" + (box.id || "1"));   // Stufe und Inhalt von B2/B3
     const head = document.createElement("div");
     head.className = "stufen";
     const qEl = document.createElement("p");
@@ -104,10 +105,20 @@
         ],
       });
       calc.on(check);
+      calc.on((c) => mem.set({ i, b2: c.getRaw("B2"), b3: c.getRaw("B3") }));
+      mem.set({ i, b2: "", b3: "" });
       check(calc, "start");
     }
 
-    load(0);
+    const alt = mem.get();
+    if (alt && Number.isInteger(alt.i) && alt.i >= 0 && alt.i < levels.length) {
+      load(alt.i);
+      if (alt.b2) {
+        calc.raw.B3 = alt.b3 || "";
+        filled = !!alt.b3;
+        calc.set("B2", alt.b2, "restore");
+      }
+    } else load(0);
     return { load };
   }
 
