@@ -22,13 +22,13 @@
 <link rel="icon" href="../favicon.ico" sizes="any">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-<link rel="stylesheet" href="../assets/kurs.css?v=0512db42e9">
+<link rel="stylesheet" href="../assets/kurs.css?v=68ea9f5e58">
 <script src="../assets/i18n.js?v=e2dd6b353a" data-page="k9-04-wenn-rechnen" data-langs="de,en,uk,ar,ru,tr,fa,ro,sq,pl,vi,fr,es,bs"></script>
 <script src="../assets/kurs.js?v=e4fbcdcfb0"></script>
 <script src="../assets/minicalc.js?v=d00ff4ebbc" defer></script>
 <script src="../assets/wdh.js?v=19324350c9" defer></script>
 <script src="../assets/register.js?v=e46f72aaa0" defer></script>
-<script src="../assets/anim.js?v=e1778ccec3" defer></script>
+<script src="../assets/anim.js?v=16110f5e06" defer></script>
 <script src="../assets/spiel.js?v=a96a004aa5" defer></script>
 <script src="../assets/stufen.js?v=e1bdec1838" defer></script>
 </head>
@@ -287,8 +287,10 @@ document.addEventListener("DOMContentLoaded", () => {
         run: async (h) => { await h.fill("C2", ["C3"]); h.select("C3"); await h.wait(600); } },
       { say: "Mit Zahlen kann Calc weiterrechnen: Zusammen zahlen beide 18 €.",
         run: async (h) => { await h.type("C4", "=SUMME(C2:C3)"); } },
-      { say: "Achtung: Mit Anführungszeichen wird die 8 zu <strong>Text</strong>. Die Summe zählt Text nicht mit – jetzt stimmt sie nicht mehr!",
-        run: async (h) => { await h.type("C2", '=WENN(B2<18;"8";"10")'); h.flash(["C4"]); await h.wait(900); } },
+      { say: "Was passiert, wenn die Zahlen in <code>\"Anführungszeichen\"</code> stehen? Schau auf die Summe in C4: noch 18 €.", knopf: "✎ Ändern ▶",
+        run: async (h) => { h.select("C2"); h.mark(["C2", "C4"]); } },
+      { say: "Mit Anführungszeichen wird die 8 zu <strong>Text</strong>. Die Summe zählt Text nicht mit – jetzt stimmt sie nicht mehr!",
+        run: async (h) => { await h.wait(500); await h.type("C2", '=WENN(B2<18;"8";"10")'); h.flash(["C4"]); await h.wait(900); } },
       { say: "Ohne Anführungszeichen stimmt die Summe wieder. WENN kann sogar <strong>rechnen</strong> – das zeigt das Beispiel unten.",
         run: async (h) => { await h.type("C2", "=WENN(B2<18;8;10)"); h.flash(["C4"]); await h.wait(600); } },
     ],

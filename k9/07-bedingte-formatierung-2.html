@@ -22,14 +22,14 @@
 <link rel="icon" href="../favicon.ico" sizes="any">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-<link rel="stylesheet" href="../assets/kurs.css?v=0512db42e9">
+<link rel="stylesheet" href="../assets/kurs.css?v=68ea9f5e58">
 <script src="../assets/i18n.js?v=e2dd6b353a" data-page="k9-07-bedingte-formatierung-2" data-langs="de,en,uk,ar,ru,tr,fa,ro,sq,pl,vi,fr,es,bs"></script>
 <script src="../assets/kurs.js?v=e4fbcdcfb0"></script>
 <script src="../assets/minicalc.js?v=d00ff4ebbc" defer></script>
 <script src="../assets/wdh.js?v=19324350c9" defer></script>
 <script src="../assets/regeln.js?v=3fdc897ab9" defer></script>
 <script src="../assets/register.js?v=e46f72aaa0" defer></script>
-<script src="../assets/anim.js?v=e1778ccec3" defer></script>
+<script src="../assets/anim.js?v=16110f5e06" defer></script>
 <script src="../assets/spiel.js?v=a96a004aa5" defer></script>
 </head>
 <body>
@@ -302,10 +302,10 @@ document.addEventListener("DOMContentLoaded", () => {
         run: async (h) => { h.flash(kabel); await h.wait(600); Regeln.apply(h.c, kabel, fehlt); h.select("C4"); await h.wait(500); } },
       { say: "<strong>Trick ③:</strong> Die Grenze steht in B1. Im Dialog steht dann <code>$B$1</code> statt 20 %.",
         run: async (h) => { h.select("B1"); h.flash(["B1"]); await h.wait(700); Regeln.apply(h.c, akku2, [rotZelle, gelb]); await h.wait(400); } },
-      { say: "Neue Regel: Heiltrank schon unter 40 %. Du änderst nur B1 – die Hexe wird auch rot.",
-        run: async (h) => { await h.type("B1", "40 %"); Regeln.apply(h.c, akku2, [rotZelle, gelb]); h.flash(["B4"]); await h.wait(600); } },
-      { say: "Ändert sich die Grenze, färbt Calc alles neu. 🎉",
-        run: async (h) => { await h.wait(400); } },
+      { say: "Neue Regel: Heiltrank schon unter 40 %. Die Hexe hat 35 % – noch ist sie gelb. Du änderst nur B1.", knopf: "✎ Ändern ▶",
+        run: async (h) => { h.select("B1"); h.mark(["B1", "B4"]); } },
+      { say: "B1 ist geändert – die Hexe wird auch rot. Ändert sich die Grenze, färbt Calc alles neu. 🎉",
+        run: async (h) => { await h.wait(500); await h.type("B1", "40 %"); Regeln.apply(h.c, akku2, [rotZelle, gelb]); h.flash(["B4"]); await h.wait(600); } },
     ],
     onDone: () => Register.done("erklaerung"),
   });

@@ -22,14 +22,14 @@
 <link rel="icon" href="../favicon.ico" sizes="any">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-<link rel="stylesheet" href="../assets/kurs.css?v=0512db42e9">
+<link rel="stylesheet" href="../assets/kurs.css?v=68ea9f5e58">
 <script src="../assets/i18n.js?v=e2dd6b353a" data-page="k9-06-bedingte-formatierung" data-langs="de,en,uk,ar,ru,tr,fa,ro,sq,pl,vi,fr,es,bs"></script>
 <script src="../assets/kurs.js?v=e4fbcdcfb0"></script>
 <script src="../assets/minicalc.js?v=d00ff4ebbc" defer></script>
 <script src="../assets/wdh.js?v=19324350c9" defer></script>
 <script src="../assets/regeln.js?v=3fdc897ab9" defer></script>
 <script src="../assets/register.js?v=e46f72aaa0" defer></script>
-<script src="../assets/anim.js?v=e1778ccec3" defer></script>
+<script src="../assets/anim.js?v=16110f5e06" defer></script>
 <script src="../assets/spiel.js?v=a96a004aa5" defer></script>
 </head>
 <body>
@@ -307,16 +307,21 @@ document.addEventListener("DOMContentLoaded", () => {
     steps: [
       { say: "Lea färbt mit dem Farbeimer. Die Farbe klebt fest an der Zelle.",
         run: async (h) => { for (const a of ["B3", "B4"]) { h.select(a); h.c.tds[a].classList.add("paint-red"); await h.wait(500); } } },
-      { say: "Lea ändert B4 auf 60. Die Zelle bleibt rot – obwohl 60 kein Lag ist.",
-        run: async (h) => { await h.type("B4", "60"); h.flash(["B4"]); } },
+      { say: "Lea ändert B4 auf 60. Was passiert mit der roten Farbe?", knopf: "✎ Ändern ▶",
+        run: async (h) => { h.select("B4"); h.mark(["B4"]); } },
+      { say: "Die Zelle bleibt rot – obwohl 60 kein Lag ist. Die Farbe klebt fest.",
+        run: async (h) => { await h.wait(500); await h.type("B4", "60"); h.flash(["B4"]); } },
       { say: "Besser: Calc soll selbst prüfen. Lea löscht die Farbe und markiert B2 bis B6.",
         run: async (h) => { runden.forEach((a) => h.c.tds[a].classList.remove("paint-red")); h.flash(runden); await h.wait(800); } },
       { say: "Menü <strong>Format → Bedingt → Bedingung …</strong><br>Zellwert ist · <strong>größer als</strong> · <strong>100</strong> · Vorlage <strong>Schlecht</strong> → OK",
         run: async (h) => { await h.wait(1200); Regeln.apply(h.c, runden, regel); h.flash(["B3", "B6"]); await h.wait(600); } },
       { say: "Calc färbt alle Zellen über 100. Auch Runde 5 – die hatte Lea übersehen.",
         run: async (h) => { h.select("B6"); h.flash(["B6"]); await h.wait(700); } },
+      { say: "Jetzt ändern sich zwei Zahlen: Runde 1 bekommt 140, Runde 5 bekommt 90. Schau auf die Farben!", knopf: "✎ Ändern ▶",
+        run: async (h) => { h.mark(["B2", "B6"]); } },
       { say: "Ändert sich eine Zahl, prüft Calc neu: Runde 1 hat jetzt 140 → rot. Runde 5 hat 90 → weiß.",
         run: async (h) => {
+          await h.wait(500);
           await h.type("B2", "140"); Regeln.apply(h.c, runden, regel);
           await h.type("B6", "90"); Regeln.apply(h.c, runden, regel);
         } },

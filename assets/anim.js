@@ -11,7 +11,9 @@
   /**
    * el: leeres div
    * opts: { calc: MiniCalc-Optionen (Startzustand), steps: [{ say: …, run: async (h) => {…}, knopf: Text des nächsten Knopfs (optional) }], onDone }
-   * Helfer h: h.c (die MiniCalc), h.select(a), h.type(a, text), h.flash([a…]), h.fill(src, [ziele]), h.wait(ms), h.set(a, v)
+   * Helfer h: h.c (die MiniCalc), h.select(a), h.type(a, text), h.flash([a…]), h.fill(src, [ziele]), h.wait(ms), h.set(a, v), h.mark([a…])
+   * Muster „erst zeigen, dann ändern“: Schritt 1 sagt, was sich ändert, und markiert die Zellen (h.mark, knopf: "✎ Ändern ▶"),
+   *   Schritt 2 wartet kurz und ändert erst dann. So sieht man den Zustand vorher, bevor er weg ist.
    */
   function Anim(el, opts) {
     el.classList.add("anim");
@@ -32,6 +34,8 @@
       wait: sleep,
       select(a) { c.select(a, false, true); },
       set(a, v) { c.set(a, v, "anim"); },
+      /** „Schau hier hin“: Zellen umrahmen, bevor sich etwas ändert. Verschwindet beim nächsten Schritt von selbst. */
+      mark(list) { list.forEach((a) => { const td = c.tds[a]; if (td) td.classList.add("achtung"); }); },
       flash(list) {
         list.forEach((a) => { const td = c.tds[a]; if (td) { td.classList.remove("flash"); void td.offsetWidth; td.classList.add("flash"); } });
       },
@@ -74,6 +78,7 @@
       busy = true;
       btn.disabled = true;
       dots.querySelectorAll("i").forEach((d, k) => d.classList.toggle("on", k <= i));
+      Object.values(c.tds).forEach((td) => td.classList.remove("achtung"));
       say.innerHTML = T(steps[i].say);
       say.classList.remove("pop"); void say.offsetWidth; say.classList.add("pop");
       if (steps[i].run) await steps[i].run(h);

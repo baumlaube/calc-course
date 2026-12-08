@@ -22,12 +22,12 @@
 <link rel="icon" href="../favicon.ico" sizes="any">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-<link rel="stylesheet" href="../assets/kurs.css?v=0512db42e9">
+<link rel="stylesheet" href="../assets/kurs.css?v=68ea9f5e58">
 <script src="../assets/i18n.js?v=e2dd6b353a" data-page="k8-04-ausfuellen" data-langs="de,en,uk,ar,ru,tr,fa,ro,sq,pl,vi,fr,es,bs"></script>
 <script src="../assets/kurs.js?v=e4fbcdcfb0"></script>
 <script src="../assets/minicalc.js?v=d00ff4ebbc" defer></script>
 <script src="../assets/register.js?v=e46f72aaa0" defer></script>
-<script src="../assets/anim.js?v=e1778ccec3" defer></script>
+<script src="../assets/anim.js?v=16110f5e06" defer></script>
 <script src="../assets/spiel.js?v=a96a004aa5" defer></script>
 <script src="../assets/wdh.js?v=19324350c9" defer></script>
 </head>
@@ -361,8 +361,10 @@ document.addEventListener("DOMContentLoaded", () => {
         run: async (h) => { h.select("D4"); h.flash(["B4", "C4", "D4"]); await h.wait(900); } },
       { say: "Zum Schluss die Summe in D7.",
         run: async (h) => { await h.type("D7", "=SUMME(D2:D6)"); } },
-      { say: "Es kommen noch 2 Pizzen dazu: 7 statt 5. D4 und die Summe rechnen von selbst neu. 🎉",
-        run: async (h) => { await h.type("B4", "7"); h.flash(["D4", "D7"]); await h.wait(700); } },
+      { say: "Es kommen noch 2 Pizzen dazu: 7 statt 5. Schau auf D4 und auf die Summe in D7.", knopf: "✎ Ändern ▶",
+        run: async (h) => { h.select("B4"); h.mark(["B4", "D4", "D7"]); } },
+      { say: "B4 ist geändert. D4 und die Summe rechnen von selbst neu. 🎉",
+        run: async (h) => { await h.wait(500); await h.type("B4", "7"); h.flash(["D4", "D7"]); await h.wait(700); } },
     ],
     onDone: () => Register.done("erklaerung"),
   });
