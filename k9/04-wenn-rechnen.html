@@ -28,6 +28,8 @@
 <script src="../assets/minicalc.js?v=5ec8dedc65" defer></script>
 <script src="../assets/wdh.js?v=5e83a5da7d" defer></script>
 <script src="../assets/register.js?v=164e7bb627" defer></script>
+<script src="../assets/anim.js?v=01869e7fce" defer></script>
+<script src="../assets/spiel.js?v=3c16c9bae5" defer></script>
 <script src="../assets/stufen.js?v=ba3941b765" defer></script>
 </head>
 <body>
@@ -62,7 +64,6 @@
       <span class="chip">⏱ ca. 37 Minuten</span>
       <span class="chip">Teil 2 von 3 zu WENN</span>
     </div>
-    <p class="erklaerung"><code>WENN</code> kann auch rechnen. Zum Beispiel: Wer unter 18 ist, zahlt im Kino 8 €. Alle anderen zahlen 10 €. Solche Regeln gibt es oft, zum Beispiel bei Eintritt, Versand und Rabatt.</p>
   </section>
 
   <!-- Calc-Wörter: kleine Wortliste (DaZ) -->
@@ -84,17 +85,10 @@
 
   <!-- Lernschritte als Register (register.js) -->
   <div id="lernen">
-  <!-- 0 · Weißt du noch? -->
-  <section class="card wdh" id="wdh" data-tab="Weißt du noch?" data-wait>
-    <h2><span class="step-no">↺</span> Weißt du noch? <span class="chip">2 Min</span></h2>
-    <p class="lead">Zwei Aufgaben zu früheren Bausteinen. Ohne Nachschauen!</p>
-    <div id="wdh-box"></div>
-  </section>
-
-  <!-- 1 · Vorhersage -->
-  <section class="card" id="problem" data-tab="Das Problem" data-wait>
-    <h2><span class="step-no">1</span> Das Problem <span class="chip">5 Min</span></h2>
-    <p class="lead">💡 <strong>Du kennst schon:</strong> <code class="long">=WENN(B2&lt;18;"Ja";"Nein")</code> – Ist Lisa jünger als 18?<br>Im Kino steht in C2 aber diese Formel. Du musst nichts eintippen.</p>
+  <!-- 1 · Einstieg mit Vorhersage -->
+  <section class="card" id="problem" data-tab="Start" data-wait>
+    <h2><span class="step-no">1</span> Kinoabend <span class="chip">4 Min</span></h2>
+    <p class="lead">🍿 Kinoabend mit Freunden: Wer <strong>unter 18</strong> ist, zahlt <strong>8 €</strong>. Alle anderen zahlen <strong>10 €</strong>. In C2 steht diese Formel. Du musst nichts eintippen.</p>
     <div class="bild-wrap" id="bild1"></div>
     <div id="calc1" hidden></div>
     <p><strong>Überleg:</strong> Lisa ist 16. Was zeigt C2?</p>
@@ -104,15 +98,20 @@
       <button type="button" class="choice" data-v="10">10</button>
     </div>
     <p class="fb" id="fb1" aria-live="polite"></p>
+    <p class="note">🏁 Heute lässt du <code>WENN</code> Preise ausgeben und sogar rechnen. Am Ende des Lernblocks wartet ein Minispiel auf dich.</p>
   </section>
 
-  <!-- 2 · Erklärung -->
-  <section class="card" id="erklaerung" data-tab="Rechnen">
+  <!-- 0 · Weißt du noch? -->
+  <section class="card wdh" id="wdh" data-tab="Weißt du noch?" data-wait>
+    <h2><span class="step-no">↺</span> Weißt du noch? <span class="chip">2 Min</span></h2>
+    <p class="lead">Zwei Aufgaben zu früheren Bausteinen. Ohne Nachschauen!</p>
+    <div id="wdh-box"></div>
+  </section>
+
+  <!-- 2 · Erklärung als Animation -->
+  <section class="card" id="erklaerung" data-tab="Rechnen" data-wait>
     <h2><span class="step-no">2</span> Statt Ja und Nein: rechnen <span class="chip">7 Min</span></h2>
-    <figure class="video">
-      <video controls playsinline muted preload="metadata" src="../videos/k9-04-wenn-rechnen.mp4"></video>
-      <figcaption><strong>Kurzvideo:</strong> Rechnen mit WENN</figcaption>
-    </figure>
+    <div id="anim1"></div>
     <div class="rule">Statt <code>"Ja"</code> und <code>"Nein"</code> darf eine <strong>Zahl</strong> oder eine <strong>Rechnung</strong> stehen.<br>Zahlen und Rechnungen <strong>ohne</strong> Anführungszeichen.</div>
 
     <h3 class="sub">Beispiel: Gesamtpreis im Online-Shop</h3>
@@ -143,8 +142,15 @@
   <!-- 4 · Kurz-Check -->
   <section class="card" id="check" data-tab="Kurz-Check" data-wait>
     <h2><span class="step-no">4</span> Kurz-Check <span class="chip">3 Min</span></h2>
-    <p class="lead">Vier Fragen. Hast du es verstanden? Dann geht es weiter in Calc.</p>
+    <p class="lead">Vier Fragen. Hast du es verstanden? Dann wartet das Minispiel.</p>
     <div id="quiz"></div>
+  </section>
+
+  <!-- 5 · Belohnung -->
+  <section class="card" id="spiel" data-tab="Spiel">
+    <h2><span class="step-no">★</span> Minispiel <span class="chip">5 Min</span></h2>
+    <p class="lead">Geschafft! Du hast <strong>5 Minuten</strong> Spielzeit. Danach geht es in Calc weiter.</p>
+    <div id="spiel1"></div>
   </section>
   </div>
 
@@ -152,6 +158,11 @@
   <section class="card calc-block" id="ueben">
     <h2><span class="step-no">5</span> Jetzt in LibreOffice Calc <span class="chip">12 Min</span></h2>
     <p class="lead">Jede Aufgabe ist eine eigene Datei. Oben in der Datei steht <strong>✔ FERTIG!</strong>, wenn alles stimmt. Zeig es deiner Lehrkraft.</p>
+    <h3 class="sub">🎬 So geht es in Calc</h3>
+    <figure class="video">
+      <video controls playsinline muted preload="metadata" src="../videos/k9-04-wenn-rechnen.mp4"></video>
+      <figcaption><strong>Kurzvideo:</strong> Rechnen mit WENN</figcaption>
+    </figure>
     <h3 class="sub"><span class="badge basis">Pflicht</span> Das machen alle</h3>
     <div class="dl">
       <a href="../downloads/k9-04-wenn-rechnen-1.ods" download>
@@ -262,6 +273,28 @@ document.addEventListener("DOMContentLoaded", () => {
       T("Tom ist 18, nicht jünger. Für ihn kommt der Sonst-Teil: 10 €."), b.dataset.v === "8" ? "ok" : "hint");
   });
 
+  /* ---------- 2 · Erklär-Animation an derselben Kino-Tabelle ---------- */
+  Anim(document.getElementById("anim1"), {
+    calc: { cols: 3, rows: 4, decimal: "comma", cells: Object.assign({ A4: "zusammen" }, cells1),
+            styles: Object.assign({ A4: "label" }, styles1), formats: { C: "eur" }, select: "C2" },
+    intro: "Schau zu: So gibt WENN Preise statt Ja und Nein aus. Klick auf Start.",
+    steps: [
+      { say: "Aus WENN 1 kennst du das: Ist Lisa jünger als 18? Dann steht <strong>Ja</strong> in C2.",
+        run: async (h) => { await h.type("C2", '=WENN(B2<18;"Ja";"Nein")'); } },
+      { say: "Statt <code>\"Ja\"</code> und <code>\"Nein\"</code> darf eine <strong>Zahl</strong> stehen: der Preis. Zahlen ohne Anführungszeichen!",
+        run: async (h) => { await h.type("C2", "=WENN(B2<18;8;10)"); } },
+      { say: "Nach unten ausfüllen: Tom ist 18, nicht jünger. Für ihn kommt der Sonst-Teil: 10 €.",
+        run: async (h) => { await h.fill("C2", ["C3"]); h.select("C3"); await h.wait(600); } },
+      { say: "Mit Zahlen kann Calc weiterrechnen: Zusammen zahlen beide 18 €.",
+        run: async (h) => { await h.type("C4", "=SUMME(C2:C3)"); } },
+      { say: "Achtung: Mit Anführungszeichen wird die 8 zu <strong>Text</strong>. Die Summe zählt Text nicht mit – jetzt stimmt sie nicht mehr!",
+        run: async (h) => { await h.type("C2", '=WENN(B2<18;"8";"10")'); h.flash(["C4"]); await h.wait(900); } },
+      { say: "Ohne Anführungszeichen stimmt die Summe wieder. WENN kann sogar <strong>rechnen</strong> – das zeigt das Beispiel unten.",
+        run: async (h) => { await h.type("C2", "=WENN(B2<18;8;10)"); h.flash(["C4"]); await h.wait(600); } },
+    ],
+    onDone: () => Register.done("erklaerung"),
+  });
+
   /* ---------- 2 · Beispiel Versand ---------- */
   const fbBsp = document.getElementById("fbBsp");
   const explain = (c, a) => {
@@ -306,7 +339,7 @@ document.addEventListener("DOMContentLoaded", () => {
   ], { onDone: () => Register.done("ausprobieren") });
 
   /* ---------- 5 · Quiz ---------- */
-  quiz(document.getElementById("quiz"), [
+  const check = [
     { q: "In A5 stehen 34,90 €. Was zeigt <code>=WENN(A5&gt;=29;0;4,95)</code>?",
       options: ["Ja", "0", "4,95"], right: 1,
       why: "34,90 € ist mindestens 29 €. Die Frage stimmt, also kommt der Dann-Teil: 0.",
@@ -323,7 +356,26 @@ document.addEventListener("DOMContentLoaded", () => {
       options: ["<code>=WENN(A5&lt;1;gratis;\"A5\")</code>", "<code>=WENN(A5&lt;1;\"gratis\";A5)</code>", "<code>=WENN(A5&lt;1;\"gratis\";\"A5\")</code>"], right: 1,
       why: "Text in Anführungszeichen, Zellen ohne. \"A5\" wäre nur der Text A5.",
       miss: ["Genau verdreht: Der Text braucht Anführungszeichen, die Zelle nicht.", null, "<code>\"A5\"</code> zeigt nur die Buchstaben A5, nicht den Preis."] },
-  ], { onDone: () => Register.done("check") });
+  ];
+  quiz(document.getElementById("quiz"), check, { onDone: () => Register.done("check") });
+
+  /* ---------- ★ · Minispiel als Belohnung ---------- */
+  // Rettungsfragen: der Kurz-Check plus neue Fragen zur Lektion
+  const rettung = check.concat([
+    { q: "Lisa ist 16. In C2 steht <code>=WENN(B2&lt;18;8;10)</code>. Was zeigt C2?",
+      options: ["8", "10", "Ja"], right: 0,
+      why: "16 ist jünger als 18. Die Frage stimmt, also kommt der Dann-Teil: 8." },
+    { q: "In A2 stehen 20 €. Was zeigt <code>=WENN(A2&lt;29;A2+4,95;A2)</code>?",
+      options: ["20,00 €", "24,95 €", "4,95 €"], right: 1,
+      why: "20 € ist unter 29 €. Dann-Teil: A2+4,95 = 20 + 4,95 = 24,95." },
+    { q: "Welcher Teil ist in <code>=WENN(A2&gt;=29;0;4,95)</code> der Sonst-Teil?",
+      options: ["<code>A2&gt;=29</code>", "<code>0</code>", "<code>4,95</code>"], right: 2,
+      why: "Erst die Frage, dann der Dann-Teil, zuletzt der Sonst-Teil: 4,95." },
+    { q: "In C2 steht <code>=WENN(B2&lt;18;\"8\";\"10\")</code>. Was macht <code>=SUMME(C2:C3)</code> damit?",
+      options: ["Sie rechnet richtig", "Sie zählt die Texte nicht mit", "Sie zeigt Ja"], right: 1,
+      why: "\"8\" in Anführungszeichen ist Text. SUMME zählt nur Zahlen." },
+  ]);
+  Spiel(document.getElementById("spiel1"), { key: "k9-04", minuten: 5, nachfuellen: "check", after: "ueben", fragen: rettung });
 });
 </script>
 <script>
