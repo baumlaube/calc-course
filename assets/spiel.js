@@ -86,7 +86,11 @@
     }
     const bestwert = () => `<p>🏆 ${T("Dein Bestwert")}: <strong>${best}</strong></p>`;
 
-    function zeige(html) { over.innerHTML = html; over.hidden = !html; feld.classList.remove("frage"); }
+    // Wann die Anzeige zuletzt gewechselt hat: Wer gerade noch aufs Spielfeld klickt, um zu springen,
+    // soll nicht aus Versehen einen Knopf treffen, der genau dort erscheint (z. B. „Lernblock neu starten“).
+    let gezeigt = 0;
+    const SPERRE = 1200;
+    function zeige(html) { over.innerHTML = html; over.hidden = !html; feld.classList.remove("frage"); gezeigt = performance.now(); }
 
     function startScreen() {
       mode = "start";
@@ -319,10 +323,17 @@
       else if (ev.target.closest(".spiel-antwort") && mode === "frage") antwort(+ev.target.closest(".spiel-antwort").dataset.k);
       else if (ev.target.closest(".spiel-nein") && mode === "frage") crash();
       else if (ev.target.closest(".spiel-weiter") && mode === "weiter") weiter();
+      else if (performance.now() - gezeigt < SPERRE && ev.target.closest(".spiel-calc, .spiel-neu, .spiel-neu-ja")) return;
       else if (ev.target.closest(".spiel-calc")) {
         const after = opts.after && document.getElementById(opts.after);
         if (after) after.scrollIntoView({ behavior: "smooth", block: "start" });
-      } else if (ev.target.closest(".spiel-neu")) {
+      } else if (ev.target.closest(".spiel-neu")) {   // erst nachfragen – es löscht den ganzen Lernblock
+        zeige(`<p class="spiel-titel">↺ ${T("Lernblock neu starten?")}</p>` +
+          `<p>${T("Alle Reiter werden wieder grau. Du fängst beim Start an.")}</p>` +
+          `<button type="button" class="btn secondary spiel-neu-ja">${T("Ja, neu starten")}</button> ` +
+          `<button type="button" class="btn spiel-neu-nein">${T("Nein, zurück")}</button>`);
+      } else if (ev.target.closest(".spiel-neu-nein")) zeitUm();
+      else if (ev.target.closest(".spiel-neu-ja")) {
         st.redo = true; save();
         store.set("register:" + opts.key, "{}");
         window.Kurs.sitzung.clear();
