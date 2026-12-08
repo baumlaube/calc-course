@@ -90,7 +90,6 @@
  "✨ Bedingte Formatierung: größer als 100 → Schlecht": "✨ Bedingte Formatierung: größer als 100 → Schlecht (بزرگ‌تر از 100 → بد)",
  "Schau zu: So färbt Calc die Zellen selbst. Klick auf Start.": "تماشا کن: Calc این‌طور خودش خانه‌ها را رنگ می‌کند. روی «شروع» کلیک کن.",
  "Lea färbt mit dem Farbeimer. Die Farbe klebt fest an der Zelle.": "لئا با سطل رنگ رنگ می‌کند. رنگ محکم به خانه می‌چسبد.",
- "Lea ändert B4 auf 60. Die Zelle bleibt rot – obwohl 60 kein Lag ist.": "لئا B4 را به 60 تغییر می‌دهد. خانه قرمز می‌ماند – با اینکه 60 لگ نیست.",
  "Besser: Calc soll selbst prüfen. Lea löscht die Farbe und markiert B2 bis B6.": "بهتر: Calc باید خودش بررسی کند. لئا رنگ را پاک می‌کند و B2 تا B6 را انتخاب می‌کند.",
  "Menü Format → Bedingt → Bedingung …Zellwert ist · größer als · 100 · Vorlage Schlecht → OK": "منوی <strong>Format → Bedingt → Bedingung …</strong> (قالب → شرطی → شرط)<br/>Zellwert ist · <strong>größer als</strong> (بزرگ‌تر از) · <strong>100</strong> · سبک <strong>Schlecht</strong> (بد) → OK",
  "Calc färbt alle Zellen über 100. Auch Runde 5 – die hatte Lea übersehen.": "Calc همهٔ خانه‌های بالای 100 را رنگ می‌کند. دور 5 را هم – لئا آن را ندیده بود.",
@@ -114,5 +113,8 @@
  "Tipp in B4 einen anderen Ping ein. Die Farbe passt sich an.": "در B4 پینگ دیگری بنویس. رنگ خودش را تطبیق می‌دهد.",
  "60 – und trotzdem rot. Die Farbe vom Farbeimer ist fest. Calc weiß nichts von der Regel „über 100“.": "60 – و باز هم قرمز. رنگ سطل رنگ <strong>ثابت</strong> است. Calc از قانون «بالای 100» خبر ندارد.",
  "Färben": "رنگ‌آمیزی",
- "Regel-Labor": "آزمایشگاه قانون"
+ "Regel-Labor": "آزمایشگاه قانون",
+ "Lea ändert B4 auf 60. Was passiert mit der roten Farbe?": "لیا B4 را به 60 تغییر می‌دهد. با رنگ قرمز چه می‌شود؟",
+ "Die Zelle bleibt rot – obwohl 60 kein Lag ist. Die Farbe klebt fest.": "خانه قرمز می‌ماند – با اینکه 60 لگ نیست. رنگ می‌چسبد.",
+ "Jetzt ändern sich zwei Zahlen: Runde 1 bekommt 140, Runde 5 bekommt 90. Schau auf die Farben!": "حالا دو عدد تغییر می‌کنند: دور 1 عدد 140 و دور 5 عدد 90 می‌گیرد. به رنگ‌ها نگاه کن!"
 }

@@ -117,7 +117,6 @@
  ") und Enter: 37.000 Schritte in der ganzen Woche.": "<code>)</code> і <kbd>Enter</kbd>: 37.000 кроків за весь тиждень.",
  "MITTELWERT rechnet den Durchschnitt: 7.400 Schritte pro Tag.": "<code>MITTELWERT</code> рахує середнє: 7.400 кроків за день.",
  "MIN findet den kleinsten Wert, MAX den größten.": "<code>MIN</code> знаходить найменше значення, <code>MAX</code> – найбільше.",
- "Am Mittwoch läufst du noch eine Runde: 6.900 statt 4.900. Alle vier Formeln rechnen neu. 🎉": "У середу ти проходиш ще одне коло: 6.900 замість 4.900. Усі чотири формули перераховуються. 🎉",
  "Was bedeutet der Doppelpunkt in B2:B6?": "Що означає двокрапка в <code>B2:B6</code>?",
  "„bis“: B2 bis B6": "„bis“ (до): від B2 до B6",
  "„und“: nur B2 und B6": "„und“ (і): лише B2 і B6",
@@ -132,5 +131,7 @@
  "Alle Werte zusammen, geteilt durch ihre Anzahl.": "Усі значення разом, поділені на їхню кількість.",
  "Du tippst =SUMM(B2:B6). Was zeigt Calc?": "Ти вводиш <code>=SUMM(B2:B6)</code>. Що показує Calc?",
  "Die richtige Summe": "Правильну суму",
- "Den Namen SUMM kennt Calc nicht. Das heißt: Tippfehler im Funktionsnamen.": "Назви SUMM Calc не знає. Це означає: помилка в назві функції."
+ "Den Namen SUMM kennt Calc nicht. Das heißt: Tippfehler im Funktionsnamen.": "Назви SUMM Calc не знає. Це означає: помилка в назві функції.",
+ "Am Mittwoch läufst du noch eine Runde: 6.900 statt 4.900. Schau auf die vier Ergebnisse in B7 bis B10.": "У середу ти проходиш ще одне коло: 6.900 замість 4.900. Дивись на чотири результати в B7–B10.",
+ "B4 ist geändert. Alle vier Formeln rechnen von selbst neu. 🎉": "B4 змінено. Усі чотири формули самі перераховуються. 🎉"
 }

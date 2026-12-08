@@ -83,7 +83,6 @@
  "Trick ①: Die strengste Bedingung nach oben. 1. kleiner als 20 % → rot · 2. kleiner als 50 % → gelb.": "<strong>Hile ①:</strong> En sıkı koşul en üste. 1. kleiner als 20 % → kırmızı · 2. kleiner als 50 % → sarı.",
  "Trick ②: Text färben. Spalte C: Zellwert ist · gleich · \"fehlt\" → rot. Text steht in Anführungszeichen.": "<strong>Hile ②:</strong> Metni boya. Sütun C: Zellwert ist · gleich · <code>\"fehlt\"</code> → kırmızı. Metin tırnak içinde yazılır.",
  "Trick ③: Die Grenze steht in B1. Im Dialog steht dann $B$1 statt 20 %.": "<strong>Hile ③:</strong> Sınır B1'de. O zaman iletişim kutusunda 20 % yerine <code>$B$1</code> yazar.",
- "Ändert sich die Grenze, färbt Calc alles neu. 🎉": "Sınır değişirse Calc her şeyi yeniden boyar. 🎉",
  "Bedingung 1: kleiner als 20 % → rot. Bedingung 2: kleiner als 50 % → gelb. Welche Farbe hat 35 %?": "Koşul 1: %20'den küçük → kırmızı. Koşul 2: %50'den küçük → sarı. %35 hangi renk olur?",
  "keine Farbe": "renk yok",
  "35 % ist nicht kleiner als 20 %. Bedingung 2 passt: gelb.": "%35, %20'den küçük değil. Koşul 2 uyar: sarı.",
@@ -104,11 +103,12 @@
  "Überleg: Welche Farbe bekommt der Ritter mit 15 %?": "<strong>Düşün:</strong> <strong>%15</strong> enerjisi olan şövalye hangi rengi alır?",
  "Schau zu: drei Tricks für die Energie-Ampel. Klick auf Start.": "İzle: enerji trafik lambası için üç hile. „Başla“ya tıkla.",
  "Der Ritter hat 15 % – und ist gelb! Calc nimmt die erste Bedingung, die passt.": "Şövalyenin %15'i var – ve sarı! Calc uyan <strong>ilk</strong> koşulu alır.",
- "Neue Regel: Heiltrank schon unter 40 %. Du änderst nur B1 – die Hexe wird auch rot.": "Yeni kural: %40'ın altında şifa iksiri. Sadece B1'i değiştiriyorsun – cadı da kırmızı oluyor.",
  "Stufe 1 · Energie-Ampel": "Seviye 1 · Enerji trafik lambası",
  "✔ Jetzt steht „kleiner als 20 %“ zuerst – und der Ritter ist rot. Die strengste Bedingung gehört nach oben.": "✔ Şimdi „kleiner als 20 %“ önde – ve şövalye kırmızı. En sıkı koşul en üste gelir.",
  "Wieder die alte Reihenfolge: Der Ritter ist gelb.": "Yine eski sıra: Şövalye sarı.",
  "Der Drache (8 %) ist gelb statt rot: Die Bedingung „kleiner als 20 %“ muss zuerst kommen.": "Ejderha (%8) kırmızı yerine sarı: „kleiner als 20 %“ koşulu <strong>önce</strong> gelmeli.",
  "Der Pirat hat genau 50 % – das ist schon grün: größer oder gleich 50 %.": "Korsanın tam %50'si var – bu zaten yeşil: <strong>größer oder gleich</strong> (büyük veya eşit) 50 %.",
- "Der Roboter hat genau 20 % – das ist nicht mehr rot, sondern gelb.": "Robotun tam %20'si var – bu artık kırmızı değil, sarı."
+ "Der Roboter hat genau 20 % – das ist nicht mehr rot, sondern gelb.": "Robotun tam %20'si var – bu artık kırmızı değil, sarı.",
+ "Neue Regel: Heiltrank schon unter 40 %. Die Hexe hat 35 % – noch ist sie gelb. Du änderst nur B1.": "Yeni kural: can iksiri artık %40'ın altında. Cadının %35'i var – hâlâ sarı. Sadece B1'i değiştiriyorsun.",
+ "B1 ist geändert – die Hexe wird auch rot. Ändert sich die Grenze, färbt Calc alles neu. 🎉": "B1 değişti – cadı da kırmızı olur. Sınır değişince Calc her şeyi yeniden boyar. 🎉"
 }

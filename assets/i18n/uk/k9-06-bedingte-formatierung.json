@@ -90,7 +90,6 @@
  "✨ Bedingte Formatierung: größer als 100 → Schlecht": "✨ Bedingte Formatierung: größer als 100 → Schlecht (більше ніж 100 → погано)",
  "Schau zu: So färbt Calc die Zellen selbst. Klick auf Start.": "Дивись: так Calc сам фарбує клітинки. Натисни «Почати».",
  "Lea färbt mit dem Farbeimer. Die Farbe klebt fest an der Zelle.": "Лея фарбує відерцем. Колір міцно прилипає до клітинки.",
- "Lea ändert B4 auf 60. Die Zelle bleibt rot – obwohl 60 kein Lag ist.": "Лея змінює B4 на 60. Клітинка залишається червоною – хоча 60 – це не лаг.",
  "Besser: Calc soll selbst prüfen. Lea löscht die Farbe und markiert B2 bis B6.": "Краще: Calc має перевіряти сам. Лея видаляє колір і виділяє від B2 до B6.",
  "Menü Format → Bedingt → Bedingung …Zellwert ist · größer als · 100 · Vorlage Schlecht → OK": "Меню <strong>Format → Bedingt → Bedingung …</strong> (Формат → Умовне → Умова)<br/>Zellwert ist · <strong>größer als</strong> (більше ніж) · <strong>100</strong> · стиль <strong>Schlecht</strong> (погано) → OK",
  "Calc färbt alle Zellen über 100. Auch Runde 5 – die hatte Lea übersehen.": "Calc фарбує всі клітинки понад 100. Також раунд 5 – його Лея не помітила.",
@@ -114,5 +113,8 @@
  "Tipp in B4 einen anderen Ping ein. Die Farbe passt sich an.": "Введи в B4 інший пінг. Колір підлаштовується.",
  "60 – und trotzdem rot. Die Farbe vom Farbeimer ist fest. Calc weiß nichts von der Regel „über 100“.": "60 – і все одно червоне. Колір із відерця <strong>закріплений</strong>. Calc нічого не знає про правило «понад 100».",
  "Färben": "Фарбування",
- "Regel-Labor": "Лабораторія правил"
+ "Regel-Labor": "Лабораторія правил",
+ "Lea ändert B4 auf 60. Was passiert mit der roten Farbe?": "Леа змінює B4 на 60. Що станеться з червоним кольором?",
+ "Die Zelle bleibt rot – obwohl 60 kein Lag ist. Die Farbe klebt fest.": "Клітинка залишається червоною – хоча 60 – це не лаг. Колір «прилип».",
+ "Jetzt ändern sich zwei Zahlen: Runde 1 bekommt 140, Runde 5 bekommt 90. Schau auf die Farben!": "Тепер змінюються два числа: раунд 1 отримує 140, раунд 5 – 90. Дивись на кольори!"
 }

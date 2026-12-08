@@ -98,7 +98,6 @@
  "Die Lösung: Das $ ist ein Anker. In C5 steht jetzt $B$2.": "Zgjidhja: <code>$</code> është një <strong>spirancë</strong>. Në C5 tani shkruan <code>$B$2</code>.",
  "Noch einmal nach unten ziehen …": "Edhe një herë tërheqim poshtë …",
  "Jetzt stimmt jeder Tag. B5 wandert mit zu B6, B7 … $B$2 bleibt beim Lohn.": "Tani çdo ditë është e saktë. B5 lëviz te B6, B7 … <code>$B$2</code> mbetet te pagesa.",
- "Lena bekommt mehr Lohn: 12,50 €. Sie ändert nur B2 – alles rechnet neu. 🎉": "Lena merr pagë më të lartë: 12,50 €. Ndryshon vetëm B2 – gjithçka rillogaritet. 🎉",
  "In C5 steht =B5*B2. Du ziehst die Formel nach C6. Was steht dann in C6?": "Në C5 shkruan <code>=B5*B2</code>. E tërheq formulën te C6. Çfarë shkruan atëherë në C6?",
  "Ohne $ wandern beide Bezüge eine Zeile mit.": "Pa $ të dyja referencat lëvizin një rresht.",
  "Was bedeutet das $ in $B$2?": "Çfarë do të thotë <code>$</code> në <code>$B$2</code>?",
@@ -112,5 +111,7 @@
  "Alle Formeln holen den Lohn aus B2. Eine Zelle ändern – alles rechnet neu.": "Të gjitha formulat e marrin pagesën nga B2. Ndryshon një qelizë – gjithçka rillogaritet.",
  "Der Lohn steht in B2. Welche Formel in C5 kannst du nach unten ziehen?": "Pagesa është në B2. Cilën formulë në C5 mund ta tërheqësh poshtë?",
  "Die Stunden wandern mit, der Lohn bleibt fest. Eine feste Zahl in der Formel rechnet bei einer Lohnerhöhung falsch.": "Orët lëvizin, pagesa mbetet e fiksuar. Një numër fiks në formulë llogarit gabim pas një rritjeje page.",
- "2 Die Lösung: das $-Zeichen 6 Min": "<span class=\"step-no\">2</span> Zgjidhja: shenja $ <span class=\"chip\">6 min</span>"
+ "2 Die Lösung: das $-Zeichen 6 Min": "<span class=\"step-no\">2</span> Zgjidhja: shenja $ <span class=\"chip\">6 min</span>",
+ "Lena bekommt mehr Lohn: 12,50 €. Sie ändert nur B2. Schau auf Spalte C!": "Lena merr pagë më të lartë: 12,50 €. Ajo ndryshon vetëm B2. Shiko kolonën C!",
+ "Nur B2 geändert – alle Tage rechnen neu. 🎉": "Vetëm B2 u ndryshua – të gjitha ditët rillogariten. 🎉"
 }

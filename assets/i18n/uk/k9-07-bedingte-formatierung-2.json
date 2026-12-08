@@ -83,7 +83,6 @@
  "Trick ①: Die strengste Bedingung nach oben. 1. kleiner als 20 % → rot · 2. kleiner als 50 % → gelb.": "<strong>Трюк ①:</strong> Найсуворіша умова – нагору. 1. kleiner als 20 % → червоний · 2. kleiner als 50 % → жовтий.",
  "Trick ②: Text färben. Spalte C: Zellwert ist · gleich · \"fehlt\" → rot. Text steht in Anführungszeichen.": "<strong>Трюк ②:</strong> Фарбувати текст. Стовпець C: Zellwert ist · gleich · <code>\"fehlt\"</code> → червоний. Текст пишуть у лапках.",
  "Trick ③: Die Grenze steht in B1. Im Dialog steht dann $B$1 statt 20 %.": "<strong>Трюк ③:</strong> Межа стоїть у B1. Тоді в діалозі стоїть <code>$B$1</code> замість 20 %.",
- "Ändert sich die Grenze, färbt Calc alles neu. 🎉": "Якщо межа змінюється, Calc усе перефарбовує. 🎉",
  "Bedingung 1: kleiner als 20 % → rot. Bedingung 2: kleiner als 50 % → gelb. Welche Farbe hat 35 %?": "Умова 1: менше ніж 20 % → червоний. Умова 2: менше ніж 50 % → жовтий. Якого кольору буде 35 %?",
  "keine Farbe": "без кольору",
  "35 % ist nicht kleiner als 20 %. Bedingung 2 passt: gelb.": "35 % не менше ніж 20 %. Підходить умова 2: жовтий.",
@@ -104,11 +103,12 @@
  "Überleg: Welche Farbe bekommt der Ritter mit 15 %?": "<strong>Подумай:</strong> Якого кольору буде лицар з <strong>15 %</strong>?",
  "Schau zu: drei Tricks für die Energie-Ampel. Klick auf Start.": "Дивись: три трюки для енергії-світлофора. Натисни «Старт».",
  "Der Ritter hat 15 % – und ist gelb! Calc nimmt die erste Bedingung, die passt.": "У лицаря 15 % – і він жовтий! Calc бере <strong>першу</strong> умову, яка підходить.",
- "Neue Regel: Heiltrank schon unter 40 %. Du änderst nur B1 – die Hexe wird auch rot.": "Нове правило: цілюще зілля вже нижче 40 %. Ти змінюєш лише B1 – відьма теж стає червоною.",
  "Stufe 1 · Energie-Ampel": "Рівень 1 · Енергія-світлофор",
  "✔ Jetzt steht „kleiner als 20 %“ zuerst – und der Ritter ist rot. Die strengste Bedingung gehört nach oben.": "✔ Тепер „kleiner als 20 %“ стоїть першою – і лицар червоний. Найсуворіша умова – нагорі.",
  "Wieder die alte Reihenfolge: Der Ritter ist gelb.": "Знову старий порядок: лицар жовтий.",
  "Der Drache (8 %) ist gelb statt rot: Die Bedingung „kleiner als 20 %“ muss zuerst kommen.": "Дракон (8 %) жовтий замість червоного: умова „kleiner als 20 %“ має йти <strong>першою</strong>.",
  "Der Pirat hat genau 50 % – das ist schon grün: größer oder gleich 50 %.": "У пірата рівно 50 % – це вже зелений: <strong>größer oder gleich</strong> (більше або дорівнює) 50 %.",
- "Der Roboter hat genau 20 % – das ist nicht mehr rot, sondern gelb.": "У робота рівно 20 % – це вже не червоний, а жовтий."
+ "Der Roboter hat genau 20 % – das ist nicht mehr rot, sondern gelb.": "У робота рівно 20 % – це вже не червоний, а жовтий.",
+ "Neue Regel: Heiltrank schon unter 40 %. Die Hexe hat 35 % – noch ist sie gelb. Du änderst nur B1.": "Нове правило: зілля здоров'я вже нижче 40 %. У відьми 35 % – вона ще жовта. Ти змінюєш тільки B1.",
+ "B1 ist geändert – die Hexe wird auch rot. Ändert sich die Grenze, färbt Calc alles neu. 🎉": "B1 змінено – відьма теж стає червоною. Змінюється межа – Calc усе перефарбовує. 🎉"
 }

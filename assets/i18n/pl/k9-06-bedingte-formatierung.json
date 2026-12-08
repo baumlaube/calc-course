@@ -90,7 +90,6 @@
  "✨ Bedingte Formatierung: größer als 100 → Schlecht": "✨ Bedingte Formatierung: größer als 100 → Schlecht (większe niż 100 → źle)",
  "Schau zu: So färbt Calc die Zellen selbst. Klick auf Start.": "Patrz: tak Calc sam koloruje komórki. Kliknij „Start”.",
  "Lea färbt mit dem Farbeimer. Die Farbe klebt fest an der Zelle.": "Lea koloruje wiaderkiem. Kolor przykleja się na stałe do komórki.",
- "Lea ändert B4 auf 60. Die Zelle bleibt rot – obwohl 60 kein Lag ist.": "Lea zmienia B4 na 60. Komórka zostaje czerwona – chociaż 60 to nie lag.",
  "Besser: Calc soll selbst prüfen. Lea löscht die Farbe und markiert B2 bis B6.": "Lepiej: Calc ma sprawdzać sam. Lea usuwa kolor i zaznacza od B2 do B6.",
  "Menü Format → Bedingt → Bedingung …Zellwert ist · größer als · 100 · Vorlage Schlecht → OK": "Menu <strong>Format → Bedingt → Bedingung …</strong> (Format → Warunkowe → Warunek)<br/>Zellwert ist · <strong>größer als</strong> (większe niż) · <strong>100</strong> · styl <strong>Schlecht</strong> (źle) → OK",
  "Calc färbt alle Zellen über 100. Auch Runde 5 – die hatte Lea übersehen.": "Calc koloruje wszystkie komórki powyżej 100. Także rundę 5 – Lea ją przeoczyła.",
@@ -114,5 +113,8 @@
  "Tipp in B4 einen anderen Ping ein. Die Farbe passt sich an.": "Wpisz w B4 inny ping. Kolor się dopasowuje.",
  "60 – und trotzdem rot. Die Farbe vom Farbeimer ist fest. Calc weiß nichts von der Regel „über 100“.": "60 – a mimo to czerwone. Kolor z wiaderka jest <strong>stały</strong>. Calc nic nie wie o regule „powyżej 100”.",
  "Färben": "Kolorowanie",
- "Regel-Labor": "Laboratorium reguł"
+ "Regel-Labor": "Laboratorium reguł",
+ "Lea ändert B4 auf 60. Was passiert mit der roten Farbe?": "Lea zmienia B4 na 60. Co się stanie z czerwonym kolorem?",
+ "Die Zelle bleibt rot – obwohl 60 kein Lag ist. Die Farbe klebt fest.": "Komórka zostaje czerwona – chociaż 60 to nie lag. Kolor się „przykleja“.",
+ "Jetzt ändern sich zwei Zahlen: Runde 1 bekommt 140, Runde 5 bekommt 90. Schau auf die Farben!": "Teraz zmieniają się dwie liczby: runda 1 dostaje 140, runda 5 dostaje 90. Patrz na kolory!"
 }

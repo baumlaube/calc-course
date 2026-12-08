@@ -98,7 +98,6 @@
  "Jetzt B2 anklicken – nicht abtippen. Calc schreibt die Adresse selbst in die Formel.": "Now <strong>click on B2</strong> – don't type it. Calc writes the address into the formula by itself.",
  "* tippen (mal), dann C2 anklicken.": "Type <kbd>*</kbd> (times), then click on <strong>C2</strong>.",
  "Enter: D2 zeigt das Ergebnis, 4,50 €. Oben in der Eingabezeile steht weiter die Formel.": "<kbd>Enter</kbd>: D2 shows the result, 4,50 €. At the top in the Eingabezeile (input line) you still see the formula.",
- "Die Hefte werden teurer: 2,00 €. D2 rechnet von selbst neu – 6,00 €. 🎉": "The exercise books get more expensive: 2,00 €. D2 recalculates by itself – 6,00 €. 🎉",
  "Womit beginnt jede Formel?": "What does every formula start with?",
  "Ohne = ist es für Calc nur Text.": "Without <code>=</code> it is only text for Calc.",
  "Du willst Anzahl (B4) mal Preis (C4) rechnen. Welche Formel stimmt?": "You want to calculate number (B4) times price (C4). Which formula is right?",
@@ -111,5 +110,7 @@
  "Dann rechnet Calc bei Änderungen neu.": "Then Calc recalculates when something changes.",
  "Weil Calc mit Zahlen nicht rechnen kann.": "Because Calc can't calculate with numbers.",
  "Damit die Formel kürzer ist.": "So that the formula is shorter.",
- "Mit Zellen holt sich die Formel immer die aktuelle Zahl.": "With cells, the formula always gets the current number."
+ "Mit Zellen holt sich die Formel immer die aktuelle Zahl.": "With cells, the formula always gets the current number.",
+ "Die Hefte werden teurer: 2,00 € statt 1,50 €. Schau auf D2 – noch steht dort 4,50 €.": "The exercise books get more expensive: 2,00 € instead of 1,50 €. Look at D2 – it still says 4,50 €.",
+ "C2 ist geändert. D2 rechnet von selbst neu – 6,00 €. 🎉": "C2 is changed. D2 recalculates by itself – 6,00 €. 🎉"
 }

@@ -97,7 +97,6 @@
  "Die Lösung: Das $ ist ein Anker. In C5 steht jetzt $B$2.": "Rješenje: <code>$</code> je <strong>sidro</strong>. U C5 sada stoji <code>$B$2</code>.",
  "Noch einmal nach unten ziehen …": "Još jednom povlačimo nadolje …",
  "Jetzt stimmt jeder Tag. B5 wandert mit zu B6, B7 … $B$2 bleibt beim Lohn.": "Sada je svaki dan tačan. B5 se pomjera na B6, B7 … <code>$B$2</code> ostaje na satnici.",
- "Lena bekommt mehr Lohn: 12,50 €. Sie ändert nur B2 – alles rechnet neu. 🎉": "Lena dobija veću satnicu: 12,50 €. Mijenja samo B2 – sve se ponovo računa. 🎉",
  "In C5 steht =B5*B2. Du ziehst die Formel nach C6. Was steht dann in C6?": "U C5 stoji <code>=B5*B2</code>. Povlačiš formulu u C6. Šta tada stoji u C6?",
  "Ohne $ wandern beide Bezüge eine Zeile mit.": "Bez $ obje reference se pomjere za jedan red.",
  "Was bedeutet das $ in $B$2?": "Šta znači <code>$</code> u <code>$B$2</code>?",
@@ -111,5 +110,7 @@
  "Alle Formeln holen den Lohn aus B2. Eine Zelle ändern – alles rechnet neu.": "Sve formule uzimaju satnicu iz B2. Promijeniš jednu ćeliju – sve se ponovo računa.",
  "Der Lohn steht in B2. Welche Formel in C5 kannst du nach unten ziehen?": "Satnica je u B2. Koju formulu u C5 možeš povući nadolje?",
  "Die Stunden wandern mit, der Lohn bleibt fest. Eine feste Zahl in der Formel rechnet bei einer Lohnerhöhung falsch.": "Sati se pomjeraju, satnica ostaje fiksna. Fiksni broj u formuli računa pogrešno nakon povišice.",
- "2 Die Lösung: das $-Zeichen 6 Min": "<span class=\"step-no\">2</span> Rješenje: znak $ <span class=\"chip\">6 min</span>"
+ "2 Die Lösung: das $-Zeichen 6 Min": "<span class=\"step-no\">2</span> Rješenje: znak $ <span class=\"chip\">6 min</span>",
+ "Lena bekommt mehr Lohn: 12,50 €. Sie ändert nur B2. Schau auf Spalte C!": "Lena dobija veću platu: 12,50 €. Ona mijenja samo B2. Pogledaj kolonu C!",
+ "Nur B2 geändert – alle Tage rechnen neu. 🎉": "Promijenjena samo B2 – svi dani se ponovo računaju. 🎉"
 }

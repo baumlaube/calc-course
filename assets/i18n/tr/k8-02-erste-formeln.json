@@ -98,7 +98,6 @@
  "Jetzt B2 anklicken – nicht abtippen. Calc schreibt die Adresse selbst in die Formel.": "Şimdi <strong>B2'ye tıkla</strong> – elle yazma. Calc adresi formüle kendisi yazar.",
  "* tippen (mal), dann C2 anklicken.": "<kbd>*</kbd> yaz (çarpı), sonra <strong>C2</strong>'ye tıkla.",
  "Enter: D2 zeigt das Ergebnis, 4,50 €. Oben in der Eingabezeile steht weiter die Formel.": "<kbd>Enter</kbd>: D2 sonucu gösterir, 4,50 €. Yukarıda Eingabezeile (giriş satırı) içinde formül hâlâ durur.",
- "Die Hefte werden teurer: 2,00 €. D2 rechnet von selbst neu – 6,00 €. 🎉": "Defterler pahalanıyor: 2,00 €. D2 kendiliğinden yeniden hesaplar – 6,00 €. 🎉",
  "Womit beginnt jede Formel?": "Her formül neyle başlar?",
  "Ohne = ist es für Calc nur Text.": "<code>=</code> olmadan Calc için sadece metindir.",
  "Du willst Anzahl (B4) mal Preis (C4) rechnen. Welche Formel stimmt?": "Adet (B4) çarpı fiyat (C4) hesaplamak istiyorsun. Hangi formül doğru?",
@@ -111,5 +110,7 @@
  "Dann rechnet Calc bei Änderungen neu.": "O zaman Calc değişikliklerde yeniden hesaplar.",
  "Weil Calc mit Zahlen nicht rechnen kann.": "Çünkü Calc sayılarla hesap yapamaz.",
  "Damit die Formel kürzer ist.": "Formül daha kısa olsun diye.",
- "Mit Zellen holt sich die Formel immer die aktuelle Zahl.": "Hücrelerle formül her zaman güncel sayıyı alır."
+ "Mit Zellen holt sich die Formel immer die aktuelle Zahl.": "Hücrelerle formül her zaman güncel sayıyı alır.",
+ "Die Hefte werden teurer: 2,00 € statt 1,50 €. Schau auf D2 – noch steht dort 4,50 €.": "Defterler pahalanıyor: 1,50 € yerine 2,00 €. D2'ye bak – orada hâlâ 4,50 € yazıyor.",
+ "C2 ist geändert. D2 rechnet von selbst neu – 6,00 €. 🎉": "C2 değişti. D2 kendiliğinden yeniden hesaplar – 6,00 €. 🎉"
 }

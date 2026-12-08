@@ -117,7 +117,6 @@
  ") und Enter: 37.000 Schritte in der ganzen Woche.": "<code>)</code> ve <kbd>Enter</kbd>: bütün haftada 37.000 adım.",
  "MITTELWERT rechnet den Durchschnitt: 7.400 Schritte pro Tag.": "<code>MITTELWERT</code> ortalamayı hesaplar: günde 7.400 adım.",
  "MIN findet den kleinsten Wert, MAX den größten.": "<code>MIN</code> en küçük değeri bulur, <code>MAX</code> en büyüğünü.",
- "Am Mittwoch läufst du noch eine Runde: 6.900 statt 4.900. Alle vier Formeln rechnen neu. 🎉": "Çarşamba bir tur daha yürüyorsun: 4.900 yerine 6.900. Dört formülün hepsi yeniden hesaplar. 🎉",
  "Was bedeutet der Doppelpunkt in B2:B6?": "<code>B2:B6</code> içindeki iki nokta ne demek?",
  "„bis“: B2 bis B6": "„bis“ (-e kadar): B2'den B6'ya",
  "„und“: nur B2 und B6": "„und“ (ve): sadece B2 ve B6",
@@ -132,5 +131,7 @@
  "Alle Werte zusammen, geteilt durch ihre Anzahl.": "Bütün değerler toplanır, sayılarına bölünür.",
  "Du tippst =SUMM(B2:B6). Was zeigt Calc?": "<code>=SUMM(B2:B6)</code> yazıyorsun. Calc ne gösterir?",
  "Die richtige Summe": "Doğru toplamı",
- "Den Namen SUMM kennt Calc nicht. Das heißt: Tippfehler im Funktionsnamen.": "Calc SUMM adını tanımıyor. Bu demek ki: fonksiyon adında yazım hatası var."
+ "Den Namen SUMM kennt Calc nicht. Das heißt: Tippfehler im Funktionsnamen.": "Calc SUMM adını tanımıyor. Bu demek ki: fonksiyon adında yazım hatası var.",
+ "Am Mittwoch läufst du noch eine Runde: 6.900 statt 4.900. Schau auf die vier Ergebnisse in B7 bis B10.": "Çarşamba günü bir tur daha yürüyorsun: 4.900 yerine 6.900. B7–B10'daki dört sonuca bak.",
+ "B4 ist geändert. Alle vier Formeln rechnen von selbst neu. 🎉": "B4 değişti. Dört formül de kendiliğinden yeniden hesaplar. 🎉"
 }

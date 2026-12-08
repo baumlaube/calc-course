@@ -90,7 +90,6 @@
  "✨ Bedingte Formatierung: größer als 100 → Schlecht": "✨ Bedingte Formatierung: größer als 100 → Schlecht (veće od 100 → loše)",
  "Schau zu: So färbt Calc die Zellen selbst. Klick auf Start.": "Gledaj: ovako Calc sam boji ćelije. Klikni na „Počni“.",
  "Lea färbt mit dem Farbeimer. Die Farbe klebt fest an der Zelle.": "Lea boji kanticom. Boja se čvrsto zalijepi za ćeliju.",
- "Lea ändert B4 auf 60. Die Zelle bleibt rot – obwohl 60 kein Lag ist.": "Lea promijeni B4 na 60. Ćelija ostane crvena – iako 60 nije lag.",
  "Besser: Calc soll selbst prüfen. Lea löscht die Farbe und markiert B2 bis B6.": "Bolje: Calc treba sam provjeravati. Lea obriše boju i označi od B2 do B6.",
  "Menü Format → Bedingt → Bedingung …Zellwert ist · größer als · 100 · Vorlage Schlecht → OK": "Meni <strong>Format → Bedingt → Bedingung …</strong> (Format → Uslovno → Uslov)<br/>Zellwert ist · <strong>größer als</strong> (veće od) · <strong>100</strong> · stil <strong>Schlecht</strong> (loše) → OK",
  "Calc färbt alle Zellen über 100. Auch Runde 5 – die hatte Lea übersehen.": "Calc oboji sve ćelije iznad 100. I rundu 5 – nju je Lea previdjela.",
@@ -114,5 +113,8 @@
  "Tipp in B4 einen anderen Ping ein. Die Farbe passt sich an.": "Upiši u B4 neki drugi ping. Boja se prilagodi.",
  "60 – und trotzdem rot. Die Farbe vom Farbeimer ist fest. Calc weiß nichts von der Regel „über 100“.": "60 – a ipak crveno. Boja iz kantice je <strong>fiksna</strong>. Calc ne zna ništa o pravilu „iznad 100“.",
  "Färben": "Bojenje",
- "Regel-Labor": "Laboratorija pravila"
+ "Regel-Labor": "Laboratorija pravila",
+ "Lea ändert B4 auf 60. Was passiert mit der roten Farbe?": "Lea mijenja B4 na 60. Šta se desi s crvenom bojom?",
+ "Die Zelle bleibt rot – obwohl 60 kein Lag ist. Die Farbe klebt fest.": "Ćelija ostaje crvena – iako 60 nije lag. Boja se zalijepi.",
+ "Jetzt ändern sich zwei Zahlen: Runde 1 bekommt 140, Runde 5 bekommt 90. Schau auf die Farben!": "Sada se mijenjaju dva broja: runda 1 dobija 140, runda 5 dobija 90. Pogledaj boje!"
 }

@@ -117,7 +117,6 @@
  ") und Enter: 37.000 Schritte in der ganzen Woche.": "<code>)</code> и <kbd>Enter</kbd>: 37.000 шагов за всю неделю.",
  "MITTELWERT rechnet den Durchschnitt: 7.400 Schritte pro Tag.": "<code>MITTELWERT</code> считает среднее: 7.400 шагов в день.",
  "MIN findet den kleinsten Wert, MAX den größten.": "<code>MIN</code> находит наименьшее значение, <code>MAX</code> – наибольшее.",
- "Am Mittwoch läufst du noch eine Runde: 6.900 statt 4.900. Alle vier Formeln rechnen neu. 🎉": "В среду ты проходишь ещё один круг: 6.900 вместо 4.900. Все четыре формулы пересчитываются. 🎉",
  "Was bedeutet der Doppelpunkt in B2:B6?": "Что означает двоеточие в <code>B2:B6</code>?",
  "„bis“: B2 bis B6": "„bis“ (до): от B2 до B6",
  "„und“: nur B2 und B6": "„und“ (и): только B2 и B6",
@@ -132,5 +131,7 @@
  "Alle Werte zusammen, geteilt durch ihre Anzahl.": "Все значения вместе, делённые на их количество.",
  "Du tippst =SUMM(B2:B6). Was zeigt Calc?": "Ты вводишь <code>=SUMM(B2:B6)</code>. Что показывает Calc?",
  "Die richtige Summe": "Правильную сумму",
- "Den Namen SUMM kennt Calc nicht. Das heißt: Tippfehler im Funktionsnamen.": "Имени SUMM Calc не знает. Это значит: опечатка в имени функции."
+ "Den Namen SUMM kennt Calc nicht. Das heißt: Tippfehler im Funktionsnamen.": "Имени SUMM Calc не знает. Это значит: опечатка в имени функции.",
+ "Am Mittwoch läufst du noch eine Runde: 6.900 statt 4.900. Schau auf die vier Ergebnisse in B7 bis B10.": "В среду ты проходишь ещё один круг: 6.900 вместо 4.900. Смотри на четыре результата в B7–B10.",
+ "B4 ist geändert. Alle vier Formeln rechnen von selbst neu. 🎉": "B4 изменена. Все четыре формулы сами пересчитываются. 🎉"
 }

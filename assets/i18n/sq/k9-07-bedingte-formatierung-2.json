@@ -83,7 +83,6 @@
  "Trick ①: Die strengste Bedingung nach oben. 1. kleiner als 20 % → rot · 2. kleiner als 50 % → gelb.": "<strong>Truku ①:</strong> Kushti më i rreptë lart. 1. kleiner als 20 % → e kuqe · 2. kleiner als 50 % → e verdhë.",
  "Trick ②: Text färben. Spalte C: Zellwert ist · gleich · \"fehlt\" → rot. Text steht in Anführungszeichen.": "<strong>Truku ②:</strong> Ngjyros tekstin. Kolona C: Zellwert ist · gleich · <code>\"fehlt\"</code> → e kuqe. Teksti shkruhet në thonjëza.",
  "Trick ③: Die Grenze steht in B1. Im Dialog steht dann $B$1 statt 20 %.": "<strong>Truku ③:</strong> Kufiri është në B1. Atëherë në dialog shkruan <code>$B$1</code> në vend të 20 %.",
- "Ändert sich die Grenze, färbt Calc alles neu. 🎉": "Kur ndryshon kufiri, Calc i ringjyros të gjitha. 🎉",
  "Bedingung 1: kleiner als 20 % → rot. Bedingung 2: kleiner als 50 % → gelb. Welche Farbe hat 35 %?": "Kushti 1: më i vogël se 20 % → e kuqe. Kushti 2: më i vogël se 50 % → e verdhë. Çfarë ngjyre merr 35 %?",
  "keine Farbe": "pa ngjyrë",
  "35 % ist nicht kleiner als 20 %. Bedingung 2 passt: gelb.": "35 % nuk është më i vogël se 20 %. Përputhet kushti 2: e verdhë.",
@@ -104,11 +103,12 @@
  "Überleg: Welche Farbe bekommt der Ritter mit 15 %?": "<strong>Mendo:</strong> Çfarë ngjyre merr kalorësi me <strong>15 %</strong>?",
  "Schau zu: drei Tricks für die Energie-Ampel. Klick auf Start.": "Shiko: tri truke për semaforin e energjisë. Kliko Start.",
  "Der Ritter hat 15 % – und ist gelb! Calc nimmt die erste Bedingung, die passt.": "Kalorësi ka 15 % – dhe është i verdhë! Calc merr kushtin e <strong>parë</strong> që përputhet.",
- "Neue Regel: Heiltrank schon unter 40 %. Du änderst nur B1 – die Hexe wird auch rot.": "Rregull i ri: ilaç shërimi që nën 40 %. Ndryshon vetëm B1 – edhe shtriga bëhet e kuqe.",
  "Stufe 1 · Energie-Ampel": "Niveli 1 · Semafori i energjisë",
  "✔ Jetzt steht „kleiner als 20 %“ zuerst – und der Ritter ist rot. Die strengste Bedingung gehört nach oben.": "✔ Tani „kleiner als 20 %“ është e para – dhe kalorësi është i kuq. Kushti më i rreptë shkon lart.",
  "Wieder die alte Reihenfolge: Der Ritter ist gelb.": "Përsëri renditja e vjetër: kalorësi është i verdhë.",
  "Der Drache (8 %) ist gelb statt rot: Die Bedingung „kleiner als 20 %“ muss zuerst kommen.": "Dragoi (8 %) është i verdhë në vend të kuq: kushti „kleiner als 20 %“ duhet të vijë i <strong>pari</strong>.",
  "Der Pirat hat genau 50 % – das ist schon grün: größer oder gleich 50 %.": "Pirati ka saktësisht 50 % – kjo është tashmë e gjelbër: <strong>größer oder gleich</strong> (më i madh ose i barabartë) 50 %.",
- "Der Roboter hat genau 20 % – das ist nicht mehr rot, sondern gelb.": "Roboti ka saktësisht 20 % – kjo nuk është më e kuqe, por e verdhë."
+ "Der Roboter hat genau 20 % – das ist nicht mehr rot, sondern gelb.": "Roboti ka saktësisht 20 % – kjo nuk është më e kuqe, por e verdhë.",
+ "Neue Regel: Heiltrank schon unter 40 %. Die Hexe hat 35 % – noch ist sie gelb. Du änderst nur B1.": "Rregull i ri: ilaçi i shërimit qysh nën 40 %. Shtriga ka 35 % – ende është e verdhë. Ti ndryshon vetëm B1.",
+ "B1 ist geändert – die Hexe wird auch rot. Ändert sich die Grenze, färbt Calc alles neu. 🎉": "B1 u ndryshua – edhe shtriga bëhet e kuqe. Kur ndryshon kufiri, Calc i ringjyros të gjitha. 🎉"
 }

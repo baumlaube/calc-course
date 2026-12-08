@@ -122,7 +122,6 @@
  "Unten rechts an der Zelle sitzt das kleine Ausfüllkästchen. Daran ziehst du nach unten bis D6.": "En bas à droite de la cellule, il y a la petite <strong>Ausfüllkästchen</strong> (poignée de recopie). Tu la tires vers le bas jusqu'à D6.",
  "Klick D4 an: Dort steht =B4*C4. Die Zeilennummern zählen mit – jede Zeile rechnet mit ihren eigenen Zahlen.": "Clique sur D4 : il y a <code>=B4*C4</code>. Les numéros de ligne suivent – chaque ligne calcule avec ses propres nombres.",
  "Zum Schluss die Summe in D7.": "Pour finir, la somme en D7.",
- "Es kommen noch 2 Pizzen dazu: 7 statt 5. D4 und die Summe rechnen von selbst neu. 🎉": "On ajoute encore 2 pizzas : 7 au lieu de 5. D4 et la somme se recalculent toutes seules. 🎉",
  "Du ziehst eine Formel nach unten. Was kopiert Calc?": "Tu tires une formule vers le bas. Que copie Calc ?",
  "Den Rechenweg – die Zellbezüge zählen mit.": "Le calcul – les références de cellules suivent.",
  "Nur das Ergebnis": "Seulement le résultat",
@@ -138,5 +137,7 @@
  "Am Ausfüllkästchen nach unten ziehen": "Tirer vers le bas avec la Ausfüllkästchen (poignée de recopie)",
  "Jede Formel neu tippen": "Retaper chaque formule",
  "Die Ergebnisse im Kopf rechnen und eintippen": "Calculer les résultats de tête et les taper",
- "Einmal schreiben, dann ziehen: weniger tippen, weniger Fehler.": "Écrire une fois, puis tirer : moins de frappe, moins d'erreurs."
+ "Einmal schreiben, dann ziehen: weniger tippen, weniger Fehler.": "Écrire une fois, puis tirer : moins de frappe, moins d'erreurs.",
+ "Es kommen noch 2 Pizzen dazu: 7 statt 5. Schau auf D4 und auf die Summe in D7.": "Il y a encore 2 pizzas en plus : 7 au lieu de 5. Regarde D4 et la somme en D7.",
+ "B4 ist geändert. D4 und die Summe rechnen von selbst neu. 🎉": "B4 est modifiée. D4 et la somme recalculent toutes seules. 🎉"
 }

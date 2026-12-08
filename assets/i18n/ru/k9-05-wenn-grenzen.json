@@ -78,7 +78,6 @@
  "Bei 30 Spielern wären das 30 Änderungen. Besser: Die Grenze bekommt eine eigene Zelle.": "Для 30 игроков это было бы 30 изменений. Лучше: граница получает <strong>отдельную ячейку</strong>.",
  "In C2 steht jetzt $E$2 statt der Zahl. Das $ hält E2 fest.": "Теперь в C2 вместо числа стоит <code>$E$2</code>. Знак <code>$</code> закрепляет E2.",
  "Nach unten ausfüllen: B2 wird zu B3 und B4. $E$2 bleibt gleich.": "Заполнить вниз: B2 становится B3 и B4. <code>$E$2</code> остаётся тем же.",
- "Jetzt ändert die Spielleitung die Regel noch einmal: Finale ab 12. Du änderst nur eine Zelle: E2.": "Теперь ведущие ещё раз меняют правило: финал от 12. Ты меняешь только <strong>одну</strong> ячейку: E2.",
  "Alle Ergebnisse ändern sich auf einmal. Clara hat 12 Punkte – jetzt ist sie auch im Finale. 🎉": "Все результаты меняются сразу. У Клары 12 баллов – теперь она тоже в финале. 🎉",
  "■ C3 nach unten ausfüllen (bis C6)": "■ C3 nach unten ausfüllen (заполнить вниз до C6)",
  "Finale?": "Finale? (в финале?)",
@@ -112,5 +111,6 @@
  "Nichts. Alle Ergebnisse ändern sich sofort.": "Ничего. Все результаты сразу меняются.",
  "Jede Formel neu schreiben.": "Переписать каждую формулу.",
  "Die Formeln noch einmal nach unten ziehen.": "Ещё раз протянуть формулы вниз.",
- "Die Formeln holen die Grenze aus E2. Ändert sich E2, rechnet Calc alles neu.": "Формулы берут границу из E2. Если E2 меняется, Calc всё пересчитывает."
+ "Die Formeln holen die Grenze aus E2. Ändert sich E2, rechnet Calc alles neu.": "Формулы берут границу из E2. Если E2 меняется, Calc всё пересчитывает.",
+ "Jetzt ändert die Spielleitung die Regel noch einmal: Finale ab 12. Clara hat 12 Punkte – noch steht bei ihr nein. Du änderst nur eine Zelle: E2.": "Теперь организаторы ещё раз меняют правило: финал от 12. У Клары 12 очков – у неё пока стоит nein (нет). Ты меняешь только <strong>одну</strong> ячейку: E2."
 }

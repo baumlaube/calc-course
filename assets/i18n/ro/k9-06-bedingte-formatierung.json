@@ -90,7 +90,6 @@
  "✨ Bedingte Formatierung: größer als 100 → Schlecht": "✨ Bedingte Formatierung: größer als 100 → Schlecht (mai mare decât 100 → rău)",
  "Schau zu: So färbt Calc die Zellen selbst. Klick auf Start.": "Privește: așa colorează Calc singur celulele. Dă clic pe „Pornește”.",
  "Lea färbt mit dem Farbeimer. Die Farbe klebt fest an der Zelle.": "Lea colorează cu găleata. Culoarea se lipește de celulă.",
- "Lea ändert B4 auf 60. Die Zelle bleibt rot – obwohl 60 kein Lag ist.": "Lea schimbă B4 în 60. Celula rămâne roșie – deși 60 nu e lag.",
  "Besser: Calc soll selbst prüfen. Lea löscht die Farbe und markiert B2 bis B6.": "Mai bine: Calc să verifice singur. Lea șterge culoarea și selectează de la B2 la B6.",
  "Menü Format → Bedingt → Bedingung …Zellwert ist · größer als · 100 · Vorlage Schlecht → OK": "Meniul <strong>Format → Bedingt → Bedingung …</strong> (Format → Condiționat → Condiție)<br/>Zellwert ist · <strong>größer als</strong> (mai mare decât) · <strong>100</strong> · stilul <strong>Schlecht</strong> (rău) → OK",
  "Calc färbt alle Zellen über 100. Auch Runde 5 – die hatte Lea übersehen.": "Calc colorează toate celulele peste 100. Și runda 5 – pe aceea Lea o scăpase.",
@@ -114,5 +113,8 @@
  "Tipp in B4 einen anderen Ping ein. Die Farbe passt sich an.": "Scrie în B4 alt ping. Culoarea se potrivește singură.",
  "60 – und trotzdem rot. Die Farbe vom Farbeimer ist fest. Calc weiß nichts von der Regel „über 100“.": "60 – și totuși roșu. Culoarea de la găleată e <strong>fixă</strong>. Calc nu știe nimic de regula „peste 100”.",
  "Färben": "Colorare",
- "Regel-Labor": "Laboratorul de reguli"
+ "Regel-Labor": "Laboratorul de reguli",
+ "Lea ändert B4 auf 60. Was passiert mit der roten Farbe?": "Lea schimbă B4 în 60. Ce se întâmplă cu culoarea roșie?",
+ "Die Zelle bleibt rot – obwohl 60 kein Lag ist. Die Farbe klebt fest.": "Celula rămâne roșie – deși 60 nu e lag. Culoarea rămâne lipită.",
+ "Jetzt ändern sich zwei Zahlen: Runde 1 bekommt 140, Runde 5 bekommt 90. Schau auf die Farben!": "Acum se schimbă două numere: runda 1 primește 140, runda 5 primește 90. Uită-te la culori!"
 }

@@ -87,7 +87,6 @@
  "Statt \"Ja\" und \"Nein\" darf eine Zahl stehen: der Preis. Zahlen ohne Anführungszeichen!": "Thay vì <code>\"Ja\"</code> và <code>\"Nein\"</code> có thể là một <strong>số</strong>: giá tiền. Số thì không có dấu ngoặc kép!",
  "Nach unten ausfüllen: Tom ist 18, nicht jünger. Für ihn kommt der Sonst-Teil: 10 €.": "Điền xuống dưới: Tom 18 tuổi, không nhỏ hơn. Với Tom là phần Sonst: 10 €.",
  "Mit Zahlen kann Calc weiterrechnen: Zusammen zahlen beide 18 €.": "Với số, Calc có thể tính tiếp: Cả hai trả tổng cộng 18 €.",
- "Achtung: Mit Anführungszeichen wird die 8 zu Text. Die Summe zählt Text nicht mit – jetzt stimmt sie nicht mehr!": "Chú ý: Có dấu ngoặc kép thì số 8 thành <strong>văn bản</strong>. Tổng không tính văn bản – bây giờ kết quả sai!",
  "Ohne Anführungszeichen stimmt die Summe wieder. WENN kann sogar rechnen – das zeigt das Beispiel unten.": "Không có dấu ngoặc kép thì tổng lại đúng. WENN thậm chí có thể <strong>tính toán</strong> – ví dụ bên dưới cho thấy điều đó.",
  "Lisa ist 16. In C2 steht =WENN(B2<18;8;10). Was zeigt C2?": "Lisa 16 tuổi. Trong C2 có <code>=WENN(B2&lt;18;8;10)</code>. C2 hiện gì?",
  "16 ist jünger als 18. Die Frage stimmt, also kommt der Dann-Teil: 8.": "16 nhỏ hơn 18. Câu hỏi đúng, vậy ra phần Dann: 8.",
@@ -99,5 +98,7 @@
  "Sie rechnet richtig": "Nó tính đúng",
  "Sie zählt die Texte nicht mit": "Nó không tính các văn bản",
  "Sie zeigt Ja": "Nó hiện Ja",
- "\"8\" in Anführungszeichen ist Text. SUMME zählt nur Zahlen.": "\"8\" trong dấu ngoặc kép là văn bản. SUMME (tổng) chỉ tính số."
+ "\"8\" in Anführungszeichen ist Text. SUMME zählt nur Zahlen.": "\"8\" trong dấu ngoặc kép là văn bản. SUMME (tổng) chỉ tính số.",
+ "Was passiert, wenn die Zahlen in \"Anführungszeichen\" stehen? Schau auf die Summe in C4: noch 18 €.": "Điều gì xảy ra nếu các số nằm trong <code>\"Anführungszeichen\"</code> (dấu ngoặc kép)? Hãy nhìn tổng trong C4: vẫn là 18 €.",
+ "Mit Anführungszeichen wird die 8 zu Text. Die Summe zählt Text nicht mit – jetzt stimmt sie nicht mehr!": "Có dấu ngoặc kép thì số 8 thành <strong>văn bản</strong>. Tổng không tính văn bản – bây giờ kết quả sai!"
 }

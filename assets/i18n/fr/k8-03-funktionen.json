@@ -117,7 +117,6 @@
  ") und Enter: 37.000 Schritte in der ganzen Woche.": "<code>)</code> et <kbd>Entrée</kbd> : 37.000 pas dans toute la semaine.",
  "MITTELWERT rechnet den Durchschnitt: 7.400 Schritte pro Tag.": "<code>MITTELWERT</code> calcule la moyenne : 7.400 pas par jour.",
  "MIN findet den kleinsten Wert, MAX den größten.": "<code>MIN</code> trouve la plus petite valeur, <code>MAX</code> la plus grande.",
- "Am Mittwoch läufst du noch eine Runde: 6.900 statt 4.900. Alle vier Formeln rechnen neu. 🎉": "Mercredi, tu fais encore un tour : 6.900 au lieu de 4.900. Les quatre formules recalculent. 🎉",
  "Was bedeutet der Doppelpunkt in B2:B6?": "Que veulent dire les deux-points dans <code>B2:B6</code> ?",
  "„bis“: B2 bis B6": "„bis“ (jusqu'à) : de B2 jusqu'à B6",
  "„und“: nur B2 und B6": "„und“ (et) : seulement B2 et B6",
@@ -132,5 +131,7 @@
  "Alle Werte zusammen, geteilt durch ihre Anzahl.": "Toutes les valeurs ensemble, divisées par leur nombre.",
  "Du tippst =SUMM(B2:B6). Was zeigt Calc?": "Tu tapes <code>=SUMM(B2:B6)</code>. Qu'affiche Calc ?",
  "Die richtige Summe": "La bonne somme",
- "Den Namen SUMM kennt Calc nicht. Das heißt: Tippfehler im Funktionsnamen.": "Calc ne connaît pas le nom SUMM. Ça veut dire : faute de frappe dans le nom de la fonction."
+ "Den Namen SUMM kennt Calc nicht. Das heißt: Tippfehler im Funktionsnamen.": "Calc ne connaît pas le nom SUMM. Ça veut dire : faute de frappe dans le nom de la fonction.",
+ "Am Mittwoch läufst du noch eine Runde: 6.900 statt 4.900. Schau auf die vier Ergebnisse in B7 bis B10.": "Mercredi, tu fais encore un tour : 6.900 au lieu de 4.900. Regarde les quatre résultats de B7 à B10.",
+ "B4 ist geändert. Alle vier Formeln rechnen von selbst neu. 🎉": "B4 est modifiée. Les quatre formules recalculent toutes seules. 🎉"
 }

@@ -90,7 +90,6 @@
  "✨ Bedingte Formatierung: größer als 100 → Schlecht": "✨ Bedingte Formatierung: größer als 100 → Schlecht (أكبر من 100 → سيئ)",
  "Schau zu: So färbt Calc die Zellen selbst. Klick auf Start.": "شاهد: هكذا يلوّن Calc الخلايا بنفسه. انقر على «ابدأ».",
  "Lea färbt mit dem Farbeimer. Die Farbe klebt fest an der Zelle.": "ليا تلوّن بدلو الطلاء. اللون يلتصق بالخلية.",
- "Lea ändert B4 auf 60. Die Zelle bleibt rot – obwohl 60 kein Lag ist.": "ليا تغيّر B4 إلى 60. تبقى الخلية حمراء – مع أن 60 ليس لاغ.",
  "Besser: Calc soll selbst prüfen. Lea löscht die Farbe und markiert B2 bis B6.": "الأفضل: يجب أن يفحص Calc بنفسه. ليا تحذف اللون وتحدّد من B2 إلى B6.",
  "Menü Format → Bedingt → Bedingung …Zellwert ist · größer als · 100 · Vorlage Schlecht → OK": "القائمة <strong>Format → Bedingt → Bedingung …</strong> (تنسيق → شرطي → شرط)<br/>Zellwert ist · <strong>größer als</strong> (أكبر من) · <strong>100</strong> · النمط <strong>Schlecht</strong> (سيئ) → OK",
  "Calc färbt alle Zellen über 100. Auch Runde 5 – die hatte Lea übersehen.": "Calc يلوّن كل الخلايا فوق 100. والجولة 5 أيضًا – ليا لم تنتبه لها.",
@@ -114,5 +113,8 @@
  "Tipp in B4 einen anderen Ping ein. Die Farbe passt sich an.": "اكتب في B4 بينغ آخر. اللون يتكيّف.",
  "60 – und trotzdem rot. Die Farbe vom Farbeimer ist fest. Calc weiß nichts von der Regel „über 100“.": "60 – ومع ذلك أحمر. لون دلو الطلاء <strong>ثابت</strong>. Calc لا يعرف شيئًا عن قاعدة «فوق 100».",
  "Färben": "التلوين",
- "Regel-Labor": "مختبر القواعد"
+ "Regel-Labor": "مختبر القواعد",
+ "Lea ändert B4 auf 60. Was passiert mit der roten Farbe?": "ليا تغيّر B4 إلى 60. ماذا يحدث للون الأحمر؟",
+ "Die Zelle bleibt rot – obwohl 60 kein Lag ist. Die Farbe klebt fest.": "تبقى الخلية حمراء – مع أن 60 ليس لاغ. اللون يبقى ملتصقًا.",
+ "Jetzt ändern sich zwei Zahlen: Runde 1 bekommt 140, Runde 5 bekommt 90. Schau auf die Farben!": "الآن يتغيّر رقمان: الجولة 1 تحصل على 140، والجولة 5 على 90. انظر إلى الألوان!"
 }

@@ -98,7 +98,6 @@
  "Die Lösung: Das $ ist ein Anker. In C5 steht jetzt $B$2.": "Rozwiązanie: <code>$</code> to <strong>kotwica</strong>. W C5 jest teraz <code>$B$2</code>.",
  "Noch einmal nach unten ziehen …": "Jeszcze raz przeciągamy w dół …",
  "Jetzt stimmt jeder Tag. B5 wandert mit zu B6, B7 … $B$2 bleibt beim Lohn.": "Teraz każdy dzień się zgadza. B5 przesuwa się do B6, B7 … <code>$B$2</code> zostaje przy stawce.",
- "Lena bekommt mehr Lohn: 12,50 €. Sie ändert nur B2 – alles rechnet neu. 🎉": "Lena dostaje wyższą stawkę: 12,50 €. Zmienia tylko B2 – wszystko liczy się od nowa. 🎉",
  "In C5 steht =B5*B2. Du ziehst die Formel nach C6. Was steht dann in C6?": "W C5 jest <code>=B5*B2</code>. Przeciągasz formułę do C6. Co jest wtedy w C6?",
  "Ohne $ wandern beide Bezüge eine Zeile mit.": "Bez $ oba odwołania przesuwają się o jeden wiersz.",
  "Was bedeutet das $ in $B$2?": "Co znaczy <code>$</code> w <code>$B$2</code>?",
@@ -112,5 +111,7 @@
  "Alle Formeln holen den Lohn aus B2. Eine Zelle ändern – alles rechnet neu.": "Wszystkie formuły biorą stawkę z B2. Zmieniasz jedną komórkę – wszystko liczy się od nowa.",
  "Der Lohn steht in B2. Welche Formel in C5 kannst du nach unten ziehen?": "Stawka jest w B2. Którą formułę w C5 możesz przeciągnąć w dół?",
  "Die Stunden wandern mit, der Lohn bleibt fest. Eine feste Zahl in der Formel rechnet bei einer Lohnerhöhung falsch.": "Godziny się przesuwają, stawka zostaje stała. Stała liczba w formule po podwyżce liczy źle.",
- "2 Die Lösung: das $-Zeichen 6 Min": "<span class=\"step-no\">2</span> Rozwiązanie: znak $ <span class=\"chip\">6 min</span>"
+ "2 Die Lösung: das $-Zeichen 6 Min": "<span class=\"step-no\">2</span> Rozwiązanie: znak $ <span class=\"chip\">6 min</span>",
+ "Lena bekommt mehr Lohn: 12,50 €. Sie ändert nur B2. Schau auf Spalte C!": "Lena dostaje wyższą stawkę: 12,50 €. Zmienia tylko B2. Patrz na kolumnę C!",
+ "Nur B2 geändert – alle Tage rechnen neu. 🎉": "Zmieniona tylko B2 – wszystkie dni przeliczają się od nowa. 🎉"
 }

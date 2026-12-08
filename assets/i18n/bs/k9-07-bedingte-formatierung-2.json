@@ -84,7 +84,6 @@
  "Trick ①: Die strengste Bedingung nach oben. 1. kleiner als 20 % → rot · 2. kleiner als 50 % → gelb.": "<strong>Trik ①:</strong> Najstroži uslov ide gore. 1. kleiner als 20 % → crveno · 2. kleiner als 50 % → žuto.",
  "Trick ②: Text färben. Spalte C: Zellwert ist · gleich · \"fehlt\" → rot. Text steht in Anführungszeichen.": "<strong>Trik ②:</strong> Bojiti tekst. Kolona C: Zellwert ist · gleich · <code>\"fehlt\"</code> → crveno. Tekst stoji u navodnicima.",
  "Trick ③: Die Grenze steht in B1. Im Dialog steht dann $B$1 statt 20 %.": "<strong>Trik ③:</strong> Granica je u B1. Tada u dijalogu stoji <code>$B$1</code> umjesto 20 %.",
- "Ändert sich die Grenze, färbt Calc alles neu. 🎉": "Kad se granica promijeni, Calc sve ponovo oboji. 🎉",
  "Bedingung 1: kleiner als 20 % → rot. Bedingung 2: kleiner als 50 % → gelb. Welche Farbe hat 35 %?": "Uslov 1: manje od 20 % → crveno. Uslov 2: manje od 50 % → žuto. Koje boje je 35 %?",
  "keine Farbe": "bez boje",
  "35 % ist nicht kleiner als 20 %. Bedingung 2 passt: gelb.": "35 % nije manje od 20 %. Odgovara uslov 2: žuto.",
@@ -105,11 +104,12 @@
  "Überleg: Welche Farbe bekommt der Ritter mit 15 %?": "<strong>Razmisli:</strong> Koju boju dobija vitez sa <strong>15 %</strong>?",
  "Schau zu: drei Tricks für die Energie-Ampel. Klick auf Start.": "Gledaj: tri trika za semafor energije. Klikni na Start.",
  "Der Ritter hat 15 % – und ist gelb! Calc nimmt die erste Bedingung, die passt.": "Vitez ima 15 % – i žut je! Calc uzima <strong>prvi</strong> uslov koji odgovara.",
- "Neue Regel: Heiltrank schon unter 40 %. Du änderst nur B1 – die Hexe wird auch rot.": "Novo pravilo: napitak za liječenje već ispod 40 %. Mijenjaš samo B1 – i vještica postaje crvena.",
  "Stufe 1 · Energie-Ampel": "Nivo 1 · Semafor energije",
  "✔ Jetzt steht „kleiner als 20 %“ zuerst – und der Ritter ist rot. Die strengste Bedingung gehört nach oben.": "✔ Sada je „kleiner als 20 %“ prvi – i vitez je crven. Najstroži uslov ide gore.",
  "Wieder die alte Reihenfolge: Der Ritter ist gelb.": "Opet stari redoslijed: vitez je žut.",
  "Der Drache (8 %) ist gelb statt rot: Die Bedingung „kleiner als 20 %“ muss zuerst kommen.": "Zmaj (8 %) je žut umjesto crven: uslov „kleiner als 20 %“ mora doći <strong>prvi</strong>.",
  "Der Pirat hat genau 50 % – das ist schon grün: größer oder gleich 50 %.": "Pirat ima tačno 50 % – to je već zeleno: <strong>größer oder gleich</strong> (veće ili jednako) 50 %.",
- "Der Roboter hat genau 20 % – das ist nicht mehr rot, sondern gelb.": "Robot ima tačno 20 % – to više nije crveno, nego žuto."
+ "Der Roboter hat genau 20 % – das ist nicht mehr rot, sondern gelb.": "Robot ima tačno 20 % – to više nije crveno, nego žuto.",
+ "Neue Regel: Heiltrank schon unter 40 %. Die Hexe hat 35 % – noch ist sie gelb. Du änderst nur B1.": "Novo pravilo: napitak za liječenje već ispod 40 %. Vještica ima 35 % – još je žuta. Mijenjaš samo B1.",
+ "B1 ist geändert – die Hexe wird auch rot. Ändert sich die Grenze, färbt Calc alles neu. 🎉": "B1 je promijenjena – i vještica postaje crvena. Kad se granica promijeni, Calc sve ponovo oboji. 🎉"
 }

@@ -90,7 +90,6 @@
  "✨ Bedingte Formatierung: größer als 100 → Schlecht": "✨ Bedingte Formatierung: größer als 100 → Schlecht (supérieur à 100 → mauvais)",
  "Schau zu: So färbt Calc die Zellen selbst. Klick auf Start.": "Regarde : voici comment Calc colorie les cellules tout seul. Clique sur « Démarrer ».",
  "Lea färbt mit dem Farbeimer. Die Farbe klebt fest an der Zelle.": "Lea colorie avec le pot de peinture. La couleur reste collée à la cellule.",
- "Lea ändert B4 auf 60. Die Zelle bleibt rot – obwohl 60 kein Lag ist.": "Lea change B4 en 60. La cellule reste rouge – alors que 60 n'est pas du lag.",
  "Besser: Calc soll selbst prüfen. Lea löscht die Farbe und markiert B2 bis B6.": "Mieux : Calc doit vérifier tout seul. Lea efface la couleur et sélectionne B2 à B6.",
  "Menü Format → Bedingt → Bedingung …Zellwert ist · größer als · 100 · Vorlage Schlecht → OK": "Menu <strong>Format → Bedingt → Bedingung …</strong> (Format → Conditionnelle → Condition)<br/>Zellwert ist · <strong>größer als</strong> (supérieur à) · <strong>100</strong> · style <strong>Schlecht</strong> (mauvais) → OK",
  "Calc färbt alle Zellen über 100. Auch Runde 5 – die hatte Lea übersehen.": "Calc colorie toutes les cellules au-dessus de 100. La manche 5 aussi – Lea l'avait ratée.",
@@ -114,5 +113,8 @@
  "Tipp in B4 einen anderen Ping ein. Die Farbe passt sich an.": "Tape un autre ping dans B4. La couleur s'adapte.",
  "60 – und trotzdem rot. Die Farbe vom Farbeimer ist fest. Calc weiß nichts von der Regel „über 100“.": "60 – et pourtant rouge. La couleur du pot de peinture est <strong>fixe</strong>. Calc ne sait rien de la règle « au-dessus de 100 ».",
  "Färben": "Colorier",
- "Regel-Labor": "Le labo des règles"
+ "Regel-Labor": "Le labo des règles",
+ "Lea ändert B4 auf 60. Was passiert mit der roten Farbe?": "Lea change B4 en 60. Que se passe-t-il avec la couleur rouge ?",
+ "Die Zelle bleibt rot – obwohl 60 kein Lag ist. Die Farbe klebt fest.": "La cellule reste rouge – alors que 60 n'est pas du lag. La couleur reste collée.",
+ "Jetzt ändern sich zwei Zahlen: Runde 1 bekommt 140, Runde 5 bekommt 90. Schau auf die Farben!": "Maintenant deux nombres changent : la manche 1 reçoit 140, la manche 5 reçoit 90. Regarde les couleurs !"
 }

@@ -78,7 +78,6 @@
  "Bei 30 Spielern wären das 30 Änderungen. Besser: Die Grenze bekommt eine eigene Zelle.": "30 oyuncuyla bu 30 değişiklik demek. Daha iyisi: Sınır <strong>kendi hücresini</strong> alır.",
  "In C2 steht jetzt $E$2 statt der Zahl. Das $ hält E2 fest.": "Şimdi C2'de sayı yerine <code>$E$2</code> var. <code>$</code> işareti E2'yi sabit tutar.",
  "Nach unten ausfüllen: B2 wird zu B3 und B4. $E$2 bleibt gleich.": "Aşağı doldur: B2, B3 ve B4 olur. <code>$E$2</code> aynı kalır.",
- "Jetzt ändert die Spielleitung die Regel noch einmal: Finale ab 12. Du änderst nur eine Zelle: E2.": "Şimdi oyun yönetimi kuralı bir kez daha değiştiriyor: final 12'den itibaren. Sadece <strong>bir</strong> hücreyi değiştiriyorsun: E2.",
  "Alle Ergebnisse ändern sich auf einmal. Clara hat 12 Punkte – jetzt ist sie auch im Finale. 🎉": "Bütün sonuçlar aynı anda değişiyor. Clara'nın 12 puanı var – şimdi o da finalde. 🎉",
  "■ C3 nach unten ausfüllen (bis C6)": "■ C3 nach unten ausfüllen (C6'ya kadar aşağı doldur)",
  "Finale?": "Finale? (finalde mi?)",
@@ -112,5 +111,6 @@
  "Nichts. Alle Ergebnisse ändern sich sofort.": "Hiçbir şey. Bütün sonuçlar hemen değişir.",
  "Jede Formel neu schreiben.": "Her formülü yeniden yazmak.",
  "Die Formeln noch einmal nach unten ziehen.": "Formülleri bir kez daha aşağı sürüklemek.",
- "Die Formeln holen die Grenze aus E2. Ändert sich E2, rechnet Calc alles neu.": "Formüller sınırı E2'den alır. E2 değişirse Calc her şeyi yeniden hesaplar."
+ "Die Formeln holen die Grenze aus E2. Ändert sich E2, rechnet Calc alles neu.": "Formüller sınırı E2'den alır. E2 değişirse Calc her şeyi yeniden hesaplar.",
+ "Jetzt ändert die Spielleitung die Regel noch einmal: Finale ab 12. Clara hat 12 Punkte – noch steht bei ihr nein. Du änderst nur eine Zelle: E2.": "Şimdi oyun yönetimi kuralı bir kez daha değiştiriyor: final 12'den itibaren. Clara'nın 12 puanı var – onda hâlâ nein (hayır) yazıyor. Sadece <strong>bir</strong> hücreyi değiştiriyorsun: E2."
 }

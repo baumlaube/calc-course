@@ -90,7 +90,6 @@
  "✨ Bedingte Formatierung: größer als 100 → Schlecht": "✨ Bedingte Formatierung: größer als 100 → Schlecht (больше 100 → плохо)",
  "Schau zu: So färbt Calc die Zellen selbst. Klick auf Start.": "Смотри: так Calc сам раскрашивает ячейки. Нажми «Начать».",
  "Lea färbt mit dem Farbeimer. Die Farbe klebt fest an der Zelle.": "Лея красит ведёрком. Цвет намертво прилипает к ячейке.",
- "Lea ändert B4 auf 60. Die Zelle bleibt rot – obwohl 60 kein Lag ist.": "Лея меняет B4 на 60. Ячейка остаётся красной – хотя 60 – это не лаг.",
  "Besser: Calc soll selbst prüfen. Lea löscht die Farbe und markiert B2 bis B6.": "Лучше: Calc должен проверять сам. Лея удаляет цвет и выделяет с B2 по B6.",
  "Menü Format → Bedingt → Bedingung …Zellwert ist · größer als · 100 · Vorlage Schlecht → OK": "Меню <strong>Format → Bedingt → Bedingung …</strong> (Формат → Условное → Условие)<br/>Zellwert ist · <strong>größer als</strong> (больше) · <strong>100</strong> · стиль <strong>Schlecht</strong> (плохо) → OK",
  "Calc färbt alle Zellen über 100. Auch Runde 5 – die hatte Lea übersehen.": "Calc красит все ячейки выше 100. И раунд 5 тоже – его Лея пропустила.",
@@ -114,5 +113,8 @@
  "Tipp in B4 einen anderen Ping ein. Die Farbe passt sich an.": "Введи в B4 другой пинг. Цвет подстраивается.",
  "60 – und trotzdem rot. Die Farbe vom Farbeimer ist fest. Calc weiß nichts von der Regel „über 100“.": "60 – и всё равно красное. Цвет из ведёрка <strong>закреплён</strong>. Calc ничего не знает о правиле «выше 100».",
  "Färben": "Раскраска",
- "Regel-Labor": "Лаборатория правил"
+ "Regel-Labor": "Лаборатория правил",
+ "Lea ändert B4 auf 60. Was passiert mit der roten Farbe?": "Леа меняет B4 на 60. Что будет с красным цветом?",
+ "Die Zelle bleibt rot – obwohl 60 kein Lag ist. Die Farbe klebt fest.": "Ячейка остаётся красной – хотя 60 это не лаг. Цвет «прилип».",
+ "Jetzt ändern sich zwei Zahlen: Runde 1 bekommt 140, Runde 5 bekommt 90. Schau auf die Farben!": "Теперь меняются два числа: раунд 1 получает 140, раунд 5 – 90. Смотри на цвета!"
 }

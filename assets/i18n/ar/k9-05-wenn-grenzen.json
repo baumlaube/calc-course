@@ -78,7 +78,6 @@
  "Bei 30 Spielern wären das 30 Änderungen. Besser: Die Grenze bekommt eine eigene Zelle.": "مع 30 لاعبًا سيكون هذا 30 تغييرًا. الأفضل: يحصل الحدّ على <strong>خلية خاصة</strong>.",
  "In C2 steht jetzt $E$2 statt der Zahl. Das $ hält E2 fest.": "الآن يوجد في C2 <code>$E$2</code> بدل الرقم. العلامة <code>$</code> تثبّت E2.",
  "Nach unten ausfüllen: B2 wird zu B3 und B4. $E$2 bleibt gleich.": "التعبئة إلى الأسفل: B2 تصبح B3 وB4. <code>$E$2</code> تبقى كما هي.",
- "Jetzt ändert die Spielleitung die Regel noch einmal: Finale ab 12. Du änderst nur eine Zelle: E2.": "الآن تغيّر إدارة اللعبة القاعدة مرة أخرى: النهائي ابتداءً من 12. أنت تغيّر خلية <strong>واحدة</strong> فقط: E2.",
  "Alle Ergebnisse ändern sich auf einmal. Clara hat 12 Punkte – jetzt ist sie auch im Finale. 🎉": "كل النتائج تتغيّر مرة واحدة. كلارا لديها 12 نقطة – الآن هي أيضًا في النهائي. 🎉",
  "■ C3 nach unten ausfüllen (bis C6)": "■ C3 nach unten ausfüllen (تعبئة إلى الأسفل حتى C6)",
  "Finale?": "Finale? (في النهائي؟)",
@@ -112,5 +111,6 @@
  "Nichts. Alle Ergebnisse ändern sich sofort.": "لا شيء. كل النتائج تتغيّر فورًا.",
  "Jede Formel neu schreiben.": "إعادة كتابة كل صيغة.",
  "Die Formeln noch einmal nach unten ziehen.": "سحب الصيغ إلى الأسفل مرة أخرى.",
- "Die Formeln holen die Grenze aus E2. Ändert sich E2, rechnet Calc alles neu.": "الصيغ تأخذ الحدّ من E2. إذا تغيّرت E2 يعيد Calc حساب كل شيء."
+ "Die Formeln holen die Grenze aus E2. Ändert sich E2, rechnet Calc alles neu.": "الصيغ تأخذ الحدّ من E2. إذا تغيّرت E2 يعيد Calc حساب كل شيء.",
+ "Jetzt ändert die Spielleitung die Regel noch einmal: Finale ab 12. Clara hat 12 Punkte – noch steht bei ihr nein. Du änderst nur eine Zelle: E2.": "الآن تغيّر إدارة اللعبة القاعدة مرة أخرى: النهائي ابتداءً من 12. كلارا لديها 12 نقطة – وما زال عندها nein (لا). أنت تغيّر خلية <strong>واحدة</strong> فقط: E2."
 }

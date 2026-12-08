@@ -98,7 +98,6 @@
  "Die Lösung: Das $ ist ein Anker. In C5 steht jetzt $B$2.": "La solution : le <code>$</code> est une <strong>ancre</strong>. En C5, il y a maintenant <code>$B$2</code>.",
  "Noch einmal nach unten ziehen …": "On tire encore une fois vers le bas …",
  "Jetzt stimmt jeder Tag. B5 wandert mit zu B6, B7 … $B$2 bleibt beim Lohn.": "Maintenant, chaque jour est juste. B5 se déplace vers B6, B7 … <code>$B$2</code> reste sur le salaire.",
- "Lena bekommt mehr Lohn: 12,50 €. Sie ändert nur B2 – alles rechnet neu. 🎉": "Lena gagne plus : 12,50 €. Elle change seulement B2 – tout se recalcule. 🎉",
  "In C5 steht =B5*B2. Du ziehst die Formel nach C6. Was steht dann in C6?": "En C5, il y a <code>=B5*B2</code>. Tu tires la formule en C6. Qu'y a-t-il alors en C6 ?",
  "Ohne $ wandern beide Bezüge eine Zeile mit.": "Sans $, les deux références descendent d'une ligne.",
  "Was bedeutet das $ in $B$2?": "Que veut dire le <code>$</code> dans <code>$B$2</code> ?",
@@ -112,5 +111,7 @@
  "Alle Formeln holen den Lohn aus B2. Eine Zelle ändern – alles rechnet neu.": "Toutes les formules prennent le salaire dans B2. Tu changes une cellule – tout se recalcule.",
  "Der Lohn steht in B2. Welche Formel in C5 kannst du nach unten ziehen?": "Le salaire est en B2. Quelle formule en C5 peux-tu tirer vers le bas ?",
  "Die Stunden wandern mit, der Lohn bleibt fest. Eine feste Zahl in der Formel rechnet bei einer Lohnerhöhung falsch.": "Les heures se déplacent, le salaire reste fixe. Un nombre fixe dans la formule calcule faux après une augmentation.",
- "2 Die Lösung: das $-Zeichen 6 Min": "<span class=\"step-no\">2</span> La solution : le signe $ <span class=\"chip\">6 min</span>"
+ "2 Die Lösung: das $-Zeichen 6 Min": "<span class=\"step-no\">2</span> La solution : le signe $ <span class=\"chip\">6 min</span>",
+ "Lena bekommt mehr Lohn: 12,50 €. Sie ändert nur B2. Schau auf Spalte C!": "Lena reçoit un meilleur salaire : 12,50 €. Elle change seulement B2. Regarde la colonne C !",
+ "Nur B2 geändert – alle Tage rechnen neu. 🎉": "Seulement B2 modifiée – tous les jours sont recalculés. 🎉"
 }

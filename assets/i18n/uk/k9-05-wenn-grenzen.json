@@ -78,7 +78,6 @@
  "Bei 30 Spielern wären das 30 Änderungen. Besser: Die Grenze bekommt eine eigene Zelle.": "Для 30 гравців це було б 30 змін. Краще: межа отримує <strong>власну клітинку</strong>.",
  "In C2 steht jetzt $E$2 statt der Zahl. Das $ hält E2 fest.": "Тепер у C2 замість числа стоїть <code>$E$2</code>. Знак <code>$</code> тримає E2 на місці.",
  "Nach unten ausfüllen: B2 wird zu B3 und B4. $E$2 bleibt gleich.": "Заповнити вниз: B2 стає B3 і B4. <code>$E$2</code> залишається тим самим.",
- "Jetzt ändert die Spielleitung die Regel noch einmal: Finale ab 12. Du änderst nur eine Zelle: E2.": "Тепер ведучі ще раз змінюють правило: фінал від 12. Ти змінюєш лише <strong>одну</strong> клітинку: E2.",
  "Alle Ergebnisse ändern sich auf einmal. Clara hat 12 Punkte – jetzt ist sie auch im Finale. 🎉": "Усі результати змінюються одразу. Клара має 12 балів – тепер вона теж у фіналі. 🎉",
  "■ C3 nach unten ausfüllen (bis C6)": "■ C3 nach unten ausfüllen (заповнити вниз до C6)",
  "Finale?": "Finale? (у фіналі?)",
@@ -112,5 +111,6 @@
  "Nichts. Alle Ergebnisse ändern sich sofort.": "Нічого. Усі результати змінюються одразу.",
  "Jede Formel neu schreiben.": "Переписати кожну формулу.",
  "Die Formeln noch einmal nach unten ziehen.": "Ще раз протягнути формули вниз.",
- "Die Formeln holen die Grenze aus E2. Ändert sich E2, rechnet Calc alles neu.": "Формули беруть межу з E2. Якщо E2 змінюється, Calc усе перераховує."
+ "Die Formeln holen die Grenze aus E2. Ändert sich E2, rechnet Calc alles neu.": "Формули беруть межу з E2. Якщо E2 змінюється, Calc усе перераховує.",
+ "Jetzt ändert die Spielleitung die Regel noch einmal: Finale ab 12. Clara hat 12 Punkte – noch steht bei ihr nein. Du änderst nur eine Zelle: E2.": "Тепер організатори ще раз змінюють правило: фінал від 12. У Клари 12 балів – у неї ще стоїть nein (ні). Ти змінюєш тільки <strong>одну</strong> клітинку: E2."
 }

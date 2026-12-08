@@ -83,7 +83,6 @@
  "Trick ①: Die strengste Bedingung nach oben. 1. kleiner als 20 % → rot · 2. kleiner als 50 % → gelb.": "<strong>Трюк ①:</strong> Самое строгое условие – наверх. 1. kleiner als 20 % → красный · 2. kleiner als 50 % → жёлтый.",
  "Trick ②: Text färben. Spalte C: Zellwert ist · gleich · \"fehlt\" → rot. Text steht in Anführungszeichen.": "<strong>Трюк ②:</strong> Раскрасить текст. Столбец C: Zellwert ist · gleich · <code>\"fehlt\"</code> → красный. Текст пишут в кавычках.",
  "Trick ③: Die Grenze steht in B1. Im Dialog steht dann $B$1 statt 20 %.": "<strong>Трюк ③:</strong> Граница стоит в B1. Тогда в диалоге стоит <code>$B$1</code> вместо 20 %.",
- "Ändert sich die Grenze, färbt Calc alles neu. 🎉": "Если граница меняется, Calc всё перекрашивает. 🎉",
  "Bedingung 1: kleiner als 20 % → rot. Bedingung 2: kleiner als 50 % → gelb. Welche Farbe hat 35 %?": "Условие 1: меньше чем 20 % → красный. Условие 2: меньше чем 50 % → жёлтый. Какого цвета будет 35 %?",
  "keine Farbe": "без цвета",
  "35 % ist nicht kleiner als 20 %. Bedingung 2 passt: gelb.": "35 % не меньше чем 20 %. Подходит условие 2: жёлтый.",
@@ -104,11 +103,12 @@
  "Überleg: Welche Farbe bekommt der Ritter mit 15 %?": "<strong>Подумай:</strong> Какого цвета будет рыцарь с <strong>15 %</strong>?",
  "Schau zu: drei Tricks für die Energie-Ampel. Klick auf Start.": "Смотри: три трюка для энергии-светофора. Нажми «Старт».",
  "Der Ritter hat 15 % – und ist gelb! Calc nimmt die erste Bedingung, die passt.": "У рыцаря 15 % – и он жёлтый! Calc берёт <strong>первое</strong> условие, которое подходит.",
- "Neue Regel: Heiltrank schon unter 40 %. Du änderst nur B1 – die Hexe wird auch rot.": "Новое правило: зелье лечения уже ниже 40 %. Ты меняешь только B1 – ведьма тоже становится красной.",
  "Stufe 1 · Energie-Ampel": "Уровень 1 · Энергия-светофор",
  "✔ Jetzt steht „kleiner als 20 %“ zuerst – und der Ritter ist rot. Die strengste Bedingung gehört nach oben.": "✔ Теперь „kleiner als 20 %“ стоит первым – и рыцарь красный. Самое строгое условие – наверху.",
  "Wieder die alte Reihenfolge: Der Ritter ist gelb.": "Снова старый порядок: рыцарь жёлтый.",
  "Der Drache (8 %) ist gelb statt rot: Die Bedingung „kleiner als 20 %“ muss zuerst kommen.": "Дракон (8 %) жёлтый вместо красного: условие „kleiner als 20 %“ должно идти <strong>первым</strong>.",
  "Der Pirat hat genau 50 % – das ist schon grün: größer oder gleich 50 %.": "У пирата ровно 50 % – это уже зелёный: <strong>größer oder gleich</strong> (больше или равно) 50 %.",
- "Der Roboter hat genau 20 % – das ist nicht mehr rot, sondern gelb.": "У робота ровно 20 % – это уже не красный, а жёлтый."
+ "Der Roboter hat genau 20 % – das ist nicht mehr rot, sondern gelb.": "У робота ровно 20 % – это уже не красный, а жёлтый.",
+ "Neue Regel: Heiltrank schon unter 40 %. Die Hexe hat 35 % – noch ist sie gelb. Du änderst nur B1.": "Новое правило: зелье здоровья уже ниже 40 %. У ведьмы 35 % – она пока жёлтая. Ты меняешь только B1.",
+ "B1 ist geändert – die Hexe wird auch rot. Ändert sich die Grenze, färbt Calc alles neu. 🎉": "B1 изменена – ведьма тоже становится красной. Меняется граница – Calc всё перекрашивает. 🎉"
 }

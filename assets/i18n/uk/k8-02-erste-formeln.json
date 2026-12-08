@@ -98,7 +98,6 @@
  "Jetzt B2 anklicken – nicht abtippen. Calc schreibt die Adresse selbst in die Formel.": "Тепер <strong>клацни на B2</strong> – не вводь вручну. Calc сам записує адресу у формулу.",
  "* tippen (mal), dann C2 anklicken.": "Введи <kbd>*</kbd> (помножити), потім клацни на <strong>C2</strong>.",
  "Enter: D2 zeigt das Ergebnis, 4,50 €. Oben in der Eingabezeile steht weiter die Formel.": "<kbd>Enter</kbd>: D2 показує результат, 4,50 €. Угорі в Eingabezeile (рядок введення) і далі видно формулу.",
- "Die Hefte werden teurer: 2,00 €. D2 rechnet von selbst neu – 6,00 €. 🎉": "Зошити дорожчають: 2,00 €. D2 сам перераховує – 6,00 €. 🎉",
  "Womit beginnt jede Formel?": "З чого починається кожна формула?",
  "Ohne = ist es für Calc nur Text.": "Без <code>=</code> для Calc це лише текст.",
  "Du willst Anzahl (B4) mal Preis (C4) rechnen. Welche Formel stimmt?": "Ти хочеш порахувати кількість (B4) помножити на ціну (C4). Яка формула правильна?",
@@ -111,5 +110,7 @@
  "Dann rechnet Calc bei Änderungen neu.": "Тоді Calc перераховує, коли щось змінюється.",
  "Weil Calc mit Zahlen nicht rechnen kann.": "Бо Calc не вміє рахувати з числами.",
  "Damit die Formel kürzer ist.": "Щоб формула була коротшою.",
- "Mit Zellen holt sich die Formel immer die aktuelle Zahl.": "Із клітинками формула завжди бере актуальне число."
+ "Mit Zellen holt sich die Formel immer die aktuelle Zahl.": "Із клітинками формула завжди бере актуальне число.",
+ "Die Hefte werden teurer: 2,00 € statt 1,50 €. Schau auf D2 – noch steht dort 4,50 €.": "Зошити дорожчають: 2,00 € замість 1,50 €. Дивись на D2 – там ще стоїть 4,50 €.",
+ "C2 ist geändert. D2 rechnet von selbst neu – 6,00 €. 🎉": "C2 змінено. D2 сама перераховується – 6,00 €. 🎉"
 }

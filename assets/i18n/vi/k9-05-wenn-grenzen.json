@@ -78,7 +78,6 @@
  "Bei 30 Spielern wären das 30 Änderungen. Besser: Die Grenze bekommt eine eigene Zelle.": "Với 30 người chơi thì phải sửa 30 lần. Tốt hơn: mốc được đặt vào <strong>ô riêng</strong>.",
  "In C2 steht jetzt $E$2 statt der Zahl. Das $ hält E2 fest.": "Bây giờ trong C2 là <code>$E$2</code> thay vì con số. Dấu <code>$</code> giữ cố định E2.",
  "Nach unten ausfüllen: B2 wird zu B3 und B4. $E$2 bleibt gleich.": "Điền xuống dưới: B2 thành B3 và B4. <code>$E$2</code> vẫn giữ nguyên.",
- "Jetzt ändert die Spielleitung die Regel noch einmal: Finale ab 12. Du änderst nur eine Zelle: E2.": "Bây giờ ban tổ chức lại đổi quy định: từ 12 vào chung kết. Bạn chỉ sửa <strong>một</strong> ô: E2.",
  "Alle Ergebnisse ändern sich auf einmal. Clara hat 12 Punkte – jetzt ist sie auch im Finale. 🎉": "Tất cả kết quả đổi cùng lúc. Clara có 12 điểm – bây giờ bạn ấy cũng vào chung kết. 🎉",
  "■ C3 nach unten ausfüllen (bis C6)": "■ C3 nach unten ausfüllen (điền C3 xuống tới C6)",
  "Finale?": "Finale? (vào chung kết?)",
@@ -112,5 +111,6 @@
  "Nichts. Alle Ergebnisse ändern sich sofort.": "Không gì cả. Mọi kết quả đổi ngay lập tức.",
  "Jede Formel neu schreiben.": "Viết lại từng công thức.",
  "Die Formeln noch einmal nach unten ziehen.": "Kéo các công thức xuống lần nữa.",
- "Die Formeln holen die Grenze aus E2. Ändert sich E2, rechnet Calc alles neu.": "Các công thức lấy mốc từ E2. Khi E2 đổi, Calc tính lại tất cả."
+ "Die Formeln holen die Grenze aus E2. Ändert sich E2, rechnet Calc alles neu.": "Các công thức lấy mốc từ E2. Khi E2 đổi, Calc tính lại tất cả.",
+ "Jetzt ändert die Spielleitung die Regel noch einmal: Finale ab 12. Clara hat 12 Punkte – noch steht bei ihr nein. Du änderst nur eine Zelle: E2.": "Bây giờ ban tổ chức đổi luật một lần nữa: vào chung kết từ 12. Clara có 12 điểm – ở bạn ấy vẫn là nein (không). Bạn chỉ đổi <strong>một</strong> ô: E2."
 }

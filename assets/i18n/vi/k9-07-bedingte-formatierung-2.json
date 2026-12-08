@@ -84,7 +84,6 @@
  "Trick ①: Die strengste Bedingung nach oben. 1. kleiner als 20 % → rot · 2. kleiner als 50 % → gelb.": "<strong>Mẹo ①:</strong> Điều kiện chặt nhất lên trên cùng. 1. kleiner als 20 % → đỏ · 2. kleiner als 50 % → vàng.",
  "Trick ②: Text färben. Spalte C: Zellwert ist · gleich · \"fehlt\" → rot. Text steht in Anführungszeichen.": "<strong>Mẹo ②:</strong> Tô màu chữ. Cột C: Zellwert ist · gleich · <code>\"fehlt\"</code> → đỏ. Chữ phải đặt trong dấu ngoặc kép.",
  "Trick ③: Die Grenze steht in B1. Im Dialog steht dann $B$1 statt 20 %.": "<strong>Mẹo ③:</strong> Giới hạn nằm ở B1. Khi đó trong hộp thoại ghi <code>$B$1</code> thay vì 20 %.",
- "Ändert sich die Grenze, färbt Calc alles neu. 🎉": "Khi giới hạn thay đổi, Calc tô màu lại tất cả. 🎉",
  "Bedingung 1: kleiner als 20 % → rot. Bedingung 2: kleiner als 50 % → gelb. Welche Farbe hat 35 %?": "Điều kiện 1: nhỏ hơn 20 % → đỏ. Điều kiện 2: nhỏ hơn 50 % → vàng. 35 % có màu gì?",
  "keine Farbe": "không màu",
  "35 % ist nicht kleiner als 20 %. Bedingung 2 passt: gelb.": "35 % không nhỏ hơn 20 %. Điều kiện 2 phù hợp: vàng.",
@@ -105,11 +104,12 @@
  "Überleg: Welche Farbe bekommt der Ritter mit 15 %?": "<strong>Suy nghĩ:</strong> Hiệp sĩ có <strong>15 %</strong> sẽ có màu gì?",
  "Schau zu: drei Tricks für die Energie-Ampel. Klick auf Start.": "Xem nhé: ba mẹo cho đèn giao thông năng lượng. Bấm Bắt đầu.",
  "Der Ritter hat 15 % – und ist gelb! Calc nimmt die erste Bedingung, die passt.": "Hiệp sĩ có 15 % – mà lại màu vàng! Calc lấy điều kiện <strong>đầu tiên</strong> phù hợp.",
- "Neue Regel: Heiltrank schon unter 40 %. Du änderst nur B1 – die Hexe wird auch rot.": "Quy tắc mới: bình hồi máu ngay khi dưới 40 %. Em chỉ đổi B1 – phù thủy cũng thành đỏ.",
  "Stufe 1 · Energie-Ampel": "Cấp 1 · Đèn giao thông năng lượng",
  "✔ Jetzt steht „kleiner als 20 %“ zuerst – und der Ritter ist rot. Die strengste Bedingung gehört nach oben.": "✔ Bây giờ „kleiner als 20 %“ đứng đầu – và hiệp sĩ màu đỏ. Điều kiện chặt nhất phải ở trên cùng.",
  "Wieder die alte Reihenfolge: Der Ritter ist gelb.": "Lại thứ tự cũ: hiệp sĩ màu vàng.",
  "Der Drache (8 %) ist gelb statt rot: Die Bedingung „kleiner als 20 %“ muss zuerst kommen.": "Con rồng (8 %) màu vàng thay vì đỏ: điều kiện „kleiner als 20 %“ phải đứng <strong>đầu tiên</strong>.",
  "Der Pirat hat genau 50 % – das ist schon grün: größer oder gleich 50 %.": "Cướp biển có đúng 50 % – thế là đã xanh: <strong>größer oder gleich</strong> (lớn hơn hoặc bằng) 50 %.",
- "Der Roboter hat genau 20 % – das ist nicht mehr rot, sondern gelb.": "Rô-bốt có đúng 20 % – thế là không còn đỏ nữa, mà là vàng."
+ "Der Roboter hat genau 20 % – das ist nicht mehr rot, sondern gelb.": "Rô-bốt có đúng 20 % – thế là không còn đỏ nữa, mà là vàng.",
+ "Neue Regel: Heiltrank schon unter 40 %. Die Hexe hat 35 % – noch ist sie gelb. Du änderst nur B1.": "Luật mới: bình hồi máu từ dưới 40 %. Phù thủy có 35 % – vẫn còn màu vàng. Bạn chỉ đổi B1.",
+ "B1 ist geändert – die Hexe wird auch rot. Ändert sich die Grenze, färbt Calc alles neu. 🎉": "B1 đã đổi – phù thủy cũng thành màu đỏ. Khi giới hạn thay đổi, Calc tô màu lại tất cả. 🎉"
 }

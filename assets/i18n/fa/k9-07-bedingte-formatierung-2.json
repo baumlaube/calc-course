@@ -83,7 +83,6 @@
  "Trick ①: Die strengste Bedingung nach oben. 1. kleiner als 20 % → rot · 2. kleiner als 50 % → gelb.": "<strong>ترفند ①:</strong> سخت‌ترین شرط بالا. 1. kleiner als 20 % ← قرمز · 2. kleiner als 50 % ← زرد.",
  "Trick ②: Text färben. Spalte C: Zellwert ist · gleich · \"fehlt\" → rot. Text steht in Anführungszeichen.": "<strong>ترفند ②:</strong> رنگ کردن متن. ستون C: ‏Zellwert ist · gleich · <code>\"fehlt\"</code> ← قرمز. متن داخل گیومه نوشته می‌شود.",
  "Trick ③: Die Grenze steht in B1. Im Dialog steht dann $B$1 statt 20 %.": "<strong>ترفند ③:</strong> مرز در B1 است. آن وقت در پنجره به جای 20 % نوشته می‌شود <code>$B$1</code>.",
- "Ändert sich die Grenze, färbt Calc alles neu. 🎉": "اگر مرز تغییر کند، Calc همه چیز را دوباره رنگ می‌کند. 🎉",
  "Bedingung 1: kleiner als 20 % → rot. Bedingung 2: kleiner als 50 % → gelb. Welche Farbe hat 35 %?": "شرط ۱: کمتر از ۲۰ % ← قرمز. شرط ۲: کمتر از ۵۰ % ← زرد. ۳۵ % چه رنگی می‌شود؟",
  "keine Farbe": "بی‌رنگ",
  "35 % ist nicht kleiner als 20 %. Bedingung 2 passt: gelb.": "۳۵ % کمتر از ۲۰ % نیست. شرط ۲ جور است: زرد.",
@@ -104,11 +103,12 @@
  "Überleg: Welche Farbe bekommt der Ritter mit 15 %?": "<strong>فکر کن:</strong> شوالیه با <strong>15 %</strong> چه رنگی می‌گیرد؟",
  "Schau zu: drei Tricks für die Energie-Ampel. Klick auf Start.": "تماشا کن: سه ترفند برای چراغ راهنمایی انرژی. روی «شروع» کلیک کن.",
  "Der Ritter hat 15 % – und ist gelb! Calc nimmt die erste Bedingung, die passt.": "شوالیه 15 % دارد – و زرد است! Calc <strong>اولین</strong> شرطی را که جور باشد می‌گیرد.",
- "Neue Regel: Heiltrank schon unter 40 %. Du änderst nur B1 – die Hexe wird auch rot.": "قانون جدید: معجون درمان از زیر 40 %. فقط B1 را تغییر می‌دهی – جادوگر هم قرمز می‌شود.",
  "Stufe 1 · Energie-Ampel": "سطح ۱ · چراغ راهنمایی انرژی",
  "✔ Jetzt steht „kleiner als 20 %“ zuerst – und der Ritter ist rot. Die strengste Bedingung gehört nach oben.": "✔ حالا „kleiner als 20 %“ اول است – و شوالیه قرمز است. سخت‌ترین شرط جایش بالاست.",
  "Wieder die alte Reihenfolge: Der Ritter ist gelb.": "دوباره ترتیب قدیمی: شوالیه زرد است.",
  "Der Drache (8 %) ist gelb statt rot: Die Bedingung „kleiner als 20 %“ muss zuerst kommen.": "اژدها (8 %) به جای قرمز زرد است: شرط „kleiner als 20 %“ باید <strong>اول</strong> بیاید.",
  "Der Pirat hat genau 50 % – das ist schon grün: größer oder gleich 50 %.": "دزد دریایی دقیقاً 50 % دارد – این دیگر سبز است: <strong>größer oder gleich</strong> (بزرگ‌تر یا مساوی) 50 %.",
- "Der Roboter hat genau 20 % – das ist nicht mehr rot, sondern gelb.": "ربات دقیقاً 20 % دارد – این دیگر قرمز نیست، زرد است."
+ "Der Roboter hat genau 20 % – das ist nicht mehr rot, sondern gelb.": "ربات دقیقاً 20 % دارد – این دیگر قرمز نیست، زرد است.",
+ "Neue Regel: Heiltrank schon unter 40 %. Die Hexe hat 35 % – noch ist sie gelb. Du änderst nur B1.": "قانون جدید: معجون شفا از زیر 40 %. جادوگر 35 % دارد – هنوز زرد است. تو فقط B1 را تغییر می‌دهی.",
+ "B1 ist geändert – die Hexe wird auch rot. Ändert sich die Grenze, färbt Calc alles neu. 🎉": "B1 تغییر کرد – جادوگر هم قرمز می‌شود. اگر مرز عوض شود، Calc همه چیز را دوباره رنگ می‌کند. 🎉"
 }

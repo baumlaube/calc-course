@@ -83,7 +83,6 @@
  "Trick ①: Die strengste Bedingung nach oben. 1. kleiner als 20 % → rot · 2. kleiner als 50 % → gelb.": "<strong>Trik ①:</strong> Najostrzejszy warunek na górę. 1. kleiner als 20 % → czerwony · 2. kleiner als 50 % → żółty.",
  "Trick ②: Text färben. Spalte C: Zellwert ist · gleich · \"fehlt\" → rot. Text steht in Anführungszeichen.": "<strong>Trik ②:</strong> Kolorowanie tekstu. Kolumna C: Zellwert ist · gleich · <code>\"fehlt\"</code> → czerwony. Tekst pisze się w cudzysłowie.",
  "Trick ③: Die Grenze steht in B1. Im Dialog steht dann $B$1 statt 20 %.": "<strong>Trik ③:</strong> Granica jest w B1. Wtedy w oknie dialogowym stoi <code>$B$1</code> zamiast 20 %.",
- "Ändert sich die Grenze, färbt Calc alles neu. 🎉": "Gdy granica się zmienia, Calc koloruje wszystko na nowo. 🎉",
  "Bedingung 1: kleiner als 20 % → rot. Bedingung 2: kleiner als 50 % → gelb. Welche Farbe hat 35 %?": "Warunek 1: mniejsze niż 20 % → czerwony. Warunek 2: mniejsze niż 50 % → żółty. Jaki kolor ma 35 %?",
  "keine Farbe": "bez koloru",
  "35 % ist nicht kleiner als 20 %. Bedingung 2 passt: gelb.": "35 % nie jest mniejsze niż 20 %. Pasuje warunek 2: żółty.",
@@ -104,11 +103,12 @@
  "Überleg: Welche Farbe bekommt der Ritter mit 15 %?": "<strong>Pomyśl:</strong> Jaki kolor dostanie rycerz z <strong>15 %</strong>?",
  "Schau zu: drei Tricks für die Energie-Ampel. Klick auf Start.": "Patrz: trzy triki dla energii-sygnalizatora. Kliknij Start.",
  "Der Ritter hat 15 % – und ist gelb! Calc nimmt die erste Bedingung, die passt.": "Rycerz ma 15 % – i jest żółty! Calc bierze <strong>pierwszy</strong> warunek, który pasuje.",
- "Neue Regel: Heiltrank schon unter 40 %. Du änderst nur B1 – die Hexe wird auch rot.": "Nowa zasada: eliksir leczenia już poniżej 40 %. Zmieniasz tylko B1 – czarownica też robi się czerwona.",
  "Stufe 1 · Energie-Ampel": "Poziom 1 · Energia-sygnalizator",
  "✔ Jetzt steht „kleiner als 20 %“ zuerst – und der Ritter ist rot. Die strengste Bedingung gehört nach oben.": "✔ Teraz „kleiner als 20 %“ jest pierwszy – i rycerz jest czerwony. Najostrzejszy warunek należy na górę.",
  "Wieder die alte Reihenfolge: Der Ritter ist gelb.": "Znowu stara kolejność: rycerz jest żółty.",
  "Der Drache (8 %) ist gelb statt rot: Die Bedingung „kleiner als 20 %“ muss zuerst kommen.": "Smok (8 %) jest żółty zamiast czerwony: warunek „kleiner als 20 %“ musi być <strong>pierwszy</strong>.",
  "Der Pirat hat genau 50 % – das ist schon grün: größer oder gleich 50 %.": "Pirat ma dokładnie 50 % – to już zielony: <strong>größer oder gleich</strong> (większe lub równe) 50 %.",
- "Der Roboter hat genau 20 % – das ist nicht mehr rot, sondern gelb.": "Robot ma dokładnie 20 % – to już nie czerwony, tylko żółty."
+ "Der Roboter hat genau 20 % – das ist nicht mehr rot, sondern gelb.": "Robot ma dokładnie 20 % – to już nie czerwony, tylko żółty.",
+ "Neue Regel: Heiltrank schon unter 40 %. Die Hexe hat 35 % – noch ist sie gelb. Du änderst nur B1.": "Nowa reguła: eliksir zdrowia już poniżej 40 %. Czarownica ma 35 % – jest jeszcze żółta. Zmieniasz tylko B1.",
+ "B1 ist geändert – die Hexe wird auch rot. Ändert sich die Grenze, färbt Calc alles neu. 🎉": "B1 zmieniona – czarownica też robi się czerwona. Gdy zmienia się granica, Calc koloruje wszystko od nowa. 🎉"
 }

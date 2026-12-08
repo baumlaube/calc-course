@@ -87,7 +87,6 @@
  "Statt \"Ja\" und \"Nein\" darf eine Zahl stehen: der Preis. Zahlen ohne Anführungszeichen!": "Umjesto <code>\"Ja\"</code> i <code>\"Nein\"</code> može stajati <strong>broj</strong>: cijena. Brojevi bez navodnika!",
  "Nach unten ausfüllen: Tom ist 18, nicht jünger. Für ihn kommt der Sonst-Teil: 10 €.": "Popuni prema dolje: Tom ima 18, nije mlađi. Za njega dolazi dio Sonst (inače): 10 €.",
  "Mit Zahlen kann Calc weiterrechnen: Zusammen zahlen beide 18 €.": "S brojevima Calc može dalje računati: Zajedno oboje plaćaju 18 €.",
- "Achtung: Mit Anführungszeichen wird die 8 zu Text. Die Summe zählt Text nicht mit – jetzt stimmt sie nicht mehr!": "Pažnja: S navodnicima 8 postaje <strong>tekst</strong>. Zbir ne broji tekst – sada više nije tačan!",
  "Ohne Anführungszeichen stimmt die Summe wieder. WENN kann sogar rechnen – das zeigt das Beispiel unten.": "Bez navodnika zbir je opet tačan. WENN može čak i <strong>računati</strong> – to pokazuje primjer ispod.",
  "Lisa ist 16. In C2 steht =WENN(B2<18;8;10). Was zeigt C2?": "Lisa ima 16 godina. U C2 stoji <code>=WENN(B2&lt;18;8;10)</code>. Šta pokazuje C2?",
  "16 ist jünger als 18. Die Frage stimmt, also kommt der Dann-Teil: 8.": "16 je manje od 18. Odgovor na pitanje je da, pa dolazi dio Dann (onda): 8.",
@@ -99,5 +98,7 @@
  "Sie rechnet richtig": "Računa tačno",
  "Sie zählt die Texte nicht mit": "Ne broji tekstove",
  "Sie zeigt Ja": "Pokazuje Ja",
- "\"8\" in Anführungszeichen ist Text. SUMME zählt nur Zahlen.": "\"8\" u navodnicima je tekst. SUMME (zbir) broji samo brojeve."
+ "\"8\" in Anführungszeichen ist Text. SUMME zählt nur Zahlen.": "\"8\" u navodnicima je tekst. SUMME (zbir) broji samo brojeve.",
+ "Was passiert, wenn die Zahlen in \"Anführungszeichen\" stehen? Schau auf die Summe in C4: noch 18 €.": "Šta se desi ako su brojevi u <code>\"Anführungszeichen\"</code> (navodnicima)? Pogledaj zbir u C4: još 18 €.",
+ "Mit Anführungszeichen wird die 8 zu Text. Die Summe zählt Text nicht mit – jetzt stimmt sie nicht mehr!": "S navodnicima 8 postaje <strong>tekst</strong>. Zbir ne broji tekst – sada više nije tačan!"
 }

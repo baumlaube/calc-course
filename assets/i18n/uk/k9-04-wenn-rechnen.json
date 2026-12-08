@@ -87,7 +87,6 @@
  "Statt \"Ja\" und \"Nein\" darf eine Zahl stehen: der Preis. Zahlen ohne Anführungszeichen!": "Замість <code>\"Ja\"</code> і <code>\"Nein\"</code> може стояти <strong>число</strong>: ціна. Числа без лапок!",
  "Nach unten ausfüllen: Tom ist 18, nicht jünger. Für ihn kommt der Sonst-Teil: 10 €.": "Заповнити вниз: Тому 18, він не молодший. Для нього діє частина Sonst: 10 €.",
  "Mit Zahlen kann Calc weiterrechnen: Zusammen zahlen beide 18 €.": "З числами Calc може рахувати далі: Разом обидва платять 18 €.",
- "Achtung: Mit Anführungszeichen wird die 8 zu Text. Die Summe zählt Text nicht mit – jetzt stimmt sie nicht mehr!": "Увага: З лапками 8 стає <strong>текстом</strong>. Сума не враховує текст – тепер вона неправильна!",
  "Ohne Anführungszeichen stimmt die Summe wieder. WENN kann sogar rechnen – das zeigt das Beispiel unten.": "Без лапок сума знову правильна. WENN може навіть <strong>рахувати</strong> – це показує приклад нижче.",
  "Lisa ist 16. In C2 steht =WENN(B2<18;8;10). Was zeigt C2?": "Лізі 16. У C2 стоїть <code>=WENN(B2&lt;18;8;10)</code>. Що показує C2?",
  "16 ist jünger als 18. Die Frage stimmt, also kommt der Dann-Teil: 8.": "16 – молодше за 18. Відповідь на питання «так», тому діє частина Dann: 8.",
@@ -99,5 +98,7 @@
  "Sie rechnet richtig": "Вона рахує правильно",
  "Sie zählt die Texte nicht mit": "Вона не враховує тексти",
  "Sie zeigt Ja": "Вона показує Ja",
- "\"8\" in Anführungszeichen ist Text. SUMME zählt nur Zahlen.": "\"8\" в лапках – це текст. SUMME (СУМА) рахує тільки числа."
+ "\"8\" in Anführungszeichen ist Text. SUMME zählt nur Zahlen.": "\"8\" в лапках – це текст. SUMME (СУМА) рахує тільки числа.",
+ "Was passiert, wenn die Zahlen in \"Anführungszeichen\" stehen? Schau auf die Summe in C4: noch 18 €.": "Що буде, якщо числа стоять у <code>\"Anführungszeichen\"</code> (лапках)? Дивись на суму в C4: поки 18 €.",
+ "Mit Anführungszeichen wird die 8 zu Text. Die Summe zählt Text nicht mit – jetzt stimmt sie nicht mehr!": "З лапками 8 стає <strong>текстом</strong>. Сума не враховує текст – тепер вона неправильна!"
 }

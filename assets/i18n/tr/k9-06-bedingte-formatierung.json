@@ -90,7 +90,6 @@
  "✨ Bedingte Formatierung: größer als 100 → Schlecht": "✨ Bedingte Formatierung: größer als 100 → Schlecht (100'den büyük → kötü)",
  "Schau zu: So färbt Calc die Zellen selbst. Klick auf Start.": "İzle: Calc hücreleri kendi kendine böyle boyar. „Başla“ya tıkla.",
  "Lea färbt mit dem Farbeimer. Die Farbe klebt fest an der Zelle.": "Lea boya kovasıyla boyuyor. Renk hücreye sıkıca yapışıyor.",
- "Lea ändert B4 auf 60. Die Zelle bleibt rot – obwohl 60 kein Lag ist.": "Lea B4'ü 60 yapıyor. Hücre kırmızı kalıyor – oysa 60 lag değil.",
  "Besser: Calc soll selbst prüfen. Lea löscht die Farbe und markiert B2 bis B6.": "Daha iyisi: Calc kendisi kontrol etmeli. Lea rengi siliyor ve B2'den B6'ya kadar seçiyor.",
  "Menü Format → Bedingt → Bedingung …Zellwert ist · größer als · 100 · Vorlage Schlecht → OK": "Menü <strong>Format → Bedingt → Bedingung …</strong> (Biçim → Koşullu → Koşul)<br/>Zellwert ist · <strong>größer als</strong> (büyüktür) · <strong>100</strong> · stil <strong>Schlecht</strong> (kötü) → OK",
  "Calc färbt alle Zellen über 100. Auch Runde 5 – die hatte Lea übersehen.": "Calc 100'ün üstündeki bütün hücreleri boyuyor. 5. turu da – Lea onu gözden kaçırmıştı.",
@@ -114,5 +113,8 @@
  "Tipp in B4 einen anderen Ping ein. Die Farbe passt sich an.": "B4'e başka bir ping yaz. Renk kendini uyduruyor.",
  "60 – und trotzdem rot. Die Farbe vom Farbeimer ist fest. Calc weiß nichts von der Regel „über 100“.": "60 – ve yine de kırmızı. Boya kovasının rengi <strong>sabit</strong>. Calc “100'ün üstü” kuralından habersiz.",
  "Färben": "Boyama",
- "Regel-Labor": "Kural laboratuvarı"
+ "Regel-Labor": "Kural laboratuvarı",
+ "Lea ändert B4 auf 60. Was passiert mit der roten Farbe?": "Lea B4'ü 60 yapıyor. Kırmızı renge ne olur?",
+ "Die Zelle bleibt rot – obwohl 60 kein Lag ist. Die Farbe klebt fest.": "Hücre kırmızı kalır – 60 lag olmadığı hâlde. Renk yapışıp kalır.",
+ "Jetzt ändern sich zwei Zahlen: Runde 1 bekommt 140, Runde 5 bekommt 90. Schau auf die Farben!": "Şimdi iki sayı değişiyor: 1. tur 140, 5. tur 90 alıyor. Renklere bak!"
 }

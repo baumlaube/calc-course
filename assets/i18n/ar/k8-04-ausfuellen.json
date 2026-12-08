@@ -122,7 +122,6 @@
  "Unten rechts an der Zelle sitzt das kleine Ausfüllkästchen. Daran ziehst du nach unten bis D6.": "في أسفل يمين الخلية يوجد <strong>Ausfüllkästchen</strong> (مقبض التعبئة) الصغير. منه تسحب إلى الأسفل حتى D6.",
  "Klick D4 an: Dort steht =B4*C4. Die Zeilennummern zählen mit – jede Zeile rechnet mit ihren eigenen Zahlen.": "انقر على D4: هناك مكتوب <code>=B4*C4</code>. أرقام الصفوف تزيد معها – كل صف يحسب بأرقامه الخاصة.",
  "Zum Schluss die Summe in D7.": "في النهاية المجموع في D7.",
- "Es kommen noch 2 Pizzen dazu: 7 statt 5. D4 und die Summe rechnen von selbst neu. 🎉": "تُضاف بيتزاتان: 7 بدل 5. ‏D4 والمجموع يُعاد حسابهما وحدهما. 🎉",
  "Du ziehst eine Formel nach unten. Was kopiert Calc?": "تسحب صيغة إلى الأسفل. ماذا ينسخ Calc؟",
  "Den Rechenweg – die Zellbezüge zählen mit.": "طريقة الحساب – مراجع الخلايا تزيد معها.",
  "Nur das Ergebnis": "النتيجة فقط",
@@ -138,5 +137,7 @@
  "Am Ausfüllkästchen nach unten ziehen": "السحب إلى الأسفل من Ausfüllkästchen (مقبض التعبئة)",
  "Jede Formel neu tippen": "كتابة كل صيغة من جديد",
  "Die Ergebnisse im Kopf rechnen und eintippen": "حساب النتائج في الرأس وكتابتها",
- "Einmal schreiben, dann ziehen: weniger tippen, weniger Fehler.": "اكتب مرة واحدة، ثم اسحب: كتابة أقل، أخطاء أقل."
+ "Einmal schreiben, dann ziehen: weniger tippen, weniger Fehler.": "اكتب مرة واحدة، ثم اسحب: كتابة أقل، أخطاء أقل.",
+ "Es kommen noch 2 Pizzen dazu: 7 statt 5. Schau auf D4 und auf die Summe in D7.": "تُضاف بيتزاتان: 7 بدل 5. انظر إلى D4 وإلى المجموع في D7.",
+ "B4 ist geändert. D4 und die Summe rechnen von selbst neu. 🎉": "تم تغيير B4. ‏D4 والمجموع يُعاد حسابهما وحدهما. 🎉"
 }

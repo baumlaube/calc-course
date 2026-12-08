@@ -78,7 +78,6 @@
  "Bei 30 Spielern wären das 30 Änderungen. Besser: Die Grenze bekommt eine eigene Zelle.": "Con 30 jugadores serían 30 cambios. Mejor: el límite tiene su <strong>propia celda</strong>.",
  "In C2 steht jetzt $E$2 statt der Zahl. Das $ hält E2 fest.": "Ahora C2 contiene <code>$E$2</code> en vez del número. El <code>$</code> fija E2.",
  "Nach unten ausfüllen: B2 wird zu B3 und B4. $E$2 bleibt gleich.": "Rellenar hacia abajo: B2 se convierte en B3 y B4. <code>$E$2</code> sigue igual.",
- "Jetzt ändert die Spielleitung die Regel noch einmal: Finale ab 12. Du änderst nur eine Zelle: E2.": "Ahora la organización vuelve a cambiar la regla: final a partir de 12. Solo cambias <strong>una</strong> celda: E2.",
  "Alle Ergebnisse ändern sich auf einmal. Clara hat 12 Punkte – jetzt ist sie auch im Finale. 🎉": "Todos los resultados cambian a la vez. Clara tiene 12 puntos: ahora ella también está en la final. 🎉",
  "■ C3 nach unten ausfüllen (bis C6)": "■ C3 nach unten ausfüllen (rellenar hacia abajo hasta C6)",
  "Finale?": "Finale? (¿a la final?)",
@@ -112,5 +111,6 @@
  "Nichts. Alle Ergebnisse ändern sich sofort.": "Nada. Todos los resultados cambian enseguida.",
  "Jede Formel neu schreiben.": "Volver a escribir cada fórmula.",
  "Die Formeln noch einmal nach unten ziehen.": "Arrastrar otra vez las fórmulas hacia abajo.",
- "Die Formeln holen die Grenze aus E2. Ändert sich E2, rechnet Calc alles neu.": "Las fórmulas toman el límite de E2. Si E2 cambia, Calc lo recalcula todo."
+ "Die Formeln holen die Grenze aus E2. Ändert sich E2, rechnet Calc alles neu.": "Las fórmulas toman el límite de E2. Si E2 cambia, Calc lo recalcula todo.",
+ "Jetzt ändert die Spielleitung die Regel noch einmal: Finale ab 12. Clara hat 12 Punkte – noch steht bei ihr nein. Du änderst nur eine Zelle: E2.": "Ahora los organizadores cambian otra vez la regla: final a partir de 12. Clara tiene 12 puntos – todavía pone nein (no). Solo cambias <strong>una</strong> celda: E2."
 }

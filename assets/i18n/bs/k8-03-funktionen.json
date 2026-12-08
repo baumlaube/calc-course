@@ -115,7 +115,6 @@
  ") und Enter: 37.000 Schritte in der ganzen Woche.": "<code>)</code> i <kbd>Enter</kbd>: 37.000 koraka u cijeloj sedmici.",
  "MITTELWERT rechnet den Durchschnitt: 7.400 Schritte pro Tag.": "<code>MITTELWERT</code> računa prosjek: 7.400 koraka dnevno.",
  "MIN findet den kleinsten Wert, MAX den größten.": "<code>MIN</code> nalazi najmanju vrijednost, <code>MAX</code> najveću.",
- "Am Mittwoch läufst du noch eine Runde: 6.900 statt 4.900. Alle vier Formeln rechnen neu. 🎉": "U srijedu pređeš još jedan krug: 6.900 umjesto 4.900. Sve četiri formule ponovo računaju. 🎉",
  "Was bedeutet der Doppelpunkt in B2:B6?": "Šta znači dvotačka u <code>B2:B6</code>?",
  "„bis“: B2 bis B6": "„bis“ (do): od B2 do B6",
  "„und“: nur B2 und B6": "„und“ (i): samo B2 i B6",
@@ -130,5 +129,7 @@
  "Alle Werte zusammen, geteilt durch ihre Anzahl.": "Sve vrijednosti zajedno, podijeljene s njihovim brojem.",
  "Du tippst =SUMM(B2:B6). Was zeigt Calc?": "Ukucaš <code>=SUMM(B2:B6)</code>. Šta pokazuje Calc?",
  "Die richtige Summe": "Tačan zbir",
- "Den Namen SUMM kennt Calc nicht. Das heißt: Tippfehler im Funktionsnamen.": "Calc ne poznaje ime SUMM. To znači: greška u kucanju imena funkcije."
+ "Den Namen SUMM kennt Calc nicht. Das heißt: Tippfehler im Funktionsnamen.": "Calc ne poznaje ime SUMM. To znači: greška u kucanju imena funkcije.",
+ "Am Mittwoch läufst du noch eine Runde: 6.900 statt 4.900. Schau auf die vier Ergebnisse in B7 bis B10.": "U srijedu hodaš još jedan krug: 6.900 umjesto 4.900. Pogledaj četiri rezultata u B7 do B10.",
+ "B4 ist geändert. Alle vier Formeln rechnen von selbst neu. 🎉": "B4 je promijenjena. Sve četiri formule same ponovo računaju. 🎉"
 }

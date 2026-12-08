@@ -98,7 +98,6 @@
  "Die Lösung: Das $ ist ein Anker. In C5 steht jetzt $B$2.": "Çözüm: <code>$</code> bir <strong>çapa</strong>. C5'te artık <code>$B$2</code> yazıyor.",
  "Noch einmal nach unten ziehen …": "Bir kez daha aşağı sürükle …",
  "Jetzt stimmt jeder Tag. B5 wandert mit zu B6, B7 … $B$2 bleibt beim Lohn.": "Şimdi her gün doğru. B5, B6, B7'ye kayıyor … <code>$B$2</code> ücrette kalıyor.",
- "Lena bekommt mehr Lohn: 12,50 €. Sie ändert nur B2 – alles rechnet neu. 🎉": "Lena daha fazla ücret alıyor: 12,50 €. Sadece B2'yi değiştiriyor – her şey yeniden hesaplanıyor. 🎉",
  "In C5 steht =B5*B2. Du ziehst die Formel nach C6. Was steht dann in C6?": "C5'te <code>=B5*B2</code> yazıyor. Formülü C6'ya sürüklüyorsun. O zaman C6'da ne yazar?",
  "Ohne $ wandern beide Bezüge eine Zeile mit.": "$ olmadan iki başvuru da bir satır kayar.",
  "Was bedeutet das $ in $B$2?": "<code>$B$2</code> içindeki <code>$</code> ne demek?",
@@ -112,5 +111,7 @@
  "Alle Formeln holen den Lohn aus B2. Eine Zelle ändern – alles rechnet neu.": "Bütün formüller ücreti B2'den alır. Bir hücreyi değiştir – her şey yeniden hesaplanır.",
  "Der Lohn steht in B2. Welche Formel in C5 kannst du nach unten ziehen?": "Ücret B2'de. C5'teki hangi formülü aşağı sürükleyebilirsin?",
  "Die Stunden wandern mit, der Lohn bleibt fest. Eine feste Zahl in der Formel rechnet bei einer Lohnerhöhung falsch.": "Saatler kayar, ücret sabit kalır. Formüldeki sabit bir sayı, zamdan sonra yanlış hesaplar.",
- "2 Die Lösung: das $-Zeichen 6 Min": "<span class=\"step-no\">2</span> Çözüm: $ işareti <span class=\"chip\">6 dk</span>"
+ "2 Die Lösung: das $-Zeichen 6 Min": "<span class=\"step-no\">2</span> Çözüm: $ işareti <span class=\"chip\">6 dk</span>",
+ "Lena bekommt mehr Lohn: 12,50 €. Sie ändert nur B2. Schau auf Spalte C!": "Lena daha fazla ücret alıyor: 12,50 €. Sadece B2'yi değiştiriyor. C sütununa bak!",
+ "Nur B2 geändert – alle Tage rechnen neu. 🎉": "Sadece B2 değişti – tüm günler yeniden hesaplanır. 🎉"
 }

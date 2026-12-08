@@ -122,7 +122,6 @@
  "Unten rechts an der Zelle sitzt das kleine Ausfüllkästchen. Daran ziehst du nach unten bis D6.": "Abajo a la derecha de la celda está el pequeño <strong>Ausfüllkästchen</strong> (controlador de relleno). De ahí arrastras hacia abajo hasta D6.",
  "Klick D4 an: Dort steht =B4*C4. Die Zeilennummern zählen mit – jede Zeile rechnet mit ihren eigenen Zahlen.": "Haz clic en D4: ahí pone <code>=B4*C4</code>. Los números de fila van contando – cada fila calcula con sus propios números.",
  "Zum Schluss die Summe in D7.": "Al final, la suma en D7.",
- "Es kommen noch 2 Pizzen dazu: 7 statt 5. D4 und die Summe rechnen von selbst neu. 🎉": "Se añaden 2 pizzas más: 7 en vez de 5. D4 y la suma se vuelven a calcular solas. 🎉",
  "Du ziehst eine Formel nach unten. Was kopiert Calc?": "Arrastras una fórmula hacia abajo. ¿Qué copia Calc?",
  "Den Rechenweg – die Zellbezüge zählen mit.": "La forma de calcular – las referencias de celda van contando.",
  "Nur das Ergebnis": "Solo el resultado",
@@ -138,5 +137,7 @@
  "Am Ausfüllkästchen nach unten ziehen": "Arrastrar hacia abajo con el Ausfüllkästchen (controlador de relleno)",
  "Jede Formel neu tippen": "Volver a escribir cada fórmula",
  "Die Ergebnisse im Kopf rechnen und eintippen": "Calcular los resultados de cabeza y escribirlos",
- "Einmal schreiben, dann ziehen: weniger tippen, weniger Fehler.": "Escribir una vez y luego arrastrar: menos escribir, menos errores."
+ "Einmal schreiben, dann ziehen: weniger tippen, weniger Fehler.": "Escribir una vez y luego arrastrar: menos escribir, menos errores.",
+ "Es kommen noch 2 Pizzen dazu: 7 statt 5. Schau auf D4 und auf die Summe in D7.": "Llegan 2 pizzas más: 7 en lugar de 5. Mira D4 y la suma en D7.",
+ "B4 ist geändert. D4 und die Summe rechnen von selbst neu. 🎉": "B4 ha cambiado. D4 y la suma se recalculan solas. 🎉"
 }

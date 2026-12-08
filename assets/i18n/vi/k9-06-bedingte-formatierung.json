@@ -90,7 +90,6 @@
  "✨ Bedingte Formatierung: größer als 100 → Schlecht": "✨ Bedingte Formatierung: größer als 100 → Schlecht (lớn hơn 100 → kém)",
  "Schau zu: So färbt Calc die Zellen selbst. Klick auf Start.": "Xem nhé: Calc tự tô màu các ô như thế này. Bấm „Bắt đầu“.",
  "Lea färbt mit dem Farbeimer. Die Farbe klebt fest an der Zelle.": "Lea tô bằng xô sơn. Màu dính chặt vào ô.",
- "Lea ändert B4 auf 60. Die Zelle bleibt rot – obwohl 60 kein Lag ist.": "Lea đổi B4 thành 60. Ô vẫn đỏ – dù 60 không phải lag.",
  "Besser: Calc soll selbst prüfen. Lea löscht die Farbe und markiert B2 bis B6.": "Tốt hơn: Calc nên tự kiểm tra. Lea xóa màu và chọn từ B2 đến B6.",
  "Menü Format → Bedingt → Bedingung …Zellwert ist · größer als · 100 · Vorlage Schlecht → OK": "Menu <strong>Format → Bedingt → Bedingung …</strong> (Định dạng → Có điều kiện → Điều kiện)<br/>Zellwert ist · <strong>größer als</strong> (lớn hơn) · <strong>100</strong> · kiểu mẫu <strong>Schlecht</strong> (kém) → OK",
  "Calc färbt alle Zellen über 100. Auch Runde 5 – die hatte Lea übersehen.": "Calc tô tất cả các ô trên 100. Cả vòng 5 – Lea đã bỏ sót vòng này.",
@@ -114,5 +113,8 @@
  "Tipp in B4 einen anderen Ping ein. Die Farbe passt sich an.": "Gõ một ping khác vào B4. Màu tự thay đổi theo.",
  "60 – und trotzdem rot. Die Farbe vom Farbeimer ist fest. Calc weiß nichts von der Regel „über 100“.": "60 – mà vẫn đỏ. Màu từ xô sơn là <strong>cố định</strong>. Calc không biết gì về quy tắc „trên 100“.",
  "Färben": "Tô màu",
- "Regel-Labor": "Phòng thí nghiệm quy tắc"
+ "Regel-Labor": "Phòng thí nghiệm quy tắc",
+ "Lea ändert B4 auf 60. Was passiert mit der roten Farbe?": "Lea đổi B4 thành 60. Màu đỏ sẽ ra sao?",
+ "Die Zelle bleibt rot – obwohl 60 kein Lag ist. Die Farbe klebt fest.": "Ô vẫn đỏ – dù 60 không phải lag. Màu bị dính lại.",
+ "Jetzt ändern sich zwei Zahlen: Runde 1 bekommt 140, Runde 5 bekommt 90. Schau auf die Farben!": "Bây giờ hai số thay đổi: vòng 1 thành 140, vòng 5 thành 90. Hãy nhìn các màu!"
 }

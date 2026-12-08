@@ -98,7 +98,6 @@
  "Jetzt B2 anklicken – nicht abtippen. Calc schreibt die Adresse selbst in die Formel.": "Maintenant <strong>clique sur B2</strong> – ne la tape pas. Calc écrit l'adresse tout seul dans la formule.",
  "* tippen (mal), dann C2 anklicken.": "Tape <kbd>*</kbd> (fois), puis clique sur <strong>C2</strong>.",
  "Enter: D2 zeigt das Ergebnis, 4,50 €. Oben in der Eingabezeile steht weiter die Formel.": "<kbd>Entrée</kbd> : D2 affiche le résultat, 4,50 €. En haut, dans la Eingabezeile (ligne de saisie), on voit toujours la formule.",
- "Die Hefte werden teurer: 2,00 €. D2 rechnet von selbst neu – 6,00 €. 🎉": "Les cahiers deviennent plus chers : 2,00 €. D2 recalcule tout seul – 6,00 €. 🎉",
  "Womit beginnt jede Formel?": "Par quoi commence chaque formule ?",
  "Ohne = ist es für Calc nur Text.": "Sans <code>=</code>, pour Calc, ce n'est que du texte.",
  "Du willst Anzahl (B4) mal Preis (C4) rechnen. Welche Formel stimmt?": "Tu veux calculer le nombre (B4) fois le prix (C4). Quelle formule est juste ?",
@@ -111,5 +110,7 @@
  "Dann rechnet Calc bei Änderungen neu.": "Comme ça, Calc recalcule quand quelque chose change.",
  "Weil Calc mit Zahlen nicht rechnen kann.": "Parce que Calc ne sait pas calculer avec des nombres.",
  "Damit die Formel kürzer ist.": "Pour que la formule soit plus courte.",
- "Mit Zellen holt sich die Formel immer die aktuelle Zahl.": "Avec des cellules, la formule prend toujours le nombre actuel."
+ "Mit Zellen holt sich die Formel immer die aktuelle Zahl.": "Avec des cellules, la formule prend toujours le nombre actuel.",
+ "Die Hefte werden teurer: 2,00 € statt 1,50 €. Schau auf D2 – noch steht dort 4,50 €.": "Les cahiers deviennent plus chers : 2,00 € au lieu de 1,50 €. Regarde D2 – il y a encore 4,50 €.",
+ "C2 ist geändert. D2 rechnet von selbst neu – 6,00 €. 🎉": "C2 est modifiée. D2 recalcule toute seule – 6,00 €. 🎉"
 }

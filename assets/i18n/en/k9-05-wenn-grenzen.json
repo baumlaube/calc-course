@@ -78,7 +78,6 @@
  "Bei 30 Spielern wären das 30 Änderungen. Besser: Die Grenze bekommt eine eigene Zelle.": "With 30 players that would be 30 changes. Better: The limit gets its <strong>own cell</strong>.",
  "In C2 steht jetzt $E$2 statt der Zahl. Das $ hält E2 fest.": "C2 now contains <code>$E$2</code> instead of the number. The <code>$</code> holds E2 in place.",
  "Nach unten ausfüllen: B2 wird zu B3 und B4. $E$2 bleibt gleich.": "Fill down: B2 becomes B3 and B4. <code>$E$2</code> stays the same.",
- "Jetzt ändert die Spielleitung die Regel noch einmal: Finale ab 12. Du änderst nur eine Zelle: E2.": "Now the organisers change the rule again: final from 12. You change only <strong>one</strong> cell: E2.",
  "Alle Ergebnisse ändern sich auf einmal. Clara hat 12 Punkte – jetzt ist sie auch im Finale. 🎉": "All results change at once. Clara has 12 points – now she is in the final too. 🎉",
  "■ C3 nach unten ausfüllen (bis C6)": "■ C3 nach unten ausfüllen (fill down to C6)",
  "Finale?": "Finale? (in the final?)",
@@ -112,5 +111,6 @@
  "Nichts. Alle Ergebnisse ändern sich sofort.": "Nothing. All results change immediately.",
  "Jede Formel neu schreiben.": "Rewrite every formula.",
  "Die Formeln noch einmal nach unten ziehen.": "Drag the formulas down again.",
- "Die Formeln holen die Grenze aus E2. Ändert sich E2, rechnet Calc alles neu.": "The formulas take the limit from E2. If E2 changes, Calc recalculates everything."
+ "Die Formeln holen die Grenze aus E2. Ändert sich E2, rechnet Calc alles neu.": "The formulas take the limit from E2. If E2 changes, Calc recalculates everything.",
+ "Jetzt ändert die Spielleitung die Regel noch einmal: Finale ab 12. Clara hat 12 Punkte – noch steht bei ihr nein. Du änderst nur eine Zelle: E2.": "Now the organisers change the rule again: final from 12. Clara has 12 points – she still has nein (no). You change only <strong>one</strong> cell: E2."
 }

@@ -98,7 +98,6 @@
  "Die Lösung: Das $ ist ein Anker. In C5 steht jetzt $B$2.": "الحل: علامة <code>$</code> هي <strong>مرساة</strong>. في C5 يوجد الآن <code>$B$2</code>.",
  "Noch einmal nach unten ziehen …": "نسحب إلى الأسفل مرة أخرى …",
  "Jetzt stimmt jeder Tag. B5 wandert mit zu B6, B7 … $B$2 bleibt beim Lohn.": "الآن كل يوم صحيح. B5 تتحرك إلى B6 وB7 … و<code>$B$2</code> تبقى عند الأجر.",
- "Lena bekommt mehr Lohn: 12,50 €. Sie ändert nur B2 – alles rechnet neu. 🎉": "لينا تحصل على أجر أعلى: 12,50 €. هي تغيّر B2 فقط – وكل شيء يُعاد حسابه. 🎉",
  "In C5 steht =B5*B2. Du ziehst die Formel nach C6. Was steht dann in C6?": "في C5 يوجد <code>=B5*B2</code>. تسحب الصيغة إلى C6. ماذا يوجد عندها في C6؟",
  "Ohne $ wandern beide Bezüge eine Zeile mit.": "بدون $ يتحرك المرجعان كلاهما صفًا واحدًا.",
  "Was bedeutet das $ in $B$2?": "ماذا تعني علامة <code>$</code> في <code>$B$2</code>؟",
@@ -112,5 +111,7 @@
  "Alle Formeln holen den Lohn aus B2. Eine Zelle ändern – alles rechnet neu.": "كل الصيغ تأخذ الأجر من B2. تغيّر خلية واحدة – وكل شيء يُعاد حسابه.",
  "Der Lohn steht in B2. Welche Formel in C5 kannst du nach unten ziehen?": "الأجر موجود في B2. أي صيغة في C5 يمكنك سحبها إلى الأسفل؟",
  "Die Stunden wandern mit, der Lohn bleibt fest. Eine feste Zahl in der Formel rechnet bei einer Lohnerhöhung falsch.": "الساعات تتحرك، والأجر يبقى ثابتًا. الرقم الثابت في الصيغة يحسب خطأ عند زيادة الأجر.",
- "2 Die Lösung: das $-Zeichen 6 Min": "<span class=\"step-no\">2</span> الحل: علامة $ <span class=\"chip\">6 د</span>"
+ "2 Die Lösung: das $-Zeichen 6 Min": "<span class=\"step-no\">2</span> الحل: علامة $ <span class=\"chip\">6 د</span>",
+ "Lena bekommt mehr Lohn: 12,50 €. Sie ändert nur B2. Schau auf Spalte C!": "لينا تحصل على أجر أعلى: 12,50 €. هي تغيّر B2 فقط. انظر إلى العمود C!",
+ "Nur B2 geändert – alle Tage rechnen neu. 🎉": "تم تغيير B2 فقط – كل الأيام يُعاد حسابها. 🎉"
 }

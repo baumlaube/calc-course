@@ -98,7 +98,6 @@
  "Die Lösung: Das $ ist ein Anker. In C5 steht jetzt $B$2.": "Soluția: <code>$</code> este o <strong>ancoră</strong>. În C5 scrie acum <code>$B$2</code>.",
  "Noch einmal nach unten ziehen …": "Încă o dată tragem în jos …",
  "Jetzt stimmt jeder Tag. B5 wandert mit zu B6, B7 … $B$2 bleibt beim Lohn.": "Acum fiecare zi e corectă. B5 se mută la B6, B7 … <code>$B$2</code> rămâne la plată.",
- "Lena bekommt mehr Lohn: 12,50 €. Sie ändert nur B2 – alles rechnet neu. 🎉": "Lena primește o plată mai mare: 12,50 €. Schimbă doar B2 – totul se recalculează. 🎉",
  "In C5 steht =B5*B2. Du ziehst die Formel nach C6. Was steht dann in C6?": "În C5 scrie <code>=B5*B2</code>. Tragi formula în C6. Ce scrie atunci în C6?",
  "Ohne $ wandern beide Bezüge eine Zeile mit.": "Fără $, ambele referințe se mută cu un rând.",
  "Was bedeutet das $ in $B$2?": "Ce înseamnă <code>$</code> din <code>$B$2</code>?",
@@ -112,5 +111,7 @@
  "Alle Formeln holen den Lohn aus B2. Eine Zelle ändern – alles rechnet neu.": "Toate formulele iau plata din B2. Schimbi o celulă – totul se recalculează.",
  "Der Lohn steht in B2. Welche Formel in C5 kannst du nach unten ziehen?": "Plata e în B2. Ce formulă din C5 poți trage în jos?",
  "Die Stunden wandern mit, der Lohn bleibt fest. Eine feste Zahl in der Formel rechnet bei einer Lohnerhöhung falsch.": "Orele se mută, plata rămâne fixă. Un număr fix în formulă calculează greșit după o mărire de salariu.",
- "2 Die Lösung: das $-Zeichen 6 Min": "<span class=\"step-no\">2</span> Soluția: semnul $ <span class=\"chip\">6 min</span>"
+ "2 Die Lösung: das $-Zeichen 6 Min": "<span class=\"step-no\">2</span> Soluția: semnul $ <span class=\"chip\">6 min</span>",
+ "Lena bekommt mehr Lohn: 12,50 €. Sie ändert nur B2. Schau auf Spalte C!": "Lena primește un salariu mai mare: 12,50 €. Ea schimbă doar B2. Uită-te la coloana C!",
+ "Nur B2 geändert – alle Tage rechnen neu. 🎉": "Doar B2 schimbată – toate zilele se recalculează. 🎉"
 }

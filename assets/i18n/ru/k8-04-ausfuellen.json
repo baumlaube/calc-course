@@ -122,7 +122,6 @@
  "Unten rechts an der Zelle sitzt das kleine Ausfüllkästchen. Daran ziehst du nach unten bis D6.": "Внизу справа у ячейки есть маленький <strong>Ausfüllkästchen</strong> (маркер заполнения). За него тянешь вниз до D6.",
  "Klick D4 an: Dort steht =B4*C4. Die Zeilennummern zählen mit – jede Zeile rechnet mit ihren eigenen Zahlen.": "Щёлкни по D4: там стоит <code>=B4*C4</code>. Номера строк считаются дальше – каждая строка считает со своими числами.",
  "Zum Schluss die Summe in D7.": "В конце – сумма в D7.",
- "Es kommen noch 2 Pizzen dazu: 7 statt 5. D4 und die Summe rechnen von selbst neu. 🎉": "Добавляются ещё 2 пиццы: 7 вместо 5. D4 и сумма сами пересчитываются. 🎉",
  "Du ziehst eine Formel nach unten. Was kopiert Calc?": "Ты протягиваешь формулу вниз. Что копирует Calc?",
  "Den Rechenweg – die Zellbezüge zählen mit.": "Способ вычисления – ссылки на ячейки считаются дальше.",
  "Nur das Ergebnis": "Только результат",
@@ -138,5 +137,7 @@
  "Am Ausfüllkästchen nach unten ziehen": "Протянуть вниз за Ausfüllkästchen (маркер заполнения)",
  "Jede Formel neu tippen": "Ввести каждую формулу заново",
  "Die Ergebnisse im Kopf rechnen und eintippen": "Посчитать результаты в уме и ввести",
- "Einmal schreiben, dann ziehen: weniger tippen, weniger Fehler.": "Написать один раз, потом протянуть: меньше вводить, меньше ошибок."
+ "Einmal schreiben, dann ziehen: weniger tippen, weniger Fehler.": "Написать один раз, потом протянуть: меньше вводить, меньше ошибок.",
+ "Es kommen noch 2 Pizzen dazu: 7 statt 5. Schau auf D4 und auf die Summe in D7.": "Добавляются ещё 2 пиццы: 7 вместо 5. Смотри на D4 и на сумму в D7.",
+ "B4 ist geändert. D4 und die Summe rechnen von selbst neu. 🎉": "B4 изменена. D4 и сумма сами пересчитываются. 🎉"
 }

@@ -87,7 +87,6 @@
  "Statt \"Ja\" und \"Nein\" darf eine Zahl stehen: der Preis. Zahlen ohne Anführungszeichen!": "بدل <code>\"Ja\"</code> و<code>\"Nein\"</code> يمكن أن يكون <strong>رقم</strong>: السعر. الأرقام بدون علامات تنصيص!",
  "Nach unten ausfüllen: Tom ist 18, nicht jünger. Für ihn kommt der Sonst-Teil: 10 €.": "التعبئة إلى الأسفل: عمر توم 18، ليس أصغر. له ينطبق جزء Sonst: 10 €.",
  "Mit Zahlen kann Calc weiterrechnen: Zusammen zahlen beide 18 €.": "مع الأرقام يستطيع Calc أن يواصل الحساب: معًا يدفع الاثنان 18 €.",
- "Achtung: Mit Anführungszeichen wird die 8 zu Text. Die Summe zählt Text nicht mit – jetzt stimmt sie nicht mehr!": "انتبه: مع علامات التنصيص يصبح الرقم 8 <strong>نصًا</strong>. المجموع لا يحسب النص – الآن صار خطأ!",
  "Ohne Anführungszeichen stimmt die Summe wieder. WENN kann sogar rechnen – das zeigt das Beispiel unten.": "بدون علامات التنصيص يصبح المجموع صحيحًا مرة أخرى. WENN تستطيع أيضًا أن <strong>تحسب</strong> – هذا ما يُظهره المثال في الأسفل.",
  "Lisa ist 16. In C2 steht =WENN(B2<18;8;10). Was zeigt C2?": "عمر ليزا 16. في C2 توجد <code>=WENN(B2&lt;18;8;10)</code>. ماذا تُظهر C2؟",
  "16 ist jünger als 18. Die Frage stimmt, also kommt der Dann-Teil: 8.": "16 أصغر من 18. جواب السؤال «نعم»، إذن تحصل على جزء Dann: 8.",
@@ -99,5 +98,7 @@
  "Sie rechnet richtig": "تحسب بشكل صحيح",
  "Sie zählt die Texte nicht mit": "لا تحسب النصوص",
  "Sie zeigt Ja": "تُظهر Ja",
- "\"8\" in Anführungszeichen ist Text. SUMME zählt nur Zahlen.": "\"8\" بين علامتي تنصيص هي نص. SUMME (المجموع) تحسب الأرقام فقط."
+ "\"8\" in Anführungszeichen ist Text. SUMME zählt nur Zahlen.": "\"8\" بين علامتي تنصيص هي نص. SUMME (المجموع) تحسب الأرقام فقط.",
+ "Was passiert, wenn die Zahlen in \"Anführungszeichen\" stehen? Schau auf die Summe in C4: noch 18 €.": "ماذا يحدث إذا كانت الأرقام بين <code>\"Anführungszeichen\"</code> (علامات تنصيص)؟ انظر إلى المجموع في C4: ما زال 18 €.",
+ "Mit Anführungszeichen wird die 8 zu Text. Die Summe zählt Text nicht mit – jetzt stimmt sie nicht mehr!": "مع علامات التنصيص يصبح الرقم 8 <strong>نصًا</strong>. المجموع لا يحسب النص – الآن صار خطأ!"
 }

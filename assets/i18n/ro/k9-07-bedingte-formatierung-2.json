@@ -83,7 +83,6 @@
  "Trick ①: Die strengste Bedingung nach oben. 1. kleiner als 20 % → rot · 2. kleiner als 50 % → gelb.": "<strong>Trucul ①:</strong> Condiția cea mai strictă sus. 1. kleiner als 20 % → roșu · 2. kleiner als 50 % → galben.",
  "Trick ②: Text färben. Spalte C: Zellwert ist · gleich · \"fehlt\" → rot. Text steht in Anführungszeichen.": "<strong>Trucul ②:</strong> Colorezi text. Coloana C: Zellwert ist · gleich · <code>\"fehlt\"</code> → roșu. Textul stă între ghilimele.",
  "Trick ③: Die Grenze steht in B1. Im Dialog steht dann $B$1 statt 20 %.": "<strong>Trucul ③:</strong> Limita stă în B1. Atunci în dialog scrie <code>$B$1</code> în loc de 20 %.",
- "Ändert sich die Grenze, färbt Calc alles neu. 🎉": "Dacă limita se schimbă, Calc recolorează tot. 🎉",
  "Bedingung 1: kleiner als 20 % → rot. Bedingung 2: kleiner als 50 % → gelb. Welche Farbe hat 35 %?": "Condiția 1: mai mic decât 20 % → roșu. Condiția 2: mai mic decât 50 % → galben. Ce culoare are 35 %?",
  "keine Farbe": "nicio culoare",
  "35 % ist nicht kleiner als 20 %. Bedingung 2 passt: gelb.": "35 % nu e mai mic decât 20 %. Se potrivește condiția 2: galben.",
@@ -104,11 +103,12 @@
  "Überleg: Welche Farbe bekommt der Ritter mit 15 %?": "<strong>Gândește-te:</strong> Ce culoare primește cavalerul cu <strong>15 %</strong>?",
  "Schau zu: drei Tricks für die Energie-Ampel. Klick auf Start.": "Privește: trei trucuri pentru semaforul energiei. Dă clic pe Start.",
  "Der Ritter hat 15 % – und ist gelb! Calc nimmt die erste Bedingung, die passt.": "Cavalerul are 15 % – și e galben! Calc ia <strong>prima</strong> condiție care se potrivește.",
- "Neue Regel: Heiltrank schon unter 40 %. Du änderst nur B1 – die Hexe wird auch rot.": "Regulă nouă: poțiune de vindecare deja sub 40 %. Schimbi doar B1 – și vrăjitoarea devine roșie.",
  "Stufe 1 · Energie-Ampel": "Nivelul 1 · Semaforul energiei",
  "✔ Jetzt steht „kleiner als 20 %“ zuerst – und der Ritter ist rot. Die strengste Bedingung gehört nach oben.": "✔ Acum „kleiner als 20 %“ e prima – și cavalerul e roșu. Condiția cea mai strictă stă sus.",
  "Wieder die alte Reihenfolge: Der Ritter ist gelb.": "Din nou ordinea veche: cavalerul e galben.",
  "Der Drache (8 %) ist gelb statt rot: Die Bedingung „kleiner als 20 %“ muss zuerst kommen.": "Dragonul (8 %) e galben în loc de roșu: condiția „kleiner als 20 %“ trebuie să vină <strong>prima</strong>.",
  "Der Pirat hat genau 50 % – das ist schon grün: größer oder gleich 50 %.": "Piratul are exact 50 % – asta e deja verde: <strong>größer oder gleich</strong> (mai mare sau egal) 50 %.",
- "Der Roboter hat genau 20 % – das ist nicht mehr rot, sondern gelb.": "Robotul are exact 20 % – asta nu mai e roșu, ci galben."
+ "Der Roboter hat genau 20 % – das ist nicht mehr rot, sondern gelb.": "Robotul are exact 20 % – asta nu mai e roșu, ci galben.",
+ "Neue Regel: Heiltrank schon unter 40 %. Die Hexe hat 35 % – noch ist sie gelb. Du änderst nur B1.": "Regulă nouă: poțiunea de vindecare deja sub 40 %. Vrăjitoarea are 35 % – e încă galbenă. Schimbi doar B1.",
+ "B1 ist geändert – die Hexe wird auch rot. Ändert sich die Grenze, färbt Calc alles neu. 🎉": "B1 e schimbată – și vrăjitoarea devine roșie. Când se schimbă limita, Calc recolorează totul. 🎉"
 }

@@ -117,7 +117,6 @@
  ") und Enter: 37.000 Schritte in der ganzen Woche.": "<code>)</code> and <kbd>Enter</kbd>: 37.000 steps in the whole week.",
  "MITTELWERT rechnet den Durchschnitt: 7.400 Schritte pro Tag.": "<code>MITTELWERT</code> calculates the average: 7.400 steps per day.",
  "MIN findet den kleinsten Wert, MAX den größten.": "<code>MIN</code> finds the smallest value, <code>MAX</code> the biggest.",
- "Am Mittwoch läufst du noch eine Runde: 6.900 statt 4.900. Alle vier Formeln rechnen neu. 🎉": "On Wednesday you walk one more round: 6.900 instead of 4.900. All four formulas recalculate. 🎉",
  "Was bedeutet der Doppelpunkt in B2:B6?": "What does the colon in <code>B2:B6</code> mean?",
  "„bis“: B2 bis B6": "„bis“ (to): B2 to B6",
  "„und“: nur B2 und B6": "„und“ (and): only B2 and B6",
@@ -132,5 +131,7 @@
  "Alle Werte zusammen, geteilt durch ihre Anzahl.": "All values together, divided by how many there are.",
  "Du tippst =SUMM(B2:B6). Was zeigt Calc?": "You type <code>=SUMM(B2:B6)</code>. What does Calc show?",
  "Die richtige Summe": "The correct sum",
- "Den Namen SUMM kennt Calc nicht. Das heißt: Tippfehler im Funktionsnamen.": "Calc doesn't know the name SUMM. That means: a typo in the function name."
+ "Den Namen SUMM kennt Calc nicht. Das heißt: Tippfehler im Funktionsnamen.": "Calc doesn't know the name SUMM. That means: a typo in the function name.",
+ "Am Mittwoch läufst du noch eine Runde: 6.900 statt 4.900. Schau auf die vier Ergebnisse in B7 bis B10.": "On Wednesday you walk one more round: 6.900 instead of 4.900. Look at the four results in B7 to B10.",
+ "B4 ist geändert. Alle vier Formeln rechnen von selbst neu. 🎉": "B4 is changed. All four formulas recalculate by themselves. 🎉"
 }

@@ -90,7 +90,6 @@
  "✨ Bedingte Formatierung: größer als 100 → Schlecht": "✨ Bedingte Formatierung: größer als 100 → Schlecht (greater than 100 → bad)",
  "Schau zu: So färbt Calc die Zellen selbst. Klick auf Start.": "Watch: This is how Calc colours the cells by itself. Click Start.",
  "Lea färbt mit dem Farbeimer. Die Farbe klebt fest an der Zelle.": "Lea colours with the paint bucket. The colour sticks to the cell.",
- "Lea ändert B4 auf 60. Die Zelle bleibt rot – obwohl 60 kein Lag ist.": "Lea changes B4 to 60. The cell stays red – although 60 is not lag.",
  "Besser: Calc soll selbst prüfen. Lea löscht die Farbe und markiert B2 bis B6.": "Better: Calc should check by itself. Lea deletes the colour and selects B2 to B6.",
  "Menü Format → Bedingt → Bedingung …Zellwert ist · größer als · 100 · Vorlage Schlecht → OK": "Menu <strong>Format → Bedingt → Bedingung …</strong> (Format → Conditional → Condition)<br/>Zellwert ist · <strong>größer als</strong> (greater than) · <strong>100</strong> · style <strong>Schlecht</strong> (bad) → OK",
  "Calc färbt alle Zellen über 100. Auch Runde 5 – die hatte Lea übersehen.": "Calc colours all cells over 100. Round 5 too – Lea had missed it.",
@@ -114,5 +113,8 @@
  "Tipp in B4 einen anderen Ping ein. Die Farbe passt sich an.": "Type a different ping into B4. The colour adapts.",
  "60 – und trotzdem rot. Die Farbe vom Farbeimer ist fest. Calc weiß nichts von der Regel „über 100“.": "60 – and still red. The paint bucket colour is <strong>fixed</strong>. Calc knows nothing about the rule “over 100”.",
  "Färben": "Colouring",
- "Regel-Labor": "Rule lab"
+ "Regel-Labor": "Rule lab",
+ "Lea ändert B4 auf 60. Was passiert mit der roten Farbe?": "Lea changes B4 to 60. What happens to the red colour?",
+ "Die Zelle bleibt rot – obwohl 60 kein Lag ist. Die Farbe klebt fest.": "The cell stays red – although 60 is not lag. The colour sticks.",
+ "Jetzt ändern sich zwei Zahlen: Runde 1 bekommt 140, Runde 5 bekommt 90. Schau auf die Farben!": "Now two numbers change: round 1 gets 140, round 5 gets 90. Look at the colours!"
 }

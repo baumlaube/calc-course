@@ -122,7 +122,6 @@
  "Unten rechts an der Zelle sitzt das kleine Ausfüllkästchen. Daran ziehst du nach unten bis D6.": "At the bottom right of the cell is the small <strong>Ausfüllkästchen</strong> (fill handle). You drag it down to D6.",
  "Klick D4 an: Dort steht =B4*C4. Die Zeilennummern zählen mit – jede Zeile rechnet mit ihren eigenen Zahlen.": "Click on D4: it contains <code>=B4*C4</code>. The row numbers count along – each row calculates with its own numbers.",
  "Zum Schluss die Summe in D7.": "Finally, the sum in D7.",
- "Es kommen noch 2 Pizzen dazu: 7 statt 5. D4 und die Summe rechnen von selbst neu. 🎉": "2 more pizzas are added: 7 instead of 5. D4 and the sum recalculate by themselves. 🎉",
  "Du ziehst eine Formel nach unten. Was kopiert Calc?": "You drag a formula down. What does Calc copy?",
  "Den Rechenweg – die Zellbezüge zählen mit.": "The calculation – the cell references count along.",
  "Nur das Ergebnis": "Only the result",
@@ -138,5 +137,7 @@
  "Am Ausfüllkästchen nach unten ziehen": "Drag down at the Ausfüllkästchen (fill handle)",
  "Jede Formel neu tippen": "Type every formula again",
  "Die Ergebnisse im Kopf rechnen und eintippen": "Work out the results in your head and type them in",
- "Einmal schreiben, dann ziehen: weniger tippen, weniger Fehler.": "Write once, then drag: less typing, fewer mistakes."
+ "Einmal schreiben, dann ziehen: weniger tippen, weniger Fehler.": "Write once, then drag: less typing, fewer mistakes.",
+ "Es kommen noch 2 Pizzen dazu: 7 statt 5. Schau auf D4 und auf die Summe in D7.": "2 more pizzas are added: 7 instead of 5. Look at D4 and at the sum in D7.",
+ "B4 ist geändert. D4 und die Summe rechnen von selbst neu. 🎉": "B4 is changed. D4 and the sum recalculate by themselves. 🎉"
 }

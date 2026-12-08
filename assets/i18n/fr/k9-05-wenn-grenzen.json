@@ -78,7 +78,6 @@
  "Bei 30 Spielern wären das 30 Änderungen. Besser: Die Grenze bekommt eine eigene Zelle.": "Avec 30 joueurs, ce seraient 30 modifications. Mieux : la limite reçoit sa <strong>propre cellule</strong>.",
  "In C2 steht jetzt $E$2 statt der Zahl. Das $ hält E2 fest.": "C2 contient maintenant <code>$E$2</code> au lieu du nombre. Le <code>$</code> bloque E2.",
  "Nach unten ausfüllen: B2 wird zu B3 und B4. $E$2 bleibt gleich.": "Recopier vers le bas : B2 devient B3 et B4. <code>$E$2</code> reste le même.",
- "Jetzt ändert die Spielleitung die Regel noch einmal: Finale ab 12. Du änderst nur eine Zelle: E2.": "Maintenant, les organisateurs changent encore la règle : finale à partir de 12. Tu ne modifies qu'<strong>une</strong> cellule : E2.",
  "Alle Ergebnisse ändern sich auf einmal. Clara hat 12 Punkte – jetzt ist sie auch im Finale. 🎉": "Tous les résultats changent d'un coup. Clara a 12 points – maintenant elle est aussi en finale. 🎉",
  "■ C3 nach unten ausfüllen (bis C6)": "■ C3 nach unten ausfüllen (recopier vers le bas jusqu'à C6)",
  "Finale?": "Finale? (en finale ?)",
@@ -112,5 +111,6 @@
  "Nichts. Alle Ergebnisse ändern sich sofort.": "Rien. Tous les résultats changent tout de suite.",
  "Jede Formel neu schreiben.": "Réécrire chaque formule.",
  "Die Formeln noch einmal nach unten ziehen.": "Tirer encore une fois les formules vers le bas.",
- "Die Formeln holen die Grenze aus E2. Ändert sich E2, rechnet Calc alles neu.": "Les formules prennent la limite dans E2. Si E2 change, Calc recalcule tout."
+ "Die Formeln holen die Grenze aus E2. Ändert sich E2, rechnet Calc alles neu.": "Les formules prennent la limite dans E2. Si E2 change, Calc recalcule tout.",
+ "Jetzt ändert die Spielleitung die Regel noch einmal: Finale ab 12. Clara hat 12 Punkte – noch steht bei ihr nein. Du änderst nur eine Zelle: E2.": "Maintenant les organisateurs changent encore la règle : finale à partir de 12. Clara a 12 points – chez elle, il y a encore nein (non). Tu ne changes qu'<strong>une</strong> cellule : E2."
 }

@@ -78,7 +78,6 @@
  "Bei 30 Spielern wären das 30 Änderungen. Besser: Die Grenze bekommt eine eigene Zelle.": "Me 30 lojtarë do të ishin 30 ndryshime. Më mirë: kufiri merr <strong>qelizën e vet</strong>.",
  "In C2 steht jetzt $E$2 statt der Zahl. Das $ hält E2 fest.": "Tani në C2 është <code>$E$2</code> në vend të numrit. Shenja <code>$</code> e mban E2 të fiksuar.",
  "Nach unten ausfüllen: B2 wird zu B3 und B4. $E$2 bleibt gleich.": "Plotëso poshtë: B2 bëhet B3 dhe B4. <code>$E$2</code> mbetet njësoj.",
- "Jetzt ändert die Spielleitung die Regel noch einmal: Finale ab 12. Du änderst nur eine Zelle: E2.": "Tani drejtuesit e lojës e ndryshojnë rregullin edhe një herë: finale nga 12. Ti ndryshon vetëm <strong>një</strong> qelizë: E2.",
  "Alle Ergebnisse ändern sich auf einmal. Clara hat 12 Punkte – jetzt ist sie auch im Finale. 🎉": "Të gjitha rezultatet ndryshojnë njëherësh. Clara ka 12 pikë – tani edhe ajo është në finale. 🎉",
  "■ C3 nach unten ausfüllen (bis C6)": "■ C3 nach unten ausfüllen (plotëso poshtë deri te C6)",
  "Finale?": "Finale? (në finale?)",
@@ -112,5 +111,6 @@
  "Nichts. Alle Ergebnisse ändern sich sofort.": "Asgjë. Të gjitha rezultatet ndryshojnë menjëherë.",
  "Jede Formel neu schreiben.": "Ta rishkruash çdo formulë.",
  "Die Formeln noch einmal nach unten ziehen.": "T'i tërheqësh formulat sërish poshtë.",
- "Die Formeln holen die Grenze aus E2. Ändert sich E2, rechnet Calc alles neu.": "Formulat e marrin kufirin nga E2. Kur ndryshon E2, Calc i rillogarit të gjitha."
+ "Die Formeln holen die Grenze aus E2. Ändert sich E2, rechnet Calc alles neu.": "Formulat e marrin kufirin nga E2. Kur ndryshon E2, Calc i rillogarit të gjitha.",
+ "Jetzt ändert die Spielleitung die Regel noch einmal: Finale ab 12. Clara hat 12 Punkte – noch steht bei ihr nein. Du änderst nur eine Zelle: E2.": "Tani organizatorët e ndryshojnë rregullin edhe një herë: finalja nga 12. Klara ka 12 pikë – te ajo ende shkruhet nein (jo). Ti ndryshon vetëm <strong>një</strong> qelizë: E2."
 }

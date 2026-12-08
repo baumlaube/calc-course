@@ -90,7 +90,6 @@
  "✨ Bedingte Formatierung: größer als 100 → Schlecht": "✨ Bedingte Formatierung: größer als 100 → Schlecht (mayor que 100 → malo)",
  "Schau zu: So färbt Calc die Zellen selbst. Klick auf Start.": "Mira: así colorea Calc las celdas solo. Haz clic en «Empezar».",
  "Lea färbt mit dem Farbeimer. Die Farbe klebt fest an der Zelle.": "Lea colorea con el bote de pintura. El color se queda pegado a la celda.",
- "Lea ändert B4 auf 60. Die Zelle bleibt rot – obwohl 60 kein Lag ist.": "Lea cambia B4 a 60. La celda sigue roja, aunque 60 no es lag.",
  "Besser: Calc soll selbst prüfen. Lea löscht die Farbe und markiert B2 bis B6.": "Mejor: Calc debe comprobarlo solo. Lea borra el color y selecciona de B2 a B6.",
  "Menü Format → Bedingt → Bedingung …Zellwert ist · größer als · 100 · Vorlage Schlecht → OK": "Menú <strong>Format → Bedingt → Bedingung …</strong> (Formato → Condicional → Condición)<br/>Zellwert ist · <strong>größer als</strong> (mayor que) · <strong>100</strong> · estilo <strong>Schlecht</strong> (malo) → OK",
  "Calc färbt alle Zellen über 100. Auch Runde 5 – die hatte Lea übersehen.": "Calc colorea todas las celdas por encima de 100. También la ronda 5, que Lea había pasado por alto.",
@@ -114,5 +113,8 @@
  "Tipp in B4 einen anderen Ping ein. Die Farbe passt sich an.": "Escribe otro ping en B4. El color se adapta.",
  "60 – und trotzdem rot. Die Farbe vom Farbeimer ist fest. Calc weiß nichts von der Regel „über 100“.": "60, y sigue en rojo. El color del bote de pintura es <strong>fijo</strong>. Calc no sabe nada de la regla «más de 100».",
  "Färben": "Colorear",
- "Regel-Labor": "El laboratorio de reglas"
+ "Regel-Labor": "El laboratorio de reglas",
+ "Lea ändert B4 auf 60. Was passiert mit der roten Farbe?": "Lea cambia B4 a 60. ¿Qué pasa con el color rojo?",
+ "Die Zelle bleibt rot – obwohl 60 kein Lag ist. Die Farbe klebt fest.": "La celda sigue roja – aunque 60 no es lag. El color se queda pegado.",
+ "Jetzt ändern sich zwei Zahlen: Runde 1 bekommt 140, Runde 5 bekommt 90. Schau auf die Farben!": "Ahora cambian dos números: la ronda 1 recibe 140, la ronda 5 recibe 90. ¡Mira los colores!"
 }

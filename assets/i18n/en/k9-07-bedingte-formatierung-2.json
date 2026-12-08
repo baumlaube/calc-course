@@ -83,7 +83,6 @@
  "Trick ①: Die strengste Bedingung nach oben. 1. kleiner als 20 % → rot · 2. kleiner als 50 % → gelb.": "<strong>Trick ①:</strong> The strictest condition goes to the top. 1. kleiner als 20 % → red · 2. kleiner als 50 % → yellow.",
  "Trick ②: Text färben. Spalte C: Zellwert ist · gleich · \"fehlt\" → rot. Text steht in Anführungszeichen.": "<strong>Trick ②:</strong> Colour text. Column C: Zellwert ist · gleich · <code>\"fehlt\"</code> → red. Text goes in quotation marks.",
  "Trick ③: Die Grenze steht in B1. Im Dialog steht dann $B$1 statt 20 %.": "<strong>Trick ③:</strong> The limit is in B1. Then the dialog says <code>$B$1</code> instead of 20 %.",
- "Ändert sich die Grenze, färbt Calc alles neu. 🎉": "If the limit changes, Calc recolours everything. 🎉",
  "Bedingung 1: kleiner als 20 % → rot. Bedingung 2: kleiner als 50 % → gelb. Welche Farbe hat 35 %?": "Condition 1: less than 20 % → red. Condition 2: less than 50 % → yellow. Which colour does 35 % get?",
  "keine Farbe": "no colour",
  "35 % ist nicht kleiner als 20 %. Bedingung 2 passt: gelb.": "35 % is not less than 20 %. Condition 2 fits: yellow.",
@@ -104,11 +103,12 @@
  "Überleg: Welche Farbe bekommt der Ritter mit 15 %?": "<strong>Think:</strong> Which colour does the knight with <strong>15 %</strong> get?",
  "Schau zu: drei Tricks für die Energie-Ampel. Klick auf Start.": "Watch: three tricks for the energy traffic light. Click Start.",
  "Der Ritter hat 15 % – und ist gelb! Calc nimmt die erste Bedingung, die passt.": "The knight has 15 % – and is yellow! Calc takes the <strong>first</strong> condition that fits.",
- "Neue Regel: Heiltrank schon unter 40 %. Du änderst nur B1 – die Hexe wird auch rot.": "New rule: healing potion already below 40 %. You only change B1 – the witch turns red too.",
  "Stufe 1 · Energie-Ampel": "Level 1 · Energy traffic light",
  "✔ Jetzt steht „kleiner als 20 %“ zuerst – und der Ritter ist rot. Die strengste Bedingung gehört nach oben.": "✔ Now „kleiner als 20 %“ comes first – and the knight is red. The strictest condition belongs at the top.",
  "Wieder die alte Reihenfolge: Der Ritter ist gelb.": "The old order again: the knight is yellow.",
  "Der Drache (8 %) ist gelb statt rot: Die Bedingung „kleiner als 20 %“ muss zuerst kommen.": "The dragon (8 %) is yellow instead of red: the condition „kleiner als 20 %“ must come <strong>first</strong>.",
  "Der Pirat hat genau 50 % – das ist schon grün: größer oder gleich 50 %.": "The pirate has exactly 50 % – that is already green: <strong>größer oder gleich</strong> (greater or equal) 50 %.",
- "Der Roboter hat genau 20 % – das ist nicht mehr rot, sondern gelb.": "The robot has exactly 20 % – that is not red any more, but yellow."
+ "Der Roboter hat genau 20 % – das ist nicht mehr rot, sondern gelb.": "The robot has exactly 20 % – that is not red any more, but yellow.",
+ "Neue Regel: Heiltrank schon unter 40 %. Die Hexe hat 35 % – noch ist sie gelb. Du änderst nur B1.": "New rule: healing potion already below 40 %. The witch has 35 % – she is still yellow. You only change B1.",
+ "B1 ist geändert – die Hexe wird auch rot. Ändert sich die Grenze, färbt Calc alles neu. 🎉": "B1 is changed – the witch turns red too. If the limit changes, Calc recolours everything. 🎉"
 }

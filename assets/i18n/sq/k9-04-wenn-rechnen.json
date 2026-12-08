@@ -87,7 +87,6 @@
  "Statt \"Ja\" und \"Nein\" darf eine Zahl stehen: der Preis. Zahlen ohne Anführungszeichen!": "Në vend të <code>\"Ja\"</code> dhe <code>\"Nein\"</code> mund të jetë një <strong>numër</strong>: çmimi. Numrat pa thonjëza!",
  "Nach unten ausfüllen: Tom ist 18, nicht jünger. Für ihn kommt der Sonst-Teil: 10 €.": "Mbush poshtë: Tomi është 18 vjeç, jo më i ri. Për të vlen pjesa Sonst: 10 €.",
  "Mit Zahlen kann Calc weiterrechnen: Zusammen zahlen beide 18 €.": "Me numra Calc mund të vazhdojë të llogarisë: Bashkë të dy paguajnë 18 €.",
- "Achtung: Mit Anführungszeichen wird die 8 zu Text. Die Summe zählt Text nicht mit – jetzt stimmt sie nicht mehr!": "Kujdes: Me thonjëza, 8 bëhet <strong>tekst</strong>. Shuma nuk e numëron tekstin – tani nuk është më e saktë!",
  "Ohne Anführungszeichen stimmt die Summe wieder. WENN kann sogar rechnen – das zeigt das Beispiel unten.": "Pa thonjëza shuma është përsëri e saktë. WENN madje mund të <strong>llogarisë</strong> – këtë e tregon shembulli më poshtë.",
  "Lisa ist 16. In C2 steht =WENN(B2<18;8;10). Was zeigt C2?": "Lisa është 16 vjeç. Te C2 është <code>=WENN(B2&lt;18;8;10)</code>. Çfarë tregon C2?",
  "16 ist jünger als 18. Die Frage stimmt, also kommt der Dann-Teil: 8.": "16 është më pak se 18. Përgjigjja e pyetjes është po, pra vjen pjesa Dann: 8.",
@@ -99,5 +98,7 @@
  "Sie rechnet richtig": "Llogarit saktë",
  "Sie zählt die Texte nicht mit": "Nuk i numëron tekstet",
  "Sie zeigt Ja": "Tregon Ja",
- "\"8\" in Anführungszeichen ist Text. SUMME zählt nur Zahlen.": "\"8\" në thonjëza është tekst. SUMME (SHUMA) numëron vetëm numra."
+ "\"8\" in Anführungszeichen ist Text. SUMME zählt nur Zahlen.": "\"8\" në thonjëza është tekst. SUMME (SHUMA) numëron vetëm numra.",
+ "Was passiert, wenn die Zahlen in \"Anführungszeichen\" stehen? Schau auf die Summe in C4: noch 18 €.": "Çfarë ndodh nëse numrat janë në <code>\"Anführungszeichen\"</code> (thonjëza)? Shiko shumën te C4: ende 18 €.",
+ "Mit Anführungszeichen wird die 8 zu Text. Die Summe zählt Text nicht mit – jetzt stimmt sie nicht mehr!": "Me thonjëza, 8 bëhet <strong>tekst</strong>. Shuma nuk e numëron tekstin – tani nuk është më e saktë!"
 }

@@ -117,7 +117,6 @@
  ") und Enter: 37.000 Schritte in der ganzen Woche.": "<code>)</code> i <kbd>Enter</kbd>: 37.000 kroków w całym tygodniu.",
  "MITTELWERT rechnet den Durchschnitt: 7.400 Schritte pro Tag.": "<code>MITTELWERT</code> liczy średnią: 7.400 kroków dziennie.",
  "MIN findet den kleinsten Wert, MAX den größten.": "<code>MIN</code> znajduje najmniejszą wartość, <code>MAX</code> największą.",
- "Am Mittwoch läufst du noch eine Runde: 6.900 statt 4.900. Alle vier Formeln rechnen neu. 🎉": "W środę robisz jeszcze jedną rundę: 6.900 zamiast 4.900. Wszystkie cztery formuły liczą od nowa. 🎉",
  "Was bedeutet der Doppelpunkt in B2:B6?": "Co znaczy dwukropek w <code>B2:B6</code>?",
  "„bis“: B2 bis B6": "„bis“ (do): od B2 do B6",
  "„und“: nur B2 und B6": "„und“ (i): tylko B2 i B6",
@@ -132,5 +131,7 @@
  "Alle Werte zusammen, geteilt durch ihre Anzahl.": "Wszystkie wartości razem, podzielone przez ich liczbę.",
  "Du tippst =SUMM(B2:B6). Was zeigt Calc?": "Wpisujesz <code>=SUMM(B2:B6)</code>. Co pokazuje Calc?",
  "Die richtige Summe": "Poprawną sumę",
- "Den Namen SUMM kennt Calc nicht. Das heißt: Tippfehler im Funktionsnamen.": "Calc nie zna nazwy SUMM. To znaczy: literówka w nazwie funkcji."
+ "Den Namen SUMM kennt Calc nicht. Das heißt: Tippfehler im Funktionsnamen.": "Calc nie zna nazwy SUMM. To znaczy: literówka w nazwie funkcji.",
+ "Am Mittwoch läufst du noch eine Runde: 6.900 statt 4.900. Schau auf die vier Ergebnisse in B7 bis B10.": "W środę idziesz jeszcze jedno okrążenie: 6.900 zamiast 4.900. Patrz na cztery wyniki w B7 do B10.",
+ "B4 ist geändert. Alle vier Formeln rechnen von selbst neu. 🎉": "B4 zmieniona. Wszystkie cztery formuły same przeliczają się od nowa. 🎉"
 }

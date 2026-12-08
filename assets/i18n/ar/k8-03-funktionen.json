@@ -117,7 +117,6 @@
  ") und Enter: 37.000 Schritte in der ganzen Woche.": "<code>)</code> و <kbd>Enter</kbd>: ‏37.000 خطوة في الأسبوع كله.",
  "MITTELWERT rechnet den Durchschnitt: 7.400 Schritte pro Tag.": "<code>MITTELWERT</code> تحسب المتوسط: 7.400 خطوة في اليوم.",
  "MIN findet den kleinsten Wert, MAX den größten.": "<code>MIN</code> تجد أصغر قيمة، و <code>MAX</code> أكبرها.",
- "Am Mittwoch läufst du noch eine Runde: 6.900 statt 4.900. Alle vier Formeln rechnen neu. 🎉": "يوم الأربعاء تمشي جولة إضافية: 6.900 بدل 4.900. الصيغ الأربع كلها تُعيد الحساب. 🎉",
  "Was bedeutet der Doppelpunkt in B2:B6?": "ماذا تعني النقطتان في <code>B2:B6</code>؟",
  "„bis“: B2 bis B6": "„bis“ (إلى): من B2 إلى B6",
  "„und“: nur B2 und B6": "„und“ (و): فقط B2 و B6",
@@ -132,5 +131,7 @@
  "Alle Werte zusammen, geteilt durch ihre Anzahl.": "كل القيم معًا، مقسومة على عددها.",
  "Du tippst =SUMM(B2:B6). Was zeigt Calc?": "تكتب <code>=SUMM(B2:B6)</code>. ماذا يُظهر Calc؟",
  "Die richtige Summe": "المجموع الصحيح",
- "Den Namen SUMM kennt Calc nicht. Das heißt: Tippfehler im Funktionsnamen.": "‏Calc لا يعرف الاسم SUMM. هذا يعني: خطأ كتابة في اسم الدالة."
+ "Den Namen SUMM kennt Calc nicht. Das heißt: Tippfehler im Funktionsnamen.": "‏Calc لا يعرف الاسم SUMM. هذا يعني: خطأ كتابة في اسم الدالة.",
+ "Am Mittwoch läufst du noch eine Runde: 6.900 statt 4.900. Schau auf die vier Ergebnisse in B7 bis B10.": "يوم الأربعاء تمشي جولة إضافية: 6.900 بدل 4.900. انظر إلى النتائج الأربع في B7 إلى B10.",
+ "B4 ist geändert. Alle vier Formeln rechnen von selbst neu. 🎉": "تم تغيير B4. الصيغ الأربع كلها تُعيد الحساب وحدها. 🎉"
 }

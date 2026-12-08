@@ -98,7 +98,6 @@
  "Jetzt B2 anklicken – nicht abtippen. Calc schreibt die Adresse selbst in die Formel.": "Tani <strong>kliko në B2</strong> – mos e shkruaj. Calc e shkruan vetë adresën në formulë.",
  "* tippen (mal), dann C2 anklicken.": "Shkruaj <kbd>*</kbd> (herë), pastaj kliko në <strong>C2</strong>.",
  "Enter: D2 zeigt das Ergebnis, 4,50 €. Oben in der Eingabezeile steht weiter die Formel.": "<kbd>Enter</kbd>: D2 tregon rezultatin, 4,50 €. Lart në Eingabezeile (rreshti i hyrjes) mbetet formula.",
- "Die Hefte werden teurer: 2,00 €. D2 rechnet von selbst neu – 6,00 €. 🎉": "Fletoret shtrenjtohen: 2,00 €. D2 rillogarit vetë – 6,00 €. 🎉",
  "Womit beginnt jede Formel?": "Me çfarë fillon çdo formulë?",
  "Ohne = ist es für Calc nur Text.": "Pa <code>=</code> për Calc është vetëm tekst.",
  "Du willst Anzahl (B4) mal Preis (C4) rechnen. Welche Formel stimmt?": "Do të llogarisësh sasinë (B4) herë çmimin (C4). Cila formulë është e saktë?",
@@ -111,5 +110,7 @@
  "Dann rechnet Calc bei Änderungen neu.": "Atëherë Calc rillogarit kur ndryshon diçka.",
  "Weil Calc mit Zahlen nicht rechnen kann.": "Sepse Calc nuk di të llogarisë me numra.",
  "Damit die Formel kürzer ist.": "Që formula të jetë më e shkurtër.",
- "Mit Zellen holt sich die Formel immer die aktuelle Zahl.": "Me qeliza formula merr gjithmonë numrin aktual."
+ "Mit Zellen holt sich die Formel immer die aktuelle Zahl.": "Me qeliza formula merr gjithmonë numrin aktual.",
+ "Die Hefte werden teurer: 2,00 € statt 1,50 €. Schau auf D2 – noch steht dort 4,50 €.": "Fletoret shtrenjtohen: 2,00 € në vend të 1,50 €. Shiko D2 – aty ende shkruhet 4,50 €.",
+ "C2 ist geändert. D2 rechnet von selbst neu – 6,00 €. 🎉": "C2 u ndryshua. D2 rillogarit vetë – 6,00 €. 🎉"
 }

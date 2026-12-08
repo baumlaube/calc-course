@@ -98,7 +98,6 @@
  "Jetzt B2 anklicken – nicht abtippen. Calc schreibt die Adresse selbst in die Formel.": "Ahora <strong>haz clic en B2</strong> – no la escribas. Calc escribe la dirección solo en la fórmula.",
  "* tippen (mal), dann C2 anklicken.": "Escribe <kbd>*</kbd> (por), luego haz clic en <strong>C2</strong>.",
  "Enter: D2 zeigt das Ergebnis, 4,50 €. Oben in der Eingabezeile steht weiter die Formel.": "<kbd>Enter</kbd>: D2 muestra el resultado, 4,50 €. Arriba, en la Eingabezeile (línea de entrada), sigue estando la fórmula.",
- "Die Hefte werden teurer: 2,00 €. D2 rechnet von selbst neu – 6,00 €. 🎉": "Los cuadernos suben de precio: 2,00 €. D2 vuelve a calcular solo – 6,00 €. 🎉",
  "Womit beginnt jede Formel?": "¿Con qué empieza cada fórmula?",
  "Ohne = ist es für Calc nur Text.": "Sin <code>=</code> para Calc es solo texto.",
  "Du willst Anzahl (B4) mal Preis (C4) rechnen. Welche Formel stimmt?": "Quieres calcular la cantidad (B4) por el precio (C4). ¿Qué fórmula es correcta?",
@@ -111,5 +110,7 @@
  "Dann rechnet Calc bei Änderungen neu.": "Así Calc vuelve a calcular cuando algo cambia.",
  "Weil Calc mit Zahlen nicht rechnen kann.": "Porque Calc no sabe calcular con números.",
  "Damit die Formel kürzer ist.": "Para que la fórmula sea más corta.",
- "Mit Zellen holt sich die Formel immer die aktuelle Zahl.": "Con celdas, la fórmula siempre toma el número actual."
+ "Mit Zellen holt sich die Formel immer die aktuelle Zahl.": "Con celdas, la fórmula siempre toma el número actual.",
+ "Die Hefte werden teurer: 2,00 € statt 1,50 €. Schau auf D2 – noch steht dort 4,50 €.": "Los cuadernos se encarecen: 2,00 € en lugar de 1,50 €. Mira D2 – todavía pone 4,50 €.",
+ "C2 ist geändert. D2 rechnet von selbst neu – 6,00 €. 🎉": "C2 ha cambiado. D2 se recalcula sola – 6,00 €. 🎉"
 }

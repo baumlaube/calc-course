@@ -90,7 +90,6 @@
  "✨ Bedingte Formatierung: größer als 100 → Schlecht": "✨ Bedingte Formatierung: größer als 100 → Schlecht (më e madhe se 100 → keq)",
  "Schau zu: So färbt Calc die Zellen selbst. Klick auf Start.": "Shiko: kështu i ngjyros Calc vetë qelizat. Kliko „Fillo”.",
  "Lea färbt mit dem Farbeimer. Die Farbe klebt fest an der Zelle.": "Lea ngjyros me kovën. Ngjyra ngjitet fort te qeliza.",
- "Lea ändert B4 auf 60. Die Zelle bleibt rot – obwohl 60 kein Lag ist.": "Lea e ndryshon B4 në 60. Qeliza mbetet e kuqe – edhe pse 60 nuk është lag.",
  "Besser: Calc soll selbst prüfen. Lea löscht die Farbe und markiert B2 bis B6.": "Më mirë: Calc duhet të kontrollojë vetë. Lea e fshin ngjyrën dhe zgjedh nga B2 deri në B6.",
  "Menü Format → Bedingt → Bedingung …Zellwert ist · größer als · 100 · Vorlage Schlecht → OK": "Menyja <strong>Format → Bedingt → Bedingung …</strong> (Formati → Me kusht → Kushti)<br/>Zellwert ist · <strong>größer als</strong> (më e madhe se) · <strong>100</strong> · stili <strong>Schlecht</strong> (keq) → OK",
  "Calc färbt alle Zellen über 100. Auch Runde 5 – die hatte Lea übersehen.": "Calc i ngjyros të gjitha qelizat mbi 100. Edhe raundin 5 – Lea e kishte anashkaluar.",
@@ -114,5 +113,8 @@
  "Tipp in B4 einen anderen Ping ein. Die Farbe passt sich an.": "Shkruaj në B4 një ping tjetër. Ngjyra përshtatet.",
  "60 – und trotzdem rot. Die Farbe vom Farbeimer ist fest. Calc weiß nichts von der Regel „über 100“.": "60 – dhe përsëri e kuqe. Ngjyra e kovës është <strong>fikse</strong>. Calc nuk di asgjë për rregullin „mbi 100”.",
  "Färben": "Ngjyrosja",
- "Regel-Labor": "Laboratori i rregullave"
+ "Regel-Labor": "Laboratori i rregullave",
+ "Lea ändert B4 auf 60. Was passiert mit der roten Farbe?": "Lea e ndryshon B4 në 60. Çfarë ndodh me ngjyrën e kuqe?",
+ "Die Zelle bleibt rot – obwohl 60 kein Lag ist. Die Farbe klebt fest.": "Qeliza mbetet e kuqe – edhe pse 60 nuk është lag. Ngjyra mbetet ngjitur.",
+ "Jetzt ändern sich zwei Zahlen: Runde 1 bekommt 140, Runde 5 bekommt 90. Schau auf die Farben!": "Tani ndryshojnë dy numra: raundi 1 merr 140, raundi 5 merr 90. Shiko ngjyrat!"
 }

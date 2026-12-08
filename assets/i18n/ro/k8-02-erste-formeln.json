@@ -98,7 +98,6 @@
  "Jetzt B2 anklicken – nicht abtippen. Calc schreibt die Adresse selbst in die Formel.": "Acum <strong>dă clic pe B2</strong> – nu o tasta. Calc scrie singur adresa în formulă.",
  "* tippen (mal), dann C2 anklicken.": "Tastează <kbd>*</kbd> (ori), apoi dă clic pe <strong>C2</strong>.",
  "Enter: D2 zeigt das Ergebnis, 4,50 €. Oben in der Eingabezeile steht weiter die Formel.": "<kbd>Enter</kbd>: D2 arată rezultatul, 4,50 €. Sus, în Eingabezeile (linia de introducere), se vede în continuare formula.",
- "Die Hefte werden teurer: 2,00 €. D2 rechnet von selbst neu – 6,00 €. 🎉": "Caietele se scumpesc: 2,00 €. D2 recalculează singur – 6,00 €. 🎉",
  "Womit beginnt jede Formel?": "Cu ce începe fiecare formulă?",
  "Ohne = ist es für Calc nur Text.": "Fără <code>=</code>, pentru Calc e doar text.",
  "Du willst Anzahl (B4) mal Preis (C4) rechnen. Welche Formel stimmt?": "Vrei să calculezi cantitatea (B4) ori prețul (C4). Care formulă e corectă?",
@@ -111,5 +110,7 @@
  "Dann rechnet Calc bei Änderungen neu.": "Atunci Calc recalculează când se schimbă ceva.",
  "Weil Calc mit Zahlen nicht rechnen kann.": "Pentru că Calc nu poate calcula cu numere.",
  "Damit die Formel kürzer ist.": "Ca formula să fie mai scurtă.",
- "Mit Zellen holt sich die Formel immer die aktuelle Zahl.": "Cu celule, formula ia mereu numărul actual."
+ "Mit Zellen holt sich die Formel immer die aktuelle Zahl.": "Cu celule, formula ia mereu numărul actual.",
+ "Die Hefte werden teurer: 2,00 € statt 1,50 €. Schau auf D2 – noch steht dort 4,50 €.": "Caietele se scumpesc: 2,00 € în loc de 1,50 €. Uită-te la D2 – acolo scrie încă 4,50 €.",
+ "C2 ist geändert. D2 rechnet von selbst neu – 6,00 €. 🎉": "C2 e schimbată. D2 recalculează singură – 6,00 €. 🎉"
 }

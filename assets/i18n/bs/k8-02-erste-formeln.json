@@ -94,7 +94,6 @@
  "Jetzt B2 anklicken – nicht abtippen. Calc schreibt die Adresse selbst in die Formel.": "Sada <strong>klikni na B2</strong> – ne kucaj. Calc sam upisuje adresu u formulu.",
  "* tippen (mal), dann C2 anklicken.": "Ukucaj <kbd>*</kbd> (puta), onda klikni na <strong>C2</strong>.",
  "Enter: D2 zeigt das Ergebnis, 4,50 €. Oben in der Eingabezeile steht weiter die Formel.": "<kbd>Enter</kbd>: D2 pokazuje rezultat, 4,50 €. Gore u Eingabezeile (red za unos) i dalje stoji formula.",
- "Die Hefte werden teurer: 2,00 €. D2 rechnet von selbst neu – 6,00 €. 🎉": "Sveske poskupljuju: 2,00 €. D2 sam ponovo računa – 6,00 €. 🎉",
  "Womit beginnt jede Formel?": "Čime počinje svaka formula?",
  "Ohne = ist es für Calc nur Text.": "Bez <code>=</code> je to za Calc samo tekst.",
  "Du willst Anzahl (B4) mal Preis (C4) rechnen. Welche Formel stimmt?": "Želiš izračunati broj (B4) puta cijenu (C4). Koja formula je tačna?",
@@ -107,5 +106,7 @@
  "Dann rechnet Calc bei Änderungen neu.": "Onda Calc ponovo računa kad se nešto promijeni.",
  "Weil Calc mit Zahlen nicht rechnen kann.": "Jer Calc ne zna računati s brojevima.",
  "Damit die Formel kürzer ist.": "Da formula bude kraća.",
- "Mit Zellen holt sich die Formel immer die aktuelle Zahl.": "S ćelijama formula uvijek uzima trenutni broj."
+ "Mit Zellen holt sich die Formel immer die aktuelle Zahl.": "S ćelijama formula uvijek uzima trenutni broj.",
+ "Die Hefte werden teurer: 2,00 € statt 1,50 €. Schau auf D2 – noch steht dort 4,50 €.": "Sveske poskupljuju: 2,00 € umjesto 1,50 €. Pogledaj D2 – tamo još piše 4,50 €.",
+ "C2 ist geändert. D2 rechnet von selbst neu – 6,00 €. 🎉": "C2 je promijenjena. D2 sama ponovo računa – 6,00 €. 🎉"
 }

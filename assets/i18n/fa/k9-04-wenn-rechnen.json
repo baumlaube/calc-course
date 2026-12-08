@@ -87,7 +87,6 @@
  "Statt \"Ja\" und \"Nein\" darf eine Zahl stehen: der Preis. Zahlen ohne Anführungszeichen!": "به جای <code>\"Ja\"</code> و <code>\"Nein\"</code> می‌تواند یک <strong>عدد</strong> بیاید: قیمت. عددها بدون گیومه!",
  "Nach unten ausfüllen: Tom ist 18, nicht jünger. Für ihn kommt der Sonst-Teil: 10 €.": "پر کردن به پایین: تام 18 ساله است، کمتر نیست. برای او بخش Sonst اعمال می‌شود: 10 €.",
  "Mit Zahlen kann Calc weiterrechnen: Zusammen zahlen beide 18 €.": "با عددها Calc می‌تواند ادامه دهد و حساب کند: هر دو با هم 18 € می‌پردازند.",
- "Achtung: Mit Anführungszeichen wird die 8 zu Text. Die Summe zählt Text nicht mit – jetzt stimmt sie nicht mehr!": "توجه: با گیومه عدد 8 <strong>متن</strong> می‌شود. جمع، متن را حساب نمی‌کند – حالا دیگر درست نیست!",
  "Ohne Anführungszeichen stimmt die Summe wieder. WENN kann sogar rechnen – das zeigt das Beispiel unten.": "بدون گیومه جمع دوباره درست است. WENN حتی می‌تواند <strong>حساب کند</strong> – مثال پایین این را نشان می‌دهد.",
  "Lisa ist 16. In C2 steht =WENN(B2<18;8;10). Was zeigt C2?": "لیزا 16 ساله است. در C2 <code>=WENN(B2&lt;18;8;10)</code> هست. C2 چه نشان می‌دهد؟",
  "16 ist jünger als 18. Die Frage stimmt, also kommt der Dann-Teil: 8.": "16 کمتر از 18 است. جواب سؤال «بله» است، پس بخش Dann می‌آید: 8.",
@@ -99,5 +98,7 @@
  "Sie rechnet richtig": "درست حساب می‌کند",
  "Sie zählt die Texte nicht mit": "متن‌ها را حساب نمی‌کند",
  "Sie zeigt Ja": "Ja نشان می‌دهد",
- "\"8\" in Anführungszeichen ist Text. SUMME zählt nur Zahlen.": "\"8\" در گیومه متن است. SUMME (جمع) فقط عددها را حساب می‌کند."
+ "\"8\" in Anführungszeichen ist Text. SUMME zählt nur Zahlen.": "\"8\" در گیومه متن است. SUMME (جمع) فقط عددها را حساب می‌کند.",
+ "Was passiert, wenn die Zahlen in \"Anführungszeichen\" stehen? Schau auf die Summe in C4: noch 18 €.": "اگر عددها در <code>\"Anführungszeichen\"</code> (گیومه) باشند چه می‌شود؟ به جمع در C4 نگاه کن: هنوز 18 €.",
+ "Mit Anführungszeichen wird die 8 zu Text. Die Summe zählt Text nicht mit – jetzt stimmt sie nicht mehr!": "با گیومه عدد 8 <strong>متن</strong> می‌شود. جمع، متن را حساب نمی‌کند – حالا دیگر درست نیست!"
 }

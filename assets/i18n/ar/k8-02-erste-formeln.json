@@ -98,7 +98,6 @@
  "Jetzt B2 anklicken – nicht abtippen. Calc schreibt die Adresse selbst in die Formel.": "الآن <strong>انقر على B2</strong> – لا تكتبها. ‏Calc يكتب العنوان في الصيغة وحده.",
  "* tippen (mal), dann C2 anklicken.": "اكتب <kbd>*</kbd> (ضرب)، ثم انقر على <strong>C2</strong>.",
  "Enter: D2 zeigt das Ergebnis, 4,50 €. Oben in der Eingabezeile steht weiter die Formel.": "<kbd>Enter</kbd>: ‏D2 تُظهر النتيجة، 4,50 €. في الأعلى في Eingabezeile (سطر الإدخال) تبقى الصيغة ظاهرة.",
- "Die Hefte werden teurer: 2,00 €. D2 rechnet von selbst neu – 6,00 €. 🎉": "الدفاتر تصبح أغلى: 2,00 €. ‏D2 تُعيد الحساب وحدها – 6,00 €. 🎉",
  "Womit beginnt jede Formel?": "بماذا تبدأ كل صيغة؟",
  "Ohne = ist es für Calc nur Text.": "بدون <code>=</code> هي لـ Calc مجرد نص.",
  "Du willst Anzahl (B4) mal Preis (C4) rechnen. Welche Formel stimmt?": "تريد أن تحسب العدد (B4) ضرب السعر (C4). أيّ صيغة صحيحة؟",
@@ -111,5 +110,7 @@
  "Dann rechnet Calc bei Änderungen neu.": "عندها يُعيد Calc الحساب عند التغيير.",
  "Weil Calc mit Zahlen nicht rechnen kann.": "لأن Calc لا يستطيع الحساب بالأرقام.",
  "Damit die Formel kürzer ist.": "لكي تكون الصيغة أقصر.",
- "Mit Zellen holt sich die Formel immer die aktuelle Zahl.": "مع الخلايا تأخذ الصيغة دائمًا الرقم الحالي."
+ "Mit Zellen holt sich die Formel immer die aktuelle Zahl.": "مع الخلايا تأخذ الصيغة دائمًا الرقم الحالي.",
+ "Die Hefte werden teurer: 2,00 € statt 1,50 €. Schau auf D2 – noch steht dort 4,50 €.": "الدفاتر تصبح أغلى: 2,00 € بدل 1,50 €. انظر إلى D2 – ما زال فيها 4,50 €.",
+ "C2 ist geändert. D2 rechnet von selbst neu – 6,00 €. 🎉": "تم تغيير C2. ‏D2 تُعيد الحساب وحدها – 6,00 €. 🎉"
 }

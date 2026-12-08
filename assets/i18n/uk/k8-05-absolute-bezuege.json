@@ -102,7 +102,6 @@
  "Die Lösung: Das $ ist ein Anker. In C5 steht jetzt $B$2.": "Рішення: <code>$</code> – це <strong>якір</strong>. У C5 тепер стоїть <code>$B$2</code>.",
  "Noch einmal nach unten ziehen …": "Ще раз тягнемо вниз …",
  "Jetzt stimmt jeder Tag. B5 wandert mit zu B6, B7 … $B$2 bleibt beim Lohn.": "Тепер кожен день правильний. B5 зсувається до B6, B7 … <code>$B$2</code> залишається на оплаті.",
- "Lena bekommt mehr Lohn: 12,50 €. Sie ändert nur B2 – alles rechnet neu. 🎉": "Лена отримує більшу оплату: 12,50 €. Вона змінює лише B2 – усе перераховується. 🎉",
  "In C5 steht =B5*B2. Du ziehst die Formel nach C6. Was steht dann in C6?": "У C5 стоїть <code>=B5*B2</code>. Ти тягнеш формулу до C6. Що тоді стоїть у C6?",
  "Ohne $ wandern beide Bezüge eine Zeile mit.": "Без $ обидва посилання зсуваються на один рядок.",
  "Was bedeutet das $ in $B$2?": "Що означає <code>$</code> у <code>$B$2</code>?",
@@ -116,5 +115,7 @@
  "Alle Formeln holen den Lohn aus B2. Eine Zelle ändern – alles rechnet neu.": "Усі формули беруть оплату з B2. Змінюєш одну клітинку – усе перераховується.",
  "Der Lohn steht in B2. Welche Formel in C5 kannst du nach unten ziehen?": "Оплата стоїть у B2. Яку формулу в C5 можна тягнути вниз?",
  "Die Stunden wandern mit, der Lohn bleibt fest. Eine feste Zahl in der Formel rechnet bei einer Lohnerhöhung falsch.": "Години зсуваються, оплата залишається закріпленою. Фіксоване число у формулі після підвищення оплати рахує неправильно.",
- "2 Die Lösung: das $-Zeichen 6 Min": "<span class=\"step-no\">2</span> Рішення: знак $ <span class=\"chip\">6 хв</span>"
+ "2 Die Lösung: das $-Zeichen 6 Min": "<span class=\"step-no\">2</span> Рішення: знак $ <span class=\"chip\">6 хв</span>",
+ "Lena bekommt mehr Lohn: 12,50 €. Sie ändert nur B2. Schau auf Spalte C!": "Лена отримує більшу оплату: 12,50 €. Вона змінює тільки B2. Дивись на стовпець C!",
+ "Nur B2 geändert – alle Tage rechnen neu. 🎉": "Змінено тільки B2 – усі дні перераховуються. 🎉"
 }

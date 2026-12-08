@@ -77,7 +77,6 @@
  "Bei 30 Spielern wären das 30 Änderungen. Besser: Die Grenze bekommt eine eigene Zelle.": "Kod 30 igrača to bi bilo 30 izmjena. Bolje: granica dobije <strong>vlastitu ćeliju</strong>.",
  "In C2 steht jetzt $E$2 statt der Zahl. Das $ hält E2 fest.": "U C2 sada stoji <code>$E$2</code> umjesto broja. Znak <code>$</code> drži E2 na mjestu.",
  "Nach unten ausfüllen: B2 wird zu B3 und B4. $E$2 bleibt gleich.": "Popuni nadolje: B2 postaje B3 i B4. <code>$E$2</code> ostaje isto.",
- "Jetzt ändert die Spielleitung die Regel noch einmal: Finale ab 12. Du änderst nur eine Zelle: E2.": "Sada vodstvo igre još jednom mijenja pravilo: finale od 12. Mijenjaš samo <strong>jednu</strong> ćeliju: E2.",
  "Alle Ergebnisse ändern sich auf einmal. Clara hat 12 Punkte – jetzt ist sie auch im Finale. 🎉": "Svi rezultati se mijenjaju odjednom. Clara ima 12 bodova – sada je i ona u finalu. 🎉",
  "■ C3 nach unten ausfüllen (bis C6)": "■ C3 nach unten ausfüllen (popuni nadolje, do C6)",
  "Finale?": "Finale? (u finalu?)",
@@ -111,5 +110,6 @@
  "Nichts. Alle Ergebnisse ändern sich sofort.": "Ništa. Svi rezultati se odmah mijenjaju.",
  "Jede Formel neu schreiben.": "Ponovo napisati svaku formulu.",
  "Die Formeln noch einmal nach unten ziehen.": "Još jednom povući formule nadolje.",
- "Die Formeln holen die Grenze aus E2. Ändert sich E2, rechnet Calc alles neu.": "Formule uzimaju granicu iz E2. Kad se E2 promijeni, Calc sve ponovo izračuna."
+ "Die Formeln holen die Grenze aus E2. Ändert sich E2, rechnet Calc alles neu.": "Formule uzimaju granicu iz E2. Kad se E2 promijeni, Calc sve ponovo izračuna.",
+ "Jetzt ändert die Spielleitung die Regel noch einmal: Finale ab 12. Clara hat 12 Punkte – noch steht bei ihr nein. Du änderst nur eine Zelle: E2.": "Sada organizatori još jednom mijenjaju pravilo: finale od 12. Clara ima 12 bodova – kod nje još piše nein (ne). Mijenjaš samo <strong>jednu</strong> ćeliju: E2."
 }

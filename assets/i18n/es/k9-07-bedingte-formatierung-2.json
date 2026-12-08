@@ -83,7 +83,6 @@
  "Trick ①: Die strengste Bedingung nach oben. 1. kleiner als 20 % → rot · 2. kleiner als 50 % → gelb.": "<strong>Truco ①:</strong> La condición más estricta arriba. 1. kleiner als 20 % → rojo · 2. kleiner als 50 % → amarillo.",
  "Trick ②: Text färben. Spalte C: Zellwert ist · gleich · \"fehlt\" → rot. Text steht in Anführungszeichen.": "<strong>Truco ②:</strong> Colorear texto. Columna C: Zellwert ist · gleich · <code>\"fehlt\"</code> → rojo. El texto va entre comillas.",
  "Trick ③: Die Grenze steht in B1. Im Dialog steht dann $B$1 statt 20 %.": "<strong>Truco ③:</strong> El límite está en B1. Entonces en el diálogo pone <code>$B$1</code> en lugar de 20 %.",
- "Ändert sich die Grenze, färbt Calc alles neu. 🎉": "Si cambia el límite, Calc vuelve a colorear todo. 🎉",
  "Bedingung 1: kleiner als 20 % → rot. Bedingung 2: kleiner als 50 % → gelb. Welche Farbe hat 35 %?": "Condición 1: menor que 20 % → rojo. Condición 2: menor que 50 % → amarillo. ¿De qué color es 35 %?",
  "keine Farbe": "sin color",
  "35 % ist nicht kleiner als 20 %. Bedingung 2 passt: gelb.": "35 % no es menor que 20 %. Se cumple la condición 2: amarillo.",
@@ -104,11 +103,12 @@
  "Überleg: Welche Farbe bekommt der Ritter mit 15 %?": "<strong>Piensa:</strong> ¿De qué color se pone el caballero con <strong>15 %</strong>?",
  "Schau zu: drei Tricks für die Energie-Ampel. Klick auf Start.": "Mira: tres trucos para el semáforo de energía. Haz clic en Start.",
  "Der Ritter hat 15 % – und ist gelb! Calc nimmt die erste Bedingung, die passt.": "El caballero tiene 15 % – ¡y está amarillo! Calc toma la <strong>primera</strong> condición que se cumple.",
- "Neue Regel: Heiltrank schon unter 40 %. Du änderst nur B1 – die Hexe wird auch rot.": "Nueva regla: poción de curación ya por debajo del 40 %. Solo cambias B1 – la bruja también se pone roja.",
  "Stufe 1 · Energie-Ampel": "Nivel 1 · Semáforo de energía",
  "✔ Jetzt steht „kleiner als 20 %“ zuerst – und der Ritter ist rot. Die strengste Bedingung gehört nach oben.": "✔ Ahora „kleiner als 20 %“ va primero – y el caballero está rojo. La condición más estricta va arriba.",
  "Wieder die alte Reihenfolge: Der Ritter ist gelb.": "Otra vez el orden antiguo: el caballero está amarillo.",
  "Der Drache (8 %) ist gelb statt rot: Die Bedingung „kleiner als 20 %“ muss zuerst kommen.": "El dragón (8 %) está amarillo en vez de rojo: la condición „kleiner als 20 %“ tiene que ir <strong>primero</strong>.",
  "Der Pirat hat genau 50 % – das ist schon grün: größer oder gleich 50 %.": "El pirata tiene exactamente 50 % – eso ya es verde: <strong>größer oder gleich</strong> (mayor o igual) 50 %.",
- "Der Roboter hat genau 20 % – das ist nicht mehr rot, sondern gelb.": "El robot tiene exactamente 20 % – eso ya no es rojo, sino amarillo."
+ "Der Roboter hat genau 20 % – das ist nicht mehr rot, sondern gelb.": "El robot tiene exactamente 20 % – eso ya no es rojo, sino amarillo.",
+ "Neue Regel: Heiltrank schon unter 40 %. Die Hexe hat 35 % – noch ist sie gelb. Du änderst nur B1.": "Nueva regla: poción de curación ya por debajo del 40 %. La bruja tiene 35 % – todavía está amarilla. Solo cambias B1.",
+ "B1 ist geändert – die Hexe wird auch rot. Ändert sich die Grenze, färbt Calc alles neu. 🎉": "B1 ha cambiado – la bruja también se pone roja. Si cambia el límite, Calc vuelve a colorear todo. 🎉"
 }

@@ -98,7 +98,6 @@
  "Die Lösung: Das $ ist ein Anker. In C5 steht jetzt $B$2.": "Cách giải: <code>$</code> là một <strong>mỏ neo</strong>. Ở C5 bây giờ là <code>$B$2</code>.",
  "Noch einmal nach unten ziehen …": "Kéo xuống thêm một lần nữa …",
  "Jetzt stimmt jeder Tag. B5 wandert mit zu B6, B7 … $B$2 bleibt beim Lohn.": "Bây giờ ngày nào cũng đúng. B5 chạy theo thành B6, B7 … <code>$B$2</code> vẫn ở tiền công.",
- "Lena bekommt mehr Lohn: 12,50 €. Sie ändert nur B2 – alles rechnet neu. 🎉": "Lena được tăng lương: 12,50 €. Bạn ấy chỉ đổi B2 – mọi thứ tự tính lại. 🎉",
  "In C5 steht =B5*B2. Du ziehst die Formel nach C6. Was steht dann in C6?": "Ở C5 là <code>=B5*B2</code>. Em kéo công thức xuống C6. Khi đó C6 có gì?",
  "Ohne $ wandern beide Bezüge eine Zeile mit.": "Không có $, cả hai tham chiếu đều chạy xuống một hàng.",
  "Was bedeutet das $ in $B$2?": "<code>$</code> trong <code>$B$2</code> có nghĩa là gì?",
@@ -112,5 +111,7 @@
  "Alle Formeln holen den Lohn aus B2. Eine Zelle ändern – alles rechnet neu.": "Mọi công thức đều lấy tiền công từ B2. Đổi một ô – mọi thứ tự tính lại.",
  "Der Lohn steht in B2. Welche Formel in C5 kannst du nach unten ziehen?": "Tiền công ở B2. Công thức nào ở C5 em có thể kéo xuống?",
  "Die Stunden wandern mit, der Lohn bleibt fest. Eine feste Zahl in der Formel rechnet bei einer Lohnerhöhung falsch.": "Số giờ chạy theo, tiền công giữ cố định. Một số cố định trong công thức sẽ tính sai khi tăng lương.",
- "2 Die Lösung: das $-Zeichen 6 Min": "<span class=\"step-no\">2</span> Cách giải: dấu $ <span class=\"chip\">6 phút</span>"
+ "2 Die Lösung: das $-Zeichen 6 Min": "<span class=\"step-no\">2</span> Cách giải: dấu $ <span class=\"chip\">6 phút</span>",
+ "Lena bekommt mehr Lohn: 12,50 €. Sie ändert nur B2. Schau auf Spalte C!": "Lena được trả lương cao hơn: 12,50 €. Cô ấy chỉ đổi B2. Hãy nhìn cột C!",
+ "Nur B2 geändert – alle Tage rechnen neu. 🎉": "Chỉ đổi B2 – tất cả các ngày tính lại. 🎉"
 }

@@ -98,7 +98,6 @@
  "Jetzt B2 anklicken – nicht abtippen. Calc schreibt die Adresse selbst in die Formel.": "Bây giờ <strong>bấm vào B2</strong> – đừng gõ. Calc tự viết địa chỉ vào công thức.",
  "* tippen (mal), dann C2 anklicken.": "Gõ <kbd>*</kbd> (nhân), rồi bấm vào <strong>C2</strong>.",
  "Enter: D2 zeigt das Ergebnis, 4,50 €. Oben in der Eingabezeile steht weiter die Formel.": "<kbd>Enter</kbd>: D2 hiện kết quả, 4,50 €. Ở trên trong Eingabezeile (dòng nhập) vẫn thấy công thức.",
- "Die Hefte werden teurer: 2,00 €. D2 rechnet von selbst neu – 6,00 €. 🎉": "Vở đắt hơn: 2,00 €. D2 tự tính lại – 6,00 €. 🎉",
  "Womit beginnt jede Formel?": "Mỗi công thức bắt đầu bằng gì?",
  "Ohne = ist es für Calc nur Text.": "Không có <code>=</code> thì với Calc đó chỉ là chữ.",
  "Du willst Anzahl (B4) mal Preis (C4) rechnen. Welche Formel stimmt?": "Bạn muốn tính số lượng (B4) nhân giá (C4). Công thức nào đúng?",
@@ -111,5 +110,7 @@
  "Dann rechnet Calc bei Änderungen neu.": "Khi có thay đổi, Calc sẽ tính lại.",
  "Weil Calc mit Zahlen nicht rechnen kann.": "Vì Calc không tính được với số.",
  "Damit die Formel kürzer ist.": "Để công thức ngắn hơn.",
- "Mit Zellen holt sich die Formel immer die aktuelle Zahl.": "Dùng ô thì công thức luôn lấy số mới nhất."
+ "Mit Zellen holt sich die Formel immer die aktuelle Zahl.": "Dùng ô thì công thức luôn lấy số mới nhất.",
+ "Die Hefte werden teurer: 2,00 € statt 1,50 €. Schau auf D2 – noch steht dort 4,50 €.": "Vở đắt hơn: 2,00 € thay vì 1,50 €. Hãy nhìn D2 – ở đó vẫn là 4,50 €.",
+ "C2 ist geändert. D2 rechnet von selbst neu – 6,00 €. 🎉": "C2 đã đổi. D2 tự tính lại – 6,00 €. 🎉"
 }

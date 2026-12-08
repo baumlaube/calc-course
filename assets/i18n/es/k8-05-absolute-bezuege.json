@@ -98,7 +98,6 @@
  "Die Lösung: Das $ ist ein Anker. In C5 steht jetzt $B$2.": "La solución: el <code>$</code> es un <strong>ancla</strong>. En C5 ahora pone <code>$B$2</code>.",
  "Noch einmal nach unten ziehen …": "Arrastramos otra vez hacia abajo …",
  "Jetzt stimmt jeder Tag. B5 wandert mit zu B6, B7 … $B$2 bleibt beim Lohn.": "Ahora cada día está bien. B5 se mueve a B6, B7 … <code>$B$2</code> se queda en el sueldo.",
- "Lena bekommt mehr Lohn: 12,50 €. Sie ändert nur B2 – alles rechnet neu. 🎉": "Lena gana más: 12,50 €. Solo cambia B2 – todo se recalcula. 🎉",
  "In C5 steht =B5*B2. Du ziehst die Formel nach C6. Was steht dann in C6?": "En C5 pone <code>=B5*B2</code>. Arrastras la fórmula a C6. ¿Qué pone entonces en C6?",
  "Ohne $ wandern beide Bezüge eine Zeile mit.": "Sin $, las dos referencias bajan una fila.",
  "Was bedeutet das $ in $B$2?": "¿Qué significa el <code>$</code> en <code>$B$2</code>?",
@@ -112,5 +111,7 @@
  "Alle Formeln holen den Lohn aus B2. Eine Zelle ändern – alles rechnet neu.": "Todas las fórmulas toman el sueldo de B2. Cambias una celda – todo se recalcula.",
  "Der Lohn steht in B2. Welche Formel in C5 kannst du nach unten ziehen?": "El sueldo está en B2. ¿Qué fórmula en C5 puedes arrastrar hacia abajo?",
  "Die Stunden wandern mit, der Lohn bleibt fest. Eine feste Zahl in der Formel rechnet bei einer Lohnerhöhung falsch.": "Las horas se mueven, el sueldo se queda fijo. Un número fijo en la fórmula calcula mal después de una subida de sueldo.",
- "2 Die Lösung: das $-Zeichen 6 Min": "<span class=\"step-no\">2</span> La solución: el signo $ <span class=\"chip\">6 min</span>"
+ "2 Die Lösung: das $-Zeichen 6 Min": "<span class=\"step-no\">2</span> La solución: el signo $ <span class=\"chip\">6 min</span>",
+ "Lena bekommt mehr Lohn: 12,50 €. Sie ändert nur B2. Schau auf Spalte C!": "Lena cobra más: 12,50 €. Solo cambia B2. ¡Mira la columna C!",
+ "Nur B2 geändert – alle Tage rechnen neu. 🎉": "Solo cambió B2 – todos los días se recalculan. 🎉"
 }

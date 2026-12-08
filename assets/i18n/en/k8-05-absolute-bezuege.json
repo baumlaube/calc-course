@@ -102,7 +102,6 @@
  "Die Lösung: Das $ ist ein Anker. In C5 steht jetzt $B$2.": "The solution: the <code>$</code> is an <strong>anchor</strong>. C5 now contains <code>$B$2</code>.",
  "Noch einmal nach unten ziehen …": "Drag down once more …",
  "Jetzt stimmt jeder Tag. B5 wandert mit zu B6, B7 … $B$2 bleibt beim Lohn.": "Now every day is right. B5 moves along to B6, B7 … <code>$B$2</code> stays with the wage.",
- "Lena bekommt mehr Lohn: 12,50 €. Sie ändert nur B2 – alles rechnet neu. 🎉": "Lena gets a higher wage: 12,50 €. She only changes B2 – everything recalculates. 🎉",
  "In C5 steht =B5*B2. Du ziehst die Formel nach C6. Was steht dann in C6?": "C5 contains <code>=B5*B2</code>. You drag the formula to C6. What is in C6 then?",
  "Ohne $ wandern beide Bezüge eine Zeile mit.": "Without $, both references move down one row.",
  "Was bedeutet das $ in $B$2?": "What does the <code>$</code> in <code>$B$2</code> mean?",
@@ -116,5 +115,7 @@
  "Alle Formeln holen den Lohn aus B2. Eine Zelle ändern – alles rechnet neu.": "All formulas take the wage from B2. Change one cell – everything recalculates.",
  "Der Lohn steht in B2. Welche Formel in C5 kannst du nach unten ziehen?": "The wage is in B2. Which formula in C5 can you drag down?",
  "Die Stunden wandern mit, der Lohn bleibt fest. Eine feste Zahl in der Formel rechnet bei einer Lohnerhöhung falsch.": "The hours move along, the wage stays fixed. A fixed number in the formula calculates wrong after a pay rise.",
- "2 Die Lösung: das $-Zeichen 6 Min": "<span class=\"step-no\">2</span> The solution: the $ sign <span class=\"chip\">6 min</span>"
+ "2 Die Lösung: das $-Zeichen 6 Min": "<span class=\"step-no\">2</span> The solution: the $ sign <span class=\"chip\">6 min</span>",
+ "Lena bekommt mehr Lohn: 12,50 €. Sie ändert nur B2. Schau auf Spalte C!": "Lena gets a higher wage: 12,50 €. She only changes B2. Look at column C!",
+ "Nur B2 geändert – alle Tage rechnen neu. 🎉": "Only B2 changed – all days recalculate. 🎉"
 }

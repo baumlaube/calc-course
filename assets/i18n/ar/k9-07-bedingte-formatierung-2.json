@@ -83,7 +83,6 @@
  "Trick ①: Die strengste Bedingung nach oben. 1. kleiner als 20 % → rot · 2. kleiner als 50 % → gelb.": "<strong>الحيلة ①:</strong> الشرط الأشد إلى الأعلى. 1. kleiner als 20 % ← أحمر · 2. kleiner als 50 % ← أصفر.",
  "Trick ②: Text färben. Spalte C: Zellwert ist · gleich · \"fehlt\" → rot. Text steht in Anführungszeichen.": "<strong>الحيلة ②:</strong> تلوين النص. العمود C: ‏Zellwert ist · gleich · <code>\"fehlt\"</code> ← أحمر. النص يُكتب بين علامتي تنصيص.",
  "Trick ③: Die Grenze steht in B1. Im Dialog steht dann $B$1 statt 20 %.": "<strong>الحيلة ③:</strong> الحد موجود في B1. عندها يظهر في مربع الحوار <code>$B$1</code> بدل 20 %.",
- "Ändert sich die Grenze, färbt Calc alles neu. 🎉": "إذا تغيّر الحد، يعيد Calc تلوين كل شيء. 🎉",
  "Bedingung 1: kleiner als 20 % → rot. Bedingung 2: kleiner als 50 % → gelb. Welche Farbe hat 35 %?": "الشرط 1: أصغر من 20 % ← أحمر. الشرط 2: أصغر من 50 % ← أصفر. ما لون 35 %؟",
  "keine Farbe": "بلا لون",
  "35 % ist nicht kleiner als 20 %. Bedingung 2 passt: gelb.": "35 % ليست أصغر من 20 %. الشرط 2 يناسب: أصفر.",
@@ -104,11 +103,12 @@
  "Überleg: Welche Farbe bekommt der Ritter mit 15 %?": "<strong>فكّر:</strong> أيّ لون يأخذ الفارس ذو <strong>15 %</strong>؟",
  "Schau zu: drei Tricks für die Energie-Ampel. Klick auf Start.": "شاهد: ثلاث حيل لإشارة الطاقة. انقر على «ابدأ».",
  "Der Ritter hat 15 % – und ist gelb! Calc nimmt die erste Bedingung, die passt.": "لدى الفارس 15 % – ولونه أصفر! Calc يأخذ <strong>أول</strong> شرط يناسب.",
- "Neue Regel: Heiltrank schon unter 40 %. Du änderst nur B1 – die Hexe wird auch rot.": "قاعدة جديدة: جرعة الشفاء من تحت 40 %. أنت تغيّر B1 فقط – وتصبح الساحرة حمراء أيضًا.",
  "Stufe 1 · Energie-Ampel": "المستوى 1 · إشارة الطاقة",
  "✔ Jetzt steht „kleiner als 20 %“ zuerst – und der Ritter ist rot. Die strengste Bedingung gehört nach oben.": "✔ الآن „kleiner als 20 %“ في الأول – والفارس أحمر. الشرط الأشد مكانه في الأعلى.",
  "Wieder die alte Reihenfolge: Der Ritter ist gelb.": "الترتيب القديم مرة أخرى: الفارس أصفر.",
  "Der Drache (8 %) ist gelb statt rot: Die Bedingung „kleiner als 20 %“ muss zuerst kommen.": "التنين (8 %) أصفر بدل أحمر: الشرط „kleiner als 20 %“ يجب أن يأتي <strong>أولًا</strong>.",
  "Der Pirat hat genau 50 % – das ist schon grün: größer oder gleich 50 %.": "لدى القرصان 50 % بالضبط – هذا أخضر: <strong>größer oder gleich</strong> (أكبر من أو يساوي) 50 %.",
- "Der Roboter hat genau 20 % – das ist nicht mehr rot, sondern gelb.": "لدى الروبوت 20 % بالضبط – هذا لم يعد أحمر، بل أصفر."
+ "Der Roboter hat genau 20 % – das ist nicht mehr rot, sondern gelb.": "لدى الروبوت 20 % بالضبط – هذا لم يعد أحمر، بل أصفر.",
+ "Neue Regel: Heiltrank schon unter 40 %. Die Hexe hat 35 % – noch ist sie gelb. Du änderst nur B1.": "قاعدة جديدة: جرعة الشفاء من تحت 40 %. الساحرة لديها 35 % – وما زالت صفراء. أنت تغيّر B1 فقط.",
+ "B1 ist geändert – die Hexe wird auch rot. Ändert sich die Grenze, färbt Calc alles neu. 🎉": "تم تغيير B1 – وتصبح الساحرة حمراء أيضًا. إذا تغيّر الحد، يعيد Calc تلوين كل شيء. 🎉"
 }

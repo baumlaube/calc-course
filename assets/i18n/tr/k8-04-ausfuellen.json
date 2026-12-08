@@ -122,7 +122,6 @@
  "Unten rechts an der Zelle sitzt das kleine Ausfüllkästchen. Daran ziehst du nach unten bis D6.": "Hücrenin sağ altında küçük <strong>Ausfüllkästchen</strong> (doldurma tutamacı) var. Onu D6'ya kadar aşağı çekersin.",
  "Klick D4 an: Dort steht =B4*C4. Die Zeilennummern zählen mit – jede Zeile rechnet mit ihren eigenen Zahlen.": "D4'e tıkla: Orada <code>=B4*C4</code> yazıyor. Satır numaraları birlikte sayar – her satır kendi sayılarıyla hesaplar.",
  "Zum Schluss die Summe in D7.": "Son olarak D7'de toplam.",
- "Es kommen noch 2 Pizzen dazu: 7 statt 5. D4 und die Summe rechnen von selbst neu. 🎉": "2 pizza daha ekleniyor: 5 yerine 7. D4 ve toplam kendiliğinden yeniden hesaplanır. 🎉",
  "Du ziehst eine Formel nach unten. Was kopiert Calc?": "Bir formülü aşağı çekiyorsun. Calc neyi kopyalar?",
  "Den Rechenweg – die Zellbezüge zählen mit.": "Hesaplama yolunu – hücre başvuruları birlikte sayar.",
  "Nur das Ergebnis": "Sadece sonucu",
@@ -138,5 +137,7 @@
  "Am Ausfüllkästchen nach unten ziehen": "Ausfüllkästchen (doldurma tutamacı) ile aşağı çekmek",
  "Jede Formel neu tippen": "Her formülü yeniden yazmak",
  "Die Ergebnisse im Kopf rechnen und eintippen": "Sonuçları kafadan hesaplayıp yazmak",
- "Einmal schreiben, dann ziehen: weniger tippen, weniger Fehler.": "Bir kez yaz, sonra çek: daha az yazma, daha az hata."
+ "Einmal schreiben, dann ziehen: weniger tippen, weniger Fehler.": "Bir kez yaz, sonra çek: daha az yazma, daha az hata.",
+ "Es kommen noch 2 Pizzen dazu: 7 statt 5. Schau auf D4 und auf die Summe in D7.": "2 pizza daha geliyor: 5 yerine 7. D4'e ve D7'deki toplama bak.",
+ "B4 ist geändert. D4 und die Summe rechnen von selbst neu. 🎉": "B4 değişti. D4 ve toplam kendiliğinden yeniden hesaplanır. 🎉"
 }

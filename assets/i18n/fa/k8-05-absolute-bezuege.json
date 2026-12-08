@@ -98,7 +98,6 @@
  "Die Lösung: Das $ ist ein Anker. In C5 steht jetzt $B$2.": "راه حل: <code>$</code> یک <strong>لنگر</strong> است. در C5 حالا <code>$B$2</code> نوشته شده.",
  "Noch einmal nach unten ziehen …": "یک بار دیگر پایین بکش …",
  "Jetzt stimmt jeder Tag. B5 wandert mit zu B6, B7 … $B$2 bleibt beim Lohn.": "حالا همه روزها درست است. B5 به B6، B7 … می‌رود. <code>$B$2</code> روی مزد می‌ماند.",
- "Lena bekommt mehr Lohn: 12,50 €. Sie ändert nur B2 – alles rechnet neu. 🎉": "مزد لنا بیشتر می‌شود: 12,50 €. او فقط B2 را تغییر می‌دهد – همه چیز دوباره حساب می‌شود. 🎉",
  "In C5 steht =B5*B2. Du ziehst die Formel nach C6. Was steht dann in C6?": "در C5 نوشته <code>=B5*B2</code>. فرمول را به C6 می‌کشی. آن وقت در C6 چه نوشته می‌شود؟",
  "Ohne $ wandern beide Bezüge eine Zeile mit.": "بدون $ هر دو ارجاع یک ردیف پایین می‌روند.",
  "Was bedeutet das $ in $B$2?": "<code>$</code> در <code>$B$2</code> یعنی چه؟",
@@ -112,5 +111,7 @@
  "Alle Formeln holen den Lohn aus B2. Eine Zelle ändern – alles rechnet neu.": "همه فرمول‌ها مزد را از B2 می‌گیرند. یک خانه را تغییر بده – همه چیز دوباره حساب می‌شود.",
  "Der Lohn steht in B2. Welche Formel in C5 kannst du nach unten ziehen?": "مزد در B2 است. کدام فرمول در C5 را می‌توانی پایین بکشی؟",
  "Die Stunden wandern mit, der Lohn bleibt fest. Eine feste Zahl in der Formel rechnet bei einer Lohnerhöhung falsch.": "ساعت‌ها جابه‌جا می‌شوند، مزد ثابت می‌ماند. یک عدد ثابت در فرمول بعد از افزایش مزد اشتباه حساب می‌کند.",
- "2 Die Lösung: das $-Zeichen 6 Min": "<span class=\"step-no\">2</span> راه حل: علامت $ <span class=\"chip\">6 دقیقه</span>"
+ "2 Die Lösung: das $-Zeichen 6 Min": "<span class=\"step-no\">2</span> راه حل: علامت $ <span class=\"chip\">6 دقیقه</span>",
+ "Lena bekommt mehr Lohn: 12,50 €. Sie ändert nur B2. Schau auf Spalte C!": "لنا دستمزد بیشتری می‌گیرد: 12,50 €. او فقط B2 را تغییر می‌دهد. به ستون C نگاه کن!",
+ "Nur B2 geändert – alle Tage rechnen neu. 🎉": "فقط B2 تغییر کرد – همهٔ روزها دوباره حساب می‌شوند. 🎉"
 }

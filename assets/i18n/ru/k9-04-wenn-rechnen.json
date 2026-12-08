@@ -87,7 +87,6 @@
  "Statt \"Ja\" und \"Nein\" darf eine Zahl stehen: der Preis. Zahlen ohne Anführungszeichen!": "Вместо <code>\"Ja\"</code> и <code>\"Nein\"</code> может стоять <strong>число</strong>: цена. Числа без кавычек!",
  "Nach unten ausfüllen: Tom ist 18, nicht jünger. Für ihn kommt der Sonst-Teil: 10 €.": "Заполнить вниз: Тому 18, он не младше. Для него действует часть Sonst: 10 €.",
  "Mit Zahlen kann Calc weiterrechnen: Zusammen zahlen beide 18 €.": "С числами Calc может считать дальше: Вместе оба платят 18 €.",
- "Achtung: Mit Anführungszeichen wird die 8 zu Text. Die Summe zählt Text nicht mit – jetzt stimmt sie nicht mehr!": "Внимание: С кавычками 8 становится <strong>текстом</strong>. Сумма не учитывает текст – теперь она неправильная!",
  "Ohne Anführungszeichen stimmt die Summe wieder. WENN kann sogar rechnen – das zeigt das Beispiel unten.": "Без кавычек сумма снова правильная. WENN может даже <strong>считать</strong> – это показывает пример ниже.",
  "Lisa ist 16. In C2 steht =WENN(B2<18;8;10). Was zeigt C2?": "Лизе 16. В C2 стоит <code>=WENN(B2&lt;18;8;10)</code>. Что показывает C2?",
  "16 ist jünger als 18. Die Frage stimmt, also kommt der Dann-Teil: 8.": "16 – младше 18. Ответ на вопрос «да», поэтому действует часть Dann: 8.",
@@ -99,5 +98,7 @@
  "Sie rechnet richtig": "Она считает правильно",
  "Sie zählt die Texte nicht mit": "Она не учитывает тексты",
  "Sie zeigt Ja": "Она показывает Ja",
- "\"8\" in Anführungszeichen ist Text. SUMME zählt nur Zahlen.": "\"8\" в кавычках – это текст. SUMME (СУММ) считает только числа."
+ "\"8\" in Anführungszeichen ist Text. SUMME zählt nur Zahlen.": "\"8\" в кавычках – это текст. SUMME (СУММ) считает только числа.",
+ "Was passiert, wenn die Zahlen in \"Anführungszeichen\" stehen? Schau auf die Summe in C4: noch 18 €.": "Что будет, если числа стоят в <code>\"Anführungszeichen\"</code> (кавычках)? Смотри на сумму в C4: пока 18 €.",
+ "Mit Anführungszeichen wird die 8 zu Text. Die Summe zählt Text nicht mit – jetzt stimmt sie nicht mehr!": "С кавычками 8 становится <strong>текстом</strong>. Сумма не учитывает текст – теперь она неправильная!"
 }

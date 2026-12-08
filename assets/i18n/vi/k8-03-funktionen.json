@@ -117,7 +117,6 @@
  ") und Enter: 37.000 Schritte in der ganzen Woche.": "<code>)</code> và <kbd>Enter</kbd>: 37.000 bước trong cả tuần.",
  "MITTELWERT rechnet den Durchschnitt: 7.400 Schritte pro Tag.": "<code>MITTELWERT</code> tính trung bình: 7.400 bước mỗi ngày.",
  "MIN findet den kleinsten Wert, MAX den größten.": "<code>MIN</code> tìm giá trị nhỏ nhất, <code>MAX</code> tìm giá trị lớn nhất.",
- "Am Mittwoch läufst du noch eine Runde: 6.900 statt 4.900. Alle vier Formeln rechnen neu. 🎉": "Thứ Tư bạn đi thêm một vòng: 6.900 thay vì 4.900. Cả bốn công thức tự tính lại. 🎉",
  "Was bedeutet der Doppelpunkt in B2:B6?": "Dấu hai chấm trong <code>B2:B6</code> nghĩa là gì?",
  "„bis“: B2 bis B6": "„bis“ (đến): từ B2 đến B6",
  "„und“: nur B2 und B6": "„und“ (và): chỉ B2 và B6",
@@ -132,5 +131,7 @@
  "Alle Werte zusammen, geteilt durch ihre Anzahl.": "Cộng tất cả giá trị rồi chia cho số lượng.",
  "Du tippst =SUMM(B2:B6). Was zeigt Calc?": "Bạn gõ <code>=SUMM(B2:B6)</code>. Calc hiện gì?",
  "Die richtige Summe": "Tổng đúng",
- "Den Namen SUMM kennt Calc nicht. Das heißt: Tippfehler im Funktionsnamen.": "Calc không biết tên SUMM. Nghĩa là: gõ sai tên hàm."
+ "Den Namen SUMM kennt Calc nicht. Das heißt: Tippfehler im Funktionsnamen.": "Calc không biết tên SUMM. Nghĩa là: gõ sai tên hàm.",
+ "Am Mittwoch läufst du noch eine Runde: 6.900 statt 4.900. Schau auf die vier Ergebnisse in B7 bis B10.": "Thứ Tư bạn đi thêm một vòng: 6.900 thay vì 4.900. Hãy nhìn bốn kết quả trong B7 đến B10.",
+ "B4 ist geändert. Alle vier Formeln rechnen von selbst neu. 🎉": "B4 đã đổi. Cả bốn công thức tự tính lại. 🎉"
 }

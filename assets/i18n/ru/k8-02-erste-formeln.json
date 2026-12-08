@@ -98,7 +98,6 @@
  "Jetzt B2 anklicken – nicht abtippen. Calc schreibt die Adresse selbst in die Formel.": "Теперь <strong>щёлкни по B2</strong> – не вводи вручную. Calc сам записывает адрес в формулу.",
  "* tippen (mal), dann C2 anklicken.": "Введи <kbd>*</kbd> (умножить), потом щёлкни по <strong>C2</strong>.",
  "Enter: D2 zeigt das Ergebnis, 4,50 €. Oben in der Eingabezeile steht weiter die Formel.": "<kbd>Enter</kbd>: D2 показывает результат, 4,50 €. Вверху в Eingabezeile (строка ввода) по-прежнему видна формула.",
- "Die Hefte werden teurer: 2,00 €. D2 rechnet von selbst neu – 6,00 €. 🎉": "Тетради дорожают: 2,00 €. D2 сама пересчитывает – 6,00 €. 🎉",
  "Womit beginnt jede Formel?": "С чего начинается каждая формула?",
  "Ohne = ist es für Calc nur Text.": "Без <code>=</code> для Calc это просто текст.",
  "Du willst Anzahl (B4) mal Preis (C4) rechnen. Welche Formel stimmt?": "Ты хочешь посчитать количество (B4) умножить на цену (C4). Какая формула правильная?",
@@ -111,5 +110,7 @@
  "Dann rechnet Calc bei Änderungen neu.": "Тогда Calc пересчитывает при изменениях.",
  "Weil Calc mit Zahlen nicht rechnen kann.": "Потому что Calc не умеет считать с числами.",
  "Damit die Formel kürzer ist.": "Чтобы формула была короче.",
- "Mit Zellen holt sich die Formel immer die aktuelle Zahl.": "С ячейками формула всегда берёт актуальное число."
+ "Mit Zellen holt sich die Formel immer die aktuelle Zahl.": "С ячейками формула всегда берёт актуальное число.",
+ "Die Hefte werden teurer: 2,00 € statt 1,50 €. Schau auf D2 – noch steht dort 4,50 €.": "Тетради дорожают: 2,00 € вместо 1,50 €. Смотри на D2 – там пока 4,50 €.",
+ "C2 ist geändert. D2 rechnet von selbst neu – 6,00 €. 🎉": "C2 изменена. D2 сама пересчитывается – 6,00 €. 🎉"
 }
