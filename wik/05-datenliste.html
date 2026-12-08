@@ -1,0 +1,360 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Saubere Datenliste · Calc-Kurs WiK</title>
+<meta name="description" content="WiK, Klasse 9 und 10: Eine Adressliste in Calc so anlegen, dass der Seriendruck in Writer klappt – Kopfzeile ohne Stolperfallen, ein Datensatz pro Zeile, gleiche Schreibweise.">
+<link rel="canonical" href="https://calc.herrseibert.de/wik/05-datenliste.html">
+<!-- vorschau -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Calc-Kurs">
+<meta property="og:locale" content="de_DE">
+<meta property="og:url" content="https://calc.herrseibert.de/wik/05-datenliste.html">
+<meta property="og:title" content="Saubere Datenliste · Calc-Kurs WiK">
+<meta property="og:description" content="WiK, Klasse 9 und 10: Eine Adressliste in Calc so anlegen, dass der Seriendruck in Writer klappt – Kopfzeile ohne Stolperfallen, ein Datensatz pro Zeile, gleiche Schreibweise.">
+<meta property="og:image" content="https://calc.herrseibert.de/vorschau.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Calc-Kurs – LibreOffice Calc lernen, mit Sprachhilfe in 13 Sprachen">
+<meta name="twitter:card" content="summary_large_image">
+<!-- /vorschau -->
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/kurs.css?v=a80903d7d6">
+<script src="../assets/i18n.js?v=e2dd6b353a" data-page="wik-05-datenliste" data-langs="de,en,uk,ar,ru,tr,fa,ro,sq,pl,vi,fr,es,bs"></script>
+<script src="../assets/kurs.js?v=e4fbcdcfb0"></script>
+<script src="../assets/minicalc.js?v=d00ff4ebbc" defer></script>
+<script src="../assets/wdh.js?v=19324350c9" defer></script>
+<script src="../assets/register.js?v=e46f72aaa0" defer></script>
+<script src="../assets/anim.js?v=01869e7fce" defer></script>
+<script src="../assets/spiel.js?v=a00a4cd06d" defer></script>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../index.html"><img class="logo" src="../favicon.svg" alt="" width="34" height="34"> Calc-Kurs <span>· LibreOffice Calc</span></a>
+    <span class="spacer"></span>
+    <button class="theme-btn" type="button" aria-label="Hell oder dunkel umschalten">◐ Hell/Dunkel</button>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <h1>Saubere Datenliste – fit für den Seriendruck</h1>
+    <div class="meta">
+      <span class="chip">WiK · Klasse 9 und 10</span>
+      <span class="chip">⏱ ca. 20 Minuten</span>
+      <span class="chip">Vorwissen: Klasse 8</span>
+    </div>
+  </section>
+
+  <!-- Calc-Wörter: kleine Wortliste (DaZ) -->
+  <details class="card woerter" id="woerter">
+    <summary><span class="t">📖 Calc-Wörter für diesen Baustein</span></summary>
+    <p class="note">Die Wörter links bleiben deutsch. So stehen sie in Calc und in den Aufgaben.</p>
+    <table class="plain">
+      <tbody>
+        <tr><th class="wort" lang="de">die Datenliste <small>die Datenlisten</small></th><td>eine Tabelle, in der jede Zeile eine Person oder eine Sache ist</td></tr>
+        <tr><th class="wort" lang="de">die Kopfzeile</th><td>die erste Zeile mit den Namen der Spalten</td></tr>
+        <tr><th class="wort" lang="de">der Spaltenname <small>die Spaltennamen</small></th><td>das Wort oben in der Spalte, z. B. <code>Vorname</code></td></tr>
+        <tr><th class="wort" lang="de">der Datensatz <small>die Datensätze</small></th><td>alle Angaben zu einer Person in einer Zeile</td></tr>
+        <tr><th class="wort" lang="de">der Seriendruck</th><td>Writer macht aus jeder Zeile der Liste einen eigenen Brief</td></tr>
+        <tr><th class="wort" lang="de">das Leerzeichen <small>die Leerzeichen</small></th><td>der leere Platz zwischen zwei Wörtern</td></tr>
+        <tr><th class="wort" lang="de">das Hochkomma</th><td>das Zeichen <code>'</code>. Davor getippt wird eine Zahl zu Text: <code>'01067</code></td></tr>
+      </tbody>
+    </table>
+  </details>
+
+  <!-- Lernschritte als Register (register.js) -->
+  <div id="lernen">
+  <!-- 1 · Einstieg mit Vorhersage -->
+  <section class="card" id="problem" data-tab="Start" data-wait>
+    <h2><span class="step-no">1</span> Der Serienbrief <span class="chip">3 Min</span></h2>
+    <p class="lead">✉️ Writer schreibt einen Brief an jede Person aus dieser Liste. Für die Anrede fragt Writer: Steht bei Geschlecht genau <strong>w</strong>? Dann „Sehr geehrte Frau …“, sonst „Sehr geehrter Herr …“. Du musst nichts eintippen.</p>
+    <div class="bild-wrap" id="bild1"></div>
+    <p><strong>Überleg:</strong> Was steht im Brief an Sofia Novak (Zeile 6)?</p>
+    <div class="choices" id="predict">
+      <button type="button" class="choice" data-v="frau">Sehr geehrte Frau Novak</button>
+      <button type="button" class="choice" data-v="herr">Sehr geehrter Herr Novak</button>
+      <button type="button" class="choice" data-v="fehler">Writer meldet einen Fehler</button>
+    </div>
+    <p class="fb" id="fb1" aria-live="polite"></p>
+    <p class="note">🏁 Heute machst du eine Liste fit für den Seriendruck. Am Ende des Lernblocks wartet ein Minispiel auf dich.</p>
+  </section>
+
+  <!-- 0 · Weißt du noch? -->
+  <section class="card wdh" id="wdh" data-tab="Weißt du noch?" data-wait>
+    <h2><span class="step-no">↺</span> Weißt du noch? <span class="chip">2 Min</span></h2>
+    <p class="lead">Zwei Aufgaben aus Klasse 8. Ohne Nachschauen!</p>
+    <div id="wdh-box"></div>
+  </section>
+
+  <!-- 2 · Erklärung als Animation -->
+  <section class="card" id="erklaerung" data-tab="Kopfzeile" data-wait>
+    <h2><span class="step-no">2</span> Die Kopfzeile <span class="chip">5 Min</span></h2>
+    <div id="anim1"></div>
+    <div class="rule">Writer liest die <strong>Zeile 1</strong> als Kopfzeile. Aus jedem Spaltennamen wird ein Feld im Brief.<br>Ein kleiner Fehler in der Kopfzeile – und das Feld bleibt leer.</div>
+    <h3 class="sub">So ist die Kopfzeile richtig</h3>
+    <ul>
+      <li>Die Kopfzeile steht in <strong>Zeile 1</strong>. Darüber steht nichts, auch keine Überschrift.</li>
+      <li>Jede Spalte hat einen Namen. Kein Name kommt doppelt vor.</li>
+      <li>Keine Leerzeichen – auch nicht am Ende: <code>Vorname</code>, nicht <code>Vor name</code>.</li>
+      <li>Keine Umlaute, kein ß, keine Sonderzeichen: <code>Strasse</code> statt <code>Straße</code>. Der Unterstrich ist erlaubt: <code>PLZ_Ort</code>.</li>
+    </ul>
+    <h3 class="sub">Und darunter</h3>
+    <ul>
+      <li>Jede Zeile ist ein Datensatz. Keine leeren Zeilen, keine Summe darunter.</li>
+      <li>In einer Spalte immer genau dieselbe Schreibweise: <code>w</code> – nicht <code>W</code>, <code>weiblich</code> oder <code>w </code> mit Leerzeichen.</li>
+      <li>PLZ mit 0 vorne als Text: <code>'01067</code></li>
+    </ul>
+    <p class="note">⚠ Ist die Liste schon mit Writer verbunden, ändere die Spaltennamen nicht mehr. Sonst finden die Felder im Brief nichts.</p>
+  </section>
+
+  <!-- 3 · Training: Fehler finden -->
+  <section class="card" id="ausprobieren" data-tab="Fehlerjagd" data-wait>
+    <h2><span class="step-no">3</span> Fehlerjagd <span class="chip">4 Min</span></h2>
+    <p class="lead">🔍 In dieser Liste stecken <strong>7 Fehler</strong>. Klick die Zellen an, in denen ein Fehler steckt. Schau auch in die Eingabezeile!</p>
+    <div id="calc2"></div>
+    <p class="fb" id="fb2" aria-live="polite"></p>
+  </section>
+
+  <!-- 4 · Kurz-Check -->
+  <section class="card" id="check" data-tab="Kurz-Check" data-wait>
+    <h2><span class="step-no">4</span> Kurz-Check <span class="chip">2 Min</span></h2>
+    <p class="lead">Vier Fragen. Hast du es verstanden? Dann wartet das Minispiel.</p>
+    <div id="quiz"></div>
+  </section>
+
+  <!-- 5 · Belohnung -->
+  <section class="card" id="spiel" data-tab="Spiel">
+    <h2><span class="step-no">★</span> Minispiel <span class="chip">5 Min</span></h2>
+    <p class="lead">Geschafft! Du hast <strong>5 Minuten</strong> Spielzeit. Danach geht es in Calc weiter.</p>
+    <div id="spiel1"></div>
+  </section>
+  </div>
+
+  <!-- 5 · In Calc -->
+  <section class="card calc-block" id="ueben">
+    <h2><span class="step-no">5</span> Jetzt in LibreOffice Calc <span class="chip">8 Min</span></h2>
+    <p class="lead">Jede Aufgabe ist eine eigene Datei. Oben in der Datei steht <strong>✔ FERTIG!</strong>, wenn alles stimmt. Zeig es deiner Lehrkraft.</p>
+    <h3 class="sub"><span class="badge basis">Pflicht</span> Das machen alle</h3>
+    <div class="dl">
+      <a href="../downloads/w05-datenliste-1.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Aufgabe 1 · Adressliste aufräumen</strong><small>w05-datenliste-1.ods</small></span>
+      </a>
+      <a class="sol" href="../downloads/w05-datenliste-1-LOESUNG.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Lösung</strong><small>Erst selbst probieren, dann vergleichen!</small></span>
+      </a>
+    </div>
+    <p class="note">Die Datei hat zwei Blätter: Auf „Aufgabe“ steht, was zu tun ist. Die Liste steht auf „Adressen“ – unten links auf den Reiter klicken. Die fertige Liste ist die Datenquelle für den <a href="https://it.herrseibert.de/kommunikation/seriendruck/">Seriendruck im WiK-Kurs</a>.</p>
+  </section>
+
+  <!-- Merke -->
+  <section class="card merke print-keep" id="merke">
+    <h2>Merke (Hefteintrag)</h2>
+    <ul>
+      <li>Die Kopfzeile steht in <strong>Zeile 1</strong>. Darüber steht nichts.</li>
+      <li>Spaltennamen ohne Leerzeichen, Umlaute, ß und Sonderzeichen: <code>Strasse</code>, <code>PLZ_Ort</code>.</li>
+      <li>Jede Spalte hat einen Namen. Jede Zeile ist ein Datensatz, ohne leere Zeilen.</li>
+      <li>In einer Spalte immer dieselbe Schreibweise: <code>w</code> oder <code>m</code>.</li>
+      <li>PLZ mit 0 vorne als Text tippen: <code>'01067</code></li>
+    </ul>
+    <div class="btn-row"><button class="btn secondary" type="button" onclick="window.print()">🖨 Merke drucken</button></div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap t">Lernmaterial von <a href="https://herrseibert.de">herrseibert.de</a> · Lizenz <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.de">CC BY-SA 4.0</a> · ohne Tracking, ohne Cookies<br>Erstellt von der KI Claude von Anthropic.</div>
+  <div class="wrap t gh">Fehler gefunden oder eine Idee? → <a href="https://github.com/baumlaube/calc-course">Kurs auf GitHub</a></div>
+  <div class="wrap legal"><a href="../impressum.html">Impressum</a> · <a href="../datenschutz.html">Datenschutz</a></div>
+</footer>
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const { feedback, quiz } = window.Kurs;
+  const T = (x) => (window.T ? window.T(x) : x);
+  const COLS = "ABCDEF";
+
+  /* Die verkorkste Liste aus der Übungsdatei (erfundene Adressen) */
+  const LISTE = [
+    ["Adressliste 2026"],
+    ["Geschlecht", "Vor name", "Nachname", "Straße", "PLZ ", ""],
+    ["w", "Lea", "Brandl", "Lindenstraße 4", 86150, "Augsburg"],
+    ["m", "Emre", "Kaya", "Hauptstraße 12", 89407, "Dillingen"],
+    [],
+    ["W", "Sofia", "Novak", "Bahnhofstraße 7a", 1067, "Dresden"],
+    ["m", "Jonas", "Weber", "Am Anger 3", 80331, "München"],
+    ["w ", "Amira", "Haddad", "Gartenweg 15", 86199, "Augsburg"],
+    ["m", "Luca", "Rossi", "Kirchplatz 2", 90402, "Nürnberg"],
+  ];
+  const zellen = (rows) => {
+    const c = {};
+    rows.forEach((row, r) => row.forEach((v, k) => { if (v !== "" && v !== undefined) c[COLS[k] + (r + 1)] = v; }));
+    return c;
+  };
+  const kopfStil = (r) => Object.fromEntries([...COLS].map((x) => [x + r, "head"]));
+
+  /* ---------- 1 · Start: Was steht im Brief an Sofia? ---------- */
+  const fb1 = document.getElementById("fb1");
+  const bild1 = document.getElementById("bild1");
+  Kurs.bild(bild1, { cols: 6, rows: 9, cells: zellen(LISTE), styles: Object.assign({ A1: "label" }, kopfStil(2)) });
+  const predict = document.getElementById("predict");
+  predict.addEventListener("click", (ev) => {
+    const b = ev.target.closest(".choice");
+    if (!b || b.disabled) return;
+    predict.querySelectorAll(".choice").forEach((x) => { x.disabled = true; });
+    predict.querySelector('[data-v="herr"]').classList.add("right");
+    if (b.dataset.v !== "herr") b.classList.add("wrong");
+    Kurs.bild(bild1, { cols: 6, rows: 9, cells: zellen(LISTE), styles: Object.assign({ A1: "label" }, kopfStil(2)), mark: "A6" });
+    Register.done("problem");
+    feedback(fb1, (b.dataset.v === "herr" ? T("✔ Genau – leider!") + " " : "") +
+      T("In A6 steht <strong>W</strong> – groß. Writer fragt genau nach <strong>w</strong>. Für Writer ist W etwas anderes. Also kommt „Sehr geehrter Herr Novak“. Peinlich!") + " " +
+      T("Writer meldet keinen Fehler. Es macht einfach, was in der Liste steht."), b.dataset.v === "herr" ? "ok" : "hint");
+  });
+
+  /* ---------- 2 · Erklär-Animation an derselben Liste ---------- */
+  const schiebeHoch = (h, ab, bis) => {   // Zeilen ab „ab“ eine Zeile nach oben (wie „Zeilen löschen“ in Calc)
+    for (let r = ab; r <= bis; r++) for (const x of COLS) h.set(x + r, r < bis ? h.c.getRaw(x + (r + 1)) || null : null);
+  };
+  const kopfOben = (h) => {   // die Kopfzeile ist jetzt Zeile 1: Aussehen mitnehmen
+    for (const x of COLS) {
+      const t1 = h.c.tds[x + 1], t2 = h.c.tds[x + 2];
+      if (t1) { t1.classList.remove("label"); t1.classList.add("head"); }
+      if (t2) t2.classList.remove("head");
+    }
+  };
+  Anim(document.getElementById("anim1"), {
+    calc: { cols: 6, rows: 9, cells: zellen(LISTE), styles: Object.assign({ A1: "label" }, kopfStil(2)), formats: { E: "plain" }, select: "A1" },
+    intro: "Schau zu: So wird aus der Liste eine saubere Datenquelle. Klick auf Start.",
+    steps: [
+      { say: "Writer liest Zeile 1 als Kopfzeile. Hier steht aber eine Überschrift.",
+        run: async (h) => { h.select("A1"); h.flash(["A1", "B1", "C1", "D1", "E1", "F1"]); await h.wait(900); } },
+      { say: "Die Überschrift muss weg. In Calc: Rechtsklick auf die Zeilennummer 1 → Zeilen löschen. Alles rutscht nach oben.",
+        run: async (h) => { await h.wait(300); schiebeHoch(h, 1, 9); kopfOben(h); h.select("A1"); h.flash(["A1", "B1", "C1", "D1", "E1", "F1"]); await h.wait(700); } },
+      { say: "Spaltennamen ohne Leerzeichen: Aus „Vor name“ wird „Vorname“.",
+        run: async (h) => { await h.type("B1", "Vorname"); } },
+      { say: "Ohne Umlaute und ohne ß: „Strasse“ statt „Straße“.",
+        run: async (h) => { await h.type("D1", "Strasse"); } },
+      { say: "Gemein: In E1 steht „PLZ “ mit einem Leerzeichen am Ende. Man sieht es nicht – nur in der Eingabezeile.",
+        run: async (h) => { h.select("E1"); h.flash(["E1"]); await h.wait(900); await h.type("E1", "PLZ"); } },
+      { say: "Jede Spalte braucht einen Namen. F1 war leer.",
+        run: async (h) => { await h.type("F1", "Ort"); } },
+      { say: "Die leere Zeile muss weg. Sonst macht Writer einen leeren Brief.",
+        run: async (h) => { h.select("A4"); h.flash(["A4", "B4", "C4", "D4", "E4", "F4"]); await h.wait(700); schiebeHoch(h, 4, 9); await h.wait(400); } },
+      { say: "Writer fragt genau nach w. Aus „W“ und „w “ wird überall w.",
+        run: async (h) => { await h.type("A4", "w"); await h.type("A6", "w"); } },
+      { say: "Zuletzt die PLZ von Sofia: Calc hat die 0 vorne verschluckt. Mit Hochkomma bleibt sie stehen. Jetzt ist die Liste fertig! ✔",
+        run: async (h) => { await h.type("E4", "'01067"); h.flash(["E4"]); await h.wait(600); } },
+    ],
+    onDone: () => Register.done("erklaerung"),
+  });
+
+  /* ---------- 3 · Fehlerjagd: eine andere verkorkste Liste ---------- */
+  const fb2 = document.getElementById("fb2");
+  const JAGD = [
+    ["Elternbrief 9b"],
+    ["Geschlecht", "Vorname", "Nach-name", "Straße", "PLZ", "Ort "],
+    ["m", "Ben", "Fischer", "Ringstraße 8", 86150, "Augsburg"],
+    ["weiblich", "Nora", "Schmid", "Ulmer Straße 21", 89312, "Günzburg"],
+    ["w", "Mila", "Petrovic", "Lechweg 5", 86157, "Augsburg"],
+    [],
+    ["m", "Yusuf", "Demir", "Brunnenweg 1", 4109, "Leipzig"],
+    ["w", "Hanna", "Berger", "Rosenstraße 9", 89407, "Dillingen"],
+  ];
+  const zeile = (r) => [...COLS].map((x) => x + r);
+  const FEHLER = [
+    { cells: zeile(1), text: "Eine Überschrift über der Kopfzeile. Writer hält sie für die Kopfzeile – sie muss weg." },
+    { cells: ["C2"], text: "Ein Bindestrich im Spaltennamen. Besser: <code>Nachname</code>." },
+    { cells: ["D2"], text: "Ein ß im Spaltennamen. Besser: <code>Strasse</code>." },
+    { cells: ["F2"], text: "„Ort “ hat ein Leerzeichen am Ende! Man sieht es nur in der Eingabezeile." },
+    { cells: ["A4"], text: "„weiblich“ statt <code>w</code>. Writer fragt genau nach w." },
+    { cells: zeile(6), text: "Eine leere Zeile. Daraus macht Writer einen leeren Brief." },
+    { cells: ["E7"], text: "Die 0 fehlt: Leipzig hat die PLZ 04109. Als Text tippen: <code>'04109</code>." },
+  ];
+  const gefunden = new Set();
+  const calc2 = new MiniCalc(document.getElementById("calc2"), {
+    cols: 6, rows: 8, cells: zellen(JAGD), styles: Object.assign({ A1: "label" }, kopfStil(2)), formats: { E: "plain" }, editable: [], select: "A2",
+    onSelect: (c, a) => {
+      const i = FEHLER.findIndex((f) => f.cells.includes(a));
+      if (i < 0) { feedback(fb2, T("Hier ist alles in Ordnung.") + " " + T(`Gefunden: ${gefunden.size} von ${FEHLER.length}`), "info"); return; }
+      const neu = !gefunden.has(i);
+      gefunden.add(i);
+      FEHLER[i].cells.forEach((x) => { if (c.tds[x]) c.tds[x].classList.add("gefunden"); });
+      if (gefunden.size === FEHLER.length) {
+        feedback(fb2, "✔ " + T(FEHLER[i].text) + "<br>" + T("🏆 Alle 7 Fehler gefunden! Du bist ein echter Listen-Detektiv."), "ok");
+        Register.done("ausprobieren");
+      } else feedback(fb2, (neu ? "✔ " : "") + T(FEHLER[i].text) + " " + T(`Gefunden: ${gefunden.size} von ${FEHLER.length}`), neu ? "ok" : "info");
+    },
+  });
+
+  /* ---------- 4 · Kurz-Check ---------- */
+  const check = [
+    { q: "Welcher Spaltenname ist gut für den Seriendruck?",
+      options: ["<code>Straße</code>", "<code>Strasse</code>", "<code>Str.</code>"], right: 1,
+      why: "Keine Umlaute, kein ß, keine Sonderzeichen wie den Punkt.",
+      miss: ["Das ß macht beim Seriendruck Ärger. Schreib ss.", null, "Der Punkt ist ein Sonderzeichen. Schreib das Wort aus."] },
+    { q: "Über der Liste steht in Zeile 1 die Überschrift „Adressliste“. Was liest Writer als Kopfzeile?",
+      options: ["Zeile 1 mit der Überschrift", "Zeile 2 mit den Spaltennamen", "Writer findet die Kopfzeile selbst"], right: 0,
+      why: "Writer nimmt immer Zeile 1. Darum darf darüber nichts stehen.",
+      miss: [null, "Writer sucht nicht. Es nimmt einfach Zeile 1.", "Writer sucht nicht. Es nimmt einfach Zeile 1."] },
+    { q: "Writer fragt: Steht bei Geschlecht genau <code>w</code>? Bei welchem Eintrag klappt das?",
+      options: ["<code>W</code>", "<code>w</code>", "<code>weiblich</code>"], right: 1,
+      why: "Nur genau dieselbe Schreibweise passt. Groß und klein zählt.",
+      miss: ["W ist groß. Für Writer ist das etwas anderes als w.", null, "„weiblich“ ist nicht w. Eine Spalte – eine Schreibweise."] },
+    { q: "Du tippst <code>01067</code> in eine Zelle. Was zeigt Calc?",
+      options: ["<code>01067</code>", "<code>1067</code>", "<code>#WERT!</code>"], right: 1,
+      why: "Calc liest eine Zahl. Eine 0 vorne fällt bei Zahlen weg. Mit Hochkomma wird es Text: <code>'01067</code>.",
+      miss: ["Calc macht daraus eine Zahl. Die 0 vorne fällt weg.", null, "Es kommt kein Fehler. Calc macht eine Zahl daraus – ohne 0."] },
+  ];
+  quiz(document.getElementById("quiz"), check, { onDone: () => Register.done("check") });
+
+  /* ---------- ★ · Minispiel als Belohnung ---------- */
+  const rettung = check.concat([
+    { q: "Welcher Spaltenname hat einen Fehler?",
+      options: ["<code>Vorname</code>", "<code>Vor name</code>", "<code>PLZ_Ort</code>"], right: 1,
+      why: "Keine Leerzeichen im Spaltennamen. Der Unterstrich ist erlaubt." },
+    { q: "Mitten in der Liste ist eine leere Zeile. Was macht Writer daraus?",
+      options: ["Nichts, Writer überspringt sie", "Einen leeren Brief", "Eine Fehlermeldung"], right: 1,
+      why: "Jede Zeile wird ein Brief – auch eine leere." },
+    { q: "In E1 steht „PLZ “ mit Leerzeichen am Ende. Wo siehst du das?",
+      options: ["In der Zelle", "In der Eingabezeile", "Gar nicht"], right: 1,
+      why: "In der Zelle sieht man es nicht. In der Eingabezeile steht der Cursor hinter dem Leerzeichen." },
+    { q: "Die Liste ist schon mit Writer verbunden. Darfst du „Vorname“ in „Name“ ändern?",
+      options: ["Ja, kein Problem", "Lieber nicht – das Feld im Brief findet sonst nichts", "Nur in Großbuchstaben"], right: 1,
+      why: "Der Brief sucht die Spalte „Vorname“. Heißt sie anders, bleibt das Feld leer." },
+  ]);
+  Spiel(document.getElementById("spiel1"), { key: "w05", minuten: 5, nachfuellen: "check", after: "ueben", fragen: rettung });
+});
+</script>
+<script>
+/* Weißt du noch? – zwei Aufgaben aus Klasse 8 */
+document.addEventListener("DOMContentLoaded", () => {
+  Wdh(document.getElementById("wdh-box"), [
+    { type: "zelle", from: "aus Klasse 8", href: "../k8/01-erste-schritte.html",
+      q: "Klick die Zelle an, in der Emres Nachname steht.",
+      table: { cols: 3, rows: 3, cells: { A1: "Vorname", B1: "Nachname", C1: "Ort", A2: "Lea", B2: "Brandl", C2: "Augsburg", A3: "Emre", B3: "Kaya", C3: "Dillingen" },
+        styles: { A1: "head", B1: "head", C1: "head" } },
+      cell: "B3", miss: (a) => `Das ist ${a}. Emre steht in Zeile 3, der Nachname in Spalte B.`,
+      why: "Spalte B, Zeile 3: B3." },
+    { type: "wahl", from: "aus Klasse 8", href: "../k8/01-erste-schritte.html",
+      q: "Calc richtet Zahlen rechts aus und Text links. Was ist in dieser Tabelle Text?",
+      table: { cols: 2, rows: 2, cells: { A1: "Ort", B1: "PLZ", A2: "Augsburg", B2: 86150 }, styles: { A1: "head", B1: "head" }, formats: { B: "plain" }, select: "B2" },
+      options: ["nur Augsburg", "nur 86150", "beides"], right: 0,
+      why: "Augsburg steht links: Text. 86150 steht rechts: eine Zahl.",
+      miss: [null, "86150 steht rechts. Das ist eine Zahl.", "86150 steht rechts. Das ist eine Zahl."] },
+  ], { onDone: () => Register.done("wdh") });
+});
+</script>
+<script>
+/* Register erst bauen, wenn alle Übungen fertig aufgebaut sind */
+document.addEventListener("DOMContentLoaded", () => {
+  Register(document.getElementById("lernen"), { key: "w05", after: "ueben", nr: "WiK" });
+});
+</script>
+</body>
+</html>

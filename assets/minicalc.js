@@ -455,7 +455,8 @@
           stack.add(x);
           try { v = evaluate(raw.slice(1), val); } catch (e) { v = e instanceof CalcError ? e : E.SYN; }
           stack.delete(x);
-        } else if (DATE_RE.test(String(raw).trim())) {
+        } else if (typeof raw === "string" && raw.startsWith("'")) v = raw.slice(1);   // wie Calc: Hochkomma vorne = Text ('01067)
+        else if (DATE_RE.test(String(raw).trim())) {
           const [d, m, y] = String(raw).trim().split(".").map(Number);
           v = serial(y < 100 ? 2000 + y : y, m, d);
         } else if (PCT_RE.test(String(raw).trim())) v = parseFloat(String(raw).replace(",", ".")) / 100;

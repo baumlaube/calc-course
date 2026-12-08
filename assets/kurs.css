@@ -305,6 +305,7 @@ footer .legal a { color: inherit; }
 .mc-grid td.label { font-weight: 700; }
 .mc-grid td.input { background: var(--input-bg); }
 .mc-grid td.fix { background: var(--fix-bg); font-weight: 700; }
+.mc-grid td.gefunden { background: var(--ok-bg); color: var(--ok-fg); }   /* Fehlerjagd: gefundener Fehler */
 .mc-grid td.sel { outline: 3px solid var(--navy); outline-offset: -2px; z-index: 2; }
 /* Ausfüllkästchen zum Ziehen (MiniCalc mit drag: true) */
 .mc-pos { position: relative; }
