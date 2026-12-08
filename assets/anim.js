@@ -10,7 +10,7 @@
 
   /**
    * el: leeres div
-   * opts: { calc: MiniCalc-Optionen (Startzustand), steps: [{ say: …, run: async (h) => {…} }], onDone }
+   * opts: { calc: MiniCalc-Optionen (Startzustand), steps: [{ say: …, run: async (h) => {…}, knopf: Text des nächsten Knopfs (optional) }], onDone }
    * Helfer h: h.c (die MiniCalc), h.select(a), h.type(a, text), h.flash([a…]), h.fill(src, [ziele]), h.wait(ms), h.set(a, v)
    */
   function Anim(el, opts) {
@@ -80,7 +80,7 @@
       busy = false;
       btn.disabled = false;
       const last = i === steps.length - 1;
-      btn.textContent = last ? T("↺ Nochmal ansehen") : T("Weiter ▶");
+      btn.textContent = last ? T("↺ Nochmal ansehen") : T(steps[i].knopf || "Weiter ▶");   // knopf: z. B. „✎ Reparieren ▶“ nach dem Zeigen eines Fehlers
       if (last && !done) { done = true; if (opts.onDone) opts.onDone(); }
     }
 

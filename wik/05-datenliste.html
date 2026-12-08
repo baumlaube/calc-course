@@ -22,13 +22,13 @@
 <link rel="icon" href="../favicon.ico" sizes="any">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-<link rel="stylesheet" href="../assets/kurs.css?v=a80903d7d6">
+<link rel="stylesheet" href="../assets/kurs.css?v=0512db42e9">
 <script src="../assets/i18n.js?v=e2dd6b353a" data-page="wik-05-datenliste" data-langs="de,en,uk,ar,ru,tr,fa,ro,sq,pl,vi,fr,es,bs"></script>
 <script src="../assets/kurs.js?v=e4fbcdcfb0"></script>
 <script src="../assets/minicalc.js?v=d00ff4ebbc" defer></script>
 <script src="../assets/wdh.js?v=19324350c9" defer></script>
 <script src="../assets/register.js?v=e46f72aaa0" defer></script>
-<script src="../assets/anim.js?v=01869e7fce" defer></script>
+<script src="../assets/anim.js?v=e1778ccec3" defer></script>
 <script src="../assets/spiel.js?v=a96a004aa5" defer></script>
 </head>
 <body>
@@ -221,35 +221,62 @@ document.addEventListener("DOMContentLoaded", () => {
   const schiebeHoch = (h, ab, bis) => {   // Zeilen ab „ab“ eine Zeile nach oben (wie „Zeilen löschen“ in Calc)
     for (let r = ab; r <= bis; r++) for (const x of COLS) h.set(x + r, r < bis ? h.c.getRaw(x + (r + 1)) || null : null);
   };
-  const kopfOben = (h) => {   // die Kopfzeile ist jetzt Zeile 1: Aussehen mitnehmen
-    for (const x of COLS) {
-      const t1 = h.c.tds[x + 1], t2 = h.c.tds[x + 2];
-      if (t1) { t1.classList.remove("label"); t1.classList.add("head"); }
-      if (t2) t2.classList.remove("head");
+  const kopf = (h, r) => {   // Aussehen der Kopfzeile: Zeile r ist die Kopfzeile, darüber evtl. die Überschrift
+    for (const x of COLS) for (let z = 1; z <= 9; z++) {
+      const t = h.c.tds[x + z];
+      if (!t) continue;
+      t.classList.toggle("head", z === r);
+      t.classList.toggle("label", r === 2 && z === 1 && x === "A");
     }
   };
+  // Problem zeigen: rot umrandet, an der Tabelle ändert sich noch nichts. Reparieren erst beim nächsten Klick.
+  const rot = (h, cells) => cells.forEach((a) => { const t = h.c.tds[a]; if (t) t.classList.add("problem"); });
+  const gruen = (h, cells) => cells.forEach((a) => { const t = h.c.tds[a]; if (t) t.classList.add("gefunden"); });
+  const leeren = (h) => Object.values(h.c.tds).forEach((t) => t.classList.remove("problem", "gefunden"));
+  const zeile = (r) => [...COLS].map((x) => x + r);
+  const setze = (h, rows) => { for (let r = 1; r <= 9; r++) COLS.split("").forEach((x, k) => h.set(x + r, (rows[r - 1] || [])[k] ?? null)); };
+  const SAUBER = [
+    ["Geschlecht", "Vorname", "Nachname", "Strasse", "PLZ", "Ort"],
+    ["w", "Lea", "Brandl", "Lindenstraße 4", 86150, "Augsburg"],
+    ["m", "Emre", "Kaya", "Hauptstraße 12", 89407, "Dillingen"],
+    ["w", "Sofia", "Novak", "Bahnhofstraße 7a", "'01067", "Dresden"],
+    ["m", "Jonas", "Weber", "Am Anger 3", 80331, "München"],
+    ["w", "Amira", "Haddad", "Gartenweg 15", 86199, "Augsburg"],
+    ["m", "Luca", "Rossi", "Kirchplatz 2", 90402, "Nürnberg"],
+  ];
+  const FIX = "✎ Reparieren ▶";
   Anim(document.getElementById("anim1"), {
     calc: { cols: 6, rows: 9, cells: zellen(LISTE), styles: Object.assign({ A1: "label" }, kopfStil(2)), formats: { E: "plain" }, select: "A1" },
-    intro: "Schau zu: So wird aus der Liste eine saubere Datenquelle. Klick auf Start.",
+    intro: "Schau zu: So wird aus der Liste eine saubere Datenquelle. Erst siehst du jeden Fehler rot, dann reparierst du ihn mit einem Klick. Klick auf Start.",
     steps: [
-      { say: "Writer liest Zeile 1 als Kopfzeile. Hier steht aber eine Überschrift.",
-        run: async (h) => { h.select("A1"); h.flash(["A1", "B1", "C1", "D1", "E1", "F1"]); await h.wait(900); } },
+      { say: "<strong>Fehler 1:</strong> Writer liest Zeile 1 als Kopfzeile. Hier steht aber eine Überschrift.", knopf: FIX,
+        run: async (h) => { leeren(h); h.select("A1"); rot(h, zeile(1)); } },
       { say: "Die Überschrift muss weg. In Calc: Rechtsklick auf die Zeilennummer 1 → Zeilen löschen. Alles rutscht nach oben.",
-        run: async (h) => { await h.wait(300); schiebeHoch(h, 1, 9); kopfOben(h); h.select("A1"); h.flash(["A1", "B1", "C1", "D1", "E1", "F1"]); await h.wait(700); } },
-      { say: "Spaltennamen ohne Leerzeichen: Aus „Vor name“ wird „Vorname“.",
-        run: async (h) => { await h.type("B1", "Vorname"); } },
-      { say: "Ohne Umlaute und ohne ß: „Strasse“ statt „Straße“.",
-        run: async (h) => { await h.type("D1", "Strasse"); } },
-      { say: "Gemein: In E1 steht „PLZ “ mit einem Leerzeichen am Ende. Man sieht es nicht – nur in der Eingabezeile.",
-        run: async (h) => { h.select("E1"); h.flash(["E1"]); await h.wait(900); await h.type("E1", "PLZ"); } },
-      { say: "Jede Spalte braucht einen Namen. F1 war leer.",
-        run: async (h) => { await h.type("F1", "Ort"); } },
-      { say: "Die leere Zeile muss weg. Sonst macht Writer einen leeren Brief.",
-        run: async (h) => { h.select("A4"); h.flash(["A4", "B4", "C4", "D4", "E4", "F4"]); await h.wait(700); schiebeHoch(h, 4, 9); await h.wait(400); } },
-      { say: "Writer fragt genau nach w. Aus „W“ und „w “ wird überall w.",
-        run: async (h) => { await h.type("A4", "w"); await h.type("A6", "w"); } },
-      { say: "Zuletzt die PLZ von Sofia: Calc hat die 0 vorne verschluckt. Mit Hochkomma bleibt sie stehen. Jetzt ist die Liste fertig! ✔",
-        run: async (h) => { await h.type("E4", "'01067"); h.flash(["E4"]); await h.wait(600); } },
+        run: async (h) => { await h.wait(500); leeren(h); schiebeHoch(h, 1, 9); kopf(h, 1); h.select("A1"); gruen(h, zeile(1)); h.flash(zeile(1)); await h.wait(700); } },
+      { say: "<strong>Fehler 2:</strong> Schau dir die Spaltennamen an. „Vor name“ hat ein Leerzeichen. „Straße“ hat ein ß.", knopf: FIX,
+        run: async (h) => { leeren(h); rot(h, ["B1", "D1"]); h.select("B1"); } },
+      { say: "Spaltennamen ohne Leerzeichen, ohne Umlaute, ohne ß: Vorname und Strasse.",
+        run: async (h) => { leeren(h); await h.wait(500); await h.type("B1", "Vorname"); await h.type("D1", "Strasse"); gruen(h, ["B1", "D1"]); } },
+      { say: "<strong>Fehler 3:</strong> Gemein! In E1 steht „PLZ “ – mit Leerzeichen am Ende. In der Zelle sieht man es nicht. Und F1 ist leer.", knopf: FIX,
+        run: async (h) => { leeren(h); rot(h, ["E1", "F1"]); h.select("E1"); } },
+      { say: "Das Leerzeichen kommt weg. Und jede Spalte braucht einen Namen: Ort.",
+        run: async (h) => { leeren(h); await h.wait(500); await h.type("E1", "PLZ"); await h.type("F1", "Ort"); gruen(h, ["E1", "F1"]); } },
+      { say: "<strong>Fehler 4:</strong> Zeile 4 ist leer. Writer würde daraus einen leeren Brief machen.", knopf: FIX,
+        run: async (h) => { leeren(h); rot(h, zeile(4)); h.select("A4"); } },
+      { say: "Die leere Zeile wird gelöscht. Alles darunter rutscht nach oben.",
+        run: async (h) => { await h.wait(500); leeren(h); schiebeHoch(h, 4, 9); h.flash(zeile(4)); await h.wait(500); } },
+      { say: "<strong>Fehler 5:</strong> In Spalte A steht „W“ (groß) und „w “ (mit Leerzeichen). Writer fragt aber genau nach w.", knopf: FIX,
+        run: async (h) => { leeren(h); rot(h, ["A4", "A6"]); h.select("A4"); } },
+      { say: "Überall genau w – klein und ohne Leerzeichen.",
+        run: async (h) => { leeren(h); await h.wait(500); await h.type("A4", "w"); await h.type("A6", "w"); gruen(h, ["A4", "A6"]); } },
+      { say: "<strong>Fehler 6:</strong> Sofia wohnt in 01067 Dresden. Calc hat die 0 vorne verschluckt: Da steht 1067.", knopf: FIX,
+        run: async (h) => { leeren(h); rot(h, ["E4"]); h.select("E4"); } },
+      { say: "Mit Hochkomma davor ist die PLZ Text – die 0 bleibt stehen. Die Liste ist fertig! ✔", knopf: "⇄ Vorher ▶",
+        run: async (h) => { leeren(h); await h.wait(500); await h.type("E4", "'01067"); gruen(h, ["E4"]); } },
+      { say: "<strong>Zum Vergleich – vorher:</strong> So sah die Liste am Anfang aus. Rot sind alle Fehler.", knopf: "⇄ Nachher ▶",
+        run: async (h) => { leeren(h); setze(h, LISTE); kopf(h, 2); rot(h, [...zeile(1), "B2", "D2", "E2", "F2", ...zeile(5), "A6", "A8", "E6"]); h.select("A1"); } },
+      { say: "<strong>Und nachher:</strong> Kopfzeile in Zeile 1, keine Leerzeichen, kein ß, keine Lücken, überall dieselbe Schreibweise. So klappt der Seriendruck.",
+        run: async (h) => { leeren(h); setze(h, SAUBER); kopf(h, 1); gruen(h, [...zeile(1), "A4", "A6", "E4"]); h.select("A1"); } },
     ],
     onDone: () => Register.done("erklaerung"),
   });
@@ -266,7 +293,6 @@ document.addEventListener("DOMContentLoaded", () => {
     ["m", "Yusuf", "Demir", "Brunnenweg 1", 4109, "Leipzig"],
     ["w", "Hanna", "Berger", "Rosenstraße 9", 89407, "Dillingen"],
   ];
-  const zeile = (r) => [...COLS].map((x) => x + r);
   const FEHLER = [
     { cells: zeile(1), text: "Eine Überschrift über der Kopfzeile. Writer hält sie für die Kopfzeile – sie muss weg." },
     { cells: ["C2"], text: "Ein Bindestrich im Spaltennamen. Besser: <code>Nachname</code>." },
