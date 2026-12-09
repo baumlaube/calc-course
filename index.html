@@ -134,7 +134,6 @@
     padding: 0 5px; border-radius: 11px; font-size: 12.5px; background: var(--c); color: var(--surface); border: 2px solid var(--surface); box-sizing: content-box; }
   .wik-block a.unit .no, .frei-block a.unit .no { font-size: 11px; }
   .unit strong { font-size: 16.5px; }
-  .unit.spiel strong::after { content: " 🎮"; font-size: 14px; }
   /* Fortschritt (nur wenn der Browser sich etwas gemerkt hat) */
   .unit.dran { background-image: linear-gradient(var(--c), var(--c)); background-repeat: no-repeat; background-size: var(--p, 0%) 4px; background-position: 0 100%; }
   [dir="rtl"] .unit.dran { background-position: 100% 100%; }
@@ -193,7 +192,6 @@
       <div class="chips">
         <span class="chip">Klasse 8 bis 10</span>
         <span class="chip">läuft im Browser, auch am Handy</span>
-        <span class="chip">🎮 Minispiel als Belohnung</span>
       </div>
       <div id="weiter" hidden></div>
     </div>
@@ -237,7 +235,7 @@
       <a class="unit" data-ico="formel" data-key="k8-02" href="k8/02-erste-formeln.html"><span class="no">2</span><span><strong>Erste Formeln</strong><small>=, Grundrechenarten, Zellbezug statt Zahl</small></span></a>
       <a class="unit" data-ico="summe" data-key="k8-03" href="k8/03-funktionen.html"><span class="no">3</span><span><strong>Funktionen</strong><small>SUMME, MITTELWERT, MIN, MAX</small></span></a>
       <a class="unit" data-ico="ausfuellen" data-key="k8-04" href="k8/04-ausfuellen.html"><span class="no">4</span><span><strong>Ausfüllen</strong><small>Formeln ziehen, relative Bezüge</small></span></a>
-      <a class="unit spiel" data-ico="anker" data-key="k8-05" href="k8/05-absolute-bezuege.html"><span class="no">5</span><span><strong>Absolute Bezüge</strong><small>Das $ als Anker</small></span></a>
+      <a class="unit" data-ico="anker" data-key="k8-05" href="k8/05-absolute-bezuege.html"><span class="no">5</span><span><strong>Absolute Bezüge</strong><small>Das $ als Anker</small></span></a>
       <a class="unit" data-ico="diagramm" data-key="k8-06" href="k8/06-diagramme.html"><span class="no">6</span><span><strong>Diagramme</strong><small>Das passende Diagramm wählen</small></span></a>
       <a class="unit" data-ico="bus" data-key="k8-07" href="k8/07-projekt-klassenfahrt.html"><span class="no">7–8</span><span><strong>Projekt</strong><small>Klassenfahrt planen</small></span></a>
     </div>
@@ -262,11 +260,11 @@
       <a class="unit" data-ico="lupe" data-key="k9-01" href="k9/01-fehlerdetektiv.html"><span class="no">1</span><span class="t"><strong>Fehlerdetektiv</strong><small>Wiederholung Klasse 8</small></span></a>
       <a class="unit" data-ico="prozent" data-key="k9-02" href="k9/02-prozentrechnung.html"><span class="no">2</span><span class="t"><strong>Prozentrechnung</strong><small>Rabatt, Mehrwertsteuer</small></span></a>
       <a class="unit" data-ico="frage" data-key="k9-03" href="k9/03-wenn.html"><span class="no">3</span><span class="t"><strong>WENN 1</strong><small>Calc stellt eine Ja/Nein-Frage</small></span></a>
-      <a class="unit spiel" data-ico="weg" data-key="k9-04" href="k9/04-wenn-rechnen.html"><span class="no">4</span><span class="t"><strong>WENN 2</strong><small>Dann und Sonst rechnen</small></span></a>
-      <a class="unit spiel" data-ico="grenze" data-key="k9-05" href="k9/05-wenn-grenzen.html"><span class="no">5</span><span class="t"><strong>WENN 3</strong><small>Grenzen in Zellen, Probe-Training</small></span></a>
-      <a class="unit spiel" data-ico="roller" data-key="k9-06" href="k9/06-bedingte-formatierung.html"><span class="no">6</span><span class="t"><strong>Bedingte Formatierung 1</strong><small>Calc färbt selbst</small></span></a>
-      <a class="unit spiel" data-ico="ampel" data-key="k9-07" href="k9/07-bedingte-formatierung-2.html"><span class="no">7</span><span class="t"><strong>Bedingte Formatierung 2</strong><small>Ampel, Text, Grenzen</small></span></a>
-      <a class="unit spiel" data-ico="probe" data-key="k9-08" href="k9/08-fit-fuer-die-probe.html"><span class="no">8</span><span class="t"><strong>Fit für die Probe</strong><small>Übungsprobe, Aufgaben-Würfel</small></span></a>
+      <a class="unit" data-ico="weg" data-key="k9-04" href="k9/04-wenn-rechnen.html"><span class="no">4</span><span class="t"><strong>WENN 2</strong><small>Dann und Sonst rechnen</small></span></a>
+      <a class="unit" data-ico="grenze" data-key="k9-05" href="k9/05-wenn-grenzen.html"><span class="no">5</span><span class="t"><strong>WENN 3</strong><small>Grenzen in Zellen, Probe-Training</small></span></a>
+      <a class="unit" data-ico="roller" data-key="k9-06" href="k9/06-bedingte-formatierung.html"><span class="no">6</span><span class="t"><strong>Bedingte Formatierung 1</strong><small>Calc färbt selbst</small></span></a>
+      <a class="unit" data-ico="ampel" data-key="k9-07" href="k9/07-bedingte-formatierung-2.html"><span class="no">7</span><span class="t"><strong>Bedingte Formatierung 2</strong><small>Ampel, Text, Grenzen</small></span></a>
+      <a class="unit" data-ico="probe" data-key="k9-08" href="k9/08-fit-fuer-die-probe.html"><span class="no">8</span><span class="t"><strong>Fit für die Probe</strong><small>Übungsprobe, Aufgaben-Würfel</small></span></a>
     </div>
     <!-- WiK-Block: Wirtschaft und Kommunikation, baut auf den Informatik-Lektionen auf (Konzept: docs/wik.md) -->
     <div class="wik-block" id="k9-wik">
@@ -285,7 +283,7 @@
         <a class="unit" data-ico="schein" href="extra/05-brutto-netto.html"><span class="no">★</span><span class="t"><strong>Brutto und Netto</strong><small>Was bleibt vom Ausbildungsgehalt?</small></span></a>
         <a class="unit" data-ico="trichter" href="extra/03-sortieren-filtern.html"><span class="no">★</span><span class="t"><strong>Sortieren &amp; Filtern</strong><small>Große Tabellen bändigen</small></span></a>
         <a class="unit" data-ico="text" href="extra/09-text.html"><span class="no">★</span><span class="t"><strong>Text-Tricks</strong><small>Namen und E-Mail-Adressen bauen</small></span></a>
-        <a class="unit spiel" data-ico="liste" data-key="w05" href="wik/05-datenliste.html"><span class="no">★</span><span class="t"><strong>Saubere Datenliste</strong><small>Fit für den Seriendruck</small></span></a>
+        <a class="unit" data-ico="liste" data-key="w05" href="wik/05-datenliste.html"><span class="no">★</span><span class="t"><strong>Saubere Datenliste</strong><small>Fit für den Seriendruck</small></span></a>
       </div>
     </div>
     <div class="frei-block" id="k9-frei">
