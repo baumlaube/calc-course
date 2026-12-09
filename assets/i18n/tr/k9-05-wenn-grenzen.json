@@ -15,7 +15,6 @@
  "über / unter": "üstünde / altında",
  "gleich / ungleich": "eşit / eşit değil",
  "Text steht in \"Anführungszeichen\". Zahlen und Zellen ohne.": "Metin <code>\"Anführungszeichen\"</code> (tırnak işaretleri) içine yazılır. Sayılar ve hücreler tırnaksız.",
- "3 Akku-Check 5 Min": "<span class=\"step-no\">3</span> Pil kontrolü <span class=\"chip\">5 dk</span>",
  "=WENN(Frage; Dann; Sonst) – z. B. =WENN(B5>=$B$2;\"bestanden\";\"nicht bestanden\")": "<code>=WENN(Frage; Dann; Sonst)</code> (soru; ise; değilse) – örneğin <code class=\"long\">=WENN(B5&gt;=$B$2;\"bestanden\";\"nicht bestanden\")</code>",
  "Vergleiche: > größer · < kleiner · >= mindestens · <= höchstens · = gleich · <> ungleich": "Karşılaştırmalar: <code>&gt;</code> büyük · <code>&lt;</code> küçük · <code>&gt;=</code> en az · <code>&lt;=</code> en fazla · <code>=</code> eşit · <code>&lt;&gt;</code> eşit değil",
  "„ab 15“ heißt >=15, „über 15“ heißt >15.": "“15'ten itibaren” <code>&gt;=15</code> demektir, “15'in üstünde” <code>&gt;15</code> demektir.",
@@ -112,5 +111,18 @@
  "Jede Formel neu schreiben.": "Her formülü yeniden yazmak.",
  "Die Formeln noch einmal nach unten ziehen.": "Formülleri bir kez daha aşağı sürüklemek.",
  "Die Formeln holen die Grenze aus E2. Ändert sich E2, rechnet Calc alles neu.": "Formüller sınırı E2'den alır. E2 değişirse Calc her şeyi yeniden hesaplar.",
- "Jetzt ändert die Spielleitung die Regel noch einmal: Finale ab 12. Clara hat 12 Punkte – noch steht bei ihr nein. Du änderst nur eine Zelle: E2.": "Şimdi oyun yönetimi kuralı bir kez daha değiştiriyor: final 12'den itibaren. Clara'nın 12 puanı var – onda hâlâ nein (hayır) yazıyor. Sadece <strong>bir</strong> hücreyi değiştiriyorsun: E2."
+ "Jetzt ändert die Spielleitung die Regel noch einmal: Finale ab 12. Clara hat 12 Punkte – noch steht bei ihr nein. Du änderst nur eine Zelle: E2.": "Şimdi oyun yönetimi kuralı bir kez daha değiştiriyor: final 12'den itibaren. Clara'nın 12 puanı var – onda hâlâ nein (hayır) yazıyor. Sadece <strong>bir</strong> hücreyi değiştiriyorsun: E2.",
+ "Teil 2 · Nur das Wichtige zeigen": "Bölüm 2 · Sadece önemli olanı göster",
+ "Viele „ok“ machen die Liste unübersichtlich. Bei vollem Akku soll in Spalte C gar nichts stehen – nur „laden!“ fällt auf. Für „nichts“ schreibst du zwei Anführungszeichen ohne etwas dazwischen: \"\". Schreib die Formel in C3 und füll sie nach unten aus.": "Çok fazla „ok“ listeyi karışık yapar. Pil doluysa C sütununda <strong>hiçbir şey</strong> olmamalı – sadece „laden!“ göze çarpsın. „Hiçbir şey“ için arasında bir şey olmayan iki tırnak işareti yazarsın: <code>\"\"</code>. Formülü C3'e yaz ve aşağı doldur.",
+ "\"\" – zwei Anführungszeichen, nichts dazwischen – heißt: nichts anzeigen. Zum Beispiel =WENN(B3<$B$1;\"laden!\";\"\")": "<code>\"\"</code> – iki tırnak işareti, arası boş – şu demek: <strong>hiçbir şey gösterme</strong>. Örneğin <code class=\"long\">=WENN(B3&lt;$B$1;\"laden!\";\"\")</code>",
+ "Danach weiter mit Teil 2 unten.": "Sonra aşağıda Bölüm 2 ile devam et.",
+ "Tippe in C3 die Formel. Tipp: =WENN(B3<$B$1;\"laden!\";…) – und für „nichts“ zwei Anführungszeichen.": "C3'e formülü yaz. İpucu: <code>=WENN(B3&lt;$B$1;\"laden!\";…)</code> – ve „hiçbir şey“ için iki tırnak işareti.",
+ "C3 zeigt {}. Prüfe Anführungszeichen, Klammern und Semikolons: =WENN(B3<$B$1;\"laden!\";\"\")": "C3 {} gösteriyor. Tırnak işaretlerini, parantezleri ve noktalı virgülleri kontrol et: <code>=WENN(B3&lt;$B$1;\"laden!\";\"\")</code>",
+ "Zwischen deinen Anführungszeichen steht ein Leerzeichen. Für „nichts“ schreibst du sie direkt hintereinander: \"\"": "Tırnak işaretlerinin arasında bir boşluk var. „Hiçbir şey“ için onları yan yana yazarsın: <code>\"\"</code>",
+ "Im Sonst-Teil steht noch „ok“. Ersetze es durch zwei Anführungszeichen ohne etwas dazwischen: \"\"": "Sonst kısmında hâlâ „ok“ var. Onu arası boş iki tırnak işaretiyle değiştir: <code>\"\"</code>",
+ "Lea hat 15 %. Bei ihr soll „laden!“ erscheinen. Prüfe Vergleichszeichen und Reihenfolge von Dann und Sonst.": "Lea'da %15 var. Onda „laden!“ görünmeli. Karşılaştırma işaretini ve Dann ile Sonst sırasını kontrol et.",
+ "Klick C4 an: Aus B1 wurde B2. Setz den Anker: $B$1": "C4'e tıkla: B1, B2 olmuş. Çapayı koy: <code>$B$1</code>",
+ "✔ Stark! Jetzt fallen nur noch Lea und Ali auf. \"\" heißt: nichts anzeigen.": "✔ Harika! Artık sadece Lea ve Ali göze çarpıyor. <code>\"\"</code> şu demek: hiçbir şey gösterme.",
+ "3 Akku-Check 7 Min": "<span class=\"step-no\">3</span> Pil kontrolü <span class=\"chip\">7 dk</span>",
+ "5 Jetzt in LibreOffice Calc 13 Min": "<span class=\"step-no\">5</span> Şimdi LibreOffice Calc'ta <span class=\"chip\">13 dk</span>"
 }

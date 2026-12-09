@@ -15,7 +15,6 @@
  "über / unter": "peste / sub",
  "gleich / ungleich": "egal / diferit",
  "Text steht in \"Anführungszeichen\". Zahlen und Zellen ohne.": "Textul între <code>\"Anführungszeichen\"</code> (ghilimele). Numerele și celulele fără.",
- "3 Akku-Check 5 Min": "<span class=\"step-no\">3</span> Verificarea bateriei <span class=\"chip\">5 min</span>",
  "=WENN(Frage; Dann; Sonst) – z. B. =WENN(B5>=$B$2;\"bestanden\";\"nicht bestanden\")": "<code>=WENN(Frage; Dann; Sonst)</code> (întrebare; atunci; altfel) – de exemplu <code class=\"long\">=WENN(B5&gt;=$B$2;\"bestanden\";\"nicht bestanden\")</code>",
  "Vergleiche: > größer · < kleiner · >= mindestens · <= höchstens · = gleich · <> ungleich": "Comparații: <code>&gt;</code> mai mare · <code>&lt;</code> mai mic · <code>&gt;=</code> cel puțin · <code>&lt;=</code> cel mult · <code>=</code> egal · <code>&lt;&gt;</code> diferit",
  "„ab 15“ heißt >=15, „über 15“ heißt >15.": "„de la 15” înseamnă <code>&gt;=15</code>, „peste 15” înseamnă <code>&gt;15</code>.",
@@ -112,5 +111,18 @@
  "Jede Formel neu schreiben.": "Să rescrii fiecare formulă.",
  "Die Formeln noch einmal nach unten ziehen.": "Să tragi din nou formulele în jos.",
  "Die Formeln holen die Grenze aus E2. Ändert sich E2, rechnet Calc alles neu.": "Formulele iau limita din E2. Dacă E2 se schimbă, Calc recalculează totul.",
- "Jetzt ändert die Spielleitung die Regel noch einmal: Finale ab 12. Clara hat 12 Punkte – noch steht bei ihr nein. Du änderst nur eine Zelle: E2.": "Acum organizatorii schimbă din nou regula: finala de la 12. Clara are 12 puncte – la ea scrie încă nein (nu). Schimbi doar <strong>o</strong> celulă: E2."
+ "Jetzt ändert die Spielleitung die Regel noch einmal: Finale ab 12. Clara hat 12 Punkte – noch steht bei ihr nein. Du änderst nur eine Zelle: E2.": "Acum organizatorii schimbă din nou regula: finala de la 12. Clara are 12 puncte – la ea scrie încă nein (nu). Schimbi doar <strong>o</strong> celulă: E2.",
+ "Teil 2 · Nur das Wichtige zeigen": "Partea 2 · Arată doar ce e important",
+ "Viele „ok“ machen die Liste unübersichtlich. Bei vollem Akku soll in Spalte C gar nichts stehen – nur „laden!“ fällt auf. Für „nichts“ schreibst du zwei Anführungszeichen ohne etwas dazwischen: \"\". Schreib die Formel in C3 und füll sie nach unten aus.": "Multe „ok” fac lista greu de citit. La bateria plină, în coloana C să nu fie <strong>nimic</strong> – doar „laden!” iese în evidență. Pentru „nimic” scrii două ghilimele fără nimic între ele: <code>\"\"</code>. Scrie formula în C3 și umple-o în jos.",
+ "\"\" – zwei Anführungszeichen, nichts dazwischen – heißt: nichts anzeigen. Zum Beispiel =WENN(B3<$B$1;\"laden!\";\"\")": "<code>\"\"</code> – două ghilimele, nimic între ele – înseamnă: <strong>nu arăta nimic</strong>. De exemplu <code class=\"long\">=WENN(B3&lt;$B$1;\"laden!\";\"\")</code>",
+ "Danach weiter mit Teil 2 unten.": "Apoi continuă cu partea 2 de mai jos.",
+ "Tippe in C3 die Formel. Tipp: =WENN(B3<$B$1;\"laden!\";…) – und für „nichts“ zwei Anführungszeichen.": "Scrie formula în C3. Sfat: <code>=WENN(B3&lt;$B$1;\"laden!\";…)</code> – iar pentru „nimic” două ghilimele.",
+ "C3 zeigt {}. Prüfe Anführungszeichen, Klammern und Semikolons: =WENN(B3<$B$1;\"laden!\";\"\")": "C3 arată {}. Verifică ghilimelele, parantezele și punctele și virgulă: <code>=WENN(B3&lt;$B$1;\"laden!\";\"\")</code>",
+ "Zwischen deinen Anführungszeichen steht ein Leerzeichen. Für „nichts“ schreibst du sie direkt hintereinander: \"\"": "Între ghilimelele tale este un spațiu. Pentru „nimic” le scrii lipite una de alta: <code>\"\"</code>",
+ "Im Sonst-Teil steht noch „ok“. Ersetze es durch zwei Anführungszeichen ohne etwas dazwischen: \"\"": "În partea Sonst mai scrie „ok”. Înlocuiește-l cu două ghilimele fără nimic între ele: <code>\"\"</code>",
+ "Lea hat 15 %. Bei ihr soll „laden!“ erscheinen. Prüfe Vergleichszeichen und Reihenfolge von Dann und Sonst.": "Lea are 15 %. La ea ar trebui să apară „laden!”. Verifică semnul de comparație și ordinea lui Dann și Sonst.",
+ "Klick C4 an: Aus B1 wurde B2. Setz den Anker: $B$1": "Dă clic pe C4: B1 a devenit B2. Pune ancora: <code>$B$1</code>",
+ "✔ Stark! Jetzt fallen nur noch Lea und Ali auf. \"\" heißt: nichts anzeigen.": "✔ Super! Acum ies în evidență doar Lea și Ali. <code>\"\"</code> înseamnă: nu arăta nimic.",
+ "3 Akku-Check 7 Min": "<span class=\"step-no\">3</span> Verificarea bateriei <span class=\"chip\">7 min</span>",
+ "5 Jetzt in LibreOffice Calc 13 Min": "<span class=\"step-no\">5</span> Acum în LibreOffice Calc <span class=\"chip\">13 min</span>"
 }

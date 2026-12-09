@@ -15,7 +15,6 @@
  "über / unter": "أكثر من / أقل من",
  "gleich / ungleich": "يساوي / لا يساوي",
  "Text steht in \"Anführungszeichen\". Zahlen und Zellen ohne.": "النص بين <code>\"Anführungszeichen\"</code> (علامتي تنصيص). الأرقام والخلايا بدونها.",
- "3 Akku-Check 5 Min": "<span class=\"step-no\">3</span> فحص البطارية <span class=\"chip\">5 د</span>",
  "=WENN(Frage; Dann; Sonst) – z. B. =WENN(B5>=$B$2;\"bestanden\";\"nicht bestanden\")": "<code>=WENN(Frage; Dann; Sonst)</code> (سؤال؛ عندها؛ وإلا) – مثلًا <code class=\"long\">=WENN(B5&gt;=$B$2;\"bestanden\";\"nicht bestanden\")</code>",
  "Vergleiche: > größer · < kleiner · >= mindestens · <= höchstens · = gleich · <> ungleich": "المقارنات: <code>&gt;</code> أكبر · <code>&lt;</code> أصغر · <code>&gt;=</code> على الأقل · <code>&lt;=</code> على الأكثر · <code>=</code> يساوي · <code>&lt;&gt;</code> لا يساوي",
  "„ab 15“ heißt >=15, „über 15“ heißt >15.": "«ابتداءً من 15» تعني <code>&gt;=15</code>، «أكثر من 15» تعني <code>&gt;15</code>.",
@@ -112,5 +111,18 @@
  "Jede Formel neu schreiben.": "إعادة كتابة كل صيغة.",
  "Die Formeln noch einmal nach unten ziehen.": "سحب الصيغ إلى الأسفل مرة أخرى.",
  "Die Formeln holen die Grenze aus E2. Ändert sich E2, rechnet Calc alles neu.": "الصيغ تأخذ الحدّ من E2. إذا تغيّرت E2 يعيد Calc حساب كل شيء.",
- "Jetzt ändert die Spielleitung die Regel noch einmal: Finale ab 12. Clara hat 12 Punkte – noch steht bei ihr nein. Du änderst nur eine Zelle: E2.": "الآن تغيّر إدارة اللعبة القاعدة مرة أخرى: النهائي ابتداءً من 12. كلارا لديها 12 نقطة – وما زال عندها nein (لا). أنت تغيّر خلية <strong>واحدة</strong> فقط: E2."
+ "Jetzt ändert die Spielleitung die Regel noch einmal: Finale ab 12. Clara hat 12 Punkte – noch steht bei ihr nein. Du änderst nur eine Zelle: E2.": "الآن تغيّر إدارة اللعبة القاعدة مرة أخرى: النهائي ابتداءً من 12. كلارا لديها 12 نقطة – وما زال عندها nein (لا). أنت تغيّر خلية <strong>واحدة</strong> فقط: E2.",
+ "Teil 2 · Nur das Wichtige zeigen": "الجزء 2 · أظهِر المهمّ فقط",
+ "Viele „ok“ machen die Liste unübersichtlich. Bei vollem Akku soll in Spalte C gar nichts stehen – nur „laden!“ fällt auf. Für „nichts“ schreibst du zwei Anführungszeichen ohne etwas dazwischen: \"\". Schreib die Formel in C3 und füll sie nach unten aus.": "كثرة „ok“ تجعل القائمة غير واضحة. عندما تكون البطارية ممتلئة يجب ألّا يكون في العمود C <strong>أيّ شيء</strong> – فقط „laden!“ يلفت النظر. من أجل „لا شيء“ تكتب علامتَي تنصيص بلا شيء بينهما: <code>\"\"</code>. اكتب الصيغة في C3 واملأها إلى الأسفل.",
+ "\"\" – zwei Anführungszeichen, nichts dazwischen – heißt: nichts anzeigen. Zum Beispiel =WENN(B3<$B$1;\"laden!\";\"\")": "<code>\"\"</code> – علامتا تنصيص، لا شيء بينهما – تعني: <strong>لا تُظهر شيئًا</strong>. مثلًا <code class=\"long\">=WENN(B3&lt;$B$1;\"laden!\";\"\")</code>",
+ "Danach weiter mit Teil 2 unten.": "بعد ذلك تابع مع الجزء 2 في الأسفل.",
+ "Tippe in C3 die Formel. Tipp: =WENN(B3<$B$1;\"laden!\";…) – und für „nichts“ zwei Anführungszeichen.": "اكتب الصيغة في C3. نصيحة: <code>=WENN(B3&lt;$B$1;\"laden!\";…)</code> – ومن أجل „لا شيء“ علامتا تنصيص.",
+ "C3 zeigt {}. Prüfe Anführungszeichen, Klammern und Semikolons: =WENN(B3<$B$1;\"laden!\";\"\")": "C3 تُظهر {}. تحقّق من علامات التنصيص والأقواس والفواصل المنقوطة: <code>=WENN(B3&lt;$B$1;\"laden!\";\"\")</code>",
+ "Zwischen deinen Anführungszeichen steht ein Leerzeichen. Für „nichts“ schreibst du sie direkt hintereinander: \"\"": "بين علامتَي التنصيص عندك مسافة. من أجل „لا شيء“ تكتبهما متلاصقتين: <code>\"\"</code>",
+ "Im Sonst-Teil steht noch „ok“. Ersetze es durch zwei Anführungszeichen ohne etwas dazwischen: \"\"": "في جزء Sonst ما زال „ok“. استبدله بعلامتَي تنصيص بلا شيء بينهما: <code>\"\"</code>",
+ "Lea hat 15 %. Bei ihr soll „laden!“ erscheinen. Prüfe Vergleichszeichen und Reihenfolge von Dann und Sonst.": "لدى ليا 15 %. عندها يجب أن تظهر „laden!“. تحقّق من علامة المقارنة وترتيب Dann وSonst.",
+ "Klick C4 an: Aus B1 wurde B2. Setz den Anker: $B$1": "انقر على C4: صارت B1 هي B2. ضع المرساة: <code>$B$1</code>",
+ "✔ Stark! Jetzt fallen nur noch Lea und Ali auf. \"\" heißt: nichts anzeigen.": "✔ رائع! الآن تلفت النظر ليا وعلي فقط. <code>\"\"</code> تعني: لا تُظهر شيئًا.",
+ "3 Akku-Check 7 Min": "<span class=\"step-no\">3</span> فحص البطارية <span class=\"chip\">7 د</span>",
+ "5 Jetzt in LibreOffice Calc 13 Min": "<span class=\"step-no\">5</span> الآن في LibreOffice Calc <span class=\"chip\">13 د</span>"
 }

@@ -15,7 +15,6 @@
  "über / unter": "over / under",
  "gleich / ungleich": "equal / not equal",
  "Text steht in \"Anführungszeichen\". Zahlen und Zellen ohne.": "Text goes in <code>\"Anführungszeichen\"</code> (quotation marks). Numbers and cells without.",
- "3 Akku-Check 5 Min": "<span class=\"step-no\">3</span> Battery check <span class=\"chip\">5 min</span>",
  "=WENN(Frage; Dann; Sonst) – z. B. =WENN(B5>=$B$2;\"bestanden\";\"nicht bestanden\")": "<code>=WENN(Frage; Dann; Sonst)</code> (question; then; else) – e.g. <code class=\"long\">=WENN(B5&gt;=$B$2;\"bestanden\";\"nicht bestanden\")</code>",
  "„ab 15“ heißt >=15, „über 15“ heißt >15.": "“from 15” means <code>&gt;=15</code>, “over 15” means <code>&gt;15</code>.",
  "Grenzwerte in eine eigene Zelle schreiben und mit $ festhalten.": "Write limits into their own cell and fix them with <code>$</code>.",
@@ -112,5 +111,18 @@
  "Jede Formel neu schreiben.": "Rewrite every formula.",
  "Die Formeln noch einmal nach unten ziehen.": "Drag the formulas down again.",
  "Die Formeln holen die Grenze aus E2. Ändert sich E2, rechnet Calc alles neu.": "The formulas take the limit from E2. If E2 changes, Calc recalculates everything.",
- "Jetzt ändert die Spielleitung die Regel noch einmal: Finale ab 12. Clara hat 12 Punkte – noch steht bei ihr nein. Du änderst nur eine Zelle: E2.": "Now the organisers change the rule again: final from 12. Clara has 12 points – she still has nein (no). You change only <strong>one</strong> cell: E2."
+ "Jetzt ändert die Spielleitung die Regel noch einmal: Finale ab 12. Clara hat 12 Punkte – noch steht bei ihr nein. Du änderst nur eine Zelle: E2.": "Now the organisers change the rule again: final from 12. Clara has 12 points – she still has nein (no). You change only <strong>one</strong> cell: E2.",
+ "Teil 2 · Nur das Wichtige zeigen": "Part 2 · Show only what matters",
+ "Viele „ok“ machen die Liste unübersichtlich. Bei vollem Akku soll in Spalte C gar nichts stehen – nur „laden!“ fällt auf. Für „nichts“ schreibst du zwei Anführungszeichen ohne etwas dazwischen: \"\". Schreib die Formel in C3 und füll sie nach unten aus.": "Lots of „ok“ make the list hard to read. With a full battery, column C should show <strong>nothing at all</strong> – only „laden!“ stands out. For „nothing“ you write two quotation marks with nothing in between: <code>\"\"</code>. Write the formula in C3 and fill it down.",
+ "\"\" – zwei Anführungszeichen, nichts dazwischen – heißt: nichts anzeigen. Zum Beispiel =WENN(B3<$B$1;\"laden!\";\"\")": "<code>\"\"</code> – two quotation marks, nothing in between – means: <strong>show nothing</strong>. For example <code class=\"long\">=WENN(B3&lt;$B$1;\"laden!\";\"\")</code>",
+ "Danach weiter mit Teil 2 unten.": "Then continue with part 2 below.",
+ "Tippe in C3 die Formel. Tipp: =WENN(B3<$B$1;\"laden!\";…) – und für „nichts“ zwei Anführungszeichen.": "Type the formula in C3. Tip: <code>=WENN(B3&lt;$B$1;\"laden!\";…)</code> – and for „nothing“ two quotation marks.",
+ "C3 zeigt {}. Prüfe Anführungszeichen, Klammern und Semikolons: =WENN(B3<$B$1;\"laden!\";\"\")": "C3 shows {}. Check quotation marks, brackets and semicolons: <code>=WENN(B3&lt;$B$1;\"laden!\";\"\")</code>",
+ "Zwischen deinen Anführungszeichen steht ein Leerzeichen. Für „nichts“ schreibst du sie direkt hintereinander: \"\"": "There is a space between your quotation marks. For „nothing“ you write them right next to each other: <code>\"\"</code>",
+ "Im Sonst-Teil steht noch „ok“. Ersetze es durch zwei Anführungszeichen ohne etwas dazwischen: \"\"": "The Sonst part still says „ok“. Replace it with two quotation marks with nothing in between: <code>\"\"</code>",
+ "Lea hat 15 %. Bei ihr soll „laden!“ erscheinen. Prüfe Vergleichszeichen und Reihenfolge von Dann und Sonst.": "Lea has 15 %. „laden!“ should appear for her. Check the comparison sign and the order of Dann and Sonst.",
+ "Klick C4 an: Aus B1 wurde B2. Setz den Anker: $B$1": "Click C4: B1 became B2. Set the anchor: <code>$B$1</code>",
+ "✔ Stark! Jetzt fallen nur noch Lea und Ali auf. \"\" heißt: nichts anzeigen.": "✔ Great! Now only Lea and Ali stand out. <code>\"\"</code> means: show nothing.",
+ "3 Akku-Check 7 Min": "<span class=\"step-no\">3</span> Battery check <span class=\"chip\">7 min</span>",
+ "5 Jetzt in LibreOffice Calc 13 Min": "<span class=\"step-no\">5</span> Now in LibreOffice Calc <span class=\"chip\">13 min</span>"
 }

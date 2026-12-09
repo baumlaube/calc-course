@@ -15,7 +15,6 @@
  "über / unter": "більше / менше",
  "gleich / ungleich": "дорівнює / не дорівнює",
  "Text steht in \"Anführungszeichen\". Zahlen und Zellen ohne.": "Текст пишуть у <code>\"Anführungszeichen\"</code> (лапках). Числа й клітинки – без.",
- "3 Akku-Check 5 Min": "<span class=\"step-no\">3</span> Перевірка батареї <span class=\"chip\">5 хв</span>",
  "=WENN(Frage; Dann; Sonst) – z. B. =WENN(B5>=$B$2;\"bestanden\";\"nicht bestanden\")": "<code>=WENN(Frage; Dann; Sonst)</code> (запитання; тоді; інакше) – напр. <code class=\"long\">=WENN(B5&gt;=$B$2;\"bestanden\";\"nicht bestanden\")</code>",
  "„ab 15“ heißt >=15, „über 15“ heißt >15.": "«від 15» означає <code>&gt;=15</code>, «понад 15» означає <code>&gt;15</code>.",
  "Grenzwerte in eine eigene Zelle schreiben und mit $ festhalten.": "Записуй межі у власну клітинку й закріплюй знаком <code>$</code>.",
@@ -112,5 +111,18 @@
  "Jede Formel neu schreiben.": "Переписати кожну формулу.",
  "Die Formeln noch einmal nach unten ziehen.": "Ще раз протягнути формули вниз.",
  "Die Formeln holen die Grenze aus E2. Ändert sich E2, rechnet Calc alles neu.": "Формули беруть межу з E2. Якщо E2 змінюється, Calc усе перераховує.",
- "Jetzt ändert die Spielleitung die Regel noch einmal: Finale ab 12. Clara hat 12 Punkte – noch steht bei ihr nein. Du änderst nur eine Zelle: E2.": "Тепер організатори ще раз змінюють правило: фінал від 12. У Клари 12 балів – у неї ще стоїть nein (ні). Ти змінюєш тільки <strong>одну</strong> клітинку: E2."
+ "Jetzt ändert die Spielleitung die Regel noch einmal: Finale ab 12. Clara hat 12 Punkte – noch steht bei ihr nein. Du änderst nur eine Zelle: E2.": "Тепер організатори ще раз змінюють правило: фінал від 12. У Клари 12 балів – у неї ще стоїть nein (ні). Ти змінюєш тільки <strong>одну</strong> клітинку: E2.",
+ "Teil 2 · Nur das Wichtige zeigen": "Частина 2 · Показати тільки важливе",
+ "Viele „ok“ machen die Liste unübersichtlich. Bei vollem Akku soll in Spalte C gar nichts stehen – nur „laden!“ fällt auf. Für „nichts“ schreibst du zwei Anführungszeichen ohne etwas dazwischen: \"\". Schreib die Formel in C3 und füll sie nach unten aus.": "Багато „ok“ роблять список незрозумілим. Коли батарея повна, у стовпці C має бути <strong>зовсім нічого</strong> – видно тільки „laden!“. Для „нічого“ пишеш дві лапки без нічого між ними: <code>\"\"</code>. Напиши формулу в C3 і заповни вниз.",
+ "\"\" – zwei Anführungszeichen, nichts dazwischen – heißt: nichts anzeigen. Zum Beispiel =WENN(B3<$B$1;\"laden!\";\"\")": "<code>\"\"</code> – дві лапки, нічого між ними – означає: <strong>нічого не показувати</strong>. Наприклад <code class=\"long\">=WENN(B3&lt;$B$1;\"laden!\";\"\")</code>",
+ "Danach weiter mit Teil 2 unten.": "Потім далі – частина 2 внизу.",
+ "Tippe in C3 die Formel. Tipp: =WENN(B3<$B$1;\"laden!\";…) – und für „nichts“ zwei Anführungszeichen.": "Напиши формулу в C3. Підказка: <code>=WENN(B3&lt;$B$1;\"laden!\";…)</code> – а для „нічого“ дві лапки.",
+ "C3 zeigt {}. Prüfe Anführungszeichen, Klammern und Semikolons: =WENN(B3<$B$1;\"laden!\";\"\")": "C3 показує {}. Перевір лапки, дужки й крапки з комою: <code>=WENN(B3&lt;$B$1;\"laden!\";\"\")</code>",
+ "Zwischen deinen Anführungszeichen steht ein Leerzeichen. Für „nichts“ schreibst du sie direkt hintereinander: \"\"": "Між твоїми лапками є пробіл. Для „нічого“ пиши їх одразу одна за одною: <code>\"\"</code>",
+ "Im Sonst-Teil steht noch „ok“. Ersetze es durch zwei Anführungszeichen ohne etwas dazwischen: \"\"": "У частині Sonst ще стоїть „ok“. Заміни його двома лапками без нічого між ними: <code>\"\"</code>",
+ "Lea hat 15 %. Bei ihr soll „laden!“ erscheinen. Prüfe Vergleichszeichen und Reihenfolge von Dann und Sonst.": "У Леї 15 %. У неї має з'явитися „laden!“. Перевір знак порівняння і порядок Dann і Sonst.",
+ "Klick C4 an: Aus B1 wurde B2. Setz den Anker: $B$1": "Клацни на C4: B1 стало B2. Постав якір: <code>$B$1</code>",
+ "✔ Stark! Jetzt fallen nur noch Lea und Ali auf. \"\" heißt: nichts anzeigen.": "✔ Сильно! Тепер видно тільки Лею й Алі. <code>\"\"</code> означає: нічого не показувати.",
+ "3 Akku-Check 7 Min": "<span class=\"step-no\">3</span> Перевірка батареї <span class=\"chip\">7 хв</span>",
+ "5 Jetzt in LibreOffice Calc 13 Min": "<span class=\"step-no\">5</span> Тепер у LibreOffice Calc <span class=\"chip\">13 хв</span>"
 }

@@ -15,7 +15,6 @@
  "über / unter": "больше / меньше",
  "gleich / ungleich": "равно / не равно",
  "Text steht in \"Anführungszeichen\". Zahlen und Zellen ohne.": "Текст пишут в <code>\"Anführungszeichen\"</code> (кавычках). Числа и ячейки – без.",
- "3 Akku-Check 5 Min": "<span class=\"step-no\">3</span> Проверка батареи <span class=\"chip\">5 мин</span>",
  "=WENN(Frage; Dann; Sonst) – z. B. =WENN(B5>=$B$2;\"bestanden\";\"nicht bestanden\")": "<code>=WENN(Frage; Dann; Sonst)</code> (вопрос; тогда; иначе) – напр. <code class=\"long\">=WENN(B5&gt;=$B$2;\"bestanden\";\"nicht bestanden\")</code>",
  "Vergleiche: > größer · < kleiner · >= mindestens · <= höchstens · = gleich · <> ungleich": "Сравнения: <code>&gt;</code> больше · <code>&lt;</code> меньше · <code>&gt;=</code> не меньше · <code>&lt;=</code> не больше · <code>=</code> равно · <code>&lt;&gt;</code> не равно",
  "„ab 15“ heißt >=15, „über 15“ heißt >15.": "«от 15» означает <code>&gt;=15</code>, «больше 15» означает <code>&gt;15</code>.",
@@ -112,5 +111,18 @@
  "Jede Formel neu schreiben.": "Переписать каждую формулу.",
  "Die Formeln noch einmal nach unten ziehen.": "Ещё раз протянуть формулы вниз.",
  "Die Formeln holen die Grenze aus E2. Ändert sich E2, rechnet Calc alles neu.": "Формулы берут границу из E2. Если E2 меняется, Calc всё пересчитывает.",
- "Jetzt ändert die Spielleitung die Regel noch einmal: Finale ab 12. Clara hat 12 Punkte – noch steht bei ihr nein. Du änderst nur eine Zelle: E2.": "Теперь организаторы ещё раз меняют правило: финал от 12. У Клары 12 очков – у неё пока стоит nein (нет). Ты меняешь только <strong>одну</strong> ячейку: E2."
+ "Jetzt ändert die Spielleitung die Regel noch einmal: Finale ab 12. Clara hat 12 Punkte – noch steht bei ihr nein. Du änderst nur eine Zelle: E2.": "Теперь организаторы ещё раз меняют правило: финал от 12. У Клары 12 очков – у неё пока стоит nein (нет). Ты меняешь только <strong>одну</strong> ячейку: E2.",
+ "Teil 2 · Nur das Wichtige zeigen": "Часть 2 · Показать только важное",
+ "Viele „ok“ machen die Liste unübersichtlich. Bei vollem Akku soll in Spalte C gar nichts stehen – nur „laden!“ fällt auf. Für „nichts“ schreibst du zwei Anführungszeichen ohne etwas dazwischen: \"\". Schreib die Formel in C3 und füll sie nach unten aus.": "Много „ok“ делают список непонятным. При полной батарее в столбце C должно быть <strong>совсем пусто</strong> – заметно только „laden!“. Для „ничего“ пишешь две кавычки, между ними ничего: <code>\"\"</code>. Напиши формулу в C3 и заполни вниз.",
+ "\"\" – zwei Anführungszeichen, nichts dazwischen – heißt: nichts anzeigen. Zum Beispiel =WENN(B3<$B$1;\"laden!\";\"\")": "<code>\"\"</code> – две кавычки, между ними ничего – значит: <strong>ничего не показывать</strong>. Например <code class=\"long\">=WENN(B3&lt;$B$1;\"laden!\";\"\")</code>",
+ "Danach weiter mit Teil 2 unten.": "Потом дальше – часть 2 внизу.",
+ "Tippe in C3 die Formel. Tipp: =WENN(B3<$B$1;\"laden!\";…) – und für „nichts“ zwei Anführungszeichen.": "Напиши формулу в C3. Подсказка: <code>=WENN(B3&lt;$B$1;\"laden!\";…)</code> – а для „ничего“ две кавычки.",
+ "C3 zeigt {}. Prüfe Anführungszeichen, Klammern und Semikolons: =WENN(B3<$B$1;\"laden!\";\"\")": "C3 показывает {}. Проверь кавычки, скобки и точки с запятой: <code>=WENN(B3&lt;$B$1;\"laden!\";\"\")</code>",
+ "Zwischen deinen Anführungszeichen steht ein Leerzeichen. Für „nichts“ schreibst du sie direkt hintereinander: \"\"": "Между твоими кавычками стоит пробел. Для „ничего“ пиши их сразу одну за другой: <code>\"\"</code>",
+ "Im Sonst-Teil steht noch „ok“. Ersetze es durch zwei Anführungszeichen ohne etwas dazwischen: \"\"": "В части Sonst ещё стоит „ok“. Замени его двумя кавычками, между ними ничего: <code>\"\"</code>",
+ "Lea hat 15 %. Bei ihr soll „laden!“ erscheinen. Prüfe Vergleichszeichen und Reihenfolge von Dann und Sonst.": "У Леи 15 %. У неё должно появиться „laden!“. Проверь знак сравнения и порядок Dann и Sonst.",
+ "Klick C4 an: Aus B1 wurde B2. Setz den Anker: $B$1": "Щёлкни по C4: B1 стала B2. Поставь якорь: <code>$B$1</code>",
+ "✔ Stark! Jetzt fallen nur noch Lea und Ali auf. \"\" heißt: nichts anzeigen.": "✔ Отлично! Теперь заметны только Лея и Али. <code>\"\"</code> значит: ничего не показывать.",
+ "3 Akku-Check 7 Min": "<span class=\"step-no\">3</span> Проверка батареи <span class=\"chip\">7 мин</span>",
+ "5 Jetzt in LibreOffice Calc 13 Min": "<span class=\"step-no\">5</span> Теперь в LibreOffice Calc <span class=\"chip\">13 мин</span>"
 }

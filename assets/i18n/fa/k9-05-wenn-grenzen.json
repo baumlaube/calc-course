@@ -15,7 +15,6 @@
  "über / unter": "بیشتر از / کمتر از",
  "gleich / ungleich": "مساوی / نامساوی",
  "Text steht in \"Anführungszeichen\". Zahlen und Zellen ohne.": "متن داخل <code>\"Anführungszeichen\"</code> (گیومه). عددها و خانه‌ها بدون آن.",
- "3 Akku-Check 5 Min": "<span class=\"step-no\">3</span> بررسی باتری <span class=\"chip\">5 دقیقه</span>",
  "=WENN(Frage; Dann; Sonst) – z. B. =WENN(B5>=$B$2;\"bestanden\";\"nicht bestanden\")": "<code>=WENN(Frage; Dann; Sonst)</code> (سؤال؛ آنگاه؛ وگرنه) – مثلاً <code class=\"long\">=WENN(B5&gt;=$B$2;\"bestanden\";\"nicht bestanden\")</code>",
  "Vergleiche: > größer · < kleiner · >= mindestens · <= höchstens · = gleich · <> ungleich": "مقایسه‌ها: <code>&gt;</code> بزرگ‌تر · <code>&lt;</code> کوچک‌تر · <code>&gt;=</code> حداقل · <code>&lt;=</code> حداکثر · <code>=</code> مساوی · <code>&lt;&gt;</code> نامساوی",
  "„ab 15“ heißt >=15, „über 15“ heißt >15.": "«از 15» یعنی <code>&gt;=15</code>، «بیشتر از 15» یعنی <code>&gt;15</code>.",
@@ -112,5 +111,18 @@
  "Jede Formel neu schreiben.": "هر فرمول را از نو نوشتن.",
  "Die Formeln noch einmal nach unten ziehen.": "فرمول‌ها را دوباره به پایین کشیدن.",
  "Die Formeln holen die Grenze aus E2. Ändert sich E2, rechnet Calc alles neu.": "فرمول‌ها مرز را از E2 می‌گیرند. اگر E2 تغییر کند، Calc همه چیز را دوباره حساب می‌کند.",
- "Jetzt ändert die Spielleitung die Regel noch einmal: Finale ab 12. Clara hat 12 Punkte – noch steht bei ihr nein. Du änderst nur eine Zelle: E2.": "حالا مسئولان بازی دوباره قانون را عوض می‌کنند: فینال از 12. کلارا 12 امتیاز دارد – هنوز جلوی او nein (نه) است. تو فقط <strong>یک</strong> خانه را تغییر می‌دهی: E2."
+ "Jetzt ändert die Spielleitung die Regel noch einmal: Finale ab 12. Clara hat 12 Punkte – noch steht bei ihr nein. Du änderst nur eine Zelle: E2.": "حالا مسئولان بازی دوباره قانون را عوض می‌کنند: فینال از 12. کلارا 12 امتیاز دارد – هنوز جلوی او nein (نه) است. تو فقط <strong>یک</strong> خانه را تغییر می‌دهی: E2.",
+ "Teil 2 · Nur das Wichtige zeigen": "بخش 2 · فقط چیزهای مهم را نشان بده",
+ "Viele „ok“ machen die Liste unübersichtlich. Bei vollem Akku soll in Spalte C gar nichts stehen – nur „laden!“ fällt auf. Für „nichts“ schreibst du zwei Anführungszeichen ohne etwas dazwischen: \"\". Schreib die Formel in C3 und füll sie nach unten aus.": "«ok»های زیاد فهرست را شلوغ می‌کنند. وقتی باتری پر است، در ستون C باید <strong>هیچ چیز</strong> نباشد – فقط „laden!“ به چشم بیاید. برای «هیچ چیز» دو علامت نقل‌قول بدون چیزی بینشان می‌نویسی: <code>\"\"</code>. فرمول را در C3 بنویس و به پایین پر کن.",
+ "\"\" – zwei Anführungszeichen, nichts dazwischen – heißt: nichts anzeigen. Zum Beispiel =WENN(B3<$B$1;\"laden!\";\"\")": "<code>\"\"</code> – دو علامت نقل‌قول، بدون چیزی بینشان – یعنی: <strong>هیچ چیز نشان نده</strong>. مثلاً <code class=\"long\">=WENN(B3&lt;$B$1;\"laden!\";\"\")</code>",
+ "Danach weiter mit Teil 2 unten.": "بعد با بخش 2 در پایین ادامه بده.",
+ "Tippe in C3 die Formel. Tipp: =WENN(B3<$B$1;\"laden!\";…) – und für „nichts“ zwei Anführungszeichen.": "فرمول را در C3 بنویس. راهنما: <code>=WENN(B3&lt;$B$1;\"laden!\";…)</code> – و برای «هیچ چیز» دو علامت نقل‌قول.",
+ "C3 zeigt {}. Prüfe Anführungszeichen, Klammern und Semikolons: =WENN(B3<$B$1;\"laden!\";\"\")": "C3 {} نشان می‌دهد. علامت‌های نقل‌قول، پرانتزها و نقطه‌ویرگول‌ها را بررسی کن: <code>=WENN(B3&lt;$B$1;\"laden!\";\"\")</code>",
+ "Zwischen deinen Anführungszeichen steht ein Leerzeichen. Für „nichts“ schreibst du sie direkt hintereinander: \"\"": "بین علامت‌های نقل‌قول تو یک فاصله هست. برای «هیچ چیز» آن‌ها را مستقیم پشت سر هم بنویس: <code>\"\"</code>",
+ "Im Sonst-Teil steht noch „ok“. Ersetze es durch zwei Anführungszeichen ohne etwas dazwischen: \"\"": "در بخش Sonst هنوز „ok“ هست. آن را با دو علامت نقل‌قول بدون چیزی بینشان عوض کن: <code>\"\"</code>",
+ "Lea hat 15 %. Bei ihr soll „laden!“ erscheinen. Prüfe Vergleichszeichen und Reihenfolge von Dann und Sonst.": "لئا 15 % دارد. برای او باید „laden!“ بیاید. علامت مقایسه و ترتیب Dann و Sonst را بررسی کن.",
+ "Klick C4 an: Aus B1 wurde B2. Setz den Anker: $B$1": "روی C4 کلیک کن: B1 شد B2. لنگر بگذار: <code>$B$1</code>",
+ "✔ Stark! Jetzt fallen nur noch Lea und Ali auf. \"\" heißt: nichts anzeigen.": "✔ عالی! حالا فقط لئا و علی به چشم می‌آیند. <code>\"\"</code> یعنی: هیچ چیز نشان نده.",
+ "3 Akku-Check 7 Min": "<span class=\"step-no\">3</span> بررسی باتری <span class=\"chip\">7 دقیقه</span>",
+ "5 Jetzt in LibreOffice Calc 13 Min": "<span class=\"step-no\">5</span> حالا در LibreOffice Calc <span class=\"chip\">13 دقیقه</span>"
 }

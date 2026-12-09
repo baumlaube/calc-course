@@ -15,7 +15,6 @@
  "über / unter": "más de / menos de",
  "gleich / ungleich": "igual / distinto",
  "Text steht in \"Anführungszeichen\". Zahlen und Zellen ohne.": "El texto va entre <code>\"Anführungszeichen\"</code> (comillas). Los números y las celdas, sin ellas.",
- "3 Akku-Check 5 Min": "<span class=\"step-no\">3</span> Control de batería <span class=\"chip\">5 min</span>",
  "=WENN(Frage; Dann; Sonst) – z. B. =WENN(B5>=$B$2;\"bestanden\";\"nicht bestanden\")": "<code>=WENN(Frage; Dann; Sonst)</code> (pregunta; entonces; si no) – p. ej. <code class=\"long\">=WENN(B5&gt;=$B$2;\"bestanden\";\"nicht bestanden\")</code>",
  "Vergleiche: > größer · < kleiner · >= mindestens · <= höchstens · = gleich · <> ungleich": "Comparaciones: <code>&gt;</code> mayor · <code>&lt;</code> menor · <code>&gt;=</code> como mínimo · <code>&lt;=</code> como máximo · <code>=</code> igual · <code>&lt;&gt;</code> distinto",
  "„ab 15“ heißt >=15, „über 15“ heißt >15.": "«a partir de 15» significa <code>&gt;=15</code>, «más de 15» significa <code>&gt;15</code>.",
@@ -112,5 +111,18 @@
  "Jede Formel neu schreiben.": "Volver a escribir cada fórmula.",
  "Die Formeln noch einmal nach unten ziehen.": "Arrastrar otra vez las fórmulas hacia abajo.",
  "Die Formeln holen die Grenze aus E2. Ändert sich E2, rechnet Calc alles neu.": "Las fórmulas toman el límite de E2. Si E2 cambia, Calc lo recalcula todo.",
- "Jetzt ändert die Spielleitung die Regel noch einmal: Finale ab 12. Clara hat 12 Punkte – noch steht bei ihr nein. Du änderst nur eine Zelle: E2.": "Ahora los organizadores cambian otra vez la regla: final a partir de 12. Clara tiene 12 puntos – todavía pone nein (no). Solo cambias <strong>una</strong> celda: E2."
+ "Jetzt ändert die Spielleitung die Regel noch einmal: Finale ab 12. Clara hat 12 Punkte – noch steht bei ihr nein. Du änderst nur eine Zelle: E2.": "Ahora los organizadores cambian otra vez la regla: final a partir de 12. Clara tiene 12 puntos – todavía pone nein (no). Solo cambias <strong>una</strong> celda: E2.",
+ "Teil 2 · Nur das Wichtige zeigen": "Parte 2 · Mostrar solo lo importante",
+ "Viele „ok“ machen die Liste unübersichtlich. Bei vollem Akku soll in Spalte C gar nichts stehen – nur „laden!“ fällt auf. Für „nichts“ schreibst du zwei Anführungszeichen ohne etwas dazwischen: \"\". Schreib die Formel in C3 und füll sie nach unten aus.": "Muchos „ok“ hacen la lista difícil de leer. Con la batería llena, en la columna C no debe haber <strong>nada</strong>: solo se ve „laden!“. Para „nada“ escribes dos comillas sin nada en medio: <code>\"\"</code>. Escribe la fórmula en C3 y rellénala hacia abajo.",
+ "\"\" – zwei Anführungszeichen, nichts dazwischen – heißt: nichts anzeigen. Zum Beispiel =WENN(B3<$B$1;\"laden!\";\"\")": "<code>\"\"</code> – dos comillas, nada en medio – significa: <strong>no mostrar nada</strong>. Por ejemplo <code class=\"long\">=WENN(B3&lt;$B$1;\"laden!\";\"\")</code>",
+ "Danach weiter mit Teil 2 unten.": "Después sigue con la parte 2 abajo.",
+ "Tippe in C3 die Formel. Tipp: =WENN(B3<$B$1;\"laden!\";…) – und für „nichts“ zwei Anführungszeichen.": "Escribe la fórmula en C3. Pista: <code>=WENN(B3&lt;$B$1;\"laden!\";…)</code> – y para „nada“ dos comillas.",
+ "C3 zeigt {}. Prüfe Anführungszeichen, Klammern und Semikolons: =WENN(B3<$B$1;\"laden!\";\"\")": "C3 muestra {}. Comprueba las comillas, los paréntesis y los puntos y coma: <code>=WENN(B3&lt;$B$1;\"laden!\";\"\")</code>",
+ "Zwischen deinen Anführungszeichen steht ein Leerzeichen. Für „nichts“ schreibst du sie direkt hintereinander: \"\"": "Entre tus comillas hay un espacio. Para „nada“ las escribes una justo detrás de otra: <code>\"\"</code>",
+ "Im Sonst-Teil steht noch „ok“. Ersetze es durch zwei Anführungszeichen ohne etwas dazwischen: \"\"": "En la parte Sonst todavía pone „ok“. Cámbialo por dos comillas sin nada en medio: <code>\"\"</code>",
+ "Lea hat 15 %. Bei ihr soll „laden!“ erscheinen. Prüfe Vergleichszeichen und Reihenfolge von Dann und Sonst.": "Lea tiene un 15 %. Para ella debe aparecer „laden!“. Comprueba el signo de comparación y el orden de Dann y Sonst.",
+ "Klick C4 an: Aus B1 wurde B2. Setz den Anker: $B$1": "Haz clic en C4: B1 se ha convertido en B2. Pon el ancla: <code>$B$1</code>",
+ "✔ Stark! Jetzt fallen nur noch Lea und Ali auf. \"\" heißt: nichts anzeigen.": "✔ ¡Genial! Ahora solo se ven Lea y Ali. <code>\"\"</code> significa: no mostrar nada.",
+ "3 Akku-Check 7 Min": "<span class=\"step-no\">3</span> Control de batería <span class=\"chip\">7 min</span>",
+ "5 Jetzt in LibreOffice Calc 13 Min": "<span class=\"step-no\">5</span> Ahora en LibreOffice Calc <span class=\"chip\">13 min</span>"
 }

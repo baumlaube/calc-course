@@ -15,7 +15,6 @@
  "über / unter": "mbi / nën",
  "gleich / ungleich": "i barabartë / jo i barabartë",
  "Text steht in \"Anführungszeichen\". Zahlen und Zellen ohne.": "Teksti në <code>\"Anführungszeichen\"</code> (thonjëza). Numrat dhe qelizat pa to.",
- "3 Akku-Check 5 Min": "<span class=\"step-no\">3</span> Kontrolli i baterisë <span class=\"chip\">5 min</span>",
  "=WENN(Frage; Dann; Sonst) – z. B. =WENN(B5>=$B$2;\"bestanden\";\"nicht bestanden\")": "<code>=WENN(Frage; Dann; Sonst)</code> (pyetje; atëherë; përndryshe) – p.sh. <code class=\"long\">=WENN(B5&gt;=$B$2;\"bestanden\";\"nicht bestanden\")</code>",
  "Vergleiche: > größer · < kleiner · >= mindestens · <= höchstens · = gleich · <> ungleich": "Krahasimet: <code>&gt;</code> më i madh · <code>&lt;</code> më i vogël · <code>&gt;=</code> të paktën · <code>&lt;=</code> më së shumti · <code>=</code> i barabartë · <code>&lt;&gt;</code> jo i barabartë",
  "„ab 15“ heißt >=15, „über 15“ heißt >15.": "„nga 15” do të thotë <code>&gt;=15</code>, „mbi 15” do të thotë <code>&gt;15</code>.",
@@ -112,5 +111,18 @@
  "Jede Formel neu schreiben.": "Ta rishkruash çdo formulë.",
  "Die Formeln noch einmal nach unten ziehen.": "T'i tërheqësh formulat sërish poshtë.",
  "Die Formeln holen die Grenze aus E2. Ändert sich E2, rechnet Calc alles neu.": "Formulat e marrin kufirin nga E2. Kur ndryshon E2, Calc i rillogarit të gjitha.",
- "Jetzt ändert die Spielleitung die Regel noch einmal: Finale ab 12. Clara hat 12 Punkte – noch steht bei ihr nein. Du änderst nur eine Zelle: E2.": "Tani organizatorët e ndryshojnë rregullin edhe një herë: finalja nga 12. Klara ka 12 pikë – te ajo ende shkruhet nein (jo). Ti ndryshon vetëm <strong>një</strong> qelizë: E2."
+ "Jetzt ändert die Spielleitung die Regel noch einmal: Finale ab 12. Clara hat 12 Punkte – noch steht bei ihr nein. Du änderst nur eine Zelle: E2.": "Tani organizatorët e ndryshojnë rregullin edhe një herë: finalja nga 12. Klara ka 12 pikë – te ajo ende shkruhet nein (jo). Ti ndryshon vetëm <strong>një</strong> qelizë: E2.",
+ "Teil 2 · Nur das Wichtige zeigen": "Pjesa 2 · Trego vetëm atë që është e rëndësishme",
+ "Viele „ok“ machen die Liste unübersichtlich. Bei vollem Akku soll in Spalte C gar nichts stehen – nur „laden!“ fällt auf. Für „nichts“ schreibst du zwei Anführungszeichen ohne etwas dazwischen: \"\". Schreib die Formel in C3 und füll sie nach unten aus.": "Shumë „ok” e bëjnë listën të vështirë për t'u lexuar. Kur bateria është plot, në kolonën C të mos ketë <strong>asgjë</strong> – vetëm „laden!” bie në sy. Për „asgjë” shkruan dy thonjëza pa asgjë mes tyre: <code>\"\"</code>. Shkruaj formulën në C3 dhe mbushe poshtë.",
+ "\"\" – zwei Anführungszeichen, nichts dazwischen – heißt: nichts anzeigen. Zum Beispiel =WENN(B3<$B$1;\"laden!\";\"\")": "<code>\"\"</code> – dy thonjëza, asgjë mes tyre – do të thotë: <strong>mos trego asgjë</strong>. Për shembull <code class=\"long\">=WENN(B3&lt;$B$1;\"laden!\";\"\")</code>",
+ "Danach weiter mit Teil 2 unten.": "Pastaj vazhdo me pjesën 2 më poshtë.",
+ "Tippe in C3 die Formel. Tipp: =WENN(B3<$B$1;\"laden!\";…) – und für „nichts“ zwei Anführungszeichen.": "Shkruaj formulën në C3. Këshillë: <code>=WENN(B3&lt;$B$1;\"laden!\";…)</code> – dhe për „asgjë” dy thonjëza.",
+ "C3 zeigt {}. Prüfe Anführungszeichen, Klammern und Semikolons: =WENN(B3<$B$1;\"laden!\";\"\")": "C3 tregon {}. Kontrollo thonjëzat, kllapat dhe pikëpresjet: <code>=WENN(B3&lt;$B$1;\"laden!\";\"\")</code>",
+ "Zwischen deinen Anführungszeichen steht ein Leerzeichen. Für „nichts“ schreibst du sie direkt hintereinander: \"\"": "Mes thonjëzave të tua ka një hapësirë. Për „asgjë” i shkruan menjëherë njëra pas tjetrës: <code>\"\"</code>",
+ "Im Sonst-Teil steht noch „ok“. Ersetze es durch zwei Anführungszeichen ohne etwas dazwischen: \"\"": "Në pjesën Sonst ende shkruan „ok”. Zëvendësoje me dy thonjëza pa asgjë mes tyre: <code>\"\"</code>",
+ "Lea hat 15 %. Bei ihr soll „laden!“ erscheinen. Prüfe Vergleichszeichen und Reihenfolge von Dann und Sonst.": "Lea ka 15 %. Te ajo duhet të dalë „laden!”. Kontrollo shenjën e krahasimit dhe radhën e Dann dhe Sonst.",
+ "Klick C4 an: Aus B1 wurde B2. Setz den Anker: $B$1": "Kliko C4: B1 u bë B2. Vendos spirancën: <code>$B$1</code>",
+ "✔ Stark! Jetzt fallen nur noch Lea und Ali auf. \"\" heißt: nichts anzeigen.": "✔ Shkëlqyeshëm! Tani bien në sy vetëm Lea dhe Ali. <code>\"\"</code> do të thotë: mos trego asgjë.",
+ "3 Akku-Check 7 Min": "<span class=\"step-no\">3</span> Kontrolli i baterisë <span class=\"chip\">7 min</span>",
+ "5 Jetzt in LibreOffice Calc 13 Min": "<span class=\"step-no\">5</span> Tani në LibreOffice Calc <span class=\"chip\">13 min</span>"
 }

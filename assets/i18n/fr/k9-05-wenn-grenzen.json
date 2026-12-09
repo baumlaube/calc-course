@@ -15,7 +15,6 @@
  "über / unter": "plus de / moins de",
  "gleich / ungleich": "égal / différent",
  "Text steht in \"Anführungszeichen\". Zahlen und Zellen ohne.": "Le texte se met entre <code>\"Anführungszeichen\"</code> (guillemets). Les nombres et les cellules, sans.",
- "3 Akku-Check 5 Min": "<span class=\"step-no\">3</span> Contrôle de batterie <span class=\"chip\">5 min</span>",
  "=WENN(Frage; Dann; Sonst) – z. B. =WENN(B5>=$B$2;\"bestanden\";\"nicht bestanden\")": "<code>=WENN(Frage; Dann; Sonst)</code> (question ; alors ; sinon) – p. ex. <code class=\"long\">=WENN(B5&gt;=$B$2;\"bestanden\";\"nicht bestanden\")</code>",
  "Vergleiche: > größer · < kleiner · >= mindestens · <= höchstens · = gleich · <> ungleich": "Comparaisons : <code>&gt;</code> plus grand · <code>&lt;</code> plus petit · <code>&gt;=</code> au moins · <code>&lt;=</code> au plus · <code>=</code> égal · <code>&lt;&gt;</code> différent",
  "„ab 15“ heißt >=15, „über 15“ heißt >15.": "« à partir de 15 » veut dire <code>&gt;=15</code>, « plus de 15 » veut dire <code>&gt;15</code>.",
@@ -112,5 +111,18 @@
  "Jede Formel neu schreiben.": "Réécrire chaque formule.",
  "Die Formeln noch einmal nach unten ziehen.": "Tirer encore une fois les formules vers le bas.",
  "Die Formeln holen die Grenze aus E2. Ändert sich E2, rechnet Calc alles neu.": "Les formules prennent la limite dans E2. Si E2 change, Calc recalcule tout.",
- "Jetzt ändert die Spielleitung die Regel noch einmal: Finale ab 12. Clara hat 12 Punkte – noch steht bei ihr nein. Du änderst nur eine Zelle: E2.": "Maintenant les organisateurs changent encore la règle : finale à partir de 12. Clara a 12 points – chez elle, il y a encore nein (non). Tu ne changes qu'<strong>une</strong> cellule : E2."
+ "Jetzt ändert die Spielleitung die Regel noch einmal: Finale ab 12. Clara hat 12 Punkte – noch steht bei ihr nein. Du änderst nur eine Zelle: E2.": "Maintenant les organisateurs changent encore la règle : finale à partir de 12. Clara a 12 points – chez elle, il y a encore nein (non). Tu ne changes qu'<strong>une</strong> cellule : E2.",
+ "Teil 2 · Nur das Wichtige zeigen": "Partie 2 · Montrer seulement l'important",
+ "Viele „ok“ machen die Liste unübersichtlich. Bei vollem Akku soll in Spalte C gar nichts stehen – nur „laden!“ fällt auf. Für „nichts“ schreibst du zwei Anführungszeichen ohne etwas dazwischen: \"\". Schreib die Formel in C3 und füll sie nach unten aus.": "Beaucoup de „ok“ rendent la liste difficile à lire. Avec une batterie pleine, la colonne C ne doit <strong>rien</strong> afficher – seul „laden!“ se voit. Pour „rien“, tu écris deux guillemets sans rien entre eux : <code>\"\"</code>. Écris la formule en C3 et remplis vers le bas.",
+ "\"\" – zwei Anführungszeichen, nichts dazwischen – heißt: nichts anzeigen. Zum Beispiel =WENN(B3<$B$1;\"laden!\";\"\")": "<code>\"\"</code> – deux guillemets, rien entre eux – veut dire : <strong>ne rien afficher</strong>. Par exemple <code class=\"long\">=WENN(B3&lt;$B$1;\"laden!\";\"\")</code>",
+ "Danach weiter mit Teil 2 unten.": "Ensuite, continue avec la partie 2 plus bas.",
+ "Tippe in C3 die Formel. Tipp: =WENN(B3<$B$1;\"laden!\";…) – und für „nichts“ zwei Anführungszeichen.": "Tape la formule en C3. Astuce : <code>=WENN(B3&lt;$B$1;\"laden!\";…)</code> – et pour „rien“ deux guillemets.",
+ "C3 zeigt {}. Prüfe Anführungszeichen, Klammern und Semikolons: =WENN(B3<$B$1;\"laden!\";\"\")": "C3 affiche {}. Vérifie les guillemets, les parenthèses et les points-virgules : <code>=WENN(B3&lt;$B$1;\"laden!\";\"\")</code>",
+ "Zwischen deinen Anführungszeichen steht ein Leerzeichen. Für „nichts“ schreibst du sie direkt hintereinander: \"\"": "Il y a une espace entre tes guillemets. Pour „rien“, tu les écris directement l'un après l'autre : <code>\"\"</code>",
+ "Im Sonst-Teil steht noch „ok“. Ersetze es durch zwei Anführungszeichen ohne etwas dazwischen: \"\"": "Dans la partie Sonst, il y a encore „ok“. Remplace-le par deux guillemets sans rien entre eux : <code>\"\"</code>",
+ "Lea hat 15 %. Bei ihr soll „laden!“ erscheinen. Prüfe Vergleichszeichen und Reihenfolge von Dann und Sonst.": "Lea a 15 %. Chez elle, „laden!“ doit apparaître. Vérifie le signe de comparaison et l'ordre de Dann et Sonst.",
+ "Klick C4 an: Aus B1 wurde B2. Setz den Anker: $B$1": "Clique sur C4 : B1 est devenu B2. Mets l'ancre : <code>$B$1</code>",
+ "✔ Stark! Jetzt fallen nur noch Lea und Ali auf. \"\" heißt: nichts anzeigen.": "✔ Bravo ! Maintenant, seuls Lea et Ali se voient. <code>\"\"</code> veut dire : ne rien afficher.",
+ "3 Akku-Check 7 Min": "<span class=\"step-no\">3</span> Contrôle de batterie <span class=\"chip\">7 min</span>",
+ "5 Jetzt in LibreOffice Calc 13 Min": "<span class=\"step-no\">5</span> Maintenant dans LibreOffice Calc <span class=\"chip\">13 min</span>"
 }

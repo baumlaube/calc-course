@@ -15,7 +15,6 @@
  "über / unter": "iznad / ispod",
  "gleich / ungleich": "jednako / nije jednako",
  "Text steht in \"Anführungszeichen\". Zahlen und Zellen ohne.": "Tekst stoji pod navodnicima: <code>\"Anführungszeichen\"</code>. Brojevi i ćelije bez.",
- "3 Akku-Check 5 Min": "<span class=\"step-no\">3</span> Provjera baterije <span class=\"chip\">5 min</span>",
  "=WENN(Frage; Dann; Sonst) – z. B. =WENN(B5>=$B$2;\"bestanden\";\"nicht bestanden\")": "<code>=WENN(Frage; Dann; Sonst)</code> (pitanje; onda; inače) – npr. <code class=\"long\">=WENN(B5&gt;=$B$2;\"bestanden\";\"nicht bestanden\")</code>",
  "Vergleiche: > größer · < kleiner · >= mindestens · <= höchstens · = gleich · <> ungleich": "Poređenja: <code>&gt;</code> veće · <code>&lt;</code> manje · <code>&gt;=</code> najmanje · <code>&lt;=</code> najviše · <code>=</code> jednako · <code>&lt;&gt;</code> nije jednako",
  "„ab 15“ heißt >=15, „über 15“ heißt >15.": "„od 15“ znači <code>&gt;=15</code>, „iznad 15“ znači <code>&gt;15</code>.",
@@ -111,5 +110,18 @@
  "Jede Formel neu schreiben.": "Ponovo napisati svaku formulu.",
  "Die Formeln noch einmal nach unten ziehen.": "Još jednom povući formule nadolje.",
  "Die Formeln holen die Grenze aus E2. Ändert sich E2, rechnet Calc alles neu.": "Formule uzimaju granicu iz E2. Kad se E2 promijeni, Calc sve ponovo izračuna.",
- "Jetzt ändert die Spielleitung die Regel noch einmal: Finale ab 12. Clara hat 12 Punkte – noch steht bei ihr nein. Du änderst nur eine Zelle: E2.": "Sada organizatori još jednom mijenjaju pravilo: finale od 12. Clara ima 12 bodova – kod nje još piše nein (ne). Mijenjaš samo <strong>jednu</strong> ćeliju: E2."
+ "Jetzt ändert die Spielleitung die Regel noch einmal: Finale ab 12. Clara hat 12 Punkte – noch steht bei ihr nein. Du änderst nur eine Zelle: E2.": "Sada organizatori još jednom mijenjaju pravilo: finale od 12. Clara ima 12 bodova – kod nje još piše nein (ne). Mijenjaš samo <strong>jednu</strong> ćeliju: E2.",
+ "Teil 2 · Nur das Wichtige zeigen": "Dio 2 · Pokaži samo ono što je važno",
+ "Viele „ok“ machen die Liste unübersichtlich. Bei vollem Akku soll in Spalte C gar nichts stehen – nur „laden!“ fällt auf. Für „nichts“ schreibst du zwei Anführungszeichen ohne etwas dazwischen: \"\". Schreib die Formel in C3 und füll sie nach unten aus.": "Mnogo „ok“ čini listu nepreglednom. Kad je baterija puna, u koloni C ne treba stajati <strong>ništa</strong> – upada u oči samo „laden!“. Za „ništa“ pišeš dva navodnika bez ičega između: <code>\"\"</code>. Upiši formulu u C3 i popuni prema dolje.",
+ "\"\" – zwei Anführungszeichen, nichts dazwischen – heißt: nichts anzeigen. Zum Beispiel =WENN(B3<$B$1;\"laden!\";\"\")": "<code>\"\"</code> – dva navodnika, ništa između – znači: <strong>ništa ne prikazuj</strong>. Na primjer <code class=\"long\">=WENN(B3&lt;$B$1;\"laden!\";\"\")</code>",
+ "Danach weiter mit Teil 2 unten.": "Zatim nastavi s dijelom 2 ispod.",
+ "Tippe in C3 die Formel. Tipp: =WENN(B3<$B$1;\"laden!\";…) – und für „nichts“ zwei Anführungszeichen.": "Upiši formulu u C3. Savjet: <code>=WENN(B3&lt;$B$1;\"laden!\";…)</code> – a za „ništa“ dva navodnika.",
+ "C3 zeigt {}. Prüfe Anführungszeichen, Klammern und Semikolons: =WENN(B3<$B$1;\"laden!\";\"\")": "C3 pokazuje {}. Provjeri navodnike, zagrade i tačke-zareze: <code>=WENN(B3&lt;$B$1;\"laden!\";\"\")</code>",
+ "Zwischen deinen Anführungszeichen steht ein Leerzeichen. Für „nichts“ schreibst du sie direkt hintereinander: \"\"": "Između tvojih navodnika je razmak. Za „ništa“ ih pišeš odmah jedan do drugog: <code>\"\"</code>",
+ "Im Sonst-Teil steht noch „ok“. Ersetze es durch zwei Anführungszeichen ohne etwas dazwischen: \"\"": "U dijelu Sonst još piše „ok“. Zamijeni ga s dva navodnika bez ičega između: <code>\"\"</code>",
+ "Lea hat 15 %. Bei ihr soll „laden!“ erscheinen. Prüfe Vergleichszeichen und Reihenfolge von Dann und Sonst.": "Lea ima 15 %. Kod nje se treba pojaviti „laden!“. Provjeri znak za poređenje i redoslijed Dann i Sonst.",
+ "Klick C4 an: Aus B1 wurde B2. Setz den Anker: $B$1": "Klikni na C4: od B1 je postalo B2. Stavi sidro: <code>$B$1</code>",
+ "✔ Stark! Jetzt fallen nur noch Lea und Ali auf. \"\" heißt: nichts anzeigen.": "✔ Super! Sada u oči upadaju samo Lea i Ali. <code>\"\"</code> znači: ništa ne prikazuj.",
+ "3 Akku-Check 7 Min": "<span class=\"step-no\">3</span> Provjera baterije <span class=\"chip\">7 min</span>",
+ "5 Jetzt in LibreOffice Calc 13 Min": "<span class=\"step-no\">5</span> Sada u LibreOffice Calcu <span class=\"chip\">13 min</span>"
 }

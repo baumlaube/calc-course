@@ -15,7 +15,6 @@
  "über / unter": "powyżej / poniżej",
  "gleich / ungleich": "równe / różne",
  "Text steht in \"Anführungszeichen\". Zahlen und Zellen ohne.": "Tekst w <code>\"Anführungszeichen\"</code> (cudzysłów). Liczby i komórki bez.",
- "3 Akku-Check 5 Min": "<span class=\"step-no\">3</span> Sprawdzanie baterii <span class=\"chip\">5 min</span>",
  "=WENN(Frage; Dann; Sonst) – z. B. =WENN(B5>=$B$2;\"bestanden\";\"nicht bestanden\")": "<code>=WENN(Frage; Dann; Sonst)</code> (pytanie; wtedy; w przeciwnym razie) – np. <code class=\"long\">=WENN(B5&gt;=$B$2;\"bestanden\";\"nicht bestanden\")</code>",
  "Vergleiche: > größer · < kleiner · >= mindestens · <= höchstens · = gleich · <> ungleich": "Porównania: <code>&gt;</code> większe · <code>&lt;</code> mniejsze · <code>&gt;=</code> co najmniej · <code>&lt;=</code> najwyżej · <code>=</code> równe · <code>&lt;&gt;</code> różne",
  "„ab 15“ heißt >=15, „über 15“ heißt >15.": "„od 15” znaczy <code>&gt;=15</code>, „powyżej 15” znaczy <code>&gt;15</code>.",
@@ -112,5 +111,18 @@
  "Jede Formel neu schreiben.": "Napisać każdą formułę od nowa.",
  "Die Formeln noch einmal nach unten ziehen.": "Jeszcze raz przeciągnąć formuły w dół.",
  "Die Formeln holen die Grenze aus E2. Ändert sich E2, rechnet Calc alles neu.": "Formuły biorą próg z E2. Gdy E2 się zmienia, Calc wszystko przelicza.",
- "Jetzt ändert die Spielleitung die Regel noch einmal: Finale ab 12. Clara hat 12 Punkte – noch steht bei ihr nein. Du änderst nur eine Zelle: E2.": "Teraz organizatorzy jeszcze raz zmieniają regułę: finał od 12. Clara ma 12 punktów – u niej wciąż jest nein (nie). Zmieniasz tylko <strong>jedną</strong> komórkę: E2."
+ "Jetzt ändert die Spielleitung die Regel noch einmal: Finale ab 12. Clara hat 12 Punkte – noch steht bei ihr nein. Du änderst nur eine Zelle: E2.": "Teraz organizatorzy jeszcze raz zmieniają regułę: finał od 12. Clara ma 12 punktów – u niej wciąż jest nein (nie). Zmieniasz tylko <strong>jedną</strong> komórkę: E2.",
+ "Teil 2 · Nur das Wichtige zeigen": "Część 2 · Pokaż tylko to, co ważne",
+ "Viele „ok“ machen die Liste unübersichtlich. Bei vollem Akku soll in Spalte C gar nichts stehen – nur „laden!“ fällt auf. Für „nichts“ schreibst du zwei Anführungszeichen ohne etwas dazwischen: \"\". Schreib die Formel in C3 und füll sie nach unten aus.": "Dużo „ok” sprawia, że lista jest nieczytelna. Przy pełnej baterii w kolumnie C ma nie być <strong>nic</strong> – w oczy rzuca się tylko „laden!”. Dla „nic” piszesz dwa cudzysłowy bez niczego pomiędzy: <code>\"\"</code>. Wpisz formułę w C3 i wypełnij w dół.",
+ "\"\" – zwei Anführungszeichen, nichts dazwischen – heißt: nichts anzeigen. Zum Beispiel =WENN(B3<$B$1;\"laden!\";\"\")": "<code>\"\"</code> – dwa cudzysłowy, nic pomiędzy – znaczy: <strong>nic nie pokazuj</strong>. Na przykład <code class=\"long\">=WENN(B3&lt;$B$1;\"laden!\";\"\")</code>",
+ "Danach weiter mit Teil 2 unten.": "Potem dalej z częścią 2 poniżej.",
+ "Tippe in C3 die Formel. Tipp: =WENN(B3<$B$1;\"laden!\";…) – und für „nichts“ zwei Anführungszeichen.": "Wpisz formułę w C3. Wskazówka: <code>=WENN(B3&lt;$B$1;\"laden!\";…)</code> – a dla „nic” dwa cudzysłowy.",
+ "C3 zeigt {}. Prüfe Anführungszeichen, Klammern und Semikolons: =WENN(B3<$B$1;\"laden!\";\"\")": "C3 pokazuje {}. Sprawdź cudzysłowy, nawiasy i średniki: <code>=WENN(B3&lt;$B$1;\"laden!\";\"\")</code>",
+ "Zwischen deinen Anführungszeichen steht ein Leerzeichen. Für „nichts“ schreibst du sie direkt hintereinander: \"\"": "Między twoimi cudzysłowami jest spacja. Dla „nic” piszesz je tuż obok siebie: <code>\"\"</code>",
+ "Im Sonst-Teil steht noch „ok“. Ersetze es durch zwei Anführungszeichen ohne etwas dazwischen: \"\"": "W części Sonst jest jeszcze „ok”. Zastąp je dwoma cudzysłowami bez niczego pomiędzy: <code>\"\"</code>",
+ "Lea hat 15 %. Bei ihr soll „laden!“ erscheinen. Prüfe Vergleichszeichen und Reihenfolge von Dann und Sonst.": "Lea ma 15 %. U niej powinno pojawić się „laden!”. Sprawdź znak porównania i kolejność Dann i Sonst.",
+ "Klick C4 an: Aus B1 wurde B2. Setz den Anker: $B$1": "Kliknij C4: B1 zmieniło się w B2. Wstaw kotwicę: <code>$B$1</code>",
+ "✔ Stark! Jetzt fallen nur noch Lea und Ali auf. \"\" heißt: nichts anzeigen.": "✔ Super! Teraz w oczy rzucają się tylko Lea i Ali. <code>\"\"</code> znaczy: nic nie pokazuj.",
+ "3 Akku-Check 7 Min": "<span class=\"step-no\">3</span> Sprawdzanie baterii <span class=\"chip\">7 min</span>",
+ "5 Jetzt in LibreOffice Calc 13 Min": "<span class=\"step-no\">5</span> Teraz w LibreOffice Calc <span class=\"chip\">13 min</span>"
 }

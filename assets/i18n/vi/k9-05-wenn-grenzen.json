@@ -19,7 +19,6 @@
  "über / unter": "trên / dưới",
  "gleich / ungleich": "bằng / khác",
  "Text steht in \"Anführungszeichen\". Zahlen und Zellen ohne.": "Chữ nằm trong <code>\"Anführungszeichen\"</code> (dấu ngoặc kép). Số và ô thì không.",
- "3 Akku-Check 5 Min": "<span class=\"step-no\">3</span> Kiểm tra pin <span class=\"chip\">5 phút</span>",
  "=WENN(Frage; Dann; Sonst) – z. B. =WENN(B5>=$B$2;\"bestanden\";\"nicht bestanden\")": "<code>=WENN(Frage; Dann; Sonst)</code> (câu hỏi; thì; nếu không) – ví dụ <code class=\"long\">=WENN(B5&gt;=$B$2;\"bestanden\";\"nicht bestanden\")</code>",
  "Vergleiche: > größer · < kleiner · >= mindestens · <= höchstens · = gleich · <> ungleich": "So sánh: <code>&gt;</code> lớn hơn · <code>&lt;</code> nhỏ hơn · <code>&gt;=</code> ít nhất · <code>&lt;=</code> nhiều nhất · <code>=</code> bằng · <code>&lt;&gt;</code> khác",
  "„ab 15“ heißt >=15, „über 15“ heißt >15.": "„ab 15“ (từ 15) nghĩa là <code>&gt;=15</code>, „über 15“ (trên 15) nghĩa là <code>&gt;15</code>.",
@@ -112,5 +111,18 @@
  "Jede Formel neu schreiben.": "Viết lại từng công thức.",
  "Die Formeln noch einmal nach unten ziehen.": "Kéo các công thức xuống lần nữa.",
  "Die Formeln holen die Grenze aus E2. Ändert sich E2, rechnet Calc alles neu.": "Các công thức lấy mốc từ E2. Khi E2 đổi, Calc tính lại tất cả.",
- "Jetzt ändert die Spielleitung die Regel noch einmal: Finale ab 12. Clara hat 12 Punkte – noch steht bei ihr nein. Du änderst nur eine Zelle: E2.": "Bây giờ ban tổ chức đổi luật một lần nữa: vào chung kết từ 12. Clara có 12 điểm – ở bạn ấy vẫn là nein (không). Bạn chỉ đổi <strong>một</strong> ô: E2."
+ "Jetzt ändert die Spielleitung die Regel noch einmal: Finale ab 12. Clara hat 12 Punkte – noch steht bei ihr nein. Du änderst nur eine Zelle: E2.": "Bây giờ ban tổ chức đổi luật một lần nữa: vào chung kết từ 12. Clara có 12 điểm – ở bạn ấy vẫn là nein (không). Bạn chỉ đổi <strong>một</strong> ô: E2.",
+ "Teil 2 · Nur das Wichtige zeigen": "Phần 2 · Chỉ hiện điều quan trọng",
+ "Viele „ok“ machen die Liste unübersichtlich. Bei vollem Akku soll in Spalte C gar nichts stehen – nur „laden!“ fällt auf. Für „nichts“ schreibst du zwei Anführungszeichen ohne etwas dazwischen: \"\". Schreib die Formel in C3 und füll sie nach unten aus.": "Quá nhiều „ok“ làm danh sách khó nhìn. Khi pin đầy, cột C <strong>không được có gì cả</strong> – chỉ „laden!“ nổi bật. Để có „không có gì“, bạn viết hai dấu ngoặc kép, ở giữa không có gì: <code>\"\"</code>. Hãy viết công thức vào C3 và điền xuống dưới.",
+ "\"\" – zwei Anführungszeichen, nichts dazwischen – heißt: nichts anzeigen. Zum Beispiel =WENN(B3<$B$1;\"laden!\";\"\")": "<code>\"\"</code> – hai dấu ngoặc kép, ở giữa không có gì – nghĩa là: <strong>không hiện gì</strong>. Ví dụ <code class=\"long\">=WENN(B3&lt;$B$1;\"laden!\";\"\")</code>",
+ "Danach weiter mit Teil 2 unten.": "Sau đó tiếp tục với phần 2 ở dưới.",
+ "Tippe in C3 die Formel. Tipp: =WENN(B3<$B$1;\"laden!\";…) – und für „nichts“ zwei Anführungszeichen.": "Hãy gõ công thức vào C3. Mẹo: <code>=WENN(B3&lt;$B$1;\"laden!\";…)</code> – và để „không có gì“ thì dùng hai dấu ngoặc kép.",
+ "C3 zeigt {}. Prüfe Anführungszeichen, Klammern und Semikolons: =WENN(B3<$B$1;\"laden!\";\"\")": "C3 hiện {}. Hãy kiểm tra dấu ngoặc kép, dấu ngoặc và dấu chấm phẩy: <code>=WENN(B3&lt;$B$1;\"laden!\";\"\")</code>",
+ "Zwischen deinen Anführungszeichen steht ein Leerzeichen. Für „nichts“ schreibst du sie direkt hintereinander: \"\"": "Giữa hai dấu ngoặc kép của bạn có một dấu cách. Để „không có gì“ bạn viết chúng sát nhau: <code>\"\"</code>",
+ "Im Sonst-Teil steht noch „ok“. Ersetze es durch zwei Anführungszeichen ohne etwas dazwischen: \"\"": "Trong phần Sonst vẫn còn „ok“. Hãy thay nó bằng hai dấu ngoặc kép, ở giữa không có gì: <code>\"\"</code>",
+ "Lea hat 15 %. Bei ihr soll „laden!“ erscheinen. Prüfe Vergleichszeichen und Reihenfolge von Dann und Sonst.": "Lea có 15 %. Ở bạn ấy phải hiện „laden!“. Hãy kiểm tra dấu so sánh và thứ tự của Dann và Sonst.",
+ "Klick C4 an: Aus B1 wurde B2. Setz den Anker: $B$1": "Bấm vào C4: B1 đã thành B2. Hãy đặt neo: <code>$B$1</code>",
+ "✔ Stark! Jetzt fallen nur noch Lea und Ali auf. \"\" heißt: nichts anzeigen.": "✔ Giỏi lắm! Bây giờ chỉ còn Lea và Ali nổi bật. <code>\"\"</code> nghĩa là: không hiện gì.",
+ "3 Akku-Check 7 Min": "<span class=\"step-no\">3</span> Kiểm tra pin <span class=\"chip\">7 phút</span>",
+ "5 Jetzt in LibreOffice Calc 13 Min": "<span class=\"step-no\">5</span> Bây giờ trong LibreOffice Calc <span class=\"chip\">13 phút</span>"
 }
