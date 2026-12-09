@@ -28,6 +28,8 @@
 <script src="../assets/minicalc.js?v=d00ff4ebbc" defer></script>
 <script src="../assets/wdh.js?v=19324350c9" defer></script>
 <script src="../assets/register.js?v=e46f72aaa0" defer></script>
+<script src="../assets/anim.js?v=16110f5e06" defer></script>
+<script src="../assets/spiel.js?v=a96a004aa5" defer></script>
 <script src="../assets/stufen.js?v=e1bdec1838" defer></script>
 </head>
 <body>
@@ -62,7 +64,6 @@
       <span class="chip">⏱ ca. 37 Minuten</span>
       <span class="chip">Teil 1 von 3 zu WENN</span>
     </div>
-    <p class="erklaerung">Mit <code>WENN</code> stellt Calc eine Frage. Die Antwort ist Ja oder Nein. Je nach Antwort zeigt Calc etwas anderes, zum Beispiel „bestanden“ oder „nicht bestanden“. Du lernst <code>WENN</code> in kleinen Schritten.</p>
   </section>
 
   <!-- Calc-Wörter: kleine Wortliste (DaZ) -->
@@ -84,17 +85,10 @@
 
   <!-- Lernschritte als Register (register.js) -->
   <div id="lernen">
-  <!-- 0 · Weißt du noch? -->
-  <section class="card wdh" id="wdh" data-tab="Weißt du noch?" data-wait>
-    <h2><span class="step-no">↺</span> Weißt du noch? <span class="chip">2 Min</span></h2>
-    <p class="lead">Zwei Aufgaben zu früheren Bausteinen. Ohne Nachschauen!</p>
-    <div id="wdh-box"></div>
-  </section>
-
-  <!-- 1 · Vorhersage -->
-  <section class="card" id="problem" data-tab="Das Problem" data-wait>
-    <h2><span class="step-no">1</span> Das Problem <span class="chip">5 Min</span></h2>
-    <p class="lead">In B2 steht diese Formel. Du musst nichts eintippen.</p>
+  <!-- 1 · Einstieg mit Vorhersage -->
+  <section class="card" id="problem" data-tab="Start" data-wait>
+    <h2><span class="step-no">1</span> Busticket <span class="chip">3 Min</span></h2>
+    <p class="lead">🚌 Umfrage in der Klasse: Wie kommst du zur Schule? Wer mit dem Bus fährt, bekommt ein Busticket. Calc soll das selbst herausfinden. In B2 steht diese Formel. Du musst nichts eintippen.</p>
     <div class="bild-wrap" id="bild1"></div>
     <div id="calc1" hidden></div>
     <p><strong>Überleg:</strong> Was zeigt Calc in B2, wenn man Enter drückt?</p>
@@ -104,15 +98,20 @@
       <button type="button" class="choice" data-v="bus">Bus</button>
     </div>
     <p class="fb" id="fb1" aria-live="polite"></p>
+    <p class="note">🏁 Heute stellst du Calc mit <code>WENN</code> eine Frage – und Calc antwortet selbst. Am Ende des Lernblocks wartet ein Minispiel auf dich.</p>
+  </section>
+
+  <!-- 0 · Weißt du noch? -->
+  <section class="card wdh" id="wdh" data-tab="Weißt du noch?" data-wait>
+    <h2><span class="step-no">↺</span> Weißt du noch? <span class="chip">2 Min</span></h2>
+    <p class="lead">Zwei Aufgaben zu früheren Bausteinen. Ohne Nachschauen!</p>
+    <div id="wdh-box"></div>
   </section>
 
   <!-- 2 · Erklärung -->
-  <section class="card" id="erklaerung" data-tab="Ja/Nein-Frage">
-    <h2><span class="step-no">2</span> WENN ist eine Ja/Nein-Frage <span class="chip">7 Min</span></h2>
-    <figure class="video">
-      <video controls playsinline muted preload="metadata" src="../videos/k9-03-wenn.mp4"></video>
-      <figcaption><strong>Kurzvideo:</strong> Die erste WENN-Formel</figcaption>
-    </figure>
+  <section class="card" id="erklaerung" data-tab="Ja/Nein-Frage" data-wait>
+    <h2><span class="step-no">2</span> WENN ist eine Ja/Nein-Frage <span class="chip">6 Min</span></h2>
+    <div id="anim1"></div>
     <div class="rule"><code class="long">=WENN(Frage;"Ja";"Nein")</code><br>Calc stellt eine Frage. Die Antwort ist nur <strong>Ja</strong> oder <strong>Nein</strong>.</div>
 
     <h3 class="sub">Formel-Baukasten</h3>
@@ -152,7 +151,7 @@
 
   <!-- 3 · Ausprobieren -->
   <section class="card" id="ausprobieren" data-tab="Training" data-wait>
-    <h2><span class="step-no">3</span> Frage-Training in 4 Stufen <span class="chip">8 Min</span></h2>
+    <h2><span class="step-no">3</span> Frage-Training in 4 Stufen <span class="chip">7 Min</span></h2>
     <div id="calc2"></div>
     <p class="fb" id="fb2" aria-live="polite"></p>
     <details class="spicker" open>
@@ -170,15 +169,27 @@
   <!-- 4 · Kurz-Check -->
   <section class="card" id="check" data-tab="Kurz-Check" data-wait>
     <h2><span class="step-no">4</span> Kurz-Check <span class="chip">3 Min</span></h2>
-    <p class="lead">Vier Fragen. Hast du es verstanden? Dann geht es weiter in Calc.</p>
+    <p class="lead">Vier Fragen. Hast du es verstanden? Dann wartet das Minispiel.</p>
     <div id="quiz"></div>
+  </section>
+
+  <!-- ★ · Belohnung -->
+  <section class="card" id="spiel" data-tab="Spiel">
+    <h2><span class="step-no">★</span> Minispiel <span class="chip">5 Min</span></h2>
+    <p class="lead">Geschafft! Du hast <strong>5 Minuten</strong> Spielzeit. Danach geht es in Calc weiter.</p>
+    <div id="spiel1"></div>
   </section>
   </div>
 
   <!-- 5 · In Calc: Pflicht, Plus, Freiwillig – jede Aufgabe eine Datei -->
   <section class="card calc-block" id="ueben">
-    <h2><span class="step-no">5</span> Jetzt in LibreOffice Calc <span class="chip">12 Min</span></h2>
+    <h2><span class="step-no">5</span> Jetzt in LibreOffice Calc <span class="chip">11 Min</span></h2>
     <p class="lead">Jede Aufgabe ist eine eigene Datei. Oben in der Datei steht <strong>✔ FERTIG!</strong>, wenn alles stimmt. Zeig es deiner Lehrkraft.</p>
+    <h3 class="sub">🎬 So geht es in Calc</h3>
+    <figure class="video">
+      <video controls playsinline muted preload="metadata" src="../videos/k9-03-wenn.mp4"></video>
+      <figcaption><strong>Kurzvideo:</strong> Die erste WENN-Formel</figcaption>
+    </figure>
     <h3 class="sub"><span class="badge basis">Pflicht</span> Das machen alle</h3>
     <div class="dl">
       <a href="../downloads/k9-03-wenn-1.ods" download>
@@ -292,6 +303,32 @@ document.addEventListener("DOMContentLoaded", () => {
       T("Schau oben: In der Zelle steht das Ergebnis, in der Eingabezeile die Formel."), b.dataset.v === "ja" ? "ok" : "hint");
   });
 
+  /* ---------- 2 · Erklär-Animation an derselben Schulweg-Tabelle ---------- */
+  Anim(document.getElementById("anim1"), {
+    calc: { cols: 2, rows: 5, cells: Object.assign({}, cells1, { A4: "Bus", A5: "zu Fuß" }),
+            styles: { A1: "head", B1: "head" }, select: "B2" },
+    intro: "Schau zu: So schreibst du deine erste WENN-Formel. Klick auf Start.",
+    steps: [
+      { say: "Drei Teile, getrennt durch <code>;</code> – die Frage: Steht in A2 „Bus“? Dann die Antwort bei Ja, dann die Antwort bei Nein.",
+        run: async (h) => { await h.type("B2", '=WENN(A2="Bus";"Ja";"Nein")'); } },
+      { say: "Nach unten ausfüllen: Calc stellt die Frage in jeder Zeile neu. Was zeigen B3 bis B5?",
+        run: async (h) => { await h.fill("B2", ["B3", "B4", "B5"]); } },
+      { say: "Nur bei Bus kommt <strong>Ja</strong>. Bei Fahrrad und zu Fuß: <strong>Nein</strong>.",
+        run: async (h) => { h.flash(["B2", "B4"]); await h.wait(600); } },
+      { say: "Statt Ja und Nein darf jeder Text stehen. Schau auf Spalte B: noch Ja und Nein.", knopf: "✎ Ändern ▶",
+        run: async (h) => { h.select("B2"); h.mark(["B2", "B3", "B4", "B5"]); } },
+      { say: "Jetzt sagt Calc gleich, was zu tun ist: <strong>Ticket</strong> oder <strong>kein Ticket</strong>.",
+        run: async (h) => { await h.wait(500); await h.type("B2", '=WENN(A2="Bus";"Ticket";"kein Ticket")'); await h.fill("B2", ["B3", "B4", "B5"]); } },
+      { say: "Was passiert ohne Anführungszeichen um Bus? Schau auf B2: noch steht dort Ticket.", knopf: "✎ Ändern ▶",
+        run: async (h) => { h.select("B2"); h.mark(["B2"]); } },
+      { say: "<code>#NAME?</code>: Ohne Anführungszeichen hält Calc Bus für einen Namen, den es nicht kennt.", knopf: "✎ Reparieren ▶",
+        run: async (h) => { await h.wait(500); await h.type("B2", '=WENN(A2=Bus;"Ticket";"kein Ticket")'); await h.wait(600); } },
+      { say: "Mit Anführungszeichen klappt es wieder. Merke: Text in einer Formel steht immer in <code>\"Anführungszeichen\"</code>.",
+        run: async (h) => { await h.type("B2", '=WENN(A2="Bus";"Ticket";"kein Ticket")'); } },
+    ],
+    onDone: () => Register.done("erklaerung"),
+  });
+
   /* ---------- 2 · Formel-Baukasten ---------- */
   const calcBau = new MiniCalc(document.getElementById("calcBau"), {
     cols: 2, rows: 4,
@@ -342,7 +379,7 @@ document.addEventListener("DOMContentLoaded", () => {
   ], { onDone: () => Register.done("ausprobieren") });
 
   /* ---------- 5 · Quiz ---------- */
-  quiz(document.getElementById("quiz"), [
+  const check = [
     { q: "In A5 steht Katze. Was zeigt <code>=WENN(A5=\"Hund\";\"Ja\";\"Nein\")</code>?",
       options: ["Ja", "Nein", "Katze"], right: 1,
       why: "Die Frage ist: Steht in A5 Hund? Nein – dort steht Katze.",
@@ -359,7 +396,26 @@ document.addEventListener("DOMContentLoaded", () => {
       options: ["Regnet es?", "Ist A5 leer?", "Ist das Wetter NICHT Regen?"], right: 2,
       why: "<> heißt ungleich. Bei Sonne kommt also Ja, bei Regen Nein.",
       miss: ["Genau umgedreht.", "Leer heißt <code>A5=\"\"</code>.", null] },
-  ], { onDone: () => Register.done("check") });
+  ];
+  quiz(document.getElementById("quiz"), check, { onDone: () => Register.done("check") });
+
+  /* ---------- ★ · Minispiel als Belohnung ---------- */
+  // Rettungsfragen: der Kurz-Check plus neue Fragen zur Lektion
+  const rettung = check.concat([
+    { q: "In A2 steht Bus. Was zeigt <code>=WENN(A2=\"Bus\";\"Ja\";\"Nein\")</code>?",
+      options: ["Ja", "Nein", "Bus"], right: 0,
+      why: "Die Frage stimmt: In A2 steht Bus. Also kommt die Antwort bei Ja." },
+    { q: "Welches Zeichen trennt die drei Teile von WENN?",
+      options: ["<code>;</code>", "<code>:</code>", "<code>,</code>"], right: 0,
+      why: "Im deutschen Calc trennt das Semikolon die Teile: Frage; Ja-Antwort; Nein-Antwort." },
+    { q: "Welches Zeichen heißt „nicht gleich“?",
+      options: ["<code>&lt;&gt;</code>", "<code>&gt;=</code>", "<code>=</code>"], right: 0,
+      why: "&lt;&gt; heißt ungleich: kleiner oder größer, nur nicht gleich." },
+    { q: "In A3 steht 12. Was zeigt <code>=WENN(A3&gt;=12;\"Ja\";\"Nein\")</code>?",
+      options: ["Ja", "Nein", "12"], right: 0,
+      why: "&gt;= heißt mindestens. 12 ist mindestens 12 – die Grenze zählt mit." },
+  ]);
+  Spiel(document.getElementById("spiel1"), { key: "k9-03", minuten: 5, nachfuellen: "check", after: "ueben", fragen: rettung });
 
 });
 </script>
