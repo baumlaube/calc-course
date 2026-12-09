@@ -108,5 +108,8 @@
  "Damit die Formel kürzer ist.": "Da formula bude kraća.",
  "Mit Zellen holt sich die Formel immer die aktuelle Zahl.": "S ćelijama formula uvijek uzima trenutni broj.",
  "Die Hefte werden teurer: 2,00 € statt 1,50 €. Schau auf D2 – noch steht dort 4,50 €.": "Sveske poskupljuju: 2,00 € umjesto 1,50 €. Pogledaj D2 – tamo još piše 4,50 €.",
- "C2 ist geändert. D2 rechnet von selbst neu – 6,00 €. 🎉": "C2 je promijenjena. D2 sama ponovo računa – 6,00 €. 🎉"
+ "C2 ist geändert. D2 rechnet von selbst neu – 6,00 €. 🎉": "C2 je promijenjena. D2 sama ponovo računa – 6,00 €. 🎉",
+ "Calc zeigt #WERT!? Dann steht in einer Zelle Text statt einer Zahl, z. B. 2 Euro. Nur die Zahl tippen.": "Calc pokazuje <code>#WERT!</code>? Onda je u ćeliji tekst umjesto broja, npr. <code>2 Euro</code>. Upiši samo broj.",
+ "{} zeigt #WERT!: Calc soll mit Text rechnen. Steht in einer Zelle ein Wort, z. B. „2 Euro“? Dann nur die Zahl tippen.": "{} pokazuje <strong>#WERT!</strong>: Calc treba računati s tekstom. Ima li u ćeliji riječ, npr. „2 Euro“? Onda upiši samo broj.",
+ "D2 zeigt #WERT!: In C2 steht jetzt Text, z. B. mit € oder Euro. Mit Text kann Calc nicht rechnen. Tippe nur die Zahl 2 – das € kommt vom Format.": "D2 pokazuje <strong>#WERT!</strong>: u C2 je sada tekst, npr. sa € ili Euro. Calc ne može računati s tekstom. Upiši samo broj <code>2</code> – znak € dolazi od formata."
 }

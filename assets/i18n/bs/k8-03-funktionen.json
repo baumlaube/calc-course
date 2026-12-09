@@ -131,5 +131,7 @@
  "Die richtige Summe": "Tačan zbir",
  "Den Namen SUMM kennt Calc nicht. Das heißt: Tippfehler im Funktionsnamen.": "Calc ne poznaje ime SUMM. To znači: greška u kucanju imena funkcije.",
  "Am Mittwoch läufst du noch eine Runde: 6.900 statt 4.900. Schau auf die vier Ergebnisse in B7 bis B10.": "U srijedu hodaš još jedan krug: 6.900 umjesto 4.900. Pogledaj četiri rezultata u B7 do B10.",
- "B4 ist geändert. Alle vier Formeln rechnen von selbst neu. 🎉": "B4 je promijenjena. Sve četiri formule same ponovo računaju. 🎉"
+ "B4 ist geändert. Alle vier Formeln rechnen von selbst neu. 🎉": "B4 je promijenjena. Sve četiri formule same ponovo računaju. 🎉",
+ "Calc zeigt #NAME?? Dann kennt Calc den Namen nicht – meist ein Tippfehler, z. B. =SUMM(…) statt =SUMME(…).": "Calc pokazuje <code>#NAME?</code>? Onda Calc ne poznaje to ime – obično greška u pisanju, npr. <code>=SUMM(…)</code> umjesto <code>=SUMME(…)</code>.",
+ "{} zeigt #NAME?: Diesen Namen kennt Calc nicht – ein Tippfehler. Die Funktion heißt {}.": "{} pokazuje <strong>#NAME?</strong>: Calc ne poznaje ovo ime – greška u pisanju. Funkcija se zove <code>{}</code>."
 }

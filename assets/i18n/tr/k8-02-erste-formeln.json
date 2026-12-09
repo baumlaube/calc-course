@@ -112,5 +112,8 @@
  "Damit die Formel kürzer ist.": "Formül daha kısa olsun diye.",
  "Mit Zellen holt sich die Formel immer die aktuelle Zahl.": "Hücrelerle formül her zaman güncel sayıyı alır.",
  "Die Hefte werden teurer: 2,00 € statt 1,50 €. Schau auf D2 – noch steht dort 4,50 €.": "Defterler pahalanıyor: 1,50 € yerine 2,00 €. D2'ye bak – orada hâlâ 4,50 € yazıyor.",
- "C2 ist geändert. D2 rechnet von selbst neu – 6,00 €. 🎉": "C2 değişti. D2 kendiliğinden yeniden hesaplar – 6,00 €. 🎉"
+ "C2 ist geändert. D2 rechnet von selbst neu – 6,00 €. 🎉": "C2 değişti. D2 kendiliğinden yeniden hesaplar – 6,00 €. 🎉",
+ "Calc zeigt #WERT!? Dann steht in einer Zelle Text statt einer Zahl, z. B. 2 Euro. Nur die Zahl tippen.": "Calc <code>#WERT!</code> mı gösteriyor? O zaman bir hücrede sayı yerine metin var, ör. <code>2 Euro</code>. Sadece sayıyı yaz.",
+ "{} zeigt #WERT!: Calc soll mit Text rechnen. Steht in einer Zelle ein Wort, z. B. „2 Euro“? Dann nur die Zahl tippen.": "{} <strong>#WERT!</strong> gösteriyor: Calc metinle hesap yapmak zorunda kalıyor. Bir hücrede kelime mi var, ör. „2 Euro“? O zaman sadece sayıyı yaz.",
+ "D2 zeigt #WERT!: In C2 steht jetzt Text, z. B. mit € oder Euro. Mit Text kann Calc nicht rechnen. Tippe nur die Zahl 2 – das € kommt vom Format.": "D2 <strong>#WERT!</strong> gösteriyor: C2'de artık metin var, ör. € veya Euro ile. Calc metinle hesap yapamaz. Sadece <code>2</code> sayısını yaz – € işareti biçimden (Format) gelir."
 }

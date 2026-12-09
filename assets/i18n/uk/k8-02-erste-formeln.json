@@ -112,5 +112,8 @@
  "Damit die Formel kürzer ist.": "Щоб формула була коротшою.",
  "Mit Zellen holt sich die Formel immer die aktuelle Zahl.": "Із клітинками формула завжди бере актуальне число.",
  "Die Hefte werden teurer: 2,00 € statt 1,50 €. Schau auf D2 – noch steht dort 4,50 €.": "Зошити дорожчають: 2,00 € замість 1,50 €. Дивись на D2 – там ще стоїть 4,50 €.",
- "C2 ist geändert. D2 rechnet von selbst neu – 6,00 €. 🎉": "C2 змінено. D2 сама перераховується – 6,00 €. 🎉"
+ "C2 ist geändert. D2 rechnet von selbst neu – 6,00 €. 🎉": "C2 змінено. D2 сама перераховується – 6,00 €. 🎉",
+ "Calc zeigt #WERT!? Dann steht in einer Zelle Text statt einer Zahl, z. B. 2 Euro. Nur die Zahl tippen.": "Calc показує <code>#WERT!</code>? Тоді в клітинці текст замість числа, напр. <code>2 Euro</code>. Пиши тільки число.",
+ "{} zeigt #WERT!: Calc soll mit Text rechnen. Steht in einer Zelle ein Wort, z. B. „2 Euro“? Dann nur die Zahl tippen.": "{} показує <strong>#WERT!</strong>: Calc має рахувати з текстом. У клітинці є слово, напр. „2 Euro“? Тоді пиши тільки число.",
+ "D2 zeigt #WERT!: In C2 steht jetzt Text, z. B. mit € oder Euro. Mit Text kann Calc nicht rechnen. Tippe nur die Zahl 2 – das € kommt vom Format.": "D2 показує <strong>#WERT!</strong>: у C2 тепер текст, напр. з € або Euro. З текстом Calc не може рахувати. Напиши тільки число <code>2</code> – знак € дає формат."
 }

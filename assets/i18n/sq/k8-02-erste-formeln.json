@@ -112,5 +112,8 @@
  "Damit die Formel kürzer ist.": "Që formula të jetë më e shkurtër.",
  "Mit Zellen holt sich die Formel immer die aktuelle Zahl.": "Me qeliza formula merr gjithmonë numrin aktual.",
  "Die Hefte werden teurer: 2,00 € statt 1,50 €. Schau auf D2 – noch steht dort 4,50 €.": "Fletoret shtrenjtohen: 2,00 € në vend të 1,50 €. Shiko D2 – aty ende shkruhet 4,50 €.",
- "C2 ist geändert. D2 rechnet von selbst neu – 6,00 €. 🎉": "C2 u ndryshua. D2 rillogarit vetë – 6,00 €. 🎉"
+ "C2 ist geändert. D2 rechnet von selbst neu – 6,00 €. 🎉": "C2 u ndryshua. D2 rillogarit vetë – 6,00 €. 🎉",
+ "Calc zeigt #WERT!? Dann steht in einer Zelle Text statt einer Zahl, z. B. 2 Euro. Nur die Zahl tippen.": "Calc tregon <code>#WERT!</code>? Atëherë në një qelizë ka tekst në vend të një numri, p.sh. <code>2 Euro</code>. Shkruaj vetëm numrin.",
+ "{} zeigt #WERT!: Calc soll mit Text rechnen. Steht in einer Zelle ein Wort, z. B. „2 Euro“? Dann nur die Zahl tippen.": "{} tregon <strong>#WERT!</strong>: Calc duhet të llogarisë me tekst. A ka një fjalë në një qelizë, p.sh. „2 Euro“? Atëherë shkruaj vetëm numrin.",
+ "D2 zeigt #WERT!: In C2 steht jetzt Text, z. B. mit € oder Euro. Mit Text kann Calc nicht rechnen. Tippe nur die Zahl 2 – das € kommt vom Format.": "D2 tregon <strong>#WERT!</strong>: në C2 tani ka tekst, p.sh. me € ose Euro. Me tekst Calc nuk mund të llogarisë. Shkruaj vetëm numrin <code>2</code> – shenja € vjen nga formati."
 }

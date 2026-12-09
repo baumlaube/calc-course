@@ -112,5 +112,8 @@
  "Damit die Formel kürzer ist.": "تا فرمول کوتاه‌تر باشد.",
  "Mit Zellen holt sich die Formel immer die aktuelle Zahl.": "با خانه‌ها فرمول همیشه عدد فعلی را برمی‌دارد.",
  "Die Hefte werden teurer: 2,00 € statt 1,50 €. Schau auf D2 – noch steht dort 4,50 €.": "دفترها گران‌تر می‌شوند: 2,00 € به جای 1,50 €. به D2 نگاه کن – هنوز 4,50 € در آن است.",
- "C2 ist geändert. D2 rechnet von selbst neu – 6,00 €. 🎉": "C2 تغییر کرد. D2 خودش دوباره حساب می‌کند – 6,00 €. 🎉"
+ "C2 ist geändert. D2 rechnet von selbst neu – 6,00 €. 🎉": "C2 تغییر کرد. D2 خودش دوباره حساب می‌کند – 6,00 €. 🎉",
+ "Calc zeigt #WERT!? Dann steht in einer Zelle Text statt einer Zahl, z. B. 2 Euro. Nur die Zahl tippen.": "Calc <code>#WERT!</code> نشان می‌دهد؟ پس در یک خانه به جای عدد، متن هست، مثلاً <code>2 Euro</code>. فقط عدد را بنویس.",
+ "{} zeigt #WERT!: Calc soll mit Text rechnen. Steht in einer Zelle ein Wort, z. B. „2 Euro“? Dann nur die Zahl tippen.": "{} <strong>#WERT!</strong> نشان می‌دهد: Calc باید با متن حساب کند. آیا در یک خانه کلمه‌ای هست، مثلاً „2 Euro“؟ پس فقط عدد را بنویس.",
+ "D2 zeigt #WERT!: In C2 steht jetzt Text, z. B. mit € oder Euro. Mit Text kann Calc nicht rechnen. Tippe nur die Zahl 2 – das € kommt vom Format.": "D2 <strong>#WERT!</strong> نشان می‌دهد: در C2 حالا متن هست، مثلاً با € یا Euro. Calc با متن نمی‌تواند حساب کند. فقط عدد <code>2</code> را بنویس – علامت € از قالب (Format) می‌آید."
 }

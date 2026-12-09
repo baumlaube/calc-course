@@ -133,5 +133,7 @@
  "Die richtige Summe": "Poprawną sumę",
  "Den Namen SUMM kennt Calc nicht. Das heißt: Tippfehler im Funktionsnamen.": "Calc nie zna nazwy SUMM. To znaczy: literówka w nazwie funkcji.",
  "Am Mittwoch läufst du noch eine Runde: 6.900 statt 4.900. Schau auf die vier Ergebnisse in B7 bis B10.": "W środę idziesz jeszcze jedno okrążenie: 6.900 zamiast 4.900. Patrz na cztery wyniki w B7 do B10.",
- "B4 ist geändert. Alle vier Formeln rechnen von selbst neu. 🎉": "B4 zmieniona. Wszystkie cztery formuły same przeliczają się od nowa. 🎉"
+ "B4 ist geändert. Alle vier Formeln rechnen von selbst neu. 🎉": "B4 zmieniona. Wszystkie cztery formuły same przeliczają się od nowa. 🎉",
+ "Calc zeigt #NAME?? Dann kennt Calc den Namen nicht – meist ein Tippfehler, z. B. =SUMM(…) statt =SUMME(…).": "Calc pokazuje <code>#NAME?</code>? To znaczy, że Calc nie zna tej nazwy – zwykle literówka, np. <code>=SUMM(…)</code> zamiast <code>=SUMME(…)</code>.",
+ "{} zeigt #NAME?: Diesen Namen kennt Calc nicht – ein Tippfehler. Die Funktion heißt {}.": "{} pokazuje <strong>#NAME?</strong>: Calc nie zna tej nazwy – literówka. Funkcja nazywa się <code>{}</code>."
 }

@@ -112,5 +112,8 @@
  "Damit die Formel kürzer ist.": "Para que la fórmula sea más corta.",
  "Mit Zellen holt sich die Formel immer die aktuelle Zahl.": "Con celdas, la fórmula siempre toma el número actual.",
  "Die Hefte werden teurer: 2,00 € statt 1,50 €. Schau auf D2 – noch steht dort 4,50 €.": "Los cuadernos se encarecen: 2,00 € en lugar de 1,50 €. Mira D2 – todavía pone 4,50 €.",
- "C2 ist geändert. D2 rechnet von selbst neu – 6,00 €. 🎉": "C2 ha cambiado. D2 se recalcula sola – 6,00 €. 🎉"
+ "C2 ist geändert. D2 rechnet von selbst neu – 6,00 €. 🎉": "C2 ha cambiado. D2 se recalcula sola – 6,00 €. 🎉",
+ "Calc zeigt #WERT!? Dann steht in einer Zelle Text statt einer Zahl, z. B. 2 Euro. Nur die Zahl tippen.": "¿Calc muestra <code>#WERT!</code>? Entonces en una celda hay texto en vez de un número, p. ej. <code>2 Euro</code>. Escribe solo el número.",
+ "{} zeigt #WERT!: Calc soll mit Text rechnen. Steht in einer Zelle ein Wort, z. B. „2 Euro“? Dann nur die Zahl tippen.": "{} muestra <strong>#WERT!</strong>: Calc tiene que calcular con texto. ¿Hay una palabra en una celda, p. ej. „2 Euro“? Entonces escribe solo el número.",
+ "D2 zeigt #WERT!: In C2 steht jetzt Text, z. B. mit € oder Euro. Mit Text kann Calc nicht rechnen. Tippe nur die Zahl 2 – das € kommt vom Format.": "D2 muestra <strong>#WERT!</strong>: en C2 ahora hay texto, p. ej. con € o Euro. Calc no puede calcular con texto. Escribe solo el número <code>2</code> – el € viene del formato."
 }

@@ -112,5 +112,8 @@
  "Damit die Formel kürzer ist.": "Ca formula să fie mai scurtă.",
  "Mit Zellen holt sich die Formel immer die aktuelle Zahl.": "Cu celule, formula ia mereu numărul actual.",
  "Die Hefte werden teurer: 2,00 € statt 1,50 €. Schau auf D2 – noch steht dort 4,50 €.": "Caietele se scumpesc: 2,00 € în loc de 1,50 €. Uită-te la D2 – acolo scrie încă 4,50 €.",
- "C2 ist geändert. D2 rechnet von selbst neu – 6,00 €. 🎉": "C2 e schimbată. D2 recalculează singură – 6,00 €. 🎉"
+ "C2 ist geändert. D2 rechnet von selbst neu – 6,00 €. 🎉": "C2 e schimbată. D2 recalculează singură – 6,00 €. 🎉",
+ "Calc zeigt #WERT!? Dann steht in einer Zelle Text statt einer Zahl, z. B. 2 Euro. Nur die Zahl tippen.": "Calc arată <code>#WERT!</code>? Atunci într-o celulă este text în loc de număr, de ex. <code>2 Euro</code>. Scrie doar numărul.",
+ "{} zeigt #WERT!: Calc soll mit Text rechnen. Steht in einer Zelle ein Wort, z. B. „2 Euro“? Dann nur die Zahl tippen.": "{} arată <strong>#WERT!</strong>: Calc ar trebui să calculeze cu text. Este un cuvânt într-o celulă, de ex. „2 Euro“? Atunci scrie doar numărul.",
+ "D2 zeigt #WERT!: In C2 steht jetzt Text, z. B. mit € oder Euro. Mit Text kann Calc nicht rechnen. Tippe nur die Zahl 2 – das € kommt vom Format.": "D2 arată <strong>#WERT!</strong>: în C2 este acum text, de ex. cu € sau Euro. Cu text Calc nu poate calcula. Scrie doar numărul <code>2</code> – semnul € vine din format."
 }

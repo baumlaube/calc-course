@@ -112,5 +112,8 @@
  "Damit die Formel kürzer ist.": "لكي تكون الصيغة أقصر.",
  "Mit Zellen holt sich die Formel immer die aktuelle Zahl.": "مع الخلايا تأخذ الصيغة دائمًا الرقم الحالي.",
  "Die Hefte werden teurer: 2,00 € statt 1,50 €. Schau auf D2 – noch steht dort 4,50 €.": "الدفاتر تصبح أغلى: 2,00 € بدل 1,50 €. انظر إلى D2 – ما زال فيها 4,50 €.",
- "C2 ist geändert. D2 rechnet von selbst neu – 6,00 €. 🎉": "تم تغيير C2. ‏D2 تُعيد الحساب وحدها – 6,00 €. 🎉"
+ "C2 ist geändert. D2 rechnet von selbst neu – 6,00 €. 🎉": "تم تغيير C2. ‏D2 تُعيد الحساب وحدها – 6,00 €. 🎉",
+ "Calc zeigt #WERT!? Dann steht in einer Zelle Text statt einer Zahl, z. B. 2 Euro. Nur die Zahl tippen.": "Calc يُظهر <code>#WERT!</code>؟ إذن في خلية نصّ بدل رقم، مثل <code>2 Euro</code>. اكتب الرقم فقط.",
+ "{} zeigt #WERT!: Calc soll mit Text rechnen. Steht in einer Zelle ein Wort, z. B. „2 Euro“? Dann nur die Zahl tippen.": "{} تُظهر <strong>#WERT!</strong>: على Calc أن يحسب بنصّ. هل في خلية كلمة، مثل „2 Euro“؟ إذن اكتب الرقم فقط.",
+ "D2 zeigt #WERT!: In C2 steht jetzt Text, z. B. mit € oder Euro. Mit Text kann Calc nicht rechnen. Tippe nur die Zahl 2 – das € kommt vom Format.": "D2 تُظهر <strong>#WERT!</strong>: في C2 الآن نصّ، مثلًا مع € أو Euro. لا يستطيع Calc أن يحسب بالنصّ. اكتب الرقم <code>2</code> فقط – علامة € تأتي من التنسيق (Format)."
 }

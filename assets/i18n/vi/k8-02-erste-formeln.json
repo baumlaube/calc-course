@@ -112,5 +112,8 @@
  "Damit die Formel kürzer ist.": "Để công thức ngắn hơn.",
  "Mit Zellen holt sich die Formel immer die aktuelle Zahl.": "Dùng ô thì công thức luôn lấy số mới nhất.",
  "Die Hefte werden teurer: 2,00 € statt 1,50 €. Schau auf D2 – noch steht dort 4,50 €.": "Vở đắt hơn: 2,00 € thay vì 1,50 €. Hãy nhìn D2 – ở đó vẫn là 4,50 €.",
- "C2 ist geändert. D2 rechnet von selbst neu – 6,00 €. 🎉": "C2 đã đổi. D2 tự tính lại – 6,00 €. 🎉"
+ "C2 ist geändert. D2 rechnet von selbst neu – 6,00 €. 🎉": "C2 đã đổi. D2 tự tính lại – 6,00 €. 🎉",
+ "Calc zeigt #WERT!? Dann steht in einer Zelle Text statt einer Zahl, z. B. 2 Euro. Nur die Zahl tippen.": "Calc hiện <code>#WERT!</code>? Vậy là trong một ô có chữ thay vì số, ví dụ <code>2 Euro</code>. Chỉ gõ số thôi.",
+ "{} zeigt #WERT!: Calc soll mit Text rechnen. Steht in einer Zelle ein Wort, z. B. „2 Euro“? Dann nur die Zahl tippen.": "{} hiện <strong>#WERT!</strong>: Calc phải tính với chữ. Trong một ô có từ nào không, ví dụ „2 Euro“? Vậy thì chỉ gõ số thôi.",
+ "D2 zeigt #WERT!: In C2 steht jetzt Text, z. B. mit € oder Euro. Mit Text kann Calc nicht rechnen. Tippe nur die Zahl 2 – das € kommt vom Format.": "D2 hiện <strong>#WERT!</strong>: trong C2 bây giờ có chữ, ví dụ có € hoặc Euro. Calc không thể tính với chữ. Chỉ gõ số <code>2</code> – dấu € là do định dạng (Format)."
 }

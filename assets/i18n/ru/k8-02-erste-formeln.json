@@ -112,5 +112,8 @@
  "Damit die Formel kürzer ist.": "Чтобы формула была короче.",
  "Mit Zellen holt sich die Formel immer die aktuelle Zahl.": "С ячейками формула всегда берёт актуальное число.",
  "Die Hefte werden teurer: 2,00 € statt 1,50 €. Schau auf D2 – noch steht dort 4,50 €.": "Тетради дорожают: 2,00 € вместо 1,50 €. Смотри на D2 – там пока 4,50 €.",
- "C2 ist geändert. D2 rechnet von selbst neu – 6,00 €. 🎉": "C2 изменена. D2 сама пересчитывается – 6,00 €. 🎉"
+ "C2 ist geändert. D2 rechnet von selbst neu – 6,00 €. 🎉": "C2 изменена. D2 сама пересчитывается – 6,00 €. 🎉",
+ "Calc zeigt #WERT!? Dann steht in einer Zelle Text statt einer Zahl, z. B. 2 Euro. Nur die Zahl tippen.": "Calc показывает <code>#WERT!</code>? Значит, в ячейке текст вместо числа, напр. <code>2 Euro</code>. Пиши только число.",
+ "{} zeigt #WERT!: Calc soll mit Text rechnen. Steht in einer Zelle ein Wort, z. B. „2 Euro“? Dann nur die Zahl tippen.": "{} показывает <strong>#WERT!</strong>: Calc должен считать с текстом. В ячейке есть слово, напр. „2 Euro“? Тогда пиши только число.",
+ "D2 zeigt #WERT!: In C2 steht jetzt Text, z. B. mit € oder Euro. Mit Text kann Calc nicht rechnen. Tippe nur die Zahl 2 – das € kommt vom Format.": "D2 показывает <strong>#WERT!</strong>: в C2 теперь текст, напр. с € или Euro. С текстом Calc считать не может. Напиши только число <code>2</code> – знак € даёт формат."
 }

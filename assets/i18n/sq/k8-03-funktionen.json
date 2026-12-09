@@ -133,5 +133,7 @@
  "Die richtige Summe": "Shumën e saktë",
  "Den Namen SUMM kennt Calc nicht. Das heißt: Tippfehler im Funktionsnamen.": "Calc nuk e njeh emrin SUMM. Kjo do të thotë: gabim shkrimi në emrin e funksionit.",
  "Am Mittwoch läufst du noch eine Runde: 6.900 statt 4.900. Schau auf die vier Ergebnisse in B7 bis B10.": "Të mërkurën bën edhe një xhiro: 6.900 në vend të 4.900. Shiko katër rezultatet në B7 deri B10.",
- "B4 ist geändert. Alle vier Formeln rechnen von selbst neu. 🎉": "B4 u ndryshua. Të katër formulat rillogarisin vetë. 🎉"
+ "B4 ist geändert. Alle vier Formeln rechnen von selbst neu. 🎉": "B4 u ndryshua. Të katër formulat rillogarisin vetë. 🎉",
+ "Calc zeigt #NAME?? Dann kennt Calc den Namen nicht – meist ein Tippfehler, z. B. =SUMM(…) statt =SUMME(…).": "Calc tregon <code>#NAME?</code>? Atëherë Calc nuk e njeh emrin – zakonisht gabim shkrimi, p.sh. <code>=SUMM(…)</code> në vend të <code>=SUMME(…)</code>.",
+ "{} zeigt #NAME?: Diesen Namen kennt Calc nicht – ein Tippfehler. Die Funktion heißt {}.": "{} tregon <strong>#NAME?</strong>: Calc nuk e njeh këtë emër – gabim shkrimi. Funksioni quhet <code>{}</code>."
 }
