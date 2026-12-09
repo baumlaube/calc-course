@@ -514,9 +514,11 @@ details.woerter td { text-align: start; }
 .anim { border: 1px solid var(--line); border-radius: 12px; padding: 12px; background: var(--surface-2); margin: 10px 0 14px; }
 .anim-say { min-height: 3em; font-weight: 600; font-size: 1.05rem; line-height: 1.45; padding: 4px 4px 10px; color: var(--navy); }
 .anim-say.pop { animation: fb-pop .45s ease-out; }
+.anim-say mark { background: var(--hint-bg); color: inherit; border-radius: 4px; padding: 0 3px; box-shadow: inset 0 -2px 0 var(--accent); }
 .anim-calc { pointer-events: none; }
 .anim-ctl { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 10px; }
-.anim-dots { display: flex; gap: 6px; }
+.anim-dots { display: flex; flex-wrap: wrap; gap: 6px; min-width: 0; flex: 1 1 auto; }
+.anim-ctl .anim-btn { flex: none; white-space: nowrap; }
 .anim-dots i { width: 10px; height: 10px; border-radius: 50%; background: var(--line); }
 .anim-dots i.on { background: var(--accent); }
 .mc-input.anim-typing { outline: 2px solid var(--accent); }

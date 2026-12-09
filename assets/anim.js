@@ -11,7 +11,7 @@
   /**
    * el: leeres div
    * opts: { calc: MiniCalc-Optionen (Startzustand), steps: [{ say: …, run: async (h) => {…}, knopf: Text des nächsten Knopfs (optional) }], onDone }
-   * Helfer h: h.c (die MiniCalc), h.select(a), h.type(a, text), h.flash([a…]), h.fill(src, [ziele]), h.wait(ms), h.set(a, v), h.mark([a…])
+   * Helfer h: h.c (die MiniCalc), h.select(a), h.type(a, text), h.flash([a…]), h.fill(src, [ziele]), h.wait(ms), h.set(a, v), h.mark([a…]), h.zeile(a, text) (nur Eingabezeile, Formel Stück für Stück)
    * Muster „erst zeigen, dann ändern“: Schritt 1 sagt, was sich ändert, und markiert die Zellen (h.mark, knopf: "✎ Ändern ▶"),
    *   Schritt 2 wartet kurz und ändert erst dann. So sieht man den Zustand vorher, bevor er weg ist.
    */
@@ -55,6 +55,23 @@
         c.select(a, false, true);
         h.flash([a]);
         await sleep(400);
+      },
+      /** Tippt nur in die Eingabezeile, ohne Enter: So entsteht eine Formel Teil für Teil über mehrere Schritte.
+          Beginnt text mit dem, was schon in der Zeile steht, wird nur der Rest getippt. Fertig macht sie erst h.type(). */
+      async zeile(a, text) {
+        if (c.sel !== a) c.select(a, false, true);
+        let cur = c.input.value;
+        if (!text.startsWith(cur)) cur = "";
+        c.input.classList.add("anim-typing");
+        for (let k = cur.length + 1; k <= text.length; k++) {
+          c.input.value = text.slice(0, k);
+          if (text.startsWith("=")) c.showRefs(c.input.value);
+          if (!reduce()) await sleep(70);
+        }
+        c.input.value = text;
+        if (text.startsWith("=")) c.showRefs(text);
+        await sleep(300);
+        c.input.classList.remove("anim-typing");
       },
       async fill(src, targets) {
         c.select(src, false, true);

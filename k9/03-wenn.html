@@ -22,13 +22,13 @@
 <link rel="icon" href="../favicon.ico" sizes="any">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-<link rel="stylesheet" href="../assets/kurs.css?v=68ea9f5e58">
+<link rel="stylesheet" href="../assets/kurs.css?v=c30660091b">
 <script src="../assets/i18n.js?v=e2dd6b353a" data-page="k9-03-wenn" data-langs="de,en,uk,ar,ru,tr,fa,ro,sq,pl,vi,fr,es,bs"></script>
 <script src="../assets/kurs.js?v=e4fbcdcfb0"></script>
 <script src="../assets/minicalc.js?v=d00ff4ebbc" defer></script>
 <script src="../assets/wdh.js?v=19324350c9" defer></script>
 <script src="../assets/register.js?v=e46f72aaa0" defer></script>
-<script src="../assets/anim.js?v=16110f5e06" defer></script>
+<script src="../assets/anim.js?v=fd6eb99f90" defer></script>
 <script src="../assets/spiel.js?v=a96a004aa5" defer></script>
 <script src="../assets/stufen.js?v=e1bdec1838" defer></script>
 </head>
@@ -110,7 +110,7 @@
 
   <!-- 2 · Erklärung -->
   <section class="card" id="erklaerung" data-tab="Ja/Nein-Frage" data-wait>
-    <h2><span class="step-no">2</span> WENN ist eine Ja/Nein-Frage <span class="chip">6 Min</span></h2>
+    <h2><span class="step-no">2</span> WENN ist eine Ja/Nein-Frage <span class="chip">8 Min</span></h2>
     <div id="anim1"></div>
     <div class="rule"><code class="long">=WENN(Frage;"Ja";"Nein")</code><br>Calc stellt eine Frage. Die Antwort ist nur <strong>Ja</strong> oder <strong>Nein</strong>.</div>
 
@@ -151,7 +151,7 @@
 
   <!-- 3 · Ausprobieren -->
   <section class="card" id="ausprobieren" data-tab="Training" data-wait>
-    <h2><span class="step-no">3</span> Frage-Training in 4 Stufen <span class="chip">7 Min</span></h2>
+    <h2><span class="step-no">3</span> Frage-Training in 4 Stufen <span class="chip">6 Min</span></h2>
     <div id="calc2"></div>
     <p class="fb" id="fb2" aria-live="polite"></p>
     <details class="spicker" open>
@@ -183,7 +183,7 @@
 
   <!-- 5 · In Calc: Pflicht, Plus, Freiwillig – jede Aufgabe eine Datei -->
   <section class="card calc-block" id="ueben">
-    <h2><span class="step-no">5</span> Jetzt in LibreOffice Calc <span class="chip">11 Min</span></h2>
+    <h2><span class="step-no">5</span> Jetzt in LibreOffice Calc <span class="chip">10 Min</span></h2>
     <p class="lead">Jede Aufgabe ist eine eigene Datei. Oben in der Datei steht <strong>✔ FERTIG!</strong>, wenn alles stimmt. Zeig es deiner Lehrkraft.</p>
     <h3 class="sub">🎬 So geht es in Calc</h3>
     <figure class="video">
@@ -309,9 +309,23 @@ document.addEventListener("DOMContentLoaded", () => {
             styles: { A1: "head", B1: "head" }, select: "B2" },
     intro: "Schau zu: So schreibst du deine erste WENN-Formel. Klick auf Start.",
     steps: [
-      { say: "Drei Teile, getrennt durch <code>;</code> – die Frage: Steht in A2 „Bus“? Dann die Antwort bei Ja, dann die Antwort bei Nein.",
-        run: async (h) => { await h.type("B2", '=WENN(A2="Bus";"Ja";"Nein")'); } },
-      { say: "Nach unten ausfüllen: Calc stellt die Frage in jeder Zeile neu. Was zeigen B3 bis B5?",
+      { say: "Eine WENN-Formel hat <strong>drei Teile</strong>: <code>=WENN(<mark>Frage</mark>;Antwort bei Ja;Antwort bei Nein)</code>. Wir bauen sie Stück für Stück in B2.",
+        run: async (h) => { await h.zeile("B2", "=WENN("); } },
+      { say: "Teil 1 ist die <strong>Frage</strong>. Auch sie hat drei Stücke. ① <strong>Wo</strong> schaut Calc nach? In der Zelle <strong>A2</strong>.",
+        run: async (h) => { h.mark(["A2"]); await h.zeile("B2", "=WENN(A2"); } },
+      { say: "② Das <strong>Vergleichszeichen</strong> <code>=</code>. Hier rechnet es nicht. Es fragt: <strong>Ist das gleich?</strong> Andere Zeichen wie <code>&lt;</code> oder <code>&gt;</code> findest du unten in der Tabelle.",
+        run: async (h) => { h.mark(["A2"]); await h.zeile("B2", "=WENN(A2="); } },
+      { say: "③ <strong>Womit</strong> vergleicht Calc? Mit dem Wort <strong>Bus</strong>. Ein Wort steht immer in Anführungszeichen: <code>\"Bus\"</code>.",
+        run: async (h) => { h.mark(["A2"]); await h.zeile("B2", '=WENN(A2="Bus"'); } },
+      { say: "Jetzt als Satz: <code><mark>A2=\"Bus\"</mark></code> heißt: <strong>Steht in A2 das Wort Bus?</strong> Darauf gibt es nur zwei Antworten: Ja oder Nein.",
+        run: async (h) => { h.mark(["A2"]); } },
+      { say: "Das Semikolon <code>;</code> trennt die Teile. Teil 2: Was zeigt Calc, wenn die Antwort <strong>Ja</strong> ist? <code>=WENN(Frage;<mark>\"Ja\"</mark>;…)</code>",
+        run: async (h) => { await h.zeile("B2", '=WENN(A2="Bus";"Ja"'); } },
+      { say: "Teil 3: Was zeigt Calc, wenn die Antwort <strong>Nein</strong> ist? <code>=WENN(Frage;\"Ja\";<mark>\"Nein\"</mark>)</code> – dann Klammer zu.",
+        run: async (h) => { await h.zeile("B2", '=WENN(A2="Bus";"Ja";"Nein")'); } },
+      { say: "Enter! Calc stellt die Frage: Steht in A2 Bus? Ja – also zeigt B2 <strong>Ja</strong>.",
+        run: async (h) => { h.mark(["A2"]); await h.type("B2", '=WENN(A2="Bus";"Ja";"Nein")'); } },
+      { say: "Nach unten ausfüllen: Calc stellt die Frage in jeder Zeile neu – in B3 heißt sie: Steht in A3 Bus? Was zeigen B3 bis B5?",
         run: async (h) => { await h.fill("B2", ["B3", "B4", "B5"]); } },
       { say: "Nur bei Bus kommt <strong>Ja</strong>. Bei Fahrrad und zu Fuß: <strong>Nein</strong>.",
         run: async (h) => { h.flash(["B2", "B4"]); await h.wait(600); } },
