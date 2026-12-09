@@ -22,13 +22,13 @@
 <link rel="icon" href="../favicon.ico" sizes="any">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-<link rel="stylesheet" href="../assets/kurs.css?v=c30660091b">
+<link rel="stylesheet" href="../assets/kurs.css?v=2a394837b4">
 <script src="../assets/i18n.js?v=e2dd6b353a" data-page="k9-03-wenn" data-langs="de,en,uk,ar,ru,tr,fa,ro,sq,pl,vi,fr,es,bs"></script>
 <script src="../assets/kurs.js?v=e4fbcdcfb0"></script>
 <script src="../assets/minicalc.js?v=d00ff4ebbc" defer></script>
 <script src="../assets/wdh.js?v=19324350c9" defer></script>
 <script src="../assets/register.js?v=e46f72aaa0" defer></script>
-<script src="../assets/anim.js?v=fd6eb99f90" defer></script>
+<script src="../assets/anim.js?v=bb67a9e3d9" defer></script>
 <script src="../assets/spiel.js?v=a96a004aa5" defer></script>
 <script src="../assets/stufen.js?v=e1bdec1838" defer></script>
 </head>
@@ -311,34 +311,34 @@ document.addEventListener("DOMContentLoaded", () => {
     steps: [
       { say: "Eine WENN-Formel hat <strong>drei Teile</strong>: <code>=WENN(<mark>Frage</mark>;Antwort bei Ja;Antwort bei Nein)</code>. Wir bauen sie Stück für Stück in B2.",
         run: async (h) => { await h.zeile("B2", "=WENN("); } },
-      { say: "Teil 1 ist die <strong>Frage</strong>. Auch sie hat drei Stücke. ① <strong>Wo</strong> schaut Calc nach? In der Zelle <strong>A2</strong>.",
-        run: async (h) => { h.mark(["A2"]); await h.zeile("B2", "=WENN(A2"); } },
-      { say: "② Das <strong>Vergleichszeichen</strong> <code>=</code>. Hier rechnet es nicht. Es fragt: <strong>Ist das gleich?</strong> Andere Zeichen wie <code>&lt;</code> oder <code>&gt;</code> findest du unten in der Tabelle.",
-        run: async (h) => { h.mark(["A2"]); await h.zeile("B2", "=WENN(A2="); } },
-      { say: "③ <strong>Womit</strong> vergleicht Calc? Mit dem Wort <strong>Bus</strong>. Ein Wort steht immer in Anführungszeichen: <code>\"Bus\"</code>.",
-        run: async (h) => { h.mark(["A2"]); await h.zeile("B2", '=WENN(A2="Bus"'); } },
+      { say: "Teil 1 ist die <strong>Frage</strong>. Auch sie hat drei Stücke. ① <strong>Wo</strong> schaut Calc nach? In der Zelle <mark>A2</mark>.",
+        run: async (h) => { h.mark(["A2"]); await h.zeile("B2", "=WENN(A2"); h.zeileMark("A2"); } },
+      { say: "② Das <strong>Vergleichszeichen</strong> <code><mark>=</mark></code>. Hier rechnet es nicht. Es fragt: <strong>Ist das gleich?</strong> Andere Zeichen wie <code>&lt;</code> oder <code>&gt;</code> findest du unten in der Tabelle.",
+        run: async (h) => { h.mark(["A2"]); await h.zeile("B2", "=WENN(A2="); h.zeileMark("=", 2); } },
+      { say: "③ <strong>Womit</strong> vergleicht Calc? Mit dem Wort <strong>Bus</strong>. Ein Wort steht immer in Anführungszeichen: <code><mark>\"Bus\"</mark></code>.",
+        run: async (h) => { h.mark(["A2"]); await h.zeile("B2", '=WENN(A2="Bus"'); h.zeileMark('"Bus"'); } },
       { say: "Jetzt als Satz: <code><mark>A2=\"Bus\"</mark></code> heißt: <strong>Steht in A2 das Wort Bus?</strong> Darauf gibt es nur zwei Antworten: Ja oder Nein.",
-        run: async (h) => { h.mark(["A2"]); } },
+        run: async (h) => { h.mark(["A2"]); h.zeileMark('A2="Bus"'); } },
       { say: "Das Semikolon <code>;</code> trennt die Teile. Teil 2: Was zeigt Calc, wenn die Antwort <strong>Ja</strong> ist? <code>=WENN(Frage;<mark>\"Ja\"</mark>;…)</code>",
-        run: async (h) => { await h.zeile("B2", '=WENN(A2="Bus";"Ja"'); } },
+        run: async (h) => { await h.zeile("B2", '=WENN(A2="Bus";"Ja"'); h.zeileMark('"Ja"'); } },
       { say: "Teil 3: Was zeigt Calc, wenn die Antwort <strong>Nein</strong> ist? <code>=WENN(Frage;\"Ja\";<mark>\"Nein\"</mark>)</code> – dann Klammer zu.",
-        run: async (h) => { await h.zeile("B2", '=WENN(A2="Bus";"Ja";"Nein")'); } },
-      { say: "Enter! Calc stellt die Frage: Steht in A2 Bus? Ja – also zeigt B2 <strong>Ja</strong>.",
-        run: async (h) => { h.mark(["A2"]); await h.type("B2", '=WENN(A2="Bus";"Ja";"Nein")'); } },
+        run: async (h) => { await h.zeile("B2", '=WENN(A2="Bus";"Ja";"Nein")'); h.zeileMark('"Nein"'); } },
+      { say: "Enter! Calc stellt die Frage: <mark>Steht in A2 Bus?</mark> Ja – also zeigt B2 <strong>Ja</strong>.",
+        run: async (h) => { h.mark(["A2"]); await h.type("B2", '=WENN(A2="Bus";"Ja";"Nein")'); h.zeileMark('A2="Bus"'); } },
       { say: "Nach unten ausfüllen: Calc stellt die Frage in jeder Zeile neu – in B3 heißt sie: Steht in A3 Bus? Was zeigen B3 bis B5?",
         run: async (h) => { await h.fill("B2", ["B3", "B4", "B5"]); } },
       { say: "Nur bei Bus kommt <strong>Ja</strong>. Bei Fahrrad und zu Fuß: <strong>Nein</strong>.",
         run: async (h) => { h.flash(["B2", "B4"]); await h.wait(600); } },
       { say: "Statt Ja und Nein darf jeder Text stehen. Schau auf Spalte B: noch Ja und Nein.", knopf: "✎ Ändern ▶",
         run: async (h) => { h.select("B2"); h.mark(["B2", "B3", "B4", "B5"]); } },
-      { say: "Jetzt sagt Calc gleich, was zu tun ist: <strong>Ticket</strong> oder <strong>kein Ticket</strong>.",
-        run: async (h) => { await h.wait(500); await h.type("B2", '=WENN(A2="Bus";"Ticket";"kein Ticket")'); await h.fill("B2", ["B3", "B4", "B5"]); } },
-      { say: "Was passiert ohne Anführungszeichen um Bus? Schau auf B2: noch steht dort Ticket.", knopf: "✎ Ändern ▶",
-        run: async (h) => { h.select("B2"); h.mark(["B2"]); } },
-      { say: "<code>#NAME?</code>: Ohne Anführungszeichen hält Calc Bus für einen Namen, den es nicht kennt.", knopf: "✎ Reparieren ▶",
-        run: async (h) => { await h.wait(500); await h.type("B2", '=WENN(A2=Bus;"Ticket";"kein Ticket")'); await h.wait(600); } },
-      { say: "Mit Anführungszeichen klappt es wieder. Merke: Text in einer Formel steht immer in <code>\"Anführungszeichen\"</code>.",
-        run: async (h) => { await h.type("B2", '=WENN(A2="Bus";"Ticket";"kein Ticket")'); } },
+      { say: "Jetzt sagt Calc gleich, was zu tun ist: <mark>Ticket</mark> oder <mark>kein Ticket</mark>.",
+        run: async (h) => { await h.wait(500); await h.type("B2", '=WENN(A2="Bus";"Ticket";"kein Ticket")'); await h.fill("B2", ["B3", "B4", "B5"]); h.select("B2"); h.zeileMark('"Ticket";"kein Ticket"'); } },
+      { say: "Was passiert ohne Anführungszeichen um <mark>Bus</mark>? Schau auf B2: noch steht dort Ticket.", knopf: "✎ Ändern ▶",
+        run: async (h) => { h.select("B2"); h.mark(["B2"]); h.zeileMark('"Bus"'); } },
+      { say: "<code>#NAME?</code>: Ohne Anführungszeichen hält Calc <mark>Bus</mark> für einen Namen, den es nicht kennt.", knopf: "✎ Reparieren ▶",
+        run: async (h) => { await h.wait(500); await h.type("B2", '=WENN(A2=Bus;"Ticket";"kein Ticket")'); h.zeileMark("Bus"); await h.wait(600); } },
+      { say: "Mit Anführungszeichen klappt es wieder. Merke: Text in einer Formel steht immer in <code><mark>\"Anführungszeichen\"</mark></code>.",
+        run: async (h) => { await h.type("B2", '=WENN(A2="Bus";"Ticket";"kein Ticket")'); h.zeileMark('"Bus"'); } },
     ],
     onDone: () => Register.done("erklaerung"),
   });

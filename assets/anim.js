@@ -11,7 +11,7 @@
   /**
    * el: leeres div
    * opts: { calc: MiniCalc-Optionen (Startzustand), steps: [{ say: …, run: async (h) => {…}, knopf: Text des nächsten Knopfs (optional) }], onDone }
-   * Helfer h: h.c (die MiniCalc), h.select(a), h.type(a, text), h.flash([a…]), h.fill(src, [ziele]), h.wait(ms), h.set(a, v), h.mark([a…]), h.zeile(a, text) (nur Eingabezeile, Formel Stück für Stück)
+   * Helfer h: h.c (die MiniCalc), h.select(a), h.type(a, text), h.flash([a…]), h.fill(src, [ziele]), h.wait(ms), h.set(a, v), h.mark([a…]), h.zeile(a, text) (nur Eingabezeile, Formel Stück für Stück), h.zeileMark(teil, n) (Stelle in der Eingabezeile gelb)
    * Muster „erst zeigen, dann ändern“: Schritt 1 sagt, was sich ändert, und markiert die Zellen (h.mark, knopf: "✎ Ändern ▶"),
    *   Schritt 2 wartet kurz und ändert erst dann. So sieht man den Zustand vorher, bevor er weg ist.
    */
@@ -73,6 +73,35 @@
         await sleep(300);
         c.input.classList.remove("anim-typing");
       },
+      /** Gelber Leuchtstift in der Eingabezeile: markiert das n-te Vorkommen von teil in der Formel.
+          So sieht man, über welche Stelle der Text gerade spricht. Verschwindet beim nächsten Schritt. */
+      zeileMark(teil, n = 1) {
+        const zeileMark = h.zeileMark;
+        zeileWeg();
+        const inp = c.input, v = inp.value;
+        let at = -1;
+        for (let k = 0; k < n; k++) { at = v.indexOf(teil, at + 1); if (at < 0) return; }
+        const cs = getComputedStyle(inp), br = box.getBoundingClientRect(), ir = inp.getBoundingClientRect();
+        const pad = parseFloat(cs.borderLeftWidth) + parseFloat(cs.paddingLeft);
+        const o = document.createElement("div");
+        o.className = "anim-leucht";
+        o.setAttribute("aria-hidden", "true");
+        Object.assign(o.style, { left: ir.left - br.left + pad + "px", top: ir.top - br.top + "px", height: ir.height + "px",
+          width: inp.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight) + "px",
+          font: cs.font, letterSpacing: cs.letterSpacing });
+        // Passt die Formel nicht in die Zeile (Handy), die Zeile so weit schieben, dass die Stelle zu sehen ist
+        const ctx = (zeileMark.cv || (zeileMark.cv = document.createElement("canvas"))).getContext("2d");
+        ctx.font = cs.font;
+        const bis = ctx.measureText(v.slice(0, at + teil.length)).width;
+        const breit = inp.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight);
+        inp.scrollLeft = Math.max(0, bis - breit + 12);
+        const t = document.createElement("span");
+        t.style.transform = `translateX(${-inp.scrollLeft}px)`;
+        const esc = (x) => x.replace(/&/g, "&amp;").replace(/</g, "&lt;");
+        t.innerHTML = esc(v.slice(0, at)) + "<mark>" + esc(teil) + "</mark>";
+        o.appendChild(t);
+        box.appendChild(o);
+      },
       async fill(src, targets) {
         c.select(src, false, true);
         await sleep(300);
@@ -80,6 +109,8 @@
         await sleep(300);
       },
     };
+
+    function zeileWeg() { box.querySelectorAll(".anim-leucht").forEach((x) => x.remove()); }
 
     function fresh() {
       box.innerHTML = "";
@@ -96,6 +127,7 @@
       btn.disabled = true;
       dots.querySelectorAll("i").forEach((d, k) => d.classList.toggle("on", k <= i));
       Object.values(c.tds).forEach((td) => td.classList.remove("achtung"));
+      zeileWeg();
       say.innerHTML = T(steps[i].say);
       say.classList.remove("pop"); void say.offsetWidth; say.classList.add("pop");
       if (steps[i].run) await steps[i].run(h);

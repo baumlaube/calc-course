@@ -17,6 +17,7 @@
   --ok-bg: #d7f0d8;
   --ok-fg: #1b5e20;
   --hint-bg: #ffe9cf;
+  --leucht: #fff176; --leucht-zeile: rgba(255, 214, 0, .55);
   --hint-fg: #8a4200;
   --info-bg: #dcebfc;
   --info-fg: #0d3c78;
@@ -35,7 +36,7 @@
   :root:not([data-theme="light"]) {
     --bg: #11161d; --surface: #19202a; --surface-2: #222b37; --text: #e6ebf1; --muted: #9aa6b4;
     --line: #313c4a; --navy: #9cc3ef; --accent: #7fb0ec; --basis: #5cb860; --plus: #ff9a45;
-    --expedition: #c48ae0; --mehr: #4db6ac; --wik: #f0a25a; --ok-bg: #1f3d22; --ok-fg: #a6e3a9; --hint-bg: #43301b; --hint-fg: #ffcf99; --info-bg: #1a2f4a; --info-fg: #b9d6f7;
+    --expedition: #c48ae0; --mehr: #4db6ac; --wik: #f0a25a; --ok-bg: #1f3d22; --ok-fg: #a6e3a9; --hint-bg: #43301b; --leucht: #6b5c00; --leucht-zeile: rgba(255, 214, 0, .4); --hint-fg: #ffcf99; --info-bg: #1a2f4a; --info-fg: #b9d6f7;
     --input-bg: #3d3618; --input-line: #b39400; --fix-bg: #1d3253; --fix-line: #5b8bd6;
     --merke-bg: #1c3320; --code-bg: #232c38; --shadow: none; color-scheme: dark;
     --ch1: #6fa8ec; --ch2: #f5a25d; --ch3: #63c98d; --ch4: #c08ae6; --ch5: #f07b78; --ch6: #5cc9d6; --ch7: #a9b3bf;
@@ -44,7 +45,7 @@
 :root[data-theme="dark"] {
   --bg: #11161d; --surface: #19202a; --surface-2: #222b37; --text: #e6ebf1; --muted: #9aa6b4;
   --line: #313c4a; --navy: #9cc3ef; --accent: #7fb0ec; --basis: #5cb860; --plus: #ff9a45;
-  --expedition: #c48ae0; --mehr: #4db6ac; --wik: #f0a25a; --ok-bg: #1f3d22; --ok-fg: #a6e3a9; --hint-bg: #43301b; --hint-fg: #ffcf99; --info-bg: #1a2f4a; --info-fg: #b9d6f7;
+  --expedition: #c48ae0; --mehr: #4db6ac; --wik: #f0a25a; --ok-bg: #1f3d22; --ok-fg: #a6e3a9; --hint-bg: #43301b; --leucht: #6b5c00; --leucht-zeile: rgba(255, 214, 0, .4); --hint-fg: #ffcf99; --info-bg: #1a2f4a; --info-fg: #b9d6f7;
   --input-bg: #3d3618; --input-line: #b39400; --fix-bg: #1d3253; --fix-line: #5b8bd6;
   --merke-bg: #1c3320; --code-bg: #232c38; --shadow: none; color-scheme: dark;
     --ch1: #6fa8ec; --ch2: #f5a25d; --ch3: #63c98d; --ch4: #c08ae6; --ch5: #f07b78; --ch6: #5cc9d6; --ch7: #a9b3bf;
@@ -514,7 +515,11 @@ details.woerter td { text-align: start; }
 .anim { border: 1px solid var(--line); border-radius: 12px; padding: 12px; background: var(--surface-2); margin: 10px 0 14px; }
 .anim-say { min-height: 3em; font-weight: 600; font-size: 1.05rem; line-height: 1.45; padding: 4px 4px 10px; color: var(--navy); }
 .anim-say.pop { animation: fb-pop .45s ease-out; }
-.anim-say mark { background: var(--hint-bg); color: inherit; border-radius: 4px; padding: 0 3px; box-shadow: inset 0 -2px 0 var(--accent); }
+.anim-say mark { background: var(--leucht); color: inherit; border-radius: 4px; padding: 0 3px; }
+.anim-say code mark { padding: 0 1px; }
+.anim-calc { position: relative; }
+.anim-leucht { position: absolute; display: flex; align-items: center; overflow: hidden; pointer-events: none; white-space: pre; color: transparent; }
+.anim-leucht mark { background: var(--leucht-zeile); color: transparent; border-radius: 3px; box-shadow: 0 0 0 2px var(--leucht-zeile); }
 .anim-calc { pointer-events: none; }
 .anim-ctl { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 10px; }
 .anim-dots { display: flex; flex-wrap: wrap; gap: 6px; min-width: 0; flex: 1 1 auto; }
