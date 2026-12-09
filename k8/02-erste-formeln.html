@@ -163,6 +163,7 @@
         <li>Rechenzeichen: <code>+</code> plus · <code>-</code> minus · <code>*</code> mal · <code>/</code> geteilt.</li>
         <li><strong>Zellen statt Zahlen:</strong> <code>=B2*C2</code> statt <code>=3*1,5</code>. Ändert sich eine Zahl, rechnet Calc von selbst neu.</li>
         <li>Zellen einfügen: Beim Tippen der Formel die Zelle einfach <strong>anklicken</strong>.</li>
+        <li>Calc zeigt <code>#WERT!</code>? Dann steht in einer Zelle Text statt einer Zahl, z. B. <code>2 Euro</code>. Nur die Zahl tippen.</li>
       </ul>
     </details>
   </section>
@@ -257,6 +258,7 @@
       <li>Rechenzeichen: <code>+</code> plus · <code>-</code> minus · <code>*</code> mal · <code>/</code> geteilt.</li>
       <li><strong>Zellen statt Zahlen:</strong> <code>=B2*C2</code> statt <code>=3*1,5</code>. Ändert sich eine Zahl, rechnet Calc von selbst neu.</li>
       <li>Zellen einfügen: Beim Tippen der Formel die Zelle einfach <strong>anklicken</strong>.</li>
+      <li>Calc zeigt <code>#WERT!</code>? Dann steht in einer Zelle Text statt einer Zahl, z. B. <code>2 Euro</code>. Nur die Zahl tippen.</li>
     </ul>
     <div class="btn-row"><button class="btn secondary" type="button" onclick="window.print()">🖨 Merke drucken</button></div>
   </section>
@@ -352,6 +354,7 @@ document.addEventListener("DOMContentLoaded", () => {
       ? `In ${cell} steht Text, keine Formel. Eine Formel beginnt mit <code>=</code>.`
       : `In ${cell} steht nur eine getippte Zahl. Was passiert, wenn sich ein Preis ändert? Beginne mit <code>=</code>.` };
     const v = c.get(cell);
+    if (v instanceof MiniCalc.CalcError && v.code === "#WERT!") return { ok: false, msg: `${cell} zeigt <strong>#WERT!</strong>: Calc soll mit Text rechnen. Steht in einer Zelle ein Wort, z. B. „2 Euro“? Dann nur die Zahl tippen.` };
     if (v instanceof MiniCalc.CalcError) return { ok: false, msg: `In ${cell} steht der Fehler <strong>${v.code}</strong>. Prüfe die Schreibweise.` };
     if (onlyNumbers(raw)) return { ok: false, msg: `In deiner Formel in ${cell} steht eine <strong>Zahl</strong>. Klick lieber die Zellen an, dann rechnet Calc bei Änderungen neu.` };
     if (!near(v, want)) return { ok: false, msg: hintWrong };
@@ -359,6 +362,10 @@ document.addEventListener("DOMContentLoaded", () => {
   };
   calc2.on((c, src) => {
     if (src === "reset") return;
+    if (stage === 3 && typeof c.get("C2") !== "number" && c.getRaw("C2")) {
+      feedback(fb2, "D2 zeigt <strong>#WERT!</strong>: In C2 steht jetzt Text, z. B. mit € oder Euro. Mit Text kann Calc nicht rechnen. Tippe nur die Zahl <code>2</code> – das € kommt vom Format.", "hint");
+      return;
+    }
     if (stage === 3 && c.sel === "C2") {
       feedback(fb2, `🎉 Siehst du? D2, die Summe und der Rest haben sich von selbst geändert. Jetzt bleiben noch <strong>${c.format("D7", c.get("D7"))}</strong> übrig.`, "ok");
       return;

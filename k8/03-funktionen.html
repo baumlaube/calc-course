@@ -163,6 +163,7 @@
         <li>Eine Funktion schreibst du so: <code>=NAME(Bereich)</code>, zum Beispiel <code>=SUMME(B2:B6)</code>.</li>
         <li>Der Doppelpunkt heißt <strong>„bis“</strong>: <code>B2:B6</code> heißt B2 bis B6.</li>
         <li><strong>SUMME</strong> zählt zusammen · <strong>MITTELWERT</strong> = Durchschnitt · <strong>MIN</strong> = kleinster Wert · <strong>MAX</strong> = größter Wert.</li>
+        <li>Calc zeigt <code>#NAME?</code>? Dann kennt Calc den Namen nicht – meist ein Tippfehler, z. B. <code>=SUMM(…)</code> statt <code>=SUMME(…)</code>.</li>
       </ul>
     </details>
   </section>
@@ -276,6 +277,7 @@
       <li>Eine Funktion schreibst du so: <code>=NAME(Bereich)</code>, zum Beispiel <code>=SUMME(B2:B6)</code>.</li>
       <li>Der Doppelpunkt heißt <strong>„bis“</strong>: <code>B2:B6</code> heißt B2 bis B6.</li>
       <li><strong>SUMME</strong> zählt zusammen · <strong>MITTELWERT</strong> = Durchschnitt · <strong>MIN</strong> = kleinster Wert · <strong>MAX</strong> = größter Wert.</li>
+      <li>Calc zeigt <code>#NAME?</code>? Dann kennt Calc den Namen nicht – meist ein Tippfehler, z. B. <code>=SUMM(…)</code> statt <code>=SUMME(…)</code>.</li>
       <li>Bereich markieren: Nach <code>=SUMME(</code> mit gedrückter Maustaste von B2 bis B6 ziehen. Lange Liste: erste Zahl anklicken, dann <kbd>Strg</kbd> + <kbd>⇧</kbd> + <kbd>↓</kbd>.</li>
       <li>Der Σ-Knopf rät den Bereich. <strong>Rahmen prüfen</strong>, dann erst <kbd>Enter</kbd>.</li>
       <li>Leere Zellen zählen nicht mit.</li>
@@ -387,6 +389,9 @@ document.addEventListener("DOMContentLoaded", () => {
       }
       if (/^=B2\+B3\+B4\+B5\+B6$/.test(raw)) { feedback(fb2, `Das stimmt, aber es geht kürzer: <code>=SUMME(B2:B6)</code>. Stell dir 365 Tage vor!`, "hint"); return; }
       if (/;/.test(raw) && !/:/.test(raw)) { feedback(fb2, `Mit <code>;</code> nimmt Calc nur die einzelnen Zellen, also nur B2 und B6. Für „bis“ brauchst du den Doppelpunkt: <code>B2:B6</code>.`, "hint"); return; }
+      if (/^=[A-ZÄÖÜ]+\(/.test(raw) && c.get(t.cell) instanceof MiniCalc.CalcError && c.get(t.cell).code === "#NAME?") {
+        feedback(fb2, `${t.cell} zeigt <strong>#NAME?</strong>: Diesen Namen kennt Calc nicht – ein Tippfehler. Die Funktion heißt <code>${t.name}</code>.`, "hint"); return;
+      }
       if (!t.fn.test(raw)) { feedback(fb2, `Für ${T(t.what)} in ${t.cell} brauchst du die Funktion <strong>${t.name}</strong>.`, "hint"); return; }
       const v = c.get(t.cell);
       if (v instanceof MiniCalc.CalcError) { feedback(fb2, `In ${t.cell} steht der Fehler <strong>${v.code}</strong>. Fehlt eine Klammer?`, "hint"); return; }
