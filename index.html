@@ -33,7 +33,8 @@
   .unit .no { width: 34px; height: 34px; border-radius: 10px; background: var(--surface-2); display: grid; place-items: center; font-weight: 800; flex: none; }
   a.unit .no { background: var(--basis); color: #fff; }
   .unit small { display: block; color: var(--muted); }
-  .unit.soon { opacity: .6; }
+  .unit.soon { opacity: .55; filter: grayscale(1); border-style: dashed; cursor: default; }
+  .wik-block .lead.vertiefen { margin: 16px 0 8px; font-weight: 700; color: var(--c); }
   /* Zusatzmodule: lila wie die Expeditionen */
   .wik-block, .frei-block { scroll-margin-top: 70px; margin-top: 26px; padding-top: 18px; border-top: 2px dashed color-mix(in srgb, var(--c) 45%, var(--line)); }
   .wik-block h3, .frei-block h3 { margin: 0 0 4px; color: var(--c); font-size: 19px; }
@@ -166,6 +167,14 @@
   .unit[data-ico="text"] { --ico: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.9' stroke-linecap='round' stroke-linejoin='round'><path d='M2.5 19 7.5 5l5 14M4.3 14h6.4'/><circle cx='17.5' cy='15.5' r='3.3'/><path d='M20.8 11.5v7.5'/></svg>"); }
   .unit[data-ico="liste"] { --ico: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.9' stroke-linecap='round' stroke-linejoin='round'><rect x='3' y='4' width='18' height='16' rx='2'/><path d='M3 9h18M9 9v11M6 13.5h.01M6 17h.01M12 13.5h6M12 17h6'/></svg>"); }
   .unit[data-ico="wuerfel"] { --ico: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.9' stroke-linecap='round' stroke-linejoin='round'><rect x='4' y='4' width='16' height='16' rx='3.5'/><path d='M8.5 8.5h.01M15.5 15.5h.01M12 12h.01M15.5 8.5h.01M8.5 15.5h.01' stroke-width='3.2'/></svg>"); }
+  .unit[data-ico="kiste"] { --ico: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.9' stroke-linecap='round' stroke-linejoin='round'><rect x='3' y='8' width='18' height='12' rx='2'/><path d='M9 8V5.5h6V8M3 13h18M10.5 13v2h3v-2'/></svg>"); }
+  .unit[data-ico="pinsel"] { --ico: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.9' stroke-linecap='round' stroke-linejoin='round'><path d='M14 4.5l5.5 5.5-7 7-5.5-5.5z'/><path d='M7 11.5 4 14.5c-1 1-1 3 0 4s3 1 4 0l3-3'/></svg>"); }
+  .unit[data-ico="kasse"] { --ico: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.9' stroke-linecap='round' stroke-linejoin='round'><rect x='4' y='3' width='16' height='18' rx='2'/><path d='M8 7.5h8M8 11.5h3M14 11.5h2M8 15h3M14 15h2M8 18h8'/></svg>"); }
+  .unit[data-ico="ziel"] { --ico: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.9' stroke-linecap='round' stroke-linejoin='round'><circle cx='12' cy='12' r='8.5'/><circle cx='12' cy='12' r='4.5'/><circle cx='12' cy='12' r='.8'/></svg>"); }
+  .unit[data-ico="blaetter"] { --ico: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.9' stroke-linecap='round' stroke-linejoin='round'><rect x='7' y='3' width='14' height='14' rx='1.5'/><path d='M4 7v12.5a1.5 1.5 0 0 0 1.5 1.5H17M7 8h14M12 3v14'/></svg>"); }
+  .unit[data-ico="format"] { --ico: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.9' stroke-linecap='round' stroke-linejoin='round'><path d='M3 7h18M3 17h18'/><path d='M6 10.5v4M9.5 14.5h.01M12.5 10.5h3l-3 4h3'/></svg>"); }
+  .unit[data-ico="uhr"] { --ico: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.9' stroke-linecap='round' stroke-linejoin='round'><circle cx='12' cy='12' r='8.5'/><path d='M12 7v5l3.5 2'/></svg>"); }
+  .unit[data-ico="schloss"] { --ico: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.9' stroke-linecap='round' stroke-linejoin='round'><rect x='5' y='10.5' width='14' height='10' rx='2'/><path d='M8 10.5V7.5a4 4 0 0 1 8 0v3M12 14.5v2.5'/></svg>"); }
 </style>
 </head>
 <body>
@@ -237,8 +246,12 @@
       <h3>Wirtschaft &amp; Büro <span class="wik-tag">WiK</span></h3>
       <p class="lead">Für das Fach WiK. Baut auf den Lektionen 1–7 auf. Weitere Module kommen dazu.</p>
       <div class="grid">
-        <a class="unit" data-ico="geldbeutel" href="extra/02-haushaltsbuch.html"><span class="no">W</span><span class="t"><strong>Haushaltsbuch</strong><small>Mein Geld im Griff</small></span></a>
-        <a class="unit" data-ico="drucker" href="extra/04-drucken.html"><span class="no">W</span><span class="t"><strong>Drucken wie ein Profi</strong><small>Alles auf eine Seite</small></span></a>
+        <div class="unit soon" data-ico="kiste" aria-disabled="true"><span class="no">10</span><span class="t"><strong>Werkzeugkiste</strong><small>Lektion 1–7 auffrischen · kommt bald</small></span></div>
+        <div class="unit soon" data-ico="pinsel" aria-disabled="true"><span class="no">11</span><span class="t"><strong>Formatieren wie im Büro</strong><small>Text oder Zahl, Währung, Rahmen · kommt bald</small></span></div>
+        <a class="unit" data-ico="geldbeutel" href="extra/02-haushaltsbuch.html"><span class="no">12</span><span class="t"><strong>Haushaltsbuch</strong><small>Mein Geld im Griff</small></span></a>
+        <div class="unit soon" data-ico="kasse" aria-disabled="true"><span class="no">13</span><span class="t"><strong>Kassenbuch</strong><small>Einnahmen, Ausgaben, Bestand · kommt bald</small></span></div>
+        <a class="unit" data-ico="drucker" href="extra/04-drucken.html"><span class="no">14</span><span class="t"><strong>Drucken wie ein Profi</strong><small>Alles auf eine Seite</small></span></a>
+        <div class="unit soon" data-ico="ziel" aria-disabled="true"><span class="no">15</span><span class="t"><strong>Komplexe Aufgabe</strong><small>Preise und Kosten berechnen – allein · kommt bald</small></span></div>
       </div>
     </div>
   </section>
@@ -260,12 +273,19 @@
       <h3>Wirtschaft &amp; Büro <span class="wik-tag">WiK</span></h3>
       <p class="lead">Für das Fach WiK. Baut auf Klasse 8 und 9 auf. Weitere Module kommen dazu.</p>
       <div class="grid">
-        <a class="unit" data-ico="kalender" href="extra/08-datum.html"><span class="no">W</span><span class="t"><strong>Datum &amp; Zeit</strong><small>Wie viele Tage bis zu den Ferien?</small></span></a>
-        <a class="unit" data-ico="striche" href="extra/01-zaehlenwenn.html"><span class="no">W</span><span class="t"><strong>ZÄHLENWENN</strong><small>Zählen, was passt</small></span></a>
-        <a class="unit" data-ico="schein" href="extra/05-brutto-netto.html"><span class="no">W</span><span class="t"><strong>Brutto und Netto</strong><small>Was bleibt vom Ausbildungsgehalt?</small></span></a>
-        <a class="unit" data-ico="trichter" href="extra/03-sortieren-filtern.html"><span class="no">W</span><span class="t"><strong>Sortieren &amp; Filtern</strong><small>Große Tabellen bändigen</small></span></a>
-        <a class="unit" data-ico="text" href="extra/09-text.html"><span class="no">W</span><span class="t"><strong>Text-Tricks</strong><small>Namen und E-Mail-Adressen bauen</small></span></a>
-        <a class="unit spiel" data-ico="liste" data-key="w05" href="wik/05-datenliste.html"><span class="no">W</span><span class="t"><strong>Saubere Datenliste</strong><small>Fit für den Seriendruck</small></span></a>
+        <div class="unit soon" data-ico="kiste" aria-disabled="true"><span class="no">10</span><span class="t"><strong>Werkzeugkiste</strong><small>Lektion 1–7 auffrischen · kommt bald</small></span></div>
+        <div class="unit soon" data-ico="blaetter" aria-disabled="true"><span class="no">11</span><span class="t"><strong>Mehrere Tabellenblätter</strong><small>Von Blatt zu Blatt rechnen · kommt bald</small></span></div>
+        <a class="unit" data-ico="kalender" href="extra/08-datum.html"><span class="no">12</span><span class="t"><strong>Datum &amp; Zeit</strong><small>Wie viele Tage bis zu den Ferien?</small></span></a>
+        <div class="unit soon" data-ico="format" aria-disabled="true"><span class="no">12</span><span class="t"><strong>Eigene Zahlenformate</strong><small>Datum, Uhrzeit, Beträge · kommt bald</small></span></div>
+        <a class="unit" data-ico="striche" href="extra/01-zaehlenwenn.html"><span class="no">13</span><span class="t"><strong>ZÄHLENWENN</strong><small>Zählen, was passt</small></span></a>
+        <div class="unit soon" data-ico="drucker" aria-disabled="true"><span class="no">14</span><span class="t"><strong>Drucken, Teil 2</strong><small>Seite zentrieren, Formeln drucken · kommt bald</small></span></div>
+      </div>
+      <p class="lead vertiefen">★ Zum Vertiefen</p>
+      <div class="grid">
+        <a class="unit" data-ico="schein" href="extra/05-brutto-netto.html"><span class="no">★</span><span class="t"><strong>Brutto und Netto</strong><small>Was bleibt vom Ausbildungsgehalt?</small></span></a>
+        <a class="unit" data-ico="trichter" href="extra/03-sortieren-filtern.html"><span class="no">★</span><span class="t"><strong>Sortieren &amp; Filtern</strong><small>Große Tabellen bändigen</small></span></a>
+        <a class="unit" data-ico="text" href="extra/09-text.html"><span class="no">★</span><span class="t"><strong>Text-Tricks</strong><small>Namen und E-Mail-Adressen bauen</small></span></a>
+        <a class="unit spiel" data-ico="liste" data-key="w05" href="wik/05-datenliste.html"><span class="no">★</span><span class="t"><strong>Saubere Datenliste</strong><small>Fit für den Seriendruck</small></span></a>
       </div>
     </div>
     <div class="frei-block" id="k9-frei">
@@ -284,9 +304,10 @@
       <h3>Wirtschaft &amp; Büro <span class="wik-tag">WiK</span></h3>
       <p class="lead">Für das Fach WiK in Klasse 10. Die Grundlagen findest du in Klasse 8 und 9.</p>
       <div class="grid">
-        <a class="unit spiel" data-ico="liste" data-key="w05" href="wik/05-datenliste.html"><span class="no">W</span><span class="t"><strong>Saubere Datenliste</strong><small>Fit für den Seriendruck</small></span></a>
-        <a class="unit" data-ico="handy" href="extra/06-handyvertrag.html"><span class="no">W</span><span class="t"><strong>Handyvertrag-Vergleich</strong><small>Projekt: Welcher Tarif passt?</small></span></a>
-        <a class="unit" data-ico="nachschlagen" href="extra/07-sverweis.html"><span class="no">W</span><span class="t"><strong>SVERWEIS</strong><small>Calc schlägt nach</small></span></a>
+        <div class="unit soon" data-ico="uhr" aria-disabled="true"><span class="no">10</span><span class="t"><strong>Stundenzettel</strong><small>Arbeitszeit und Lohn · kommt bald</small></span></div>
+        <a class="unit" data-ico="handy" href="extra/06-handyvertrag.html"><span class="no">11</span><span class="t"><strong>Handyvertrag-Vergleich</strong><small>Komplexe Aufgabe: Welcher Tarif passt?</small></span></a>
+        <div class="unit soon" data-ico="schloss" aria-disabled="true"><span class="no">12</span><span class="t"><strong>Formular mit Blattschutz</strong><small>Ausfüllen ja, Formeln geschützt · kommt bald</small></span></div>
+        <a class="unit" data-ico="nachschlagen" href="extra/07-sverweis.html"><span class="no">★</span><span class="t"><strong>SVERWEIS</strong><small>Calc schlägt nach</small></span></a>
       </div>
     </div>
   </section>
