@@ -135,10 +135,16 @@
 
   <!-- 3 · Ausprobieren -->
   <section class="card" id="ausprobieren" data-tab="Akku-Check" data-wait>
-    <h2><span class="step-no">3</span> Akku-Check <span class="chip">5 Min</span></h2>
+    <h2><span class="step-no">3</span> Akku-Check <span class="chip">7 Min</span></h2>
     <div id="calc2"></div>
     <p class="lead">Unter 20 % soll in Spalte C <strong>laden!</strong> stehen, sonst <strong>ok</strong>. Schreib die Formel in C3 und füll sie nach unten aus.</p>
     <p class="fb" id="fb2" aria-live="polite"></p>
+    <div id="teil2" hidden>
+      <h3 class="sub">Teil 2 · Nur das Wichtige zeigen</h3>
+      <div id="calc3"></div>
+      <p class="lead">Viele „ok“ machen die Liste unübersichtlich. Bei vollem Akku soll in Spalte C <strong>gar nichts</strong> stehen – nur „laden!“ fällt auf. Für „nichts“ schreibst du zwei Anführungszeichen ohne etwas dazwischen: <code>""</code>. Schreib die Formel in C3 und füll sie nach unten aus.</p>
+      <p class="fb" id="fb3" aria-live="polite"></p>
+    </div>
     <details class="spicker" open>
       <summary><span class="t">📋 Spicker: WENN mit Grenze</span></summary>
       <ul>
@@ -146,6 +152,7 @@
         <li>„ab 15“ heißt <code>&gt;=15</code>, „über 15“ heißt <code>&gt;15</code>.</li>
         <li>Text steht in <code>"Anführungszeichen"</code>. Zahlen und Zellen ohne.</li>
         <li>Grenzwerte in eine eigene Zelle schreiben und mit <code>$</code> festhalten.</li>
+        <li><code>""</code> – zwei Anführungszeichen, nichts dazwischen – heißt: <strong>nichts anzeigen</strong>. Zum Beispiel <code class="long">=WENN(B3&lt;$B$1;"laden!";"")</code></li>
       </ul>
     </details>
   </section>
@@ -167,7 +174,7 @@
 
   <!-- 5 · In Calc: Pflicht, Plus, Freiwillig – eine Aufgabe = eine Datei mit FERTIG-Feld -->
   <section class="card calc-block" id="ueben">
-    <h2><span class="step-no">5</span> Jetzt in LibreOffice Calc <span class="chip">15 Min</span></h2>
+    <h2><span class="step-no">5</span> Jetzt in LibreOffice Calc <span class="chip">13 Min</span></h2>
     <p class="lead">Jede Aufgabe ist eine eigene Datei. Oben in der Datei steht <strong>✔ FERTIG!</strong>, wenn alles stimmt. Zeig es deiner Lehrkraft.</p>
     <h3 class="sub">🎬 So geht es in Calc</h3>
     <figure class="video">
@@ -241,6 +248,7 @@
       <li>„ab 15“ heißt <code>&gt;=15</code>, „über 15“ heißt <code>&gt;15</code>.</li>
       <li>Text steht in <code>"Anführungszeichen"</code>. Zahlen und Zellen ohne.</li>
       <li>Grenzwerte in eine eigene Zelle schreiben und mit <code>$</code> festhalten.</li>
+      <li><code>""</code> – zwei Anführungszeichen, nichts dazwischen – heißt: <strong>nichts anzeigen</strong>. Zum Beispiel <code class="long">=WENN(B3&lt;$B$1;"laden!";"")</code></li>
     </ul>
     <div class="btn-row"><button class="btn secondary" type="button" onclick="window.print()">🖨 Merke drucken</button></div>
   </section>
@@ -405,12 +413,62 @@ document.addEventListener("DOMContentLoaded", () => {
       if (wrong === "5") { feedback(fb2, T("Mia hat genau 20 %. „Unter 20 %“ heißt <code>&lt;</code>, nicht <code>&lt;=</code>. Mia ist also ok."), "hint"); return; }
       feedback(fb2, T(`Zeile ${wrong} stimmt noch nicht. Lies die Formel als Satz.`), "hint"); return;
     }
-    if (!solved) Register.done("ausprobieren");
     solved = true;
-    feedback(fb2, T("✔ Perfekt! Lea und Ali müssen laden.") + " " + T("<strong>Bonus:</strong> Klick B1 an und tippe <code>70%</code>. Was passiert?"), "ok");
+    feedback(fb2, T("✔ Perfekt! Lea und Ali müssen laden.") + " " + T("<strong>Bonus:</strong> Klick B1 an und tippe <code>70%</code>. Was passiert?") + " " + T("Danach weiter mit Teil 2 unten."), "ok");
+    zeigeTeil2();
   };
   calc2.on(akku);
   akku(calc2, "start");
+
+  /* ---------- 3 · Akku-Check, Teil 2: Sonst-Teil leer lassen ("") ---------- */
+  const fb3 = document.getElementById("fb3");
+  let filled3 = false, solved3 = false, calc3 = null;
+  const want3 = (c, r) => (c.get("B" + r) < c.get("B1") ? "laden!" : "");
+  const leerWert = (v) => v === "" || v === null;
+  function zeigeTeil2() {
+    if (calc3) return;
+    document.getElementById("teil2").hidden = false;
+    calc3 = new MiniCalc(document.getElementById("calc3"), {
+      cols: 3, rows: 6, decimal: "comma",
+      cells: { A1: "Laden unter:", B1: "20 %", A2: "Handy", B2: "Akku", C2: "Hinweis",
+               A3: "Lea", B3: "15 %", A4: "Tom", B4: "64 %", A5: "Mia", B5: "20 %", A6: "Ali", B6: "8 %" },
+      styles: { A1: "label", B1: "fix", A2: "head", B2: "head", C2: "head" },
+      formats: { B: "pct" }, editable: ["C3"], fillable: ["C4:C6"], select: "C3", drag: true,
+      actions: [
+        { label: "■ C3 nach unten ausfüllen (bis C6)", touch: true, onClick: async (c) => {
+            if (!c.getRaw("C3")) { feedback(fb3, T("Erst eine Formel in C3 eintippen!"), "hint"); return; }
+            await c.fill("C3", rows.map((r) => "C" + r), 200);
+          } },
+        { label: "↺ Zurücksetzen", secondary: true, onClick: (c) => { filled3 = false; c.reset(); fb3.className = "fb"; } },
+      ],
+    });
+    calc3.on(teil2);
+    teil2(calc3, "start");
+  }
+  function teil2(c, src) {
+    if (src === "reset") return;
+    if (src === "fill") filled3 = true;
+    const roh = c.getRaw("C3"), raw = clean(roh);
+    if (!raw) { feedback(fb3, T("Tippe in C3 die Formel. Tipp: <code>=WENN(B3&lt;$B$1;\"laden!\";…)</code> – und für „nichts“ zwei Anführungszeichen."), "info"); return; }
+    if (!raw.startsWith("=")) { feedback(fb3, T("Eine Formel beginnt <strong>immer</strong> mit <code>=</code>. Lass WENN entscheiden!"), "hint"); return; }
+    const v = c.get("C3");
+    if (isErr(v)) { feedback(fb3, T(`C3 zeigt ${v.code}. Prüfe Anführungszeichen, Klammern und Semikolons: <code>=WENN(B3&lt;$B$1;"laden!";"")</code>`), "hint"); return; }
+    if (/;\s*"\s+"\s*\)\s*$/.test(roh)) { feedback(fb3, T("Zwischen deinen Anführungszeichen steht ein Leerzeichen. Für „nichts“ schreibst du sie direkt hintereinander: <code>\"\"</code>"), "hint"); return; }
+    if (/"OK"/.test(raw)) { feedback(fb3, T("Im Sonst-Teil steht noch „ok“. Ersetze es durch zwei Anführungszeichen ohne etwas dazwischen: <code>\"\"</code>"), "hint"); return; }
+    if (v !== want3(c, "3")) { feedback(fb3, T("Lea hat 15 %. Bei ihr soll „laden!“ erscheinen. Prüfe Vergleichszeichen und Reihenfolge von Dann und Sonst."), "hint"); return; }
+    if (!filled3) { feedback(fb3, T("<strong>Noch nicht fertig:</strong> C3 stimmt. Jetzt zieh am Ausfüllkästchen von C3 nach unten bis C6."), "info"); return; }
+    if (src === "edit" && clean(c.getRaw("C4")) !== clean(MiniCalc.shiftFormula(roh, 1, 0))) {
+      feedback(fb3, T("Du hast C3 geändert. Fülle noch einmal nach unten aus!"), "info"); return;
+    }
+    const wrong = rows.find((r) => { const x = c.get("C" + r), w = want3(c, r); return w === "" ? !leerWert(x) : x !== w; });
+    if (wrong) {
+      if (!/\$B\$1/.test(raw)) { feedback(fb3, T("Klick C4 an: Aus B1 wurde B2. Setz den Anker: <code>$B$1</code>"), "hint"); return; }
+      feedback(fb3, T(`Zeile ${wrong} stimmt noch nicht. Lies die Formel als Satz.`), "hint"); return;
+    }
+    if (!solved3) Register.done("ausprobieren");
+    solved3 = true;
+    feedback(fb3, T("✔ Stark! Jetzt fallen nur noch Lea und Ali auf. <code>\"\"</code> heißt: nichts anzeigen."), "ok");
+  }
 
   /* ---------- 5 · Quiz ---------- */
   const check = [
