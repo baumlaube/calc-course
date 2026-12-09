@@ -28,6 +28,8 @@
 <script src="../assets/minicalc.js?v=d00ff4ebbc" defer></script>
 <script src="../assets/wdh.js?v=19324350c9" defer></script>
 <script src="../assets/register.js?v=e46f72aaa0" defer></script>
+<script src="../assets/anim.js?v=16110f5e06" defer></script>
+<script src="../assets/spiel.js?v=a96a004aa5" defer></script>
 </head>
 <body>
 
@@ -61,7 +63,6 @@
       <span class="chip">⏱ ca. 40 Minuten</span>
       <span class="chip">Vorwissen: Klasse 8</span>
     </div>
-    <p class="erklaerung">In Tabellen passieren Fehler. Manche Fehler zeigt Calc an, zum Beispiel <code>#DIV/0!</code>. Andere Fehler zeigt Calc nicht an: Die Zahl sieht richtig aus, ist aber falsch. Hier lernst du, beide Arten zu finden und zu reparieren. Dabei wiederholst du Klasse 8.</p>
   </section>
 
   <!-- Calc-Wörter: kleine Wortliste (DaZ) -->
@@ -83,35 +84,33 @@
 
   <!-- Lernschritte als Register (register.js) -->
   <div id="lernen">
+  <!-- 1 · Einstieg mit Vorhersage -->
+  <section class="card" id="problem" data-tab="Start" data-wait>
+    <h2><span class="step-no">1</span> Sportfest <span class="chip">3 Min</span></h2>
+    <p class="lead">🏃 Sportfest: Jede Klasse sammelt Punkte. Gewonnen hat die Klasse mit den meisten Punkten <strong>pro Kopf</strong>. In Spalte D teilt <code>=C2/B2</code> die Punkte durch die Teilnehmer. Du musst nichts eintippen.</p>
+    <div class="bild-wrap" id="bild1"></div>
+    <div id="calc1" hidden></div>
+    <p><strong>Überleg:</strong> Warum zeigt D4 <code>#DIV/0!</code>?</p>
+    <div class="choices" id="predict">
+      <button type="button" class="choice" data-v="hoch">Die Punktzahl ist zu hoch.</button>
+      <button type="button" class="choice" data-v="leer">B4 ist leer – Calc teilt durch 0.</button>
+      <button type="button" class="choice" data-v="tipp">Die Formel ist falsch geschrieben.</button>
+    </div>
+    <p class="fb" id="fb1" aria-live="polite"></p>
+    <p class="note">🏁 Heute wirst du Fehlerdetektiv: Du findest laute und stille Fehler und reparierst sie. Am Ende des Lernblocks wartet ein Minispiel auf dich.</p>
+  </section>
+
   <!-- 0 · Weißt du noch? -->
-  <section class="card wdh" id="wdh" data-tab="Start-Check" data-wait>
-    <h2><span class="step-no">↺</span> Start-Check: Klasse 8 <span class="chip">5 Min</span></h2>
+  <section class="card wdh" id="wdh" data-tab="Weißt du noch?" data-wait>
+    <h2><span class="step-no">↺</span> Weißt du noch? Klasse 8 <span class="chip">5 Min</span></h2>
     <p class="lead">Sechs Aufgaben aus Klasse 8. Es zählt dein <strong>erster</strong> Versuch. Verbessern darfst du danach trotzdem. Am Ende siehst du, was du wiederholen sollst. Es gibt keine Note.</p>
     <div id="wdh-box"></div>
   </section>
 
-  <!-- 1 · Vorhersage -->
-  <section class="card" id="problem" data-tab="Das Problem" data-wait>
-    <h2><span class="step-no">1</span> Das Problem <span class="chip">5 Min</span></h2>
-    <div class="bild-wrap" id="bild1"></div>
-    <div id="calc1" hidden></div>
-    <p class="lead">💡 <strong>Du kennst das schon:</strong> <code>=C2/B2</code> teilt die Punkte durch die Teilnehmer. In D2 klappt das. Aber D3 zeigt plötzlich <code>#DIV/0!</code>. Du musst nichts eintippen.</p>
-    <p><strong>Überleg:</strong> Warum?</p>
-    <div class="choices" id="predict">
-      <button type="button" class="choice" data-v="hoch">Die Punktzahl ist zu hoch.</button>
-      <button type="button" class="choice" data-v="leer">B3 ist leer – Calc teilt durch 0.</button>
-      <button type="button" class="choice" data-v="tipp">Die Formel ist falsch geschrieben.</button>
-    </div>
-    <p class="fb" id="fb1" aria-live="polite"></p>
-  </section>
-
   <!-- 2 · Laute Fehler -->
-  <section class="card" id="erklaerung" data-tab="Laute Fehler">
-    <h2><span class="step-no">2</span> Laute Fehler <span class="chip">2 Min</span></h2>
-    <figure class="video">
-      <video controls playsinline muted preload="metadata" src="../videos/k9-01-fehlerdetektiv.mp4"></video>
-      <figcaption><strong>Kurzvideo:</strong> Fehler finden in 60 Sekunden</figcaption>
-    </figure>
+  <section class="card" id="erklaerung" data-tab="Laute Fehler" data-wait>
+    <h2><span class="step-no">2</span> Laute Fehler <span class="chip">4 Min</span></h2>
+    <div id="anim1"></div>
     <div class="rule"><strong>Laute Fehler</strong> zeigt Calc an.<br><strong>Stille Fehler</strong> musst du selbst finden.</div>
 
     <h3 class="sub">Steckbriefe: laute Fehler</h3>
@@ -171,16 +170,28 @@
 
   <!-- 4 · Kurz-Check -->
   <section class="card" id="check" data-tab="Kurz-Check" data-wait>
-    <h2><span class="step-no">5</span> Kurz-Check <span class="chip">5 Min</span></h2>
-    <p class="lead">Vier Fragen. Hast du es verstanden? Dann geht es weiter in Calc.</p>
+    <h2><span class="step-no">5</span> Kurz-Check <span class="chip">3 Min</span></h2>
+    <p class="lead">Vier Fragen. Hast du es verstanden? Dann wartet das Minispiel.</p>
     <div id="quiz"></div>
+  </section>
+
+  <!-- ★ · Belohnung -->
+  <section class="card" id="spiel" data-tab="Spiel">
+    <h2><span class="step-no">★</span> Minispiel <span class="chip">5 Min</span></h2>
+    <p class="lead">Geschafft! Du hast <strong>5 Minuten</strong> Spielzeit. Danach geht es in Calc weiter.</p>
+    <div id="spiel1"></div>
   </section>
   </div>
 
   <!-- 5 · In Calc: Pflicht, Plus, Freiwillig – eine Aufgabe = eine Datei mit FERTIG-Feld -->
   <section class="card calc-block" id="ueben">
-    <h2><span class="step-no">6</span> Jetzt in LibreOffice Calc <span class="chip">15 Min</span></h2>
+    <h2><span class="step-no">6</span> Jetzt in LibreOffice Calc <span class="chip">12 Min</span></h2>
     <p class="lead">Jede Aufgabe ist eine eigene Datei. Oben in der Datei steht <strong>✔ FERTIG!</strong>, wenn alles stimmt. Zeig es deiner Lehrkraft.</p>
+    <h3 class="sub">🎬 So geht es in Calc</h3>
+    <figure class="video">
+      <video controls playsinline muted preload="metadata" src="../videos/k9-01-fehlerdetektiv.mp4"></video>
+      <figcaption><strong>Kurzvideo:</strong> Fehler finden in 60 Sekunden</figcaption>
+    </figure>
     <h3 class="sub"><span class="badge basis">Pflicht</span> Das machen alle</h3>
     <div class="dl">
       <a href="../downloads/k9-01-fehlerdetektiv-1.ods" download>
@@ -275,16 +286,17 @@ document.addEventListener("DOMContentLoaded", () => {
   const isErr = (v) => v instanceof MiniCalc.CalcError;
   const near = (a, b) => typeof a === "number" && Math.abs(a - b) < 0.005;
 
-  /* ---------- 1 · Vorhersage ---------- */
+  /* ---------- 1 · Vorhersage: erst ein Bild, nach der Wahl die echte Tabelle ---------- */
   const fb1 = document.getElementById("fb1");
-  const punkte = {
-    cols: 4, rows: 3,
+  const sport = {
+    cols: 4, rows: 4,
     cells: { A1: "Klasse", B1: "Teilnehmer", C1: "Punkte", D1: "pro Kopf",
-             A2: "8a", B2: 24, C2: 1872, D2: "=C2/B2", A3: "8c", C3: 1782, D3: "=C3/B3" },
+             A2: "8a", B2: 24, C2: 1872, D2: "=C2/B2", A3: "8b", B3: 22, C3: 1650, D3: "=C3/B3",
+             A4: "8c", C4: 1782, D4: "=C4/B4" },
     styles: { A1: "head", B1: "head", C1: "head", D1: "head" },
   };
-  Kurs.bild(document.getElementById("bild1"), Object.assign({}, punkte, {
-    cells: Object.assign({}, punkte.cells, { D2: 78, D3: "#DIV/0!" }), mark: "D3" }));
+  Kurs.bild(document.getElementById("bild1"), Object.assign({}, sport, {
+    cells: Object.assign({}, sport.cells, { D2: 78, D3: 75, D4: "#DIV/0!" }), mark: "D4" }));
   const predict = document.getElementById("predict");
   predict.addEventListener("click", (ev) => {
     const b = ev.target.closest(".choice");
@@ -295,11 +307,37 @@ document.addEventListener("DOMContentLoaded", () => {
     document.getElementById("bild1").hidden = true;
     const box1 = document.getElementById("calc1");
     box1.hidden = false;
-    const calc1 = new MiniCalc(box1, Object.assign({}, punkte, { select: "D3" }));
+    new MiniCalc(box1, Object.assign({}, sport, { select: "D4" }));
     feedback(fb1, (b.dataset.v === "leer" ? T("✔ Genau!") + " " : "") +
-      T("Die Eingabezeile zeigt es: D3 benutzt B3, und B3 ist leer. Eine leere Zelle zählt als 0, und durch 0 kann man nicht teilen.") + " " +
+      T("Die Eingabezeile zeigt es: D4 benutzt B4, und B4 ist leer. Eine leere Zelle zählt als 0, und durch 0 kann man nicht teilen.") + " " +
       T("Die Formel selbst ist richtig – es fehlt nur eine Zahl."), b.dataset.v === "leer" ? "ok" : "hint");
     Register.done("problem");
+  });
+
+  /* ---------- 2 · Erklär-Animation an derselben Sportfest-Tabelle ---------- */
+  Anim(document.getElementById("anim1"), {
+    calc: { cols: 4, rows: 5, decimal: "comma", cells: Object.assign({ A5: "Summe" }, sport.cells),
+            styles: Object.assign({ A5: "label" }, sport.styles), select: "D4" },
+    intro: "Schau zu: Drei laute Fehler – und wie du sie reparierst. Klick auf Start.",
+    steps: [
+      { say: "D4 meldet <code>#DIV/0!</code>. Der Fehler steckt aber nicht in D4: Schau auf B4. Die Zelle ist leer.", knopf: "✎ Reparieren ▶",
+        run: async (h) => { h.select("D4"); h.mark(["B4", "D4"]); } },
+      { say: "Die 8c hatte 27 Teilnehmer. Die Zahl in B4 – und D4 rechnet wieder.",
+        run: async (h) => { await h.wait(500); await h.type("B4", "27"); h.flash(["D4"]); await h.wait(600); } },
+      { say: "Jetzt tippt jemand in B3 „22 Schüler“. Schau auf D3: noch steht dort 75.", knopf: "✎ Ändern ▶",
+        run: async (h) => { h.select("B3"); h.mark(["B3", "D3"]); } },
+      { say: "D3 meldet <code>#WERT!</code>: Mit dem Text „22 Schüler“ kann Calc nicht rechnen.", knopf: "✎ Reparieren ▶",
+        run: async (h) => { await h.wait(500); await h.type("B3", "22 Schüler"); h.flash(["D3"]); await h.wait(600); } },
+      { say: "Nur die Zahl in die Zelle. Das Wort „Schüler“ steht schon oben in der Spalte.",
+        run: async (h) => { await h.type("B3", "22"); h.flash(["D3"]); await h.wait(600); } },
+      { say: "In C5 soll die Summe aller Punkte stehen. Schau genau, was getippt wird.",
+        run: async (h) => { await h.type("C5", "=SUMM(C2:C4)"); } },
+      { say: "C5 meldet <code>#NAME?</code>: Die Funktion <code>SUMM</code> gibt es nicht. Sie heißt <code>SUMME</code>.", knopf: "✎ Reparieren ▶",
+        run: async (h) => { h.select("C5"); h.mark(["C5"]); } },
+      { say: "Mit dem richtigen Namen rechnet Calc: 5.304 Punkte. Merke: Laute Fehler zeigt Calc an. Lies die Formel – der Grund steckt oft in einer anderen Zelle.",
+        run: async (h) => { await h.wait(500); await h.type("C5", "=SUMME(C2:C4)"); await h.wait(600); } },
+    ],
+    onDone: () => Register.done("erklaerung"),
   });
 
   /* ---------- 3 · Stille Fehler: Beispieltabelle ---------- */
@@ -376,7 +414,7 @@ document.addEventListener("DOMContentLoaded", () => {
   lab(calc2, "start");
 
   /* ---------- 5 · Quiz ---------- */
-  quiz(document.getElementById("quiz"), [
+  const check = [
     { q: "Eine Zelle zeigt <code>#DIV/0!</code>. Was ist passiert?",
       options: ["Die Zahl ist zu groß für die Spalte", "Es wurde durch 0 oder eine leere Zelle geteilt", "In der Formel steht Text statt einer Zahl"], right: 1,
       why: "DIV heißt dividieren, also teilen. Teilen durch 0 geht nicht.",
@@ -393,7 +431,26 @@ document.addEventListener("DOMContentLoaded", () => {
       options: ["Eine getippte Zahl statt einer Formel", "<code>#WERT!</code>", "Eine Zahl passt nicht in die Spalte (<code>###</code>)"], right: 0,
       why: "Eine getippte Zahl sieht richtig aus, rechnet aber bei Änderungen nicht mit. Calc warnt nicht davor.",
       miss: [null, "<code>#WERT!</code> sieht man sofort. Ein stiller Fehler zeigt keine Meldung.", "<code>###</code> sieht man sofort. Und die Zahl dahinter stimmt."] },
-  ], { onDone: () => Register.done("check") });
+  ];
+  quiz(document.getElementById("quiz"), check, { onDone: () => Register.done("check") });
+
+  /* ---------- ★ · Minispiel als Belohnung ---------- */
+  // Rettungsfragen: der Kurz-Check plus neue Fragen zur Lektion
+  const rettung = check.concat([
+    { q: "In B3 steht „22 Schüler“. D3 rechnet <code>=C3/B3</code>. Was zeigt D3?",
+      options: ["<code>#WERT!</code>", "<code>#DIV/0!</code>", "22"], right: 0,
+      why: "„22 Schüler“ ist Text. Mit Text kann Calc nicht rechnen: #WERT!." },
+    { q: "D4 zeigt <code>#DIV/0!</code>. Wo steckt der Fehler meistens?",
+      options: ["In der Zelle, durch die geteilt wird", "Immer in D4 selbst", "In der Spaltenbreite"], right: 0,
+      why: "Die Formel ist oft richtig. Die Zelle, durch die geteilt wird, ist leer oder 0." },
+    { q: "In H2 steht <code>=G2/G5</code>. Du ziehst nach unten. Was fehlt?",
+      options: ["Ein <code>$</code>: <code>=G2/$G$5</code>", "Eine Klammer", "Nichts, das passt"], right: 0,
+      why: "Ohne $ wandert G5 mit nach unten. Das ist ein stiller Fehler." },
+    { q: "Welcher Trick zeigt alle Formeln auf einmal?",
+      options: ["Ansicht → Formel anzeigen", "Spalte breiter machen", "Strg + Z"], right: 0,
+      why: "Ansicht → Formel anzeigen: Statt der Ergebnisse siehst du alle Formeln." },
+  ]);
+  Spiel(document.getElementById("spiel1"), { key: "k9-01", minuten: 5, nachfuellen: "check", after: "ueben", fragen: rettung });
 });
 </script>
 <script>
@@ -439,7 +496,7 @@ document.addEventListener("DOMContentLoaded", () => {
       options: ["Liniendiagramm", "Kreisdiagramm", "Säulendiagramm"], right: 1,
       why: "Ein Kreis zeigt Teile von einem Ganzen.",
       miss: ["Eine Linie zeigt einen Verlauf über die Zeit. Hier gibt es keine Zeit.", null, "Säulen vergleichen Werte. Den Anteil am Ganzen sieht man im Kreis besser."] }
-  ], { mode: "diagnose", key: "k9-start", allGood: "🏆 Klasse 8 sitzt. Weiter mit Schritt 1!",
+  ], { mode: "diagnose", key: "k9-start", allGood: "🏆 Klasse 8 sitzt. Weiter zu den lauten Fehlern!",
        onDone: () => setTimeout(() => Register.done("wdh"), 0) });
 });
 </script>
