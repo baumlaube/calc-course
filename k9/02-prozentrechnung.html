@@ -27,6 +27,8 @@
 <script src="../assets/kurs.js?v=e4fbcdcfb0"></script>
 <script src="../assets/minicalc.js?v=d00ff4ebbc" defer></script>
 <script src="../assets/register.js?v=e46f72aaa0" defer></script>
+<script src="../assets/anim.js?v=16110f5e06" defer></script>
+<script src="../assets/spiel.js?v=a96a004aa5" defer></script>
 <script src="../assets/wdh.js?v=19324350c9" defer></script>
 </head>
 <body>
@@ -61,7 +63,6 @@
       <span class="chip">⏱ ca. 37 Minuten</span>
       <span class="chip">Vorwissen: Prozente aus Mathe, $-Anker</span>
     </div>
-    <p class="erklaerung">Prozentrechnen kennst du aus Mathe. Jetzt rechnest du Prozente mit Calc. So rechnest du schnell aus, was eine Hose mit 30 % Rabatt kostet. Oder wie viel Mehrwertsteuer auf dem Kassenzettel steht.</p>
   </section>
 
   <!-- Calc-Wörter: kleine Wortliste (DaZ) -->
@@ -83,19 +84,12 @@
 
   <!-- Lernschritte als Register (register.js) -->
   <div id="lernen">
-  <!-- 0 · Weißt du noch? -->
-  <section class="card wdh" id="wdh" data-tab="Weißt du noch?" data-wait>
-    <h2><span class="step-no">↺</span> Weißt du noch? <span class="chip">2 Min</span></h2>
-    <p class="lead">Zwei Aufgaben zu früheren Bausteinen. Ohne Nachschauen!</p>
-    <div id="wdh-box"></div>
-  </section>
-
-  <!-- 1 · Vorhersage -->
-  <section class="card" id="problem" data-tab="Das Problem" data-wait>
-    <h2><span class="step-no">1</span> Das Problem <span class="chip">5 Min</span></h2>
+  <!-- 1 · Einstieg mit Vorhersage -->
+  <section class="card" id="problem" data-tab="Start" data-wait>
+    <h2><span class="step-no">1</span> Sale! <span class="chip">3 Min</span></h2>
+    <p class="lead">👟 Sale im Sportladen: Alles <strong>20 %</strong> billiger! Aus Mathe kennst du: 20 % von 50 € = 50 € · 20 : 100 = 10 €. Die Kasse rechnet mit Calc. In B2 steht der Rabatt. Du musst nichts eintippen.</p>
     <div class="bild-wrap" id="bild1"></div>
     <div id="calc1" hidden></div>
-    <p class="lead">💡 <strong>Aus Mathe kennst du:</strong> 20 % von 50 € = 50 € · 20 : 100 = 10 €. In der Tabelle oben zeigt B2 <strong>20 %</strong>. Du musst nichts eintippen.</p>
     <p><strong>Überleg:</strong> Welche Zahl steht für Calc wirklich in B2?</p>
     <div class="choices" id="predict">
       <button type="button" class="choice" data-v="20">20</button>
@@ -103,15 +97,20 @@
       <button type="button" class="choice" data-v="text">Gar keine Zahl, sondern der Text „20 %“</button>
     </div>
     <p class="fb" id="fb1" aria-live="polite"></p>
+    <p class="note">🏁 Heute rechnest du Rabatte und Anteile mit Calc – ohne /100. Am Ende des Lernblocks wartet ein Minispiel auf dich.</p>
+  </section>
+
+  <!-- 0 · Weißt du noch? -->
+  <section class="card wdh" id="wdh" data-tab="Weißt du noch?" data-wait>
+    <h2><span class="step-no">↺</span> Weißt du noch? <span class="chip">2 Min</span></h2>
+    <p class="lead">Zwei Aufgaben zu früheren Bausteinen. Ohne Nachschauen!</p>
+    <div id="wdh-box"></div>
   </section>
 
   <!-- 2 · Erklärung -->
-  <section class="card" id="erklaerung" data-tab="Rabatt rechnen">
-    <h2><span class="step-no">2</span> So rechnet Calc mit Prozent <span class="chip">4 Min</span></h2>
-    <figure class="video">
-      <video controls playsinline muted preload="metadata" src="../videos/k9-02-prozentrechnung.mp4"></video>
-      <figcaption><strong>Kurzvideo:</strong> Rabatt berechnen in 60 Sekunden</figcaption>
-    </figure>
+  <section class="card" id="erklaerung" data-tab="Rabatt rechnen" data-wait>
+    <h2><span class="step-no">2</span> So rechnet Calc mit Prozent <span class="chip">5 Min</span></h2>
+    <div id="anim1"></div>
     <div class="rule"><strong>20 % = 0,2.</strong> Darum gilt in Calc: Wert · Prozentsatz – <strong>ohne /100</strong>.</div>
 
     <h3 class="sub">Beispiel: Rabatt</h3>
@@ -147,15 +146,27 @@
   <!-- 5 · Kurz-Check -->
   <section class="card" id="check" data-tab="Kurz-Check" data-wait>
     <h2><span class="step-no">5</span> Kurz-Check <span class="chip">3 Min</span></h2>
-    <p class="lead">Vier Fragen. Hast du es verstanden? Dann geht es weiter in Calc.</p>
+    <p class="lead">Vier Fragen. Hast du es verstanden? Dann wartet das Minispiel.</p>
     <div id="quiz"></div>
+  </section>
+
+  <!-- ★ · Belohnung -->
+  <section class="card" id="spiel" data-tab="Spiel">
+    <h2><span class="step-no">★</span> Minispiel <span class="chip">5 Min</span></h2>
+    <p class="lead">Geschafft! Du hast <strong>5 Minuten</strong> Spielzeit. Danach geht es in Calc weiter.</p>
+    <div id="spiel1"></div>
   </section>
   </div>
 
   <!-- 5 · In Calc: Pflicht, Plus, Freiwillig – eine Aufgabe = eine Datei mit FERTIG-Feld -->
   <section class="card calc-block" id="ueben">
-    <h2><span class="step-no">6</span> Jetzt in LibreOffice Calc <span class="chip">15 Min</span></h2>
+    <h2><span class="step-no">6</span> Jetzt in LibreOffice Calc <span class="chip">11 Min</span></h2>
     <p class="lead">Jede Aufgabe ist eine eigene Datei. Oben in der Datei steht <strong>✔ FERTIG!</strong>, wenn alles stimmt. Zeig es deiner Lehrkraft.</p>
+    <h3 class="sub">🎬 So geht es in Calc</h3>
+    <figure class="video">
+      <video controls playsinline muted preload="metadata" src="../videos/k9-02-prozentrechnung.mp4"></video>
+      <figcaption><strong>Kurzvideo:</strong> Rabatt berechnen in 60 Sekunden</figcaption>
+    </figure>
     <h3 class="sub"><span class="badge basis">Pflicht</span> Das machen alle</h3>
     <div class="dl">
       <a href="../downloads/k9-02-prozentrechnung-1.ods" download>
@@ -259,6 +270,32 @@ document.addEventListener("DOMContentLoaded", () => {
       T("C2 zeigt dieselbe Zahl ohne %-Format: <strong>0,2</strong>. Das %-Format zeigt die Zahl nur mal 100 an und hängt ein % an.") + " " +
       T("Darum rechnest du in Calc einfach <code>=B5*B2</code>. Das /100 steckt schon im Prozent."), b.dataset.v === "0.2" ? "ok" : "hint");
     Register.done("problem");
+  });
+
+  /* ---------- 2 · Erklär-Animation: Rabatt an der Jacke ---------- */
+  Anim(document.getElementById("anim1"), {
+    calc: { cols: 4, rows: 5, decimal: "comma",
+            cells: { A2: "Rabatt:", B2: "20 %", A4: "Artikel", B4: "Preis", C4: "Rabatt (€)", D4: "Neuer Preis", A5: "Jacke", B5: 50 },
+            styles: { A2: "label", A4: "head", B4: "head", C4: "head", D4: "head" },
+            formats: { B: "eur", C: "eur", D: "eur", B2: "pct" }, select: "B2" },
+    intro: "Schau zu: So rechnet Calc den Rabatt für die Jacke aus. Klick auf Start.",
+    steps: [
+      { say: "Rabatt in €: Preis mal Prozentsatz. Das <code>$</code> hält B2 fest, falls du später nach unten ziehst.",
+        run: async (h) => { await h.type("C5", "=B5*$B$2"); } },
+      { say: "Kein <code>/100</code>! Für Calc ist 20 % schon die Zahl 0,2. Was passiert mit <code>/100</code>? Schau auf C5: noch 10,00 €.", knopf: "✎ Ändern ▶",
+        run: async (h) => { h.select("C5"); h.mark(["C5"]); } },
+      { say: "Mit <code>/100</code> teilst du zweimal durch 100. Nur noch 0,10 € Rabatt – viel zu wenig!",
+        run: async (h) => { await h.wait(500); await h.type("C5", "=B5*$B$2/100"); await h.wait(600); } },
+      { say: "Ohne <code>/100</code> stimmt es wieder: 10,00 € Rabatt.",
+        run: async (h) => { await h.type("C5", "=B5*$B$2"); } },
+      { say: "Neuer Preis: Preis minus Rabatt.",
+        run: async (h) => { await h.type("D5", "=B5-C5"); } },
+      { say: "Jetzt wird der Rabatt größer. Schau auf C5 und D5: 10,00 € und 40,00 €.", knopf: "✎ Ändern ▶",
+        run: async (h) => { h.select("B2"); h.mark(["B2", "C5", "D5"]); } },
+      { say: "B2 auf 30 % – Calc rechnet alles neu. Darum steht der Rabatt in einer eigenen Zelle. Tipp ihn mit %-Zeichen: <code>30%</code>.",
+        run: async (h) => { await h.wait(500); await h.type("B2", "30%"); h.flash(["C5", "D5"]); await h.wait(900); } },
+    ],
+    onDone: () => Register.done("erklaerung"),
   });
 
   /* ---------- 2 · Beispiel Rabatt ---------- */
@@ -388,7 +425,7 @@ document.addEventListener("DOMContentLoaded", () => {
   sale(calc2, "start");
 
   /* ---------- 5 · Quiz ---------- */
-  quiz(document.getElementById("quiz"), [
+  const check = [
     { q: "In B2 steht 25 %. Welche Formel berechnet 25 % vom Preis in B5?",
       options: ["<code>=B5*25</code>", "<code>=B5*B2/100</code>", "<code>=B5*B2</code>"], right: 2,
       why: "25 % ist für Calc schon 0,25. Ein /100 wäre zu viel.",
@@ -405,7 +442,26 @@ document.addEventListener("DOMContentLoaded", () => {
       options: ["0,4 %", "40 %", "250 %"], right: 1,
       why: "10 : 25 = 0,4. Im %-Format wird daraus 40 %.",
       miss: ["Das %-Format zeigt die Zahl mal 100.", null, "Das wäre falsch herum: 25 : 10. Die Formel teilt B5 durch B10."] },
-  ], { onDone: () => Register.done("check") });
+  ];
+  quiz(document.getElementById("quiz"), check, { onDone: () => Register.done("check") });
+
+  /* ---------- ★ · Minispiel als Belohnung ---------- */
+  // Rettungsfragen: der Kurz-Check plus neue Fragen zur Lektion
+  const rettung = check.concat([
+    { q: "In B2 steht 20 %. Welche Zahl ist das für Calc?",
+      options: ["20", "0,2", "2"], right: 1,
+      why: "20 % = 20 : 100 = 0,2. Das %-Format zeigt nur 20 % an." },
+    { q: "Die Jacke kostet 50 €, Rabatt 20 %. Was zeigt <code>=B5*$B$2/100</code>?",
+      options: ["10,00 €", "0,10 €", "40,00 €"], right: 1,
+      why: "Das /100 ist zu viel: 50 · 0,2 : 100 = 0,10 €." },
+    { q: "Rabatt steht in C5, Preis in B5. Welche Formel ergibt den neuen Preis?",
+      options: ["<code>=B5-C5</code>", "<code>=B5+C5</code>", "<code>=C5-B5</code>"], right: 0,
+      why: "Neuer Preis = Preis minus Rabatt." },
+    { q: "Wie tippst du 30 % richtig in eine Zelle?",
+      options: ["<code>30%</code>", "<code>30</code>", "<code>0,3 Prozent</code>"], right: 0,
+      why: "Mit %-Zeichen ist es für Calc die Zahl 0,3. Ein Wort macht alles zu Text." },
+  ]);
+  Spiel(document.getElementById("spiel1"), { key: "k9-02", minuten: 5, nachfuellen: "check", after: "ueben", fragen: rettung });
 });
 </script>
 <script>
