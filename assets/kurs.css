@@ -561,3 +561,13 @@ details.woerter td { text-align: start; }
 .level-liste { display: flex; flex-wrap: wrap; gap: 6px; padding: 0; margin: 8px 0 12px; list-style: none; counter-reset: lv; }
 .level-liste li { counter-increment: lv; background: var(--surface-2); color: var(--text); border-radius: 999px; padding: 4px 12px; font-size: .92rem; }
 .level-liste li::before { content: counter(lv) " · "; font-weight: 700; }
+
+/* Ratgeber/Merkblatt als PDF-Download-Block (WENN 9.3–9.5, 9.8) – Idee aus dem WiK-Kurs, 10.12.2026 */
+.merkblatt-block { display: grid; grid-template-columns: 190px 1fr; gap: 22px; align-items: start; border-top: 6px solid var(--basis); }
+.merkblatt-block h2 { margin-top: 0; color: var(--basis); }
+.mb-vorschau img { display: block; width: 100%; height: auto; border-radius: 6px; box-shadow: 0 4px 14px rgba(0,0,0,.3); transform: rotate(-2deg); transition: transform .2s; background: #fff; }
+.mb-vorschau:hover img, .mb-vorschau:focus img { transform: rotate(0) scale(1.03); }
+.merkblatt-block ul { margin: 6px 0 10px; }
+.mb-heute { background: var(--merke-bg); border-left: 4px solid var(--basis); border-radius: 8px; padding: 8px 12px; }
+@media (max-width: 560px) { .merkblatt-block { grid-template-columns: 1fr; } .mb-vorschau { width: 160px; margin: 0 auto; } }
+@media (prefers-reduced-motion: reduce) { .mb-vorschau img { transform: none; transition: none; } }
