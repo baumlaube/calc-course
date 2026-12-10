@@ -140,5 +140,6 @@
  "Das Semikolon ; trennt die Teile. Teil 2: Was zeigt Calc, wenn die Antwort Ja ist? =WENN(Frage;\"Ja\";…)": "Noktalı virgül <code>;</code> kısımları ayırır. 2. kısım: Cevap <strong>Ja</strong> ise Calc ne gösterir? <code>=WENN(soru;<mark>\"Ja\"</mark>;…)</code>",
  "Teil 3: Was zeigt Calc, wenn die Antwort Nein ist? =WENN(Frage;\"Ja\";\"Nein\") – dann Klammer zu.": "3. kısım: Cevap <strong>Nein</strong> ise Calc ne gösterir? <code>=WENN(soru;\"Ja\";<mark>\"Nein\"</mark>)</code> – sonra parantezi kapat.",
  "Enter! Calc stellt die Frage: Steht in A2 Bus? Ja – also zeigt B2 Ja.": "Enter! Calc soruyu sorar: <mark>A2'de Bus mu yazıyor?</mark> Ja – yani B2 <strong>Ja</strong> gösterir.",
- "Nach unten ausfüllen: Calc stellt die Frage in jeder Zeile neu – in B3 heißt sie: Steht in A3 Bus? Was zeigen B3 bis B5?": "Aşağı doldur: Calc soruyu her satırda yeniden sorar – B3'te soru şöyle: A3'te Bus mu yazıyor? B3–B5 ne gösterir?"
+ "Nach unten ausfüllen: Calc stellt die Frage in jeder Zeile neu – in B3 heißt sie: Steht in A3 Bus? Was zeigen B3 bis B5?": "Aşağı doldur: Calc soruyu her satırda yeniden sorar – B3'te soru şöyle: A3'te Bus mu yazıyor? B3–B5 ne gösterir?",
+ "Heute neu: Abschnitt ① WENN mit Text. Die Abschnitte ② und ③ lernst du in den nächsten Stunden.": "<strong>Bugün yeni: Bölüm ① WENN mit Text (metinle WENN).</strong> ② ve ③ bölümlerini sonraki derslerde öğreneceksin."
 }
