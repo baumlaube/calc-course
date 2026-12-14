@@ -1,7 +1,8 @@
 /* Calc-Kurs · Belohnungs-Minispiele am Ende des Lernblocks: Spieleauswahl mit gemeinsamer Spielzeit.
    Spiel(el, opts) zeigt die Auswahl aller Spiele aus window.SpielKatalog. Die Schüler wählen selbst.
    Pro Lektion höchstens opts.minuten Spielzeit – zusammen für alle Spiele (gezählt wird nur, während eine Runde läuft).
-   Ein Spiel meldet sich so an: SpielKatalog.push({ id, icon, name, info, start(buehne, api) → { stop() } }).
+   Ein Spiel meldet sich so an: SpielKatalog.push({ id, icon, name, info, neuBis?, start(buehne, api) → { stop() } }).
+   neuBis: "JJJJ-MM-TT" = bis zu diesem Tag steht das Spiel als erste Kachel mit NEU-Schild.
    api.uhr.verbrauche(dt) zieht Spielzeit ab (false = Zeit um, das Spiel hält an), api.fragen = Rettungsfragen.
    Eingebaut: „Zellen-Sprint“ (hier), „Schiffe versenken“ (spiel-schiffe.js).
    Zellen-Sprint: Die gelbe Zelle rennt über das Tabellenblatt, springt über Fehlermeldungen und sammelt ✔.
@@ -372,11 +373,16 @@
 
     function stoppe() { if (aktiv) { aktiv.stop(); aktiv = null; } buehne.innerHTML = ""; }
 
+    // Neue Spiele (neuBis: "JJJJ-MM-TT") stehen bis zu diesem Tag vorne und tragen ein NEU-Schild
+    const istNeu = (g) => !!g.neuBis && new Date() < new Date(g.neuBis + "T23:59:59");
+    const reihe = () => katalog.filter(istNeu).concat(katalog.filter((g) => !istNeu(g)));
+
     function zeigeWahl() {
       stoppe();
       ende.hidden = true; buehne.hidden = true; wahl.hidden = false; wechselEl.hidden = true;
       wahl.innerHTML = `<p class="spiel-wahl-frage">${T("Was möchtest du spielen?")}</p><div class="spiel-kacheln">` +
-        katalog.map((g) => `<button type="button" class="spiel-kachel" data-id="${g.id}"><span class="spiel-kachel-icon">${g.icon}</span>` +
+        reihe().map((g) => `<button type="button" class="spiel-kachel${istNeu(g) ? " neu" : ""}" data-id="${g.id}"><span class="spiel-kachel-icon">${g.icon}</span>` +
+          (istNeu(g) ? `<span class="spiel-neu-schild">${T("NEU")}</span>` : "") +
           `<strong>${T(g.name)}</strong><span>${T(g.info)}</span></button>`).join("") + "</div>";
       zeitAnzeige();
     }

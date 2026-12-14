@@ -394,7 +394,7 @@
   }
 
   (window.SpielKatalog = window.SpielKatalog || []).push({
-    id: "schiffe", icon: "🚢", name: "Schiffe versenken",
+    id: "schiffe", icon: "🚢", name: "Schiffe versenken", neuBis: "2027-02-28",
     info: "Schieß mit Zellbezügen wie C4 auf die Flotte vom Computer.", start: schiffeVersenken,
   });
 })();

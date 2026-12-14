@@ -567,6 +567,9 @@ details.woerter td { text-align: start; }
 .spiel-kachel strong { font-size: 1.1rem; }
 .spiel-kachel span:last-child { font-size: .9rem; color: var(--muted); }
 .spiel-kachel-icon { font-size: 1.8rem; line-height: 1; }
+.spiel-kachel { position: relative; }
+.spiel-kachel.neu { border-color: var(--plus); }
+.spiel-neu-schild { position: absolute; top: 8px; right: 8px; background: var(--plus); color: var(--surface); font-size: .75rem !important; font-weight: 800; letter-spacing: .05em; padding: 2px 8px; border-radius: 999px; }
 .spiel-ende .spiel-over, .sv-over .spiel-over { position: relative; inset: auto; min-height: 220px; background: rgba(22, 50, 79, .94); }
 .spiel-buehne[hidden], .spiel-wahl[hidden], .spiel-ende[hidden] { display: none; }
 /* Schiffe versenken (spiel-schiffe.js) */
