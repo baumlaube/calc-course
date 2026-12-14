@@ -1,41 +1,38 @@
-/* Calc-Kurs · Belohnungs-Minispiel „Zellen-Sprint“ am Ende des Lernblocks.
-   Die gelbe Zelle rennt über das Tabellenblatt, springt über Fehlermeldungen und sammelt ✔.
-   Ohne Ton. Pro Lektion höchstens opts.minuten Spielzeit (gezählt wird nur, während eine Runde läuft).
+/* Calc-Kurs · Belohnungs-Minispiele am Ende des Lernblocks: Spieleauswahl mit gemeinsamer Spielzeit.
+   Spiel(el, opts) zeigt die Auswahl aller Spiele aus window.SpielKatalog. Die Schüler wählen selbst.
+   Pro Lektion höchstens opts.minuten Spielzeit – zusammen für alle Spiele (gezählt wird nur, während eine Runde läuft).
+   Ein Spiel meldet sich so an: SpielKatalog.push({ id, icon, name, info, start(buehne, api) → { stop() } }).
+   api.uhr.verbrauche(dt) zieht Spielzeit ab (false = Zeit um, das Spiel hält an), api.fragen = Rettungsfragen.
+   Eingebaut: „Zellen-Sprint“ (hier), „Schiffe versenken“ (spiel-schiffe.js).
+   Zellen-Sprint: Die gelbe Zelle rennt über das Tabellenblatt, springt über Fehlermeldungen und sammelt ✔.
+   Ohne Ton. Das Tempo steigt nur bis zu einer Obergrenze (schnelles Gitter flimmert auf Schulbildschirmen).
    Ist die Zeit um, gibt es neue Zeit nur, wenn man den Lernblock noch einmal durcharbeitet:
    „Lernblock neu starten“ setzt das Register zurück; ist der Kurz-Check wieder geschafft, ist die Zeit wieder voll.
-   Rettung: Sind alle Leben weg, darf man sich bis zu zweimal pro Runde mit einer Frage aus opts.fragen
+   Rettung: Sind alle Leben weg, darf man sich bis zu zweimal pro Runde mit einer Frage aus api.fragen
    (Format wie beim Kurz-Check: {q, options, right, why}) ein Leben zurückholen. Falsch = Runde vorbei.
    Lizenz: CC BY-SA 4.0 · herrseibert.de · Erstellt von der KI Claude von Anthropic. */
 (function () {
   "use strict";
   const T = (x) => (window.T ? window.T(x) : x);
 
-  /**
-   * el: leeres div im letzten Reiter
-   * opts: { key: "k9-05" (wie beim Register), minuten: 5, nachfuellen: "check" (Register-Schritt, der die Zeit wieder auffüllt), after: "ueben",
-   *         fragen: [{q, options, right, why}] (Rettungsfragen zur Lektion, optional) }
-   */
-  function Spiel(el, opts = {}) {
+  const katalog = window.SpielKatalog = window.SpielKatalog || [];
+
+  /* ---------------- Zellen-Sprint ---------------- */
+  function zellenSprint(el, api) {
     const store = window.Kurs.store;
-    const MAX = Math.round((opts.minuten || 5) * 60);
-    const skey = "spiel:" + opts.key;
-    let st = {};
-    try { st = JSON.parse(store.get(skey) || "{}"); } catch (e) { st = {}; }
-    if (typeof st.left !== "number") st.left = MAX;
-    const save = () => store.set(skey, JSON.stringify(st));
+    const ab = [];   // Aufräumen beim Wechsel zu einem anderen Spiel
+    const on = (t, e, f, o) => { t.addEventListener(e, f, o); ab.push(() => t.removeEventListener(e, f, o)); };
     let best = +(store.get("spiel:rekord") || 0);
 
-    el.classList.add("spiel");
     el.innerHTML =
-      '<div class="spiel-top"><span class="spiel-zeit"></span><span class="spiel-leben"></span><span class="spiel-punkte"></span><span class="spiel-rekord"></span></div>' +
+      '<div class="spiel-top"><span class="spiel-leben"></span><span class="spiel-punkte"></span><span class="spiel-rekord"></span></div>' +
       '<div class="spiel-feld"><canvas></canvas><div class="spiel-over"></div></div>' +
       `<p class="note spiel-hilfe">${T("Springen: Leertaste, Pfeil nach oben oder aufs Spielfeld tippen. Lang drücken = höher springen.")}` +
-      ((opts.fragen || []).length ? " " + T("Alle Leben weg? Mit einer richtigen Antwort holst du dir ein Leben zurück – zweimal pro Runde.") : "") + "</p>";
+      ((api.fragen || []).length ? " " + T("Alle Leben weg? Mit einer richtigen Antwort holst du dir ein Leben zurück – zweimal pro Runde.") : "") + "</p>";
     const cv = el.querySelector("canvas");
     const ctx = cv.getContext("2d");
     const over = el.querySelector(".spiel-over");
     const feld = el.querySelector(".spiel-feld");
-    const zeitEl = el.querySelector(".spiel-zeit");
     const punkteEl = el.querySelector(".spiel-punkte");
     const lebenEl = el.querySelector(".spiel-leben");
     const rekordEl = el.querySelector(".spiel-rekord");
@@ -46,11 +43,12 @@
     const LEBEN = 3;
     const FEHLER = ["#WERT!", "#NAME?", "#DIV/0!", "#BEZUG!", "###"];
     const RETTUNGEN = 2;
-    const fragen = opts.fragen || [];
+    const fragen = api.fragen || [];
+    const TEMPO = 210, TEMPO_MAX = 330;   // Obergrenze: schneller flimmert das Gitter
     let stapel = [];   // gemischte Fragen; erst wenn alle dran waren, kommt eine Frage wieder
     const mische = (a) => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 
-    let mode = "start";   // start · run · frage · weiter · dead · zeit
+    let mode = "start";   // start · run · frage · weiter · dead · aus
     let p, obs, coins, speed, dist, score, holding, spawnIn, coinIn, scroll, last, leben, schutz, gerettet, frage;
 
     function resize() {
@@ -64,14 +62,12 @@
     function reset() {
       p = { y: GROUND - SIZE, vy: 0, ground: true, jumpT: 0 };
       obs = []; coins = [];
-      speed = 210; dist = 0; score = 0; scroll = 0;
+      speed = TEMPO; dist = 0; score = 0; scroll = 0;
       spawnIn = 1.2; coinIn = 0.8; holding = false;
       leben = LEBEN; schutz = 0; gerettet = 0;   // schutz: Sekunden nach einem Treffer, in denen nichts passiert
     }
 
-    function fmtZeit(s) { s = Math.max(0, Math.ceil(s)); return Math.floor(s / 60) + ":" + String(s % 60).padStart(2, "0"); }
     function hud() {
-      zeitEl.textContent = "⏱ " + T("Spielzeit") + " " + fmtZeit(st.left);
       lebenEl.textContent = "❤".repeat(leben) + "♡".repeat(LEBEN - leben);
       lebenEl.title = T("Leben");
       punkteEl.textContent = T("Punkte") + ": " + Math.floor(score);
@@ -99,24 +95,8 @@
         `<button type="button" class="btn spiel-go">▶ ${T("Los!")}</button>`);
     }
 
-    function zeitUm() {
-      mode = "zeit";
-      st.left = 0; save();
-      if (score) merke();
-      if (st.redo) {   // „Lernblock neu starten“ wurde schon gedrückt
-        zeige(`<p class="spiel-titel">⏱ ${T("Spielzeit vorbei!")}</p><p>${T("Schaff den Lernblock noch einmal bis zum Kurz-Check. Dann hast du wieder 5 Minuten.")}</p>`);
-        hud(); return;
-      }
-      zeige(`<p class="spiel-titel">⏱ ${T("Spielzeit vorbei!")}</p>` +
-        `<p>${T("Super gemacht. Jetzt geht es in Calc weiter.")}</p>` + bestwert() +
-        `<button type="button" class="btn spiel-calc">${T("Weiter zu den Übungen in Calc ↓")}</button>` +
-        `<p class="spiel-klein">${T("Noch eine Runde? Dann arbeite den Lernblock noch einmal durch. Danach hast du wieder 5 Minuten.")}</p>` +
-        `<button type="button" class="btn secondary spiel-neu">↺ ${T("Lernblock neu starten")}</button>`);
-      hud();
-    }
-
     function run() {
-      if (st.left <= 0) { zeitUm(); return; }
+      if (api.uhr.rest() <= 0) return;
       reset();
       mode = "run";
       zeige("");
@@ -198,11 +178,9 @@
       // nur zählen, wenn das Spiel sichtbar ist (Reiter offen, Browser-Tab vorne)
       if (!el.offsetParent || document.hidden) { requestAnimationFrame(loop); return; }
 
-      st.left -= dt;
-      if (Math.floor(st.left) !== Math.floor(st.left + dt)) save();
-      if (st.left <= 0) { draw(); zeitUm(); return; }
+      if (!api.uhr.verbrauche(dt)) { draw(); return; }   // Zeit um: die Auswahl übernimmt
 
-      speed += dt * 6;
+      speed = Math.min(TEMPO_MAX, speed + dt * 6);
       dist += speed * dt;
       score += speed * dt / 20;
       scroll = (scroll + speed * dt) % COL;
@@ -305,9 +283,9 @@
       ev.preventDefault();
     };
     const up = () => { holding = false; };
-    cv.addEventListener("pointerdown", down);
-    window.addEventListener("pointerup", up);
-    document.addEventListener("keydown", (ev) => {
+    on(cv, "pointerdown", down);
+    on(window, "pointerup", up);
+    on(document, "keydown", (ev) => {
       if (!el.offsetParent || !(ev.key === " " || ev.key === "ArrowUp")) return;
       if (mode !== "run" && ev.target.closest && ev.target.closest("button, input, textarea, select, a")) return;   // Knopf: Leertaste drückt ihn
       ev.preventDefault();   // sonst scrollt die Leertaste die Seite (vor allem beim Gedrückthalten)
@@ -317,18 +295,136 @@
         else if (mode === "start" || mode === "dead") { const b = over.querySelector(".spiel-go"); if (b && document.activeElement !== b) { ev.preventDefault(); run(); } }
       }
     });
-    document.addEventListener("keyup", (ev) => { if (ev.key === " " || ev.key === "ArrowUp") holding = false; });
-    over.addEventListener("click", (ev) => {
+    on(document, "keyup", (ev) => { if (ev.key === " " || ev.key === "ArrowUp") holding = false; });
+    on(over, "click", (ev) => {
       if (ev.target.closest(".spiel-go")) run();
       else if (ev.target.closest(".spiel-antwort") && mode === "frage") antwort(+ev.target.closest(".spiel-antwort").dataset.k);
       else if (ev.target.closest(".spiel-nein") && mode === "frage") crash();
       else if (ev.target.closest(".spiel-weiter") && mode === "weiter") weiter();
-      else if (performance.now() - gezeigt < SPERRE && ev.target.closest(".spiel-calc, .spiel-neu, .spiel-neu-ja")) return;
-      else if (ev.target.closest(".spiel-calc")) {
+    });
+
+    on(window, "resize", () => { resize(); draw(); });
+    // Der Reiter ist anfangs versteckt: Größe erst messen, wenn er sichtbar wird
+    const ro = new ResizeObserver(() => { resize(); draw(); });
+    ro.observe(cv);
+    ab.push(() => ro.disconnect());
+
+    resize();
+    startScreen();
+    hud();
+    draw();
+
+    return {
+      stop() {   // anderes Spiel gewählt oder Zeit um
+        if (mode === "run" || mode === "frage" || mode === "weiter") merke();
+        mode = "aus";
+        ab.forEach((f) => f());
+      },
+    };
+  }
+
+  katalog.unshift({ id: "sprint", icon: "🏃", name: "Zellen-Sprint", info: "Spring über die Fehler, sammle die ✔!", start: zellenSprint });
+
+  /* ---------------- Auswahl mit gemeinsamer Spielzeit ---------------- */
+  /**
+   * el: leeres div im letzten Reiter
+   * opts: { key: "k9-05" (wie beim Register), minuten: 5, nachfuellen: "check" (Register-Schritt, der die Zeit wieder auffüllt), after: "ueben",
+   *         fragen: [{q, options, right, why}] (Rettungsfragen zur Lektion, optional) }
+   */
+  function Spiel(el, opts = {}) {
+    const store = window.Kurs.store;
+    const MAX = Math.round((opts.minuten || 5) * 60);
+    const skey = "spiel:" + opts.key;
+    let st = {};
+    try { st = JSON.parse(store.get(skey) || "{}"); } catch (e) { st = {}; }
+    if (typeof st.left !== "number") st.left = MAX;
+    const save = () => store.set(skey, JSON.stringify(st));
+
+    el.classList.add("spiel");
+    el.innerHTML =
+      '<div class="spiel-kopf"><span class="spiel-zeit"></span>' +
+      `<button type="button" class="btn secondary spiel-wechsel" hidden>☰ ${T("Anderes Spiel")}</button></div>` +
+      '<div class="spiel-wahl"></div><div class="spiel-buehne"></div>' +
+      '<div class="spiel-feld spiel-ende" hidden><div class="spiel-over"></div></div>';
+    const zeitEl = el.querySelector(".spiel-zeit");
+    const wechselEl = el.querySelector(".spiel-wechsel");
+    const wahl = el.querySelector(".spiel-wahl");
+    const buehne = el.querySelector(".spiel-buehne");
+    const ende = el.querySelector(".spiel-ende");
+    const endeText = ende.querySelector(".spiel-over");
+    let aktiv = null;   // laufendes Spiel { stop() }
+
+    function fmtZeit(s) { s = Math.max(0, Math.ceil(s)); return Math.floor(s / 60) + ":" + String(s % 60).padStart(2, "0"); }
+    const zeitAnzeige = () => { zeitEl.textContent = "⏱ " + T("Spielzeit") + " " + fmtZeit(st.left) + " " + T("für alle Spiele"); };
+
+    const uhr = {
+      rest: () => st.left,
+      sichtbar: () => !!el.offsetParent && !document.hidden,
+      verbrauche(dt) {
+        if (st.left <= 0) return false;
+        st.left -= dt;
+        if (Math.floor(st.left) !== Math.floor(st.left + dt)) save();
+        zeitAnzeige();
+        if (st.left <= 0) { zeitUm(); return false; }
+        return true;
+      },
+    };
+
+    function stoppe() { if (aktiv) { aktiv.stop(); aktiv = null; } buehne.innerHTML = ""; }
+
+    function zeigeWahl() {
+      stoppe();
+      ende.hidden = true; buehne.hidden = true; wahl.hidden = false; wechselEl.hidden = true;
+      wahl.innerHTML = `<p class="spiel-wahl-frage">${T("Was möchtest du spielen?")}</p><div class="spiel-kacheln">` +
+        katalog.map((g) => `<button type="button" class="spiel-kachel" data-id="${g.id}"><span class="spiel-kachel-icon">${g.icon}</span>` +
+          `<strong>${T(g.name)}</strong><span>${T(g.info)}</span></button>`).join("") + "</div>";
+      zeitAnzeige();
+    }
+
+    function starte(id) {
+      const g = katalog.find((x) => x.id === id);
+      if (!g || st.left <= 0) return;
+      stoppe();
+      wahl.hidden = true; ende.hidden = true; buehne.hidden = false;
+      wechselEl.hidden = katalog.length < 2;
+      buehne.dataset.spiel = id;
+      aktiv = g.start(buehne, { uhr, fragen: opts.fragen || [], T });
+    }
+
+    // Wann die Anzeige zuletzt gewechselt hat: Wer gerade noch aufs Spielfeld klickt,
+    // soll nicht aus Versehen einen Knopf treffen, der genau dort erscheint (z. B. „Lernblock neu starten“).
+    let gezeigt = 0;
+    const SPERRE = 1200;
+    function zeigeEnde(html) {
+      endeText.innerHTML = html;
+      wahl.hidden = true; buehne.hidden = true; ende.hidden = false; wechselEl.hidden = true;
+      gezeigt = performance.now();
+    }
+
+    function zeitUm() {
+      st.left = 0; save();
+      stoppe();
+      zeitAnzeige();
+      if (st.redo) {   // „Lernblock neu starten“ wurde schon gedrückt
+        zeigeEnde(`<p class="spiel-titel">⏱ ${T("Spielzeit vorbei!")}</p><p>${T("Schaff den Lernblock noch einmal bis zum Kurz-Check. Dann hast du wieder 5 Minuten.")}</p>`);
+        return;
+      }
+      zeigeEnde(`<p class="spiel-titel">⏱ ${T("Spielzeit vorbei!")}</p>` +
+        `<p>${T("Super gemacht. Jetzt geht es in Calc weiter.")}</p>` +
+        `<button type="button" class="btn spiel-calc">${T("Weiter zu den Übungen in Calc ↓")}</button>` +
+        `<p class="spiel-klein">${T("Noch eine Runde? Dann arbeite den Lernblock noch einmal durch. Danach hast du wieder 5 Minuten.")}</p>` +
+        `<button type="button" class="btn secondary spiel-neu">↺ ${T("Lernblock neu starten")}</button>`);
+    }
+
+    wahl.addEventListener("click", (ev) => { const k = ev.target.closest(".spiel-kachel"); if (k) starte(k.dataset.id); });
+    wechselEl.addEventListener("click", zeigeWahl);
+    ende.addEventListener("click", (ev) => {
+      if (performance.now() - gezeigt < SPERRE && ev.target.closest(".spiel-calc, .spiel-neu, .spiel-neu-ja")) return;
+      if (ev.target.closest(".spiel-calc")) {
         const after = opts.after && document.getElementById(opts.after);
         if (after) after.scrollIntoView({ behavior: "smooth", block: "start" });
       } else if (ev.target.closest(".spiel-neu")) {   // erst nachfragen – es löscht den ganzen Lernblock
-        zeige(`<p class="spiel-titel">↺ ${T("Lernblock neu starten?")}</p>` +
+        zeigeEnde(`<p class="spiel-titel">↺ ${T("Lernblock neu starten?")}</p>` +
           `<p>${T("Alle Reiter werden wieder grau. Du fängst beim Start an.")}</p>` +
           `<button type="button" class="btn secondary spiel-neu-ja">${T("Ja, neu starten")}</button> ` +
           `<button type="button" class="btn spiel-neu-nein">${T("Nein, zurück")}</button>`);
@@ -347,19 +443,13 @@
     document.addEventListener("register-done", (ev) => {
       if (ev.detail === (opts.nachfuellen || "check") && st.redo) {
         st.left = MAX; st.redo = false; save();
-        startScreen(); hud(); draw();
+        zeigeWahl();
       }
     });
 
-    window.addEventListener("resize", () => { resize(); draw(); });
-    // Der Reiter ist anfangs versteckt: Größe erst messen, wenn er sichtbar wird
-    new ResizeObserver(() => { resize(); draw(); }).observe(cv);
-
-    resize();
-    reset();
-    if (st.left <= 0) zeitUm(); else startScreen();
-    hud();
-    draw();
+    // Spiele aus weiteren Dateien (defer) melden sich evtl. erst nach diesem Aufruf an
+    const los = () => { if (st.left <= 0) zeitUm(); else zeigeWahl(); };
+    if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", los); else los();
   }
 
   window.Spiel = Spiel;
