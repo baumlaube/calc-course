@@ -304,8 +304,9 @@
     function verloren() {
       mode = "ende"; uhrAus();
       male();   // im Ende-Modus zeigt das Meer vom Computer seine übrigen Schiffe
+      const rest = FLOTTE.length - versenktZahl(gegner);
       zeigeOver(`<p class="spiel-titel">${T("Der Computer war schneller!")}</p>` +
-        `<p>${T("Ihm fehlten noch")} <strong>${FLOTTE.length - versenktZahl(gegner)}</strong> ${T("Schiffe")}.</p>` +
+        `<p>${T("Er hatte noch")} <strong>${rest}</strong> ${rest === 1 ? T("Schiff übrig") : T("Schiffe übrig")}.</p>` +
         `<p class="spiel-klein">${T("Im Meer vom Computer siehst du jetzt, wo seine Schiffe lagen.")}</p>` +
         `<button type="button" class="btn sv-nochmal">↺ ${T("Nochmal")}</button>`);
     }
