@@ -178,7 +178,6 @@
  "ein Bezug ohne $. Er wandert beim Ausfüllen mit: aus B5 wird B6": "<strong>referință relativă</strong> – o referință fără <code>$</code>. La umplere se mută: din <code>B5</code> se face <code>B6</code>",
  "dafür sorgen, dass etwas gleich bleibt. Das $ hält eine Zelle fest.": "<strong>a fixa</strong> – a face ca ceva să rămână la fel. Semnul <code>$</code> fixează o celulă.",
  "ein Teil vom Ganzen, z. B. 12 von 48": "<strong>parte, proporție</strong> – o parte din întreg, de ex. 12 din 48",
- "ein Fehler, den Calc nicht anzeigt. Das Ergebnis ist trotzdem falsch.": "<strong>eroare tăcută</strong> – o eroare pe care Calc nu o arată. Rezultatul e totuși greșit.",
  "diese Zahl oder mehr: >=": "<strong>cel puțin</strong> – acest număr sau mai mult: <code>&gt;=</code>",
  "diese Zahl oder weniger: <=": "<strong>cel mult</strong> – acest număr sau mai puțin: <code>&lt;=</code>",
  "das Zeichen \". Text in Formeln steht dazwischen: \"Ja\"": "<strong>ghilimele</strong> – semnul <code>\"</code>. Textul din formule stă între ele: <code>\"Ja\"</code>",
@@ -383,5 +382,6 @@
  "📄 Ratgeber Ausfüllen und $ zum Mitnehmen": "📄 Ratgeber Ausfüllen und $ (ghid: completare și $) de luat cu tine",
  "Relativer und absoluter Bezug, Faustregel": "Referință relativă și absolută, regulă simplă",
  "① Ausfüllen · ② Der Anker $ – je mit Beispiel": "① Completare · ② Ancora $ – fiecare cu exemplu",
- "Mit QR-Code: Er bringt dich vom Papier zurück zur Lektion.": "Cu cod QR: te duce de pe hârtie înapoi la lecție."
+ "Mit QR-Code: Er bringt dich vom Papier zurück zur Lektion.": "Cu cod QR: te duce de pe hârtie înapoi la lecție.",
+ "ein Fehler ohne Fehlermeldung. Das Ergebnis ist trotzdem falsch.": "<strong>eroare tăcută</strong> – o eroare fără mesaj de eroare. Rezultatul e totuși greșit."
 }

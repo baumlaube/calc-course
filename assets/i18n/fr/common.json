@@ -178,7 +178,6 @@
  "ein Bezug ohne $. Er wandert beim Ausfüllen mit: aus B5 wird B6": "<strong>référence relative</strong> – une référence sans <code>$</code>. Elle se déplace à la recopie : <code>B5</code> devient <code>B6</code>",
  "dafür sorgen, dass etwas gleich bleibt. Das $ hält eine Zelle fest.": "<strong>bloquer, fixer</strong> – faire en sorte que quelque chose reste pareil. Le <code>$</code> bloque une cellule.",
  "ein Teil vom Ganzen, z. B. 12 von 48": "<strong>part</strong> – une partie du tout, p. ex. 12 sur 48",
- "ein Fehler, den Calc nicht anzeigt. Das Ergebnis ist trotzdem falsch.": "<strong>erreur silencieuse</strong> – une erreur que Calc ne montre pas. Le résultat est quand même faux.",
  "diese Zahl oder mehr: >=": "<strong>au moins</strong> – ce nombre ou plus : <code>&gt;=</code>",
  "diese Zahl oder weniger: <=": "<strong>au plus</strong> – ce nombre ou moins : <code>&lt;=</code>",
  "das Zeichen \". Text in Formeln steht dazwischen: \"Ja\"": "<strong>guillemet</strong> – le signe <code>\"</code>. Le texte dans les formules se met entre eux : <code>\"Ja\"</code>",
@@ -383,5 +382,6 @@
  "📄 Ratgeber Ausfüllen und $ zum Mitnehmen": "📄 Ratgeber Ausfüllen und $ (guide : remplir et $) à emporter",
  "Relativer und absoluter Bezug, Faustregel": "Référence relative et absolue, règle simple",
  "① Ausfüllen · ② Der Anker $ – je mit Beispiel": "① Remplir · ② L'ancre $ – chacun avec un exemple",
- "Mit QR-Code: Er bringt dich vom Papier zurück zur Lektion.": "Avec un code QR : il te ramène du papier à la leçon."
+ "Mit QR-Code: Er bringt dich vom Papier zurück zur Lektion.": "Avec un code QR : il te ramène du papier à la leçon.",
+ "ein Fehler ohne Fehlermeldung. Das Ergebnis ist trotzdem falsch.": "<strong>erreur silencieuse</strong> – une erreur sans message d'erreur. Le résultat est quand même faux."
 }

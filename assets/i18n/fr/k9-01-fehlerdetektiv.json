@@ -168,6 +168,5 @@
  "Mittwoch": "Mittwoch (mercredi)",
  "Was ist los?": "Qu'est-ce qui ne va pas ?",
  "Nach unten gezogen wird daraus =B6*B3. Aber B3 ist leer. Darum zeigt C6 0,00 €. Calc zeigt keine Fehlermeldung – ein stiller Fehler.": "Tirée vers le bas, elle devient <code>=B6*B3</code>. Mais B3 est vide. Donc C6 affiche <strong>0,00 €</strong>. Calc n'affiche pas de message d'erreur – une erreur silencieuse.",
- "ein Fehler ohne Fehlermeldung. Das Ergebnis ist trotzdem falsch.": "<strong>erreur silencieuse</strong> – une erreur sans message d'erreur. Le résultat est quand même faux.",
  "Bei stillen Fehlern zeigt Calc keine Fehlermeldung. Die Zahl sieht richtig aus, ist aber falsch.": "Avec les <strong>erreurs silencieuses</strong>, Calc n'affiche pas de message d'erreur. Le nombre a l'air juste, mais il est faux."
 }

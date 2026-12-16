@@ -168,6 +168,5 @@
  "Mittwoch": "Mittwoch (çarşamba)",
  "Was ist los?": "Ne yanlış?",
  "Nach unten gezogen wird daraus =B6*B3. Aber B3 ist leer. Darum zeigt C6 0,00 €. Calc zeigt keine Fehlermeldung – ein stiller Fehler.": "Aşağı sürükleyince <code>=B6*B3</code> olur. Ama B3 boş. Bu yüzden C6 <strong>0,00 €</strong> gösteriyor. Calc hata mesajı göstermiyor – sessiz bir hata.",
- "ein Fehler ohne Fehlermeldung. Das Ergebnis ist trotzdem falsch.": "<strong>sessiz hata</strong> – hata mesajı olmayan hata. Sonuç yine de yanlıştır.",
  "Bei stillen Fehlern zeigt Calc keine Fehlermeldung. Die Zahl sieht richtig aus, ist aber falsch.": "<strong>Sessiz hatalarda</strong> Calc hata mesajı göstermez. Sayı doğru görünür ama yanlıştır."
 }

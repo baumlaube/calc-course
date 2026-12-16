@@ -178,7 +178,6 @@
  "ein Bezug ohne $. Er wandert beim Ausfüllen mit: aus B5 wird B6": "<strong>относительная ссылка</strong> – ссылка без <code>$</code>. При заполнении она сдвигается: из <code>B5</code> получается <code>B6</code>",
  "dafür sorgen, dass etwas gleich bleibt. Das $ hält eine Zelle fest.": "<strong>закрепить</strong> – сделать так, чтобы что-то не менялось. Знак <code>$</code> закрепляет ячейку.",
  "ein Teil vom Ganzen, z. B. 12 von 48": "<strong>доля</strong> – часть от целого, например 12 из 48",
- "ein Fehler, den Calc nicht anzeigt. Das Ergebnis ist trotzdem falsch.": "<strong>тихая ошибка</strong> – ошибка, которую Calc не показывает. Результат всё равно неверный.",
  "diese Zahl oder mehr: >=": "<strong>не меньше</strong> – это число или больше: <code>&gt;=</code>",
  "diese Zahl oder weniger: <=": "<strong>не больше</strong> – это число или меньше: <code>&lt;=</code>",
  "das Zeichen \". Text in Formeln steht dazwischen: \"Ja\"": "<strong>кавычки</strong> – знак <code>\"</code>. Текст в формулах стоит между ними: <code>\"Ja\"</code>",
@@ -383,5 +382,6 @@
  "📄 Ratgeber Ausfüllen und $ zum Mitnehmen": "📄 Ratgeber Ausfüllen und $ (памятка: заполнение и $) с собой",
  "Relativer und absoluter Bezug, Faustregel": "Относительная и абсолютная ссылка, простое правило",
  "① Ausfüllen · ② Der Anker $ – je mit Beispiel": "① Заполнение · ② Якорь $ – каждое с примером",
- "Mit QR-Code: Er bringt dich vom Papier zurück zur Lektion.": "С QR-кодом: он ведёт тебя с бумаги обратно к уроку."
+ "Mit QR-Code: Er bringt dich vom Papier zurück zur Lektion.": "С QR-кодом: он ведёт тебя с бумаги обратно к уроку.",
+ "ein Fehler ohne Fehlermeldung. Das Ergebnis ist trotzdem falsch.": "<strong>тихая ошибка</strong> – ошибка без сообщения об ошибке. Результат всё равно неверный."
 }

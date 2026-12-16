@@ -178,7 +178,6 @@
  "ein Bezug ohne $. Er wandert beim Ausfüllen mit: aus B5 wird B6": "<strong>göreli başvuru</strong> – <code>$</code> olmayan başvuru. Doldururken kayar: <code>B5</code>, <code>B6</code> olur",
  "dafür sorgen, dass etwas gleich bleibt. Das $ hält eine Zelle fest.": "<strong>sabitlemek</strong> – bir şeyin aynı kalmasını sağlamak. <code>$</code> bir hücreyi sabitler.",
  "ein Teil vom Ganzen, z. B. 12 von 48": "<strong>pay</strong> – bütünün bir parçası, örn. 48'de 12",
- "ein Fehler, den Calc nicht anzeigt. Das Ergebnis ist trotzdem falsch.": "<strong>sessiz hata</strong> – Calc'ın göstermediği hata. Sonuç yine de yanlıştır.",
  "diese Zahl oder mehr: >=": "<strong>en az</strong> – bu sayı veya daha fazlası: <code>&gt;=</code>",
  "diese Zahl oder weniger: <=": "<strong>en fazla</strong> – bu sayı veya daha azı: <code>&lt;=</code>",
  "das Zeichen \". Text in Formeln steht dazwischen: \"Ja\"": "<strong>tırnak işareti</strong> – <code>\"</code> işareti. Formüllerde metin bunların arasında durur: <code>\"Ja\"</code>",
@@ -383,5 +382,6 @@
  "📄 Ratgeber Ausfüllen und $ zum Mitnehmen": "📄 Ratgeber Ausfüllen und $ (rehber: doldurma ve $) yanına al",
  "Relativer und absoluter Bezug, Faustregel": "Göreli ve mutlak başvuru, basit kural",
  "① Ausfüllen · ② Der Anker $ – je mit Beispiel": "① Doldurma · ② Çapa $ – her biri örnekli",
- "Mit QR-Code: Er bringt dich vom Papier zurück zur Lektion.": "QR koduyla: Seni kâğıttan derse geri götürür."
+ "Mit QR-Code: Er bringt dich vom Papier zurück zur Lektion.": "QR koduyla: Seni kâğıttan derse geri götürür.",
+ "ein Fehler ohne Fehlermeldung. Das Ergebnis ist trotzdem falsch.": "<strong>sessiz hata</strong> – hata mesajı olmayan hata. Sonuç yine de yanlıştır."
 }

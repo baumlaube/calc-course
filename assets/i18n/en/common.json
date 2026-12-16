@@ -178,7 +178,6 @@
  "ein Bezug ohne $. Er wandert beim Ausfüllen mit: aus B5 wird B6": "<strong>relative reference</strong> – a reference without <code>$</code>. It moves along when filling: <code>B5</code> becomes <code>B6</code>",
  "dafür sorgen, dass etwas gleich bleibt. Das $ hält eine Zelle fest.": "<strong>to lock, to fix</strong> – to make sure something stays the same. The <code>$</code> locks a cell.",
  "ein Teil vom Ganzen, z. B. 12 von 48": "<strong>share, part</strong> – a part of the whole, e.g. 12 of 48",
- "ein Fehler, den Calc nicht anzeigt. Das Ergebnis ist trotzdem falsch.": "<strong>silent error</strong> – an error that Calc does not show. The result is still wrong.",
  "diese Zahl oder mehr: >=": "<strong>at least</strong> – this number or more: <code>&gt;=</code>",
  "diese Zahl oder weniger: <=": "<strong>at most</strong> – this number or less: <code>&lt;=</code>",
  "das Zeichen \". Text in Formeln steht dazwischen: \"Ja\"": "<strong>quotation mark</strong> – the sign <code>\"</code>. Text in formulas goes between them: <code>\"Ja\"</code>",
@@ -383,5 +382,6 @@
  "📄 Ratgeber Ausfüllen und $ zum Mitnehmen": "📄 Ratgeber Ausfüllen und $ (guide: filling and $) to take with you",
  "Relativer und absoluter Bezug, Faustregel": "Relative and absolute reference, rule of thumb",
  "① Ausfüllen · ② Der Anker $ – je mit Beispiel": "① Filling · ② The anchor $ – each with an example",
- "Mit QR-Code: Er bringt dich vom Papier zurück zur Lektion.": "With a QR code: it takes you from the paper back to the lesson."
+ "Mit QR-Code: Er bringt dich vom Papier zurück zur Lektion.": "With a QR code: it takes you from the paper back to the lesson.",
+ "ein Fehler ohne Fehlermeldung. Das Ergebnis ist trotzdem falsch.": "<strong>silent error</strong> – an error without an error message. The result is still wrong."
 }

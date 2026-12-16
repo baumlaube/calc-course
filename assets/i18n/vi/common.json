@@ -122,7 +122,6 @@
  "🖨 Raster drucken": "🖨 In bảng chấm điểm",
  "Klasse 9:": "Lớp 9:",
  "Vorwissen: Klasse 8": "Cần biết trước: lớp 8",
- "ein Fehler, den Calc nicht anzeigt. Das Ergebnis ist trotzdem falsch.": "<strong>lỗi ngầm</strong> – lỗi mà Calc không báo. Nhưng kết quả vẫn sai.",
  "In der Formel steht Text statt einer Zahl": "Trong công thức có chữ thay vì số",
  "Text in einer Rechnung meldet Calc mit #WERT!.": "Khi có chữ trong phép tính, Calc báo <code>#WERT!</code>.",
  "5 Kurz-Check 3 Min": "<span class=\"step-no\">5</span> Kiểm tra nhanh <span class=\"chip\">3 phút</span>",
@@ -383,5 +382,6 @@
  "📄 Ratgeber Ausfüllen und $ zum Mitnehmen": "📄 Ratgeber Ausfüllen und $ (hướng dẫn: điền và $) mang theo",
  "Relativer und absoluter Bezug, Faustregel": "Địa chỉ tương đối và tuyệt đối, quy tắc dễ nhớ",
  "① Ausfüllen · ② Der Anker $ – je mit Beispiel": "① Điền · ② Mỏ neo $ – mỗi phần có ví dụ",
- "Mit QR-Code: Er bringt dich vom Papier zurück zur Lektion.": "Có mã QR: nó đưa bạn từ tờ giấy quay lại bài học."
+ "Mit QR-Code: Er bringt dich vom Papier zurück zur Lektion.": "Có mã QR: nó đưa bạn từ tờ giấy quay lại bài học.",
+ "ein Fehler ohne Fehlermeldung. Das Ergebnis ist trotzdem falsch.": "<strong>lỗi ngầm</strong> – lỗi không có thông báo lỗi. Nhưng kết quả vẫn sai."
 }

@@ -178,7 +178,6 @@
  "ein Bezug ohne $. Er wandert beim Ausfüllen mit: aus B5 wird B6": "<strong>مرجع نسبي</strong> – مرجع بدون <code>$</code>. يتحرك عند التعبئة: <code>B5</code> تصير <code>B6</code>",
  "dafür sorgen, dass etwas gleich bleibt. Das $ hält eine Zelle fest.": "<strong>يثبّت</strong> – يجعل شيئًا يبقى كما هو. علامة <code>$</code> تثبّت خلية.",
  "ein Teil vom Ganzen, z. B. 12 von 48": "<strong>حصة، جزء</strong> – جزء من الكل، مثلًا 12 من 48",
- "ein Fehler, den Calc nicht anzeigt. Das Ergebnis ist trotzdem falsch.": "<strong>خطأ صامت</strong> – خطأ لا يُظهره Calc. النتيجة خاطئة مع ذلك.",
  "diese Zahl oder mehr: >=": "<strong>على الأقل</strong> – هذا العدد أو أكثر: <code>&gt;=</code>",
  "diese Zahl oder weniger: <=": "<strong>على الأكثر</strong> – هذا العدد أو أقل: <code>&lt;=</code>",
  "das Zeichen \". Text in Formeln steht dazwischen: \"Ja\"": "<strong>علامة تنصيص</strong> – العلامة <code>\"</code>. النص في الصيغ يُكتب بينها: <code>\"Ja\"</code>",
@@ -383,5 +382,6 @@
  "📄 Ratgeber Ausfüllen und $ zum Mitnehmen": "📄 Ratgeber Ausfüllen und $ (دليل: التعبئة و$) تأخذه معك",
  "Relativer und absoluter Bezug, Faustregel": "المرجع النسبي والمطلق، قاعدة بسيطة",
  "① Ausfüllen · ② Der Anker $ – je mit Beispiel": "① التعبئة · ② المرساة $ – كلٌّ مع مثال",
- "Mit QR-Code: Er bringt dich vom Papier zurück zur Lektion.": "مع رمز QR: يعيدك من الورقة إلى الدرس."
+ "Mit QR-Code: Er bringt dich vom Papier zurück zur Lektion.": "مع رمز QR: يعيدك من الورقة إلى الدرس.",
+ "ein Fehler ohne Fehlermeldung. Das Ergebnis ist trotzdem falsch.": "<strong>خطأ صامت</strong> – خطأ بدون رسالة خطأ. النتيجة خاطئة مع ذلك."
 }

@@ -178,7 +178,6 @@
  "ein Bezug ohne $. Er wandert beim Ausfüllen mit: aus B5 wird B6": "<strong>ارجاع نسبی</strong> – ارجاع بدون <code>$</code>. موقع پر کردن جابه‌جا می‌شود: <code>B5</code> می‌شود <code>B6</code>",
  "dafür sorgen, dass etwas gleich bleibt. Das $ hält eine Zelle fest.": "<strong>ثابت کردن</strong> – کاری کنی که چیزی همان‌طور بماند. علامت <code>$</code> یک خانه را ثابت می‌کند.",
  "ein Teil vom Ganzen, z. B. 12 von 48": "<strong>سهم</strong> – بخشی از کل، مثلاً 12 از 48",
- "ein Fehler, den Calc nicht anzeigt. Das Ergebnis ist trotzdem falsch.": "<strong>خطای بی‌صدا</strong> – خطایی که Calc نشان نمی‌دهد. نتیجه با این حال غلط است.",
  "diese Zahl oder mehr: >=": "<strong>حداقل</strong> – این عدد یا بیشتر: <code>&gt;=</code>",
  "diese Zahl oder weniger: <=": "<strong>حداکثر</strong> – این عدد یا کمتر: <code>&lt;=</code>",
  "das Zeichen \". Text in Formeln steht dazwischen: \"Ja\"": "<strong>گیومه</strong> – علامت <code>\"</code>. متن در فرمول‌ها بین آن‌ها می‌آید: <code>\"Ja\"</code>",
@@ -383,5 +382,6 @@
  "📄 Ratgeber Ausfüllen und $ zum Mitnehmen": "📄 Ratgeber Ausfüllen und $ (راهنما: پر کردن و $) برای همراه داشتن",
  "Relativer und absoluter Bezug, Faustregel": "ارجاع نسبی و مطلق، قاعدهٔ ساده",
  "① Ausfüllen · ② Der Anker $ – je mit Beispiel": "① پر کردن · ② لنگر $ – هر کدام با مثال",
- "Mit QR-Code: Er bringt dich vom Papier zurück zur Lektion.": "با کد QR: تو را از کاغذ به درس برمی‌گرداند."
+ "Mit QR-Code: Er bringt dich vom Papier zurück zur Lektion.": "با کد QR: تو را از کاغذ به درس برمی‌گرداند.",
+ "ein Fehler ohne Fehlermeldung. Das Ergebnis ist trotzdem falsch.": "<strong>خطای بی‌صدا</strong> – خطایی بدون پیام خطا. نتیجه با این حال غلط است."
 }

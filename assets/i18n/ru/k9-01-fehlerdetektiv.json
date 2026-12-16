@@ -168,6 +168,5 @@
  "Mittwoch": "Mittwoch (среда)",
  "Was ist los?": "Что не так?",
  "Nach unten gezogen wird daraus =B6*B3. Aber B3 ist leer. Darum zeigt C6 0,00 €. Calc zeigt keine Fehlermeldung – ein stiller Fehler.": "После перетаскивания вниз получается <code>=B6*B3</code>. Но B3 пустая. Поэтому C6 показывает <strong>0,00 €</strong>. Calc не показывает сообщение об ошибке – это тихая ошибка.",
- "ein Fehler ohne Fehlermeldung. Das Ergebnis ist trotzdem falsch.": "<strong>тихая ошибка</strong> – ошибка без сообщения об ошибке. Результат всё равно неверный.",
  "Bei stillen Fehlern zeigt Calc keine Fehlermeldung. Die Zahl sieht richtig aus, ist aber falsch.": "При <strong>тихих ошибках</strong> Calc не показывает сообщение об ошибке. Число выглядит правильным, но оно неверное."
 }

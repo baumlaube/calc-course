@@ -178,7 +178,6 @@
  "ein Bezug ohne $. Er wandert beim Ausfüllen mit: aus B5 wird B6": "<strong>referencë relative</strong> – referencë pa <code>$</code>. Gjatë plotësimit zhvendoset: <code>B5</code> bëhet <code>B6</code>",
  "dafür sorgen, dass etwas gleich bleibt. Das $ hält eine Zelle fest.": "<strong>fiksoj</strong> – bëj që diçka të mbetet njësoj. Shenja <code>$</code> e fikson një qelizë.",
  "ein Teil vom Ganzen, z. B. 12 von 48": "<strong>pjesë</strong> – një pjesë e së tërës, p.sh. 12 nga 48",
- "ein Fehler, den Calc nicht anzeigt. Das Ergebnis ist trotzdem falsch.": "<strong>gabim i heshtur</strong> – gabim që Calc nuk e tregon. Rezultati është prapë i gabuar.",
  "diese Zahl oder mehr: >=": "<strong>të paktën</strong> – ky numër ose më shumë: <code>&gt;=</code>",
  "diese Zahl oder weniger: <=": "<strong>më së shumti</strong> – ky numër ose më pak: <code>&lt;=</code>",
  "das Zeichen \". Text in Formeln steht dazwischen: \"Ja\"": "<strong>thonjëza</strong> – shenja <code>\"</code>. Teksti në formula qëndron mes tyre: <code>\"Ja\"</code>",
@@ -383,5 +382,6 @@
  "📄 Ratgeber Ausfüllen und $ zum Mitnehmen": "📄 Ratgeber Ausfüllen und $ (udhëzues: mbushja dhe $) për ta marrë me vete",
  "Relativer und absoluter Bezug, Faustregel": "Referenca relative dhe absolute, rregull i thjeshtë",
  "① Ausfüllen · ② Der Anker $ – je mit Beispiel": "① Mbushja · ② Spiranca $ – secila me shembull",
- "Mit QR-Code: Er bringt dich vom Papier zurück zur Lektion.": "Me kod QR: të çon nga letra përsëri te mësimi."
+ "Mit QR-Code: Er bringt dich vom Papier zurück zur Lektion.": "Me kod QR: të çon nga letra përsëri te mësimi.",
+ "ein Fehler ohne Fehlermeldung. Das Ergebnis ist trotzdem falsch.": "<strong>gabim i heshtur</strong> – gabim pa mesazh gabimi. Rezultati është prapë i gabuar."
 }

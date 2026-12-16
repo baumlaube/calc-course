@@ -178,7 +178,6 @@
  "ein Bezug ohne $. Er wandert beim Ausfüllen mit: aus B5 wird B6": "<strong>relativna referenca</strong> – referenca bez <code>$</code>. Pri popunjavanju se pomjera: od <code>B5</code> postaje <code>B6</code>",
  "dafür sorgen, dass etwas gleich bleibt. Das $ hält eine Zelle fest.": "<strong>učvrstiti</strong> – učiniti da nešto ostane isto. Znak <code>$</code> učvršćuje ćeliju.",
  "ein Teil vom Ganzen, z. B. 12 von 48": "<strong>udio</strong> – dio cjeline, npr. 12 od 48",
- "ein Fehler, den Calc nicht anzeigt. Das Ergebnis ist trotzdem falsch.": "<strong>tiha greška</strong> – greška koju Calc ne pokazuje. Rezultat je ipak pogrešan.",
  "diese Zahl oder mehr: >=": "<strong>najmanje</strong> – ovaj broj ili više: <code>&gt;=</code>",
  "diese Zahl oder weniger: <=": "<strong>najviše</strong> – ovaj broj ili manje: <code>&lt;=</code>",
  "das Zeichen \". Text in Formeln steht dazwischen: \"Ja\"": "<strong>navodnik</strong> – znak <code>\"</code>. Tekst u formulama stoji između njih: <code>\"Ja\"</code>",
@@ -383,5 +382,6 @@
  "📄 Ratgeber Ausfüllen und $ zum Mitnehmen": "📄 Ratgeber Ausfüllen und $ (vodič: popunjavanje i $) za ponijeti",
  "Relativer und absoluter Bezug, Faustregel": "Relativna i apsolutna referenca, jednostavno pravilo",
  "① Ausfüllen · ② Der Anker $ – je mit Beispiel": "① Popunjavanje · ② Sidro $ – svaki s primjerom",
- "Mit QR-Code: Er bringt dich vom Papier zurück zur Lektion.": "S QR kodom: vraća te s papira na lekciju."
+ "Mit QR-Code: Er bringt dich vom Papier zurück zur Lektion.": "S QR kodom: vraća te s papira na lekciju.",
+ "ein Fehler ohne Fehlermeldung. Das Ergebnis ist trotzdem falsch.": "<strong>tiha greška</strong> – greška bez poruke o grešci. Rezultat je ipak pogrešan."
 }
