@@ -115,9 +115,15 @@
       sperre.innerHTML = `<p class="ue-sperre-titel">🔒 ${T("Mach zuerst den Lernblock oben fertig.")}</p>` +
         `<p>${T("Die Übungen in Calc gehen auf, sobald du den Kurz-Check geschafft hast.")}</p>` +
         `<button type="button" class="btn secondary ue-trotzdem">${T("Trotzdem öffnen")}</button>`;
-      const warn = document.createElement("p");
+      const warn = document.createElement("div");   // mit Knopf zurück: wer nur schauen wollte, klappt wieder zu
       warn.className = "ue-warnung";
-      warn.textContent = "⚠ " + T("Der Lernblock oben ist noch nicht fertig.");
+      warn.innerHTML = `<span>⚠ ${T("Der Lernblock oben ist noch nicht fertig.")}</span>` +
+        `<button type="button" class="btn secondary ue-wieder-zu">${T("Wieder zuklappen")}</button>`;
+      warn.querySelector(".ue-wieder-zu").addEventListener("click", () => {
+        store.set(trotzKey, "");
+        uebenZeigen();
+        if (ueben.getBoundingClientRect().top < 0) ueben.scrollIntoView({ block: "start" });
+      });
       const h2 = ueben.querySelector("h2");
       if (h2) h2.after(sperre, warn); else ueben.prepend(sperre, warn);
       sperre.querySelector(".ue-trotzdem").addEventListener("click", () => { store.set(trotzKey, "1"); uebenZeigen(); });
