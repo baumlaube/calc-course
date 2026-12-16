@@ -99,12 +99,6 @@
  "D8 soll die Summe durch die Tage teilen: =D6/B7.": "D8 doit diviser la somme par les jours : =D6/B7.",
  "Bereich zu groß: Der Preis in B2 wird mitgezählt.": "Plage trop grande : le prix en B2 est compté aussi.",
  "Eine Zelle doppelt, E3 fehlt.": "Une cellule deux fois, E3 manque.",
- "$ fehlt. Beim Ziehen wandert G5 mit nach unten.": "Il manque le <code>$</code>. En faisant glisser, G5 descend.",
- "G2: 33,3 oder =37*0,9": "G2: <code>33,3</code> ou <code>=37*0,9</code>",
- "F2: =SUMME(B2:E2)": "F2: <code>=SUMME(B2:E2)</code>",
- "G5: =SUMME(G2:G3)": "G5: <code>=SUMME(G2:G3)</code>",
- "Anteil in H2: =G2/G5": "Part en H2 : <code>=G2/G5</code>",
- "B2 bis B4: 0,90 → 1,90 → 2,90": "B2 à B4 : 0,90 → 1,90 → 2,90",
  "3 Stille Fehler 3 Min": "<span class=\"step-no\">3</span> Erreurs silencieuses <span class=\"chip\">3 min</span>",
  "4 Das Fehler-Labor 5 Min": "<span class=\"step-no\">4</span> Le labo des erreurs <span class=\"chip\">5 min</span>",
  "Stille Fehler zeigt Calc nicht an. Die Zahl sieht richtig aus, ist aber falsch.": "Les <strong>erreurs silencieuses</strong>, Calc ne les montre pas. Le nombre a l'air juste, mais il est faux.",
@@ -158,5 +152,8 @@
  "Alle Fehler-Steckbriefe auf einer Seite. Druck es aus, heft es ab und hak ab, was du gelernt hast.": "Toutes les fiches d'erreurs sur une page. Imprime-le, range-le dans ton classeur et coche ce que tu as appris.",
  "Laute Fehler: Meldung, was los ist, so reparierst du": "Erreurs bruyantes : message, ce qui se passe, comment réparer",
  "Stille Fehler: falsch und richtig an einer Beispieltabelle": "Erreurs silencieuses : faux et juste dans un tableau d'exemple",
- "Detektiv-Tricks und Merke": "Astuces de détective et Merke (à retenir)"
+ "Detektiv-Tricks und Merke": "Astuces de détective et Merke (à retenir)",
+ "Zelle": "Zelle (cellule)",
+ "33,3 oder =37*0,9": "<code>33,3</code> ou <code>=37*0,9</code>",
+ "Anteil: $ fehlt. Beim Ziehen wandert G5 mit nach unten.": "Part : Il manque le <code>$</code>. En faisant glisser, G5 descend."
 }

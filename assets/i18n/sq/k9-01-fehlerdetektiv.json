@@ -99,12 +99,6 @@
  "D8 soll die Summe durch die Tage teilen: =D6/B7.": "D8 duhet ta pjesëtojë shumën me ditët: =D6/B7.",
  "Bereich zu groß: Der Preis in B2 wird mitgezählt.": "Zona shumë e madhe: çmimi në B2 numërohet edhe ai.",
  "Eine Zelle doppelt, E3 fehlt.": "Një qelizë dy herë, E3 mungon.",
- "$ fehlt. Beim Ziehen wandert G5 mit nach unten.": "Mungon <code>$</code>. Gjatë tërheqjes G5 rrëshqet poshtë.",
- "G2: 33,3 oder =37*0,9": "G2: <code>33,3</code> ose <code>=37*0,9</code>",
- "F2: =SUMME(B2:E2)": "F2: <code>=SUMME(B2:E2)</code>",
- "G5: =SUMME(G2:G3)": "G5: <code>=SUMME(G2:G3)</code>",
- "Anteil in H2: =G2/G5": "Pjesa në H2: <code>=G2/G5</code>",
- "B2 bis B4: 0,90 → 1,90 → 2,90": "B2 deri B4: 0,90 → 1,90 → 2,90",
  "3 Stille Fehler 3 Min": "<span class=\"step-no\">3</span> Gabime të heshtura <span class=\"chip\">3 min</span>",
  "4 Das Fehler-Labor 5 Min": "<span class=\"step-no\">4</span> Laboratori i gabimeve <span class=\"chip\">5 min</span>",
  "Stille Fehler zeigt Calc nicht an. Die Zahl sieht richtig aus, ist aber falsch.": "<strong>Gabimet e heshtura</strong> Calc nuk i tregon. Numri duket i saktë, por është i gabuar.",
@@ -158,5 +152,8 @@
  "Alle Fehler-Steckbriefe auf einer Seite. Druck es aus, heft es ab und hak ab, was du gelernt hast.": "Të gjitha kartelat e gabimeve në një faqe. Printoje, vendose në dosje dhe shëno atë që ke mësuar.",
  "Laute Fehler: Meldung, was los ist, so reparierst du": "Gabimet e zhurmshme: mesazhi, çfarë ndodh, si e rregullon",
  "Stille Fehler: falsch und richtig an einer Beispieltabelle": "Gabimet e heshtura: gabim dhe saktë në një tabelë shembull",
- "Detektiv-Tricks und Merke": "Truke detektivi dhe Merke (mbaje mend)"
+ "Detektiv-Tricks und Merke": "Truke detektivi dhe Merke (mbaje mend)",
+ "Zelle": "Zelle (qelizë)",
+ "33,3 oder =37*0,9": "<code>33,3</code> ose <code>=37*0,9</code>",
+ "Anteil: $ fehlt. Beim Ziehen wandert G5 mit nach unten.": "Pjesa: Mungon <code>$</code>. Gjatë tërheqjes G5 rrëshqet poshtë."
 }

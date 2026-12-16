@@ -99,12 +99,6 @@
  "D8 soll die Summe durch die Tage teilen: =D6/B7.": "D8 باید جمع را بر تعداد روزها تقسیم کند: =D6/B7.",
  "Bereich zu groß: Der Preis in B2 wird mitgezählt.": "محدوده خیلی بزرگ: قیمت در B2 هم شمرده می‌شود.",
  "Eine Zelle doppelt, E3 fehlt.": "یک خانه دو بار، E3 کم است.",
- "$ fehlt. Beim Ziehen wandert G5 mit nach unten.": "<code>$</code> کم است. هنگام کشیدن G5 به پایین می‌رود.",
- "G2: 33,3 oder =37*0,9": "G2: <code>33,3</code> یا <code>=37*0,9</code>",
- "F2: =SUMME(B2:E2)": "F2: <code>=SUMME(B2:E2)</code>",
- "G5: =SUMME(G2:G3)": "G5: <code>=SUMME(G2:G3)</code>",
- "Anteil in H2: =G2/G5": "سهم در H2: <code>=G2/G5</code>",
- "B2 bis B4: 0,90 → 1,90 → 2,90": "از B2 تا B4: 0,90 → 1,90 → 2,90",
  "3 Stille Fehler 3 Min": "<span class=\"step-no\">3</span> خطاهای بی‌صدا <span class=\"chip\">3 دقیقه</span>",
  "4 Das Fehler-Labor 5 Min": "<span class=\"step-no\">4</span> آزمایشگاه خطا <span class=\"chip\">5 دقیقه</span>",
  "Stille Fehler zeigt Calc nicht an. Die Zahl sieht richtig aus, ist aber falsch.": "<strong>خطاهای بی‌صدا</strong> را Calc نشان نمی‌دهد. عدد درست به نظر می‌رسد، ولی غلط است.",
@@ -158,5 +152,8 @@
  "Alle Fehler-Steckbriefe auf einer Seite. Druck es aus, heft es ab und hak ab, was du gelernt hast.": "همهٔ پرونده‌های خطا در یک صفحه. چاپش کن، در پوشه‌ات بگذار و چیزهایی را که یاد گرفتی تیک بزن.",
  "Laute Fehler: Meldung, was los ist, so reparierst du": "خطاهای پرسروصدا: پیام، مشکل چیست، چطور درستش کنی",
  "Stille Fehler: falsch und richtig an einer Beispieltabelle": "خطاهای بی‌صدا: غلط و درست در یک جدول نمونه",
- "Detektiv-Tricks und Merke": "ترفندهای کارآگاهی و Merke (به خاطر بسپار)"
+ "Detektiv-Tricks und Merke": "ترفندهای کارآگاهی و Merke (به خاطر بسپار)",
+ "Zelle": "Zelle (خانه)",
+ "33,3 oder =37*0,9": "<code>33,3</code> یا <code>=37*0,9</code>",
+ "Anteil: $ fehlt. Beim Ziehen wandert G5 mit nach unten.": "سهم: <code>$</code> کم است. هنگام کشیدن G5 به پایین می‌رود."
 }

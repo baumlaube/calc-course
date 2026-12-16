@@ -99,12 +99,6 @@
  "D8 soll die Summe durch die Tage teilen: =D6/B7.": "D8 debe dividir la suma entre los días: =D6/B7.",
  "Bereich zu groß: Der Preis in B2 wird mitgezählt.": "Rango demasiado grande: el precio de B2 también se cuenta.",
  "Eine Zelle doppelt, E3 fehlt.": "Una celda dos veces, falta E3.",
- "$ fehlt. Beim Ziehen wandert G5 mit nach unten.": "Falta el <code>$</code>. Al arrastrar, G5 se desplaza hacia abajo.",
- "G2: 33,3 oder =37*0,9": "G2: <code>33,3</code> o <code>=37*0,9</code>",
- "F2: =SUMME(B2:E2)": "F2: <code>=SUMME(B2:E2)</code>",
- "G5: =SUMME(G2:G3)": "G5: <code>=SUMME(G2:G3)</code>",
- "Anteil in H2: =G2/G5": "Parte en H2: <code>=G2/G5</code>",
- "B2 bis B4: 0,90 → 1,90 → 2,90": "De B2 a B4: 0,90 → 1,90 → 2,90",
  "3 Stille Fehler 3 Min": "<span class=\"step-no\">3</span> Errores silenciosos <span class=\"chip\">3 min</span>",
  "4 Das Fehler-Labor 5 Min": "<span class=\"step-no\">4</span> El laboratorio de errores <span class=\"chip\">5 min</span>",
  "Stille Fehler zeigt Calc nicht an. Die Zahl sieht richtig aus, ist aber falsch.": "Los <strong>errores silenciosos</strong> no los muestra Calc. El número parece correcto, pero está mal.",
@@ -158,5 +152,8 @@
  "Alle Fehler-Steckbriefe auf einer Seite. Druck es aus, heft es ab und hak ab, was du gelernt hast.": "Todas las fichas de errores en una página. Imprímela, archívala y marca lo que has aprendido.",
  "Laute Fehler: Meldung, was los ist, so reparierst du": "Errores ruidosos: mensaje, qué pasa, cómo arreglarlo",
  "Stille Fehler: falsch und richtig an einer Beispieltabelle": "Errores silenciosos: mal y bien en una tabla de ejemplo",
- "Detektiv-Tricks und Merke": "Trucos de detective y Merke (para recordar)"
+ "Detektiv-Tricks und Merke": "Trucos de detective y Merke (para recordar)",
+ "Zelle": "Zelle (celda)",
+ "33,3 oder =37*0,9": "<code>33,3</code> o <code>=37*0,9</code>",
+ "Anteil: $ fehlt. Beim Ziehen wandert G5 mit nach unten.": "Parte: Falta el <code>$</code>. Al arrastrar, G5 se desplaza hacia abajo."
 }

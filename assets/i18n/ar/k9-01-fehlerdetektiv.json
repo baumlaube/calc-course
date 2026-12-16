@@ -99,12 +99,6 @@
  "D8 soll die Summe durch die Tage teilen: =D6/B7.": "يجب أن تقسم D8 المجموع على الأيام: =D6/B7.",
  "Bereich zu groß: Der Preis in B2 wird mitgezählt.": "النطاق كبير جدًا: السعر في B2 يُحسب أيضًا.",
  "Eine Zelle doppelt, E3 fehlt.": "خلية مرتين، و E3 ناقصة.",
- "$ fehlt. Beim Ziehen wandert G5 mit nach unten.": "<code>$</code> ناقصة. عند السحب تنزل G5 إلى الأسفل.",
- "G2: 33,3 oder =37*0,9": "G2: <code>33,3</code> أو <code>=37*0,9</code>",
- "F2: =SUMME(B2:E2)": "F2: <code>=SUMME(B2:E2)</code>",
- "G5: =SUMME(G2:G3)": "G5: <code>=SUMME(G2:G3)</code>",
- "Anteil in H2: =G2/G5": "النسبة في H2: <code>=G2/G5</code>",
- "B2 bis B4: 0,90 → 1,90 → 2,90": "من B2 إلى B4: 0,90 → 1,90 → 2,90",
  "3 Stille Fehler 3 Min": "<span class=\"step-no\">3</span> أخطاء صامتة <span class=\"chip\">3 د</span>",
  "4 Das Fehler-Labor 5 Min": "<span class=\"step-no\">4</span> مختبر الأخطاء <span class=\"chip\">5 د</span>",
  "Stille Fehler zeigt Calc nicht an. Die Zahl sieht richtig aus, ist aber falsch.": "<strong>الأخطاء الصامتة</strong> لا يُظهرها Calc. الرقم يبدو صحيحًا، لكنه خطأ.",
@@ -158,5 +152,8 @@
  "Alle Fehler-Steckbriefe auf einer Seite. Druck es aus, heft es ab und hak ab, was du gelernt hast.": "كل بطاقات تعريف الأخطاء في صفحة واحدة. اطبعه، ضعه في الملف، وضع علامة على ما تعلّمته.",
  "Laute Fehler: Meldung, was los ist, so reparierst du": "الأخطاء الصاخبة: الرسالة، ما المشكلة، كيف تصلحها",
  "Stille Fehler: falsch und richtig an einer Beispieltabelle": "الأخطاء الصامتة: الخطأ والصواب في جدول مثال",
- "Detektiv-Tricks und Merke": "حيل المحقّق وMerke (تذكّر)"
+ "Detektiv-Tricks und Merke": "حيل المحقّق وMerke (تذكّر)",
+ "Zelle": "Zelle (خلية)",
+ "33,3 oder =37*0,9": "<code>33,3</code> أو <code>=37*0,9</code>",
+ "Anteil: $ fehlt. Beim Ziehen wandert G5 mit nach unten.": "النسبة: <code>$</code> ناقصة. عند السحب تنزل G5 إلى الأسفل."
 }

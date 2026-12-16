@@ -99,12 +99,6 @@
  "D8 soll die Summe durch die Tage teilen: =D6/B7.": "D8 має поділити суму на кількість днів: =D6/B7.",
  "Bereich zu groß: Der Preis in B2 wird mitgezählt.": "Діапазон завеликий: ціну в B2 теж пораховано.",
  "Eine Zelle doppelt, E3 fehlt.": "Одна клітинка двічі, E3 бракує.",
- "$ fehlt. Beim Ziehen wandert G5 mit nach unten.": "Бракує <code>$</code>. При перетягуванні G5 зсувається вниз.",
- "G2: 33,3 oder =37*0,9": "G2: <code>33,3</code> або <code>=37*0,9</code>",
- "F2: =SUMME(B2:E2)": "F2: <code>=SUMME(B2:E2)</code>",
- "G5: =SUMME(G2:G3)": "G5: <code>=SUMME(G2:G3)</code>",
- "Anteil in H2: =G2/G5": "Частка в H2: <code>=G2/G5</code>",
- "B2 bis B4: 0,90 → 1,90 → 2,90": "Від B2 до B4: 0,90 → 1,90 → 2,90",
  "3 Stille Fehler 3 Min": "<span class=\"step-no\">3</span> Тихі помилки <span class=\"chip\">3 хв</span>",
  "4 Das Fehler-Labor 5 Min": "<span class=\"step-no\">4</span> Лабораторія помилок <span class=\"chip\">5 хв</span>",
  "Stille Fehler zeigt Calc nicht an. Die Zahl sieht richtig aus, ist aber falsch.": "<strong>Тихі помилки</strong> Calc не показує. Число виглядає правильним, але воно хибне.",
@@ -158,5 +152,8 @@
  "Alle Fehler-Steckbriefe auf einer Seite. Druck es aus, heft es ab und hak ab, was du gelernt hast.": "Усі профілі помилок на одній сторінці. Роздрукуй, підшей у папку й відмічай, що ти вже вивчив/вивчила.",
  "Laute Fehler: Meldung, was los ist, so reparierst du": "Гучні помилки: повідомлення, що сталося, як виправити",
  "Stille Fehler: falsch und richtig an einer Beispieltabelle": "Тихі помилки: неправильно і правильно на прикладі таблиці",
- "Detektiv-Tricks und Merke": "Хитрощі детектива і Merke (запам'ятай)"
+ "Detektiv-Tricks und Merke": "Хитрощі детектива і Merke (запам'ятай)",
+ "Zelle": "Zelle (клітинка)",
+ "33,3 oder =37*0,9": "<code>33,3</code> або <code>=37*0,9</code>",
+ "Anteil: $ fehlt. Beim Ziehen wandert G5 mit nach unten.": "Частка: Бракує <code>$</code>. При перетягуванні G5 зсувається вниз."
 }

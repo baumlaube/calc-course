@@ -99,12 +99,6 @@
  "D8 soll die Summe durch die Tage teilen: =D6/B7.": "D8 должна делить сумму на число дней: =D6/B7.",
  "Bereich zu groß: Der Preis in B2 wird mitgezählt.": "Диапазон слишком большой: цена в B2 тоже посчитана.",
  "Eine Zelle doppelt, E3 fehlt.": "Одна ячейка дважды, E3 не хватает.",
- "$ fehlt. Beim Ziehen wandert G5 mit nach unten.": "Не хватает <code>$</code>. При перетаскивании G5 сползает вниз.",
- "G2: 33,3 oder =37*0,9": "G2: <code>33,3</code> или <code>=37*0,9</code>",
- "F2: =SUMME(B2:E2)": "F2: <code>=SUMME(B2:E2)</code>",
- "G5: =SUMME(G2:G3)": "G5: <code>=SUMME(G2:G3)</code>",
- "Anteil in H2: =G2/G5": "Доля в H2: <code>=G2/G5</code>",
- "B2 bis B4: 0,90 → 1,90 → 2,90": "От B2 до B4: 0,90 → 1,90 → 2,90",
  "3 Stille Fehler 3 Min": "<span class=\"step-no\">3</span> Тихие ошибки <span class=\"chip\">3 мин</span>",
  "4 Das Fehler-Labor 5 Min": "<span class=\"step-no\">4</span> Лаборатория ошибок <span class=\"chip\">5 мин</span>",
  "Stille Fehler zeigt Calc nicht an. Die Zahl sieht richtig aus, ist aber falsch.": "<strong>Тихие ошибки</strong> Calc не показывает. Число выглядит правильным, но оно неверное.",
@@ -158,5 +152,8 @@
  "Alle Fehler-Steckbriefe auf einer Seite. Druck es aus, heft es ab und hak ab, was du gelernt hast.": "Все профили ошибок на одной странице. Распечатай, подшей в папку и отмечай, что ты уже выучил/выучила.",
  "Laute Fehler: Meldung, was los ist, so reparierst du": "Громкие ошибки: сообщение, что случилось, как исправить",
  "Stille Fehler: falsch und richtig an einer Beispieltabelle": "Тихие ошибки: неправильно и правильно на примере таблицы",
- "Detektiv-Tricks und Merke": "Хитрости детектива и Merke (запомни)"
+ "Detektiv-Tricks und Merke": "Хитрости детектива и Merke (запомни)",
+ "Zelle": "Zelle (ячейка)",
+ "33,3 oder =37*0,9": "<code>33,3</code> или <code>=37*0,9</code>",
+ "Anteil: $ fehlt. Beim Ziehen wandert G5 mit nach unten.": "Доля: Не хватает <code>$</code>. При перетаскивании G5 сползает вниз."
 }

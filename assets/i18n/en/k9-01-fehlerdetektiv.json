@@ -99,12 +99,6 @@
  "D8 soll die Summe durch die Tage teilen: =D6/B7.": "D8 should divide the sum by the days: =D6/B7.",
  "Bereich zu groß: Der Preis in B2 wird mitgezählt.": "Range too big: the price in B2 is counted too.",
  "Eine Zelle doppelt, E3 fehlt.": "One cell twice, E3 is missing.",
- "$ fehlt. Beim Ziehen wandert G5 mit nach unten.": "<code>$</code> missing. When dragging, G5 wanders down.",
- "G2: 33,3 oder =37*0,9": "G2: <code>33,3</code> or <code>=37*0,9</code>",
- "F2: =SUMME(B2:E2)": "F2: <code>=SUMME(B2:E2)</code>",
- "G5: =SUMME(G2:G3)": "G5: <code>=SUMME(G2:G3)</code>",
- "Anteil in H2: =G2/G5": "Share in H2: <code>=G2/G5</code>",
- "B2 bis B4: 0,90 → 1,90 → 2,90": "B2 to B4: 0,90 → 1,90 → 2,90",
  "3 Stille Fehler 3 Min": "<span class=\"step-no\">3</span> Silent errors <span class=\"chip\">3 min</span>",
  "4 Das Fehler-Labor 5 Min": "<span class=\"step-no\">4</span> The error lab <span class=\"chip\">5 min</span>",
  "Stille Fehler zeigt Calc nicht an. Die Zahl sieht richtig aus, ist aber falsch.": "Calc does not show <strong>silent errors</strong>. The number looks right, but it is wrong.",
@@ -158,5 +152,8 @@
  "Alle Fehler-Steckbriefe auf einer Seite. Druck es aus, heft es ab und hak ab, was du gelernt hast.": "All error profiles on one page. Print it, file it and tick off what you have learned.",
  "Laute Fehler: Meldung, was los ist, so reparierst du": "Loud errors: message, what is wrong, how to fix it",
  "Stille Fehler: falsch und richtig an einer Beispieltabelle": "Silent errors: wrong and right in an example table",
- "Detektiv-Tricks und Merke": "Detective tricks and Merke (remember)"
+ "Detektiv-Tricks und Merke": "Detective tricks and Merke (remember)",
+ "Zelle": "Zelle (cell)",
+ "33,3 oder =37*0,9": "<code>33,3</code> or <code>=37*0,9</code>",
+ "Anteil: $ fehlt. Beim Ziehen wandert G5 mit nach unten.": "Share: <code>$</code> missing. When dragging, G5 wanders down."
 }
