@@ -414,12 +414,12 @@ document.addEventListener("DOMContentLoaded", () => {
       check: Wdh.checks.wenn({ cell: "A2", at: "B2", cases: [["Regen", "Ja"], ["Sonne", "Nein"]] }),
       why: "Erst die Frage, dann die Antwort für Ja, dann die Antwort für Nein." },
     { type: "wahl", from: "aus Baustein 2", href: "02-prozentrechnung.html",
-      q: "In B1 steht 20 % Rabatt. Ein Pulli kostet 40 € (B3). Welche Formel rechnet den <strong>neuen Preis</strong>?",
+      q: "In B1 steht 20 % Rabatt. Ein Pulli kostet 40 € (B3). Welche Formel rechnet den <strong>Rabatt in €</strong>?",
       table: { cols: 2, rows: 3, cells: { A1: "Rabatt", B1: 0.2, A2: "Artikel", B2: "Preis", A3: "Pulli", B3: 40 },
         styles: { A1: "label", A2: "head", B2: "head" }, formats: { B1: "pct", B3: "eur" }, select: "B3" },
-      options: ["<code>=B3*(1-$B$1)</code>", "<code>=B3*$B$1</code>", "<code>=B3-$B$1</code>"], right: 0,
-      why: "1 − 0,2 = 0,8. Der Pulli kostet noch 80 % vom Preis: 32 €.",
-      miss: [null, "Das ist nur der Rabatt: 8 €. Der neue Preis fehlt noch.", "20 % ist für Calc 0,2. Du ziehst nur 0,20 € ab."] }
+      options: ["<code>=B3*$B$1</code>", "<code>=B3*$B$1/100</code>", "<code>=B3-$B$1</code>"], right: 0,
+      why: "Preis mal Prozentsatz: 40 € · 20 % = 8 € Rabatt. Der neue Preis ist dann 40 € − 8 € = 32 €.",
+      miss: [null, "Kein /100: 20 % ist für Calc schon 0,2. So kommen nur 0,08 € heraus.", "20 % ist für Calc 0,2. Du ziehst nur 0,20 € ab."] }
   ], { onDone: () => Register.done("wdh") });
 });
 </script>

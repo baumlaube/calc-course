@@ -112,7 +112,7 @@
   <section class="card" id="erklaerung" data-tab="Rabatt rechnen" data-wait>
     <h2><span class="step-no">2</span> So rechnet Calc mit Prozent <span class="chip">3 Min</span></h2>
     <div id="anim1"></div>
-    <div class="rule"><strong>20 % = 0,2.</strong> Darum gilt in Calc: Wert · Prozentsatz – <strong>ohne /100</strong>.</div>
+    <div class="rule"><strong>20 % ist für Calc die Zahl 0,2.</strong> Darum rechnest du: Preis mal Prozentsatz – <strong>ohne /100</strong>.<br>Beispiel: 50 € · 20 % = 10 €.</div>
 
   </section>
 
@@ -142,8 +142,9 @@
       <summary><span class="t">📋 Spicker: So rechnest du mit Prozent</span></summary>
       <ul>
         <li><strong>20 % ist für Calc die Zahl 0,2.</strong> Prozente immer mit %-Zeichen eintippen: <code>20%</code></li>
-        <li>Prozentwert: <code>=B5*$B$2</code> – kein <code>/100</code> nötig.</li>
-        <li>Neuer Preis nach Rabatt: <code>=B5-C5</code> oder <code>=B5*(1-$B$2)</code></li>
+        <li><strong>Schritt 1 – Rabatt in € (C5):</strong> Preis mal Prozentsatz: <code>=B5*$B$2</code>. Kein <code>/100</code>.</li>
+        <li><strong>Schritt 2 – neuer Preis (D5):</strong> Preis minus Rabatt: <code>=B5-C5</code></li>
+        <li>Das <code>$</code> hält B2 fest, wenn du nach unten ziehst.</li>
       </ul>
     </details>
   </section>
@@ -223,13 +224,13 @@
   <!-- Merke -->
   <section class="card merkblatt-block" id="merkblatt">
     <a class="mb-vorschau" href="prozent-ratgeber.pdf"><img src="prozent-ratgeber.webp" width="496" height="702" loading="lazy"
-       alt="Vorschau des Ratgebers Prozentrechnung: 20 % ist 0,2, die vier Formeln, Abschnitte Rabatt, Anteil mit %-Knopf und Mehrwertsteuer, typische Fallen, Merke."></a>
+       alt="Vorschau des Ratgebers Prozentrechnung: 20 % ist 0,2, Rabatt, Anteil mit %-Knopf und Mehrwertsteuer je in Schritten mit Tabellenausschnitt, typische Fallen, Merke."></a>
     <div>
       <h2>📄 Ratgeber Prozentrechnung zum Mitnehmen</h2>
       <p class="lead">Alles zu Prozent in Calc auf einer Seite. Druck es aus, heft es ab und hak ab, was du gelernt hast.</p>
       <ul>
-        <li>20 % = 0,2 und die vier wichtigsten Formeln</li>
-        <li>① Rabatt · ② Anteil · ③ Mehrwertsteuer – je mit Beispiel</li>
+        <li>20 % ist für Calc 0,2 – so rechnet Calc mit Prozent</li>
+        <li>① Rabatt · ② Anteil · ③ Mehrwertsteuer – Schritt für Schritt mit Beispiel</li>
         <li>Typische Fallen und Merke</li>
       </ul>
       <p>Mit QR-Code: Er bringt dich vom Papier zurück zur Lektion.</p>
@@ -317,7 +318,7 @@ document.addEventListener("DOMContentLoaded", () => {
       B2: T(`B2 zeigt <strong>${p}</strong>. Für Calc ist das die Zahl ${Number(c.get("B2")).toLocaleString("de-DE")}. Ändere B2 ruhig, z. B. auf <code>30%</code>.`),
       B5: T(`B5 ist der Preis: <strong>${b5}</strong>.`),
       C5: T(`<code>=B5*$B$2</code> → ${b5} · ${p} = <strong>${c5}</strong> Rabatt.<br>Das <code>$</code> hält B2 fest, wenn du nach unten ausfüllst.`),
-      D5: T(`<code>=B5-C5</code> → ${b5} − ${c5} = <strong>${d5}</strong>.<br>Profi-Variante: <code>=B5*(1-$B$2)</code>. Die 1 steht für 100 %: Du zahlst 100 % − ${p}.`),
+      D5: T(`<code>=B5-C5</code> → ${b5} − ${c5} = <strong>${d5}</strong>.<br>Neuer Preis = Preis minus Rabatt.`),
     }[a];
     if (text) feedback(fbBsp, text, "info");
     if (a === "C5" || a === "D5") { gesehen.add(a); if (gesehen.size === 2) Register.done("beispiel"); }   // C5 und D5 angeschaut
@@ -445,10 +446,10 @@ document.addEventListener("DOMContentLoaded", () => {
       options: ["0,15 %", "15 %", "1.500 %"], right: 2,
       why: "Das %-Format zeigt die Zahl mal 100 an. Tipp lieber gleich 15% mit Zeichen.",
       miss: ["Calc teilt nicht durch 100.", "Das %-Format hängt nicht nur das Zeichen an.", null] },
-    { q: "Der Netto-Preis steht in B5, die Mehrwertsteuer (19 %) in B2. Welche Formel ergibt den Brutto-Preis?",
-      options: ["<code>=B5*(1+B2)</code>", "<code>=B5*B2</code>", "<code>=B5+B2</code>"], right: 0,
-      why: "1 + 19 % = 119 %. B5*B2 wäre nur die Steuer, B5+B2 addiert 0,19 €.",
-      miss: [null, "Das ist nur die Steuer. Der Netto-Preis fehlt noch.", "B2 ist 19 % = 0,19. Du addierst also nur 0,19 €."] },
+    { q: "Netto in B5: 50 €. Steuersatz in C5: 19 %. In D5 steht die Steuer <code>=B5*C5</code> → 9,50 €. Welche Formel ergibt in E5 den Brutto-Preis?",
+      options: ["<code>=B5+D5</code>", "<code>=B5*C5</code>", "<code>=B5+C5</code>"], right: 0,
+      why: "Brutto = Netto plus Steuer: 50 € + 9,50 € = 59,50 €.",
+      miss: [null, "Das ist nur die Steuer: 9,50 €. Der Netto-Preis fehlt noch.", "C5 ist 19 % = 0,19. Du addierst also nur 0,19 €."] },
     { q: "In B5 steht 10, in B10 steht 25. Was zeigt <code>=B5/B10</code> im %-Format?",
       options: ["0,4 %", "40 %", "250 %"], right: 1,
       why: "10 : 25 = 0,4. Im %-Format wird daraus 40 %.",

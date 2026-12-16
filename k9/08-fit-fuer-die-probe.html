@@ -192,7 +192,7 @@
     <h2>Spickzettel zum Lernen</h2>
     <ul>
       <li><strong>Fehler:</strong> <code>#WERT!</code> Text statt Zahl · <code>#DIV/0!</code> durch 0 geteilt · <code>#NAME?</code> Tippfehler oder Anführungszeichen vergessen · stille Fehler: getippte Zahlen, fehlendes <code>$</code></li>
-      <li><strong>Prozent:</strong> 20 % ist 0,2 – <code>=B5*$B$2</code> ohne /100 · neuer Preis <code>=B5*(1-$B$2)</code> · Anteil <code>=Teil/Ganzes</code>, dann %-Knopf</li>
+      <li><strong>Prozent:</strong> 20 % ist für Calc 0,2 · Rabatt in €: Preis mal Prozentsatz <code>=B5*$B$2</code>, ohne /100 · neuer Preis: Preis minus Rabatt <code>=B5-C5</code> · Anteil: Teil durch Ganzes, dann %-Knopf</li>
       <li><strong>WENN 1:</strong> <code class="long">=WENN(Frage;"Ja";"Nein")</code> · Text in Anführungszeichen, Zahlen ohne</li>
       <li><strong>Vergleiche:</strong> <code>=</code> <code>&lt;&gt;</code> <code>&lt;</code> <code>&gt;</code> <code>&lt;=</code> höchstens <code>&gt;=</code> mindestens / ab</li>
       <li><strong>WENN 2:</strong> Dann und Sonst können rechnen: <code class="long">=WENN(A6&lt;29;A6+4,95;A6)</code></li>
@@ -297,11 +297,11 @@ document.addEventListener("DOMContentLoaded", () => {
         want: (v) => (v >= g ? "bestanden" : "durchgefallen"),
         hint2: () => T(`A2 hat genau ${g} Punkte, so viel wie die Grenze. „mindestens“ heißt <code>&gt;=</code>.`) }; },
     () => { const p = pick([10, 20, 25, 30]);
-      return { title: "Prozent", head: "Preis", ansHead: "neuer Preis", vals: [rnd(2, 9) * 10, rnd(2, 9) * 10 + 5], fmt: "eur", ansFmt: "eur", textOnly: false, wenn: false,
-        q: `Alles <strong>${p} % billiger</strong>! Was kostet es dann? (Ohne WENN)`,
-        want: (v) => v * (1 - p / 100),
-        tip: T(`Tipp: <code>=A2*(1-${p}%)</code>`),
-        hint2: () => T(`Neuer Preis = Preis · (100 % − ${p} %): <code>=A2*(1-${p}%)</code>`) }; },
+      return { title: "Prozent", head: "Preis", ansHead: "Rabatt (€)", vals: [rnd(2, 9) * 10, rnd(2, 9) * 10 + 5], fmt: "eur", ansFmt: "eur", textOnly: false, wenn: false,
+        q: `Alles <strong>${p} % billiger</strong>! Wie viel € Rabatt sind das? (Ohne WENN)`,
+        want: (v) => v * p / 100,
+        tip: T(`Tipp: <code>=A2*${p}%</code>`),
+        hint2: () => T(`Rabatt in € = Preis mal Prozentsatz: <code>=A2*${p}%</code>. Kein /100.`) }; },
   ];
   const box2 = document.getElementById("calc2");
   const roll = () => {
@@ -398,9 +398,9 @@ document.addEventListener("DOMContentLoaded", () => {
     { q: "Eine Zelle zeigt <code>###</code>. Was hilft?",
       options: ["Die Spalte breiter machen.", "Die Formel löschen.", "Durch 0 teilen."], right: 0,
       why: "### heißt: Die Zahl passt nicht in die Spalte." },
-    { q: "Preis in B5, Rabatt 20 % in B2. Welche Formel rechnet den neuen Preis?",
-      options: ["<code>=B5*(1-$B$2)</code>", "<code>=B5-20</code>", "<code>=B5*$B$2</code>"], right: 0,
-      why: "100 % − 20 % = 80 % bleiben übrig." },
+    { q: "Preis 50 € in B5, Rabatt 20 % in B2. Welche Formel rechnet den Rabatt in €?",
+      options: ["<code>=B5*$B$2</code>", "<code>=B5-20</code>", "<code>=B5*$B$2/100</code>"], right: 0,
+      why: "Preis mal Prozentsatz: 50 € · 20 % = 10 €. Kein /100." },
     { q: "In B5 steht 12, in B1 auch 12. Was zeigt <code>=WENN(B5&gt;=$B$1;\"ja\";\"nein\")</code>?",
       options: ["ja", "nein", "<code>#NAME?</code>"], right: 0,
       why: "&gt;= heißt größer oder gleich. 12 ist gleich 12." },
