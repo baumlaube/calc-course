@@ -24,7 +24,7 @@
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="stylesheet" href="../assets/kurs.css?v=eae3553e11">
 <script src="../assets/i18n.js?v=e2dd6b353a" data-page="k8-04-ausfuellen" data-langs="de,en,uk,ar,ru,tr,fa,ro,sq,pl,vi,fr,es,bs"></script>
-<script src="../assets/kurs.js?v=866dcbdf2e"></script>
+<script src="../assets/kurs.js?v=b3cd1cb241"></script>
 <script src="../assets/minicalc.js?v=d00ff4ebbc" defer></script>
 <script src="../assets/register.js?v=df52965537" defer></script>
 <script src="../assets/anim.js?v=bb67a9e3d9" defer></script>
@@ -138,13 +138,14 @@
       </div>
       <div>
         <h3>Nach rechts ➡</h3>
+        <div class="bild-wrap" id="bildRechts"></div>
         <ol class="rows">
           <li><span class="cell">B9</span><span class="day">Januar</span><code>=SUMME(<span class="ref-move">B</span>5:<span class="ref-move">B</span>8)</code>
-              <span class="calc">alle Ausgaben im Januar</span></li>
+              <span class="calc">= 57,50 €</span></li>
           <li><span class="cell">C9</span><span class="day">Februar</span><code>=SUMME(<span class="ref-move">C</span>5:<span class="ref-move">C</span>8)</code>
-              <span class="calc">alle Ausgaben im Februar</span></li>
+              <span class="calc">= 56,50 €</span></li>
           <li><span class="cell">D9</span><span class="day">März</span><code>=SUMME(<span class="ref-move">D</span>5:<span class="ref-move">D</span>8)</code>
-              <span class="calc">alle Ausgaben im März</span></li>
+              <span class="calc">= 57,00 €</span></li>
         </ol>
         <p class="note">Die <strong>Spaltenbuchstaben</strong> zählen mit. Jede Spalte rechnet mit ihren eigenen Zahlen.</p>
       </div>
@@ -279,14 +280,14 @@
   <!-- Merke -->
   <section class="card merkblatt-block" id="merkblatt">
     <a class="mb-vorschau" href="bezuege-ratgeber.pdf"><img src="bezuege-ratgeber.webp" width="496" height="702" loading="lazy"
-       alt="Vorschau des Ratgebers Ausfüllen und Dollarzeichen: relativer und absoluter Bezug, Faustregel, Abschnitte Formeln ausfüllen und Anker mit Beispieltabellen, typische Fallen, Merke."></a>
+       alt="Vorschau des Ratgebers Ausfüllen und Dollarzeichen: relativer und absoluter Bezug, Faustregel, Abschnitte Formeln ausfüllen nach unten und nach rechts und Anker, je mit Tabellenausschnitt und Ergebnissen, typische Fallen, Merke."></a>
     <div>
       <h2>📄 Ratgeber Ausfüllen und $ zum Mitnehmen</h2>
       <p class="lead">Alles zu Ausfüllen und $ auf einer Seite – für diese und die nächste Lektion. Druck es aus, heft es ab und hak ab, was du gelernt hast.</p>
       <p class="mb-heute"><strong>Heute neu: Abschnitt ① Formeln ausfüllen.</strong> Abschnitt ② lernst du in der nächsten Stunde.</p>
       <ul>
         <li>Relativer und absoluter Bezug, Faustregel</li>
-        <li>① Ausfüllen · ② Der Anker $ – je mit Beispiel</li>
+        <li>① Ausfüllen nach unten und nach rechts · ② Der Anker $ – je mit Tabelle und Ergebnis</li>
         <li>Typische Fallen und Merke</li>
       </ul>
       <p>Mit QR-Code: Er bringt dich vom Papier zurück zur Lektion.</p>
@@ -328,6 +329,14 @@ document.addEventListener("DOMContentLoaded", () => {
   const p1 = party("=B2*C2");
   Kurs.bild(document.getElementById("bild1"), { cols: 4, rows: 7, cells: Object.assign({}, p1.cells, { C2: "1,50 €", C3: "8,00 €", C4: "4,50 €", C5: "2,00 €", C6: "1,20 €" }),
     styles: Object.assign({ C2: "num", C3: "num", C4: "num", C5: "num", C6: "num" }, p1.styles), mark: "D2" });
+  // Nach rechts: Taschengeld wie in Aufgabe 3 – jede Zelle aus der Formel ist zu sehen
+  const tg = { A4: "Ausgabe", B4: "Januar", C4: "Februar", D4: "März",
+    A5: "Snacks", B5: "12,50 €", C5: "9,00 €", D5: "14,00 €", A6: "Handy", B6: "10,00 €", C6: "10,00 €", D6: "10,00 €",
+    A7: "Kino", B7: "15,00 €", C7: "22,50 €", D7: "8,00 €", A8: "Sparen", B8: "20,00 €", C8: "15,00 €", D8: "25,00 €",
+    A9: "Summe", B9: "57,50 €", C9: "56,50 €", D9: "57,00 €" };
+  const tgStil = { A4: "head", B4: "head", C4: "head", D4: "head", A9: "head" };
+  ["B", "C", "D"].forEach((c) => { for (let r = 5; r <= 9; r++) tgStil[c + r] = "num"; });
+  Kurs.bild(document.getElementById("bildRechts"), { cols: 4, rows: 9, from: 4, cells: tg, styles: tgStil, mark: "B9" });
   const predict = document.getElementById("predict");
   predict.addEventListener("click", async (ev) => {
     const b = ev.target.closest(".choice");

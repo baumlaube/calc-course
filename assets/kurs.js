@@ -283,13 +283,13 @@
 
   /* Tabellen-Bild: eine feste Tabelle zum Anschauen (keine Eingabezeile, nichts anklickbar).
      Formeln stehen sichtbar in der Zelle – wie ein Ausschnitt aus Calc.
-     opts: { cols, rows, cells: {A1: "…"}, styles: {A1: "head"}, mark: "B2" } */
-  function bild(el, { cols, rows, cells = {}, styles = {}, mark }) {
+     opts: { cols, rows, cells: {A1: "…"}, styles: {A1: "head"}, mark: "B2", from: 1 }  (from: erste gezeigte Zeile) */
+  function bild(el, { cols, rows, cells = {}, styles = {}, mark, from = 1 }) {
     const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
     let h = '<table class="bild"><thead><tr><th></th>';
     for (let c = 0; c < cols; c++) h += `<th>${String.fromCharCode(65 + c)}</th>`;
     h += "</tr></thead><tbody>";
-    for (let r = 1; r <= rows; r++) {
+    for (let r = from; r <= rows; r++) {
       h += `<tr><th>${r}</th>`;
       for (let c = 0; c < cols; c++) {
         const a = String.fromCharCode(65 + c) + r, v = cells[a];
