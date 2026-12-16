@@ -74,7 +74,7 @@
       <tbody>
         <tr><th class="wort" lang="de">die Fehlermeldung <small>die Fehlermeldungen</small></th><td>Calc zeigt einen Fehler an, z. B. <code>#WERT!</code></td></tr>
         <tr><th class="wort" lang="de">der laute Fehler <small>die lauten Fehler</small></th><td>ein Fehler, den Calc anzeigt</td></tr>
-        <tr><th class="wort" lang="de">der stille Fehler <small>die stillen Fehler</small></th><td>ein Fehler, den Calc nicht anzeigt. Das Ergebnis ist trotzdem falsch.</td></tr>
+        <tr><th class="wort" lang="de">der stille Fehler <small>die stillen Fehler</small></th><td>ein Fehler ohne Fehlermeldung. Das Ergebnis ist trotzdem falsch.</td></tr>
         <tr><th class="wort" lang="de">der Tippfehler <small>die Tippfehler</small></th><td>falsch getippt, z. B. <code>SUMNE</code> statt <code>SUMME</code></td></tr>
         <tr><th class="wort" lang="de">schmal</th><td>nicht breit. <code>###</code> heißt: Die Spalte ist zu schmal.</td></tr>
         <tr><th class="wort" lang="de">deuten</th><td>verstehen, was etwas bedeutet</td></tr>
@@ -133,7 +133,7 @@
   <!-- 3 · Stille Fehler -->
   <section class="card" id="still" data-tab="Stille Fehler">
     <h2><span class="step-no">3</span> Stille Fehler <span class="chip">3 Min</span></h2>
-    <p class="lead">Stille Fehler zeigt Calc nicht an. Die Zahl sieht richtig aus, ist aber falsch.</p>
+    <p class="lead">Bei stillen Fehlern zeigt Calc keine Fehlermeldung. Die Zahl sieht richtig aus, ist aber falsch.</p>
     <h3 class="sub">Detektiv-Tricks für stille Fehler</h3>
     <ol class="howto">
       <li>Zelle anklicken und die Formel lesen.</li>
@@ -156,7 +156,7 @@
     <h3 class="sub">c) Das $ fehlt</h3>
     <div class="bild-wrap" id="still-c"></div>
     <p>Lena bekommt 11&nbsp;€ pro Stunde. In C5 steht <code>=B5*B2</code>. Montag stimmt: 44,00&nbsp;€.</p>
-    <p>Nach unten gezogen wird daraus <code>=B6*B3</code>. Aber B3 ist leer. Darum zeigt C6 <strong>0,00&nbsp;€</strong>. Calc meldet nichts – ein stiller Fehler.</p>
+    <p>Nach unten gezogen wird daraus <code>=B6*B3</code>. Aber B3 ist leer. Darum zeigt C6 <strong>0,00&nbsp;€</strong>. Calc zeigt keine Fehlermeldung – ein stiller Fehler.</p>
     <p>In C7 steht <code>=B7*B4</code>. In B4 steht das Wort <strong>Stunden</strong>. Jetzt meldet Calc <code>#WERT!</code>.</p>
     <p><strong>✔ In C5: <code>=B5*$B$2</code>, dann nach unten ziehen → 66,00&nbsp;€ und 55,00&nbsp;€</strong></p>
   </section>
