@@ -427,6 +427,7 @@
     ende.addEventListener("click", (ev) => {
       if (performance.now() - gezeigt < SPERRE && ev.target.closest(".spiel-calc, .spiel-neu, .spiel-neu-ja")) return;
       if (ev.target.closest(".spiel-calc")) {
+        if (window.Register && window.Register.zu) window.Register.zu();   // Lernblock zuklappen, Bildschirm aufräumen
         const after = opts.after && document.getElementById(opts.after);
         if (after) after.scrollIntoView({ behavior: "smooth", block: "start" });
       } else if (ev.target.closest(".spiel-neu")) {   // erst nachfragen – es löscht den ganzen Lernblock

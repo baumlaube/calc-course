@@ -69,6 +69,7 @@
       nb.textContent = last ? T("Weiter zu den Übungen in Calc ↓") : T("Weiter →");
       nb.addEventListener("click", () => {
         if (last) {
+          zuklappen(true);
           const after = opts.after && document.getElementById(opts.after);
           if (after) after.scrollIntoView({ behavior: "smooth", block: "start" });
           return;
@@ -91,6 +92,56 @@
     }
     box.prepend(bar);
     box.classList.add("register");
+
+    // Calc-Block (opts.after) erst nach dem Kurz-Check offen – sonst weichen Schüler nach unten aus (16.12.2026).
+    // „Trotzdem öffnen“ geht immer, färbt den Block aber in Warnfarbe: Die Lehrkraft sieht es vom Pult aus.
+    // Die Freischaltung hat einen eigenen Speicher, „Lernblock neu starten“ löscht sie nicht.
+    // Lektionen ohne Kurz-Check (8.7 Projekt) bleiben wie bisher offen.
+    const ueben = wait.has("check") && opts.after ? document.getElementById(opts.after) : null;
+    const freiKey = "ueben-frei:" + (opts.key || location.pathname);
+    const trotzKey = "ueben-trotzdem:" + (opts.key || location.pathname);
+    const istFrei = () => store.get(freiKey) === "1";
+    function uebenZeigen() {
+      if (!ueben) return;
+      if (done.has("check") && !istFrei()) { store.set(freiKey, "1"); store.set(trotzKey, ""); }
+      const frei = istFrei();
+      const trotz = !frei && store.get(trotzKey) === "1";
+      ueben.classList.toggle("ue-zu", !frei && !trotz);
+      ueben.classList.toggle("ue-warn", trotz);
+    }
+    if (ueben) {
+      const sperre = document.createElement("div");
+      sperre.className = "ue-sperre";
+      sperre.innerHTML = `<p class="ue-sperre-titel">🔒 ${T("Mach zuerst den Lernblock oben fertig.")}</p>` +
+        `<p>${T("Die Übungen in Calc gehen auf, sobald du den Kurz-Check geschafft hast.")}</p>` +
+        `<button type="button" class="btn secondary ue-trotzdem">${T("Trotzdem öffnen")}</button>`;
+      const warn = document.createElement("p");
+      warn.className = "ue-warnung";
+      warn.textContent = "⚠ " + T("Der Lernblock oben ist noch nicht fertig.");
+      const h2 = ueben.querySelector("h2");
+      if (h2) h2.after(sperre, warn); else ueben.prepend(sperre, warn);
+      sperre.querySelector(".ue-trotzdem").addEventListener("click", () => { store.set(trotzKey, "1"); uebenZeigen(); });
+    }
+
+    // Nach „Weiter zu den Übungen in Calc“ klappt der Lernblock zu und räumt den Bildschirm auf.
+    // Eine Leiste bleibt stehen, damit man beim Üben noch einmal nachschauen kann.
+    const memZu = window.Kurs.sitzung("lernblock-zu");
+    const zuLeiste = document.createElement("div");
+    zuLeiste.className = "reg-zu-leiste";
+    zuLeiste.innerHTML = `<span class="reg-zu-text">✔ ${T("Lernblock geschafft")}${opts.nr ? " · " + opts.nr : ""}</span>` +
+      `<button type="button" class="btn secondary">${T("Lernblock wieder aufklappen")}</button>`;
+    box.prepend(zuLeiste);
+    function zuklappen(zu) {
+      zu = !!(zu && ueben && istFrei());
+      box.classList.toggle("reg-zu", zu);
+      memZu.set(zu);
+    }
+    zuLeiste.querySelector("button").addEventListener("click", () => {
+      zuklappen(false);
+      show(cur, false);
+      bar.scrollIntoView({ behavior: "smooth", block: "start" });
+    });
+    document.addEventListener("lernblock-zu", () => zuklappen(true));
 
     function refresh() {
       tabs.forEach((t, i) => {
@@ -128,6 +179,7 @@
       done.add(id);
       save();
       refresh();
+      uebenZeigen();
     });
 
     // Vorhersage (#predict): die gewählte Antwort merken und nach dem Neuladen noch einmal „anklicken“ –
@@ -146,11 +198,16 @@
     }
 
     show(cur, false);
+    uebenZeigen();
+    if (memZu.get()) zuklappen(true);   // nach F5/Sprachwechsel bleibt er zu
     if (hadState) save();   // ältere Stände um n/fertig ergänzen, diese Lektion als zuletzt besucht merken
   }
 
   /** Meldet: Schritt mit dieser id ist bearbeitet – „Weiter“ erscheint. */
   Register.done = (id) => document.dispatchEvent(new CustomEvent("register-done", { detail: id }));
+
+  /** Klappt den Lernblock zu (Spiel: „Weiter zu den Übungen in Calc“). */
+  Register.zu = () => document.dispatchEvent(new CustomEvent("lernblock-zu"));
 
   window.Register = Register;
 })();
