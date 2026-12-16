@@ -12,9 +12,6 @@
  "Nach unten ⬇": "Nadolje ⬇",
  "Die Zeilennummern zählen mit. Jede Zeile rechnet mit ihren eigenen Zahlen.": "<strong>Brojevi redova</strong> broje dalje. Svaki red računa sa svojim brojevima.",
  "Nach rechts ➡": "Udesno ➡",
- "B9Januar=SUMME(B5:B8) alle Ausgaben im Januar": "<span class=\"cell\">B9</span><span class=\"day\">Januar</span><code>=SUMME(<span class=\"ref-move\">B</span>5:<span class=\"ref-move\">B</span>8)</code> <span class=\"calc\">svi troškovi u januaru</span>",
- "C9Februar=SUMME(C5:C8) alle Ausgaben im Februar": "<span class=\"cell\">C9</span><span class=\"day\">Februar</span><code>=SUMME(<span class=\"ref-move\">C</span>5:<span class=\"ref-move\">C</span>8)</code> <span class=\"calc\">svi troškovi u februaru</span>",
- "D9März=SUMME(D5:D8) alle Ausgaben im März": "<span class=\"cell\">D9</span><span class=\"day\">Mart</span><code>=SUMME(<span class=\"ref-move\">D</span>5:<span class=\"ref-move\">D</span>8)</code> <span class=\"calc\">svi troškovi u martu</span>",
  "Die Spaltenbuchstaben zählen mit. Jede Spalte rechnet mit ihren eigenen Zahlen.": "<strong>Slova kolona</strong> broje dalje. Svaka kolona računa sa svojim brojevima.",
  "Fachwort: So ein mitzählender Bezug heißt relativer Bezug.": "Stručni izraz: takva referenca koja broji dalje zove se <strong>relativer Bezug</strong> (relativna referenca).",
  "Vorsicht, Zwischenzeile! Ziehst du über eine Überschrift hinweg, landet die Formel auch dort. Lösch sie dort wieder (Entf).": "<strong>Pažnja, međuredovi!</strong> Ako povlačiš preko naslova, formula završi i tamo. Tamo je ponovo obriši (<kbd>Entf</kbd>).",
@@ -137,5 +134,17 @@
  "Es kommen noch 2 Pizzen dazu: 7 statt 5. Schau auf D4 und auf die Summe in D7.": "Dolaze još 2 pice: 7 umjesto 5. Pogledaj D4 i zbir u D7.",
  "B4 ist geändert. D4 und die Summe rechnen von selbst neu. 🎉": "B4 je promijenjena. D4 i zbir sami ponovo računaju. 🎉",
  "Alles zu Ausfüllen und $ auf einer Seite – für diese und die nächste Lektion. Druck es aus, heft es ab und hak ab, was du gelernt hast.": "Sve o popunjavanju i $ na jednoj stranici – za ovu i sljedeću lekciju. Odštampaj, stavi u fasciklu i označi šta si naučio/naučila.",
- "Heute neu: Abschnitt ① Formeln ausfüllen. Abschnitt ② lernst du in der nächsten Stunde.": "<strong>Danas novo: dio ① Formeln ausfüllen (popunjavanje formula).</strong> Dio ② učiš na sljedećem času."
+ "Heute neu: Abschnitt ① Formeln ausfüllen. Abschnitt ② lernst du in der nächsten Stunde.": "<strong>Danas novo: dio ① Formeln ausfüllen (popunjavanje formula).</strong> Dio ② učiš na sljedećem času.",
+ "B9Januar=SUMME(B5:B8) = 57,50 €": "<span class=\"cell\">B9</span><span class=\"day\">Januar</span><code>=SUMME(<span class=\"ref-move\">B</span>5:<span class=\"ref-move\">B</span>8)</code> <span class=\"calc\">= 57,50 €</span>",
+ "C9Februar=SUMME(C5:C8) = 56,50 €": "<span class=\"cell\">C9</span><span class=\"day\">Februar</span><code>=SUMME(<span class=\"ref-move\">C</span>5:<span class=\"ref-move\">C</span>8)</code> <span class=\"calc\">= 56,50 €</span>",
+ "D9März=SUMME(D5:D8) = 57,00 €": "<span class=\"cell\">D9</span><span class=\"day\">Mart</span><code>=SUMME(<span class=\"ref-move\">D</span>5:<span class=\"ref-move\">D</span>8)</code> <span class=\"calc\">= 57,00 €</span>",
+ "Ausgabe": "Ausgabe (izdatak)",
+ "Januar": "Januar",
+ "Februar": "Februar",
+ "März": "März (mart)",
+ "Snacks": "Snacks (grickalice)",
+ "Handy": "Handy (mobitel)",
+ "Kino": "Kino",
+ "Sparen": "Sparen (štednja)",
+ "Summe": "Summe (zbir)"
 }

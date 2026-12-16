@@ -12,9 +12,6 @@
  "Nach unten ⬇": "Вниз ⬇",
  "Die Zeilennummern zählen mit. Jede Zeile rechnet mit ihren eigenen Zahlen.": "<strong>Номера строк</strong> считают вместе. Каждая строка считает со своими числами.",
  "Nach rechts ➡": "Вправо ➡",
- "B9Januar=SUMME(B5:B8) alle Ausgaben im Januar": "<span class=\"cell\">B9</span><span class=\"day\">январь</span><code>=SUMME(<span class=\"ref-move\">B</span>5:<span class=\"ref-move\">B</span>8)</code> <span class=\"calc\">все расходы в январе</span>",
- "C9Februar=SUMME(C5:C8) alle Ausgaben im Februar": "<span class=\"cell\">C9</span><span class=\"day\">февраль</span><code>=SUMME(<span class=\"ref-move\">C</span>5:<span class=\"ref-move\">C</span>8)</code> <span class=\"calc\">все расходы в феврале</span>",
- "D9März=SUMME(D5:D8) alle Ausgaben im März": "<span class=\"cell\">D9</span><span class=\"day\">март</span><code>=SUMME(<span class=\"ref-move\">D</span>5:<span class=\"ref-move\">D</span>8)</code> <span class=\"calc\">все расходы в марте</span>",
  "Die Spaltenbuchstaben zählen mit. Jede Spalte rechnet mit ihren eigenen Zahlen.": "<strong>Буквы столбцов</strong> считают вместе. Каждый столбец считает со своими числами.",
  "Fachwort: So ein mitzählender Bezug heißt relativer Bezug.": "Термин: ссылка, которая считает вместе, называется <strong>relativer Bezug</strong> (относительная ссылка).",
  "Ausfüllkästchen: das kleine Quadrat unten rechts an der markierten Zelle.": "<strong>Ausfüllkästchen</strong> (маркер заполнения): маленький квадратик справа внизу у выделенной ячейки.",
@@ -137,5 +134,17 @@
  "Es kommen noch 2 Pizzen dazu: 7 statt 5. Schau auf D4 und auf die Summe in D7.": "Добавляются ещё 2 пиццы: 7 вместо 5. Смотри на D4 и на сумму в D7.",
  "B4 ist geändert. D4 und die Summe rechnen von selbst neu. 🎉": "B4 изменена. D4 и сумма сами пересчитываются. 🎉",
  "Alles zu Ausfüllen und $ auf einer Seite – für diese und die nächste Lektion. Druck es aus, heft es ab und hak ab, was du gelernt hast.": "Всё о заполнении и $ на одной странице – для этого и следующего урока. Распечатай, подшей в папку и отмечай, что ты уже выучил/выучила.",
- "Heute neu: Abschnitt ① Formeln ausfüllen. Abschnitt ② lernst du in der nächsten Stunde.": "<strong>Сегодня новое: раздел ① Formeln ausfüllen (заполнение формул).</strong> Раздел ② ты выучишь на следующем уроке."
+ "Heute neu: Abschnitt ① Formeln ausfüllen. Abschnitt ② lernst du in der nächsten Stunde.": "<strong>Сегодня новое: раздел ① Formeln ausfüllen (заполнение формул).</strong> Раздел ② ты выучишь на следующем уроке.",
+ "B9Januar=SUMME(B5:B8) = 57,50 €": "<span class=\"cell\">B9</span><span class=\"day\">январь</span><code>=SUMME(<span class=\"ref-move\">B</span>5:<span class=\"ref-move\">B</span>8)</code> <span class=\"calc\">= 57,50 €</span>",
+ "C9Februar=SUMME(C5:C8) = 56,50 €": "<span class=\"cell\">C9</span><span class=\"day\">февраль</span><code>=SUMME(<span class=\"ref-move\">C</span>5:<span class=\"ref-move\">C</span>8)</code> <span class=\"calc\">= 56,50 €</span>",
+ "D9März=SUMME(D5:D8) = 57,00 €": "<span class=\"cell\">D9</span><span class=\"day\">март</span><code>=SUMME(<span class=\"ref-move\">D</span>5:<span class=\"ref-move\">D</span>8)</code> <span class=\"calc\">= 57,00 €</span>",
+ "Ausgabe": "Ausgabe (расход)",
+ "Januar": "Januar (январь)",
+ "Februar": "Februar (февраль)",
+ "März": "März (март)",
+ "Snacks": "Snacks (снеки)",
+ "Handy": "Handy (мобильный)",
+ "Kino": "Kino (кино)",
+ "Sparen": "Sparen (сбережения)",
+ "Summe": "Summe (сумма)"
 }

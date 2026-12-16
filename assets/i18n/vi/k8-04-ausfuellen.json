@@ -17,9 +17,6 @@
  "Nach unten ⬇": "Xuống dưới ⬇",
  "Die Zeilennummern zählen mit. Jede Zeile rechnet mit ihren eigenen Zahlen.": "<strong>Số hàng</strong> đếm tiếp theo. Mỗi hàng tính với các số của chính nó.",
  "Nach rechts ➡": "Sang phải ➡",
- "B9Januar=SUMME(B5:B8) alle Ausgaben im Januar": "<span class=\"cell\">B9</span><span class=\"day\">tháng Một</span><code>=SUMME(<span class=\"ref-move\">B</span>5:<span class=\"ref-move\">B</span>8)</code> <span class=\"calc\">tất cả chi tiêu trong tháng Một</span>",
- "C9Februar=SUMME(C5:C8) alle Ausgaben im Februar": "<span class=\"cell\">C9</span><span class=\"day\">tháng Hai</span><code>=SUMME(<span class=\"ref-move\">C</span>5:<span class=\"ref-move\">C</span>8)</code> <span class=\"calc\">tất cả chi tiêu trong tháng Hai</span>",
- "D9März=SUMME(D5:D8) alle Ausgaben im März": "<span class=\"cell\">D9</span><span class=\"day\">tháng Ba</span><code>=SUMME(<span class=\"ref-move\">D</span>5:<span class=\"ref-move\">D</span>8)</code> <span class=\"calc\">tất cả chi tiêu trong tháng Ba</span>",
  "Die Spaltenbuchstaben zählen mit. Jede Spalte rechnet mit ihren eigenen Zahlen.": "<strong>Chữ cái của cột</strong> đếm tiếp theo. Mỗi cột tính với các số của chính nó.",
  "Fachwort: So ein mitzählender Bezug heißt relativer Bezug.": "Thuật ngữ: Một địa chỉ đếm tiếp theo như vậy gọi là <strong>relativer Bezug</strong> (địa chỉ tương đối).",
  "Vorsicht, Zwischenzeile! Ziehst du über eine Überschrift hinweg, landet die Formel auch dort. Lösch sie dort wieder (Entf).": "<strong>Cẩn thận, hàng xen giữa!</strong> Nếu bạn kéo qua một tiêu đề, công thức cũng nằm ở đó. Hãy xóa nó đi (<kbd>Entf</kbd>).",
@@ -137,5 +134,17 @@
  "Es kommen noch 2 Pizzen dazu: 7 statt 5. Schau auf D4 und auf die Summe in D7.": "Có thêm 2 cái pizza: 7 thay vì 5. Hãy nhìn D4 và tổng trong D7.",
  "B4 ist geändert. D4 und die Summe rechnen von selbst neu. 🎉": "B4 đã đổi. D4 và tổng tự tính lại. 🎉",
  "Alles zu Ausfüllen und $ auf einer Seite – für diese und die nächste Lektion. Druck es aus, heft es ab und hak ab, was du gelernt hast.": "Mọi thứ về điền và $ trên một trang – cho bài này và bài sau. Hãy in ra, kẹp vào bìa hồ sơ và đánh dấu những gì bạn đã học.",
- "Heute neu: Abschnitt ① Formeln ausfüllen. Abschnitt ② lernst du in der nächsten Stunde.": "<strong>Hôm nay mới: phần ① Formeln ausfüllen (điền công thức).</strong> Phần ② bạn sẽ học ở tiết sau."
+ "Heute neu: Abschnitt ① Formeln ausfüllen. Abschnitt ② lernst du in der nächsten Stunde.": "<strong>Hôm nay mới: phần ① Formeln ausfüllen (điền công thức).</strong> Phần ② bạn sẽ học ở tiết sau.",
+ "B9Januar=SUMME(B5:B8) = 57,50 €": "<span class=\"cell\">B9</span><span class=\"day\">tháng Một</span><code>=SUMME(<span class=\"ref-move\">B</span>5:<span class=\"ref-move\">B</span>8)</code> <span class=\"calc\">= 57,50 €</span>",
+ "C9Februar=SUMME(C5:C8) = 56,50 €": "<span class=\"cell\">C9</span><span class=\"day\">tháng Hai</span><code>=SUMME(<span class=\"ref-move\">C</span>5:<span class=\"ref-move\">C</span>8)</code> <span class=\"calc\">= 56,50 €</span>",
+ "D9März=SUMME(D5:D8) = 57,00 €": "<span class=\"cell\">D9</span><span class=\"day\">tháng Ba</span><code>=SUMME(<span class=\"ref-move\">D</span>5:<span class=\"ref-move\">D</span>8)</code> <span class=\"calc\">= 57,00 €</span>",
+ "Ausgabe": "Ausgabe (khoản chi)",
+ "Januar": "Januar (tháng Một)",
+ "Februar": "Februar (tháng Hai)",
+ "März": "März (tháng Ba)",
+ "Snacks": "Snacks (đồ ăn vặt)",
+ "Handy": "Handy (điện thoại)",
+ "Kino": "Kino (rạp phim)",
+ "Sparen": "Sparen (tiết kiệm)",
+ "Summe": "Summe (tổng)"
 }

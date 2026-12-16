@@ -12,9 +12,6 @@
  "Nach unten ⬇": "پایین ⬇",
  "Die Zeilennummern zählen mit. Jede Zeile rechnet mit ihren eigenen Zahlen.": "<strong>شمارهٔ ردیف‌ها</strong> با آن جلو می‌روند. هر ردیف با عددهای خودش حساب می‌کند.",
  "Nach rechts ➡": "راست ➡",
- "B9Januar=SUMME(B5:B8) alle Ausgaben im Januar": "<span class=\"cell\">B9</span><span class=\"day\">ژانویه</span><code>=SUMME(<span class=\"ref-move\">B</span>5:<span class=\"ref-move\">B</span>8)</code> <span class=\"calc\">همهٔ هزینه‌های ژانویه</span>",
- "C9Februar=SUMME(C5:C8) alle Ausgaben im Februar": "<span class=\"cell\">C9</span><span class=\"day\">فوریه</span><code>=SUMME(<span class=\"ref-move\">C</span>5:<span class=\"ref-move\">C</span>8)</code> <span class=\"calc\">همهٔ هزینه‌های فوریه</span>",
- "D9März=SUMME(D5:D8) alle Ausgaben im März": "<span class=\"cell\">D9</span><span class=\"day\">مارس</span><code>=SUMME(<span class=\"ref-move\">D</span>5:<span class=\"ref-move\">D</span>8)</code> <span class=\"calc\">همهٔ هزینه‌های مارس</span>",
  "Die Spaltenbuchstaben zählen mit. Jede Spalte rechnet mit ihren eigenen Zahlen.": "<strong>حرف‌های ستون</strong> با آن جلو می‌روند. هر ستون با عددهای خودش حساب می‌کند.",
  "Fachwort: So ein mitzählender Bezug heißt relativer Bezug.": "اصطلاح فنی: ارجاعی که با آن جلو می‌رود <strong>relativer Bezug</strong> (ارجاع نسبی) نام دارد.",
  "Ausfüllkästchen: das kleine Quadrat unten rechts an der markierten Zelle.": "<strong>Ausfüllkästchen</strong> (دستگیرهٔ پر کردن): مربع کوچک پایین سمت راست خانهٔ انتخاب‌شده.",
@@ -137,5 +134,17 @@
  "Es kommen noch 2 Pizzen dazu: 7 statt 5. Schau auf D4 und auf die Summe in D7.": "2 پیتزای دیگر اضافه می‌شود: 7 به جای 5. به D4 و به جمع در D7 نگاه کن.",
  "B4 ist geändert. D4 und die Summe rechnen von selbst neu. 🎉": "B4 تغییر کرد. D4 و جمع خودشان دوباره حساب می‌شوند. 🎉",
  "Alles zu Ausfüllen und $ auf einer Seite – für diese und die nächste Lektion. Druck es aus, heft es ab und hak ab, was du gelernt hast.": "همه چیز درباره پر کردن و $ در یک صفحه – برای این درس و درس بعدی. چاپش کن، در پوشه‌ات بگذار و چیزهایی را که یاد گرفتی تیک بزن.",
- "Heute neu: Abschnitt ① Formeln ausfüllen. Abschnitt ② lernst du in der nächsten Stunde.": "<strong>امروز جدید: بخش ① Formeln ausfüllen (پر کردن فرمول‌ها).</strong> بخش ② را در جلسهٔ بعد یاد می‌گیری."
+ "Heute neu: Abschnitt ① Formeln ausfüllen. Abschnitt ② lernst du in der nächsten Stunde.": "<strong>امروز جدید: بخش ① Formeln ausfüllen (پر کردن فرمول‌ها).</strong> بخش ② را در جلسهٔ بعد یاد می‌گیری.",
+ "B9Januar=SUMME(B5:B8) = 57,50 €": "<span class=\"cell\">B9</span><span class=\"day\">ژانویه</span><code>=SUMME(<span class=\"ref-move\">B</span>5:<span class=\"ref-move\">B</span>8)</code> <span class=\"calc\">= 57,50 €</span>",
+ "C9Februar=SUMME(C5:C8) = 56,50 €": "<span class=\"cell\">C9</span><span class=\"day\">فوریه</span><code>=SUMME(<span class=\"ref-move\">C</span>5:<span class=\"ref-move\">C</span>8)</code> <span class=\"calc\">= 56,50 €</span>",
+ "D9März=SUMME(D5:D8) = 57,00 €": "<span class=\"cell\">D9</span><span class=\"day\">مارس</span><code>=SUMME(<span class=\"ref-move\">D</span>5:<span class=\"ref-move\">D</span>8)</code> <span class=\"calc\">= 57,00 €</span>",
+ "Ausgabe": "Ausgabe (هزینه)",
+ "Januar": "Januar (ژانویه)",
+ "Februar": "Februar (فوریه)",
+ "März": "März (مارس)",
+ "Snacks": "Snacks (تنقلات)",
+ "Handy": "Handy (موبایل)",
+ "Kino": "Kino (سینما)",
+ "Sparen": "Sparen (پس‌انداز)",
+ "Summe": "Summe (جمع)"
 }

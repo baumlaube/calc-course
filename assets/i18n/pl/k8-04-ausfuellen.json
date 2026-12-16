@@ -12,9 +12,6 @@
  "Nach unten ⬇": "W dół ⬇",
  "Die Zeilennummern zählen mit. Jede Zeile rechnet mit ihren eigenen Zahlen.": "<strong>Numery wierszy</strong> przesuwają się razem. Każdy wiersz liczy swoimi liczbami.",
  "Nach rechts ➡": "W prawo ➡",
- "B9Januar=SUMME(B5:B8) alle Ausgaben im Januar": "<span class=\"cell\">B9</span><span class=\"day\">styczeń</span><code>=SUMME(<span class=\"ref-move\">B</span>5:<span class=\"ref-move\">B</span>8)</code> <span class=\"calc\">wszystkie wydatki w styczniu</span>",
- "C9Februar=SUMME(C5:C8) alle Ausgaben im Februar": "<span class=\"cell\">C9</span><span class=\"day\">luty</span><code>=SUMME(<span class=\"ref-move\">C</span>5:<span class=\"ref-move\">C</span>8)</code> <span class=\"calc\">wszystkie wydatki w lutym</span>",
- "D9März=SUMME(D5:D8) alle Ausgaben im März": "<span class=\"cell\">D9</span><span class=\"day\">marzec</span><code>=SUMME(<span class=\"ref-move\">D</span>5:<span class=\"ref-move\">D</span>8)</code> <span class=\"calc\">wszystkie wydatki w marcu</span>",
  "Die Spaltenbuchstaben zählen mit. Jede Spalte rechnet mit ihren eigenen Zahlen.": "<strong>Litery kolumn</strong> przesuwają się razem. Każda kolumna liczy swoimi liczbami.",
  "Fachwort: So ein mitzählender Bezug heißt relativer Bezug.": "Termin fachowy: odwołanie, które się przesuwa, nazywa się <strong>relativer Bezug</strong> (odwołanie względne).",
  "Ausfüllkästchen: das kleine Quadrat unten rechts an der markierten Zelle.": "<strong>Ausfüllkästchen</strong> (uchwyt wypełniania): mały kwadrat w prawym dolnym rogu zaznaczonej komórki.",
@@ -137,5 +134,17 @@
  "Es kommen noch 2 Pizzen dazu: 7 statt 5. Schau auf D4 und auf die Summe in D7.": "Dochodzą jeszcze 2 pizze: 7 zamiast 5. Patrz na D4 i na sumę w D7.",
  "B4 ist geändert. D4 und die Summe rechnen von selbst neu. 🎉": "B4 zmieniona. D4 i suma same przeliczają się od nowa. 🎉",
  "Alles zu Ausfüllen und $ auf einer Seite – für diese und die nächste Lektion. Druck es aus, heft es ab und hak ab, was du gelernt hast.": "Wszystko o wypełnianiu i $ na jednej stronie – dla tej i następnej lekcji. Wydrukuj, wepnij do segregatora i odhaczaj, czego się nauczyłeś/nauczyłaś.",
- "Heute neu: Abschnitt ① Formeln ausfüllen. Abschnitt ② lernst du in der nächsten Stunde.": "<strong>Dziś nowe: część ① Formeln ausfüllen (wypełnianie formuł).</strong> Część ② poznasz na następnej lekcji."
+ "Heute neu: Abschnitt ① Formeln ausfüllen. Abschnitt ② lernst du in der nächsten Stunde.": "<strong>Dziś nowe: część ① Formeln ausfüllen (wypełnianie formuł).</strong> Część ② poznasz na następnej lekcji.",
+ "B9Januar=SUMME(B5:B8) = 57,50 €": "<span class=\"cell\">B9</span><span class=\"day\">styczeń</span><code>=SUMME(<span class=\"ref-move\">B</span>5:<span class=\"ref-move\">B</span>8)</code> <span class=\"calc\">= 57,50 €</span>",
+ "C9Februar=SUMME(C5:C8) = 56,50 €": "<span class=\"cell\">C9</span><span class=\"day\">luty</span><code>=SUMME(<span class=\"ref-move\">C</span>5:<span class=\"ref-move\">C</span>8)</code> <span class=\"calc\">= 56,50 €</span>",
+ "D9März=SUMME(D5:D8) = 57,00 €": "<span class=\"cell\">D9</span><span class=\"day\">marzec</span><code>=SUMME(<span class=\"ref-move\">D</span>5:<span class=\"ref-move\">D</span>8)</code> <span class=\"calc\">= 57,00 €</span>",
+ "Ausgabe": "Ausgabe (wydatek)",
+ "Januar": "Januar (styczeń)",
+ "Februar": "Februar (luty)",
+ "März": "März (marzec)",
+ "Snacks": "Snacks (przekąski)",
+ "Handy": "Handy (komórka)",
+ "Kino": "Kino",
+ "Sparen": "Sparen (oszczędzanie)",
+ "Summe": "Summe (suma)"
 }

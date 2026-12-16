@@ -12,9 +12,6 @@
  "Nach unten ⬇": "Вниз ⬇",
  "Die Zeilennummern zählen mit. Jede Zeile rechnet mit ihren eigenen Zahlen.": "<strong>Номери рядків</strong> рахуються далі. Кожен рядок рахує зі своїми числами.",
  "Nach rechts ➡": "Вправо ➡",
- "B9Januar=SUMME(B5:B8) alle Ausgaben im Januar": "<span class=\"cell\">B9</span><span class=\"day\">січень</span><code>=SUMME(<span class=\"ref-move\">B</span>5:<span class=\"ref-move\">B</span>8)</code> <span class=\"calc\">усі витрати в січні</span>",
- "C9Februar=SUMME(C5:C8) alle Ausgaben im Februar": "<span class=\"cell\">C9</span><span class=\"day\">лютий</span><code>=SUMME(<span class=\"ref-move\">C</span>5:<span class=\"ref-move\">C</span>8)</code> <span class=\"calc\">усі витрати в лютому</span>",
- "D9März=SUMME(D5:D8) alle Ausgaben im März": "<span class=\"cell\">D9</span><span class=\"day\">березень</span><code>=SUMME(<span class=\"ref-move\">D</span>5:<span class=\"ref-move\">D</span>8)</code> <span class=\"calc\">усі витрати в березні</span>",
  "Die Spaltenbuchstaben zählen mit. Jede Spalte rechnet mit ihren eigenen Zahlen.": "<strong>Літери стовпців</strong> рахуються далі. Кожен стовпець рахує зі своїми числами.",
  "Fachwort: So ein mitzählender Bezug heißt relativer Bezug.": "Термін: таке посилання, що рахується далі, називається <strong>relativer Bezug</strong> (відносне посилання).",
  "Ausfüllkästchen: das kleine Quadrat unten rechts an der markierten Zelle.": "<strong>Ausfüllkästchen</strong> (маркер заповнення): маленький квадратик унизу праворуч на виділеній клітинці.",
@@ -137,5 +134,17 @@
  "Es kommen noch 2 Pizzen dazu: 7 statt 5. Schau auf D4 und auf die Summe in D7.": "Додаються ще 2 піци: 7 замість 5. Дивись на D4 і на суму в D7.",
  "B4 ist geändert. D4 und die Summe rechnen von selbst neu. 🎉": "B4 змінено. D4 і сума самі перераховуються. 🎉",
  "Alles zu Ausfüllen und $ auf einer Seite – für diese und die nächste Lektion. Druck es aus, heft es ab und hak ab, was du gelernt hast.": "Усе про заповнення і $ на одній сторінці – для цього і наступного уроку. Роздрукуй, підшей у папку й відмічай, що ти вже вивчив/вивчила.",
- "Heute neu: Abschnitt ① Formeln ausfüllen. Abschnitt ② lernst du in der nächsten Stunde.": "<strong>Сьогодні нове: розділ ① Formeln ausfüllen (заповнення формул).</strong> Розділ ② ти вивчиш на наступному уроці."
+ "Heute neu: Abschnitt ① Formeln ausfüllen. Abschnitt ② lernst du in der nächsten Stunde.": "<strong>Сьогодні нове: розділ ① Formeln ausfüllen (заповнення формул).</strong> Розділ ② ти вивчиш на наступному уроці.",
+ "B9Januar=SUMME(B5:B8) = 57,50 €": "<span class=\"cell\">B9</span><span class=\"day\">січень</span><code>=SUMME(<span class=\"ref-move\">B</span>5:<span class=\"ref-move\">B</span>8)</code> <span class=\"calc\">= 57,50 €</span>",
+ "C9Februar=SUMME(C5:C8) = 56,50 €": "<span class=\"cell\">C9</span><span class=\"day\">лютий</span><code>=SUMME(<span class=\"ref-move\">C</span>5:<span class=\"ref-move\">C</span>8)</code> <span class=\"calc\">= 56,50 €</span>",
+ "D9März=SUMME(D5:D8) = 57,00 €": "<span class=\"cell\">D9</span><span class=\"day\">березень</span><code>=SUMME(<span class=\"ref-move\">D</span>5:<span class=\"ref-move\">D</span>8)</code> <span class=\"calc\">= 57,00 €</span>",
+ "Ausgabe": "Ausgabe (витрата)",
+ "Januar": "Januar (січень)",
+ "Februar": "Februar (лютий)",
+ "März": "März (березень)",
+ "Snacks": "Snacks (снеки)",
+ "Handy": "Handy (мобільний)",
+ "Kino": "Kino (кіно)",
+ "Sparen": "Sparen (заощадження)",
+ "Summe": "Summe (сума)"
 }

@@ -12,9 +12,6 @@
  "Nach unten ⬇": "إلى الأسفل ⬇",
  "Die Zeilennummern zählen mit. Jede Zeile rechnet mit ihren eigenen Zahlen.": "<strong>أرقام الصفوف</strong> تتغيّر معها. كل صف يحسب بأرقامه الخاصة.",
  "Nach rechts ➡": "إلى اليمين ➡",
- "B9Januar=SUMME(B5:B8) alle Ausgaben im Januar": "<span class=\"cell\">B9</span><span class=\"day\">يناير</span><code>=SUMME(<span class=\"ref-move\">B</span>5:<span class=\"ref-move\">B</span>8)</code> <span class=\"calc\">كل مصاريف يناير</span>",
- "C9Februar=SUMME(C5:C8) alle Ausgaben im Februar": "<span class=\"cell\">C9</span><span class=\"day\">فبراير</span><code>=SUMME(<span class=\"ref-move\">C</span>5:<span class=\"ref-move\">C</span>8)</code> <span class=\"calc\">كل مصاريف فبراير</span>",
- "D9März=SUMME(D5:D8) alle Ausgaben im März": "<span class=\"cell\">D9</span><span class=\"day\">مارس</span><code>=SUMME(<span class=\"ref-move\">D</span>5:<span class=\"ref-move\">D</span>8)</code> <span class=\"calc\">كل مصاريف مارس</span>",
  "Die Spaltenbuchstaben zählen mit. Jede Spalte rechnet mit ihren eigenen Zahlen.": "<strong>حروف الأعمدة</strong> تتغيّر معها. كل عمود يحسب بأرقامه الخاصة.",
  "Fachwort: So ein mitzählender Bezug heißt relativer Bezug.": "المصطلح: المرجع الذي يتغيّر معها يسمّى <strong>relativer Bezug</strong> (مرجع نسبي).",
  "Ausfüllkästchen: das kleine Quadrat unten rechts an der markierten Zelle.": "<strong>Ausfüllkästchen</strong> (مقبض التعبئة): المربّع الصغير أسفل يمين الخلية المحدّدة.",
@@ -137,5 +134,17 @@
  "Es kommen noch 2 Pizzen dazu: 7 statt 5. Schau auf D4 und auf die Summe in D7.": "تُضاف بيتزاتان: 7 بدل 5. انظر إلى D4 وإلى المجموع في D7.",
  "B4 ist geändert. D4 und die Summe rechnen von selbst neu. 🎉": "تم تغيير B4. ‏D4 والمجموع يُعاد حسابهما وحدهما. 🎉",
  "Alles zu Ausfüllen und $ auf einer Seite – für diese und die nächste Lektion. Druck es aus, heft es ab und hak ab, was du gelernt hast.": "كل شيء عن التعبئة و$ في صفحة واحدة – لهذا الدرس والدرس القادم. اطبعه، ضعه في الملف، وضع علامة على ما تعلّمته.",
- "Heute neu: Abschnitt ① Formeln ausfüllen. Abschnitt ② lernst du in der nächsten Stunde.": "<strong>جديد اليوم: القسم ① Formeln ausfüllen (تعبئة الصيغ).</strong> القسم ② تتعلّمه في الحصة القادمة."
+ "Heute neu: Abschnitt ① Formeln ausfüllen. Abschnitt ② lernst du in der nächsten Stunde.": "<strong>جديد اليوم: القسم ① Formeln ausfüllen (تعبئة الصيغ).</strong> القسم ② تتعلّمه في الحصة القادمة.",
+ "B9Januar=SUMME(B5:B8) = 57,50 €": "<span class=\"cell\">B9</span><span class=\"day\">يناير</span><code>=SUMME(<span class=\"ref-move\">B</span>5:<span class=\"ref-move\">B</span>8)</code> <span class=\"calc\">= 57,50 €</span>",
+ "C9Februar=SUMME(C5:C8) = 56,50 €": "<span class=\"cell\">C9</span><span class=\"day\">فبراير</span><code>=SUMME(<span class=\"ref-move\">C</span>5:<span class=\"ref-move\">C</span>8)</code> <span class=\"calc\">= 56,50 €</span>",
+ "D9März=SUMME(D5:D8) = 57,00 €": "<span class=\"cell\">D9</span><span class=\"day\">مارس</span><code>=SUMME(<span class=\"ref-move\">D</span>5:<span class=\"ref-move\">D</span>8)</code> <span class=\"calc\">= 57,00 €</span>",
+ "Ausgabe": "Ausgabe (المصروف)",
+ "Januar": "Januar (يناير)",
+ "Februar": "Februar (فبراير)",
+ "März": "März (مارس)",
+ "Snacks": "Snacks (وجبات خفيفة)",
+ "Handy": "Handy (الهاتف المحمول)",
+ "Kino": "Kino (السينما)",
+ "Sparen": "Sparen (الادخار)",
+ "Summe": "Summe (المجموع)"
 }
