@@ -20,7 +20,6 @@
  "Klick in der Formel auf B2.": "In the formula, click on <code>B2</code>.",
  "Drück Umschalt + F4.": "Press <kbd>Umschalt</kbd> (Shift) + <kbd>F4</kbd>.",
  "Auf manchen Laptops: zusätzlich Fn drücken. Du kannst das $ auch selbst tippen: Umschalt + 4.": "On some laptops: also press <kbd>Fn</kbd>. You can also type the <code>$</code> yourself: <kbd>Umschalt</kbd> (Shift) + <kbd>4</kbd>.",
- "Beim Ausfüllen wandern Zellbezüge mit: Aus B5 wird B6, B7, … Das ist ein relativer Bezug.": "When filling, cell references move along: <code>B5</code> becomes <code>B6</code>, <code>B7</code>, … This is a <strong>relativer Bezug</strong> (relative reference).",
  "Ein $ hält fest: $B$2 bleibt beim Ausfüllen immer B2. Das ist ein absoluter Bezug.": "A <code>$</code> holds it in place: <code>$B$2</code> always stays B2 when filling. This is an <strong>absoluter Bezug</strong> (absolute reference).",
  "Schnell gesetzt: In der Formel auf den Bezug klicken und Umschalt + F4 drücken.": "Quick way: click on the reference in the formula and press <kbd>Umschalt</kbd> (Shift) + <kbd>F4</kbd>.",
  "Faustregel: Zeigt die Formel auf EINE feste Zelle (Preis, Lohn, Anzahl …), braucht sie ein $.": "<strong>Rule of thumb:</strong> If the formula points to ONE fixed cell (price, wage, number …), it needs a <code>$</code>.",
@@ -55,7 +54,6 @@
  "Erst eine Formel in B2 eintippen!": "First type a formula into B2!",
  "66,00 € (6 × 11 €)": "66,00 € (6 × 11 €)",
  "Profi-Trick: ein Name statt $. Klick B2 an, tipp oben links ins Namenfeld Lohn und drück Enter. Jetzt geht auch =B5*Lohn. Ein Name bleibt beim Ausfüllen immer fest.": "<strong>Pro trick: a name instead of $.</strong> Click B2, type <code>Lohn</code> (wage) into the <strong>Namenfeld</strong> (name box) at the top left and press <kbd>Enter</kbd>. Now <code>=B5*Lohn</code> works too. A name always stays fixed when filling.",
- "Profi-Trick: Eine Zelle im Namenfeld benennen, z. B. Lohn. Ein Name bleibt beim Ausfüllen fest.": "Pro trick: name a cell in the <strong>Namenfeld</strong> (name box), e.g. <code>Lohn</code>. A name stays fixed when filling.",
  "ODS Üben: Steuer-Schalterk8-05-absolute-bezuege-mehr-steuer-schalter.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: Tax switch</strong><small>k8-05-absolute-bezuege-mehr-steuer-schalter.ods</small></span>",
  "ODS Üben: Prämie verteilenk8-05-absolute-bezuege-mehr-praemie.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: Sharing the bonus</strong><small>k8-05-absolute-bezuege-mehr-praemie.ods</small></span>",
  "ODS ★ Expedition: Gemischte Bezügek8-05-absolute-bezuege-expedition.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>★ Expedition: Mixed references</strong><small>k8-05-absolute-bezuege-expedition.ods</small></span>",
@@ -118,5 +116,7 @@
  "2 Die Lösung: das $-Zeichen 6 Min": "<span class=\"step-no\">2</span> The solution: the $ sign <span class=\"chip\">6 min</span>",
  "Lena bekommt mehr Lohn: 12,50 €. Sie ändert nur B2. Schau auf Spalte C!": "Lena gets a higher wage: 12,50 €. She only changes B2. Look at column C!",
  "Nur B2 geändert – alle Tage rechnen neu. 🎉": "Only B2 changed – all days recalculate. 🎉",
- "ODS Üben: Jahr für Jahrk8-05-absolute-bezuege-mehr-jahr-fuer-jahr.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: Year by year</strong><small>k8-05-absolute-bezuege-mehr-jahr-fuer-jahr.ods</small></span>"
+ "ODS Üben: Jahr für Jahrk8-05-absolute-bezuege-mehr-jahr-fuer-jahr.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: Year by year</strong><small>k8-05-absolute-bezuege-mehr-jahr-fuer-jahr.ods</small></span>",
+ "Alles zu Ausfüllen und $ auf einer Seite – für diese und die letzte Lektion. Druck es aus, heft es ab und hak ab, was du gelernt hast.": "Everything about filling and $ on one page – for this lesson and the last one. Print it, file it and tick off what you have learned.",
+ "Heute neu: Abschnitt ② Der Anker $. Jetzt ist dein Ratgeber komplett.": "<strong>New today: section ② Der Anker $ (the anchor $).</strong> Now your guide is complete."
 }

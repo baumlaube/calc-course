@@ -24,8 +24,6 @@
  "Einen Wert testweise ändern. Rechnet alles mit?": "Ndrysho një vlerë si provë. A rillogaritet gjithçka?",
  "Ansicht → Formel anzeigen zeigt alle Formeln auf einmal.": "<strong>Ansicht → Formel anzeigen</strong> (pamja → shfaq formulat) tregon të gjitha formulat njëherësh.",
  "Die Kiosk-Abrechnung ist voller Fehler. Repariere die gelben Zellen, bis nichts mehr rot leuchtet. Verkauft wurde an 2 Tagen.": "Tabela e shitjeve të kioskës është plot me gabime. Riparo qelizat e verdha derisa të mos ketë më asgjë të kuqe. U shit për <strong>2 ditë</strong>.",
- "Laute Fehler zeigt Calc an: ### Spalte zu schmal · #WERT! mit Text gerechnet · #DIV/0! durch 0 geteilt · #NAME? Tippfehler.": "<strong>Gabimet e zhurmshme</strong> i tregon Calc: <code>###</code> kolonë shumë e ngushtë · <code>#WERT!</code> llogaritur me tekst · <code>#DIV/0!</code> pjesëtuar me 0 · <code>#NAME?</code> gabim shkrimi.",
- "Detektiv-Tricks: Formel lesen · Wert testweise ändern · Ansicht → Formel anzeigen.": "Truke detektivi: lexo formulën · ndrysho një vlerë si provë · <strong>Ansicht → Formel anzeigen</strong> (pamja → shfaq formulat).",
  "Die Formel selbst ist richtig – es fehlt nur eine Zahl.": "Formula vetë është saktë – mungon vetëm një numër.",
  "🏆 Alle vier Fehler repariert! Der Kiosk hat 106,00 € eingenommen, also 53,00 € pro Tag.": "🏆 Të katër gabimet u riparuan! Kioska fitoi 106,00 €, pra 53,00 € në ditë.",
  "Eine Zelle zeigt #DIV/0!. Was ist passiert?": "Një qelizë tregon <code>#DIV/0!</code>. Çfarë ndodhi?",
@@ -46,7 +44,6 @@
  "Eine Zahl wurde gezogen. Calc zählt dann hoch.": "U tërhoq një numër. Atëherë Calc numëron lart.",
  "Nur Formeln ziehen. Zahlen kopieren.": "Tërhiq vetëm formula. Numrat kopjoji.",
  "Aus still wird laut: Wandert ein Bezug ohne $ auf eine leere Zelle oder auf Text, zeigt Calc weiter unten #DIV/0! oder #WERT!. Der Fehler steckt dann oben in der ersten Formel.": "<strong>Nga i heshtur në i zhurmshëm:</strong> nëse një referencë pa <code>$</code> rrëshqet te një qelizë bosh ose te tekst, Calc tregon më poshtë <code>#DIV/0!</code> ose <code>#WERT!</code>. Gabimi atëherë është sipër, te formula e parë.",
- "Stille Fehler zeigt Calc nicht an: getippte Zahlen, fehlendes $, Bereich zu kurz oder zu groß.": "<strong>Gabimet e heshtura</strong> Calc nuk i tregon: numra të shkruar me dorë, <code>$</code> që mungon, zonë shumë e shkurtër ose shumë e madhe.",
  "ODS Üben: Waffelverkaufk9-01-fehlerdetektiv-mehr-waffelverkauf.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: Shitja e vaflave</strong><small>k9-01-fehlerdetektiv-mehr-waffelverkauf.ods</small></span>",
  "ODS Üben: Fehlersuche bei Maxk9-01-fehlerdetektiv-mehr-fehlersuche.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: Gabimet e Maksit</strong><small>k9-01-fehlerdetektiv-mehr-fehlersuche.ods</small></span>",
  "ODS ★ Expedition: WENNFEHLERk9-01-fehlerdetektiv-expedition.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>★ Expedition: WENNFEHLER</strong><small>k9-01-fehlerdetektiv-expedition.ods</small></span>",
@@ -103,7 +100,6 @@
  "Bereich zu groß: Der Preis in B2 wird mitgezählt.": "Zona shumë e madhe: çmimi në B2 numërohet edhe ai.",
  "Eine Zelle doppelt, E3 fehlt.": "Një qelizë dy herë, E3 mungon.",
  "$ fehlt. Beim Ziehen wandert G5 mit nach unten.": "Mungon <code>$</code>. Gjatë tërheqjes G5 rrëshqet poshtë.",
- "MAX, MIN und MITTELWERT brauchen einen Bereich mit Doppelpunkt: =MAX(F2:F4).": "<code>MAX</code>, <code>MIN</code> dhe <code>MITTELWERT</code> kanë nevojë për një zonë me dy pika: <code>=MAX(F2:F4)</code>.",
  "G2: 33,3 oder =37*0,9": "G2: <code>33,3</code> ose <code>=37*0,9</code>",
  "F2: =SUMME(B2:E2)": "F2: <code>=SUMME(B2:E2)</code>",
  "G5: =SUMME(G2:G3)": "G5: <code>=SUMME(G2:G3)</code>",
@@ -157,5 +153,10 @@
  "🏆 Klasse 8 sitzt. Weiter zu den lauten Fehlern!": "🏆 Klasa 8 është e qartë. Vazhdo te gabimet e zhurmshme!",
  "Klasse": "Klasse (klasa)",
  "Teilnehmer": "Teilnehmer (pjesëmarrës)",
- "pro Kopf": "pro Kopf (për person)"
+ "pro Kopf": "pro Kopf (për person)",
+ "📄 Ratgeber Fehlerdetektiv zum Mitnehmen": "📄 Ratgeber Fehlerdetektiv (udhëzuesi i detektivit të gabimeve) për ta marrë me vete",
+ "Alle Fehler-Steckbriefe auf einer Seite. Druck es aus, heft es ab und hak ab, was du gelernt hast.": "Të gjitha kartelat e gabimeve në një faqe. Printoje, vendose në dosje dhe shëno atë që ke mësuar.",
+ "Laute Fehler: Meldung, was los ist, so reparierst du": "Gabimet e zhurmshme: mesazhi, çfarë ndodh, si e rregullon",
+ "Stille Fehler: falsch und richtig an einer Beispieltabelle": "Gabimet e heshtura: gabim dhe saktë në një tabelë shembull",
+ "Detektiv-Tricks und Merke": "Truke detektivi dhe Merke (mbaje mend)"
 }

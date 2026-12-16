@@ -18,8 +18,6 @@
  "Die Spaltenbuchstaben zählen mit. Jede Spalte rechnet mit ihren eigenen Zahlen.": "Las <strong>letras de columna</strong> avanzan. Cada columna calcula con sus propios números.",
  "Fachwort: So ein mitzählender Bezug heißt relativer Bezug.": "Término técnico: una referencia que avanza se llama <strong>relativer Bezug</strong> (referencia relativa).",
  "Ausfüllkästchen: das kleine Quadrat unten rechts an der markierten Zelle.": "<strong>Ausfüllkästchen</strong> (controlador de relleno): el cuadradito de abajo a la derecha de la celda seleccionada.",
- "Nach rechts ziehen: Die Buchstaben zählen mit. =SUMME(B5:B8) wird zu =SUMME(C5:C8).": "Arrastrar <strong>hacia la derecha</strong>: las letras avanzan. <code>=SUMME(B5:B8)</code> se convierte en <code>=SUMME(C5:C8)</code>.",
- "Das heißt relativer Bezug: Jede Zeile rechnet mit ihren eigenen Zahlen.": "Esto se llama <strong>relativer Bezug</strong> (referencia relativa): cada fila calcula con sus propios números.",
  "Darum immer Zellen statt Zahlen in die Formel schreiben!": "¡Por eso siempre escribes <strong>celdas en vez de números</strong> en la fórmula!",
  "Calc füllt aus … schau auf Spalte D!": "Calc rellena … ¡mira la columna D!",
  "✔ Richtig vorhergesagt!": "✔ ¡Bien predicho!",
@@ -41,8 +39,6 @@
  "Vorsicht, Zwischenzeile! Ziehst du über eine Überschrift hinweg, landet die Formel auch dort. Lösch sie dort wieder (Entf).": "<strong>¡Cuidado, fila intermedia!</strong> Si arrastras por encima de un encabezado, la fórmula también llega allí. Bórrala de allí (<kbd>Entf</kbd>).",
  "Calc zählt auch Wörter und Daten": "Calc también cuenta palabras y fechas",
  "Das Ausfüllkästchen kann mehr als Formeln kopieren. Rate, was Calc daraus macht:": "El controlador de relleno sabe hacer más que copiar fórmulas. Adivina qué hace Calc con esto:",
- "Calc setzt auch Reihen fort: Montag → Dienstag, Januar → Februar, 10 und 20 → 30.": "Calc también continúa series: Montag → Dienstag (lunes → martes), Januar → Februar, 10 y 20 → 30.",
- "Probe: Die Gesamtsumme auf zwei Wegen rechnen. Gleich? Dann stimmt alles.": "<strong>Prueba:</strong> Calcula el total general por dos caminos. ¿Igual? Entonces todo está bien.",
  "ODS Üben: Ausfüll-Orakelk8-04-ausfuellen-mehr-ausfuell-orakel.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: El oráculo del relleno</strong><small>k8-04-ausfuellen-mehr-ausfuell-orakel.ods</small></span>",
  "ODS Üben: Zwischenzeilenk8-04-ausfuellen-mehr-zwischenzeilen.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: Filas intermedias</strong><small>k8-04-ausfuellen-mehr-zwischenzeilen.ods</small></span>",
  "ODS Üben: Wie kalt ist Bayern?k8-04-ausfuellen-mehr-wetter-bayern.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: ¿Qué frío hace en Baviera?</strong><small>k8-04-ausfuellen-mehr-wetter-bayern.ods</small></span>",
@@ -139,5 +135,7 @@
  "Die Ergebnisse im Kopf rechnen und eintippen": "Calcular los resultados de cabeza y escribirlos",
  "Einmal schreiben, dann ziehen: weniger tippen, weniger Fehler.": "Escribir una vez y luego arrastrar: menos escribir, menos errores.",
  "Es kommen noch 2 Pizzen dazu: 7 statt 5. Schau auf D4 und auf die Summe in D7.": "Llegan 2 pizzas más: 7 en lugar de 5. Mira D4 y la suma en D7.",
- "B4 ist geändert. D4 und die Summe rechnen von selbst neu. 🎉": "B4 ha cambiado. D4 y la suma se recalculan solas. 🎉"
+ "B4 ist geändert. D4 und die Summe rechnen von selbst neu. 🎉": "B4 ha cambiado. D4 y la suma se recalculan solas. 🎉",
+ "Alles zu Ausfüllen und $ auf einer Seite – für diese und die nächste Lektion. Druck es aus, heft es ab und hak ab, was du gelernt hast.": "Todo sobre rellenar y $ en una página – para esta lección y la siguiente. Imprímela, archívala y marca lo que has aprendido.",
+ "Heute neu: Abschnitt ① Formeln ausfüllen. Abschnitt ② lernst du in der nächsten Stunde.": "<strong>Nuevo hoy: apartado ① Formeln ausfüllen (rellenar fórmulas).</strong> El apartado ② lo aprendes en la próxima clase."
 }

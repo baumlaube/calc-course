@@ -18,8 +18,6 @@
  "Die Spaltenbuchstaben zählen mit. Jede Spalte rechnet mit ihren eigenen Zahlen.": "<strong>Буквы столбцов</strong> считают вместе. Каждый столбец считает со своими числами.",
  "Fachwort: So ein mitzählender Bezug heißt relativer Bezug.": "Термин: ссылка, которая считает вместе, называется <strong>relativer Bezug</strong> (относительная ссылка).",
  "Ausfüllkästchen: das kleine Quadrat unten rechts an der markierten Zelle.": "<strong>Ausfüllkästchen</strong> (маркер заполнения): маленький квадратик справа внизу у выделенной ячейки.",
- "Nach rechts ziehen: Die Buchstaben zählen mit. =SUMME(B5:B8) wird zu =SUMME(C5:C8).": "Протягивать <strong>вправо</strong>: буквы считают вместе. <code>=SUMME(B5:B8)</code> становится <code>=SUMME(C5:C8)</code>.",
- "Das heißt relativer Bezug: Jede Zeile rechnet mit ihren eigenen Zahlen.": "Это называется <strong>relativer Bezug</strong> (относительная ссылка): каждая строка считает со своими числами.",
  "Darum immer Zellen statt Zahlen in die Formel schreiben!": "Поэтому в формулу всегда пишут <strong>ячейки вместо чисел</strong>!",
  "Calc füllt aus … schau auf Spalte D!": "Calc заполняет … посмотри на столбец D!",
  "✔ Richtig vorhergesagt!": "✔ Правильное предсказание!",
@@ -41,8 +39,6 @@
  "Vorsicht, Zwischenzeile! Ziehst du über eine Überschrift hinweg, landet die Formel auch dort. Lösch sie dort wieder (Entf).": "<strong>Осторожно, промежуточная строка!</strong> Если тянешь через заголовок, формула попадёт и туда. Удали её там (<kbd>Entf</kbd>).",
  "Calc zählt auch Wörter und Daten": "Calc считает и слова, и даты",
  "Das Ausfüllkästchen kann mehr als Formeln kopieren. Rate, was Calc daraus macht:": "Маркер заполнения умеет больше, чем копировать формулы. Угадай, что из этого сделает Calc:",
- "Calc setzt auch Reihen fort: Montag → Dienstag, Januar → Februar, 10 und 20 → 30.": "Calc продолжает и ряды: Montag → Dienstag (понедельник → вторник), Januar → Februar, 10 и 20 → 30.",
- "Probe: Die Gesamtsumme auf zwei Wegen rechnen. Gleich? Dann stimmt alles.": "<strong>Проверка:</strong> посчитай общую сумму двумя путями. Одинаково? Тогда всё верно.",
  "ODS Üben: Ausfüll-Orakelk8-04-ausfuellen-mehr-ausfuell-orakel.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: Оракул заполнения</strong><small>k8-04-ausfuellen-mehr-ausfuell-orakel.ods</small></span>",
  "ODS Üben: Zwischenzeilenk8-04-ausfuellen-mehr-zwischenzeilen.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: Промежуточные строки</strong><small>k8-04-ausfuellen-mehr-zwischenzeilen.ods</small></span>",
  "ODS Üben: Wie kalt ist Bayern?k8-04-ausfuellen-mehr-wetter-bayern.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: Насколько холодно в Баварии?</strong><small>k8-04-ausfuellen-mehr-wetter-bayern.ods</small></span>",
@@ -139,5 +135,7 @@
  "Die Ergebnisse im Kopf rechnen und eintippen": "Посчитать результаты в уме и ввести",
  "Einmal schreiben, dann ziehen: weniger tippen, weniger Fehler.": "Написать один раз, потом протянуть: меньше вводить, меньше ошибок.",
  "Es kommen noch 2 Pizzen dazu: 7 statt 5. Schau auf D4 und auf die Summe in D7.": "Добавляются ещё 2 пиццы: 7 вместо 5. Смотри на D4 и на сумму в D7.",
- "B4 ist geändert. D4 und die Summe rechnen von selbst neu. 🎉": "B4 изменена. D4 и сумма сами пересчитываются. 🎉"
+ "B4 ist geändert. D4 und die Summe rechnen von selbst neu. 🎉": "B4 изменена. D4 и сумма сами пересчитываются. 🎉",
+ "Alles zu Ausfüllen und $ auf einer Seite – für diese und die nächste Lektion. Druck es aus, heft es ab und hak ab, was du gelernt hast.": "Всё о заполнении и $ на одной странице – для этого и следующего урока. Распечатай, подшей в папку и отмечай, что ты уже выучил/выучила.",
+ "Heute neu: Abschnitt ① Formeln ausfüllen. Abschnitt ② lernst du in der nächsten Stunde.": "<strong>Сегодня новое: раздел ① Formeln ausfüllen (заполнение формул).</strong> Раздел ② ты выучишь на следующем уроке."
 }

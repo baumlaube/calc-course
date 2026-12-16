@@ -11,8 +11,6 @@
  "20 % ist für Calc die Zahl 0,2. Prozente immer mit %-Zeichen eintippen: 20%": "<strong>بالنسبة لـ Calc، 20 % هي الرقم 0,2.</strong> اكتب النسب المئوية دائمًا مع علامة %: <code>20%</code>",
  "Prozentwert: =B5*$B$2 – kein /100 nötig.": "قيمة النسبة: <code>=B5*$B$2</code> – لا حاجة لـ <code>/100</code>.",
  "Neuer Preis nach Rabatt: =B5-C5 oder =B5*(1-$B$2)": "السعر الجديد بعد الخصم: <code>=B5-C5</code> أو <code>=B5*(1-$B$2)</code>",
- "Mit Mehrwertsteuer: =Netto*(1+Steuersatz)": "مع ضريبة القيمة المضافة: <code>=Netto*(1+Steuersatz)</code> (الصافي · (1 + نسبة الضريبة))",
- "Anteil: =Teil/Ganzes, dann %-Knopf. Erst rechnen, dann formatieren!": "الحصة: <code>=Teil/Ganzes</code> (الجزء/الكل)، ثم زر %. احسب أولًا، ثم نسّق!",
  "C2 zeigt dieselbe Zahl ohne %-Format: 0,2. Das %-Format zeigt die Zahl nur mal 100 an und hängt ein % an.": "C2 تُظهر الرقم نفسه بدون تنسيق %: <strong>0,2</strong>. تنسيق % يعرض الرقم مضروبًا في 100 فقط ويضيف %.",
  "Darum rechnest du in Calc einfach =B5*B2. Das /100 steckt schon im Prozent.": "لذلك تحسب في Calc ببساطة <code>=B5*B2</code>. الـ /100 موجودة أصلًا داخل النسبة المئوية.",
  "B2 zeigt {}. Für Calc ist das die Zahl {}. Ändere B2 ruhig, z. B. auf 30%.": "B2 تُظهر <strong>{}</strong>. بالنسبة لـ Calc هذا هو الرقم {}. غيّر B2 إن أردت، مثلًا إلى <code>30%</code>.",
@@ -105,5 +103,9 @@
  "3 Beispiel: Rabatt 2 Min": "<span class=\"step-no\">3</span> مثال: الخصم <span class=\"chip\">2 د</span>",
  "4 Anteil und der %-Knopf 3 Min": "<span class=\"step-no\">4</span> الحصة وزر % <span class=\"chip\">3 د</span>",
  "5 Sale-Labor 5 Min": "<span class=\"step-no\">5</span> مختبر التخفيضات <span class=\"chip\">5 د</span>",
- "7 Jetzt in LibreOffice Calc 11 Min": "<span class=\"step-no\">7</span> الآن في LibreOffice Calc <span class=\"chip\">11 د</span>"
+ "7 Jetzt in LibreOffice Calc 11 Min": "<span class=\"step-no\">7</span> الآن في LibreOffice Calc <span class=\"chip\">11 د</span>",
+ "📄 Ratgeber Prozentrechnung zum Mitnehmen": "📄 Ratgeber Prozentrechnung (دليل النسب المئوية) تأخذه معك",
+ "Alles zu Prozent in Calc auf einer Seite. Druck es aus, heft es ab und hak ab, was du gelernt hast.": "كل شيء عن النسب المئوية في Calc في صفحة واحدة. اطبعه، ضعه في الملف، وضع علامة على ما تعلّمته.",
+ "20 % = 0,2 und die vier wichtigsten Formeln": "20 % = 0,2 وأهم أربع صيغ",
+ "① Rabatt · ② Anteil · ③ Mehrwertsteuer – je mit Beispiel": "① الخصم · ② الحصة · ③ ضريبة القيمة المضافة – كلٌّ مع مثال"
 }

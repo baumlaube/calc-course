@@ -10,8 +10,6 @@
  "20 % ist für Calc die Zahl 0,2. Prozente immer mit %-Zeichen eintippen: 20%": "<strong>Для Calc 20 % – це число 0,2.</strong> Завжди вводь відсотки зі знаком %: <code>20%</code>",
  "Prozentwert: =B5*$B$2 – kein /100 nötig.": "Відсоткове значення: <code>=B5*$B$2</code> – <code>/100</code> не потрібно.",
  "Neuer Preis nach Rabatt: =B5-C5 oder =B5*(1-$B$2)": "Нова ціна після знижки: <code>=B5-C5</code> або <code>=B5*(1-$B$2)</code>",
- "Mit Mehrwertsteuer: =Netto*(1+Steuersatz)": "З ПДВ: <code>=Netto*(1+Steuersatz)</code> (нетто · (1 + ставка податку))",
- "Anteil: =Teil/Ganzes, dann %-Knopf. Erst rechnen, dann formatieren!": "Частка: <code>=Teil/Ganzes</code> (частина/ціле), потім кнопка %. Спочатку порахувати, потім форматувати!",
  "C2 zeigt dieselbe Zahl ohne %-Format: 0,2. Das %-Format zeigt die Zahl nur mal 100 an und hängt ein % an.": "C2 показує те саме число без формату %: <strong>0,2</strong>. Формат % лише показує число, помножене на 100, і додає %.",
  "Darum rechnest du in Calc einfach =B5*B2. Das /100 steckt schon im Prozent.": "Тому в Calc просто рахуєш <code>=B5*B2</code>. /100 вже є всередині відсотка.",
  "B2 zeigt {}. Für Calc ist das die Zahl {}. Ändere B2 ruhig, z. B. auf 30%.": "B2 показує <strong>{}</strong>. Для Calc це число {}. Можеш змінити B2, напр. на <code>30%</code>.",
@@ -105,5 +103,9 @@
  "3 Beispiel: Rabatt 2 Min": "<span class=\"step-no\">3</span> Приклад: знижка <span class=\"chip\">2 хв</span>",
  "4 Anteil und der %-Knopf 3 Min": "<span class=\"step-no\">4</span> Частка і кнопка % <span class=\"chip\">3 хв</span>",
  "5 Sale-Labor 5 Min": "<span class=\"step-no\">5</span> Лабораторія розпродажу <span class=\"chip\">5 хв</span>",
- "7 Jetzt in LibreOffice Calc 11 Min": "<span class=\"step-no\">7</span> Тепер у LibreOffice Calc <span class=\"chip\">11 хв</span>"
+ "7 Jetzt in LibreOffice Calc 11 Min": "<span class=\"step-no\">7</span> Тепер у LibreOffice Calc <span class=\"chip\">11 хв</span>",
+ "📄 Ratgeber Prozentrechnung zum Mitnehmen": "📄 Ratgeber Prozentrechnung (порадник з відсотків) з собою",
+ "Alles zu Prozent in Calc auf einer Seite. Druck es aus, heft es ab und hak ab, was du gelernt hast.": "Усе про відсотки в Calc на одній сторінці. Роздрукуй, підшей у папку й відмічай, що ти вже вивчив/вивчила.",
+ "20 % = 0,2 und die vier wichtigsten Formeln": "20 % = 0,2 і чотири найважливіші формули",
+ "① Rabatt · ② Anteil · ③ Mehrwertsteuer – je mit Beispiel": "① Знижка · ② Частка · ③ ПДВ – кожне з прикладом"
 }

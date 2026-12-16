@@ -19,7 +19,6 @@
  "Klick in der Formel auf B2.": "En la fórmula, haz clic en <code>B2</code>.",
  "Drück Umschalt + F4.": "Pulsa <kbd>Umschalt</kbd> (Mayús) + <kbd>F4</kbd>.",
  "Auf manchen Laptops: zusätzlich Fn drücken. Du kannst das $ auch selbst tippen: Umschalt + 4.": "En algunos portátiles: pulsa también <kbd>Fn</kbd>. También puedes escribir el <code>$</code> tú mismo: <kbd>Umschalt</kbd> (Mayús) + <kbd>4</kbd>.",
- "Beim Ausfüllen wandern Zellbezüge mit: Aus B5 wird B6, B7, … Das ist ein relativer Bezug.": "Al rellenar, las referencias de celda se mueven: <code>B5</code> se convierte en <code>B6</code>, <code>B7</code>, … Es un <strong>relativer Bezug</strong> (referencia relativa).",
  "Ein $ hält fest: $B$2 bleibt beim Ausfüllen immer B2. Das ist ein absoluter Bezug.": "Un <code>$</code> la fija: <code>$B$2</code> siempre sigue siendo B2 al rellenar. Es un <strong>absoluter Bezug</strong> (referencia absoluta).",
  "Schnell gesetzt: In der Formel auf den Bezug klicken und Umschalt + F4 drücken.": "Rápido: haz clic en la referencia dentro de la fórmula y pulsa <kbd>Umschalt</kbd> (Mayús) + <kbd>F4</kbd>.",
  "Faustregel: Zeigt die Formel auf EINE feste Zelle (Preis, Lohn, Anzahl …), braucht sie ein $.": "<strong>Regla de oro:</strong> si la fórmula apunta a UNA celda fija (precio, sueldo, cantidad …), necesita un <code>$</code>.",
@@ -51,7 +50,6 @@
  "In LibreOffice Calc ist es Umschalt+F4.": "En LibreOffice Calc es Umschalt (Mayús) + F4.",
  "66,00 € (6 × 11 €)": "66,00 € (6 × 11 €)",
  "Profi-Trick: ein Name statt $. Klick B2 an, tipp oben links ins Namenfeld Lohn und drück Enter. Jetzt geht auch =B5*Lohn. Ein Name bleibt beim Ausfüllen immer fest.": "<strong>Truco de profesional: un nombre en vez de $.</strong> Haz clic en B2, escribe arriba a la izquierda en el <strong>Namenfeld</strong> (cuadro de nombre) <code>Lohn</code> (sueldo) y pulsa <kbd>Enter</kbd>. Ahora también funciona <code>=B5*Lohn</code>. Un nombre se queda siempre fijo al rellenar.",
- "Profi-Trick: Eine Zelle im Namenfeld benennen, z. B. Lohn. Ein Name bleibt beim Ausfüllen fest.": "Truco de profesional: ponerle nombre a una celda en el <strong>Namenfeld</strong> (cuadro de nombre), p. ej. <code>Lohn</code>. Un nombre se queda fijo al rellenar.",
  "ODS Üben: Steuer-Schalterk8-05-absolute-bezuege-mehr-steuer-schalter.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: El interruptor del IVA</strong><small>k8-05-absolute-bezuege-mehr-steuer-schalter.ods</small></span>",
  "ODS Üben: Prämie verteilenk8-05-absolute-bezuege-mehr-praemie.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: Repartir la prima</strong><small>k8-05-absolute-bezuege-mehr-praemie.ods</small></span>",
  "ODS ★ Expedition: Gemischte Bezügek8-05-absolute-bezuege-expedition.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>★ Expedition: Referencias mixtas</strong><small>k8-05-absolute-bezuege-expedition.ods</small></span>",
@@ -114,5 +112,7 @@
  "2 Die Lösung: das $-Zeichen 6 Min": "<span class=\"step-no\">2</span> La solución: el signo $ <span class=\"chip\">6 min</span>",
  "Lena bekommt mehr Lohn: 12,50 €. Sie ändert nur B2. Schau auf Spalte C!": "Lena cobra más: 12,50 €. Solo cambia B2. ¡Mira la columna C!",
  "Nur B2 geändert – alle Tage rechnen neu. 🎉": "Solo cambió B2 – todos los días se recalculan. 🎉",
- "ODS Üben: Jahr für Jahrk8-05-absolute-bezuege-mehr-jahr-fuer-jahr.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: Año tras año</strong><small>k8-05-absolute-bezuege-mehr-jahr-fuer-jahr.ods</small></span>"
+ "ODS Üben: Jahr für Jahrk8-05-absolute-bezuege-mehr-jahr-fuer-jahr.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: Año tras año</strong><small>k8-05-absolute-bezuege-mehr-jahr-fuer-jahr.ods</small></span>",
+ "Alles zu Ausfüllen und $ auf einer Seite – für diese und die letzte Lektion. Druck es aus, heft es ab und hak ab, was du gelernt hast.": "Todo sobre rellenar y $ en una página – para esta lección y la anterior. Imprímela, archívala y marca lo que has aprendido.",
+ "Heute neu: Abschnitt ② Der Anker $. Jetzt ist dein Ratgeber komplett.": "<strong>Nuevo hoy: apartado ② Der Anker $ (el ancla $).</strong> Ahora tu guía está completa."
 }

@@ -19,7 +19,6 @@
  "Klick in der Formel auf B2.": "Në formulë kliko <code>B2</code>.",
  "Drück Umschalt + F4.": "Shtyp <kbd>Umschalt</kbd> (Shift) + <kbd>F4</kbd>.",
  "Auf manchen Laptops: zusätzlich Fn drücken. Du kannst das $ auch selbst tippen: Umschalt + 4.": "Në disa laptopë: shtyp edhe <kbd>Fn</kbd>. Shenjën <code>$</code> mund ta shkruash edhe vetë: <kbd>Umschalt</kbd> (Shift) + <kbd>4</kbd>.",
- "Beim Ausfüllen wandern Zellbezüge mit: Aus B5 wird B6, B7, … Das ist ein relativer Bezug.": "Gjatë plotësimit, referencat e qelizave lëvizin: <code>B5</code> bëhet <code>B6</code>, <code>B7</code>, … Kjo është një <strong>relativer Bezug</strong> (referencë relative).",
  "Ein $ hält fest: $B$2 bleibt beim Ausfüllen immer B2. Das ist ein absoluter Bezug.": "Një <code>$</code> e mban në vend: <code>$B$2</code> mbetet gjithmonë B2 gjatë plotësimit. Kjo është një <strong>absoluter Bezug</strong> (referencë absolute).",
  "Schnell gesetzt: In der Formel auf den Bezug klicken und Umschalt + F4 drücken.": "Rruga e shpejtë: kliko referencën në formulë dhe shtyp <kbd>Umschalt</kbd> (Shift) + <kbd>F4</kbd>.",
  "Faustregel: Zeigt die Formel auf EINE feste Zelle (Preis, Lohn, Anzahl …), braucht sie ein $.": "<strong>Rregull praktik:</strong> Nëse formula tregon NJË qelizë fikse (çmim, pagë, numër …), i duhet <code>$</code>.",
@@ -51,7 +50,6 @@
  "In LibreOffice Calc ist es Umschalt+F4.": "Në LibreOffice Calc është Umschalt (Shift) + F4.",
  "66,00 € (6 × 11 €)": "66,00 € (6 × 11 €)",
  "Profi-Trick: ein Name statt $. Klick B2 an, tipp oben links ins Namenfeld Lohn und drück Enter. Jetzt geht auch =B5*Lohn. Ein Name bleibt beim Ausfüllen immer fest.": "<strong>Truk profesionisti: një emër në vend të $.</strong> Kliko B2, shkruaj lart majtas në <strong>Namenfeld</strong> (kutia e emrit) <code>Lohn</code> (paga) dhe shtyp <kbd>Enter</kbd>. Tani funksionon edhe <code>=B5*Lohn</code>. Një emër mbetet gjithmonë i fiksuar gjatë mbushjes.",
- "Profi-Trick: Eine Zelle im Namenfeld benennen, z. B. Lohn. Ein Name bleibt beim Ausfüllen fest.": "Truk profesionisti: emërto një qelizë në <strong>Namenfeld</strong> (kutia e emrit), p.sh. <code>Lohn</code>. Emri mbetet i fiksuar gjatë mbushjes.",
  "ODS Üben: Steuer-Schalterk8-05-absolute-bezuege-mehr-steuer-schalter.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: Çelësi i tatimit</strong><small>k8-05-absolute-bezuege-mehr-steuer-schalter.ods</small></span>",
  "ODS Üben: Prämie verteilenk8-05-absolute-bezuege-mehr-praemie.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: Ndarja e shpërblimit</strong><small>k8-05-absolute-bezuege-mehr-praemie.ods</small></span>",
  "ODS ★ Expedition: Gemischte Bezügek8-05-absolute-bezuege-expedition.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>★ Expedition: Referenca të përziera</strong><small>k8-05-absolute-bezuege-expedition.ods</small></span>",
@@ -114,5 +112,7 @@
  "2 Die Lösung: das $-Zeichen 6 Min": "<span class=\"step-no\">2</span> Zgjidhja: shenja $ <span class=\"chip\">6 min</span>",
  "Lena bekommt mehr Lohn: 12,50 €. Sie ändert nur B2. Schau auf Spalte C!": "Lena merr pagë më të lartë: 12,50 €. Ajo ndryshon vetëm B2. Shiko kolonën C!",
  "Nur B2 geändert – alle Tage rechnen neu. 🎉": "Vetëm B2 u ndryshua – të gjitha ditët rillogariten. 🎉",
- "ODS Üben: Jahr für Jahrk8-05-absolute-bezuege-mehr-jahr-fuer-jahr.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: Vit pas viti</strong><small>k8-05-absolute-bezuege-mehr-jahr-fuer-jahr.ods</small></span>"
+ "ODS Üben: Jahr für Jahrk8-05-absolute-bezuege-mehr-jahr-fuer-jahr.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: Vit pas viti</strong><small>k8-05-absolute-bezuege-mehr-jahr-fuer-jahr.ods</small></span>",
+ "Alles zu Ausfüllen und $ auf einer Seite – für diese und die letzte Lektion. Druck es aus, heft es ab und hak ab, was du gelernt hast.": "Gjithçka për mbushjen dhe $ në një faqe – për këtë mësim dhe për të kaluarin. Printoje, vendose në dosje dhe shëno atë që ke mësuar.",
+ "Heute neu: Abschnitt ② Der Anker $. Jetzt ist dein Ratgeber komplett.": "<strong>E re sot: pjesa ② Der Anker $ (spiranca $).</strong> Tani udhëzuesi yt është i plotë."
 }

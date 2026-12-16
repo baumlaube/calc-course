@@ -11,8 +11,6 @@
  "20 % ist für Calc die Zahl 0,2. Prozente immer mit %-Zeichen eintippen: 20%": "<strong>Para Calc, 20 % es el número 0,2.</strong> Escribe siempre los porcentajes con el signo %: <code>20%</code>",
  "Prozentwert: =B5*$B$2 – kein /100 nötig.": "Valor porcentual: <code>=B5*$B$2</code> – no hace falta <code>/100</code>.",
  "Neuer Preis nach Rabatt: =B5-C5 oder =B5*(1-$B$2)": "Precio nuevo tras el descuento: <code>=B5-C5</code> o <code>=B5*(1-$B$2)</code>",
- "Mit Mehrwertsteuer: =Netto*(1+Steuersatz)": "Con IVA: <code>=Netto*(1+Steuersatz)</code> (neto · (1 + tipo de impuesto))",
- "Anteil: =Teil/Ganzes, dann %-Knopf. Erst rechnen, dann formatieren!": "Proporción: <code>=Teil/Ganzes</code> (parte/total), luego el botón %. ¡Primero calcular, luego dar formato!",
  "C2 zeigt dieselbe Zahl ohne %-Format: 0,2. Das %-Format zeigt die Zahl nur mal 100 an und hängt ein % an.": "C2 muestra el mismo número sin formato %: <strong>0,2</strong>. El formato % solo muestra el número por 100 y añade un %.",
  "Darum rechnest du in Calc einfach =B5*B2. Das /100 steckt schon im Prozent.": "Por eso en Calc calculas simplemente <code>=B5*B2</code>. El /100 ya está dentro del porcentaje.",
  "B2 zeigt {}. Für Calc ist das die Zahl {}. Ändere B2 ruhig, z. B. auf 30%.": "B2 muestra <strong>{}</strong>. Para Calc es el número {}. Puedes cambiar B2, p. ej. a <code>30%</code>.",
@@ -105,5 +103,9 @@
  "3 Beispiel: Rabatt 2 Min": "<span class=\"step-no\">3</span> Ejemplo: descuento <span class=\"chip\">2 min</span>",
  "4 Anteil und der %-Knopf 3 Min": "<span class=\"step-no\">4</span> Proporción y el botón % <span class=\"chip\">3 min</span>",
  "5 Sale-Labor 5 Min": "<span class=\"step-no\">5</span> El laboratorio de rebajas <span class=\"chip\">5 min</span>",
- "7 Jetzt in LibreOffice Calc 11 Min": "<span class=\"step-no\">7</span> Ahora en LibreOffice Calc <span class=\"chip\">11 min</span>"
+ "7 Jetzt in LibreOffice Calc 11 Min": "<span class=\"step-no\">7</span> Ahora en LibreOffice Calc <span class=\"chip\">11 min</span>",
+ "📄 Ratgeber Prozentrechnung zum Mitnehmen": "📄 Ratgeber Prozentrechnung (guía de porcentajes) para llevar",
+ "Alles zu Prozent in Calc auf einer Seite. Druck es aus, heft es ab und hak ab, was du gelernt hast.": "Todo sobre porcentajes en Calc en una página. Imprímela, archívala y marca lo que has aprendido.",
+ "20 % = 0,2 und die vier wichtigsten Formeln": "20 % = 0,2 y las cuatro fórmulas más importantes",
+ "① Rabatt · ② Anteil · ③ Mehrwertsteuer – je mit Beispiel": "① Descuento · ② Proporción · ③ IVA – cada uno con un ejemplo"
 }

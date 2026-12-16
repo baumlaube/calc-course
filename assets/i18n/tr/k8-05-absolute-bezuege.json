@@ -19,7 +19,6 @@
  "Klick in der Formel auf B2.": "Formülde <code>B2</code>'ye tıkla.",
  "Drück Umschalt + F4.": "<kbd>Umschalt</kbd> (Shift) + <kbd>F4</kbd>'e bas.",
  "Auf manchen Laptops: zusätzlich Fn drücken. Du kannst das $ auch selbst tippen: Umschalt + 4.": "Bazı dizüstü bilgisayarlarda: <kbd>Fn</kbd> tuşuna da bas. <code>$</code> işaretini kendin de yazabilirsin: <kbd>Umschalt</kbd> (Shift) + <kbd>4</kbd>.",
- "Beim Ausfüllen wandern Zellbezüge mit: Aus B5 wird B6, B7, … Das ist ein relativer Bezug.": "Doldururken hücre başvuruları birlikte kayar: <code>B5</code>, <code>B6</code>, <code>B7</code>, … olur. Bu bir <strong>relativer Bezug</strong> (göreli başvuru).",
  "Ein $ hält fest: $B$2 bleibt beim Ausfüllen immer B2. Das ist ein absoluter Bezug.": "Bir <code>$</code> onu yerinde tutar: <code>$B$2</code> doldururken hep B2 kalır. Bu bir <strong>absoluter Bezug</strong> (mutlak başvuru).",
  "Schnell gesetzt: In der Formel auf den Bezug klicken und Umschalt + F4 drücken.": "Hızlı yol: formüldeki başvuruya tıkla ve <kbd>Umschalt</kbd> (Shift) + <kbd>F4</kbd>'e bas.",
  "Faustregel: Zeigt die Formel auf EINE feste Zelle (Preis, Lohn, Anzahl …), braucht sie ein $.": "<strong>Pratik kural:</strong> Formül TEK bir sabit hücreyi gösteriyorsa (fiyat, ücret, sayı …), <code>$</code> gerekir.",
@@ -51,7 +50,6 @@
  "In LibreOffice Calc ist es Umschalt+F4.": "LibreOffice Calc'ta Umschalt (Shift) + F4'tür.",
  "66,00 € (6 × 11 €)": "66,00 € (6 × 11 €)",
  "Profi-Trick: ein Name statt $. Klick B2 an, tipp oben links ins Namenfeld Lohn und drück Enter. Jetzt geht auch =B5*Lohn. Ein Name bleibt beim Ausfüllen immer fest.": "<strong>Profi hilesi: $ yerine isim.</strong> B2'ye tıkla, sol üstteki <strong>Namenfeld</strong>'e (ad kutusu) <code>Lohn</code> (ücret) yaz ve <kbd>Enter</kbd>'a bas. Artık <code>=B5*Lohn</code> da çalışır. Bir isim doldururken hep sabit kalır.",
- "Profi-Trick: Eine Zelle im Namenfeld benennen, z. B. Lohn. Ein Name bleibt beim Ausfüllen fest.": "Profi hilesi: Bir hücreye <strong>Namenfeld</strong>'de (ad kutusu) isim ver, örn. <code>Lohn</code>. İsim doldururken sabit kalır.",
  "ODS Üben: Steuer-Schalterk8-05-absolute-bezuege-mehr-steuer-schalter.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: Vergi anahtarı</strong><small>k8-05-absolute-bezuege-mehr-steuer-schalter.ods</small></span>",
  "ODS Üben: Prämie verteilenk8-05-absolute-bezuege-mehr-praemie.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: Primi paylaştırmak</strong><small>k8-05-absolute-bezuege-mehr-praemie.ods</small></span>",
  "ODS ★ Expedition: Gemischte Bezügek8-05-absolute-bezuege-expedition.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>★ Expedition: Karma başvurular</strong><small>k8-05-absolute-bezuege-expedition.ods</small></span>",
@@ -114,5 +112,7 @@
  "2 Die Lösung: das $-Zeichen 6 Min": "<span class=\"step-no\">2</span> Çözüm: $ işareti <span class=\"chip\">6 dk</span>",
  "Lena bekommt mehr Lohn: 12,50 €. Sie ändert nur B2. Schau auf Spalte C!": "Lena daha fazla ücret alıyor: 12,50 €. Sadece B2'yi değiştiriyor. C sütununa bak!",
  "Nur B2 geändert – alle Tage rechnen neu. 🎉": "Sadece B2 değişti – tüm günler yeniden hesaplanır. 🎉",
- "ODS Üben: Jahr für Jahrk8-05-absolute-bezuege-mehr-jahr-fuer-jahr.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: Yıldan yıla</strong><small>k8-05-absolute-bezuege-mehr-jahr-fuer-jahr.ods</small></span>"
+ "ODS Üben: Jahr für Jahrk8-05-absolute-bezuege-mehr-jahr-fuer-jahr.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: Yıldan yıla</strong><small>k8-05-absolute-bezuege-mehr-jahr-fuer-jahr.ods</small></span>",
+ "Alles zu Ausfüllen und $ auf einer Seite – für diese und die letzte Lektion. Druck es aus, heft es ab und hak ab, was du gelernt hast.": "Doldurma ve $ hakkında her şey tek sayfada – bu ders ve önceki ders için. Yazdır, dosyana koy ve öğrendiklerini işaretle.",
+ "Heute neu: Abschnitt ② Der Anker $. Jetzt ist dein Ratgeber komplett.": "<strong>Bugün yeni: Bölüm ② Der Anker $ (çapa $).</strong> Artık rehberin tamam."
 }

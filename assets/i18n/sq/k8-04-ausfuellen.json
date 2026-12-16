@@ -18,8 +18,6 @@
  "Die Spaltenbuchstaben zählen mit. Jede Spalte rechnet mit ihren eigenen Zahlen.": "<strong>Shkronjat e kolonave</strong> lëvizin bashkë. Çdo kolonë llogarit me numrat e vet.",
  "Fachwort: So ein mitzählender Bezug heißt relativer Bezug.": "Term teknik: një referencë që lëviz bashkë quhet <strong>relativer Bezug</strong> (referencë relative).",
  "Ausfüllkästchen: das kleine Quadrat unten rechts an der markierten Zelle.": "<strong>Ausfüllkästchen</strong> (doreza e plotësimit): katrori i vogël poshtë djathtas i qelizës së zgjedhur.",
- "Nach rechts ziehen: Die Buchstaben zählen mit. =SUMME(B5:B8) wird zu =SUMME(C5:C8).": "Tërheqje <strong>djathtas</strong>: shkronjat lëvizin. <code>=SUMME(B5:B8)</code> bëhet <code>=SUMME(C5:C8)</code>.",
- "Das heißt relativer Bezug: Jede Zeile rechnet mit ihren eigenen Zahlen.": "Kjo quhet <strong>relativer Bezug</strong> (referencë relative): çdo rresht llogarit me numrat e vet.",
  "Darum immer Zellen statt Zahlen in die Formel schreiben!": "Prandaj shkruan gjithmonë <strong>qeliza në vend të numrave</strong> në formulë!",
  "Calc füllt aus … schau auf Spalte D!": "Calc po plotëson … shiko kolonën D!",
  "✔ Richtig vorhergesagt!": "✔ Parashikim i saktë!",
@@ -41,8 +39,6 @@
  "Vorsicht, Zwischenzeile! Ziehst du über eine Überschrift hinweg, landet die Formel auch dort. Lösch sie dort wieder (Entf).": "<strong>Kujdes, rresht ndërmjet!</strong> Nëse tërheq mbi një titull, formula shkon edhe atje. Fshije prej andej (<kbd>Entf</kbd>).",
  "Calc zählt auch Wörter und Daten": "Calc numëron edhe fjalë dhe data",
  "Das Ausfüllkästchen kann mehr als Formeln kopieren. Rate, was Calc daraus macht:": "Doreza e mbushjes mund të bëjë më shumë se kopjimi i formulave. Hamendëso çfarë bën Calc nga kjo:",
- "Calc setzt auch Reihen fort: Montag → Dienstag, Januar → Februar, 10 und 20 → 30.": "Calc vazhdon edhe seri: Montag → Dienstag (e hënë → e martë), Januar → Februar, 10 dhe 20 → 30.",
- "Probe: Die Gesamtsumme auf zwei Wegen rechnen. Gleich? Dann stimmt alles.": "<strong>Prova:</strong> Llogarit shumën totale në dy mënyra. E njëjtë? Atëherë gjithçka është e saktë.",
  "ODS Üben: Ausfüll-Orakelk8-04-ausfuellen-mehr-ausfuell-orakel.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: Orakulli i mbushjes</strong><small>k8-04-ausfuellen-mehr-ausfuell-orakel.ods</small></span>",
  "ODS Üben: Zwischenzeilenk8-04-ausfuellen-mehr-zwischenzeilen.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: Rreshtat ndërmjet</strong><small>k8-04-ausfuellen-mehr-zwischenzeilen.ods</small></span>",
  "ODS Üben: Wie kalt ist Bayern?k8-04-ausfuellen-mehr-wetter-bayern.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: Sa ftohtë është Bavaria?</strong><small>k8-04-ausfuellen-mehr-wetter-bayern.ods</small></span>",
@@ -139,5 +135,7 @@
  "Die Ergebnisse im Kopf rechnen und eintippen": "Llogarit rezultatet me mend dhe i shkruan",
  "Einmal schreiben, dann ziehen: weniger tippen, weniger Fehler.": "Shkruaj një herë, pastaj tërhiq: më pak shkrim, më pak gabime.",
  "Es kommen noch 2 Pizzen dazu: 7 statt 5. Schau auf D4 und auf die Summe in D7.": "Vijnë edhe 2 pica: 7 në vend të 5. Shiko D4 dhe shumën te D7.",
- "B4 ist geändert. D4 und die Summe rechnen von selbst neu. 🎉": "B4 u ndryshua. D4 dhe shuma rillogariten vetë. 🎉"
+ "B4 ist geändert. D4 und die Summe rechnen von selbst neu. 🎉": "B4 u ndryshua. D4 dhe shuma rillogariten vetë. 🎉",
+ "Alles zu Ausfüllen und $ auf einer Seite – für diese und die nächste Lektion. Druck es aus, heft es ab und hak ab, was du gelernt hast.": "Gjithçka për mbushjen dhe $ në një faqe – për këtë mësim dhe për tjetrin. Printoje, vendose në dosje dhe shëno atë që ke mësuar.",
+ "Heute neu: Abschnitt ① Formeln ausfüllen. Abschnitt ② lernst du in der nächsten Stunde.": "<strong>E re sot: pjesa ① Formeln ausfüllen (mbushja e formulave).</strong> Pjesën ② e mëson në orën e ardhshme."
 }

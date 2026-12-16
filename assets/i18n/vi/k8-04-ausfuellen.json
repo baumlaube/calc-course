@@ -26,11 +26,7 @@
  "Calc zählt auch Wörter und Daten": "Calc cũng đếm được chữ và ngày tháng",
  "Das Ausfüllkästchen kann mehr als Formeln kopieren. Rate, was Calc daraus macht:": "Ô điền tự động làm được nhiều hơn là sao chép công thức. Hãy đoán xem Calc làm gì từ đây:",
  "Ausfüllkästchen: das kleine Quadrat unten rechts an der markierten Zelle.": "<strong>Ausfüllkästchen</strong> (ô điền tự động): ô vuông nhỏ ở góc dưới bên phải của ô đang chọn.",
- "Nach rechts ziehen: Die Buchstaben zählen mit. =SUMME(B5:B8) wird zu =SUMME(C5:C8).": "Kéo <strong>sang phải</strong>: chữ cái đếm tiếp. <code>=SUMME(B5:B8)</code> thành <code>=SUMME(C5:C8)</code>.",
- "Das heißt relativer Bezug: Jede Zeile rechnet mit ihren eigenen Zahlen.": "Điều này gọi là <strong>relativer Bezug</strong> (địa chỉ tương đối): mỗi hàng tính với các số của chính nó.",
  "Darum immer Zellen statt Zahlen in die Formel schreiben!": "Vì vậy luôn viết <strong>ô thay vì số</strong> vào công thức!",
- "Calc setzt auch Reihen fort: Montag → Dienstag, Januar → Februar, 10 und 20 → 30.": "Calc cũng tiếp tục các dãy: Montag → Dienstag (thứ Hai → thứ Ba), Januar → Februar, 10 và 20 → 30.",
- "Probe: Die Gesamtsumme auf zwei Wegen rechnen. Gleich? Dann stimmt alles.": "<strong>Kiểm tra lại:</strong> Tính tổng cộng theo hai cách. Bằng nhau? Vậy là tất cả đều đúng.",
  "ODS Üben: Ausfüll-Orakelk8-04-ausfuellen-mehr-ausfuell-orakel.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: Nhà tiên tri điền tự động</strong><small>k8-04-ausfuellen-mehr-ausfuell-orakel.ods</small></span>",
  "ODS Üben: Zwischenzeilenk8-04-ausfuellen-mehr-zwischenzeilen.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: Hàng xen giữa</strong><small>k8-04-ausfuellen-mehr-zwischenzeilen.ods</small></span>",
  "ODS Üben: Wie kalt ist Bayern?k8-04-ausfuellen-mehr-wetter-bayern.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: Bayern lạnh đến mức nào?</strong><small>k8-04-ausfuellen-mehr-wetter-bayern.ods</small></span>",
@@ -139,5 +135,7 @@
  "Die Ergebnisse im Kopf rechnen und eintippen": "Tính nhẩm kết quả rồi gõ vào",
  "Einmal schreiben, dann ziehen: weniger tippen, weniger Fehler.": "Viết một lần, rồi kéo: gõ ít hơn, sai ít hơn.",
  "Es kommen noch 2 Pizzen dazu: 7 statt 5. Schau auf D4 und auf die Summe in D7.": "Có thêm 2 cái pizza: 7 thay vì 5. Hãy nhìn D4 và tổng trong D7.",
- "B4 ist geändert. D4 und die Summe rechnen von selbst neu. 🎉": "B4 đã đổi. D4 và tổng tự tính lại. 🎉"
+ "B4 ist geändert. D4 und die Summe rechnen von selbst neu. 🎉": "B4 đã đổi. D4 và tổng tự tính lại. 🎉",
+ "Alles zu Ausfüllen und $ auf einer Seite – für diese und die nächste Lektion. Druck es aus, heft es ab und hak ab, was du gelernt hast.": "Mọi thứ về điền và $ trên một trang – cho bài này và bài sau. Hãy in ra, kẹp vào bìa hồ sơ và đánh dấu những gì bạn đã học.",
+ "Heute neu: Abschnitt ① Formeln ausfüllen. Abschnitt ② lernst du in der nächsten Stunde.": "<strong>Hôm nay mới: phần ① Formeln ausfüllen (điền công thức).</strong> Phần ② bạn sẽ học ở tiết sau."
 }

@@ -11,8 +11,6 @@
  "20 % ist für Calc die Zahl 0,2. Prozente immer mit %-Zeichen eintippen: 20%": "<strong>برای Calc عدد 20 % یعنی 0,2.</strong> درصدها را همیشه با علامت % بنویس: <code>20%</code>",
  "Prozentwert: =B5*$B$2 – kein /100 nötig.": "مقدار درصد: <code>=B5*$B$2</code> – <code>/100</code> لازم نیست.",
  "Neuer Preis nach Rabatt: =B5-C5 oder =B5*(1-$B$2)": "قیمت جدید بعد از تخفیف: <code>=B5-C5</code> یا <code>=B5*(1-$B$2)</code>",
- "Mit Mehrwertsteuer: =Netto*(1+Steuersatz)": "با مالیات: <code>=Netto*(1+Steuersatz)</code> (خالص · (1 + نرخ مالیات))",
- "Anteil: =Teil/Ganzes, dann %-Knopf. Erst rechnen, dann formatieren!": "سهم: <code>=Teil/Ganzes</code> (بخش/کل)، بعد دکمهٔ %. اول حساب کن، بعد قالب‌بندی!",
  "C2 zeigt dieselbe Zahl ohne %-Format: 0,2. Das %-Format zeigt die Zahl nur mal 100 an und hängt ein % an.": "C2 همان عدد را بدون قالب % نشان می‌دهد: <strong>0,2</strong>. قالب % فقط عدد را ضرب در 100 نشان می‌دهد و یک % اضافه می‌کند.",
  "Darum rechnest du in Calc einfach =B5*B2. Das /100 steckt schon im Prozent.": "برای همین در Calc فقط <code>=B5*B2</code> حساب می‌کنی. /100 از قبل در درصد هست.",
  "B2 zeigt {}. Für Calc ist das die Zahl {}. Ändere B2 ruhig, z. B. auf 30%.": "B2 مقدار <strong>{}</strong> را نشان می‌دهد. برای Calc این عدد {} است. می‌توانی B2 را تغییر بدهی، مثلاً به <code>30%</code>.",
@@ -105,5 +103,9 @@
  "3 Beispiel: Rabatt 2 Min": "<span class=\"step-no\">3</span> مثال: تخفیف <span class=\"chip\">2 دقیقه</span>",
  "4 Anteil und der %-Knopf 3 Min": "<span class=\"step-no\">4</span> سهم و دکمهٔ % <span class=\"chip\">3 دقیقه</span>",
  "5 Sale-Labor 5 Min": "<span class=\"step-no\">5</span> آزمایشگاه حراج <span class=\"chip\">5 دقیقه</span>",
- "7 Jetzt in LibreOffice Calc 11 Min": "<span class=\"step-no\">7</span> حالا در LibreOffice Calc <span class=\"chip\">11 دقیقه</span>"
+ "7 Jetzt in LibreOffice Calc 11 Min": "<span class=\"step-no\">7</span> حالا در LibreOffice Calc <span class=\"chip\">11 دقیقه</span>",
+ "📄 Ratgeber Prozentrechnung zum Mitnehmen": "📄 Ratgeber Prozentrechnung (راهنمای درصد) برای همراه داشتن",
+ "Alles zu Prozent in Calc auf einer Seite. Druck es aus, heft es ab und hak ab, was du gelernt hast.": "همه چیز درباره درصد در Calc در یک صفحه. چاپش کن، در پوشه‌ات بگذار و چیزهایی را که یاد گرفتی تیک بزن.",
+ "20 % = 0,2 und die vier wichtigsten Formeln": "20 % = 0,2 و چهار فرمول مهم",
+ "① Rabatt · ② Anteil · ③ Mehrwertsteuer – je mit Beispiel": "① تخفیف · ② سهم · ③ مالیات بر ارزش افزوده – هر کدام با مثال"
 }

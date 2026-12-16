@@ -24,8 +24,6 @@
  "Einen Wert testweise ändern. Rechnet alles mit?": "Change a value as a test. Does everything recalculate?",
  "Ansicht → Formel anzeigen zeigt alle Formeln auf einmal.": "<strong>Ansicht → Formel anzeigen</strong> (View → Show formula) shows all formulas at once.",
  "Die Kiosk-Abrechnung ist voller Fehler. Repariere die gelben Zellen, bis nichts mehr rot leuchtet. Verkauft wurde an 2 Tagen.": "The kiosk sales sheet is full of errors. Repair the yellow cells until nothing is red any more. They sold on <strong>2 days</strong>.",
- "Laute Fehler zeigt Calc an: ### Spalte zu schmal · #WERT! mit Text gerechnet · #DIV/0! durch 0 geteilt · #NAME? Tippfehler.": "<strong>Loud errors</strong> are shown by Calc: <code>###</code> column too narrow · <code>#WERT!</code> calculated with text · <code>#DIV/0!</code> divided by 0 · <code>#NAME?</code> typo.",
- "Detektiv-Tricks: Formel lesen · Wert testweise ändern · Ansicht → Formel anzeigen.": "Detective tricks: read the formula · change a value as a test · <strong>Ansicht → Formel anzeigen</strong> (View → Show formula).",
  "Die Formel selbst ist richtig – es fehlt nur eine Zahl.": "The formula itself is right – only a number is missing.",
  "🏆 Alle vier Fehler repariert! Der Kiosk hat 106,00 € eingenommen, also 53,00 € pro Tag.": "🏆 All four errors repaired! The kiosk took 106.00 €, that is 53.00 € per day.",
  "Eine Zelle zeigt #DIV/0!. Was ist passiert?": "A cell shows <code>#DIV/0!</code>. What happened?",
@@ -46,7 +44,6 @@
  "Eine Zahl wurde gezogen. Calc zählt dann hoch.": "A number was dragged. Calc then counts up.",
  "Nur Formeln ziehen. Zahlen kopieren.": "Only drag formulas. Copy numbers.",
  "Aus still wird laut: Wandert ein Bezug ohne $ auf eine leere Zelle oder auf Text, zeigt Calc weiter unten #DIV/0! oder #WERT!. Der Fehler steckt dann oben in der ersten Formel.": "<strong>Silent becomes loud:</strong> if a reference without <code>$</code> wanders onto an empty cell or onto text, Calc shows <code>#DIV/0!</code> or <code>#WERT!</code> further down. The error is then at the top, in the first formula.",
- "Stille Fehler zeigt Calc nicht an: getippte Zahlen, fehlendes $, Bereich zu kurz oder zu groß.": "Calc does not show <strong>silent errors</strong>: typed numbers, missing <code>$</code>, range too short or too big.",
  "ODS Üben: Waffelverkaufk9-01-fehlerdetektiv-mehr-waffelverkauf.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: Waffle sale</strong><small>k9-01-fehlerdetektiv-mehr-waffelverkauf.ods</small></span>",
  "ODS Üben: Fehlersuche bei Maxk9-01-fehlerdetektiv-mehr-fehlersuche.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: Finding Max's errors</strong><small>k9-01-fehlerdetektiv-mehr-fehlersuche.ods</small></span>",
  "ODS ★ Expedition: WENNFEHLERk9-01-fehlerdetektiv-expedition.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>★ Expedition: WENNFEHLER</strong><small>k9-01-fehlerdetektiv-expedition.ods</small></span>",
@@ -103,7 +100,6 @@
  "Bereich zu groß: Der Preis in B2 wird mitgezählt.": "Range too big: the price in B2 is counted too.",
  "Eine Zelle doppelt, E3 fehlt.": "One cell twice, E3 is missing.",
  "$ fehlt. Beim Ziehen wandert G5 mit nach unten.": "<code>$</code> missing. When dragging, G5 wanders down.",
- "MAX, MIN und MITTELWERT brauchen einen Bereich mit Doppelpunkt: =MAX(F2:F4).": "<code>MAX</code>, <code>MIN</code> and <code>MITTELWERT</code> need a range with a colon: <code>=MAX(F2:F4)</code>.",
  "G2: 33,3 oder =37*0,9": "G2: <code>33,3</code> or <code>=37*0,9</code>",
  "F2: =SUMME(B2:E2)": "F2: <code>=SUMME(B2:E2)</code>",
  "G5: =SUMME(G2:G3)": "G5: <code>=SUMME(G2:G3)</code>",
@@ -157,5 +153,10 @@
  "🏆 Klasse 8 sitzt. Weiter zu den lauten Fehlern!": "🏆 You know grade 8. On to the loud errors!",
  "Klasse": "Klasse (class)",
  "Teilnehmer": "Teilnehmer (participants)",
- "pro Kopf": "pro Kopf (per person)"
+ "pro Kopf": "pro Kopf (per person)",
+ "📄 Ratgeber Fehlerdetektiv zum Mitnehmen": "📄 Ratgeber Fehlerdetektiv (error detective guide) to take with you",
+ "Alle Fehler-Steckbriefe auf einer Seite. Druck es aus, heft es ab und hak ab, was du gelernt hast.": "All error profiles on one page. Print it, file it and tick off what you have learned.",
+ "Laute Fehler: Meldung, was los ist, so reparierst du": "Loud errors: message, what is wrong, how to fix it",
+ "Stille Fehler: falsch und richtig an einer Beispieltabelle": "Silent errors: wrong and right in an example table",
+ "Detektiv-Tricks und Merke": "Detective tricks and Merke (remember)"
 }

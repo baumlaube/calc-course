@@ -18,8 +18,6 @@
  "Die Spaltenbuchstaben zählen mit. Jede Spalte rechnet mit ihren eigenen Zahlen.": "The <strong>column letters</strong> count along. Every column calculates with its own numbers.",
  "Fachwort: So ein mitzählender Bezug heißt relativer Bezug.": "Technical term: a reference that counts along is called a <strong>relativer Bezug</strong> (relative reference).",
  "Ausfüllkästchen: das kleine Quadrat unten rechts an der markierten Zelle.": "<strong>Ausfüllkästchen</strong> (fill handle): the small square at the bottom right of the selected cell.",
- "Nach rechts ziehen: Die Buchstaben zählen mit. =SUMME(B5:B8) wird zu =SUMME(C5:C8).": "Dragging <strong>right</strong>: the letters count along. <code>=SUMME(B5:B8)</code> becomes <code>=SUMME(C5:C8)</code>.",
- "Das heißt relativer Bezug: Jede Zeile rechnet mit ihren eigenen Zahlen.": "This is called <strong>relativer Bezug</strong> (relative reference): every row calculates with its own numbers.",
  "Darum immer Zellen statt Zahlen in die Formel schreiben!": "That's why you always write <strong>cells instead of numbers</strong> into the formula!",
  "Calc füllt aus … schau auf Spalte D!": "Calc is filling … look at column D!",
  "✔ Richtig vorhergesagt!": "✔ Correct prediction!",
@@ -41,8 +39,6 @@
  "Vorsicht, Zwischenzeile! Ziehst du über eine Überschrift hinweg, landet die Formel auch dort. Lösch sie dort wieder (Entf).": "<strong>Careful, row in between!</strong> If you drag across a heading, the formula ends up there too. Delete it there again (<kbd>Entf</kbd>).",
  "Calc zählt auch Wörter und Daten": "Calc also counts words and dates",
  "Das Ausfüllkästchen kann mehr als Formeln kopieren. Rate, was Calc daraus macht:": "The fill handle can do more than copy formulas. Guess what Calc makes of it:",
- "Calc setzt auch Reihen fort: Montag → Dienstag, Januar → Februar, 10 und 20 → 30.": "Calc also continues series: Montag → Dienstag (Monday → Tuesday), Januar → Februar, 10 and 20 → 30.",
- "Probe: Die Gesamtsumme auf zwei Wegen rechnen. Gleich? Dann stimmt alles.": "<strong>Check:</strong> Calculate the grand total in two ways. The same? Then everything is right.",
  "ODS Üben: Ausfüll-Orakelk8-04-ausfuellen-mehr-ausfuell-orakel.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: Fill oracle</strong><small>k8-04-ausfuellen-mehr-ausfuell-orakel.ods</small></span>",
  "ODS Üben: Zwischenzeilenk8-04-ausfuellen-mehr-zwischenzeilen.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: Rows in between</strong><small>k8-04-ausfuellen-mehr-zwischenzeilen.ods</small></span>",
  "ODS Üben: Wie kalt ist Bayern?k8-04-ausfuellen-mehr-wetter-bayern.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: How cold is Bavaria?</strong><small>k8-04-ausfuellen-mehr-wetter-bayern.ods</small></span>",
@@ -139,5 +135,7 @@
  "Die Ergebnisse im Kopf rechnen und eintippen": "Work out the results in your head and type them in",
  "Einmal schreiben, dann ziehen: weniger tippen, weniger Fehler.": "Write once, then drag: less typing, fewer mistakes.",
  "Es kommen noch 2 Pizzen dazu: 7 statt 5. Schau auf D4 und auf die Summe in D7.": "2 more pizzas are added: 7 instead of 5. Look at D4 and at the sum in D7.",
- "B4 ist geändert. D4 und die Summe rechnen von selbst neu. 🎉": "B4 is changed. D4 and the sum recalculate by themselves. 🎉"
+ "B4 ist geändert. D4 und die Summe rechnen von selbst neu. 🎉": "B4 is changed. D4 and the sum recalculate by themselves. 🎉",
+ "Alles zu Ausfüllen und $ auf einer Seite – für diese und die nächste Lektion. Druck es aus, heft es ab und hak ab, was du gelernt hast.": "Everything about filling and $ on one page – for this lesson and the next. Print it, file it and tick off what you have learned.",
+ "Heute neu: Abschnitt ① Formeln ausfüllen. Abschnitt ② lernst du in der nächsten Stunde.": "<strong>New today: section ① Formeln ausfüllen (filling formulas).</strong> You learn section ② in the next lesson."
 }

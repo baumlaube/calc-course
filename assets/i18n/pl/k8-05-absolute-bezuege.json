@@ -19,7 +19,6 @@
  "Klick in der Formel auf B2.": "W formule kliknij <code>B2</code>.",
  "Drück Umschalt + F4.": "Naciśnij <kbd>Umschalt</kbd> (Shift) + <kbd>F4</kbd>.",
  "Auf manchen Laptops: zusätzlich Fn drücken. Du kannst das $ auch selbst tippen: Umschalt + 4.": "Na niektórych laptopach: naciśnij też <kbd>Fn</kbd>. Znak <code>$</code> możesz też wpisać ręcznie: <kbd>Umschalt</kbd> (Shift) + <kbd>4</kbd>.",
- "Beim Ausfüllen wandern Zellbezüge mit: Aus B5 wird B6, B7, … Das ist ein relativer Bezug.": "Przy wypełnianiu odwołania do komórek się przesuwają: <code>B5</code> staje się <code>B6</code>, <code>B7</code>, … To jest <strong>relativer Bezug</strong> (odwołanie względne).",
  "Ein $ hält fest: $B$2 bleibt beim Ausfüllen immer B2. Das ist ein absoluter Bezug.": "<code>$</code> trzyma je w miejscu: <code>$B$2</code> przy wypełnianiu zawsze zostaje B2. To jest <strong>absoluter Bezug</strong> (odwołanie bezwzględne).",
  "Schnell gesetzt: In der Formel auf den Bezug klicken und Umschalt + F4 drücken.": "Szybki sposób: kliknij odwołanie w formule i naciśnij <kbd>Umschalt</kbd> (Shift) + <kbd>F4</kbd>.",
  "Faustregel: Zeigt die Formel auf EINE feste Zelle (Preis, Lohn, Anzahl …), braucht sie ein $.": "<strong>Zasada:</strong> Jeśli formuła wskazuje na JEDNĄ stałą komórkę (cena, stawka, liczba …), potrzebuje <code>$</code>.",
@@ -51,7 +50,6 @@
  "In LibreOffice Calc ist es Umschalt+F4.": "W LibreOffice Calc to Umschalt (Shift) + F4.",
  "66,00 € (6 × 11 €)": "66,00 € (6 × 11 €)",
  "Profi-Trick: ein Name statt $. Klick B2 an, tipp oben links ins Namenfeld Lohn und drück Enter. Jetzt geht auch =B5*Lohn. Ein Name bleibt beim Ausfüllen immer fest.": "<strong>Trik profesjonalisty: nazwa zamiast $.</strong> Kliknij B2, wpisz u góry po lewej w <strong>Namenfeld</strong> (pole nazwy) <code>Lohn</code> (płaca) i naciśnij <kbd>Enter</kbd>. Teraz działa też <code>=B5*Lohn</code>. Nazwa przy wypełnianiu zawsze zostaje stała.",
- "Profi-Trick: Eine Zelle im Namenfeld benennen, z. B. Lohn. Ein Name bleibt beim Ausfüllen fest.": "Trik profesjonalisty: nazwij komórkę w <strong>Namenfeld</strong> (pole nazwy), np. <code>Lohn</code>. Nazwa przy wypełnianiu zostaje stała.",
  "ODS Üben: Steuer-Schalterk8-05-absolute-bezuege-mehr-steuer-schalter.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: Przełącznik podatku</strong><small>k8-05-absolute-bezuege-mehr-steuer-schalter.ods</small></span>",
  "ODS Üben: Prämie verteilenk8-05-absolute-bezuege-mehr-praemie.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: Podział premii</strong><small>k8-05-absolute-bezuege-mehr-praemie.ods</small></span>",
  "ODS ★ Expedition: Gemischte Bezügek8-05-absolute-bezuege-expedition.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>★ Expedition: Odwołania mieszane</strong><small>k8-05-absolute-bezuege-expedition.ods</small></span>",
@@ -114,5 +112,7 @@
  "2 Die Lösung: das $-Zeichen 6 Min": "<span class=\"step-no\">2</span> Rozwiązanie: znak $ <span class=\"chip\">6 min</span>",
  "Lena bekommt mehr Lohn: 12,50 €. Sie ändert nur B2. Schau auf Spalte C!": "Lena dostaje wyższą stawkę: 12,50 €. Zmienia tylko B2. Patrz na kolumnę C!",
  "Nur B2 geändert – alle Tage rechnen neu. 🎉": "Zmieniona tylko B2 – wszystkie dni przeliczają się od nowa. 🎉",
- "ODS Üben: Jahr für Jahrk8-05-absolute-bezuege-mehr-jahr-fuer-jahr.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: Rok po roku</strong><small>k8-05-absolute-bezuege-mehr-jahr-fuer-jahr.ods</small></span>"
+ "ODS Üben: Jahr für Jahrk8-05-absolute-bezuege-mehr-jahr-fuer-jahr.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: Rok po roku</strong><small>k8-05-absolute-bezuege-mehr-jahr-fuer-jahr.ods</small></span>",
+ "Alles zu Ausfüllen und $ auf einer Seite – für diese und die letzte Lektion. Druck es aus, heft es ab und hak ab, was du gelernt hast.": "Wszystko o wypełnianiu i $ na jednej stronie – dla tej i poprzedniej lekcji. Wydrukuj, wepnij do segregatora i odhaczaj, czego się nauczyłeś/nauczyłaś.",
+ "Heute neu: Abschnitt ② Der Anker $. Jetzt ist dein Ratgeber komplett.": "<strong>Dziś nowe: część ② Der Anker $ (kotwica $).</strong> Teraz twój poradnik jest kompletny."
 }

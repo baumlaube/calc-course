@@ -24,8 +24,6 @@
  "Einen Wert testweise ändern. Rechnet alles mit?": "برای آزمایش یک مقدار را تغییر بده. همه چیز دوباره حساب می‌شود؟",
  "Ansicht → Formel anzeigen zeigt alle Formeln auf einmal.": "<strong>Ansicht → Formel anzeigen</strong> (نما → نمایش فرمول) همهٔ فرمول‌ها را یک‌جا نشان می‌دهد.",
  "Die Kiosk-Abrechnung ist voller Fehler. Repariere die gelben Zellen, bis nichts mehr rot leuchtet. Verkauft wurde an 2 Tagen.": "جدول فروش بوفه پر از خطاست. خانه‌های زرد را درست کن تا دیگر هیچ چیز قرمز نباشد. در <strong>2 روز</strong> فروش داشتند.",
- "Laute Fehler zeigt Calc an: ### Spalte zu schmal · #WERT! mit Text gerechnet · #DIV/0! durch 0 geteilt · #NAME? Tippfehler.": "<strong>خطاهای پرسروصدا</strong> را Calc نشان می‌دهد: <code>###</code> ستون خیلی باریک · <code>#WERT!</code> با متن حساب شده · <code>#DIV/0!</code> بر 0 تقسیم شده · <code>#NAME?</code> غلط تایپی.",
- "Detektiv-Tricks: Formel lesen · Wert testweise ändern · Ansicht → Formel anzeigen.": "ترفندهای کارآگاهی: فرمول را بخوان · برای آزمایش یک مقدار را تغییر بده · <strong>Ansicht → Formel anzeigen</strong> (نما → نمایش فرمول).",
  "Die Formel selbst ist richtig – es fehlt nur eine Zahl.": "خود فرمول درست است – فقط یک عدد کم است.",
  "🏆 Alle vier Fehler repariert! Der Kiosk hat 106,00 € eingenommen, also 53,00 € pro Tag.": "🏆 هر چهار خطا درست شد! بوفه 106,00 € درآمد داشت، یعنی روزی 53,00 €.",
  "Eine Zelle zeigt #DIV/0!. Was ist passiert?": "یک خانه <code>#DIV/0!</code> نشان می‌دهد. چه اتفاقی افتاده؟",
@@ -46,7 +44,6 @@
  "Eine Zahl wurde gezogen. Calc zählt dann hoch.": "یک عدد کشیده شده. آن وقت Calc بالا می‌شمارد.",
  "Nur Formeln ziehen. Zahlen kopieren.": "فقط فرمول‌ها را بکش. عددها را کپی کن.",
  "Aus still wird laut: Wandert ein Bezug ohne $ auf eine leere Zelle oder auf Text, zeigt Calc weiter unten #DIV/0! oder #WERT!. Der Fehler steckt dann oben in der ersten Formel.": "<strong>از بی‌صدا تا پرسروصدا:</strong> اگر ارجاعی بدون <code>$</code> روی یک خانه خالی یا روی متن برود، Calc پایین‌تر <code>#DIV/0!</code> یا <code>#WERT!</code> نشان می‌دهد. آن وقت خطا بالا، در اولین فرمول است.",
- "Stille Fehler zeigt Calc nicht an: getippte Zahlen, fehlendes $, Bereich zu kurz oder zu groß.": "<strong>خطاهای بی‌صدا</strong> را Calc نشان نمی‌دهد: عددهای دستی، <code>$</code> جاافتاده، محدوده خیلی کوتاه یا خیلی بزرگ.",
  "ODS Üben: Waffelverkaufk9-01-fehlerdetektiv-mehr-waffelverkauf.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: فروش وافل</strong><small>k9-01-fehlerdetektiv-mehr-waffelverkauf.ods</small></span>",
  "ODS Üben: Fehlersuche bei Maxk9-01-fehlerdetektiv-mehr-fehlersuche.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: خطاهای ماکس</strong><small>k9-01-fehlerdetektiv-mehr-fehlersuche.ods</small></span>",
  "ODS ★ Expedition: WENNFEHLERk9-01-fehlerdetektiv-expedition.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>★ Expedition: WENNFEHLER</strong><small>k9-01-fehlerdetektiv-expedition.ods</small></span>",
@@ -103,7 +100,6 @@
  "Bereich zu groß: Der Preis in B2 wird mitgezählt.": "محدوده خیلی بزرگ: قیمت در B2 هم شمرده می‌شود.",
  "Eine Zelle doppelt, E3 fehlt.": "یک خانه دو بار، E3 کم است.",
  "$ fehlt. Beim Ziehen wandert G5 mit nach unten.": "<code>$</code> کم است. هنگام کشیدن G5 به پایین می‌رود.",
- "MAX, MIN und MITTELWERT brauchen einen Bereich mit Doppelpunkt: =MAX(F2:F4).": "<code>MAX</code>، <code>MIN</code> و <code>MITTELWERT</code> به محدوده‌ای با دونقطه نیاز دارند: <code>=MAX(F2:F4)</code>.",
  "G2: 33,3 oder =37*0,9": "G2: <code>33,3</code> یا <code>=37*0,9</code>",
  "F2: =SUMME(B2:E2)": "F2: <code>=SUMME(B2:E2)</code>",
  "G5: =SUMME(G2:G3)": "G5: <code>=SUMME(G2:G3)</code>",
@@ -157,5 +153,10 @@
  "🏆 Klasse 8 sitzt. Weiter zu den lauten Fehlern!": "🏆 کلاس 8 را بلدی. برویم سراغ اشتباه‌های پرسروصدا!",
  "Klasse": "Klasse (کلاس)",
  "Teilnehmer": "Teilnehmer (شرکت‌کننده‌ها)",
- "pro Kopf": "pro Kopf (برای هر نفر)"
+ "pro Kopf": "pro Kopf (برای هر نفر)",
+ "📄 Ratgeber Fehlerdetektiv zum Mitnehmen": "📄 Ratgeber Fehlerdetektiv (راهنمای کارآگاه خطا) برای همراه داشتن",
+ "Alle Fehler-Steckbriefe auf einer Seite. Druck es aus, heft es ab und hak ab, was du gelernt hast.": "همهٔ پرونده‌های خطا در یک صفحه. چاپش کن، در پوشه‌ات بگذار و چیزهایی را که یاد گرفتی تیک بزن.",
+ "Laute Fehler: Meldung, was los ist, so reparierst du": "خطاهای پرسروصدا: پیام، مشکل چیست، چطور درستش کنی",
+ "Stille Fehler: falsch und richtig an einer Beispieltabelle": "خطاهای بی‌صدا: غلط و درست در یک جدول نمونه",
+ "Detektiv-Tricks und Merke": "ترفندهای کارآگاهی و Merke (به خاطر بسپار)"
 }

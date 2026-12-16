@@ -24,8 +24,6 @@
  "Einen Wert testweise ändern. Rechnet alles mit?": "غيّر قيمة للتجربة. هل يُعاد حساب كل شيء؟",
  "Ansicht → Formel anzeigen zeigt alle Formeln auf einmal.": "<strong>Ansicht → Formel anzeigen</strong> (عرض → إظهار الصيغ) يُظهر كل الصيغ دفعة واحدة.",
  "Die Kiosk-Abrechnung ist voller Fehler. Repariere die gelben Zellen, bis nichts mehr rot leuchtet. Verkauft wurde an 2 Tagen.": "جدول مبيعات الكشك مليء بالأخطاء. أصلح الخلايا الصفراء حتى لا يبقى شيء أحمر. تمّ البيع في <strong>يومين</strong>.",
- "Laute Fehler zeigt Calc an: ### Spalte zu schmal · #WERT! mit Text gerechnet · #DIV/0! durch 0 geteilt · #NAME? Tippfehler.": "<strong>الأخطاء الصاخبة</strong> يُظهرها Calc: <code>###</code> العمود ضيّق جدًا · <code>#WERT!</code> حساب بنص · <code>#DIV/0!</code> قسمة على 0 · <code>#NAME?</code> خطأ إملائي.",
- "Detektiv-Tricks: Formel lesen · Wert testweise ändern · Ansicht → Formel anzeigen.": "حيل المحقّق: اقرأ الصيغة · غيّر قيمة للتجربة · <strong>Ansicht → Formel anzeigen</strong> (عرض → إظهار الصيغ).",
  "Die Formel selbst ist richtig – es fehlt nur eine Zahl.": "الصيغة نفسها صحيحة – ينقص رقم فقط.",
  "🏆 Alle vier Fehler repariert! Der Kiosk hat 106,00 € eingenommen, also 53,00 € pro Tag.": "🏆 أُصلحت الأخطاء الأربعة كلها! بلغت مبيعات الكشك 106,00 €، أي 53,00 € في اليوم.",
  "Eine Zelle zeigt #DIV/0!. Was ist passiert?": "خلية تُظهر <code>#DIV/0!</code>. ماذا حدث؟",
@@ -46,7 +44,6 @@
  "Eine Zahl wurde gezogen. Calc zählt dann hoch.": "سُحب رقم. عندها يزيد Calc الرقم.",
  "Nur Formeln ziehen. Zahlen kopieren.": "اسحب الصيغ فقط. انسخ الأرقام.",
  "Aus still wird laut: Wandert ein Bezug ohne $ auf eine leere Zelle oder auf Text, zeigt Calc weiter unten #DIV/0! oder #WERT!. Der Fehler steckt dann oben in der ersten Formel.": "<strong>من صامت إلى صاخب:</strong> إذا انزلق مرجع بدون <code>$</code> إلى خلية فارغة أو إلى نص، يعرض Calc في الأسفل <code>#DIV/0!</code> أو <code>#WERT!</code>. عندها يكون الخطأ في الأعلى، في الصيغة الأولى.",
- "Stille Fehler zeigt Calc nicht an: getippte Zahlen, fehlendes $, Bereich zu kurz oder zu groß.": "<strong>الأخطاء الصامتة</strong> لا يُظهرها Calc: أرقام مكتوبة باليد، <code>$</code> ناقصة، نطاق قصير جدًا أو كبير جدًا.",
  "ODS Üben: Waffelverkaufk9-01-fehlerdetektiv-mehr-waffelverkauf.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: بيع الوافل</strong><small>k9-01-fehlerdetektiv-mehr-waffelverkauf.ods</small></span>",
  "ODS Üben: Fehlersuche bei Maxk9-01-fehlerdetektiv-mehr-fehlersuche.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: البحث عن أخطاء ماكس</strong><small>k9-01-fehlerdetektiv-mehr-fehlersuche.ods</small></span>",
  "ODS ★ Expedition: WENNFEHLERk9-01-fehlerdetektiv-expedition.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>★ Expedition: WENNFEHLER</strong><small>k9-01-fehlerdetektiv-expedition.ods</small></span>",
@@ -103,7 +100,6 @@
  "Bereich zu groß: Der Preis in B2 wird mitgezählt.": "النطاق كبير جدًا: السعر في B2 يُحسب أيضًا.",
  "Eine Zelle doppelt, E3 fehlt.": "خلية مرتين، و E3 ناقصة.",
  "$ fehlt. Beim Ziehen wandert G5 mit nach unten.": "<code>$</code> ناقصة. عند السحب تنزل G5 إلى الأسفل.",
- "MAX, MIN und MITTELWERT brauchen einen Bereich mit Doppelpunkt: =MAX(F2:F4).": "<code>MAX</code> و <code>MIN</code> و <code>MITTELWERT</code> تحتاج إلى نطاق بنقطتين: <code>=MAX(F2:F4)</code>.",
  "G2: 33,3 oder =37*0,9": "G2: <code>33,3</code> أو <code>=37*0,9</code>",
  "F2: =SUMME(B2:E2)": "F2: <code>=SUMME(B2:E2)</code>",
  "G5: =SUMME(G2:G3)": "G5: <code>=SUMME(G2:G3)</code>",
@@ -157,5 +153,10 @@
  "🏆 Klasse 8 sitzt. Weiter zu den lauten Fehlern!": "🏆 الصف 8 ثابت عندك. إلى الأخطاء الصاخبة!",
  "Klasse": "Klasse (الصف)",
  "Teilnehmer": "Teilnehmer (المشاركون)",
- "pro Kopf": "pro Kopf (لكل شخص)"
+ "pro Kopf": "pro Kopf (لكل شخص)",
+ "📄 Ratgeber Fehlerdetektiv zum Mitnehmen": "📄 Ratgeber Fehlerdetektiv (دليل محقّق الأخطاء) تأخذه معك",
+ "Alle Fehler-Steckbriefe auf einer Seite. Druck es aus, heft es ab und hak ab, was du gelernt hast.": "كل بطاقات تعريف الأخطاء في صفحة واحدة. اطبعه، ضعه في الملف، وضع علامة على ما تعلّمته.",
+ "Laute Fehler: Meldung, was los ist, so reparierst du": "الأخطاء الصاخبة: الرسالة، ما المشكلة، كيف تصلحها",
+ "Stille Fehler: falsch und richtig an einer Beispieltabelle": "الأخطاء الصامتة: الخطأ والصواب في جدول مثال",
+ "Detektiv-Tricks und Merke": "حيل المحقّق وMerke (تذكّر)"
 }

@@ -18,8 +18,6 @@
  "Die Spaltenbuchstaben zählen mit. Jede Spalte rechnet mit ihren eigenen Zahlen.": "<strong>حروف الأعمدة</strong> تتغيّر معها. كل عمود يحسب بأرقامه الخاصة.",
  "Fachwort: So ein mitzählender Bezug heißt relativer Bezug.": "المصطلح: المرجع الذي يتغيّر معها يسمّى <strong>relativer Bezug</strong> (مرجع نسبي).",
  "Ausfüllkästchen: das kleine Quadrat unten rechts an der markierten Zelle.": "<strong>Ausfüllkästchen</strong> (مقبض التعبئة): المربّع الصغير أسفل يمين الخلية المحدّدة.",
- "Nach rechts ziehen: Die Buchstaben zählen mit. =SUMME(B5:B8) wird zu =SUMME(C5:C8).": "السحب <strong>إلى اليمين</strong>: الحروف تتغيّر معها. <code>=SUMME(B5:B8)</code> تصبح <code>=SUMME(C5:C8)</code>.",
- "Das heißt relativer Bezug: Jede Zeile rechnet mit ihren eigenen Zahlen.": "هذا يسمّى <strong>relativer Bezug</strong> (مرجع نسبي): كل صف يحسب بأرقامه الخاصة.",
  "Darum immer Zellen statt Zahlen in die Formel schreiben!": "لذلك تكتب دائمًا <strong>خلايا بدل أرقام</strong> في الصيغة!",
  "Calc füllt aus … schau auf Spalte D!": "Calc يعبّئ … انظر إلى العمود D!",
  "✔ Richtig vorhergesagt!": "✔ توقّع صحيح!",
@@ -41,8 +39,6 @@
  "Vorsicht, Zwischenzeile! Ziehst du über eine Überschrift hinweg, landet die Formel auch dort. Lösch sie dort wieder (Entf).": "<strong>انتبه، صف فاصل!</strong> إذا سحبت فوق عنوان، تصل الصيغة إليه أيضًا. احذفها من هناك (<kbd>Entf</kbd> = Delete).",
  "Calc zählt auch Wörter und Daten": "Calc يعدّ الكلمات والتواريخ أيضًا",
  "Das Ausfüllkästchen kann mehr als Formeln kopieren. Rate, was Calc daraus macht:": "مقبض التعبئة يستطيع أكثر من نسخ الصيغ. خمّن ماذا يصنع Calc من ذلك:",
- "Calc setzt auch Reihen fort: Montag → Dienstag, Januar → Februar, 10 und 20 → 30.": "Calc يكمل السلاسل أيضًا: Montag → Dienstag (الاثنين → الثلاثاء)، Januar → Februar، 10 و 20 → 30.",
- "Probe: Die Gesamtsumme auf zwei Wegen rechnen. Gleich? Dann stimmt alles.": "<strong>التحقّق:</strong> احسب المجموع الكلي بطريقتين. متساويان؟ إذن كل شيء صحيح.",
  "ODS Üben: Ausfüll-Orakelk8-04-ausfuellen-mehr-ausfuell-orakel.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: عرّاف التعبئة</strong><small>k8-04-ausfuellen-mehr-ausfuell-orakel.ods</small></span>",
  "ODS Üben: Zwischenzeilenk8-04-ausfuellen-mehr-zwischenzeilen.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: الصفوف الفاصلة</strong><small>k8-04-ausfuellen-mehr-zwischenzeilen.ods</small></span>",
  "ODS Üben: Wie kalt ist Bayern?k8-04-ausfuellen-mehr-wetter-bayern.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: ما مدى برودة بافاريا؟</strong><small>k8-04-ausfuellen-mehr-wetter-bayern.ods</small></span>",
@@ -139,5 +135,7 @@
  "Die Ergebnisse im Kopf rechnen und eintippen": "حساب النتائج في الرأس وكتابتها",
  "Einmal schreiben, dann ziehen: weniger tippen, weniger Fehler.": "اكتب مرة واحدة، ثم اسحب: كتابة أقل، أخطاء أقل.",
  "Es kommen noch 2 Pizzen dazu: 7 statt 5. Schau auf D4 und auf die Summe in D7.": "تُضاف بيتزاتان: 7 بدل 5. انظر إلى D4 وإلى المجموع في D7.",
- "B4 ist geändert. D4 und die Summe rechnen von selbst neu. 🎉": "تم تغيير B4. ‏D4 والمجموع يُعاد حسابهما وحدهما. 🎉"
+ "B4 ist geändert. D4 und die Summe rechnen von selbst neu. 🎉": "تم تغيير B4. ‏D4 والمجموع يُعاد حسابهما وحدهما. 🎉",
+ "Alles zu Ausfüllen und $ auf einer Seite – für diese und die nächste Lektion. Druck es aus, heft es ab und hak ab, was du gelernt hast.": "كل شيء عن التعبئة و$ في صفحة واحدة – لهذا الدرس والدرس القادم. اطبعه، ضعه في الملف، وضع علامة على ما تعلّمته.",
+ "Heute neu: Abschnitt ① Formeln ausfüllen. Abschnitt ② lernst du in der nächsten Stunde.": "<strong>جديد اليوم: القسم ① Formeln ausfüllen (تعبئة الصيغ).</strong> القسم ② تتعلّمه في الحصة القادمة."
 }

@@ -19,7 +19,6 @@
  "Klick in der Formel auf B2.": "Dans la formule, clique sur <code>B2</code>.",
  "Drück Umschalt + F4.": "Appuie sur <kbd>Umschalt</kbd> (Maj) + <kbd>F4</kbd>.",
  "Auf manchen Laptops: zusätzlich Fn drücken. Du kannst das $ auch selbst tippen: Umschalt + 4.": "Sur certains ordinateurs portables : appuie aussi sur <kbd>Fn</kbd>. Tu peux aussi taper le <code>$</code> toi-même : <kbd>Umschalt</kbd> (Maj) + <kbd>4</kbd>.",
- "Beim Ausfüllen wandern Zellbezüge mit: Aus B5 wird B6, B7, … Das ist ein relativer Bezug.": "Pendant la recopie, les références de cellules se déplacent : <code>B5</code> devient <code>B6</code>, <code>B7</code>, … C'est une <strong>relativer Bezug</strong> (référence relative).",
  "Ein $ hält fest: $B$2 bleibt beim Ausfüllen immer B2. Das ist ein absoluter Bezug.": "Un <code>$</code> fixe : <code>$B$2</code> reste toujours B2 pendant la recopie. C'est une <strong>absoluter Bezug</strong> (référence absolue).",
  "Schnell gesetzt: In der Formel auf den Bezug klicken und Umschalt + F4 drücken.": "Vite fait : clique sur la référence dans la formule et appuie sur <kbd>Umschalt</kbd> (Maj) + <kbd>F4</kbd>.",
  "Faustregel: Zeigt die Formel auf EINE feste Zelle (Preis, Lohn, Anzahl …), braucht sie ein $.": "<strong>Règle d'or :</strong> si la formule renvoie à UNE cellule fixe (prix, salaire, nombre …), il lui faut un <code>$</code>.",
@@ -51,7 +50,6 @@
  "In LibreOffice Calc ist es Umschalt+F4.": "Dans LibreOffice Calc, c'est Umschalt (Maj) + F4.",
  "66,00 € (6 × 11 €)": "66,00 € (6 × 11 €)",
  "Profi-Trick: ein Name statt $. Klick B2 an, tipp oben links ins Namenfeld Lohn und drück Enter. Jetzt geht auch =B5*Lohn. Ein Name bleibt beim Ausfüllen immer fest.": "<strong>Astuce de pro : un nom au lieu du $.</strong> Clique sur B2, tape <code>Lohn</code> (salaire) dans le <strong>Namenfeld</strong> (zone de nom) en haut à gauche et appuie sur <kbd>Enter</kbd>. Maintenant <code>=B5*Lohn</code> marche aussi. Un nom reste toujours fixe quand on recopie.",
- "Profi-Trick: Eine Zelle im Namenfeld benennen, z. B. Lohn. Ein Name bleibt beim Ausfüllen fest.": "Astuce de pro : nommer une cellule dans le <strong>Namenfeld</strong> (zone de nom), par ex. <code>Lohn</code>. Un nom reste fixe quand on recopie.",
  "ODS Üben: Steuer-Schalterk8-05-absolute-bezuege-mehr-steuer-schalter.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben : L'interrupteur de TVA</strong><small>k8-05-absolute-bezuege-mehr-steuer-schalter.ods</small></span>",
  "ODS Üben: Prämie verteilenk8-05-absolute-bezuege-mehr-praemie.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben : Répartir la prime</strong><small>k8-05-absolute-bezuege-mehr-praemie.ods</small></span>",
  "ODS ★ Expedition: Gemischte Bezügek8-05-absolute-bezuege-expedition.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>★ Expedition : Références mixtes</strong><small>k8-05-absolute-bezuege-expedition.ods</small></span>",
@@ -114,5 +112,7 @@
  "2 Die Lösung: das $-Zeichen 6 Min": "<span class=\"step-no\">2</span> La solution : le signe $ <span class=\"chip\">6 min</span>",
  "Lena bekommt mehr Lohn: 12,50 €. Sie ändert nur B2. Schau auf Spalte C!": "Lena reçoit un meilleur salaire : 12,50 €. Elle change seulement B2. Regarde la colonne C !",
  "Nur B2 geändert – alle Tage rechnen neu. 🎉": "Seulement B2 modifiée – tous les jours sont recalculés. 🎉",
- "ODS Üben: Jahr für Jahrk8-05-absolute-bezuege-mehr-jahr-fuer-jahr.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben : Année après année</strong><small>k8-05-absolute-bezuege-mehr-jahr-fuer-jahr.ods</small></span>"
+ "ODS Üben: Jahr für Jahrk8-05-absolute-bezuege-mehr-jahr-fuer-jahr.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben : Année après année</strong><small>k8-05-absolute-bezuege-mehr-jahr-fuer-jahr.ods</small></span>",
+ "Alles zu Ausfüllen und $ auf einer Seite – für diese und die letzte Lektion. Druck es aus, heft es ab und hak ab, was du gelernt hast.": "Tout sur le remplissage et le $ sur une page – pour cette leçon et la précédente. Imprime-le, range-le dans ton classeur et coche ce que tu as appris.",
+ "Heute neu: Abschnitt ② Der Anker $. Jetzt ist dein Ratgeber komplett.": "<strong>Nouveau aujourd'hui : partie ② Der Anker $ (l'ancre $).</strong> Maintenant, ton guide est complet."
 }

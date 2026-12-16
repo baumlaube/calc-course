@@ -19,7 +19,6 @@
  "Klick in der Formel auf B2.": "În formulă, dă clic pe <code>B2</code>.",
  "Drück Umschalt + F4.": "Apasă <kbd>Umschalt</kbd> (Shift) + <kbd>F4</kbd>.",
  "Auf manchen Laptops: zusätzlich Fn drücken. Du kannst das $ auch selbst tippen: Umschalt + 4.": "Pe unele laptopuri: apasă și <kbd>Fn</kbd>. Poți scrie și singur semnul <code>$</code>: <kbd>Umschalt</kbd> (Shift) + <kbd>4</kbd>.",
- "Beim Ausfüllen wandern Zellbezüge mit: Aus B5 wird B6, B7, … Das ist ein relativer Bezug.": "La umplere, referințele la celule se mută: <code>B5</code> devine <code>B6</code>, <code>B7</code>, … Aceasta e o <strong>relativer Bezug</strong> (referință relativă).",
  "Ein $ hält fest: $B$2 bleibt beim Ausfüllen immer B2. Das ist ein absoluter Bezug.": "Un <code>$</code> o ține pe loc: <code>$B$2</code> rămâne mereu B2 la umplere. Aceasta e o <strong>absoluter Bezug</strong> (referință absolută).",
  "Schnell gesetzt: In der Formel auf den Bezug klicken und Umschalt + F4 drücken.": "Calea rapidă: dă clic pe referința din formulă și apasă <kbd>Umschalt</kbd> (Shift) + <kbd>F4</kbd>.",
  "Faustregel: Zeigt die Formel auf EINE feste Zelle (Preis, Lohn, Anzahl …), braucht sie ein $.": "<strong>Regulă practică:</strong> Dacă formula arată spre O SINGURĂ celulă fixă (preț, salariu, număr …), are nevoie de <code>$</code>.",
@@ -51,7 +50,6 @@
  "In LibreOffice Calc ist es Umschalt+F4.": "În LibreOffice Calc e Umschalt (Shift) + F4.",
  "66,00 € (6 × 11 €)": "66,00 € (6 × 11 €)",
  "Profi-Trick: ein Name statt $. Klick B2 an, tipp oben links ins Namenfeld Lohn und drück Enter. Jetzt geht auch =B5*Lohn. Ein Name bleibt beim Ausfüllen immer fest.": "<strong>Truc de profesionist: un nume în loc de $.</strong> Dă clic pe B2, scrie sus în stânga în <strong>Namenfeld</strong> (caseta de nume) <code>Lohn</code> (salariu) și apasă <kbd>Enter</kbd>. Acum merge și <code>=B5*Lohn</code>. Un nume rămâne mereu fix la umplere.",
- "Profi-Trick: Eine Zelle im Namenfeld benennen, z. B. Lohn. Ein Name bleibt beim Ausfüllen fest.": "Truc de profesionist: dă un nume unei celule în <strong>Namenfeld</strong> (caseta de nume), de ex. <code>Lohn</code>. Numele rămâne fix la umplere.",
  "ODS Üben: Steuer-Schalterk8-05-absolute-bezuege-mehr-steuer-schalter.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: Comutatorul de taxă</strong><small>k8-05-absolute-bezuege-mehr-steuer-schalter.ods</small></span>",
  "ODS Üben: Prämie verteilenk8-05-absolute-bezuege-mehr-praemie.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: Împărțirea primei</strong><small>k8-05-absolute-bezuege-mehr-praemie.ods</small></span>",
  "ODS ★ Expedition: Gemischte Bezügek8-05-absolute-bezuege-expedition.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>★ Expedition: Referințe mixte</strong><small>k8-05-absolute-bezuege-expedition.ods</small></span>",
@@ -114,5 +112,7 @@
  "2 Die Lösung: das $-Zeichen 6 Min": "<span class=\"step-no\">2</span> Soluția: semnul $ <span class=\"chip\">6 min</span>",
  "Lena bekommt mehr Lohn: 12,50 €. Sie ändert nur B2. Schau auf Spalte C!": "Lena primește un salariu mai mare: 12,50 €. Ea schimbă doar B2. Uită-te la coloana C!",
  "Nur B2 geändert – alle Tage rechnen neu. 🎉": "Doar B2 schimbată – toate zilele se recalculează. 🎉",
- "ODS Üben: Jahr für Jahrk8-05-absolute-bezuege-mehr-jahr-fuer-jahr.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: An de an</strong><small>k8-05-absolute-bezuege-mehr-jahr-fuer-jahr.ods</small></span>"
+ "ODS Üben: Jahr für Jahrk8-05-absolute-bezuege-mehr-jahr-fuer-jahr.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: An de an</strong><small>k8-05-absolute-bezuege-mehr-jahr-fuer-jahr.ods</small></span>",
+ "Alles zu Ausfüllen und $ auf einer Seite – für diese und die letzte Lektion. Druck es aus, heft es ab und hak ab, was du gelernt hast.": "Totul despre completare și $ pe o pagină – pentru lecția aceasta și cea trecută. Tipărește-l, pune-l la dosar și bifează ce ai învățat.",
+ "Heute neu: Abschnitt ② Der Anker $. Jetzt ist dein Ratgeber komplett.": "<strong>Nou azi: secțiunea ② Der Anker $ (ancora $).</strong> Acum ghidul tău e complet."
 }

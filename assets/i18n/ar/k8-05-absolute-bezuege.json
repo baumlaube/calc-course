@@ -19,7 +19,6 @@
  "Klick in der Formel auf B2.": "في الصيغة، انقر على <code>B2</code>.",
  "Drück Umschalt + F4.": "اضغط <kbd>Umschalt</kbd> (Shift) + <kbd>F4</kbd>.",
  "Auf manchen Laptops: zusätzlich Fn drücken. Du kannst das $ auch selbst tippen: Umschalt + 4.": "في بعض الحواسيب المحمولة: اضغط أيضًا <kbd>Fn</kbd>. يمكنك أيضًا أن تكتب <code>$</code> بنفسك: <kbd>Umschalt</kbd> (Shift) + <kbd>4</kbd>.",
- "Beim Ausfüllen wandern Zellbezüge mit: Aus B5 wird B6, B7, … Das ist ein relativer Bezug.": "عند التعبئة تنتقل مراجع الخلايا معها: <code>B5</code> تصبح <code>B6</code>، <code>B7</code>، … هذا <strong>relativer Bezug</strong> (مرجع نسبي).",
  "Ein $ hält fest: $B$2 bleibt beim Ausfüllen immer B2. Das ist ein absoluter Bezug.": "الـ <code>$</code> تُثبّته: <code>$B$2</code> تبقى دائمًا B2 عند التعبئة. هذا <strong>absoluter Bezug</strong> (مرجع مطلق).",
  "Schnell gesetzt: In der Formel auf den Bezug klicken und Umschalt + F4 drücken.": "الطريقة السريعة: انقر على المرجع في الصيغة واضغط <kbd>Umschalt</kbd> (Shift) + <kbd>F4</kbd>.",
  "Faustregel: Zeigt die Formel auf EINE feste Zelle (Preis, Lohn, Anzahl …), braucht sie ein $.": "<strong>قاعدة سهلة:</strong> إذا كانت الصيغة تشير إلى خلية ثابتة واحدة (سعر، أجر، عدد …)، فهي تحتاج <code>$</code>.",
@@ -51,7 +50,6 @@
  "In LibreOffice Calc ist es Umschalt+F4.": "في LibreOffice Calc هي Umschalt (Shift) + F4.",
  "66,00 € (6 × 11 €)": "66,00 € (6 × 11 €)",
  "Profi-Trick: ein Name statt $. Klick B2 an, tipp oben links ins Namenfeld Lohn und drück Enter. Jetzt geht auch =B5*Lohn. Ein Name bleibt beim Ausfüllen immer fest.": "<strong>حيلة المحترفين: اسم بدل $.</strong> انقر B2، اكتب في <strong>Namenfeld</strong> (مربع الاسم) أعلى اليسار <code>Lohn</code> (الأجر) واضغط <kbd>Enter</kbd>. الآن تعمل <code>=B5*Lohn</code> أيضًا. الاسم يبقى ثابتًا دائمًا عند التعبئة.",
- "Profi-Trick: Eine Zelle im Namenfeld benennen, z. B. Lohn. Ein Name bleibt beim Ausfüllen fest.": "حيلة المحترفين: سمِّ خلية في <strong>Namenfeld</strong> (مربع الاسم)، مثل <code>Lohn</code>. الاسم يبقى ثابتًا عند التعبئة.",
  "ODS Üben: Steuer-Schalterk8-05-absolute-bezuege-mehr-steuer-schalter.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: مفتاح الضريبة</strong><small>k8-05-absolute-bezuege-mehr-steuer-schalter.ods</small></span>",
  "ODS Üben: Prämie verteilenk8-05-absolute-bezuege-mehr-praemie.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: توزيع المكافأة</strong><small>k8-05-absolute-bezuege-mehr-praemie.ods</small></span>",
  "ODS ★ Expedition: Gemischte Bezügek8-05-absolute-bezuege-expedition.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>★ Expedition: المراجع المختلطة</strong><small>k8-05-absolute-bezuege-expedition.ods</small></span>",
@@ -114,5 +112,7 @@
  "2 Die Lösung: das $-Zeichen 6 Min": "<span class=\"step-no\">2</span> الحل: علامة $ <span class=\"chip\">6 د</span>",
  "Lena bekommt mehr Lohn: 12,50 €. Sie ändert nur B2. Schau auf Spalte C!": "لينا تحصل على أجر أعلى: 12,50 €. هي تغيّر B2 فقط. انظر إلى العمود C!",
  "Nur B2 geändert – alle Tage rechnen neu. 🎉": "تم تغيير B2 فقط – كل الأيام يُعاد حسابها. 🎉",
- "ODS Üben: Jahr für Jahrk8-05-absolute-bezuege-mehr-jahr-fuer-jahr.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: سنة بعد سنة</strong><small>k8-05-absolute-bezuege-mehr-jahr-fuer-jahr.ods</small></span>"
+ "ODS Üben: Jahr für Jahrk8-05-absolute-bezuege-mehr-jahr-fuer-jahr.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: سنة بعد سنة</strong><small>k8-05-absolute-bezuege-mehr-jahr-fuer-jahr.ods</small></span>",
+ "Alles zu Ausfüllen und $ auf einer Seite – für diese und die letzte Lektion. Druck es aus, heft es ab und hak ab, was du gelernt hast.": "كل شيء عن التعبئة و$ في صفحة واحدة – لهذا الدرس والدرس السابق. اطبعه، ضعه في الملف، وضع علامة على ما تعلّمته.",
+ "Heute neu: Abschnitt ② Der Anker $. Jetzt ist dein Ratgeber komplett.": "<strong>جديد اليوم: القسم ② Der Anker $ (المرساة $).</strong> الآن دليلك كامل."
 }

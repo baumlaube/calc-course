@@ -21,11 +21,7 @@
  "Calc zählt auch Wörter und Daten": "Calc broji i riječi i datume",
  "Das Ausfüllkästchen kann mehr als Formeln kopieren. Rate, was Calc daraus macht:": "Kvadratić za popunjavanje (Ausfüllkästchen) može više nego kopirati formule. Pogodi šta Calc od toga napravi:",
  "Ausfüllkästchen: das kleine Quadrat unten rechts an der markierten Zelle.": "<strong>Ausfüllkästchen (kvadratić za popunjavanje):</strong> mali kvadrat dolje desno na označenoj ćeliji.",
- "Nach rechts ziehen: Die Buchstaben zählen mit. =SUMME(B5:B8) wird zu =SUMME(C5:C8).": "Povlačenje <strong>udesno</strong>: slova broje dalje. <code>=SUMME(B5:B8)</code> postaje <code>=SUMME(C5:C8)</code>.",
- "Das heißt relativer Bezug: Jede Zeile rechnet mit ihren eigenen Zahlen.": "To se zove <strong>relativer Bezug</strong> (relativna referenca): svaki red računa sa svojim brojevima.",
  "Darum immer Zellen statt Zahlen in die Formel schreiben!": "Zato u formulu uvijek piši <strong>ćelije umjesto brojeva</strong>!",
- "Calc setzt auch Reihen fort: Montag → Dienstag, Januar → Februar, 10 und 20 → 30.": "Calc nastavlja i nizove: Montag → Dienstag (ponedjeljak → utorak), Januar → Februar, 10 i 20 → 30.",
- "Probe: Die Gesamtsumme auf zwei Wegen rechnen. Gleich? Dann stimmt alles.": "<strong>Provjera:</strong> izračunaj ukupni zbir na dva načina. Isto? Onda je sve tačno.",
  "ODS Üben: Ausfüll-Orakelk8-04-ausfuellen-mehr-ausfuell-orakel.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: proročište popunjavanja</strong><small>k8-04-ausfuellen-mehr-ausfuell-orakel.ods</small></span>",
  "ODS Üben: Zwischenzeilenk8-04-ausfuellen-mehr-zwischenzeilen.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: međuredovi</strong><small>k8-04-ausfuellen-mehr-zwischenzeilen.ods</small></span>",
  "ODS Üben: Wie kalt ist Bayern?k8-04-ausfuellen-mehr-wetter-bayern.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: Koliko je hladno u Bavarskoj?</strong><small>k8-04-ausfuellen-mehr-wetter-bayern.ods</small></span>",
@@ -139,5 +135,7 @@
  "Die Ergebnisse im Kopf rechnen und eintippen": "Rezultate izračunati napamet i ukucati",
  "Einmal schreiben, dann ziehen: weniger tippen, weniger Fehler.": "Jednom napiši, onda povuci: manje kucanja, manje grešaka.",
  "Es kommen noch 2 Pizzen dazu: 7 statt 5. Schau auf D4 und auf die Summe in D7.": "Dolaze još 2 pice: 7 umjesto 5. Pogledaj D4 i zbir u D7.",
- "B4 ist geändert. D4 und die Summe rechnen von selbst neu. 🎉": "B4 je promijenjena. D4 i zbir sami ponovo računaju. 🎉"
+ "B4 ist geändert. D4 und die Summe rechnen von selbst neu. 🎉": "B4 je promijenjena. D4 i zbir sami ponovo računaju. 🎉",
+ "Alles zu Ausfüllen und $ auf einer Seite – für diese und die nächste Lektion. Druck es aus, heft es ab und hak ab, was du gelernt hast.": "Sve o popunjavanju i $ na jednoj stranici – za ovu i sljedeću lekciju. Odštampaj, stavi u fasciklu i označi šta si naučio/naučila.",
+ "Heute neu: Abschnitt ① Formeln ausfüllen. Abschnitt ② lernst du in der nächsten Stunde.": "<strong>Danas novo: dio ① Formeln ausfüllen (popunjavanje formula).</strong> Dio ② učiš na sljedećem času."
 }

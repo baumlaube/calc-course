@@ -18,8 +18,6 @@
  "Die Spaltenbuchstaben zählen mit. Jede Spalte rechnet mit ihren eigenen Zahlen.": "<strong>Litery kolumn</strong> przesuwają się razem. Każda kolumna liczy swoimi liczbami.",
  "Fachwort: So ein mitzählender Bezug heißt relativer Bezug.": "Termin fachowy: odwołanie, które się przesuwa, nazywa się <strong>relativer Bezug</strong> (odwołanie względne).",
  "Ausfüllkästchen: das kleine Quadrat unten rechts an der markierten Zelle.": "<strong>Ausfüllkästchen</strong> (uchwyt wypełniania): mały kwadrat w prawym dolnym rogu zaznaczonej komórki.",
- "Nach rechts ziehen: Die Buchstaben zählen mit. =SUMME(B5:B8) wird zu =SUMME(C5:C8).": "Przeciąganie <strong>w prawo</strong>: litery się przesuwają. <code>=SUMME(B5:B8)</code> staje się <code>=SUMME(C5:C8)</code>.",
- "Das heißt relativer Bezug: Jede Zeile rechnet mit ihren eigenen Zahlen.": "To się nazywa <strong>relativer Bezug</strong> (odwołanie względne): każdy wiersz liczy swoimi liczbami.",
  "Darum immer Zellen statt Zahlen in die Formel schreiben!": "Dlatego zawsze wpisujesz do formuły <strong>komórki zamiast liczb</strong>!",
  "Calc füllt aus … schau auf Spalte D!": "Calc wypełnia … spójrz na kolumnę D!",
  "✔ Richtig vorhergesagt!": "✔ Dobre przewidywanie!",
@@ -41,8 +39,6 @@
  "Vorsicht, Zwischenzeile! Ziehst du über eine Überschrift hinweg, landet die Formel auch dort. Lösch sie dort wieder (Entf).": "<strong>Uwaga, wiersz pośredni!</strong> Jeśli przeciągniesz przez nagłówek, formuła trafi i tam. Usuń ją stamtąd (<kbd>Entf</kbd>).",
  "Calc zählt auch Wörter und Daten": "Calc liczy też słowa i daty",
  "Das Ausfüllkästchen kann mehr als Formeln kopieren. Rate, was Calc daraus macht:": "Uchwyt wypełniania potrafi więcej niż kopiować formuły. Zgadnij, co Calc z tego zrobi:",
- "Calc setzt auch Reihen fort: Montag → Dienstag, Januar → Februar, 10 und 20 → 30.": "Calc kontynuuje też serie: Montag → Dienstag (poniedziałek → wtorek), Januar → Februar, 10 i 20 → 30.",
- "Probe: Die Gesamtsumme auf zwei Wegen rechnen. Gleich? Dann stimmt alles.": "<strong>Sprawdzenie:</strong> Policz sumę całkowitą na dwa sposoby. To samo? Więc wszystko się zgadza.",
  "ODS Üben: Ausfüll-Orakelk8-04-ausfuellen-mehr-ausfuell-orakel.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: Wyrocznia wypełniania</strong><small>k8-04-ausfuellen-mehr-ausfuell-orakel.ods</small></span>",
  "ODS Üben: Zwischenzeilenk8-04-ausfuellen-mehr-zwischenzeilen.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: Wiersze pośrednie</strong><small>k8-04-ausfuellen-mehr-zwischenzeilen.ods</small></span>",
  "ODS Üben: Wie kalt ist Bayern?k8-04-ausfuellen-mehr-wetter-bayern.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: Jak zimno jest w Bawarii?</strong><small>k8-04-ausfuellen-mehr-wetter-bayern.ods</small></span>",
@@ -139,5 +135,7 @@
  "Die Ergebnisse im Kopf rechnen und eintippen": "Policzyć wyniki w głowie i wpisać",
  "Einmal schreiben, dann ziehen: weniger tippen, weniger Fehler.": "Napisz raz, potem przeciągnij: mniej pisania, mniej błędów.",
  "Es kommen noch 2 Pizzen dazu: 7 statt 5. Schau auf D4 und auf die Summe in D7.": "Dochodzą jeszcze 2 pizze: 7 zamiast 5. Patrz na D4 i na sumę w D7.",
- "B4 ist geändert. D4 und die Summe rechnen von selbst neu. 🎉": "B4 zmieniona. D4 i suma same przeliczają się od nowa. 🎉"
+ "B4 ist geändert. D4 und die Summe rechnen von selbst neu. 🎉": "B4 zmieniona. D4 i suma same przeliczają się od nowa. 🎉",
+ "Alles zu Ausfüllen und $ auf einer Seite – für diese und die nächste Lektion. Druck es aus, heft es ab und hak ab, was du gelernt hast.": "Wszystko o wypełnianiu i $ na jednej stronie – dla tej i następnej lekcji. Wydrukuj, wepnij do segregatora i odhaczaj, czego się nauczyłeś/nauczyłaś.",
+ "Heute neu: Abschnitt ① Formeln ausfüllen. Abschnitt ② lernst du in der nächsten Stunde.": "<strong>Dziś nowe: część ① Formeln ausfüllen (wypełnianie formuł).</strong> Część ② poznasz na następnej lekcji."
 }

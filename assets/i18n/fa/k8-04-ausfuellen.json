@@ -18,8 +18,6 @@
  "Die Spaltenbuchstaben zählen mit. Jede Spalte rechnet mit ihren eigenen Zahlen.": "<strong>حرف‌های ستون</strong> با آن جلو می‌روند. هر ستون با عددهای خودش حساب می‌کند.",
  "Fachwort: So ein mitzählender Bezug heißt relativer Bezug.": "اصطلاح فنی: ارجاعی که با آن جلو می‌رود <strong>relativer Bezug</strong> (ارجاع نسبی) نام دارد.",
  "Ausfüllkästchen: das kleine Quadrat unten rechts an der markierten Zelle.": "<strong>Ausfüllkästchen</strong> (دستگیرهٔ پر کردن): مربع کوچک پایین سمت راست خانهٔ انتخاب‌شده.",
- "Nach rechts ziehen: Die Buchstaben zählen mit. =SUMME(B5:B8) wird zu =SUMME(C5:C8).": "کشیدن به <strong>راست</strong>: حرف‌ها جلو می‌روند. <code>=SUMME(B5:B8)</code> می‌شود <code>=SUMME(C5:C8)</code>.",
- "Das heißt relativer Bezug: Jede Zeile rechnet mit ihren eigenen Zahlen.": "به این <strong>relativer Bezug</strong> (ارجاع نسبی) می‌گویند: هر ردیف با عددهای خودش حساب می‌کند.",
  "Darum immer Zellen statt Zahlen in die Formel schreiben!": "برای همین همیشه در فرمول <strong>خانه به جای عدد</strong> می‌نویسی!",
  "Calc füllt aus … schau auf Spalte D!": "Calc دارد پر می‌کند … به ستون D نگاه کن!",
  "✔ Richtig vorhergesagt!": "✔ پیش‌بینی درست!",
@@ -41,8 +39,6 @@
  "Vorsicht, Zwischenzeile! Ziehst du über eine Überschrift hinweg, landet die Formel auch dort. Lösch sie dort wieder (Entf).": "<strong>مواظب باش، سطر میانی!</strong> اگر از روی یک عنوان بکشی، فرمول آن‌جا هم می‌رود. دوباره آن را آن‌جا پاک کن (<kbd>Entf</kbd>).",
  "Calc zählt auch Wörter und Daten": "Calc کلمه‌ها و تاریخ‌ها را هم می‌شمارد",
  "Das Ausfüllkästchen kann mehr als Formeln kopieren. Rate, was Calc daraus macht:": "دستگیره پر کردن بیشتر از کپی کردن فرمول بلد است. حدس بزن Calc از این چه می‌سازد:",
- "Calc setzt auch Reihen fort: Montag → Dienstag, Januar → Februar, 10 und 20 → 30.": "Calc سری‌ها را هم ادامه می‌دهد: Montag → Dienstag (دوشنبه → سه‌شنبه)، Januar → Februar، 10 و 20 → 30.",
- "Probe: Die Gesamtsumme auf zwei Wegen rechnen. Gleich? Dann stimmt alles.": "<strong>بررسی:</strong> جمع کل را از دو راه حساب کن. برابر است؟ پس همه چیز درست است.",
  "ODS Üben: Ausfüll-Orakelk8-04-ausfuellen-mehr-ausfuell-orakel.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: پیشگوی پر کردن</strong><small>k8-04-ausfuellen-mehr-ausfuell-orakel.ods</small></span>",
  "ODS Üben: Zwischenzeilenk8-04-ausfuellen-mehr-zwischenzeilen.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: سطرهای میانی</strong><small>k8-04-ausfuellen-mehr-zwischenzeilen.ods</small></span>",
  "ODS Üben: Wie kalt ist Bayern?k8-04-ausfuellen-mehr-wetter-bayern.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: بایرن چقدر سرد است؟</strong><small>k8-04-ausfuellen-mehr-wetter-bayern.ods</small></span>",
@@ -139,5 +135,7 @@
  "Die Ergebnisse im Kopf rechnen und eintippen": "نتیجه‌ها را در ذهن حساب کردن و تایپ کردن",
  "Einmal schreiben, dann ziehen: weniger tippen, weniger Fehler.": "یک بار بنویس، بعد بکش: تایپ کمتر، اشتباه کمتر.",
  "Es kommen noch 2 Pizzen dazu: 7 statt 5. Schau auf D4 und auf die Summe in D7.": "2 پیتزای دیگر اضافه می‌شود: 7 به جای 5. به D4 و به جمع در D7 نگاه کن.",
- "B4 ist geändert. D4 und die Summe rechnen von selbst neu. 🎉": "B4 تغییر کرد. D4 و جمع خودشان دوباره حساب می‌شوند. 🎉"
+ "B4 ist geändert. D4 und die Summe rechnen von selbst neu. 🎉": "B4 تغییر کرد. D4 و جمع خودشان دوباره حساب می‌شوند. 🎉",
+ "Alles zu Ausfüllen und $ auf einer Seite – für diese und die nächste Lektion. Druck es aus, heft es ab und hak ab, was du gelernt hast.": "همه چیز درباره پر کردن و $ در یک صفحه – برای این درس و درس بعدی. چاپش کن، در پوشه‌ات بگذار و چیزهایی را که یاد گرفتی تیک بزن.",
+ "Heute neu: Abschnitt ① Formeln ausfüllen. Abschnitt ② lernst du in der nächsten Stunde.": "<strong>امروز جدید: بخش ① Formeln ausfüllen (پر کردن فرمول‌ها).</strong> بخش ② را در جلسهٔ بعد یاد می‌گیری."
 }

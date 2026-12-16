@@ -24,8 +24,6 @@
  "Einen Wert testweise ändern. Rechnet alles mit?": "Change une valeur pour tester. Tout se recalcule ?",
  "Ansicht → Formel anzeigen zeigt alle Formeln auf einmal.": "<strong>Ansicht → Formel anzeigen</strong> (Affichage → Afficher la formule) montre toutes les formules à la fois.",
  "Die Kiosk-Abrechnung ist voller Fehler. Repariere die gelben Zellen, bis nichts mehr rot leuchtet. Verkauft wurde an 2 Tagen.": "Le tableau des ventes du kiosque est plein d'erreurs. Répare les cellules jaunes jusqu'à ce que plus rien ne soit rouge. Ils ont vendu pendant <strong>2 jours</strong>.",
- "Laute Fehler zeigt Calc an: ### Spalte zu schmal · #WERT! mit Text gerechnet · #DIV/0! durch 0 geteilt · #NAME? Tippfehler.": "Les <strong>erreurs bruyantes</strong>, Calc les montre : <code>###</code> colonne trop étroite · <code>#WERT!</code> calcul avec du texte · <code>#DIV/0!</code> division par 0 · <code>#NAME?</code> faute de frappe.",
- "Detektiv-Tricks: Formel lesen · Wert testweise ändern · Ansicht → Formel anzeigen.": "Astuces de détective : lire la formule · changer une valeur pour tester · <strong>Ansicht → Formel anzeigen</strong> (Affichage → Afficher la formule).",
  "Die Formel selbst ist richtig – es fehlt nur eine Zahl.": "La formule elle-même est juste – il manque seulement un nombre.",
  "🏆 Alle vier Fehler repariert! Der Kiosk hat 106,00 € eingenommen, also 53,00 € pro Tag.": "🏆 Les quatre erreurs sont réparées ! Le kiosque a encaissé 106,00 €, soit 53,00 € par jour.",
  "Eine Zelle zeigt #DIV/0!. Was ist passiert?": "Une cellule affiche <code>#DIV/0!</code>. Que s'est-il passé ?",
@@ -46,7 +44,6 @@
  "Eine Zahl wurde gezogen. Calc zählt dann hoch.": "Un nombre a été tiré. Calc compte alors vers le haut.",
  "Nur Formeln ziehen. Zahlen kopieren.": "Ne fais glisser que des formules. Copie les nombres.",
  "Aus still wird laut: Wandert ein Bezug ohne $ auf eine leere Zelle oder auf Text, zeigt Calc weiter unten #DIV/0! oder #WERT!. Der Fehler steckt dann oben in der ersten Formel.": "<strong>Le silencieux devient bruyant :</strong> si une référence sans <code>$</code> glisse sur une cellule vide ou sur du texte, Calc affiche plus bas <code>#DIV/0!</code> ou <code>#WERT!</code>. L'erreur est alors en haut, dans la première formule.",
- "Stille Fehler zeigt Calc nicht an: getippte Zahlen, fehlendes $, Bereich zu kurz oder zu groß.": "Calc n'affiche pas les <strong>erreurs silencieuses</strong> : nombres tapés, <code>$</code> manquant, plage trop courte ou trop grande.",
  "ODS Üben: Waffelverkaufk9-01-fehlerdetektiv-mehr-waffelverkauf.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben : Vente de gaufres</strong><small>k9-01-fehlerdetektiv-mehr-waffelverkauf.ods</small></span>",
  "ODS Üben: Fehlersuche bei Maxk9-01-fehlerdetektiv-mehr-fehlersuche.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben : Les erreurs de Max</strong><small>k9-01-fehlerdetektiv-mehr-fehlersuche.ods</small></span>",
  "ODS ★ Expedition: WENNFEHLERk9-01-fehlerdetektiv-expedition.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>★ Expedition : WENNFEHLER</strong><small>k9-01-fehlerdetektiv-expedition.ods</small></span>",
@@ -103,7 +100,6 @@
  "Bereich zu groß: Der Preis in B2 wird mitgezählt.": "Plage trop grande : le prix en B2 est compté aussi.",
  "Eine Zelle doppelt, E3 fehlt.": "Une cellule deux fois, E3 manque.",
  "$ fehlt. Beim Ziehen wandert G5 mit nach unten.": "Il manque le <code>$</code>. En faisant glisser, G5 descend.",
- "MAX, MIN und MITTELWERT brauchen einen Bereich mit Doppelpunkt: =MAX(F2:F4).": "<code>MAX</code>, <code>MIN</code> et <code>MITTELWERT</code> ont besoin d'une plage avec deux-points : <code>=MAX(F2:F4)</code>.",
  "G2: 33,3 oder =37*0,9": "G2: <code>33,3</code> ou <code>=37*0,9</code>",
  "F2: =SUMME(B2:E2)": "F2: <code>=SUMME(B2:E2)</code>",
  "G5: =SUMME(G2:G3)": "G5: <code>=SUMME(G2:G3)</code>",
@@ -157,5 +153,10 @@
  "🏆 Klasse 8 sitzt. Weiter zu den lauten Fehlern!": "🏆 La classe 8 est acquise. En route vers les erreurs bruyantes !",
  "Klasse": "Klasse (classe)",
  "Teilnehmer": "Teilnehmer (participants)",
- "pro Kopf": "pro Kopf (par personne)"
+ "pro Kopf": "pro Kopf (par personne)",
+ "📄 Ratgeber Fehlerdetektiv zum Mitnehmen": "📄 Ratgeber Fehlerdetektiv (guide du détective des erreurs) à emporter",
+ "Alle Fehler-Steckbriefe auf einer Seite. Druck es aus, heft es ab und hak ab, was du gelernt hast.": "Toutes les fiches d'erreurs sur une page. Imprime-le, range-le dans ton classeur et coche ce que tu as appris.",
+ "Laute Fehler: Meldung, was los ist, so reparierst du": "Erreurs bruyantes : message, ce qui se passe, comment réparer",
+ "Stille Fehler: falsch und richtig an einer Beispieltabelle": "Erreurs silencieuses : faux et juste dans un tableau d'exemple",
+ "Detektiv-Tricks und Merke": "Astuces de détective et Merke (à retenir)"
 }

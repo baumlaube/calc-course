@@ -20,10 +20,8 @@
  "Drück Umschalt + F4.": "Pritisni <kbd>Umschalt</kbd> + <kbd>F4</kbd> (Shift + F4).",
  "Auf manchen Laptops: zusätzlich Fn drücken. Du kannst das $ auch selbst tippen: Umschalt + 4.": "Na nekim laptopima: dodatno pritisni <kbd>Fn</kbd>. Znak <code>$</code> možeš i sam otkucati: <kbd>Umschalt</kbd> (Shift) + <kbd>4</kbd>.",
  "Profi-Trick: ein Name statt $. Klick B2 an, tipp oben links ins Namenfeld Lohn und drück Enter. Jetzt geht auch =B5*Lohn. Ein Name bleibt beim Ausfüllen immer fest.": "<strong>Profi trik: ime umjesto $.</strong> Klikni na B2, gore lijevo u <strong>Namenfeld</strong> (polje za ime) upiši <code>Lohn</code> (plata) i pritisni <kbd>Enter</kbd>. Sada radi i <code>=B5*Lohn</code>. Ime pri popunjavanju uvijek ostaje fiksno.",
- "Beim Ausfüllen wandern Zellbezüge mit: Aus B5 wird B6, B7, … Das ist ein relativer Bezug.": "Pri popunjavanju reference ćelija putuju: od <code>B5</code> postaje <code>B6</code>, <code>B7</code>, … To je <strong>relativer Bezug</strong> (relativna referenca).",
  "Ein $ hält fest: $B$2 bleibt beim Ausfüllen immer B2. Das ist ein absoluter Bezug.": "<code>$</code> drži fiksno: <code>$B$2</code> pri popunjavanju uvijek ostaje B2. To je <strong>absoluter Bezug</strong> (apsolutna referenca).",
  "Schnell gesetzt: In der Formel auf den Bezug klicken und Umschalt + F4 drücken.": "Brzo postavljeno: u formuli klikni na referencu i pritisni <kbd>Umschalt</kbd> + <kbd>F4</kbd>.",
- "Profi-Trick: Eine Zelle im Namenfeld benennen, z. B. Lohn. Ein Name bleibt beim Ausfüllen fest.": "Profi trik: imenuj ćeliju u <strong>Namenfeld</strong> (polje za ime), npr. <code>Lohn</code>. Ime pri popunjavanju ostaje fiksno.",
  "Faustregel: Zeigt die Formel auf EINE feste Zelle (Preis, Lohn, Anzahl …), braucht sie ein $.": "<strong>Pravilo:</strong> Ako formula pokazuje na JEDNU fiksnu ćeliju (cijena, plata, broj …), treba joj <code>$</code>.",
  "ODS Üben: Steuer-Schalterk8-05-absolute-bezuege-mehr-steuer-schalter.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: prekidač za porez</strong><small>k8-05-absolute-bezuege-mehr-steuer-schalter.ods</small></span>",
  "ODS Üben: Prämie verteilenk8-05-absolute-bezuege-mehr-praemie.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: podijeli nagradu</strong><small>k8-05-absolute-bezuege-mehr-praemie.ods</small></span>",
@@ -113,5 +111,7 @@
  "2 Die Lösung: das $-Zeichen 6 Min": "<span class=\"step-no\">2</span> Rješenje: znak $ <span class=\"chip\">6 min</span>",
  "Lena bekommt mehr Lohn: 12,50 €. Sie ändert nur B2. Schau auf Spalte C!": "Lena dobija veću platu: 12,50 €. Ona mijenja samo B2. Pogledaj kolonu C!",
  "Nur B2 geändert – alle Tage rechnen neu. 🎉": "Promijenjena samo B2 – svi dani se ponovo računaju. 🎉",
- "ODS Üben: Jahr für Jahrk8-05-absolute-bezuege-mehr-jahr-fuer-jahr.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: godinu za godinom</strong><small>k8-05-absolute-bezuege-mehr-jahr-fuer-jahr.ods</small></span>"
+ "ODS Üben: Jahr für Jahrk8-05-absolute-bezuege-mehr-jahr-fuer-jahr.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: godinu za godinom</strong><small>k8-05-absolute-bezuege-mehr-jahr-fuer-jahr.ods</small></span>",
+ "Alles zu Ausfüllen und $ auf einer Seite – für diese und die letzte Lektion. Druck es aus, heft es ab und hak ab, was du gelernt hast.": "Sve o popunjavanju i $ na jednoj stranici – za ovu i prošlu lekciju. Odštampaj, stavi u fasciklu i označi šta si naučio/naučila.",
+ "Heute neu: Abschnitt ② Der Anker $. Jetzt ist dein Ratgeber komplett.": "<strong>Danas novo: dio ② Der Anker $ (sidro $).</strong> Sada je tvoj vodič potpun."
 }

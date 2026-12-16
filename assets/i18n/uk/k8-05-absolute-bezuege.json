@@ -21,7 +21,6 @@
  "Klick in der Formel auf B2.": "У формулі клацни на <code>B2</code>.",
  "Drück Umschalt + F4.": "Натисни <kbd>Umschalt</kbd> (Shift) + <kbd>F4</kbd>.",
  "Auf manchen Laptops: zusätzlich Fn drücken. Du kannst das $ auch selbst tippen: Umschalt + 4.": "На деяких ноутбуках: додатково натисни <kbd>Fn</kbd>. Знак <code>$</code> можна також ввести самому: <kbd>Umschalt</kbd> (Shift) + <kbd>4</kbd>.",
- "Beim Ausfüllen wandern Zellbezüge mit: Aus B5 wird B6, B7, … Das ist ein relativer Bezug.": "При заповненні посилання «мандрують»: <code>B5</code> стає <code>B6</code>, <code>B7</code>, … Це <strong>relativer Bezug</strong> (відносне посилання).",
  "Ein $ hält fest: $B$2 bleibt beim Ausfüllen immer B2. Das ist ein absoluter Bezug.": "Знак <code>$</code> закріплює: <code>$B$2</code> при заповненні завжди залишається B2. Це <strong>absoluter Bezug</strong> (абсолютне посилання).",
  "Schnell gesetzt: In der Formel auf den Bezug klicken und Umschalt + F4 drücken.": "Швидко: у формулі клацни на посилання і натисни <kbd>Umschalt</kbd> (Shift) + <kbd>F4</kbd>.",
  "Faustregel: Zeigt die Formel auf EINE feste Zelle (Preis, Lohn, Anzahl …), braucht sie ein $.": "<strong>Просте правило:</strong> якщо формула вказує на ОДНУ фіксовану клітинку (ціна, оплата, кількість …), їй потрібен <code>$</code>.",
@@ -55,7 +54,6 @@
  "In LibreOffice Calc ist es Umschalt+F4.": "У LibreOffice Calc це Umschalt (Shift) + F4.",
  "Erst eine Formel in B2 eintippen!": "Спочатку введи формулу в B2!",
  "Profi-Trick: ein Name statt $. Klick B2 an, tipp oben links ins Namenfeld Lohn und drück Enter. Jetzt geht auch =B5*Lohn. Ein Name bleibt beim Ausfüllen immer fest.": "<strong>Трюк профі: ім'я замість $.</strong> Клацни B2, введи вгорі ліворуч у <strong>Namenfeld</strong> (поле імені) <code>Lohn</code> (зарплата) і натисни <kbd>Enter</kbd>. Тепер працює і <code>=B5*Lohn</code>. Ім'я при заповненні завжди лишається незмінним.",
- "Profi-Trick: Eine Zelle im Namenfeld benennen, z. B. Lohn. Ein Name bleibt beim Ausfüllen fest.": "Трюк профі: назвати клітинку в <strong>Namenfeld</strong> (поле імені), напр. <code>Lohn</code>. Ім'я при заповненні лишається незмінним.",
  "ODS Üben: Steuer-Schalterk8-05-absolute-bezuege-mehr-steuer-schalter.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: Податковий перемикач</strong><small>k8-05-absolute-bezuege-mehr-steuer-schalter.ods</small></span>",
  "ODS Üben: Prämie verteilenk8-05-absolute-bezuege-mehr-praemie.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: Розподілити премію</strong><small>k8-05-absolute-bezuege-mehr-praemie.ods</small></span>",
  "ODS ★ Expedition: Gemischte Bezügek8-05-absolute-bezuege-expedition.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>★ Expedition: Змішані посилання</strong><small>k8-05-absolute-bezuege-expedition.ods</small></span>",
@@ -118,5 +116,7 @@
  "2 Die Lösung: das $-Zeichen 6 Min": "<span class=\"step-no\">2</span> Рішення: знак $ <span class=\"chip\">6 хв</span>",
  "Lena bekommt mehr Lohn: 12,50 €. Sie ändert nur B2. Schau auf Spalte C!": "Лена отримує більшу оплату: 12,50 €. Вона змінює тільки B2. Дивись на стовпець C!",
  "Nur B2 geändert – alle Tage rechnen neu. 🎉": "Змінено тільки B2 – усі дні перераховуються. 🎉",
- "ODS Üben: Jahr für Jahrk8-05-absolute-bezuege-mehr-jahr-fuer-jahr.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: Рік за роком</strong><small>k8-05-absolute-bezuege-mehr-jahr-fuer-jahr.ods</small></span>"
+ "ODS Üben: Jahr für Jahrk8-05-absolute-bezuege-mehr-jahr-fuer-jahr.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: Рік за роком</strong><small>k8-05-absolute-bezuege-mehr-jahr-fuer-jahr.ods</small></span>",
+ "Alles zu Ausfüllen und $ auf einer Seite – für diese und die letzte Lektion. Druck es aus, heft es ab und hak ab, was du gelernt hast.": "Усе про заповнення і $ на одній сторінці – для цього і попереднього уроку. Роздрукуй, підшей у папку й відмічай, що ти вже вивчив/вивчила.",
+ "Heute neu: Abschnitt ② Der Anker $. Jetzt ist dein Ratgeber komplett.": "<strong>Сьогодні нове: розділ ② Der Anker $ (якір $).</strong> Тепер твій порадник повний."
 }

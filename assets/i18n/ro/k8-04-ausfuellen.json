@@ -18,8 +18,6 @@
  "Die Spaltenbuchstaben zählen mit. Jede Spalte rechnet mit ihren eigenen Zahlen.": "<strong>Literele coloanelor</strong> se mută odată cu ea. Fiecare coloană calculează cu numerele ei.",
  "Fachwort: So ein mitzählender Bezug heißt relativer Bezug.": "Termen tehnic: o referință care se mută se numește <strong>relativer Bezug</strong> (referință relativă).",
  "Ausfüllkästchen: das kleine Quadrat unten rechts an der markierten Zelle.": "<strong>Ausfüllkästchen</strong> (mânerul de umplere): pătrățelul din dreapta jos al celulei selectate.",
- "Nach rechts ziehen: Die Buchstaben zählen mit. =SUMME(B5:B8) wird zu =SUMME(C5:C8).": "Tragere <strong>la dreapta</strong>: literele se mută. <code>=SUMME(B5:B8)</code> devine <code>=SUMME(C5:C8)</code>.",
- "Das heißt relativer Bezug: Jede Zeile rechnet mit ihren eigenen Zahlen.": "Asta se numește <strong>relativer Bezug</strong> (referință relativă): fiecare rând calculează cu numerele lui.",
  "Darum immer Zellen statt Zahlen in die Formel schreiben!": "De aceea scrii mereu <strong>celule în loc de numere</strong> în formulă!",
  "Calc füllt aus … schau auf Spalte D!": "Calc umple … uită-te la coloana D!",
  "✔ Richtig vorhergesagt!": "✔ Predicție corectă!",
@@ -41,8 +39,6 @@
  "Vorsicht, Zwischenzeile! Ziehst du über eine Überschrift hinweg, landet die Formel auch dort. Lösch sie dort wieder (Entf).": "<strong>Atenție, rând intermediar!</strong> Dacă tragi peste un titlu, formula ajunge și acolo. Șterge-o de acolo (<kbd>Entf</kbd>).",
  "Calc zählt auch Wörter und Daten": "Calc numără și cuvinte și date",
  "Das Ausfüllkästchen kann mehr als Formeln kopieren. Rate, was Calc daraus macht:": "Mânerul de umplere poate mai mult decât să copieze formule. Ghicește ce face Calc din asta:",
- "Calc setzt auch Reihen fort: Montag → Dienstag, Januar → Februar, 10 und 20 → 30.": "Calc continuă și serii: Montag → Dienstag (luni → marți), Januar → Februar, 10 și 20 → 30.",
- "Probe: Die Gesamtsumme auf zwei Wegen rechnen. Gleich? Dann stimmt alles.": "<strong>Proba:</strong> Calculează totalul general pe două căi. La fel? Atunci totul e corect.",
  "ODS Üben: Ausfüll-Orakelk8-04-ausfuellen-mehr-ausfuell-orakel.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: Oracolul umplerii</strong><small>k8-04-ausfuellen-mehr-ausfuell-orakel.ods</small></span>",
  "ODS Üben: Zwischenzeilenk8-04-ausfuellen-mehr-zwischenzeilen.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: Rânduri intermediare</strong><small>k8-04-ausfuellen-mehr-zwischenzeilen.ods</small></span>",
  "ODS Üben: Wie kalt ist Bayern?k8-04-ausfuellen-mehr-wetter-bayern.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: Cât de frig e în Bavaria?</strong><small>k8-04-ausfuellen-mehr-wetter-bayern.ods</small></span>",
@@ -139,5 +135,7 @@
  "Die Ergebnisse im Kopf rechnen und eintippen": "Calculezi rezultatele în minte și le tastezi",
  "Einmal schreiben, dann ziehen: weniger tippen, weniger Fehler.": "Scrii o dată, apoi tragi: tastezi mai puțin, greșești mai puțin.",
  "Es kommen noch 2 Pizzen dazu: 7 statt 5. Schau auf D4 und auf die Summe in D7.": "Mai vin 2 pizza: 7 în loc de 5. Uită-te la D4 și la suma din D7.",
- "B4 ist geändert. D4 und die Summe rechnen von selbst neu. 🎉": "B4 e schimbată. D4 și suma recalculează singure. 🎉"
+ "B4 ist geändert. D4 und die Summe rechnen von selbst neu. 🎉": "B4 e schimbată. D4 și suma recalculează singure. 🎉",
+ "Alles zu Ausfüllen und $ auf einer Seite – für diese und die nächste Lektion. Druck es aus, heft es ab und hak ab, was du gelernt hast.": "Totul despre completare și $ pe o pagină – pentru lecția aceasta și cea următoare. Tipărește-l, pune-l la dosar și bifează ce ai învățat.",
+ "Heute neu: Abschnitt ① Formeln ausfüllen. Abschnitt ② lernst du in der nächsten Stunde.": "<strong>Nou azi: secțiunea ① Formeln ausfüllen (completarea formulelor).</strong> Secțiunea ② o înveți în ora următoare."
 }

@@ -18,8 +18,6 @@
  "Die Spaltenbuchstaben zählen mit. Jede Spalte rechnet mit ihren eigenen Zahlen.": "<strong>Sütun harfleri</strong> birlikte sayar. Her sütun kendi sayılarıyla hesaplar.",
  "Fachwort: So ein mitzählender Bezug heißt relativer Bezug.": "Teknik terim: birlikte sayan başvuruya <strong>relativer Bezug</strong> (göreli başvuru) denir.",
  "Ausfüllkästchen: das kleine Quadrat unten rechts an der markierten Zelle.": "<strong>Ausfüllkästchen</strong> (doldurma tutamacı): seçili hücrenin sağ altındaki küçük kare.",
- "Nach rechts ziehen: Die Buchstaben zählen mit. =SUMME(B5:B8) wird zu =SUMME(C5:C8).": "<strong>Sağa</strong> sürüklemek: harfler birlikte sayar. <code>=SUMME(B5:B8)</code>, <code>=SUMME(C5:C8)</code> olur.",
- "Das heißt relativer Bezug: Jede Zeile rechnet mit ihren eigenen Zahlen.": "Buna <strong>relativer Bezug</strong> (göreli başvuru) denir: her satır kendi sayılarıyla hesaplar.",
  "Darum immer Zellen statt Zahlen in die Formel schreiben!": "Bu yüzden formüle her zaman <strong>sayılar yerine hücreler</strong> yazarsın!",
  "Calc füllt aus … schau auf Spalte D!": "Calc dolduruyor … D sütununa bak!",
  "✔ Richtig vorhergesagt!": "✔ Doğru tahmin!",
@@ -41,8 +39,6 @@
  "Vorsicht, Zwischenzeile! Ziehst du über eine Überschrift hinweg, landet die Formel auch dort. Lösch sie dort wieder (Entf).": "<strong>Dikkat, ara satır!</strong> Bir başlığın üzerinden sürüklersen formül oraya da gider. Oradan tekrar sil (<kbd>Entf</kbd>).",
  "Calc zählt auch Wörter und Daten": "Calc kelimeleri ve tarihleri de sayar",
  "Das Ausfüllkästchen kann mehr als Formeln kopieren. Rate, was Calc daraus macht:": "Doldurma tutamacı formül kopyalamaktan fazlasını yapar. Calc bundan ne yapar, tahmin et:",
- "Calc setzt auch Reihen fort: Montag → Dienstag, Januar → Februar, 10 und 20 → 30.": "Calc dizileri de devam ettirir: Montag → Dienstag (pazartesi → salı), Januar → Februar, 10 ve 20 → 30.",
- "Probe: Die Gesamtsumme auf zwei Wegen rechnen. Gleich? Dann stimmt alles.": "<strong>Sağlama:</strong> Genel toplamı iki yoldan hesapla. Aynı mı? O zaman her şey doğru.",
  "ODS Üben: Ausfüll-Orakelk8-04-ausfuellen-mehr-ausfuell-orakel.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: Doldurma kâhini</strong><small>k8-04-ausfuellen-mehr-ausfuell-orakel.ods</small></span>",
  "ODS Üben: Zwischenzeilenk8-04-ausfuellen-mehr-zwischenzeilen.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: Ara satırlar</strong><small>k8-04-ausfuellen-mehr-zwischenzeilen.ods</small></span>",
  "ODS Üben: Wie kalt ist Bayern?k8-04-ausfuellen-mehr-wetter-bayern.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: Bavyera ne kadar soğuk?</strong><small>k8-04-ausfuellen-mehr-wetter-bayern.ods</small></span>",
@@ -139,5 +135,7 @@
  "Die Ergebnisse im Kopf rechnen und eintippen": "Sonuçları kafadan hesaplayıp yazmak",
  "Einmal schreiben, dann ziehen: weniger tippen, weniger Fehler.": "Bir kez yaz, sonra çek: daha az yazma, daha az hata.",
  "Es kommen noch 2 Pizzen dazu: 7 statt 5. Schau auf D4 und auf die Summe in D7.": "2 pizza daha geliyor: 5 yerine 7. D4'e ve D7'deki toplama bak.",
- "B4 ist geändert. D4 und die Summe rechnen von selbst neu. 🎉": "B4 değişti. D4 ve toplam kendiliğinden yeniden hesaplanır. 🎉"
+ "B4 ist geändert. D4 und die Summe rechnen von selbst neu. 🎉": "B4 değişti. D4 ve toplam kendiliğinden yeniden hesaplanır. 🎉",
+ "Alles zu Ausfüllen und $ auf einer Seite – für diese und die nächste Lektion. Druck es aus, heft es ab und hak ab, was du gelernt hast.": "Doldurma ve $ hakkında her şey tek sayfada – bu ders ve sonraki ders için. Yazdır, dosyana koy ve öğrendiklerini işaretle.",
+ "Heute neu: Abschnitt ① Formeln ausfüllen. Abschnitt ② lernst du in der nächsten Stunde.": "<strong>Bugün yeni: Bölüm ① Formeln ausfüllen (formülleri doldurma).</strong> ② bölümünü sonraki derste öğreneceksin."
 }
