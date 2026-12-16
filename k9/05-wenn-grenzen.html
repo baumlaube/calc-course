@@ -127,10 +127,10 @@
       <table class="plain">
         <thead><tr><th>Zeichen</th><th>heißt</th><th>Beispiel</th></tr></thead>
         <tbody>
-          <tr><td><code>&gt;=</code></td><td>mindestens, ab</td><td><code>B5&gt;=15</code></td></tr>
-          <tr><td><code>&lt;=</code></td><td>höchstens, bis</td><td><code>B5&lt;=10</code></td></tr>
-          <tr><td><code>&gt;</code> / <code>&lt;</code></td><td>über / unter</td><td><code>B5&lt;14</code></td></tr>
-          <tr><td><code>=</code> / <code>&lt;&gt;</code></td><td>gleich / ungleich</td><td><code>B5="ja"</code></td></tr>
+          <tr><td><code>&gt;=</code></td><td>mindestens, ab</td><td>„ab 15“ → <code>&gt;=15</code></td></tr>
+          <tr><td><code>&lt;=</code></td><td>höchstens, bis</td><td>„bis 10“ → <code>&lt;=10</code></td></tr>
+          <tr><td><code>&gt;</code> / <code>&lt;</code></td><td>über / unter</td><td>„unter 14“ → <code>&lt;14</code></td></tr>
+          <tr><td><code>=</code> / <code>&lt;&gt;</code></td><td>gleich / ungleich</td><td>„gleich ja“ → <code>="ja"</code></td></tr>
         </tbody>
       </table>
     </div>
@@ -146,10 +146,11 @@
     <details class="spicker" open>
       <summary><span class="t">📋 Spicker: WENN mit Grenze</span></summary>
       <ul>
-        <li><code>=WENN(Frage; Dann; Sonst)</code> – z. B. <code class="long">=WENN(B5&gt;=$B$2;"bestanden";"nicht bestanden")</code></li>
-        <li>„ab 15“ heißt <code>&gt;=15</code>, „über 15“ heißt <code>&gt;15</code>.</li>
+        <li>Sag zuerst den Satz: <strong>Wenn</strong> der Akku in B3 unter der Grenze in B1 ist, <strong>dann</strong> „laden!“, <strong>sonst</strong> „ok“.</li>
+        <li>Dann die Formel bauen: <code>=WENN(Frage; Dann; Sonst)</code></li>
+        <li>„unter 20 %“ heißt <code>&lt;</code>. Mia hat genau 20 % – sie ist nicht unter 20 %, also „ok“.</li>
+        <li>Die Grenze in B1 mit <code>$</code> festhalten: <code>$B$1</code>. Sonst wandert sie beim Ziehen mit nach unten.</li>
         <li>Text steht in <code>"Anführungszeichen"</code>. Zahlen und Zellen ohne.</li>
-        <li>Grenzwerte in eine eigene Zelle schreiben und mit <code>$</code> festhalten.</li>
       </ul>
     </details>
   </section>
@@ -163,10 +164,11 @@
     <details class="spicker" open>
       <summary><span class="t">📋 Spicker: WENN mit Grenze</span></summary>
       <ul>
-        <li><code>=WENN(Frage; Dann; Sonst)</code> – z. B. <code class="long">=WENN(B5&gt;=$B$2;"bestanden";"nicht bestanden")</code></li>
-        <li>„ab 15“ heißt <code>&gt;=15</code>, „über 15“ heißt <code>&gt;15</code>.</li>
+        <li>Sag zuerst den Satz: <strong>Wenn</strong> der Akku in B3 unter der Grenze in B1 ist, <strong>dann</strong> „laden!“, <strong>sonst</strong> nichts.</li>
+        <li>Dann die Formel bauen: <code>=WENN(Frage; Dann; Sonst)</code></li>
+        <li>„unter 20 %“ heißt <code>&lt;</code>. Mia hat genau 20 % – sie ist nicht unter 20 %, also steht bei ihr nichts.</li>
+        <li>Die Grenze in B1 mit <code>$</code> festhalten: <code>$B$1</code>. Sonst wandert sie beim Ziehen mit nach unten.</li>
         <li>Text steht in <code>"Anführungszeichen"</code>. Zahlen und Zellen ohne.</li>
-        <li>Grenzwerte in eine eigene Zelle schreiben und mit <code>$</code> festhalten.</li>
         <li><code>""</code> – zwei Anführungszeichen, nichts dazwischen – heißt: <strong>nichts anzeigen</strong>. Zum Beispiel <code class="long">=WENN(B3&lt;$B$1;"laden!";"")</code></li>
       </ul>
     </details>
@@ -260,7 +262,7 @@
        alt="Vorschau des Ratgebers WENN: Grundform mit Frage, Dann und Sonst, Vergleichszeichen, die drei Abschnitte Text, Rechnen und Grenzen, typische Fallen, Merke."></a>
     <div>
       <h2>📄 Ratgeber WENN zum Mitnehmen</h2>
-      <p class="lead">Alles zu WENN auf einer Seite – für alle drei WENN-Lektionen. Druck es aus, heft es ab und hak ab, was du gelernt hast.</p>
+      <p class="lead">Alles zu WENN auf einem Blatt – für alle drei WENN-Lektionen. 2 Seiten: Druck es doppelseitig aus, heft es ab und hak ab, was du gelernt hast.</p>
       <p class="mb-heute"><strong>Heute neu: Abschnitt ③ Grenzen in eigenen Zellen.</strong> Jetzt ist dein Ratgeber komplett.</p>
       <ul>
         <li>Grundform und Vergleichszeichen</li>
