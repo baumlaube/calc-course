@@ -52,8 +52,6 @@
  "\"A5\" zeigt nur die Buchstaben A5, nicht den Preis.": "<code>\"A5\"</code> تُظهر فقط الحرفين A5، وليس السعر.",
  "Steht in A2 das Wort Regen? Dann soll in B2 Ja stehen, sonst Nein. Schreib die WENN-Formel.": "هل توجد في A2 كلمة Regen (مطر)؟ عندها يجب أن يظهر في B2 <strong>Ja</strong>، وإلا <strong>Nein</strong>. اكتب صيغة WENN.",
  "Erst die Frage, dann die Antwort für Ja, dann die Antwort für Nein.": "أولًا السؤال، ثم الجواب لـ «نعم»، ثم الجواب لـ «لا».",
- "1 − 0,2 = 0,8. Der Pulli kostet noch 80 % vom Preis: 32 €.": "1 − 0,2 = 0,8. الكنزة تكلف 80 % من السعر: 32 €.",
- "Das ist nur der Rabatt: 8 €. Der neue Preis fehlt noch.": "هذا فقط الخصم: 8 €. السعر الجديد ما زال ناقصًا.",
  "20 % ist für Calc 0,2. Du ziehst nur 0,20 € ab.": "عند Calc، 20 % هي 0,2. أنت تطرح فقط 0,20 €.",
  "das macht Calc, wenn die Antwort Ja ist": "<strong>جزء «عندها»</strong> – ما يفعله Calc إذا كان الجواب نعم",
  "das macht Calc, wenn die Antwort Nein ist": "<strong>جزء «وإلا»</strong> – ما يفعله Calc إذا كان الجواب لا",
@@ -63,7 +61,6 @@
  "ODS Aufgabe 1 · Zahlen als Antwortk9-04-wenn-rechnen-1.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>المهمة 1 · أرقام كأجوبة</strong><small>k9-04-wenn-rechnen-1.ods</small></span>",
  "ODS Aufgabe 2 · Rechnenk9-04-wenn-rechnen-2.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>المهمة 2 · احسب</strong><small>k9-04-wenn-rechnen-2.ods</small></span>",
  "ODS Aufgabe 3 · Klassenkassek9-04-wenn-rechnen-3.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>المهمة 3 · صندوق الصف</strong><small>k9-04-wenn-rechnen-3.ods</small></span>",
- "In B1 steht 20 % Rabatt. Ein Pulli kostet 40 € (B3). Welche Formel rechnet den neuen Preis?": "في B1 يوجد خصم 20 %. سعر الكنزة 40 € (B3). أي صيغة تحسب <strong>السعر الجديد</strong>؟",
  "Klick B2 und B3 an. Ändere auch mal einen Warenwert in Spalte A.": "<strong>انقر على B2 وB3.</strong> جرّب أيضًا تغيير قيمة في العمود A.",
  "Überleg: Lisa ist 16. Was zeigt C2?": "<strong>فكّر:</strong> عمر ليزا 16. ماذا تُظهر C2؟",
  "📋 Spicker: So rechnet WENN": "📋 ورقة مساعدة: هكذا يحسب WENN",
@@ -98,5 +95,8 @@
  "Ohne Anführungszeichen stimmt die Summe wieder. WENN kann sogar rechnen – das zeigt das nächste Beispiel.": "بدون علامات التنصيص يصبح المجموع صحيحًا مرة أخرى. WENN تستطيع أيضًا أن <strong>تحسب</strong> – هذا ما يُظهره المثال التالي.",
  "Online-Shop": "متجر إلكتروني",
  "Zahl als Antwort: =WENN(A2>=29;0;4,95)Als Satz: Wenn der Warenwert in A2 mindestens 29 € ist, dann 0 €, sonst 4,95 €.": "رقم كجواب: <code class=\"long\">=WENN(A2&gt;=29;0;4,95)</code><br/>كجملة: إذا كانت قيمة البضاعة في A2 على الأقل 29 €، عندها 0 €، وإلا 4,95 €.",
- "Rechnung als Antwort: =WENN(A2<29;A2+4,95;A2)Als Satz: Wenn der Warenwert in A2 unter 29 € ist, dann A2 + 4,95 €, sonst nur A2. Beispiel: 12,50 € → 17,45 €.": "عملية حسابية كجواب: <code class=\"long\">=WENN(A2&lt;29;A2+4,95;A2)</code><br/>كجملة: إذا كانت قيمة البضاعة في A2 أقل من 29 €، عندها A2 + 4,95 €، وإلا A2 فقط. مثال: 12,50 € ← 17,45 €."
+ "Rechnung als Antwort: =WENN(A2<29;A2+4,95;A2)Als Satz: Wenn der Warenwert in A2 unter 29 € ist, dann A2 + 4,95 €, sonst nur A2. Beispiel: 12,50 € → 17,45 €.": "عملية حسابية كجواب: <code class=\"long\">=WENN(A2&lt;29;A2+4,95;A2)</code><br/>كجملة: إذا كانت قيمة البضاعة في A2 أقل من 29 €، عندها A2 + 4,95 €، وإلا A2 فقط. مثال: 12,50 € ← 17,45 €.",
+ "In B1 steht 20 % Rabatt. Ein Pulli kostet 40 € (B3). Welche Formel rechnet den Rabatt in €?": "في B1 خصم 20 %. سعر الكنزة 40 € (B3). أي صيغة تحسب <strong>الخصم باليورو</strong>؟",
+ "Preis mal Prozentsatz: 40 € · 20 % = 8 € Rabatt. Der neue Preis ist dann 40 € − 8 € = 32 €.": "السعر ضرب النسبة المئوية: 40 € · 20 % = 8 € خصم. السعر الجديد إذن 40 € − 8 € = 32 €.",
+ "Kein /100: 20 % ist für Calc schon 0,2. So kommen nur 0,08 € heraus.": "بدون /100: بالنسبة لـ Calc، 20 % هي 0,2 أصلًا. هكذا يخرج 0,08 € فقط."
 }

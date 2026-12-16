@@ -52,8 +52,6 @@
  "\"A5\" zeigt nur die Buchstaben A5, nicht den Preis.": "<code>\"A5\"</code> arată doar literele A5, nu prețul.",
  "Steht in A2 das Wort Regen? Dann soll in B2 Ja stehen, sonst Nein. Schreib die WENN-Formel.": "Este în A2 cuvântul Regen (ploaie)? Atunci în B2 trebuie să apară <strong>Ja</strong>, altfel <strong>Nein</strong>. Scrie formula WENN.",
  "Erst die Frage, dann die Antwort für Ja, dann die Antwort für Nein.": "Întâi întrebarea, apoi răspunsul pentru da, apoi răspunsul pentru nu.",
- "1 − 0,2 = 0,8. Der Pulli kostet noch 80 % vom Preis: 32 €.": "1 − 0,2 = 0,8. Puloverul costă încă 80 % din preț: 32 €.",
- "Das ist nur der Rabatt: 8 €. Der neue Preis fehlt noch.": "Aceasta e doar reducerea: 8 €. Prețul nou încă lipsește.",
  "20 % ist für Calc 0,2. Du ziehst nur 0,20 € ab.": "Pentru Calc, 20 % este 0,2. Scazi doar 0,20 €.",
  "das macht Calc, wenn die Antwort Ja ist": "<strong>partea „atunci”</strong> – ce face Calc dacă răspunsul e da",
  "das macht Calc, wenn die Antwort Nein ist": "<strong>partea „altfel”</strong> – ce face Calc dacă răspunsul e nu",
@@ -63,7 +61,6 @@
  "ODS Aufgabe 1 · Zahlen als Antwortk9-04-wenn-rechnen-1.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Sarcina 1 · Numere ca răspuns</strong><small>k9-04-wenn-rechnen-1.ods</small></span>",
  "ODS Aufgabe 2 · Rechnenk9-04-wenn-rechnen-2.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Sarcina 2 · Calculează</strong><small>k9-04-wenn-rechnen-2.ods</small></span>",
  "ODS Aufgabe 3 · Klassenkassek9-04-wenn-rechnen-3.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Sarcina 3 · Fondul clasei</strong><small>k9-04-wenn-rechnen-3.ods</small></span>",
- "In B1 steht 20 % Rabatt. Ein Pulli kostet 40 € (B3). Welche Formel rechnet den neuen Preis?": "În B1 este 20 % reducere. Un pulover costă 40 € (B3). Ce formulă calculează <strong>prețul nou</strong>?",
  "Klick B2 und B3 an. Ändere auch mal einen Warenwert in Spalte A.": "<strong>Dă clic pe B2 și B3.</strong> Încearcă și să schimbi o valoare din coloana A.",
  "Überleg: Lisa ist 16. Was zeigt C2?": "<strong>Gândește-te:</strong> Lisa are 16 ani. Ce arată C2?",
  "📋 Spicker: So rechnet WENN": "📋 Fițuică: așa calculează WENN",
@@ -98,5 +95,8 @@
  "Ohne Anführungszeichen stimmt die Summe wieder. WENN kann sogar rechnen – das zeigt das nächste Beispiel.": "Fără ghilimele, suma e din nou corectă. WENN poate chiar să <strong>calculeze</strong> – exemplul următor arată asta.",
  "Online-Shop": "Magazin online",
  "Zahl als Antwort: =WENN(A2>=29;0;4,95)Als Satz: Wenn der Warenwert in A2 mindestens 29 € ist, dann 0 €, sonst 4,95 €.": "Număr ca răspuns: <code class=\"long\">=WENN(A2&gt;=29;0;4,95)</code><br/>Ca propoziție: Dacă valoarea mărfii din A2 este de cel puțin 29 €, atunci 0 €, altfel 4,95 €.",
- "Rechnung als Antwort: =WENN(A2<29;A2+4,95;A2)Als Satz: Wenn der Warenwert in A2 unter 29 € ist, dann A2 + 4,95 €, sonst nur A2. Beispiel: 12,50 € → 17,45 €.": "Calcul ca răspuns: <code class=\"long\">=WENN(A2&lt;29;A2+4,95;A2)</code><br/>Ca propoziție: Dacă valoarea mărfii din A2 este sub 29 €, atunci A2 + 4,95 €, altfel doar A2. Exemplu: 12,50 € → 17,45 €."
+ "Rechnung als Antwort: =WENN(A2<29;A2+4,95;A2)Als Satz: Wenn der Warenwert in A2 unter 29 € ist, dann A2 + 4,95 €, sonst nur A2. Beispiel: 12,50 € → 17,45 €.": "Calcul ca răspuns: <code class=\"long\">=WENN(A2&lt;29;A2+4,95;A2)</code><br/>Ca propoziție: Dacă valoarea mărfii din A2 este sub 29 €, atunci A2 + 4,95 €, altfel doar A2. Exemplu: 12,50 € → 17,45 €.",
+ "In B1 steht 20 % Rabatt. Ein Pulli kostet 40 € (B3). Welche Formel rechnet den Rabatt in €?": "În B1 e 20 % reducere. Un pulover costă 40 € (B3). Ce formulă calculează <strong>reducerea în €</strong>?",
+ "Preis mal Prozentsatz: 40 € · 20 % = 8 € Rabatt. Der neue Preis ist dann 40 € − 8 € = 32 €.": "Prețul ori procentul: 40 € · 20 % = 8 € reducere. Prețul nou e atunci 40 € − 8 € = 32 €.",
+ "Kein /100: 20 % ist für Calc schon 0,2. So kommen nur 0,08 € heraus.": "Fără /100: pentru Calc, 20 % e deja 0,2. Așa ies doar 0,08 €."
 }

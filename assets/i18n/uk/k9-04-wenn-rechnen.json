@@ -52,8 +52,6 @@
  "\"A5\" zeigt nur die Buchstaben A5, nicht den Preis.": "<code>\"A5\"</code> показує лише літери A5, а не ціну.",
  "Steht in A2 das Wort Regen? Dann soll in B2 Ja stehen, sonst Nein. Schreib die WENN-Formel.": "В A2 стоїть слово Regen (дощ)? Тоді в B2 має бути <strong>Ja</strong>, інакше <strong>Nein</strong>. Напиши формулу WENN.",
  "Erst die Frage, dann die Antwort für Ja, dann die Antwort für Nein.": "Спочатку запитання, потім відповідь для «так», потім відповідь для «ні».",
- "1 − 0,2 = 0,8. Der Pulli kostet noch 80 % vom Preis: 32 €.": "1 − 0,2 = 0,8. Светр коштує ще 80 % ціни: 32 €.",
- "Das ist nur der Rabatt: 8 €. Der neue Preis fehlt noch.": "Це тільки знижка: 8 €. Нової ціни ще немає.",
  "20 % ist für Calc 0,2. Du ziehst nur 0,20 € ab.": "Для Calc 20 % – це 0,2. Ти віднімаєш тільки 0,20 €.",
  "das macht Calc, wenn die Antwort Ja ist": "<strong>частина «тоді»</strong> – що робить Calc, якщо відповідь «так»",
  "das macht Calc, wenn die Antwort Nein ist": "<strong>частина «інакше»</strong> – що робить Calc, якщо відповідь «ні»",
@@ -63,7 +61,6 @@
  "ODS Aufgabe 1 · Zahlen als Antwortk9-04-wenn-rechnen-1.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Завдання 1 · Числа як відповіді</strong><small>k9-04-wenn-rechnen-1.ods</small></span>",
  "ODS Aufgabe 2 · Rechnenk9-04-wenn-rechnen-2.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Завдання 2 · Рахувати</strong><small>k9-04-wenn-rechnen-2.ods</small></span>",
  "ODS Aufgabe 3 · Klassenkassek9-04-wenn-rechnen-3.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Завдання 3 · Класна каса</strong><small>k9-04-wenn-rechnen-3.ods</small></span>",
- "In B1 steht 20 % Rabatt. Ein Pulli kostet 40 € (B3). Welche Formel rechnet den neuen Preis?": "У B1 стоїть знижка 20 %. Светр коштує 40 € (B3). Яка формула рахує <strong>нову ціну</strong>?",
  "Klick B2 und B3 an. Ändere auch mal einen Warenwert in Spalte A.": "<strong>Клацни на B2 і B3.</strong> Спробуй також змінити значення в стовпці A.",
  "Überleg: Lisa ist 16. Was zeigt C2?": "<strong>Подумай:</strong> Лізі 16. Що покаже C2?",
  "📋 Spicker: So rechnet WENN": "📋 Шпаргалка: як рахує WENN",
@@ -98,5 +95,8 @@
  "Ohne Anführungszeichen stimmt die Summe wieder. WENN kann sogar rechnen – das zeigt das nächste Beispiel.": "Без лапок сума знову правильна. WENN може навіть <strong>рахувати</strong> – це показує наступний приклад.",
  "Online-Shop": "Інтернет-магазин",
  "Zahl als Antwort: =WENN(A2>=29;0;4,95)Als Satz: Wenn der Warenwert in A2 mindestens 29 € ist, dann 0 €, sonst 4,95 €.": "Число як відповідь: <code class=\"long\">=WENN(A2&gt;=29;0;4,95)</code><br/>Реченням: Якщо вартість товару в A2 щонайменше 29 €, тоді 0 €, інакше 4,95 €.",
- "Rechnung als Antwort: =WENN(A2<29;A2+4,95;A2)Als Satz: Wenn der Warenwert in A2 unter 29 € ist, dann A2 + 4,95 €, sonst nur A2. Beispiel: 12,50 € → 17,45 €.": "Обчислення як відповідь: <code class=\"long\">=WENN(A2&lt;29;A2+4,95;A2)</code><br/>Реченням: Якщо вартість товару в A2 менша за 29 €, тоді A2 + 4,95 €, інакше лише A2. Приклад: 12,50 € → 17,45 €."
+ "Rechnung als Antwort: =WENN(A2<29;A2+4,95;A2)Als Satz: Wenn der Warenwert in A2 unter 29 € ist, dann A2 + 4,95 €, sonst nur A2. Beispiel: 12,50 € → 17,45 €.": "Обчислення як відповідь: <code class=\"long\">=WENN(A2&lt;29;A2+4,95;A2)</code><br/>Реченням: Якщо вартість товару в A2 менша за 29 €, тоді A2 + 4,95 €, інакше лише A2. Приклад: 12,50 € → 17,45 €.",
+ "In B1 steht 20 % Rabatt. Ein Pulli kostet 40 € (B3). Welche Formel rechnet den Rabatt in €?": "У B1 стоїть знижка 20 %. Светр коштує 40 € (B3). Яка формула рахує <strong>знижку в €</strong>?",
+ "Preis mal Prozentsatz: 40 € · 20 % = 8 € Rabatt. Der neue Preis ist dann 40 € − 8 € = 32 €.": "Ціна помножити на відсоток: 40 € · 20 % = 8 € знижки. Нова ціна тоді 40 € − 8 € = 32 €.",
+ "Kein /100: 20 % ist für Calc schon 0,2. So kommen nur 0,08 € heraus.": "Без /100: для Calc 20 % – це вже 0,2. Так виходить лише 0,08 €."
 }

@@ -52,8 +52,6 @@
  "\"A5\" zeigt nur die Buchstaben A5, nicht den Preis.": "<code>\"A5\"</code> only shows the letters A5, not the price.",
  "Steht in A2 das Wort Regen? Dann soll in B2 Ja stehen, sonst Nein. Schreib die WENN-Formel.": "Is the word Regen (rain) in A2? Then B2 should show <strong>Ja</strong>, otherwise <strong>Nein</strong>. Write the WENN formula.",
  "Erst die Frage, dann die Antwort für Ja, dann die Antwort für Nein.": "First the question, then the answer for yes, then the answer for no.",
- "1 − 0,2 = 0,8. Der Pulli kostet noch 80 % vom Preis: 32 €.": "1 − 0,2 = 0,8. The jumper still costs 80 % of the price: 32 €.",
- "Das ist nur der Rabatt: 8 €. Der neue Preis fehlt noch.": "That is only the discount: 8 €. The new price is still missing.",
  "20 % ist für Calc 0,2. Du ziehst nur 0,20 € ab.": "For Calc, 20 % is 0,2. You only take off 0,20 €.",
  "das macht Calc, wenn die Antwort Ja ist": "<strong>the “then” part</strong> – what Calc does if the answer is yes",
  "das macht Calc, wenn die Antwort Nein ist": "<strong>the “else” part</strong> – what Calc does if the answer is no",
@@ -63,7 +61,6 @@
  "ODS Aufgabe 1 · Zahlen als Antwortk9-04-wenn-rechnen-1.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Task 1 · Numbers as answers</strong><small>k9-04-wenn-rechnen-1.ods</small></span>",
  "ODS Aufgabe 2 · Rechnenk9-04-wenn-rechnen-2.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Task 2 · Calculate</strong><small>k9-04-wenn-rechnen-2.ods</small></span>",
  "ODS Aufgabe 3 · Klassenkassek9-04-wenn-rechnen-3.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Task 3 · Class fund</strong><small>k9-04-wenn-rechnen-3.ods</small></span>",
- "In B1 steht 20 % Rabatt. Ein Pulli kostet 40 € (B3). Welche Formel rechnet den neuen Preis?": "B1 contains 20 % discount. A jumper costs 40 € (B3). Which formula calculates the <strong>new price</strong>?",
  "Klick B2 und B3 an. Ändere auch mal einen Warenwert in Spalte A.": "<strong>Click B2 and B3.</strong> Also try changing a value in column A.",
  "Überleg: Lisa ist 16. Was zeigt C2?": "<strong>Think:</strong> Lisa is 16. What does C2 show?",
  "📋 Spicker: So rechnet WENN": "📋 Cheat sheet: how WENN calculates",
@@ -98,5 +95,8 @@
  "Ohne Anführungszeichen stimmt die Summe wieder. WENN kann sogar rechnen – das zeigt das nächste Beispiel.": "Without quotation marks the sum is right again. WENN can even <strong>calculate</strong> – the next example shows it.",
  "Online-Shop": "Online shop",
  "Zahl als Antwort: =WENN(A2>=29;0;4,95)Als Satz: Wenn der Warenwert in A2 mindestens 29 € ist, dann 0 €, sonst 4,95 €.": "Number as answer: <code class=\"long\">=WENN(A2&gt;=29;0;4,95)</code><br/>As a sentence: If the goods value in A2 is at least 29 €, then 0 €, otherwise 4,95 €.",
- "Rechnung als Antwort: =WENN(A2<29;A2+4,95;A2)Als Satz: Wenn der Warenwert in A2 unter 29 € ist, dann A2 + 4,95 €, sonst nur A2. Beispiel: 12,50 € → 17,45 €.": "Calculation as answer: <code class=\"long\">=WENN(A2&lt;29;A2+4,95;A2)</code><br/>As a sentence: If the goods value in A2 is under 29 €, then A2 + 4,95 €, otherwise just A2. Example: 12,50 € → 17,45 €."
+ "Rechnung als Antwort: =WENN(A2<29;A2+4,95;A2)Als Satz: Wenn der Warenwert in A2 unter 29 € ist, dann A2 + 4,95 €, sonst nur A2. Beispiel: 12,50 € → 17,45 €.": "Calculation as answer: <code class=\"long\">=WENN(A2&lt;29;A2+4,95;A2)</code><br/>As a sentence: If the goods value in A2 is under 29 €, then A2 + 4,95 €, otherwise just A2. Example: 12,50 € → 17,45 €.",
+ "In B1 steht 20 % Rabatt. Ein Pulli kostet 40 € (B3). Welche Formel rechnet den Rabatt in €?": "B1 contains 20 % discount. A jumper costs 40 € (B3). Which formula calculates the <strong>discount in €</strong>?",
+ "Preis mal Prozentsatz: 40 € · 20 % = 8 € Rabatt. Der neue Preis ist dann 40 € − 8 € = 32 €.": "Price times percentage: 40 € · 20 % = 8 € discount. The new price is then 40 € − 8 € = 32 €.",
+ "Kein /100: 20 % ist für Calc schon 0,2. So kommen nur 0,08 € heraus.": "No /100: for Calc, 20 % is already 0,2. That way you only get 0,08 €."
 }

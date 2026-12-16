@@ -52,8 +52,6 @@
  "\"A5\" zeigt nur die Buchstaben A5, nicht den Preis.": "<code>\"A5\"</code> tregon vetëm shkronjat A5, jo çmimin.",
  "Steht in A2 das Wort Regen? Dann soll in B2 Ja stehen, sonst Nein. Schreib die WENN-Formel.": "A është në A2 fjala Regen (shi)? Atëherë në B2 duhet të dalë <strong>Ja</strong>, përndryshe <strong>Nein</strong>. Shkruaj formulën WENN.",
  "Erst die Frage, dann die Antwort für Ja, dann die Antwort für Nein.": "Së pari pyetja, pastaj përgjigjja për po, pastaj përgjigjja për jo.",
- "1 − 0,2 = 0,8. Der Pulli kostet noch 80 % vom Preis: 32 €.": "1 − 0,2 = 0,8. Pulovra kushton ende 80 % të çmimit: 32 €.",
- "Das ist nur der Rabatt: 8 €. Der neue Preis fehlt noch.": "Kjo është vetëm zbritja: 8 €. Çmimi i ri ende mungon.",
  "20 % ist für Calc 0,2. Du ziehst nur 0,20 € ab.": "Për Calc, 20 % është 0,2. Ti heq vetëm 0,20 €.",
  "das macht Calc, wenn die Antwort Ja ist": "<strong>pjesa „atëherë”</strong> – këtë bën Calc kur përgjigjja është po",
  "das macht Calc, wenn die Antwort Nein ist": "<strong>pjesa „përndryshe”</strong> – këtë bën Calc kur përgjigjja është jo",
@@ -63,7 +61,6 @@
  "ODS Aufgabe 1 · Zahlen als Antwortk9-04-wenn-rechnen-1.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Detyra 1 · Numra si përgjigje</strong><small>k9-04-wenn-rechnen-1.ods</small></span>",
  "ODS Aufgabe 2 · Rechnenk9-04-wenn-rechnen-2.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Detyra 2 · Llogarit</strong><small>k9-04-wenn-rechnen-2.ods</small></span>",
  "ODS Aufgabe 3 · Klassenkassek9-04-wenn-rechnen-3.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Detyra 3 · Arka e klasës</strong><small>k9-04-wenn-rechnen-3.ods</small></span>",
- "In B1 steht 20 % Rabatt. Ein Pulli kostet 40 € (B3). Welche Formel rechnet den neuen Preis?": "Në B1 është 20 % zbritje. Një pulovër kushton 40 € (B3). Cila formulë llogarit <strong>çmimin e ri</strong>?",
  "Klick B2 und B3 an. Ändere auch mal einen Warenwert in Spalte A.": "<strong>Kliko B2 dhe B3.</strong> Provo edhe të ndryshosh një vlerë në kolonën A.",
  "Überleg: Lisa ist 16. Was zeigt C2?": "<strong>Mendo:</strong> Lisa është 16 vjeç. Çfarë tregon C2?",
  "📋 Spicker: So rechnet WENN": "📋 Fletë ndihmëse: kështu llogarit WENN",
@@ -98,5 +95,8 @@
  "Ohne Anführungszeichen stimmt die Summe wieder. WENN kann sogar rechnen – das zeigt das nächste Beispiel.": "Pa thonjëza shuma është përsëri e saktë. WENN madje mund të <strong>llogarisë</strong> – këtë e tregon shembulli tjetër.",
  "Online-Shop": "Dyqan online",
  "Zahl als Antwort: =WENN(A2>=29;0;4,95)Als Satz: Wenn der Warenwert in A2 mindestens 29 € ist, dann 0 €, sonst 4,95 €.": "Numër si përgjigje: <code class=\"long\">=WENN(A2&gt;=29;0;4,95)</code><br/>Si fjali: Nëse vlera e mallit në A2 është të paktën 29 €, atëherë 0 €, përndryshe 4,95 €.",
- "Rechnung als Antwort: =WENN(A2<29;A2+4,95;A2)Als Satz: Wenn der Warenwert in A2 unter 29 € ist, dann A2 + 4,95 €, sonst nur A2. Beispiel: 12,50 € → 17,45 €.": "Llogaritje si përgjigje: <code class=\"long\">=WENN(A2&lt;29;A2+4,95;A2)</code><br/>Si fjali: Nëse vlera e mallit në A2 është nën 29 €, atëherë A2 + 4,95 €, përndryshe vetëm A2. Shembull: 12,50 € → 17,45 €."
+ "Rechnung als Antwort: =WENN(A2<29;A2+4,95;A2)Als Satz: Wenn der Warenwert in A2 unter 29 € ist, dann A2 + 4,95 €, sonst nur A2. Beispiel: 12,50 € → 17,45 €.": "Llogaritje si përgjigje: <code class=\"long\">=WENN(A2&lt;29;A2+4,95;A2)</code><br/>Si fjali: Nëse vlera e mallit në A2 është nën 29 €, atëherë A2 + 4,95 €, përndryshe vetëm A2. Shembull: 12,50 € → 17,45 €.",
+ "In B1 steht 20 % Rabatt. Ein Pulli kostet 40 € (B3). Welche Formel rechnet den Rabatt in €?": "Në B1 është zbritja 20 %. Një pulovër kushton 40 € (B3). Cila formulë llogarit <strong>zbritjen në €</strong>?",
+ "Preis mal Prozentsatz: 40 € · 20 % = 8 € Rabatt. Der neue Preis ist dann 40 € − 8 € = 32 €.": "Çmimi herë përqindja: 40 € · 20 % = 8 € zbritje. Çmimi i ri është atëherë 40 € − 8 € = 32 €.",
+ "Kein /100: 20 % ist für Calc schon 0,2. So kommen nur 0,08 € heraus.": "Pa /100: për Calc 20 % është tashmë 0,2. Kështu del vetëm 0,08 €."
 }

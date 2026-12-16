@@ -52,8 +52,6 @@
  "\"A5\" zeigt nur die Buchstaben A5, nicht den Preis.": "<code>\"A5\"</code> pokazuje tylko litery A5, a nie cenę.",
  "Steht in A2 das Wort Regen? Dann soll in B2 Ja stehen, sonst Nein. Schreib die WENN-Formel.": "Czy w A2 jest słowo Regen (deszcz)? Wtedy w B2 ma być <strong>Ja</strong>, inaczej <strong>Nein</strong>. Napisz formułę WENN.",
  "Erst die Frage, dann die Antwort für Ja, dann die Antwort für Nein.": "Najpierw pytanie, potem odpowiedź na tak, potem odpowiedź na nie.",
- "1 − 0,2 = 0,8. Der Pulli kostet noch 80 % vom Preis: 32 €.": "1 − 0,2 = 0,8. Sweter kosztuje jeszcze 80 % ceny: 32 €.",
- "Das ist nur der Rabatt: 8 €. Der neue Preis fehlt noch.": "To tylko rabat: 8 €. Brakuje jeszcze nowej ceny.",
  "20 % ist für Calc 0,2. Du ziehst nur 0,20 € ab.": "Dla Calc 20 % to 0,2. Odejmujesz tylko 0,20 €.",
  "das macht Calc, wenn die Antwort Ja ist": "<strong>część „wtedy”</strong> – to robi Calc, gdy odpowiedź brzmi tak",
  "das macht Calc, wenn die Antwort Nein ist": "<strong>część „inaczej”</strong> – to robi Calc, gdy odpowiedź brzmi nie",
@@ -63,7 +61,6 @@
  "ODS Aufgabe 1 · Zahlen als Antwortk9-04-wenn-rechnen-1.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Zadanie 1 · Liczby jako odpowiedź</strong><small>k9-04-wenn-rechnen-1.ods</small></span>",
  "ODS Aufgabe 2 · Rechnenk9-04-wenn-rechnen-2.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Zadanie 2 · Licz</strong><small>k9-04-wenn-rechnen-2.ods</small></span>",
  "ODS Aufgabe 3 · Klassenkassek9-04-wenn-rechnen-3.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Zadanie 3 · Kasa klasowa</strong><small>k9-04-wenn-rechnen-3.ods</small></span>",
- "In B1 steht 20 % Rabatt. Ein Pulli kostet 40 € (B3). Welche Formel rechnet den neuen Preis?": "W B1 jest 20 % rabatu. Sweter kosztuje 40 € (B3). Która formuła liczy <strong>nową cenę</strong>?",
  "Klick B2 und B3 an. Ändere auch mal einen Warenwert in Spalte A.": "<strong>Kliknij B2 i B3.</strong> Wypróbuj też zmianę wartości w kolumnie A.",
  "Überleg: Lisa ist 16. Was zeigt C2?": "<strong>Pomyśl:</strong> Lisa ma 16 lat. Co pokazuje C2?",
  "📋 Spicker: So rechnet WENN": "📋 Ściąga: tak liczy WENN",
@@ -98,5 +95,8 @@
  "Ohne Anführungszeichen stimmt die Summe wieder. WENN kann sogar rechnen – das zeigt das nächste Beispiel.": "Bez cudzysłowu suma znów się zgadza. WENN potrafi nawet <strong>liczyć</strong> – pokazuje to następny przykład.",
  "Online-Shop": "Sklep internetowy",
  "Zahl als Antwort: =WENN(A2>=29;0;4,95)Als Satz: Wenn der Warenwert in A2 mindestens 29 € ist, dann 0 €, sonst 4,95 €.": "Liczba jako odpowiedź: <code class=\"long\">=WENN(A2&gt;=29;0;4,95)</code><br/>Jako zdanie: Jeśli wartość towaru w A2 wynosi co najmniej 29 €, wtedy 0 €, w przeciwnym razie 4,95 €.",
- "Rechnung als Antwort: =WENN(A2<29;A2+4,95;A2)Als Satz: Wenn der Warenwert in A2 unter 29 € ist, dann A2 + 4,95 €, sonst nur A2. Beispiel: 12,50 € → 17,45 €.": "Obliczenie jako odpowiedź: <code class=\"long\">=WENN(A2&lt;29;A2+4,95;A2)</code><br/>Jako zdanie: Jeśli wartość towaru w A2 jest poniżej 29 €, wtedy A2 + 4,95 €, w przeciwnym razie tylko A2. Przykład: 12,50 € → 17,45 €."
+ "Rechnung als Antwort: =WENN(A2<29;A2+4,95;A2)Als Satz: Wenn der Warenwert in A2 unter 29 € ist, dann A2 + 4,95 €, sonst nur A2. Beispiel: 12,50 € → 17,45 €.": "Obliczenie jako odpowiedź: <code class=\"long\">=WENN(A2&lt;29;A2+4,95;A2)</code><br/>Jako zdanie: Jeśli wartość towaru w A2 jest poniżej 29 €, wtedy A2 + 4,95 €, w przeciwnym razie tylko A2. Przykład: 12,50 € → 17,45 €.",
+ "In B1 steht 20 % Rabatt. Ein Pulli kostet 40 € (B3). Welche Formel rechnet den Rabatt in €?": "W B1 jest rabat 20 %. Sweter kosztuje 40 € (B3). Która formuła liczy <strong>rabat w €</strong>?",
+ "Preis mal Prozentsatz: 40 € · 20 % = 8 € Rabatt. Der neue Preis ist dann 40 € − 8 € = 32 €.": "Cena razy procent: 40 € · 20 % = 8 € rabatu. Nowa cena to wtedy 40 € − 8 € = 32 €.",
+ "Kein /100: 20 % ist für Calc schon 0,2. So kommen nur 0,08 € heraus.": "Bez /100: dla Calc 20 % to już 0,2. Tak wychodzi tylko 0,08 €."
 }

@@ -52,8 +52,6 @@
  "\"A5\" zeigt nur die Buchstaben A5, nicht den Preis.": "<code>\"A5\"</code> sadece A5 harflerini gösterir, fiyatı değil.",
  "Steht in A2 das Wort Regen? Dann soll in B2 Ja stehen, sonst Nein. Schreib die WENN-Formel.": "A2'de Regen (yağmur) kelimesi var mı? O zaman B2'de <strong>Ja</strong>, yoksa <strong>Nein</strong> yazsın. WENN formülünü yaz.",
  "Erst die Frage, dann die Antwort für Ja, dann die Antwort für Nein.": "Önce soru, sonra evet için cevap, sonra hayır için cevap.",
- "1 − 0,2 = 0,8. Der Pulli kostet noch 80 % vom Preis: 32 €.": "1 − 0,2 = 0,8. Kazak fiyatın %80'i kadar: 32 €.",
- "Das ist nur der Rabatt: 8 €. Der neue Preis fehlt noch.": "Bu sadece indirim: 8 €. Yeni fiyat hâlâ eksik.",
  "20 % ist für Calc 0,2. Du ziehst nur 0,20 € ab.": "Calc için %20, 0,2'dir. Sadece 0,20 € çıkarırsın.",
  "das macht Calc, wenn die Antwort Ja ist": "<strong>“o zaman” kısmı</strong> – cevap evet ise Calc'ın yaptığı şey",
  "das macht Calc, wenn die Antwort Nein ist": "<strong>“yoksa” kısmı</strong> – cevap hayır ise Calc'ın yaptığı şey",
@@ -63,7 +61,6 @@
  "ODS Aufgabe 1 · Zahlen als Antwortk9-04-wenn-rechnen-1.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Görev 1 · Cevap olarak sayılar</strong><small>k9-04-wenn-rechnen-1.ods</small></span>",
  "ODS Aufgabe 2 · Rechnenk9-04-wenn-rechnen-2.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Görev 2 · Hesapla</strong><small>k9-04-wenn-rechnen-2.ods</small></span>",
  "ODS Aufgabe 3 · Klassenkassek9-04-wenn-rechnen-3.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Görev 3 · Sınıf kasası</strong><small>k9-04-wenn-rechnen-3.ods</small></span>",
- "In B1 steht 20 % Rabatt. Ein Pulli kostet 40 € (B3). Welche Formel rechnet den neuen Preis?": "B1'de %20 indirim var. Bir kazak 40 € (B3). Hangi formül <strong>yeni fiyatı</strong> hesaplar?",
  "Klick B2 und B3 an. Ändere auch mal einen Warenwert in Spalte A.": "<strong>B2 ve B3'e tıkla.</strong> A sütunundaki bir değeri değiştirmeyi de dene.",
  "Überleg: Lisa ist 16. Was zeigt C2?": "<strong>Düşün:</strong> Lisa 16 yaşında. C2 ne gösterir?",
  "📋 Spicker: So rechnet WENN": "📋 Kopya kâğıdı: WENN böyle hesaplar",
@@ -98,5 +95,8 @@
  "Ohne Anführungszeichen stimmt die Summe wieder. WENN kann sogar rechnen – das zeigt das nächste Beispiel.": "Tırnaksız toplam yine doğru. WENN hatta <strong>hesap</strong> da yapabilir – bir sonraki örnek bunu gösteriyor.",
  "Online-Shop": "İnternet mağazası",
  "Zahl als Antwort: =WENN(A2>=29;0;4,95)Als Satz: Wenn der Warenwert in A2 mindestens 29 € ist, dann 0 €, sonst 4,95 €.": "Cevap olarak sayı: <code class=\"long\">=WENN(A2&gt;=29;0;4,95)</code><br/>Cümle olarak: A2'deki ürün değeri en az 29 € ise 0 €, değilse 4,95 €.",
- "Rechnung als Antwort: =WENN(A2<29;A2+4,95;A2)Als Satz: Wenn der Warenwert in A2 unter 29 € ist, dann A2 + 4,95 €, sonst nur A2. Beispiel: 12,50 € → 17,45 €.": "Cevap olarak hesap: <code class=\"long\">=WENN(A2&lt;29;A2+4,95;A2)</code><br/>Cümle olarak: A2'deki ürün değeri 29 €'nun altındaysa A2 + 4,95 €, değilse sadece A2. Örnek: 12,50 € → 17,45 €."
+ "Rechnung als Antwort: =WENN(A2<29;A2+4,95;A2)Als Satz: Wenn der Warenwert in A2 unter 29 € ist, dann A2 + 4,95 €, sonst nur A2. Beispiel: 12,50 € → 17,45 €.": "Cevap olarak hesap: <code class=\"long\">=WENN(A2&lt;29;A2+4,95;A2)</code><br/>Cümle olarak: A2'deki ürün değeri 29 €'nun altındaysa A2 + 4,95 €, değilse sadece A2. Örnek: 12,50 € → 17,45 €.",
+ "In B1 steht 20 % Rabatt. Ein Pulli kostet 40 € (B3). Welche Formel rechnet den Rabatt in €?": "B1'de %20 indirim var. Bir kazak 40 € (B3). Hangi formül <strong>€ olarak indirimi</strong> hesaplar?",
+ "Preis mal Prozentsatz: 40 € · 20 % = 8 € Rabatt. Der neue Preis ist dann 40 € − 8 € = 32 €.": "Fiyat çarpı yüzde: 40 € · %20 = 8 € indirim. Yeni fiyat o zaman 40 € − 8 € = 32 €.",
+ "Kein /100: 20 % ist für Calc schon 0,2. So kommen nur 0,08 € heraus.": "/100 yok: Calc için %20 zaten 0,2'dir. Böyle sadece 0,08 € çıkar."
 }

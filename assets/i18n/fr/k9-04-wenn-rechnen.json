@@ -52,8 +52,6 @@
  "\"A5\" zeigt nur die Buchstaben A5, nicht den Preis.": "<code>\"A5\"</code> affiche seulement les lettres A5, pas le prix.",
  "Steht in A2 das Wort Regen? Dann soll in B2 Ja stehen, sonst Nein. Schreib die WENN-Formel.": "Y a-t-il le mot Regen (pluie) en A2 ? Alors B2 doit afficher <strong>Ja</strong>, sinon <strong>Nein</strong>. Écris la formule WENN.",
  "Erst die Frage, dann die Antwort für Ja, dann die Antwort für Nein.": "D'abord la question, puis la réponse pour oui, puis la réponse pour non.",
- "1 − 0,2 = 0,8. Der Pulli kostet noch 80 % vom Preis: 32 €.": "1 − 0,2 = 0,8. Le pull coûte encore 80 % du prix : 32 €.",
- "Das ist nur der Rabatt: 8 €. Der neue Preis fehlt noch.": "C'est seulement la réduction : 8 €. Il manque encore le nouveau prix.",
  "20 % ist für Calc 0,2. Du ziehst nur 0,20 € ab.": "Pour Calc, 20 % c'est 0,2. Tu enlèves seulement 0,20 €.",
  "das macht Calc, wenn die Antwort Ja ist": "<strong>la partie « alors »</strong> – ce que fait Calc si la réponse est oui",
  "das macht Calc, wenn die Antwort Nein ist": "<strong>la partie « sinon »</strong> – ce que fait Calc si la réponse est non",
@@ -63,7 +61,6 @@
  "ODS Aufgabe 1 · Zahlen als Antwortk9-04-wenn-rechnen-1.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Exercice 1 · Des nombres comme réponses</strong><small>k9-04-wenn-rechnen-1.ods</small></span>",
  "ODS Aufgabe 2 · Rechnenk9-04-wenn-rechnen-2.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Exercice 2 · Calculer</strong><small>k9-04-wenn-rechnen-2.ods</small></span>",
  "ODS Aufgabe 3 · Klassenkassek9-04-wenn-rechnen-3.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Exercice 3 · Caisse de classe</strong><small>k9-04-wenn-rechnen-3.ods</small></span>",
- "In B1 steht 20 % Rabatt. Ein Pulli kostet 40 € (B3). Welche Formel rechnet den neuen Preis?": "En B1, il y a 20 % de réduction. Un pull coûte 40 € (B3). Quelle formule calcule le <strong>nouveau prix</strong> ?",
  "Klick B2 und B3 an. Ändere auch mal einen Warenwert in Spalte A.": "<strong>Clique sur B2 et B3.</strong> Essaie aussi de changer une valeur dans la colonne A.",
  "Überleg: Lisa ist 16. Was zeigt C2?": "<strong>Réfléchis :</strong> Lisa a 16 ans. Qu'affiche C2 ?",
  "📋 Spicker: So rechnet WENN": "📋 Antisèche : comment WENN calcule",
@@ -98,5 +95,8 @@
  "Ohne Anführungszeichen stimmt die Summe wieder. WENN kann sogar rechnen – das zeigt das nächste Beispiel.": "Sans guillemets, la somme est de nouveau juste. WENN peut même <strong>calculer</strong> – l'exemple suivant le montre.",
  "Online-Shop": "Boutique en ligne",
  "Zahl als Antwort: =WENN(A2>=29;0;4,95)Als Satz: Wenn der Warenwert in A2 mindestens 29 € ist, dann 0 €, sonst 4,95 €.": "Nombre comme réponse : <code class=\"long\">=WENN(A2&gt;=29;0;4,95)</code><br/>En phrase : Si la valeur des articles en A2 est d'au moins 29 €, alors 0 €, sinon 4,95 €.",
- "Rechnung als Antwort: =WENN(A2<29;A2+4,95;A2)Als Satz: Wenn der Warenwert in A2 unter 29 € ist, dann A2 + 4,95 €, sonst nur A2. Beispiel: 12,50 € → 17,45 €.": "Calcul comme réponse : <code class=\"long\">=WENN(A2&lt;29;A2+4,95;A2)</code><br/>En phrase : Si la valeur des articles en A2 est inférieure à 29 €, alors A2 + 4,95 €, sinon seulement A2. Exemple : 12,50 € → 17,45 €."
+ "Rechnung als Antwort: =WENN(A2<29;A2+4,95;A2)Als Satz: Wenn der Warenwert in A2 unter 29 € ist, dann A2 + 4,95 €, sonst nur A2. Beispiel: 12,50 € → 17,45 €.": "Calcul comme réponse : <code class=\"long\">=WENN(A2&lt;29;A2+4,95;A2)</code><br/>En phrase : Si la valeur des articles en A2 est inférieure à 29 €, alors A2 + 4,95 €, sinon seulement A2. Exemple : 12,50 € → 17,45 €.",
+ "In B1 steht 20 % Rabatt. Ein Pulli kostet 40 € (B3). Welche Formel rechnet den Rabatt in €?": "En B1, il y a 20 % de remise. Un pull coûte 40 € (B3). Quelle formule calcule la <strong>remise en €</strong> ?",
+ "Preis mal Prozentsatz: 40 € · 20 % = 8 € Rabatt. Der neue Preis ist dann 40 € − 8 € = 32 €.": "Prix fois pourcentage : 40 € · 20 % = 8 € de remise. Le nouveau prix est alors 40 € − 8 € = 32 €.",
+ "Kein /100: 20 % ist für Calc schon 0,2. So kommen nur 0,08 € heraus.": "Pas de /100 : pour Calc, 20 % vaut déjà 0,2. Comme ça, tu obtiens seulement 0,08 €."
 }

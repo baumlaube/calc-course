@@ -52,8 +52,6 @@
  "\"A5\" zeigt nur die Buchstaben A5, nicht den Preis.": "<code>\"A5\"</code> pokazuje samo slova A5, a ne cijenu.",
  "Steht in A2 das Wort Regen? Dann soll in B2 Ja stehen, sonst Nein. Schreib die WENN-Formel.": "Stoji li u A2 riječ Regen (kiša)? Onda u B2 treba stajati <strong>Ja</strong>, inače <strong>Nein</strong>. Napiši WENN formulu.",
  "Erst die Frage, dann die Antwort für Ja, dann die Antwort für Nein.": "Prvo pitanje, onda odgovor za da, onda odgovor za ne.",
- "1 − 0,2 = 0,8. Der Pulli kostet noch 80 % vom Preis: 32 €.": "1 − 0,2 = 0,8. Džemper košta još 80 % cijene: 32 €.",
- "Das ist nur der Rabatt: 8 €. Der neue Preis fehlt noch.": "To je samo popust: 8 €. Nova cijena još nedostaje.",
  "20 % ist für Calc 0,2. Du ziehst nur 0,20 € ab.": "Za Calc je 20 % jednako 0,2. Oduzimaš samo 0,20 €.",
  "das macht Calc, wenn die Antwort Ja ist": "<strong>dio „onda“</strong> – to Calc radi kad je odgovor da",
  "das macht Calc, wenn die Antwort Nein ist": "<strong>dio „inače“</strong> – to Calc radi kad je odgovor ne",
@@ -63,7 +61,6 @@
  "ODS Aufgabe 1 · Zahlen als Antwortk9-04-wenn-rechnen-1.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Zadatak 1 · Brojevi kao odgovor</strong><small>k9-04-wenn-rechnen-1.ods</small></span>",
  "ODS Aufgabe 2 · Rechnenk9-04-wenn-rechnen-2.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Zadatak 2 · Računanje</strong><small>k9-04-wenn-rechnen-2.ods</small></span>",
  "ODS Aufgabe 3 · Klassenkassek9-04-wenn-rechnen-3.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Zadatak 3 · Razredna kasa</strong><small>k9-04-wenn-rechnen-3.ods</small></span>",
- "In B1 steht 20 % Rabatt. Ein Pulli kostet 40 € (B3). Welche Formel rechnet den neuen Preis?": "U B1 stoji 20 % popusta. Džemper košta 40 € (B3). Koja formula računa <strong>novu cijenu</strong>?",
  "Klick B2 und B3 an. Ändere auch mal einen Warenwert in Spalte A.": "<strong>Klikni na B2 i B3.</strong> Promijeni i neku vrijednost robe u koloni A.",
  "Überleg: Lisa ist 16. Was zeigt C2?": "<strong>Razmisli:</strong> Lisa ima 16 godina. Šta pokazuje C2?",
  "📋 Spicker: So rechnet WENN": "📋 Podsjetnik: ovako računa WENN",
@@ -98,5 +95,8 @@
  "Ohne Anführungszeichen stimmt die Summe wieder. WENN kann sogar rechnen – das zeigt das nächste Beispiel.": "Bez navodnika zbir je opet tačan. WENN može čak i <strong>računati</strong> – to pokazuje sljedeći primjer.",
  "Online-Shop": "Online prodavnica",
  "Zahl als Antwort: =WENN(A2>=29;0;4,95)Als Satz: Wenn der Warenwert in A2 mindestens 29 € ist, dann 0 €, sonst 4,95 €.": "Broj kao odgovor: <code class=\"long\">=WENN(A2&gt;=29;0;4,95)</code><br/>Kao rečenica: Ako je vrijednost robe u A2 najmanje 29 €, onda 0 €, inače 4,95 €.",
- "Rechnung als Antwort: =WENN(A2<29;A2+4,95;A2)Als Satz: Wenn der Warenwert in A2 unter 29 € ist, dann A2 + 4,95 €, sonst nur A2. Beispiel: 12,50 € → 17,45 €.": "Račun kao odgovor: <code class=\"long\">=WENN(A2&lt;29;A2+4,95;A2)</code><br/>Kao rečenica: Ako je vrijednost robe u A2 ispod 29 €, onda A2 + 4,95 €, inače samo A2. Primjer: 12,50 € → 17,45 €."
+ "Rechnung als Antwort: =WENN(A2<29;A2+4,95;A2)Als Satz: Wenn der Warenwert in A2 unter 29 € ist, dann A2 + 4,95 €, sonst nur A2. Beispiel: 12,50 € → 17,45 €.": "Račun kao odgovor: <code class=\"long\">=WENN(A2&lt;29;A2+4,95;A2)</code><br/>Kao rečenica: Ako je vrijednost robe u A2 ispod 29 €, onda A2 + 4,95 €, inače samo A2. Primjer: 12,50 € → 17,45 €.",
+ "In B1 steht 20 % Rabatt. Ein Pulli kostet 40 € (B3). Welche Formel rechnet den Rabatt in €?": "U B1 je popust 20 %. Džemper košta 40 € (B3). Koja formula računa <strong>popust u €</strong>?",
+ "Preis mal Prozentsatz: 40 € · 20 % = 8 € Rabatt. Der neue Preis ist dann 40 € − 8 € = 32 €.": "Cijena puta procenat: 40 € · 20 % = 8 € popusta. Nova cijena je onda 40 € − 8 € = 32 €.",
+ "Kein /100: 20 % ist für Calc schon 0,2. So kommen nur 0,08 € heraus.": "Bez /100: 20 % je za Calc već 0,2. Tako izađe samo 0,08 €."
 }

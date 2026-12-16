@@ -52,8 +52,6 @@
  "\"A5\" zeigt nur die Buchstaben A5, nicht den Preis.": "<code>\"A5\"</code> solo muestra las letras A5, no el precio.",
  "Steht in A2 das Wort Regen? Dann soll in B2 Ja stehen, sonst Nein. Schreib die WENN-Formel.": "¿Está la palabra Regen (lluvia) en A2? Entonces en B2 debe salir <strong>Ja</strong>, si no <strong>Nein</strong>. Escribe la fórmula WENN.",
  "Erst die Frage, dann die Antwort für Ja, dann die Antwort für Nein.": "Primero la pregunta, luego la respuesta para sí, luego la respuesta para no.",
- "1 − 0,2 = 0,8. Der Pulli kostet noch 80 % vom Preis: 32 €.": "1 − 0,2 = 0,8. El jersey todavía cuesta el 80 % del precio: 32 €.",
- "Das ist nur der Rabatt: 8 €. Der neue Preis fehlt noch.": "Eso es solo el descuento: 8 €. Todavía falta el precio nuevo.",
  "20 % ist für Calc 0,2. Du ziehst nur 0,20 € ab.": "Para Calc, 20 % es 0,2. Solo restas 0,20 €.",
  "das macht Calc, wenn die Antwort Ja ist": "<strong>la parte «entonces»</strong> – lo que hace Calc si la respuesta es sí",
  "das macht Calc, wenn die Antwort Nein ist": "<strong>la parte «si no»</strong> – lo que hace Calc si la respuesta es no",
@@ -63,7 +61,6 @@
  "ODS Aufgabe 1 · Zahlen als Antwortk9-04-wenn-rechnen-1.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Tarea 1 · Números como respuesta</strong><small>k9-04-wenn-rechnen-1.ods</small></span>",
  "ODS Aufgabe 2 · Rechnenk9-04-wenn-rechnen-2.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Tarea 2 · Calcular</strong><small>k9-04-wenn-rechnen-2.ods</small></span>",
  "ODS Aufgabe 3 · Klassenkassek9-04-wenn-rechnen-3.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Tarea 3 · Caja de clase</strong><small>k9-04-wenn-rechnen-3.ods</small></span>",
- "In B1 steht 20 % Rabatt. Ein Pulli kostet 40 € (B3). Welche Formel rechnet den neuen Preis?": "En B1 hay un 20 % de descuento. Un jersey cuesta 40 € (B3). ¿Qué fórmula calcula el <strong>precio nuevo</strong>?",
  "Klick B2 und B3 an. Ändere auch mal einen Warenwert in Spalte A.": "<strong>Haz clic en B2 y B3.</strong> Prueba también a cambiar un valor en la columna A.",
  "Überleg: Lisa ist 16. Was zeigt C2?": "<strong>Piensa:</strong> Lisa tiene 16. ¿Qué muestra C2?",
  "📋 Spicker: So rechnet WENN": "📋 Chuleta: así calcula WENN",
@@ -98,5 +95,8 @@
  "Ohne Anführungszeichen stimmt die Summe wieder. WENN kann sogar rechnen – das zeigt das nächste Beispiel.": "Sin comillas, la suma vuelve a ser correcta. WENN puede incluso <strong>calcular</strong> – lo muestra el siguiente ejemplo.",
  "Online-Shop": "Tienda online",
  "Zahl als Antwort: =WENN(A2>=29;0;4,95)Als Satz: Wenn der Warenwert in A2 mindestens 29 € ist, dann 0 €, sonst 4,95 €.": "Número como respuesta: <code class=\"long\">=WENN(A2&gt;=29;0;4,95)</code><br/>Como frase: Si el valor de la compra en A2 es de al menos 29 €, entonces 0 €, si no, 4,95 €.",
- "Rechnung als Antwort: =WENN(A2<29;A2+4,95;A2)Als Satz: Wenn der Warenwert in A2 unter 29 € ist, dann A2 + 4,95 €, sonst nur A2. Beispiel: 12,50 € → 17,45 €.": "Cálculo como respuesta: <code class=\"long\">=WENN(A2&lt;29;A2+4,95;A2)</code><br/>Como frase: Si el valor de la compra en A2 es menor de 29 €, entonces A2 + 4,95 €, si no, solo A2. Ejemplo: 12,50 € → 17,45 €."
+ "Rechnung als Antwort: =WENN(A2<29;A2+4,95;A2)Als Satz: Wenn der Warenwert in A2 unter 29 € ist, dann A2 + 4,95 €, sonst nur A2. Beispiel: 12,50 € → 17,45 €.": "Cálculo como respuesta: <code class=\"long\">=WENN(A2&lt;29;A2+4,95;A2)</code><br/>Como frase: Si el valor de la compra en A2 es menor de 29 €, entonces A2 + 4,95 €, si no, solo A2. Ejemplo: 12,50 € → 17,45 €.",
+ "In B1 steht 20 % Rabatt. Ein Pulli kostet 40 € (B3). Welche Formel rechnet den Rabatt in €?": "En B1 hay un 20 % de descuento. Un jersey cuesta 40 € (B3). ¿Qué fórmula calcula el <strong>descuento en €</strong>?",
+ "Preis mal Prozentsatz: 40 € · 20 % = 8 € Rabatt. Der neue Preis ist dann 40 € − 8 € = 32 €.": "Precio por porcentaje: 40 € · 20 % = 8 € de descuento. El precio nuevo es entonces 40 € − 8 € = 32 €.",
+ "Kein /100: 20 % ist für Calc schon 0,2. So kommen nur 0,08 € heraus.": "Sin /100: para Calc, 20 % ya es 0,2. Así solo salen 0,08 €."
 }
