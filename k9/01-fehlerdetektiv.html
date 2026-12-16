@@ -146,15 +146,15 @@
     <div class="bild-wrap" id="bild-still"></div>
     <div class="tbl-scroll">
       <table class="plain">
-        <thead><tr><th>Falsch</th><th>Was ist los?</th><th>Richtig</th></tr></thead>
+        <thead><tr><th>Zelle</th><th>Falsch</th><th>Was ist los?</th><th>Richtig</th></tr></thead>
         <tbody>
-          <tr><td>F2: <code>=SUMME(B2:E2)</code></td><td>Bereich zu groß: Der Preis in B2 wird mitgezählt.</td><td><code>=SUMME(C2:E2)</code></td></tr>
-          <tr><td>G5: <code>=SUMME(G2:G3)</code></td><td>Bereich zu kurz: Der Muffin in Zeile 4 fehlt.</td><td><code>=SUMME(G2:G4)</code></td></tr>
-          <tr><td><code>=MAX(F2)</code></td><td>Nur eine Zelle. MAX, MIN und MITTELWERT brauchen einen Bereich.</td><td><code>=MAX(F2:F4)</code></td></tr>
-          <tr><td>F3: <code>=C3+D3+D3</code></td><td>Eine Zelle doppelt, E3 fehlt.</td><td><code>=SUMME(C3:E3)</code></td></tr>
-          <tr><td>G2: <code>33,3</code> oder <code>=37*0,9</code></td><td>Ergebnis oder Zahl getippt. Ändert sich etwas, stimmt es nicht mehr.</td><td><code>=F2*B2</code></td></tr>
-          <tr><td>Anteil in H2: <code>=G2/G5</code></td><td><code>$</code> fehlt. Beim Ziehen wandert G5 mit nach unten.</td><td><code>=G2/$G$5</code></td></tr>
-          <tr><td>B2 bis B4: 0,90 → 1,90 → 2,90</td><td>Eine Zahl wurde gezogen. Calc zählt dann hoch.</td><td>Nur Formeln ziehen. Zahlen kopieren.</td></tr>
+          <tr><td><strong>F2</strong></td><td><code>=SUMME(B2:E2)</code></td><td>Bereich zu groß: Der Preis in B2 wird mitgezählt.</td><td><code>=SUMME(C2:E2)</code></td></tr>
+          <tr><td><strong>G5</strong></td><td><code>=SUMME(G2:G3)</code></td><td>Bereich zu kurz: Der Muffin in Zeile 4 fehlt.</td><td><code>=SUMME(G2:G4)</code></td></tr>
+          <tr><td><strong>–</strong></td><td><code>=MAX(F2)</code></td><td>Nur eine Zelle. MAX, MIN und MITTELWERT brauchen einen Bereich.</td><td><code>=MAX(F2:F4)</code></td></tr>
+          <tr><td><strong>F3</strong></td><td><code>=C3+D3+D3</code></td><td>Eine Zelle doppelt, E3 fehlt.</td><td><code>=SUMME(C3:E3)</code></td></tr>
+          <tr><td><strong>G2</strong></td><td><code>33,3</code> oder <code>=37*0,9</code></td><td>Ergebnis oder Zahl getippt. Ändert sich etwas, stimmt es nicht mehr.</td><td><code>=F2*B2</code></td></tr>
+          <tr><td><strong>H2</strong></td><td><code>=G2/G5</code></td><td>Anteil: <code>$</code> fehlt. Beim Ziehen wandert G5 mit nach unten.</td><td><code>=G2/$G$5</code></td></tr>
+          <tr><td><strong>B2–B4</strong></td><td>0,90 → 1,90 → 2,90</td><td>Eine Zahl wurde gezogen. Calc zählt dann hoch.</td><td>Nur Formeln ziehen. Zahlen kopieren.</td></tr>
         </tbody>
       </table>
     </div>
