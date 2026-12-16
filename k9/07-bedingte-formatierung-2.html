@@ -24,7 +24,7 @@
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="stylesheet" href="../assets/kurs.css?v=44b43dbeeb">
 <script src="../assets/i18n.js?v=e2dd6b353a" data-page="k9-07-bedingte-formatierung-2" data-langs="de,en,uk,ar,ru,tr,fa,ro,sq,pl,vi,fr,es,bs"></script>
-<script src="../assets/kurs.js?v=e4fbcdcfb0"></script>
+<script src="../assets/kurs.js?v=866dcbdf2e"></script>
 <script src="../assets/minicalc.js?v=d00ff4ebbc" defer></script>
 <script src="../assets/wdh.js?v=71bde3b920" defer></script>
 <script src="../assets/regeln.js?v=3fdc897ab9" defer></script>
@@ -247,7 +247,7 @@
 
 <script>
 document.addEventListener("DOMContentLoaded", () => {
-  const { feedback, quiz } = window.Kurs;
+  const { feedback, quiz, kurzCheck } = window.Kurs;
   const T = (x) => (window.T ? window.T(x) : x);
 
   /* ---------- 1 · Einstieg: Reihenfolge ---------- */
@@ -402,7 +402,6 @@ document.addEventListener("DOMContentLoaded", () => {
       why: "„ab 50 %“ – 50 % gehört dazu. Wie bei WENN: >=.",
       miss: [null, "50 ohne % heißt für Calc 5000 %. Schreib 50% oder 0,5.", "Bei „größer als“ gehört 50 % nicht dazu."] },
   ];
-  quiz(document.getElementById("quiz"), check, { onDone: () => Register.done("check") });
 
   /* ---------- ★ · Minispiel als Belohnung ---------- */
   // Rettungsfragen: der Kurz-Check plus neue Fragen zur Lektion
@@ -420,6 +419,8 @@ document.addEventListener("DOMContentLoaded", () => {
       options: ["Calc färbt alles neu.", "Nichts. Du musst die Regel neu anlegen.", "Calc meldet einen Fehler."], right: 0,
       why: "Die Regel schaut auf B1. Ändert sich B1, färbt Calc sofort neu." },
   ]);
+  // Kurz-Check: zufällige Runden aus allen Fragen (Kurz-Check + Rettungsfragen)
+  kurzCheck(document.getElementById("quiz"), rettung, { onDone: () => Register.done("check") });
   Spiel(document.getElementById("spiel1"), { key: "k9-07", minuten: 5, nachfuellen: "check", after: "ueben", fragen: rettung });
 });
 </script>

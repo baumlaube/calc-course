@@ -24,7 +24,7 @@
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="stylesheet" href="../assets/kurs.css?v=44b43dbeeb">
 <script src="../assets/i18n.js?v=e2dd6b353a" data-page="k8-01-erste-schritte" data-langs="de,en,uk,ar,ru,tr,fa,ro,sq,pl,vi,fr,es,bs"></script>
-<script src="../assets/kurs.js?v=e4fbcdcfb0"></script>
+<script src="../assets/kurs.js?v=866dcbdf2e"></script>
 <script src="../assets/register.js?v=e46f72aaa0" defer></script>
 <script src="../assets/anim.js?v=bb67a9e3d9" defer></script>
 <script src="../assets/spiel.js?v=65f38dba9a" defer></script>
@@ -297,7 +297,7 @@
 
 <script>
 document.addEventListener("DOMContentLoaded", () => {
-  const { feedback, quiz } = window.Kurs;
+  const { feedback, quiz, kurzCheck } = window.Kurs;
   const T = (x) => (window.T ? window.T(x) : x);
 
   /* ---------- 1 · Zellen-Jagd ---------- */
@@ -418,7 +418,6 @@ document.addEventListener("DOMContentLoaded", () => {
       why: "Tab geht nach rechts, Enter nach unten.",
       miss: [null, "Enter springt nach unten.", "Die Leertaste schreibt ein Leerzeichen in die Zelle. Sie springt nicht weiter."] },
   ];
-  quiz(document.getElementById("quiz"), check, { onDone: () => Register.done("check") });
 
   /* ---------- ★ · Minispiel als Belohnung ---------- */
   // Rettungsfragen: der Kurz-Check plus neue Fragen zur Lektion
@@ -436,6 +435,8 @@ document.addEventListener("DOMContentLoaded", () => {
       options: ["Die Zelle zeigt keine Nachkommastelle. Gespeichert ist 0,85.", "Calc hat falsch gerechnet.", "In der Zelle steht wirklich 1."], right: 0,
       why: "Die Zelle rundet nur die Anzeige. Mit „Nachkommastelle hinzufügen“ siehst du die Cent." },
   ]);
+  // Kurz-Check: zufällige Runden aus allen Fragen (Kurz-Check + Rettungsfragen)
+  kurzCheck(document.getElementById("quiz"), rettung, { onDone: () => Register.done("check") });
   Spiel(document.getElementById("spiel1"), { key: "k8-01", minuten: 5, nachfuellen: "check", after: "ueben", fragen: rettung });
 
   /* ---------- 4 · Wohin mit der Einheit? ---------- */

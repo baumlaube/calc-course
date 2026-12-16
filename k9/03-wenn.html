@@ -24,7 +24,7 @@
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="stylesheet" href="../assets/kurs.css?v=44b43dbeeb">
 <script src="../assets/i18n.js?v=e2dd6b353a" data-page="k9-03-wenn" data-langs="de,en,uk,ar,ru,tr,fa,ro,sq,pl,vi,fr,es,bs"></script>
-<script src="../assets/kurs.js?v=e4fbcdcfb0"></script>
+<script src="../assets/kurs.js?v=866dcbdf2e"></script>
 <script src="../assets/minicalc.js?v=d00ff4ebbc" defer></script>
 <script src="../assets/wdh.js?v=71bde3b920" defer></script>
 <script src="../assets/register.js?v=e46f72aaa0" defer></script>
@@ -280,7 +280,7 @@
 
 <script>
 document.addEventListener("DOMContentLoaded", () => {
-  const { feedback, quiz } = window.Kurs;
+  const { feedback, quiz, kurzCheck } = window.Kurs;
   const T = (x) => (window.T ? window.T(x) : x);
   const isErr = (v) => v instanceof MiniCalc.CalcError;
   const clean = (s) => s.replace(/\s/g, "").toUpperCase();
@@ -423,7 +423,6 @@ document.addEventListener("DOMContentLoaded", () => {
       why: "<> heißt ungleich. Bei Sonne kommt also Ja, bei Regen Nein.",
       miss: ["Genau umgedreht.", "Leer heißt <code>A5=\"\"</code>.", null] },
   ];
-  quiz(document.getElementById("quiz"), check, { onDone: () => Register.done("check") });
 
   /* ---------- ★ · Minispiel als Belohnung ---------- */
   // Rettungsfragen: der Kurz-Check plus neue Fragen zur Lektion
@@ -441,6 +440,8 @@ document.addEventListener("DOMContentLoaded", () => {
       options: ["Ja", "Nein", "12"], right: 0,
       why: "&gt;= heißt mindestens. 12 ist mindestens 12 – die Grenze zählt mit." },
   ]);
+  // Kurz-Check: zufällige Runden aus allen Fragen (Kurz-Check + Rettungsfragen)
+  kurzCheck(document.getElementById("quiz"), rettung, { onDone: () => Register.done("check") });
   Spiel(document.getElementById("spiel1"), { key: "k9-03", minuten: 5, nachfuellen: "check", after: "ueben", fragen: rettung });
 
 });

@@ -24,7 +24,7 @@
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="stylesheet" href="../assets/kurs.css?v=44b43dbeeb">
 <script src="../assets/i18n.js?v=e2dd6b353a" data-page="k9-05-wenn-grenzen" data-langs="de,en,uk,ar,ru,tr,fa,ro,sq,pl,vi,fr,es,bs"></script>
-<script src="../assets/kurs.js?v=e4fbcdcfb0"></script>
+<script src="../assets/kurs.js?v=866dcbdf2e"></script>
 <script src="../assets/minicalc.js?v=d00ff4ebbc" defer></script>
 <script src="../assets/wdh.js?v=71bde3b920" defer></script>
 <script src="../assets/register.js?v=e46f72aaa0" defer></script>
@@ -281,7 +281,7 @@
 
 <script>
 document.addEventListener("DOMContentLoaded", () => {
-  const { feedback, quiz } = window.Kurs;
+  const { feedback, quiz, kurzCheck } = window.Kurs;
   const T = (x) => (window.T ? window.T(x) : x);
   const isErr = (v) => v instanceof MiniCalc.CalcError;
   const clean = (s) => s.replace(/\s/g, "").toUpperCase();
@@ -511,7 +511,6 @@ document.addEventListener("DOMContentLoaded", () => {
       why: "Zahlen und Zellen stehen ohne Anführungszeichen. \"B3\" wäre nur der Text B3.",
       miss: ["In Anführungszeichen wird alles Text, auch die 0.", null, "<code>\"B3\"</code> zeigt nur die Buchstaben B3, nicht den Betrag."] },
   ];
-  quiz(document.getElementById("quiz"), check, { onDone: () => Register.done("check") });
 
   /* ---------- ★ · Minispiel als Belohnung ---------- */
   // Rettungsfragen: der Kurz-Check plus neue Fragen zur Lektion
@@ -529,6 +528,8 @@ document.addEventListener("DOMContentLoaded", () => {
       options: ["Nichts. Alle Ergebnisse ändern sich sofort.", "Jede Formel neu schreiben.", "Die Formeln noch einmal nach unten ziehen."], right: 0,
       why: "Die Formeln holen die Grenze aus E2. Ändert sich E2, rechnet Calc alles neu." },
   ]);
+  // Kurz-Check: zufällige Runden aus allen Fragen (Kurz-Check + Rettungsfragen)
+  kurzCheck(document.getElementById("quiz"), rettung, { onDone: () => Register.done("check") });
   Spiel(document.getElementById("spiel1"), { key: "k9-05", minuten: 5, nachfuellen: "check", after: "ueben", fragen: rettung });
 });
 </script>

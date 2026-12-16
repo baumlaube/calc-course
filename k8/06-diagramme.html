@@ -24,7 +24,7 @@
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="stylesheet" href="../assets/kurs.css?v=44b43dbeeb">
 <script src="../assets/i18n.js?v=e2dd6b353a" data-page="k8-06-diagramme" data-langs="de,en,uk,ar,ru,tr,fa,ro,sq,pl,vi,fr,es,bs"></script>
-<script src="../assets/kurs.js?v=e4fbcdcfb0"></script>
+<script src="../assets/kurs.js?v=866dcbdf2e"></script>
 <script src="../assets/minicalc.js?v=d00ff4ebbc" defer></script>
 <script src="../assets/wdh.js?v=71bde3b920" defer></script>
 <script src="../assets/minichart.js?v=8eed7d4abd" defer></script>
@@ -293,7 +293,7 @@
 
 <script>
 document.addEventListener("DOMContentLoaded", () => {
-  const { feedback, quiz, bild } = window.Kurs;
+  const { feedback, quiz, bild, kurzCheck } = window.Kurs;
   const T = (x) => (window.T ? window.T(x) : x);
   const C = window.MiniChart;
 
@@ -428,7 +428,6 @@ document.addEventListener("DOMContentLoaded", () => {
       why: "Aus den Überschriften macht Calc die Beschriftungen, z. B. Bus, Fahrrad …",
       miss: [null, "Ohne Überschriften fehlen im Diagramm die Beschriftungen.", "Dann muss Calc raten, welche Daten du meinst. Das geht oft schief."] },
   ];
-  quiz(document.getElementById("quiz"), check, { onDone: () => Register.done("check") });
 
   /* ---------- ★ · Minispiel als Belohnung ---------- */
   // Rettungsfragen: der Kurz-Check plus neue Fragen zur Lektion
@@ -446,6 +445,8 @@ document.addEventListener("DOMContentLoaded", () => {
       options: ["Es ändert sich mit.", "Nichts – du musst es neu machen.", "Es wird gelöscht."], right: 0,
       why: "Das Diagramm holt seine Zahlen aus der Tabelle. Tabelle ändern – Diagramm zieht mit." },
   ]);
+  // Kurz-Check: zufällige Runden aus allen Fragen (Kurz-Check + Rettungsfragen)
+  kurzCheck(document.getElementById("quiz"), rettung, { onDone: () => Register.done("check") });
   Spiel(document.getElementById("spiel1"), { key: "k8-06", minuten: 5, nachfuellen: "check", after: "ueben", fragen: rettung });
 });
 </script>

@@ -137,6 +137,121 @@
     });
   }
 
+  /**
+   * Kurz-Check in Runden (12/2026): Aus dem Fragenpool (gleiches Format wie bei quiz) kommen
+   * opts.ziehen Fragen (Standard 4) einzeln nacheinander, die Antworten jedes Mal neu gemischt.
+   * Eine Antwort pro Frage zählt. Rückmeldung sofort: richtig → why, falsch → miss (die richtige
+   * Antwort wird nicht verraten). Ab opts.mindestens richtigen (Standard 3) ist der Check geschafft
+   * (opts.onDone), sonst neue Runde mit neu gewürfelten Fragen. Grund: Schüler klickten sich
+   * vorher ohne Lesen durch, bis alles grün war – mit Raten klappt jetzt nur etwa jede 9. Runde.
+   */
+  function kurzCheck(el, pool, opts = {}) {
+    const n = Math.min(opts.ziehen || 4, pool.length);
+    const need = Math.min(opts.mindestens || Math.ceil(n * 0.75), n);
+    const mem = sitzung("check:" + (el.id || "quiz"));
+    const mische = (a) => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+    // Zustand: { runde: [[frage, [Antwort-Reihenfolge]], …], i, antw: [gewählte Position | …], fertig }
+    let st = mem.get();
+    let vorher = null;
+
+    function neueRunde() {
+      let ids;
+      do { ids = mische(pool.map((_, k) => k)).slice(0, n); }   // nicht genau dieselben Fragen wie eben
+      while (vorher && pool.length > n && ids.slice().sort().join() === vorher);
+      vorher = ids.slice().sort().join();
+      st = { runde: ids.map((k) => [k, mische(pool[k].options.map((_, o) => o))]), i: 0, antw: [], fertig: false };
+      mem.set(st);
+      zeige();
+    }
+    const richtig = () => st.antw.filter((a, k) => a !== null && st.runde[k][1][a] === pool[st.runde[k][0]].right).length;
+
+    function zeige() {
+      el.innerHTML = "";
+      if (st.i >= n) return ergebnis();
+      const [k, ord] = st.runde[st.i];
+      const item = pool[k];
+      const nr = document.createElement("p");
+      nr.className = "wdh-step";
+      nr.textContent = T(`Frage ${st.i + 1} von ${n}`);
+      const q = document.createElement("p");
+      q.className = "quiz-q";
+      q.innerHTML = `<span class="t">${T(item.q)}</span>`;
+      const box = document.createElement("div");
+      box.className = "choices";
+      const why = document.createElement("p");
+      why.className = "fb quiz-why";
+      why.setAttribute("aria-live", "polite");
+      const row = document.createElement("div");
+      row.className = "btn-row";
+      const weiter = document.createElement("button");
+      weiter.type = "button";
+      weiter.className = "btn";
+      weiter.textContent = st.i + 1 < n ? T("Weiter →") : T("Auswerten");
+      weiter.hidden = true;
+      weiter.addEventListener("click", () => { st.i++; mem.set(st); zeige(); });
+      row.appendChild(weiter);
+      const btns = ord.map((o, pos) => {
+        const b = document.createElement("button");
+        b.type = "button";
+        b.className = "choice";
+        b.innerHTML = T(item.options[o]);
+        b.addEventListener("click", () => {
+          if (st.antw[st.i] != null) return;
+          st.antw[st.i] = pos; mem.set(st);
+          antwort(pos);
+        });
+        box.appendChild(b);
+        return b;
+      });
+      function antwort(pos) {
+        const o = ord[pos];
+        btns.forEach((b) => { b.disabled = true; });
+        if (o === item.right) {
+          btns[pos].classList.add("right");
+          feedback(why, T("✔ Richtig!") + " " + T(item.why), "ok");
+        } else {
+          btns[pos].classList.add("wrong");
+          const miss = item.miss && item.miss[o] ? T(item.miss[o]) : T("Das passt nicht. Schau dir das Thema in den Reitern davor noch einmal an.");
+          feedback(why, T("✘ Nicht ganz.") + " " + miss, "hint");
+        }
+        why.classList.add("quiz-why");
+        weiter.hidden = false;
+      }
+      el.append(nr, q, box, why, row);
+      if (st.antw[st.i] != null) antwort(st.antw[st.i]);
+    }
+
+    function ergebnis() {
+      const r = richtig();
+      const p = document.createElement("p");
+      p.className = "quiz-score";
+      p.setAttribute("aria-live", "polite");
+      el.appendChild(p);
+      if (r >= need) {
+        p.innerHTML = r === n ? T(`🏆 ${n} von ${n} – stark!`) : T(`✔ ${r} von ${n} richtig – geschafft!`);
+        if (!st.fertig) { st.fertig = true; mem.set(st); }
+        if (opts.onDone) opts.onDone();
+        return;
+      }
+      p.innerHTML = T(`${r} von ${n} richtig. Du brauchst ${need}.`);
+      const tipp = document.createElement("p");
+      tipp.className = "note";
+      tipp.textContent = T("Schau in den Reitern davor noch einmal nach. Die neue Runde hat andere Fragen.");
+      const row = document.createElement("div");
+      row.className = "btn-row";
+      const neu = document.createElement("button");
+      neu.type = "button";
+      neu.className = "btn";
+      neu.textContent = T("↻ Neue Runde");
+      neu.addEventListener("click", neueRunde);
+      row.appendChild(neu);
+      el.append(tipp, row);
+    }
+
+    const ok = st && Array.isArray(st.runde) && st.runde.length === n && st.runde.every(([k]) => pool[k]);
+    if (ok) { vorher = st.runde.map(([k]) => k).sort().join(); zeige(); } else neueRunde();
+  }
+
   /* Die Startseite öffnet beim nächsten Mal gleich den Reiter der zuletzt besuchten Seite. */
   /* Zusatzmodule (extra/) gehören seit 12/2026 zu einem Jahrgang – siehe docs/wik.md. */
   const EXTRA_JG = { "01": "k9", "02": "k8", "03": "k9", "04": "k8", "05": "k9", "06": "k10", "07": "k10", "08": "k9", "09": "k9", "10": "k9" };
@@ -201,5 +316,5 @@
     try { Object.keys(sessionStorage).filter((k) => k.startsWith(PRE())).forEach((k) => sessionStorage.removeItem(k)); } catch (e) { /* egal */ }
   };
 
-  window.Kurs = { feedback, quiz, store, bild, sitzung };
+  window.Kurs = { feedback, quiz, kurzCheck, store, bild, sitzung };
 })();

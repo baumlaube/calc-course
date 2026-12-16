@@ -24,7 +24,7 @@
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="stylesheet" href="../assets/kurs.css?v=44b43dbeeb">
 <script src="../assets/i18n.js?v=e2dd6b353a" data-page="k8-02-erste-formeln" data-langs="de,en,uk,ar,ru,tr,fa,ro,sq,pl,vi,fr,es,bs"></script>
-<script src="../assets/kurs.js?v=e4fbcdcfb0"></script>
+<script src="../assets/kurs.js?v=866dcbdf2e"></script>
 <script src="../assets/minicalc.js?v=d00ff4ebbc" defer></script>
 <script src="../assets/register.js?v=e46f72aaa0" defer></script>
 <script src="../assets/anim.js?v=bb67a9e3d9" defer></script>
@@ -273,7 +273,7 @@
 
 <script>
 document.addEventListener("DOMContentLoaded", () => {
-  const { feedback, quiz } = window.Kurs;
+  const { feedback, quiz, kurzCheck } = window.Kurs;
   const T = (x) => (window.T ? window.T(x) : x);
   const near = (a, b) => typeof a === "number" && Math.abs(a - b) < 0.005;
   const onlyNumbers = (raw) => /\d/.test(raw.replace(/\$?[A-Za-z]\$?\d+/g, ""));
@@ -403,7 +403,6 @@ document.addEventListener("DOMContentLoaded", () => {
       why: "Anklicken geht schnell und du vertippst dich nicht. Und die Formel rechnet mit, wenn sich B5 ändert.",
       miss: ["Dann steht eine feste Zahl in der Formel. Ändert sich B5, rechnet sie nicht mit.", "Dann steht gar keine Formel in der Zelle. Calc kann nichts neu rechnen.", null] },
   ];
-  quiz(document.getElementById("quiz"), checkFragen, { onDone: () => Register.done("check") });
 
   /* ---------- ★ · Minispiel als Belohnung ---------- */
   // Rettungsfragen: der Kurz-Check plus neue Fragen zur Lektion
@@ -421,6 +420,8 @@ document.addEventListener("DOMContentLoaded", () => {
       options: ["Dann rechnet Calc bei Änderungen neu.", "Weil Calc mit Zahlen nicht rechnen kann.", "Damit die Formel kürzer ist."], right: 0,
       why: "Mit Zellen holt sich die Formel immer die aktuelle Zahl." },
   ]);
+  // Kurz-Check: zufällige Runden aus allen Fragen (Kurz-Check + Rettungsfragen)
+  kurzCheck(document.getElementById("quiz"), rettung, { onDone: () => Register.done("check") });
   Spiel(document.getElementById("spiel1"), { key: "k8-02", minuten: 5, nachfuellen: "check", after: "ueben", fragen: rettung });
 });
 </script>

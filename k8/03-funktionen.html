@@ -24,7 +24,7 @@
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="stylesheet" href="../assets/kurs.css?v=44b43dbeeb">
 <script src="../assets/i18n.js?v=e2dd6b353a" data-page="k8-03-funktionen" data-langs="de,en,uk,ar,ru,tr,fa,ro,sq,pl,vi,fr,es,bs"></script>
-<script src="../assets/kurs.js?v=e4fbcdcfb0"></script>
+<script src="../assets/kurs.js?v=866dcbdf2e"></script>
 <script src="../assets/minicalc.js?v=d00ff4ebbc" defer></script>
 <script src="../assets/register.js?v=e46f72aaa0" defer></script>
 <script src="../assets/anim.js?v=bb67a9e3d9" defer></script>
@@ -305,7 +305,7 @@
 
 <script>
 document.addEventListener("DOMContentLoaded", () => {
-  const { feedback, quiz } = window.Kurs;
+  const { feedback, quiz, kurzCheck } = window.Kurs;
   const T = (x) => (window.T ? window.T(x) : x);
   const near = (a, b) => typeof a === "number" && Math.abs(a - b) < 0.005;
   const nf = (x) => x.toLocaleString("de-DE", { maximumFractionDigits: 2 });
@@ -433,7 +433,6 @@ document.addEventListener("DOMContentLoaded", () => {
       why: "Nur der Doppelpunkt nimmt alle Zellen dazwischen. Mit ; oder + wären es nur B5 und B9.",
       miss: ["Das Semikolon trennt einzelne Zellen. Das sind nur B5 und B9.", "<code>B5+B9</code> rechnet nur zwei Zellen zusammen.", null] },
   ];
-  quiz(document.getElementById("quiz"), checkFragen, { onDone: () => Register.done("check") });
 
   /* ---------- ★ · Minispiel als Belohnung ---------- */
   // Rettungsfragen: der Kurz-Check plus neue Fragen zur Lektion
@@ -451,6 +450,8 @@ document.addEventListener("DOMContentLoaded", () => {
       options: ["<code>#NAME?</code>", "Die richtige Summe", "<code>###</code>"], right: 0,
       why: "Den Namen SUMM kennt Calc nicht. Das heißt: Tippfehler im Funktionsnamen." },
   ]);
+  // Kurz-Check: zufällige Runden aus allen Fragen (Kurz-Check + Rettungsfragen)
+  kurzCheck(document.getElementById("quiz"), rettung, { onDone: () => Register.done("check") });
   Spiel(document.getElementById("spiel1"), { key: "k8-03", minuten: 5, nachfuellen: "check", after: "ueben", fragen: rettung });
 
   /* ---------- 3 · Vorsicht: Σ rät nur ---------- */

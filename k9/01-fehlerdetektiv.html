@@ -24,7 +24,7 @@
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="stylesheet" href="../assets/kurs.css?v=44b43dbeeb">
 <script src="../assets/i18n.js?v=e2dd6b353a" data-page="k9-01-fehlerdetektiv" data-langs="de,en,uk,ar,ru,tr,fa,ro,sq,pl,vi,fr,es,bs"></script>
-<script src="../assets/kurs.js?v=e4fbcdcfb0"></script>
+<script src="../assets/kurs.js?v=866dcbdf2e"></script>
 <script src="../assets/minicalc.js?v=d00ff4ebbc" defer></script>
 <script src="../assets/wdh.js?v=71bde3b920" defer></script>
 <script src="../assets/register.js?v=e46f72aaa0" defer></script>
@@ -282,7 +282,7 @@
 
 <script>
 document.addEventListener("DOMContentLoaded", () => {
-  const { feedback, quiz } = window.Kurs;
+  const { feedback, quiz, kurzCheck } = window.Kurs;
   const T = (x) => (window.T ? window.T(x) : x);
   const isErr = (v) => v instanceof MiniCalc.CalcError;
   const near = (a, b) => typeof a === "number" && Math.abs(a - b) < 0.005;
@@ -433,7 +433,6 @@ document.addEventListener("DOMContentLoaded", () => {
       why: "Eine getippte Zahl sieht richtig aus, rechnet aber bei Änderungen nicht mit. Calc warnt nicht davor.",
       miss: [null, "<code>#WERT!</code> sieht man sofort. Ein stiller Fehler zeigt keine Meldung.", "<code>###</code> sieht man sofort. Und die Zahl dahinter stimmt."] },
   ];
-  quiz(document.getElementById("quiz"), check, { onDone: () => Register.done("check") });
 
   /* ---------- ★ · Minispiel als Belohnung ---------- */
   // Rettungsfragen: der Kurz-Check plus neue Fragen zur Lektion
@@ -451,6 +450,8 @@ document.addEventListener("DOMContentLoaded", () => {
       options: ["Ansicht → Formel anzeigen", "Spalte breiter machen", "Strg + Z"], right: 0,
       why: "Ansicht → Formel anzeigen: Statt der Ergebnisse siehst du alle Formeln." },
   ]);
+  // Kurz-Check: zufällige Runden aus allen Fragen (Kurz-Check + Rettungsfragen)
+  kurzCheck(document.getElementById("quiz"), rettung, { onDone: () => Register.done("check") });
   Spiel(document.getElementById("spiel1"), { key: "k9-01", minuten: 5, nachfuellen: "check", after: "ueben", fragen: rettung });
 });
 </script>

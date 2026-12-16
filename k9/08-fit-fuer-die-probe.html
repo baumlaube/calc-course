@@ -24,7 +24,7 @@
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="stylesheet" href="../assets/kurs.css?v=44b43dbeeb">
 <script src="../assets/i18n.js?v=e2dd6b353a" data-page="k9-08-fit-fuer-die-probe" data-langs="de,en,uk,ar,ru,tr,fa,ro,sq,pl,vi,fr,es,bs"></script>
-<script src="../assets/kurs.js?v=e4fbcdcfb0"></script>
+<script src="../assets/kurs.js?v=866dcbdf2e"></script>
 <script src="../assets/minicalc.js?v=d00ff4ebbc" defer></script>
 <script src="../assets/wdh.js?v=71bde3b920" defer></script>
 <script src="../assets/regeln.js?v=3fdc897ab9" defer></script>
@@ -229,7 +229,7 @@
 
 <script>
 document.addEventListener("DOMContentLoaded", () => {
-  const { feedback, quiz, store } = window.Kurs;
+  const { feedback, quiz, store, kurzCheck } = window.Kurs;
   const T = (x) => (window.T ? window.T(x) : x);
 
   /* ---------- 1 · Einstieg: Schätzung (wird nach „Wo stehst du?“ verglichen) ---------- */
@@ -390,7 +390,6 @@ document.addEventListener("DOMContentLoaded", () => {
       why: "Die erste passende Bedingung gewinnt. Darum gehört die strengste nach oben.",
       miss: [null, "10 passt zu beiden. Aber Bedingung 1 kommt zuerst und gewinnt."] },
   ];
-  quiz(document.getElementById("quiz"), check, { onDone: () => Register.done("check") });
 
   /* ---------- ★ · Minispiel als Belohnung ---------- */
   // Rettungsfragen: die große Wiederholung plus neue Fragen quer durch Klasse 9
@@ -408,6 +407,8 @@ document.addEventListener("DOMContentLoaded", () => {
       options: ["Schlecht", "Gut", "Neutral"], right: 0,
       why: "Gut = grün · Neutral = gelb · Schlecht = rot" },
   ]);
+  // Kurz-Check: zufällige Runden aus allen Fragen (Kurz-Check + Rettungsfragen)
+  kurzCheck(document.getElementById("quiz"), rettung, { ziehen: 8, mindestens: 6, onDone: () => Register.done("check") });
   Spiel(document.getElementById("spiel1"), { key: "k9-08", minuten: 5, nachfuellen: "check", after: "ueben", fragen: rettung });
 });
 </script>
