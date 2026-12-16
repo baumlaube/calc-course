@@ -110,11 +110,14 @@
 
   <!-- 2 · Erklärung als Animation -->
   <section class="card" id="erklaerung" data-tab="Grenzen" data-wait>
-    <h2><span class="step-no">2</span> Grenzen in eigene Zellen <span class="chip">7 Min</span></h2>
+    <h2><span class="step-no">2</span> Grenzen in eigene Zellen <span class="chip">4 Min</span></h2>
     <div id="anim1"></div>
     <div class="rule">Grenzen und Preise gehören in eine <strong>eigene Zelle</strong>.<br>In der Formel steht dann <code>$E$2</code> statt der Zahl – wie in Klasse 8.</div>
+  </section>
 
-    <h3 class="sub">Beispiel: Kinokarte</h3>
+  <!-- 3 · Beispiel -->
+  <section class="card" id="beispiel" data-tab="Kinokarte" data-wait>
+    <h2><span class="step-no">3</span> Beispiel: Kinokarte <span class="chip">3 Min</span></h2>
     <div id="calcBsp"></div>
     <p><strong>Klick C4 und C5 an.</strong> Ändere auch mal ein Alter in Spalte B.</p>
     <p class="fb" id="fbBsp" aria-live="polite"></p>
@@ -134,18 +137,29 @@
     <p class="note">Text steht in <code>"Anführungszeichen"</code>. Zahlen und Zellen ohne.</p>
   </section>
 
-  <!-- 3 · Ausprobieren -->
+  <!-- 4 · Ausprobieren -->
   <section class="card" id="ausprobieren" data-tab="Akku-Check" data-wait>
-    <h2><span class="step-no">3</span> Akku-Check <span class="chip">7 Min</span></h2>
+    <h2><span class="step-no">4</span> Akku-Check <span class="chip">4 Min</span></h2>
     <div id="calc2"></div>
     <p class="lead">Unter 20 % soll in Spalte C <strong>laden!</strong> stehen, sonst <strong>ok</strong>. Schreib die Formel in C3 und füll sie nach unten aus.</p>
     <p class="fb" id="fb2" aria-live="polite"></p>
-    <div id="teil2" hidden>
-      <h3 class="sub">Teil 2 · Nur das Wichtige zeigen</h3>
-      <div id="calc3"></div>
-      <p class="lead">Viele „ok“ machen die Liste unübersichtlich. Bei vollem Akku soll in Spalte C <strong>gar nichts</strong> stehen – nur „laden!“ fällt auf. Für „nichts“ schreibst du zwei Anführungszeichen ohne etwas dazwischen: <code>""</code>. Schreib die Formel in C3 und füll sie nach unten aus.</p>
-      <p class="fb" id="fb3" aria-live="polite"></p>
-    </div>
+    <details class="spicker" open>
+      <summary><span class="t">📋 Spicker: WENN mit Grenze</span></summary>
+      <ul>
+        <li><code>=WENN(Frage; Dann; Sonst)</code> – z. B. <code class="long">=WENN(B5&gt;=$B$2;"bestanden";"nicht bestanden")</code></li>
+        <li>„ab 15“ heißt <code>&gt;=15</code>, „über 15“ heißt <code>&gt;15</code>.</li>
+        <li>Text steht in <code>"Anführungszeichen"</code>. Zahlen und Zellen ohne.</li>
+        <li>Grenzwerte in eine eigene Zelle schreiben und mit <code>$</code> festhalten.</li>
+      </ul>
+    </details>
+  </section>
+
+  <!-- 5 · Akku-Check 2 -->
+  <section class="card" id="wichtig" data-tab="Akku-Check 2" data-wait>
+    <h2><span class="step-no">5</span> Nur das Wichtige zeigen <span class="chip">3 Min</span></h2>
+    <div id="calc3"></div>
+    <p class="lead">Viele „ok“ machen die Liste unübersichtlich. Bei vollem Akku soll in Spalte C <strong>gar nichts</strong> stehen – nur „laden!“ fällt auf. Für „nichts“ schreibst du zwei Anführungszeichen ohne etwas dazwischen: <code>""</code>. Schreib die Formel in C3 und füll sie nach unten aus.</p>
+    <p class="fb" id="fb3" aria-live="polite"></p>
     <details class="spicker" open>
       <summary><span class="t">📋 Spicker: WENN mit Grenze</span></summary>
       <ul>
@@ -160,7 +174,7 @@
 
   <!-- 4 · Kurz-Check -->
   <section class="card" id="check" data-tab="Kurz-Check" data-wait>
-    <h2><span class="step-no">4</span> Kurz-Check <span class="chip">3 Min</span></h2>
+    <h2><span class="step-no">6</span> Kurz-Check <span class="chip">3 Min</span></h2>
     <p class="lead">Vier Fragen. Hast du es verstanden? Dann wartet das Minispiel.</p>
     <div id="quiz"></div>
   </section>
@@ -175,7 +189,7 @@
 
   <!-- 5 · In Calc: Pflicht, Plus, Freiwillig – eine Aufgabe = eine Datei mit FERTIG-Feld -->
   <section class="card calc-block" id="ueben">
-    <h2><span class="step-no">5</span> Jetzt in LibreOffice Calc <span class="chip">13 Min</span></h2>
+    <h2><span class="step-no">7</span> Jetzt in LibreOffice Calc <span class="chip">13 Min</span></h2>
     <p class="lead">Jede Aufgabe ist eine eigene Datei. Oben in der Datei steht <strong>✔ FERTIG!</strong>, wenn alles stimmt. Zeig es deiner Lehrkraft.</p>
     <h3 class="sub">🎬 So geht es in Calc</h3>
     <figure class="video">
@@ -335,6 +349,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
   /* ---------- 2 · Beispiel Kino ---------- */
   const fbBsp = document.getElementById("fbBsp");
+  const gesehen = new Set();
   const explain = (c, a) => {
     const m = /^C([45])$/.exec(a);
     if (!m) {
@@ -342,6 +357,8 @@ document.addEventListener("DOMContentLoaded", () => {
       return;
     }
     const r = m[1], alter = c.get("B" + r);
+    gesehen.add(r);
+    if (gesehen.size === 2) Register.done("beispiel");   // C4 und C5 angeschaut
     if (typeof alter !== "number") { feedback(fbBsp, T(`In B${r} steht kein Alter.`), "info"); return; }
     const ja = alter < 14;
     feedback(fbBsp, T(`<code>=WENN(B${r}&lt;14;$B$1;$B$2)</code>`) + "<br>" +
@@ -419,11 +436,12 @@ document.addEventListener("DOMContentLoaded", () => {
       feedback(fb2, T(`Zeile ${wrong} stimmt noch nicht. Lies die Formel als Satz.`), "hint"); return;
     }
     solved = true;
-    feedback(fb2, T("✔ Perfekt! Lea und Ali müssen laden.") + " " + T("<strong>Bonus:</strong> Klick B1 an und tippe <code>70%</code>. Was passiert?") + " " + T("Danach weiter mit Teil 2 unten."), "ok");
-    zeigeTeil2();
+    feedback(fb2, T("✔ Perfekt! Lea und Ali müssen laden.") + " " + T("<strong>Bonus:</strong> Klick B1 an und tippe <code>70%</code>. Was passiert?"), "ok");
+    Register.done("ausprobieren");
   };
   calc2.on(akku);
   akku(calc2, "start");
+  setTimeout(() => zeigeTeil2());   // Teil 2 hat jetzt einen eigenen Reiter
 
   /* ---------- 3 · Akku-Check, Teil 2: Sonst-Teil leer lassen ("") ---------- */
   const fb3 = document.getElementById("fb3");
@@ -432,7 +450,6 @@ document.addEventListener("DOMContentLoaded", () => {
   const leerWert = (v) => v === "" || v === null;
   function zeigeTeil2() {
     if (calc3) return;
-    document.getElementById("teil2").hidden = false;
     calc3 = new MiniCalc(document.getElementById("calc3"), {
       cols: 3, rows: 6, decimal: "comma",
       cells: { A1: "Laden unter:", B1: "20 %", A2: "Handy", B2: "Akku", C2: "Hinweis",
@@ -470,7 +487,7 @@ document.addEventListener("DOMContentLoaded", () => {
       if (!/\$B\$1/.test(raw)) { feedback(fb3, T("Klick C4 an: Aus B1 wurde B2. Setz den Anker: <code>$B$1</code>"), "hint"); return; }
       feedback(fb3, T(`Zeile ${wrong} stimmt noch nicht. Lies die Formel als Satz.`), "hint"); return;
     }
-    if (!solved3) Register.done("ausprobieren");
+    if (!solved3) Register.done("wichtig");
     solved3 = true;
     feedback(fb3, T("✔ Stark! Jetzt fallen nur noch Lea und Ali auf. <code>\"\"</code> heißt: nichts anzeigen."), "ok");
   }
