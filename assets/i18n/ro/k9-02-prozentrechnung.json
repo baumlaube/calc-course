@@ -6,7 +6,6 @@
  "Überleg: Welche Zahl steht für Calc wirklich in B2?": "<strong>Gândește-te:</strong> Ce număr e de fapt în B2 pentru Calc?",
  "Gar keine Zahl, sondern der Text „20 %“": "Niciun număr, ci textul „20 %”",
  "20 % = 0,2. Darum gilt in Calc: Wert · Prozentsatz – ohne /100.": "<strong>20 % = 0,2.</strong> Deci în Calc: valoare · procent – <strong>fără /100</strong>.",
- "Beispiel: Rabatt": "Exemplu: reducere",
  "Klick C5 und D5 an. Hier unter der Tabelle steht dann, was Calc rechnet.": "<strong>Dă clic pe C5 și D5.</strong> Sub tabel vezi ce calculează Calc.",
  "Klick auf % Als Prozent formatieren. In Calc: Symbolleiste % oder Strg + Umschalt + 5.": "Dă clic pe <strong>% Als Prozent formatieren</strong> (formatare ca procent). În Calc: bara de instrumente <strong>%</strong> sau <kbd>Strg</kbd> + <kbd>Umschalt</kbd> + <kbd>5</kbd> (Ctrl + Shift + 5).",
  "20 % ist für Calc die Zahl 0,2. Prozente immer mit %-Zeichen eintippen: 20%": "<strong>Pentru Calc, 20 % e numărul 0,2.</strong> Scrie mereu procentele cu semnul %: <code>20%</code>",
@@ -74,8 +73,6 @@
  "Kurzvideo: Rabatt berechnen in 60 Sekunden": "<strong>Video scurt:</strong> Calculează o reducere în 60 de secunde",
  "Aha! Aus {} wird {}, weil Calc {} · 100 rechnet. Merke: Erst rechnen, dann formatieren – oder gleich {}% mit Zeichen tippen.": "Aha! {0} devine <strong>{1}</strong>, pentru că Calc calculează {0} · 100. Ține minte: <strong>întâi calculezi, apoi formatezi</strong> – sau scrii direct <code>{0}%</code> cu semnul.",
  "🏆 Genau! {} mit Zeichen ist für Calc {} – angezeigt als {}. Experiment geschafft.": "🏆 Exact! <code>{0}</code> cu semn e pentru Calc {1} – afișat ca {2}. Experiment reușit.",
- "3 Anteil und der %-Knopf 3 Min": "<span class=\"step-no\">3</span> Procentaj și butonul % <span class=\"chip\">3 min</span>",
- "4 Sale-Labor 5 Min": "<span class=\"step-no\">4</span> Laboratorul de reduceri <span class=\"chip\">5 min</span>",
  "📋 Spicker: So rechnest du mit Prozent": "📋 Fițuică: așa calculezi cu procente",
  "Aus 0,4 wird 40 %. Die Zahl bleibt gleich, nur die Anzeige ändert sich.": "0,4 devine <strong>40 %</strong>. Numărul rămâne același, se schimbă doar afișarea.",
  "Noch nicht fertig: Jetzt ein Experiment: Tipp in C2 einfach 40 ein.": "<strong>Încă nu e gata:</strong> Acum un experiment: scrie doar <code>40</code> în C2.",
@@ -86,8 +83,6 @@
  "Sale-Labor": "Laboratorul de reduceri",
  "Rabatt rechnen": "Calculează reducerea",
  "1 Sale! 3 Min": "<span class=\"step-no\">1</span> Reduceri! <span class=\"chip\">3 min</span>",
- "2 So rechnet Calc mit Prozent 5 Min": "<span class=\"step-no\">2</span> Cum calculează Calc cu procente <span class=\"chip\">5 min</span>",
- "6 Jetzt in LibreOffice Calc 11 Min": "<span class=\"step-no\">6</span> Acum în LibreOffice Calc <span class=\"chip\">11 min</span>",
  "👟 Sale im Sportladen: Alles 20 % billiger! Aus Mathe kennst du: 20 % von 50 € = 50 € · 20 : 100 = 10 €. Die Kasse rechnet mit Calc. In B2 steht der Rabatt. Du musst nichts eintippen.": "👟 Reduceri la magazinul de sport: Totul cu <strong>20 %</strong> mai ieftin! Din matematică știi: 20 % din 50 € = 50 € · 20 : 100 = 10 €. Casa calculează cu Calc. În B2 e reducerea. Nu trebuie să tastezi nimic.",
  "🏁 Heute rechnest du Rabatte und Anteile mit Calc – ohne /100. Am Ende des Lernblocks wartet ein Minispiel auf dich.": "🏁 Azi calculezi reduceri și părți cu Calc – fără /100. La finalul blocului de învățare te așteaptă un minijoc.",
  "Schau zu: So rechnet Calc den Rabatt für die Jacke aus. Klick auf Start.": "Privește: Așa calculează Calc reducerea pentru geacă. Apasă pe Pornește.",
@@ -105,5 +100,10 @@
  "Rabatt steht in C5, Preis in B5. Welche Formel ergibt den neuen Preis?": "Reducerea e în C5, prețul în B5. Ce formulă dă prețul nou?",
  "Neuer Preis = Preis minus Rabatt.": "Prețul nou = prețul minus reducerea.",
  "Wie tippst du 30 % richtig in eine Zelle?": "Cum tastezi corect 30 % într-o celulă?",
- "Mit %-Zeichen ist es für Calc die Zahl 0,3. Ein Wort macht alles zu Text.": "Cu semnul %, pentru Calc e numărul 0,3. Un cuvânt face totul text."
+ "Mit %-Zeichen ist es für Calc die Zahl 0,3. Ein Wort macht alles zu Text.": "Cu semnul %, pentru Calc e numărul 0,3. Un cuvânt face totul text.",
+ "2 So rechnet Calc mit Prozent 3 Min": "<span class=\"step-no\">2</span> Cum calculează Calc cu procente <span class=\"chip\">3 min</span>",
+ "3 Beispiel: Rabatt 2 Min": "<span class=\"step-no\">3</span> Exemplu: reducere <span class=\"chip\">2 min</span>",
+ "4 Anteil und der %-Knopf 3 Min": "<span class=\"step-no\">4</span> Procentaj și butonul % <span class=\"chip\">3 min</span>",
+ "5 Sale-Labor 5 Min": "<span class=\"step-no\">5</span> Laboratorul de reduceri <span class=\"chip\">5 min</span>",
+ "7 Jetzt in LibreOffice Calc 11 Min": "<span class=\"step-no\">7</span> Acum în LibreOffice Calc <span class=\"chip\">11 min</span>"
 }

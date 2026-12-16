@@ -12,7 +12,6 @@
  "Überleg: Welche Zahl steht für Calc wirklich in B2?": "<strong>Suy nghĩ:</strong> Với Calc, con số thật sự trong B2 là gì?",
  "Gar keine Zahl, sondern der Text „20 %“": "Không phải số, mà là chữ „20 %“",
  "20 % = 0,2. Darum gilt in Calc: Wert · Prozentsatz – ohne /100.": "<strong>20 % = 0,2.</strong> Vì vậy trong Calc: giá trị · tỉ lệ phần trăm – <strong>không cần /100</strong>.",
- "Beispiel: Rabatt": "Ví dụ: giảm giá",
  "Klick C5 und D5 an. Hier unter der Tabelle steht dann, was Calc rechnet.": "<strong>Bấm vào C5 và D5.</strong> Khi đó ở dưới bảng sẽ hiện Calc tính gì.",
  "Klick auf % Als Prozent formatieren. In Calc: Symbolleiste % oder Strg + Umschalt + 5.": "Bấm vào <strong>% Als Prozent formatieren</strong> (định dạng thành phần trăm). Trong Calc: nút <strong>%</strong> trên thanh công cụ hoặc <kbd>Strg</kbd> + <kbd>Umschalt</kbd> + <kbd>5</kbd> (Ctrl + Shift + 5).",
  "Alles 20 % billiger! Schreib in C5 den Rabatt in € und in D5 den neuen Preis. Dann markier C5 und D5 zusammen und zieh beide am Ausfüllkästchen nach unten bis Zeile 7.": "Tất cả rẻ hơn 20 %! Viết vào <strong>C5</strong> số tiền giảm giá bằng € và vào <strong>D5</strong> giá mới. Rồi chọn cùng lúc C5 và D5 và kéo cả hai bằng <strong>Ausfüllkästchen</strong> (ô điền tự động) xuống tới hàng 7.",
@@ -74,8 +73,6 @@
  "Kurzvideo: Rabatt berechnen in 60 Sekunden": "<strong>Video ngắn:</strong> Tính giảm giá trong 60 giây",
  "Aha! Aus {} wird {}, weil Calc {} · 100 rechnet. Merke: Erst rechnen, dann formatieren – oder gleich {}% mit Zeichen tippen.": "À ra vậy! {0} thành <strong>{1}</strong>, vì Calc tính {0} · 100. Ghi nhớ: <strong>tính trước, định dạng sau</strong> – hoặc gõ luôn <code>{0}%</code> kèm dấu.",
  "🏆 Genau! {} mit Zeichen ist für Calc {} – angezeigt als {}. Experiment geschafft.": "🏆 Chính xác! <code>{0}</code> có dấu thì với Calc là {1} – hiển thị là {2}. Thí nghiệm thành công.",
- "3 Anteil und der %-Knopf 3 Min": "<span class=\"step-no\">3</span> Tỉ lệ và nút % <span class=\"chip\">3 phút</span>",
- "4 Sale-Labor 5 Min": "<span class=\"step-no\">4</span> Phòng thí nghiệm khuyến mãi <span class=\"chip\">5 phút</span>",
  "📋 Spicker: So rechnest du mit Prozent": "📋 Phiếu nhắc nhanh: tính với phần trăm như thế này",
  "Aus 0,4 wird 40 %. Die Zahl bleibt gleich, nur die Anzeige ändert sich.": "0,4 thành <strong>40 %</strong>. Con số giữ nguyên, chỉ có cách hiển thị thay đổi.",
  "Noch nicht fertig: Jetzt ein Experiment: Tipp in C2 einfach 40 ein.": "<strong>Chưa xong:</strong> Bây giờ là một thí nghiệm: chỉ gõ <code>40</code> vào C2.",
@@ -86,8 +83,6 @@
  "Sale-Labor": "Phòng thí nghiệm khuyến mãi",
  "Rabatt rechnen": "Tính giảm giá",
  "1 Sale! 3 Min": "<span class=\"step-no\">1</span> Giảm giá! <span class=\"chip\">3 phút</span>",
- "2 So rechnet Calc mit Prozent 5 Min": "<span class=\"step-no\">2</span> Calc tính với phần trăm như thế này <span class=\"chip\">5 phút</span>",
- "6 Jetzt in LibreOffice Calc 11 Min": "<span class=\"step-no\">6</span> Bây giờ trong LibreOffice Calc <span class=\"chip\">11 phút</span>",
  "👟 Sale im Sportladen: Alles 20 % billiger! Aus Mathe kennst du: 20 % von 50 € = 50 € · 20 : 100 = 10 €. Die Kasse rechnet mit Calc. In B2 steht der Rabatt. Du musst nichts eintippen.": "👟 Giảm giá ở cửa hàng thể thao: Mọi thứ rẻ hơn <strong>20 %</strong>! Từ môn Toán bạn biết: 20 % của 50 € = 50 € · 20 : 100 = 10 €. Quầy thu ngân tính bằng Calc. Trong B2 là mức giảm giá. Bạn không cần gõ gì cả.",
  "🏁 Heute rechnest du Rabatte und Anteile mit Calc – ohne /100. Am Ende des Lernblocks wartet ein Minispiel auf dich.": "🏁 Hôm nay bạn tính giảm giá và tỉ lệ bằng Calc – không cần /100. Cuối phần học có một trò chơi nhỏ đang chờ bạn.",
  "Schau zu: So rechnet Calc den Rabatt für die Jacke aus. Klick auf Start.": "Xem nhé: Calc tính tiền giảm giá cho chiếc áo khoác như thế này. Nhấn Bắt đầu.",
@@ -105,5 +100,10 @@
  "Rabatt steht in C5, Preis in B5. Welche Formel ergibt den neuen Preis?": "Tiền giảm ở C5, giá ở B5. Công thức nào cho ra giá mới?",
  "Neuer Preis = Preis minus Rabatt.": "Giá mới = giá trừ tiền giảm.",
  "Wie tippst du 30 % richtig in eine Zelle?": "Gõ 30 % vào ô thế nào cho đúng?",
- "Mit %-Zeichen ist es für Calc die Zahl 0,3. Ein Wort macht alles zu Text.": "Có dấu % thì với Calc đó là số 0,3. Một chữ làm mọi thứ thành văn bản."
+ "Mit %-Zeichen ist es für Calc die Zahl 0,3. Ein Wort macht alles zu Text.": "Có dấu % thì với Calc đó là số 0,3. Một chữ làm mọi thứ thành văn bản.",
+ "2 So rechnet Calc mit Prozent 3 Min": "<span class=\"step-no\">2</span> Calc tính với phần trăm như thế này <span class=\"chip\">3 phút</span>",
+ "3 Beispiel: Rabatt 2 Min": "<span class=\"step-no\">3</span> Ví dụ: giảm giá <span class=\"chip\">2 phút</span>",
+ "4 Anteil und der %-Knopf 3 Min": "<span class=\"step-no\">4</span> Tỉ lệ và nút % <span class=\"chip\">3 phút</span>",
+ "5 Sale-Labor 5 Min": "<span class=\"step-no\">5</span> Phòng thí nghiệm khuyến mãi <span class=\"chip\">5 phút</span>",
+ "7 Jetzt in LibreOffice Calc 11 Min": "<span class=\"step-no\">7</span> Bây giờ trong LibreOffice Calc <span class=\"chip\">11 phút</span>"
 }

@@ -3,11 +3,8 @@
  "WENN 2 – Dann und Sonst rechnen": "WENN 2 (إذا 2) – الحساب في Dann وSonst",
  "Klasse 9 · Baustein 4": "الصف 9 · الوحدة 4",
  "Teil 2 von 3 zu WENN": "الجزء 2 من 3 عن WENN (إذا)",
- "2 Statt Ja und Nein: rechnen 7 Min": "<span class=\"step-no\">2</span> بدل نعم ولا: احسب <span class=\"chip\">7 د</span>",
  "Statt \"Ja\" und \"Nein\" darf eine Zahl oder eine Rechnung stehen.Zahlen und Rechnungen ohne Anführungszeichen.": "بدل <code>\"Ja\"</code> و<code>\"Nein\"</code> يمكن أن يوجد <strong>رقم</strong> أو <strong>عملية حسابية</strong>.<br/>الأرقام والعمليات الحسابية <strong>بدون</strong> علامات تنصيص.",
- "Beispiel: Gesamtpreis im Online-Shop": "مثال: السعر الكلي في متجر إلكتروني",
  "⚠ \"4,95\" in Anführungszeichen wäre Text. Damit kann Calc nicht weiterrechnen.": "⚠ <code>\"4,95\"</code> بين علامتي تنصيص سيكون نصًا. Calc لا يستطيع الحساب به.",
- "3 Rechen-Training in 3 Stufen 8 Min": "<span class=\"step-no\">3</span> تدريب الحساب في 3 مستويات <span class=\"chip\">8 د</span>",
  "Statt \"Ja\" und \"Nein\" darf eine Zahl oder eine Rechnung stehen.": "بدل <code>\"Ja\"</code> و<code>\"Nein\"</code> يمكن أن يوجد رقم أو عملية حسابية.",
  "Text in \"Anführungszeichen\" – Zahlen und Rechnungen ohne!": "النص بين <code>\"Anführungszeichen\"</code> (علامتي تنصيص) – الأرقام والعمليات الحسابية بدونها!",
  "Lies jede Formel als Satz: Wenn …, dann …, sonst …": "اقرأ كل صيغة كجملة: إذا …، عندها …، وإلا …",
@@ -87,7 +84,6 @@
  "Statt \"Ja\" und \"Nein\" darf eine Zahl stehen: der Preis. Zahlen ohne Anführungszeichen!": "بدل <code>\"Ja\"</code> و<code>\"Nein\"</code> يمكن أن يكون <strong>رقم</strong>: السعر. الأرقام بدون علامات تنصيص!",
  "Nach unten ausfüllen: Tom ist 18, nicht jünger. Für ihn kommt der Sonst-Teil: 10 €.": "التعبئة إلى الأسفل: عمر توم 18، ليس أصغر. له ينطبق جزء Sonst: 10 €.",
  "Mit Zahlen kann Calc weiterrechnen: Zusammen zahlen beide 18 €.": "مع الأرقام يستطيع Calc أن يواصل الحساب: معًا يدفع الاثنان 18 €.",
- "Ohne Anführungszeichen stimmt die Summe wieder. WENN kann sogar rechnen – das zeigt das Beispiel unten.": "بدون علامات التنصيص يصبح المجموع صحيحًا مرة أخرى. WENN تستطيع أيضًا أن <strong>تحسب</strong> – هذا ما يُظهره المثال في الأسفل.",
  "Lisa ist 16. In C2 steht =WENN(B2<18;8;10). Was zeigt C2?": "عمر ليزا 16. في C2 توجد <code>=WENN(B2&lt;18;8;10)</code>. ماذا تُظهر C2؟",
  "16 ist jünger als 18. Die Frage stimmt, also kommt der Dann-Teil: 8.": "16 أصغر من 18. جواب السؤال «نعم»، إذن تحصل على جزء Dann: 8.",
  "In A2 stehen 20 €. Was zeigt =WENN(A2<29;A2+4,95;A2)?": "في A2 توجد 20 €. ماذا تُظهر <code>=WENN(A2&lt;29;A2+4,95;A2)</code>؟",
@@ -102,5 +98,10 @@
  "Was passiert, wenn die Zahlen in \"Anführungszeichen\" stehen? Schau auf die Summe in C4: noch 18 €.": "ماذا يحدث إذا كانت الأرقام بين <code>\"Anführungszeichen\"</code> (علامات تنصيص)؟ انظر إلى المجموع في C4: ما زال 18 €.",
  "Mit Anführungszeichen wird die 8 zu Text. Die Summe zählt Text nicht mit – jetzt stimmt sie nicht mehr!": "مع علامات التنصيص يصبح الرقم 8 <strong>نصًا</strong>. المجموع لا يحسب النص – الآن صار خطأ!",
  "Heute neu: Abschnitt ② WENN rechnet. ① kennst du schon, ③ kommt in WENN 3.": "<strong>جديد اليوم: القسم ② WENN rechnet (WENN يحسب).</strong> ① تعرفه من قبل، و③ يأتي في WENN 3.",
- "ODS Üben: Lebenspunkte – nie unter 0k9-04-wenn-rechnen-mehr-lebenspunkte.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: نقاط الحياة – لا تقلّ أبدًا عن 0</strong><small>k9-04-wenn-rechnen-mehr-lebenspunkte.ods</small></span>"
+ "ODS Üben: Lebenspunkte – nie unter 0k9-04-wenn-rechnen-mehr-lebenspunkte.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: نقاط الحياة – لا تقلّ أبدًا عن 0</strong><small>k9-04-wenn-rechnen-mehr-lebenspunkte.ods</small></span>",
+ "2 Statt Ja und Nein: rechnen 4 Min": "<span class=\"step-no\">2</span> بدل نعم ولا: احسب <span class=\"chip\">4 د</span>",
+ "3 Beispiel: Gesamtpreis im Online-Shop 3 Min": "<span class=\"step-no\">3</span> مثال: السعر الكلي في متجر إلكتروني <span class=\"chip\">3 د</span>",
+ "4 Rechen-Training in 3 Stufen 8 Min": "<span class=\"step-no\">4</span> تدريب الحساب في 3 مستويات <span class=\"chip\">8 د</span>",
+ "Ohne Anführungszeichen stimmt die Summe wieder. WENN kann sogar rechnen – das zeigt das nächste Beispiel.": "بدون علامات التنصيص يصبح المجموع صحيحًا مرة أخرى. WENN تستطيع أيضًا أن <strong>تحسب</strong> – هذا ما يُظهره المثال التالي.",
+ "Online-Shop": "متجر إلكتروني"
 }

@@ -6,7 +6,6 @@
  "Überleg: Welche Zahl steht für Calc wirklich in B2?": "<strong>فکر کن:</strong> برای Calc واقعاً کدام عدد در B2 است؟",
  "Gar keine Zahl, sondern der Text „20 %“": "اصلاً عدد نیست، بلکه متن „20 %“",
  "20 % = 0,2. Darum gilt in Calc: Wert · Prozentsatz – ohne /100.": "<strong>20 % = 0,2.</strong> پس در Calc: مقدار · درصد – <strong>بدون /100</strong>.",
- "Beispiel: Rabatt": "مثال: تخفیف",
  "Klick C5 und D5 an. Hier unter der Tabelle steht dann, was Calc rechnet.": "<strong>روی C5 و D5 کلیک کن.</strong> زیر جدول می‌بینی Calc چه حساب می‌کند.",
  "Klick auf % Als Prozent formatieren. In Calc: Symbolleiste % oder Strg + Umschalt + 5.": "روی <strong>% Als Prozent formatieren</strong> (قالب‌بندی به صورت درصد) کلیک کن. در Calc: نوار ابزار <strong>%</strong> یا <kbd>Strg</kbd> + <kbd>Umschalt</kbd> + <kbd>5</kbd> (Ctrl + Shift + 5).",
  "20 % ist für Calc die Zahl 0,2. Prozente immer mit %-Zeichen eintippen: 20%": "<strong>برای Calc عدد 20 % یعنی 0,2.</strong> درصدها را همیشه با علامت % بنویس: <code>20%</code>",
@@ -74,8 +73,6 @@
  "Kurzvideo: Rabatt berechnen in 60 Sekunden": "<strong>ویدیوی کوتاه:</strong> حساب کردن تخفیف در 60 ثانیه",
  "Aha! Aus {} wird {}, weil Calc {} · 100 rechnet. Merke: Erst rechnen, dann formatieren – oder gleich {}% mit Zeichen tippen.": "آها! {0} می‌شود <strong>{1}</strong>، چون Calc حساب می‌کند {0} · 100. یادت باشد: <strong>اول حساب کن، بعد قالب‌بندی</strong> – یا از اول با علامت <code>{0}%</code> بنویس.",
  "🏆 Genau! {} mit Zeichen ist für Calc {} – angezeigt als {}. Experiment geschafft.": "🏆 دقیقاً! <code>{0}</code> با علامت برای Calc یعنی {1} – و به شکل {2} نشان داده می‌شود. آزمایش موفق بود.",
- "3 Anteil und der %-Knopf 3 Min": "<span class=\"step-no\">3</span> سهم و دکمهٔ % <span class=\"chip\">3 دقیقه</span>",
- "4 Sale-Labor 5 Min": "<span class=\"step-no\">4</span> آزمایشگاه حراج <span class=\"chip\">5 دقیقه</span>",
  "📋 Spicker: So rechnest du mit Prozent": "📋 برگهٔ یادآوری: با درصد این‌طور حساب کن",
  "Aus 0,4 wird 40 %. Die Zahl bleibt gleich, nur die Anzeige ändert sich.": "0,4 می‌شود <strong>40 %</strong>. عدد همان می‌ماند، فقط نمایش تغییر می‌کند.",
  "Noch nicht fertig: Jetzt ein Experiment: Tipp in C2 einfach 40 ein.": "<strong>هنوز تمام نشده:</strong> حالا یک آزمایش: در C2 فقط <code>40</code> بنویس.",
@@ -86,8 +83,6 @@
  "Sale-Labor": "آزمایشگاه حراج",
  "Rabatt rechnen": "حساب تخفیف",
  "1 Sale! 3 Min": "<span class=\"step-no\">1</span> حراج! <span class=\"chip\">3 دقیقه</span>",
- "2 So rechnet Calc mit Prozent 5 Min": "<span class=\"step-no\">2</span> Calc با درصد چطور حساب می‌کند <span class=\"chip\">5 دقیقه</span>",
- "6 Jetzt in LibreOffice Calc 11 Min": "<span class=\"step-no\">6</span> حالا در LibreOffice Calc <span class=\"chip\">11 دقیقه</span>",
  "👟 Sale im Sportladen: Alles 20 % billiger! Aus Mathe kennst du: 20 % von 50 € = 50 € · 20 : 100 = 10 €. Die Kasse rechnet mit Calc. In B2 steht der Rabatt. Du musst nichts eintippen.": "👟 حراج در فروشگاه ورزشی: همه چیز <strong>20 %</strong> ارزان‌تر! از ریاضی می‌دانی: 20 % از 50 € = 50 € · 20 : 100 = 10 €. صندوق با Calc حساب می‌کند. در B2 تخفیف نوشته شده. لازم نیست چیزی تایپ کنی.",
  "🏁 Heute rechnest du Rabatte und Anteile mit Calc – ohne /100. Am Ende des Lernblocks wartet ein Minispiel auf dich.": "🏁 امروز تخفیف و سهم را با Calc حساب می‌کنی – بدون /100. در پایان بخش یادگیری یک بازی کوچک منتظرت است.",
  "Schau zu: So rechnet Calc den Rabatt für die Jacke aus. Klick auf Start.": "تماشا کن: Calc تخفیف کاپشن را این‌طور حساب می‌کند. روی شروع کلیک کن.",
@@ -105,5 +100,10 @@
  "Rabatt steht in C5, Preis in B5. Welche Formel ergibt den neuen Preis?": "تخفیف در C5 است، قیمت در B5. کدام فرمول قیمت جدید را می‌دهد؟",
  "Neuer Preis = Preis minus Rabatt.": "قیمت جدید = قیمت منهای تخفیف.",
  "Wie tippst du 30 % richtig in eine Zelle?": "30 % را چطور درست در یک خانه تایپ می‌کنی؟",
- "Mit %-Zeichen ist es für Calc die Zahl 0,3. Ein Wort macht alles zu Text.": "با علامت % برای Calc عدد 0,3 است. یک کلمه همه چیز را متن می‌کند."
+ "Mit %-Zeichen ist es für Calc die Zahl 0,3. Ein Wort macht alles zu Text.": "با علامت % برای Calc عدد 0,3 است. یک کلمه همه چیز را متن می‌کند.",
+ "2 So rechnet Calc mit Prozent 3 Min": "<span class=\"step-no\">2</span> Calc با درصد چطور حساب می‌کند <span class=\"chip\">3 دقیقه</span>",
+ "3 Beispiel: Rabatt 2 Min": "<span class=\"step-no\">3</span> مثال: تخفیف <span class=\"chip\">2 دقیقه</span>",
+ "4 Anteil und der %-Knopf 3 Min": "<span class=\"step-no\">4</span> سهم و دکمهٔ % <span class=\"chip\">3 دقیقه</span>",
+ "5 Sale-Labor 5 Min": "<span class=\"step-no\">5</span> آزمایشگاه حراج <span class=\"chip\">5 دقیقه</span>",
+ "7 Jetzt in LibreOffice Calc 11 Min": "<span class=\"step-no\">7</span> حالا در LibreOffice Calc <span class=\"chip\">11 دقیقه</span>"
 }

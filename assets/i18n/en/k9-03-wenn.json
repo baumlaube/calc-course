@@ -6,7 +6,6 @@
  "Nein": "Nein (no)",
  "Bus": "Bus",
  "=WENN(Frage;\"Ja\";\"Nein\")Calc stellt eine Frage. Die Antwort ist nur Ja oder Nein.": "<code class=\"long\">=WENN(Frage;\"Ja\";\"Nein\")</code> (IF(question;\"yes\";\"no\"))<br/>Calc asks a question. The answer is only <strong>Ja</strong> (yes) or <strong>Nein</strong> (no).",
- "Formel-Baukasten": "Formula building kit",
  "Stell verschiedene Fragen. Welche Zeilen bekommen Ja?": "Ask different questions. Which rows get Ja?",
  "Die Vergleichszeichen": "The comparison signs",
  "für Zahlen": "for numbers",
@@ -129,9 +128,6 @@
  "<> heißt ungleich: kleiner oder größer, nur nicht gleich.": "&lt;&gt; means not equal: smaller or bigger, just not equal.",
  "In A3 steht 12. Was zeigt =WENN(A3>=12;\"Ja\";\"Nein\")?": "A3 contains 12. What does <code>=WENN(A3&gt;=12;\"Ja\";\"Nein\")</code> show?",
  ">= heißt mindestens. 12 ist mindestens 12 – die Grenze zählt mit.": "&gt;= means at least. 12 is at least 12 – the limit counts too.",
- "2 WENN ist eine Ja/Nein-Frage 8 Min": "<span class=\"step-no\">2</span> WENN is a yes/no question <span class=\"chip\">8 min</span>",
- "3 Frage-Training in 4 Stufen 6 Min": "<span class=\"step-no\">3</span> Question training in 4 levels <span class=\"chip\">6 min</span>",
- "5 Jetzt in LibreOffice Calc 10 Min": "<span class=\"step-no\">5</span> Now in LibreOffice Calc <span class=\"chip\">10 min</span>",
  "Eine WENN-Formel hat drei Teile: =WENN(Frage;Antwort bei Ja;Antwort bei Nein). Wir bauen sie Stück für Stück in B2.": "A WENN formula has <strong>three parts</strong>: <code>=WENN(<mark>question</mark>;answer if Ja;answer if Nein)</code>. We build it piece by piece in B2.",
  "Teil 1 ist die Frage. Auch sie hat drei Stücke. ① Wo schaut Calc nach? In der Zelle A2.": "Part 1 is the <strong>question</strong>. It also has three pieces. ① <strong>Where</strong> does Calc look? In cell <mark>A2</mark>.",
  "② Das Vergleichszeichen =. Hier rechnet es nicht. Es fragt: Ist das gleich? Andere Zeichen wie < oder > findest du unten in der Tabelle.": "② The <strong>comparison sign</strong> <code><mark>=</mark></code>. Here it doesn't calculate. It asks: <strong>Is it the same?</strong> You can find other signs like <code>&lt;</code> or <code>&gt;</code> in the table below.",
@@ -141,5 +137,10 @@
  "Teil 3: Was zeigt Calc, wenn die Antwort Nein ist? =WENN(Frage;\"Ja\";\"Nein\") – dann Klammer zu.": "Part 3: What does Calc show if the answer is <strong>Nein</strong>? <code>=WENN(question;\"Ja\";<mark>\"Nein\"</mark>)</code> – then close the bracket.",
  "Enter! Calc stellt die Frage: Steht in A2 Bus? Ja – also zeigt B2 Ja.": "Enter! Calc asks the question: <mark>Does A2 say Bus?</mark> Ja – so B2 shows <strong>Ja</strong>.",
  "Nach unten ausfüllen: Calc stellt die Frage in jeder Zeile neu – in B3 heißt sie: Steht in A3 Bus? Was zeigen B3 bis B5?": "Fill down: Calc asks the question again in every row – in B3 it is: Does A3 say Bus? What do B3 to B5 show?",
- "Heute neu: Abschnitt ① WENN mit Text. Die Abschnitte ② und ③ lernst du in den nächsten Stunden.": "<strong>New today: section ① WENN mit Text (WENN with text).</strong> You learn sections ② and ③ in the next lessons."
+ "Heute neu: Abschnitt ① WENN mit Text. Die Abschnitte ② und ③ lernst du in den nächsten Stunden.": "<strong>New today: section ① WENN mit Text (WENN with text).</strong> You learn sections ② and ③ in the next lessons.",
+ "2 WENN ist eine Ja/Nein-Frage 4 Min": "<span class=\"step-no\">2</span> WENN is a yes/no question <span class=\"chip\">4 min</span>",
+ "3 Formel-Baukasten 4 Min": "<span class=\"step-no\">3</span> Formula building kit <span class=\"chip\">4 min</span>",
+ "4 Frage-Training in 4 Stufen 6 Min": "<span class=\"step-no\">4</span> Question training in 4 levels <span class=\"chip\">6 min</span>",
+ "6 Jetzt in LibreOffice Calc 10 Min": "<span class=\"step-no\">6</span> Now in LibreOffice Calc <span class=\"chip\">10 min</span>",
+ "Baukasten": "Building kit"
 }

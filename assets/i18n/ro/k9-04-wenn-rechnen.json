@@ -3,11 +3,8 @@
  "WENN 2 – Dann und Sonst rechnen": "WENN 2 (DACĂ 2) – calcule în Dann și Sonst",
  "Klasse 9 · Baustein 4": "Clasa a 9-a · Unitatea 4",
  "Teil 2 von 3 zu WENN": "Partea 2 din 3 despre WENN (DACĂ)",
- "2 Statt Ja und Nein: rechnen 7 Min": "<span class=\"step-no\">2</span> În loc de da și nu: calculează <span class=\"chip\">7 min</span>",
  "Statt \"Ja\" und \"Nein\" darf eine Zahl oder eine Rechnung stehen.Zahlen und Rechnungen ohne Anführungszeichen.": "În loc de <code>\"Ja\"</code> și <code>\"Nein\"</code> poate fi un <strong>număr</strong> sau un <strong>calcul</strong>.<br/>Numerele și calculele <strong>fără</strong> ghilimele.",
- "Beispiel: Gesamtpreis im Online-Shop": "Exemplu: prețul total într-un magazin online",
  "⚠ \"4,95\" in Anführungszeichen wäre Text. Damit kann Calc nicht weiterrechnen.": "⚠ <code>\"4,95\"</code> între ghilimele ar fi text. Calc nu poate calcula cu el.",
- "3 Rechen-Training in 3 Stufen 8 Min": "<span class=\"step-no\">3</span> Antrenament de calcul în 3 niveluri <span class=\"chip\">8 min</span>",
  "Statt \"Ja\" und \"Nein\" darf eine Zahl oder eine Rechnung stehen.": "În loc de <code>\"Ja\"</code> și <code>\"Nein\"</code> poate fi un număr sau un calcul.",
  "Text in \"Anführungszeichen\" – Zahlen und Rechnungen ohne!": "Textul între <code>\"Anführungszeichen\"</code> (ghilimele) – numerele și calculele fără!",
  "Lies jede Formel als Satz: Wenn …, dann …, sonst …": "Citește fiecare formulă ca pe o propoziție: dacă …, atunci …, altfel …",
@@ -87,7 +84,6 @@
  "Statt \"Ja\" und \"Nein\" darf eine Zahl stehen: der Preis. Zahlen ohne Anführungszeichen!": "În loc de <code>\"Ja\"</code> și <code>\"Nein\"</code> poate sta un <strong>număr</strong>: prețul. Numerele fără ghilimele!",
  "Nach unten ausfüllen: Tom ist 18, nicht jünger. Für ihn kommt der Sonst-Teil: 10 €.": "Completează în jos: Tom are 18 ani, nu mai puțin. Pentru el se aplică partea Sonst: 10 €.",
  "Mit Zahlen kann Calc weiterrechnen: Zusammen zahlen beide 18 €.": "Cu numere, Calc poate calcula mai departe: Împreună, amândoi plătesc 18 €.",
- "Ohne Anführungszeichen stimmt die Summe wieder. WENN kann sogar rechnen – das zeigt das Beispiel unten.": "Fără ghilimele, suma e din nou corectă. WENN poate chiar să <strong>calculeze</strong> – exemplul de mai jos arată asta.",
  "Lisa ist 16. In C2 steht =WENN(B2<18;8;10). Was zeigt C2?": "Lisa are 16 ani. În C2 e <code>=WENN(B2&lt;18;8;10)</code>. Ce arată C2?",
  "16 ist jünger als 18. Die Frage stimmt, also kommt der Dann-Teil: 8.": "16 e sub 18. Răspunsul la întrebare e da, deci vine partea Dann: 8.",
  "In A2 stehen 20 €. Was zeigt =WENN(A2<29;A2+4,95;A2)?": "În A2 sunt 20 €. Ce arată <code>=WENN(A2&lt;29;A2+4,95;A2)</code>?",
@@ -102,5 +98,10 @@
  "Was passiert, wenn die Zahlen in \"Anführungszeichen\" stehen? Schau auf die Summe in C4: noch 18 €.": "Ce se întâmplă dacă numerele sunt între <code>\"Anführungszeichen\"</code> (ghilimele)? Uită-te la suma din C4: încă 18 €.",
  "Mit Anführungszeichen wird die 8 zu Text. Die Summe zählt Text nicht mit – jetzt stimmt sie nicht mehr!": "Cu ghilimele, 8 devine <strong>text</strong>. Suma nu numără textul – acum nu mai e corectă!",
  "Heute neu: Abschnitt ② WENN rechnet. ① kennst du schon, ③ kommt in WENN 3.": "<strong>Nou azi: secțiunea ② WENN rechnet (WENN calculează).</strong> ① o știi deja, ③ vine în WENN 3.",
- "ODS Üben: Lebenspunkte – nie unter 0k9-04-wenn-rechnen-mehr-lebenspunkte.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: Puncte de viață – niciodată sub 0</strong><small>k9-04-wenn-rechnen-mehr-lebenspunkte.ods</small></span>"
+ "ODS Üben: Lebenspunkte – nie unter 0k9-04-wenn-rechnen-mehr-lebenspunkte.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: Puncte de viață – niciodată sub 0</strong><small>k9-04-wenn-rechnen-mehr-lebenspunkte.ods</small></span>",
+ "2 Statt Ja und Nein: rechnen 4 Min": "<span class=\"step-no\">2</span> În loc de da și nu: calculează <span class=\"chip\">4 min</span>",
+ "3 Beispiel: Gesamtpreis im Online-Shop 3 Min": "<span class=\"step-no\">3</span> Exemplu: prețul total într-un magazin online <span class=\"chip\">3 min</span>",
+ "4 Rechen-Training in 3 Stufen 8 Min": "<span class=\"step-no\">4</span> Antrenament de calcul în 3 niveluri <span class=\"chip\">8 min</span>",
+ "Ohne Anführungszeichen stimmt die Summe wieder. WENN kann sogar rechnen – das zeigt das nächste Beispiel.": "Fără ghilimele, suma e din nou corectă. WENN poate chiar să <strong>calculeze</strong> – exemplul următor arată asta.",
+ "Online-Shop": "Magazin online"
 }

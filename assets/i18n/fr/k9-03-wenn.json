@@ -6,7 +6,6 @@
  "Nein": "Nein (non)",
  "Bus": "Bus (bus)",
  "=WENN(Frage;\"Ja\";\"Nein\")Calc stellt eine Frage. Die Antwort ist nur Ja oder Nein.": "<code class=\"long\">=WENN(Frage;\"Ja\";\"Nein\")</code> (SI(question;\"oui\";\"non\"))<br/>Calc pose une question. La réponse est seulement <strong>Ja</strong> (oui) ou <strong>Nein</strong> (non).",
- "Formel-Baukasten": "Kit de construction de formule",
  "Stell verschiedene Fragen. Welche Zeilen bekommen Ja?": "Pose différentes questions. Quelles lignes reçoivent Ja ?",
  "Die Vergleichszeichen": "Les signes de comparaison",
  "für Zahlen": "pour les nombres",
@@ -129,9 +128,6 @@
  "<> heißt ungleich: kleiner oder größer, nur nicht gleich.": "&lt;&gt; veut dire différent : plus petit ou plus grand, mais pas égal.",
  "In A3 steht 12. Was zeigt =WENN(A3>=12;\"Ja\";\"Nein\")?": "En A3, il y a 12. Qu'affiche <code>=WENN(A3&gt;=12;\"Ja\";\"Nein\")</code> ?",
  ">= heißt mindestens. 12 ist mindestens 12 – die Grenze zählt mit.": "&gt;= veut dire au moins. 12, c'est au moins 12 – la limite compte aussi.",
- "2 WENN ist eine Ja/Nein-Frage 8 Min": "<span class=\"step-no\">2</span> WENN est une question oui/non <span class=\"chip\">8 min</span>",
- "3 Frage-Training in 4 Stufen 6 Min": "<span class=\"step-no\">3</span> Entraînement aux questions en 4 niveaux <span class=\"chip\">6 min</span>",
- "5 Jetzt in LibreOffice Calc 10 Min": "<span class=\"step-no\">5</span> Maintenant dans LibreOffice Calc <span class=\"chip\">10 min</span>",
  "Eine WENN-Formel hat drei Teile: =WENN(Frage;Antwort bei Ja;Antwort bei Nein). Wir bauen sie Stück für Stück in B2.": "Une formule WENN a <strong>trois parties</strong> : <code>=WENN(<mark>question</mark>;réponse si Ja;réponse si Nein)</code>. Nous la construisons morceau par morceau en B2.",
  "Teil 1 ist die Frage. Auch sie hat drei Stücke. ① Wo schaut Calc nach? In der Zelle A2.": "La partie 1 est la <strong>question</strong>. Elle aussi a trois morceaux. ① <strong>Où</strong> Calc regarde-t-il ? Dans la cellule <mark>A2</mark>.",
  "② Das Vergleichszeichen =. Hier rechnet es nicht. Es fragt: Ist das gleich? Andere Zeichen wie < oder > findest du unten in der Tabelle.": "② Le <strong>signe de comparaison</strong> <code><mark>=</mark></code>. Ici, il ne calcule pas. Il demande : <strong>Est-ce pareil ?</strong> Tu trouves d'autres signes comme <code>&lt;</code> ou <code>&gt;</code> plus bas dans le tableau.",
@@ -141,5 +137,10 @@
  "Teil 3: Was zeigt Calc, wenn die Antwort Nein ist? =WENN(Frage;\"Ja\";\"Nein\") – dann Klammer zu.": "Partie 3 : Qu'affiche Calc si la réponse est <strong>Nein</strong> ? <code>=WENN(question;\"Ja\";<mark>\"Nein\"</mark>)</code> – puis ferme la parenthèse.",
  "Enter! Calc stellt die Frage: Steht in A2 Bus? Ja – also zeigt B2 Ja.": "Entrée ! Calc pose la question : <mark>Est-ce qu'il y a Bus en A2 ?</mark> Ja – donc B2 affiche <strong>Ja</strong>.",
  "Nach unten ausfüllen: Calc stellt die Frage in jeder Zeile neu – in B3 heißt sie: Steht in A3 Bus? Was zeigen B3 bis B5?": "Recopier vers le bas : Calc pose la question à nouveau dans chaque ligne – en B3, c'est : Est-ce qu'il y a Bus en A3 ? Qu'affichent B3 à B5 ?",
- "Heute neu: Abschnitt ① WENN mit Text. Die Abschnitte ② und ③ lernst du in den nächsten Stunden.": "<strong>Nouveau aujourd'hui : partie ① WENN mit Text (WENN avec du texte).</strong> Tu apprends les parties ② et ③ dans les prochaines heures."
+ "Heute neu: Abschnitt ① WENN mit Text. Die Abschnitte ② und ③ lernst du in den nächsten Stunden.": "<strong>Nouveau aujourd'hui : partie ① WENN mit Text (WENN avec du texte).</strong> Tu apprends les parties ② et ③ dans les prochaines heures.",
+ "2 WENN ist eine Ja/Nein-Frage 4 Min": "<span class=\"step-no\">2</span> WENN est une question oui/non <span class=\"chip\">4 min</span>",
+ "3 Formel-Baukasten 4 Min": "<span class=\"step-no\">3</span> Kit de construction de formule <span class=\"chip\">4 min</span>",
+ "4 Frage-Training in 4 Stufen 6 Min": "<span class=\"step-no\">4</span> Entraînement aux questions en 4 niveaux <span class=\"chip\">6 min</span>",
+ "6 Jetzt in LibreOffice Calc 10 Min": "<span class=\"step-no\">6</span> Maintenant dans LibreOffice Calc <span class=\"chip\">10 min</span>",
+ "Baukasten": "Kit de construction"
 }

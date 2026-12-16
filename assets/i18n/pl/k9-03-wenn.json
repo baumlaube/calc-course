@@ -6,7 +6,6 @@
  "Nein": "Nein (nie)",
  "Bus": "Bus (autobus)",
  "=WENN(Frage;\"Ja\";\"Nein\")Calc stellt eine Frage. Die Antwort ist nur Ja oder Nein.": "<code class=\"long\">=WENN(Frage;\"Ja\";\"Nein\")</code> (JEŻELI(pytanie;\"tak\";\"nie\"))<br/>Calc zadaje pytanie. Odpowiedź to tylko <strong>Ja</strong> (tak) albo <strong>Nein</strong> (nie).",
- "Formel-Baukasten": "Konstruktor formuł",
  "Stell verschiedene Fragen. Welche Zeilen bekommen Ja?": "Zadawaj różne pytania. Które wiersze dostają Ja?",
  "Die Vergleichszeichen": "Znaki porównania",
  "für Zahlen": "dla liczb",
@@ -129,9 +128,6 @@
  "<> heißt ungleich: kleiner oder größer, nur nicht gleich.": "&lt;&gt; oznacza różne: mniejsze lub większe, tylko nie równe.",
  "In A3 steht 12. Was zeigt =WENN(A3>=12;\"Ja\";\"Nein\")?": "W A3 jest 12. Co pokazuje <code>=WENN(A3&gt;=12;\"Ja\";\"Nein\")</code>?",
  ">= heißt mindestens. 12 ist mindestens 12 – die Grenze zählt mit.": "&gt;= oznacza co najmniej. 12 to co najmniej 12 – granica się liczy.",
- "2 WENN ist eine Ja/Nein-Frage 8 Min": "<span class=\"step-no\">2</span> WENN to pytanie tak/nie <span class=\"chip\">8 min</span>",
- "3 Frage-Training in 4 Stufen 6 Min": "<span class=\"step-no\">3</span> Trening pytań w 4 poziomach <span class=\"chip\">6 min</span>",
- "5 Jetzt in LibreOffice Calc 10 Min": "<span class=\"step-no\">5</span> Teraz w LibreOffice Calc <span class=\"chip\">10 min</span>",
  "Eine WENN-Formel hat drei Teile: =WENN(Frage;Antwort bei Ja;Antwort bei Nein). Wir bauen sie Stück für Stück in B2.": "Formuła WENN ma <strong>trzy części</strong>: <code>=WENN(<mark>pytanie</mark>;odpowiedź dla Ja;odpowiedź dla Nein)</code>. Budujemy ją kawałek po kawałku w B2.",
  "Teil 1 ist die Frage. Auch sie hat drei Stücke. ① Wo schaut Calc nach? In der Zelle A2.": "Część 1 to <strong>pytanie</strong>. Ono też ma trzy kawałki. ① <strong>Gdzie</strong> Calc patrzy? W komórce <mark>A2</mark>.",
  "② Das Vergleichszeichen =. Hier rechnet es nicht. Es fragt: Ist das gleich? Andere Zeichen wie < oder > findest du unten in der Tabelle.": "② <strong>Znak porównania</strong> <code><mark>=</mark></code>. Tu nie liczy. Pyta: <strong>Czy to jest takie samo?</strong> Inne znaki jak <code>&lt;</code> czy <code>&gt;</code> znajdziesz na dole w tabeli.",
@@ -141,5 +137,10 @@
  "Teil 3: Was zeigt Calc, wenn die Antwort Nein ist? =WENN(Frage;\"Ja\";\"Nein\") – dann Klammer zu.": "Część 3: Co pokazuje Calc, gdy odpowiedź to <strong>Nein</strong>? <code>=WENN(pytanie;\"Ja\";<mark>\"Nein\"</mark>)</code> – potem zamknij nawias.",
  "Enter! Calc stellt die Frage: Steht in A2 Bus? Ja – also zeigt B2 Ja.": "Enter! Calc zadaje pytanie: <mark>Czy w A2 jest Bus?</mark> Ja – więc B2 pokazuje <strong>Ja</strong>.",
  "Nach unten ausfüllen: Calc stellt die Frage in jeder Zeile neu – in B3 heißt sie: Steht in A3 Bus? Was zeigen B3 bis B5?": "Wypełnij w dół: Calc zadaje pytanie w każdym wierszu od nowa – w B3 brzmi ono: Czy w A3 jest Bus? Co pokazują B3 do B5?",
- "Heute neu: Abschnitt ① WENN mit Text. Die Abschnitte ② und ③ lernst du in den nächsten Stunden.": "<strong>Dziś nowe: część ① WENN mit Text (WENN z tekstem).</strong> Części ② i ③ poznasz na następnych lekcjach."
+ "Heute neu: Abschnitt ① WENN mit Text. Die Abschnitte ② und ③ lernst du in den nächsten Stunden.": "<strong>Dziś nowe: część ① WENN mit Text (WENN z tekstem).</strong> Części ② i ③ poznasz na następnych lekcjach.",
+ "2 WENN ist eine Ja/Nein-Frage 4 Min": "<span class=\"step-no\">2</span> WENN to pytanie tak/nie <span class=\"chip\">4 min</span>",
+ "3 Formel-Baukasten 4 Min": "<span class=\"step-no\">3</span> Konstruktor formuł <span class=\"chip\">4 min</span>",
+ "4 Frage-Training in 4 Stufen 6 Min": "<span class=\"step-no\">4</span> Trening pytań w 4 poziomach <span class=\"chip\">6 min</span>",
+ "6 Jetzt in LibreOffice Calc 10 Min": "<span class=\"step-no\">6</span> Teraz w LibreOffice Calc <span class=\"chip\">10 min</span>",
+ "Baukasten": "Konstruktor"
 }

@@ -6,7 +6,6 @@
  "Überleg: Welche Zahl steht für Calc wirklich in B2?": "<strong>Подумай:</strong> какое число на самом деле стоит в B2 для Calc?",
  "Gar keine Zahl, sondern der Text „20 %“": "Вообще не число, а текст „20 %“",
  "20 % = 0,2. Darum gilt in Calc: Wert · Prozentsatz – ohne /100.": "<strong>20 % = 0,2.</strong> Поэтому в Calc: значение · процент – <strong>без /100</strong>.",
- "Beispiel: Rabatt": "Пример: скидка",
  "Klick C5 und D5 an. Hier unter der Tabelle steht dann, was Calc rechnet.": "<strong>Щёлкни по C5 и D5.</strong> Под таблицей видно, что считает Calc.",
  "Klick auf % Als Prozent formatieren. In Calc: Symbolleiste % oder Strg + Umschalt + 5.": "<strong>Нажми % Als Prozent formatieren</strong> (формат в процентах). В Calc: панель инструментов <strong>%</strong> или <kbd>Strg</kbd> + <kbd>Umschalt</kbd> + <kbd>5</kbd> (Ctrl + Shift + 5).",
  "20 % ist für Calc die Zahl 0,2. Prozente immer mit %-Zeichen eintippen: 20%": "<strong>Для Calc 20 % – это число 0,2.</strong> Всегда вводи проценты со знаком %: <code>20%</code>",
@@ -74,8 +73,6 @@
  "Kurzvideo: Rabatt berechnen in 60 Sekunden": "<strong>Короткое видео:</strong> посчитать скидку за 60 секунд",
  "Aha! Aus {} wird {}, weil Calc {} · 100 rechnet. Merke: Erst rechnen, dann formatieren – oder gleich {}% mit Zeichen tippen.": "Ага! {0} становится <strong>{1}</strong>, потому что Calc считает {0} · 100. Запомни: <strong>сначала посчитать, потом форматировать</strong> – или сразу вводи <code>{0}%</code> со знаком.",
  "🏆 Genau! {} mit Zeichen ist für Calc {} – angezeigt als {}. Experiment geschafft.": "🏆 Точно! <code>{0}</code> со знаком для Calc – это {1}, показано как {2}. Эксперимент удался.",
- "3 Anteil und der %-Knopf 3 Min": "<span class=\"step-no\">3</span> Доля и кнопка % <span class=\"chip\">3 мин</span>",
- "4 Sale-Labor 5 Min": "<span class=\"step-no\">4</span> Лаборатория распродажи <span class=\"chip\">5 мин</span>",
  "📋 Spicker: So rechnest du mit Prozent": "📋 Шпаргалка: как считать с процентами",
  "Aus 0,4 wird 40 %. Die Zahl bleibt gleich, nur die Anzeige ändert sich.": "0,4 становится <strong>40 %</strong>. Число то же, меняется только вид.",
  "Noch nicht fertig: Jetzt ein Experiment: Tipp in C2 einfach 40 ein.": "<strong>Ещё не готово:</strong> Теперь эксперимент: просто введи в C2 <code>40</code>.",
@@ -86,8 +83,6 @@
  "Sale-Labor": "Лаборатория распродажи",
  "Rabatt rechnen": "Считаем скидку",
  "1 Sale! 3 Min": "<span class=\"step-no\">1</span> Распродажа! <span class=\"chip\">3 мин</span>",
- "2 So rechnet Calc mit Prozent 5 Min": "<span class=\"step-no\">2</span> Как Calc считает с процентами <span class=\"chip\">5 мин</span>",
- "6 Jetzt in LibreOffice Calc 11 Min": "<span class=\"step-no\">6</span> Теперь в LibreOffice Calc <span class=\"chip\">11 мин</span>",
  "👟 Sale im Sportladen: Alles 20 % billiger! Aus Mathe kennst du: 20 % von 50 € = 50 € · 20 : 100 = 10 €. Die Kasse rechnet mit Calc. In B2 steht der Rabatt. Du musst nichts eintippen.": "👟 Распродажа в спортивном магазине: Всё на <strong>20 %</strong> дешевле! Из математики ты знаешь: 20 % от 50 € = 50 € · 20 : 100 = 10 €. Касса считает в Calc. В B2 стоит скидка. Тебе ничего не нужно вводить.",
  "🏁 Heute rechnest du Rabatte und Anteile mit Calc – ohne /100. Am Ende des Lernblocks wartet ein Minispiel auf dich.": "🏁 Сегодня ты считаешь скидки и доли в Calc – без /100. В конце учебного блока тебя ждёт мини-игра.",
  "Schau zu: So rechnet Calc den Rabatt für die Jacke aus. Klick auf Start.": "Смотри: Так Calc считает скидку на куртку. Нажми «Начать».",
@@ -105,5 +100,10 @@
  "Rabatt steht in C5, Preis in B5. Welche Formel ergibt den neuen Preis?": "Скидка в C5, цена в B5. Какая формула даёт новую цену?",
  "Neuer Preis = Preis minus Rabatt.": "Новая цена = цена минус скидка.",
  "Wie tippst du 30 % richtig in eine Zelle?": "Как правильно ввести 30 % в ячейку?",
- "Mit %-Zeichen ist es für Calc die Zahl 0,3. Ein Wort macht alles zu Text.": "Со знаком % для Calc это число 0,3. Слово делает всё текстом."
+ "Mit %-Zeichen ist es für Calc die Zahl 0,3. Ein Wort macht alles zu Text.": "Со знаком % для Calc это число 0,3. Слово делает всё текстом.",
+ "2 So rechnet Calc mit Prozent 3 Min": "<span class=\"step-no\">2</span> Как Calc считает с процентами <span class=\"chip\">3 мин</span>",
+ "3 Beispiel: Rabatt 2 Min": "<span class=\"step-no\">3</span> Пример: скидка <span class=\"chip\">2 мин</span>",
+ "4 Anteil und der %-Knopf 3 Min": "<span class=\"step-no\">4</span> Доля и кнопка % <span class=\"chip\">3 мин</span>",
+ "5 Sale-Labor 5 Min": "<span class=\"step-no\">5</span> Лаборатория распродажи <span class=\"chip\">5 мин</span>",
+ "7 Jetzt in LibreOffice Calc 11 Min": "<span class=\"step-no\">7</span> Теперь в LibreOffice Calc <span class=\"chip\">11 мин</span>"
 }

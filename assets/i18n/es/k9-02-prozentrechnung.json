@@ -6,7 +6,6 @@
  "Überleg: Welche Zahl steht für Calc wirklich in B2?": "<strong>Piensa:</strong> ¿qué número hay realmente en B2 para Calc?",
  "Gar keine Zahl, sondern der Text „20 %“": "Ningún número, sino el texto „20 %“",
  "20 % = 0,2. Darum gilt in Calc: Wert · Prozentsatz – ohne /100.": "<strong>20 % = 0,2.</strong> Por eso en Calc: valor · porcentaje – <strong>sin /100</strong>.",
- "Beispiel: Rabatt": "Ejemplo: descuento",
  "Klick C5 und D5 an. Hier unter der Tabelle steht dann, was Calc rechnet.": "<strong>Haz clic en C5 y D5.</strong> Debajo de la tabla ves lo que calcula Calc.",
  "Klick auf % Als Prozent formatieren. In Calc: Symbolleiste % oder Strg + Umschalt + 5.": "<strong>Haz clic en % Als Prozent formatieren</strong> (formato de porcentaje). En Calc: barra de herramientas <strong>%</strong> o <kbd>Strg</kbd> + <kbd>Umschalt</kbd> + <kbd>5</kbd> (Ctrl + Mayús + 5).",
  "20 % ist für Calc die Zahl 0,2. Prozente immer mit %-Zeichen eintippen: 20%": "<strong>Para Calc, 20 % es el número 0,2.</strong> Escribe siempre los porcentajes con el signo %: <code>20%</code>",
@@ -74,8 +73,6 @@
  "Kurzvideo: Rabatt berechnen in 60 Sekunden": "<strong>Vídeo corto:</strong> calcular un descuento en 60 segundos",
  "Aha! Aus {} wird {}, weil Calc {} · 100 rechnet. Merke: Erst rechnen, dann formatieren – oder gleich {}% mit Zeichen tippen.": "¡Ajá! {0} se convierte en <strong>{1}</strong>, porque Calc calcula {0} · 100. Recuerda: <strong>primero calcular, luego dar formato</strong>, o escribe directamente <code>{0}%</code> con el signo.",
  "🏆 Genau! {} mit Zeichen ist für Calc {} – angezeigt als {}. Experiment geschafft.": "🏆 ¡Exacto! <code>{0}</code> con el signo es {1} para Calc, y se muestra como {2}. Experimento conseguido.",
- "3 Anteil und der %-Knopf 3 Min": "<span class=\"step-no\">3</span> Proporción y el botón % <span class=\"chip\">3 min</span>",
- "4 Sale-Labor 5 Min": "<span class=\"step-no\">4</span> El laboratorio de rebajas <span class=\"chip\">5 min</span>",
  "📋 Spicker: So rechnest du mit Prozent": "📋 Chuleta: así se calcula con porcentajes",
  "Aus 0,4 wird 40 %. Die Zahl bleibt gleich, nur die Anzeige ändert sich.": "0,4 se convierte en <strong>40 %</strong>. El número sigue siendo el mismo; solo cambia cómo se ve.",
  "Noch nicht fertig: Jetzt ein Experiment: Tipp in C2 einfach 40 ein.": "<strong>Todavía no has terminado:</strong> Ahora un experimento: escribe solo <code>40</code> en C2.",
@@ -86,8 +83,6 @@
  "Sale-Labor": "Laboratorio de rebajas",
  "Rabatt rechnen": "Calcular el descuento",
  "1 Sale! 3 Min": "<span class=\"step-no\">1</span> ¡Rebajas! <span class=\"chip\">3 min</span>",
- "2 So rechnet Calc mit Prozent 5 Min": "<span class=\"step-no\">2</span> Cómo calcula Calc con porcentajes <span class=\"chip\">5 min</span>",
- "6 Jetzt in LibreOffice Calc 11 Min": "<span class=\"step-no\">6</span> Ahora en LibreOffice Calc <span class=\"chip\">11 min</span>",
  "👟 Sale im Sportladen: Alles 20 % billiger! Aus Mathe kennst du: 20 % von 50 € = 50 € · 20 : 100 = 10 €. Die Kasse rechnet mit Calc. In B2 steht der Rabatt. Du musst nichts eintippen.": "👟 Rebajas en la tienda de deporte: ¡Todo un <strong>20 %</strong> más barato! Lo sabes de Matemáticas: el 20 % de 50 € = 50 € · 20 : 100 = 10 €. La caja calcula con Calc. En B2 está el descuento. No tienes que escribir nada.",
  "🏁 Heute rechnest du Rabatte und Anteile mit Calc – ohne /100. Am Ende des Lernblocks wartet ein Minispiel auf dich.": "🏁 Hoy calculas descuentos y partes con Calc – sin /100. Al final del bloque de aprendizaje te espera un minijuego.",
  "Schau zu: So rechnet Calc den Rabatt für die Jacke aus. Klick auf Start.": "Mira: Así calcula Calc el descuento de la chaqueta. Haz clic en Empezar.",
@@ -105,5 +100,10 @@
  "Rabatt steht in C5, Preis in B5. Welche Formel ergibt den neuen Preis?": "El descuento está en C5, el precio en B5. ¿Qué fórmula da el precio nuevo?",
  "Neuer Preis = Preis minus Rabatt.": "Precio nuevo = precio menos descuento.",
  "Wie tippst du 30 % richtig in eine Zelle?": "¿Cómo escribes bien 30 % en una celda?",
- "Mit %-Zeichen ist es für Calc die Zahl 0,3. Ein Wort macht alles zu Text.": "Con el signo %, para Calc es el número 0,3. Una palabra lo convierte todo en texto."
+ "Mit %-Zeichen ist es für Calc die Zahl 0,3. Ein Wort macht alles zu Text.": "Con el signo %, para Calc es el número 0,3. Una palabra lo convierte todo en texto.",
+ "2 So rechnet Calc mit Prozent 3 Min": "<span class=\"step-no\">2</span> Cómo calcula Calc con porcentajes <span class=\"chip\">3 min</span>",
+ "3 Beispiel: Rabatt 2 Min": "<span class=\"step-no\">3</span> Ejemplo: descuento <span class=\"chip\">2 min</span>",
+ "4 Anteil und der %-Knopf 3 Min": "<span class=\"step-no\">4</span> Proporción y el botón % <span class=\"chip\">3 min</span>",
+ "5 Sale-Labor 5 Min": "<span class=\"step-no\">5</span> El laboratorio de rebajas <span class=\"chip\">5 min</span>",
+ "7 Jetzt in LibreOffice Calc 11 Min": "<span class=\"step-no\">7</span> Ahora en LibreOffice Calc <span class=\"chip\">11 min</span>"
 }

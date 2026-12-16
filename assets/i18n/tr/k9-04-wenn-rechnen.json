@@ -3,11 +3,8 @@
  "WENN 2 – Dann und Sonst rechnen": "WENN 2 (EĞER 2) – Dann ve Sonst içinde hesaplamak",
  "Klasse 9 · Baustein 4": "9. sınıf · Ünite 4",
  "Teil 2 von 3 zu WENN": "WENN (EĞER) hakkında 3 bölümden 2. bölüm",
- "2 Statt Ja und Nein: rechnen 7 Min": "<span class=\"step-no\">2</span> Evet ve hayır yerine: hesapla <span class=\"chip\">7 dk</span>",
  "Statt \"Ja\" und \"Nein\" darf eine Zahl oder eine Rechnung stehen.Zahlen und Rechnungen ohne Anführungszeichen.": "<code>\"Ja\"</code> ve <code>\"Nein\"</code> yerine bir <strong>sayı</strong> veya bir <strong>hesap</strong> olabilir.<br/>Sayılar ve hesaplar tırnak <strong>olmadan</strong>.",
- "Beispiel: Gesamtpreis im Online-Shop": "Örnek: internet mağazasında toplam fiyat",
  "⚠ \"4,95\" in Anführungszeichen wäre Text. Damit kann Calc nicht weiterrechnen.": "⚠ Tırnak içinde <code>\"4,95\"</code> metin olurdu. Calc onunla hesap yapamaz.",
- "3 Rechen-Training in 3 Stufen 8 Min": "<span class=\"step-no\">3</span> 3 seviyede hesap antrenmanı <span class=\"chip\">8 dk</span>",
  "Statt \"Ja\" und \"Nein\" darf eine Zahl oder eine Rechnung stehen.": "<code>\"Ja\"</code> ve <code>\"Nein\"</code> yerine bir sayı veya bir hesap olabilir.",
  "Text in \"Anführungszeichen\" – Zahlen und Rechnungen ohne!": "Metin <code>\"Anführungszeichen\"</code> (tırnak işaretleri) içinde – sayılar ve hesaplar tırnaksız!",
  "Lies jede Formel als Satz: Wenn …, dann …, sonst …": "Her formülü bir cümle gibi oku: eğer …, o zaman …, değilse …",
@@ -87,7 +84,6 @@
  "Statt \"Ja\" und \"Nein\" darf eine Zahl stehen: der Preis. Zahlen ohne Anführungszeichen!": "<code>\"Ja\"</code> ve <code>\"Nein\"</code> yerine bir <strong>sayı</strong> da olabilir: fiyat. Sayılar tırnaksız!",
  "Nach unten ausfüllen: Tom ist 18, nicht jünger. Für ihn kommt der Sonst-Teil: 10 €.": "Aşağı doldur: Tom 18 yaşında, daha küçük değil. Onun için Sonst kısmı geçerli: 10 €.",
  "Mit Zahlen kann Calc weiterrechnen: Zusammen zahlen beide 18 €.": "Sayılarla Calc hesaplamaya devam edebilir: İkisi birlikte 18 € öder.",
- "Ohne Anführungszeichen stimmt die Summe wieder. WENN kann sogar rechnen – das zeigt das Beispiel unten.": "Tırnaksız toplam yine doğru. WENN hatta <strong>hesap</strong> da yapabilir – aşağıdaki örnek bunu gösteriyor.",
  "Lisa ist 16. In C2 steht =WENN(B2<18;8;10). Was zeigt C2?": "Lisa 16 yaşında. C2'de <code>=WENN(B2&lt;18;8;10)</code> var. C2 ne gösterir?",
  "16 ist jünger als 18. Die Frage stimmt, also kommt der Dann-Teil: 8.": "16, 18'den küçük. Sorunun cevabı evet, yani Dann kısmı gelir: 8.",
  "In A2 stehen 20 €. Was zeigt =WENN(A2<29;A2+4,95;A2)?": "A2'de 20 € var. <code>=WENN(A2&lt;29;A2+4,95;A2)</code> ne gösterir?",
@@ -102,5 +98,10 @@
  "Was passiert, wenn die Zahlen in \"Anführungszeichen\" stehen? Schau auf die Summe in C4: noch 18 €.": "Sayılar <code>\"Anführungszeichen\"</code> (tırnak) içinde olursa ne olur? C4'teki toplama bak: hâlâ 18 €.",
  "Mit Anführungszeichen wird die 8 zu Text. Die Summe zählt Text nicht mit – jetzt stimmt sie nicht mehr!": "Tırnak içinde 8 <strong>metin</strong> olur. Toplam metni saymaz – şimdi sonuç yanlış!",
  "Heute neu: Abschnitt ② WENN rechnet. ① kennst du schon, ③ kommt in WENN 3.": "<strong>Bugün yeni: Bölüm ② WENN rechnet (WENN hesaplıyor).</strong> ①'i zaten biliyorsun, ③ WENN 3'te geliyor.",
- "ODS Üben: Lebenspunkte – nie unter 0k9-04-wenn-rechnen-mehr-lebenspunkte.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: Can puanları – asla 0'ın altında değil</strong><small>k9-04-wenn-rechnen-mehr-lebenspunkte.ods</small></span>"
+ "ODS Üben: Lebenspunkte – nie unter 0k9-04-wenn-rechnen-mehr-lebenspunkte.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: Can puanları – asla 0'ın altında değil</strong><small>k9-04-wenn-rechnen-mehr-lebenspunkte.ods</small></span>",
+ "2 Statt Ja und Nein: rechnen 4 Min": "<span class=\"step-no\">2</span> Evet ve hayır yerine: hesapla <span class=\"chip\">4 dk</span>",
+ "3 Beispiel: Gesamtpreis im Online-Shop 3 Min": "<span class=\"step-no\">3</span> Örnek: internet mağazasında toplam fiyat <span class=\"chip\">3 dk</span>",
+ "4 Rechen-Training in 3 Stufen 8 Min": "<span class=\"step-no\">4</span> 3 seviyede hesap antrenmanı <span class=\"chip\">8 dk</span>",
+ "Ohne Anführungszeichen stimmt die Summe wieder. WENN kann sogar rechnen – das zeigt das nächste Beispiel.": "Tırnaksız toplam yine doğru. WENN hatta <strong>hesap</strong> da yapabilir – bir sonraki örnek bunu gösteriyor.",
+ "Online-Shop": "İnternet mağazası"
 }

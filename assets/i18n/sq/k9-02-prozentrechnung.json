@@ -6,7 +6,6 @@
  "Überleg: Welche Zahl steht für Calc wirklich in B2?": "<strong>Mendo:</strong> Cili numër është në të vërtetë në B2 për Calc?",
  "Gar keine Zahl, sondern der Text „20 %“": "Asnjë numër, por teksti „20 %”",
  "20 % = 0,2. Darum gilt in Calc: Wert · Prozentsatz – ohne /100.": "<strong>20 % = 0,2.</strong> Pra në Calc: vlera · përqindja – <strong>pa /100</strong>.",
- "Beispiel: Rabatt": "Shembull: zbritje",
  "Klick C5 und D5 an. Hier unter der Tabelle steht dann, was Calc rechnet.": "<strong>Kliko C5 dhe D5.</strong> Poshtë tabelës sheh çfarë llogarit Calc.",
  "Klick auf % Als Prozent formatieren. In Calc: Symbolleiste % oder Strg + Umschalt + 5.": "Kliko <strong>% Als Prozent formatieren</strong> (formato si përqindje). Në Calc: shiriti i veglave <strong>%</strong> ose <kbd>Strg</kbd> + <kbd>Umschalt</kbd> + <kbd>5</kbd> (Ctrl + Shift + 5).",
  "20 % ist für Calc die Zahl 0,2. Prozente immer mit %-Zeichen eintippen: 20%": "<strong>Për Calc 20 % është numri 0,2.</strong> Përqindjet shkruaji gjithmonë me shenjën %: <code>20%</code>",
@@ -74,8 +73,6 @@
  "Kurzvideo: Rabatt berechnen in 60 Sekunden": "<strong>Video e shkurtër:</strong> Llogarit zbritjen në 60 sekonda",
  "Aha! Aus {} wird {}, weil Calc {} · 100 rechnet. Merke: Erst rechnen, dann formatieren – oder gleich {}% mit Zeichen tippen.": "Aha! {0} bëhet <strong>{1}</strong>, sepse Calc llogarit {0} · 100. Mbaje mend: <strong>fillimisht llogarit, pastaj formato</strong> – ose shkruaj menjëherë <code>{0}%</code> me shenjë.",
  "🏆 Genau! {} mit Zeichen ist für Calc {} – angezeigt als {}. Experiment geschafft.": "🏆 Saktë! <code>{0}</code> me shenjë për Calc është {1} – shfaqet si {2}. Eksperimenti u krye.",
- "3 Anteil und der %-Knopf 3 Min": "<span class=\"step-no\">3</span> Pjesa dhe butoni % <span class=\"chip\">3 min</span>",
- "4 Sale-Labor 5 Min": "<span class=\"step-no\">4</span> Laboratori i uljeve <span class=\"chip\">5 min</span>",
  "📋 Spicker: So rechnest du mit Prozent": "📋 Fletë ndihmëse: kështu llogarit me përqindje",
  "Aus 0,4 wird 40 %. Die Zahl bleibt gleich, nur die Anzeige ändert sich.": "0,4 bëhet <strong>40 %</strong>. Numri mbetet i njëjtë, ndryshon vetëm shfaqja.",
  "Noch nicht fertig: Jetzt ein Experiment: Tipp in C2 einfach 40 ein.": "<strong>Ende nuk ke mbaruar:</strong> Tani një eksperiment: shkruaj vetëm <code>40</code> në C2.",
@@ -86,8 +83,6 @@
  "Sale-Labor": "Laboratori i uljeve",
  "Rabatt rechnen": "Llogarit zbritjen",
  "1 Sale! 3 Min": "<span class=\"step-no\">1</span> Ulje! <span class=\"chip\">3 min</span>",
- "2 So rechnet Calc mit Prozent 5 Min": "<span class=\"step-no\">2</span> Si llogarit Calc me përqindje <span class=\"chip\">5 min</span>",
- "6 Jetzt in LibreOffice Calc 11 Min": "<span class=\"step-no\">6</span> Tani në LibreOffice Calc <span class=\"chip\">11 min</span>",
  "👟 Sale im Sportladen: Alles 20 % billiger! Aus Mathe kennst du: 20 % von 50 € = 50 € · 20 : 100 = 10 €. Die Kasse rechnet mit Calc. In B2 steht der Rabatt. Du musst nichts eintippen.": "👟 Ulje në dyqanin sportiv: Gjithçka <strong>20 %</strong> më lirë! Nga matematika e di: 20 % e 50 € = 50 € · 20 : 100 = 10 €. Arka llogarit me Calc. Te B2 është zbritja. Nuk ke nevojë të shkruash asgjë.",
  "🏁 Heute rechnest du Rabatte und Anteile mit Calc – ohne /100. Am Ende des Lernblocks wartet ein Minispiel auf dich.": "🏁 Sot llogarit zbritje dhe pjesë me Calc – pa /100. Në fund të pjesës së të mësuarit të pret një minilojë.",
  "Schau zu: So rechnet Calc den Rabatt für die Jacke aus. Klick auf Start.": "Shiko: Kështu Calc llogarit zbritjen për xhaketën. Kliko te Fillo.",
@@ -105,5 +100,10 @@
  "Rabatt steht in C5, Preis in B5. Welche Formel ergibt den neuen Preis?": "Zbritja është te C5, çmimi te B5. Cila formulë jep çmimin e ri?",
  "Neuer Preis = Preis minus Rabatt.": "Çmimi i ri = çmimi minus zbritja.",
  "Wie tippst du 30 % richtig in eine Zelle?": "Si e shkruan saktë 30 % në një qelizë?",
- "Mit %-Zeichen ist es für Calc die Zahl 0,3. Ein Wort macht alles zu Text.": "Me shenjën % për Calc është numri 0,3. Një fjalë i bën të gjitha tekst."
+ "Mit %-Zeichen ist es für Calc die Zahl 0,3. Ein Wort macht alles zu Text.": "Me shenjën % për Calc është numri 0,3. Një fjalë i bën të gjitha tekst.",
+ "2 So rechnet Calc mit Prozent 3 Min": "<span class=\"step-no\">2</span> Si llogarit Calc me përqindje <span class=\"chip\">3 min</span>",
+ "3 Beispiel: Rabatt 2 Min": "<span class=\"step-no\">3</span> Shembull: zbritje <span class=\"chip\">2 min</span>",
+ "4 Anteil und der %-Knopf 3 Min": "<span class=\"step-no\">4</span> Pjesa dhe butoni % <span class=\"chip\">3 min</span>",
+ "5 Sale-Labor 5 Min": "<span class=\"step-no\">5</span> Laboratori i uljeve <span class=\"chip\">5 min</span>",
+ "7 Jetzt in LibreOffice Calc 11 Min": "<span class=\"step-no\">7</span> Tani në LibreOffice Calc <span class=\"chip\">11 min</span>"
 }

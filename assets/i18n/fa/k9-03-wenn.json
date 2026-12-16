@@ -6,7 +6,6 @@
  "Nein": "Nein (نه)",
  "Bus": "Bus (اتوبوس)",
  "=WENN(Frage;\"Ja\";\"Nein\")Calc stellt eine Frage. Die Antwort ist nur Ja oder Nein.": "<code class=\"long\">=WENN(Frage;\"Ja\";\"Nein\")</code> (اگر(سؤال؛\"بله\"؛\"نه\"))<br/>Calc یک سؤال می‌پرسد. جواب فقط <strong>Ja</strong> (بله) یا <strong>Nein</strong> (نه) است.",
- "Formel-Baukasten": "جعبه‌ابزار فرمول",
  "Stell verschiedene Fragen. Welche Zeilen bekommen Ja?": "سؤال‌های مختلف بپرس. کدام ردیف‌ها Ja می‌گیرند؟",
  "Die Vergleichszeichen": "علامت‌های مقایسه",
  "für Zahlen": "برای عددها",
@@ -129,9 +128,6 @@
  "<> heißt ungleich: kleiner oder größer, nur nicht gleich.": "&lt;&gt; یعنی مساوی نیست: کوچک‌تر یا بزرگ‌تر، فقط مساوی نه.",
  "In A3 steht 12. Was zeigt =WENN(A3>=12;\"Ja\";\"Nein\")?": "در A3 عدد 12 است. <code>=WENN(A3&gt;=12;\"Ja\";\"Nein\")</code> چه نشان می‌دهد؟",
  ">= heißt mindestens. 12 ist mindestens 12 – die Grenze zählt mit.": "&gt;= یعنی دست‌کم. 12 دست‌کم 12 است – مرز هم حساب می‌شود.",
- "2 WENN ist eine Ja/Nein-Frage 8 Min": "<span class=\"step-no\">2</span> WENN یک سؤال بله/نه است <span class=\"chip\">8 دقیقه</span>",
- "3 Frage-Training in 4 Stufen 6 Min": "<span class=\"step-no\">3</span> تمرین سؤال در 4 مرحله <span class=\"chip\">6 دقیقه</span>",
- "5 Jetzt in LibreOffice Calc 10 Min": "<span class=\"step-no\">5</span> حالا در LibreOffice Calc <span class=\"chip\">10 دقیقه</span>",
  "Eine WENN-Formel hat drei Teile: =WENN(Frage;Antwort bei Ja;Antwort bei Nein). Wir bauen sie Stück für Stück in B2.": "یک فرمول WENN <strong>سه بخش</strong> دارد: <code>=WENN(<mark>سؤال</mark>;جواب برای Ja;جواب برای Nein)</code>. آن را تکه‌تکه در B2 می‌سازیم.",
  "Teil 1 ist die Frage. Auch sie hat drei Stücke. ① Wo schaut Calc nach? In der Zelle A2.": "بخش 1 <strong>سؤال</strong> است. آن هم سه تکه دارد. ① Calc <strong>کجا</strong> را نگاه می‌کند؟ خانهٔ <mark>A2</mark> را.",
  "② Das Vergleichszeichen =. Hier rechnet es nicht. Es fragt: Ist das gleich? Andere Zeichen wie < oder > findest du unten in der Tabelle.": "② <strong>علامت مقایسه</strong> <code><mark>=</mark></code>. این‌جا حساب نمی‌کند. می‌پرسد: <strong>آیا یکسان است؟</strong> علامت‌های دیگر مثل <code>&lt;</code> یا <code>&gt;</code> را پایین در جدول پیدا می‌کنی.",
@@ -141,5 +137,10 @@
  "Teil 3: Was zeigt Calc, wenn die Antwort Nein ist? =WENN(Frage;\"Ja\";\"Nein\") – dann Klammer zu.": "بخش 3: اگر جواب <strong>Nein</strong> باشد Calc چه نشان می‌دهد؟ <code>=WENN(سؤال;\"Ja\";<mark>\"Nein\"</mark>)</code> – بعد پرانتز را ببند.",
  "Enter! Calc stellt die Frage: Steht in A2 Bus? Ja – also zeigt B2 Ja.": "‏Enter! Calc سؤال را می‌پرسد: <mark>آیا در A2 ‏Bus نوشته شده؟</mark> Ja – پس B2 ‏<strong>Ja</strong> نشان می‌دهد.",
  "Nach unten ausfüllen: Calc stellt die Frage in jeder Zeile neu – in B3 heißt sie: Steht in A3 Bus? Was zeigen B3 bis B5?": "پر کردن به پایین: Calc سؤال را در هر سطر دوباره می‌پرسد – در B3 این‌طور است: آیا در A3 ‏Bus نوشته شده؟ B3 تا B5 چه نشان می‌دهند؟",
- "Heute neu: Abschnitt ① WENN mit Text. Die Abschnitte ② und ③ lernst du in den nächsten Stunden.": "<strong>امروز جدید: بخش ① WENN mit Text (WENN با متن).</strong> بخش‌های ② و ③ را در جلسه‌های بعدی یاد می‌گیری."
+ "Heute neu: Abschnitt ① WENN mit Text. Die Abschnitte ② und ③ lernst du in den nächsten Stunden.": "<strong>امروز جدید: بخش ① WENN mit Text (WENN با متن).</strong> بخش‌های ② و ③ را در جلسه‌های بعدی یاد می‌گیری.",
+ "2 WENN ist eine Ja/Nein-Frage 4 Min": "<span class=\"step-no\">2</span> WENN یک سؤال بله/نه است <span class=\"chip\">4 دقیقه</span>",
+ "3 Formel-Baukasten 4 Min": "<span class=\"step-no\">3</span> جعبه‌ابزار فرمول <span class=\"chip\">4 دقیقه</span>",
+ "4 Frage-Training in 4 Stufen 6 Min": "<span class=\"step-no\">4</span> تمرین سؤال در 4 مرحله <span class=\"chip\">6 دقیقه</span>",
+ "6 Jetzt in LibreOffice Calc 10 Min": "<span class=\"step-no\">6</span> حالا در LibreOffice Calc <span class=\"chip\">10 دقیقه</span>",
+ "Baukasten": "جعبه‌ابزار"
 }

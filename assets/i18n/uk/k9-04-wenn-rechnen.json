@@ -3,11 +3,8 @@
  "WENN 2 – Dann und Sonst rechnen": "WENN 2 (ЯКЩО 2) – рахувати в «Dann» і «Sonst»",
  "Klasse 9 · Baustein 4": "9 клас · Модуль 4",
  "Teil 2 von 3 zu WENN": "Частина 2 з 3 про WENN (ЯКЩО)",
- "2 Statt Ja und Nein: rechnen 7 Min": "<span class=\"step-no\">2</span> Замість «так» і «ні»: рахувати <span class=\"chip\">7 хв</span>",
  "Statt \"Ja\" und \"Nein\" darf eine Zahl oder eine Rechnung stehen.Zahlen und Rechnungen ohne Anführungszeichen.": "Замість <code>\"Ja\"</code> і <code>\"Nein\"</code> може стояти <strong>число</strong> або <strong>обчислення</strong>.<br/>Числа й обчислення – <strong>без</strong> лапок.",
- "Beispiel: Gesamtpreis im Online-Shop": "Приклад: загальна ціна в інтернет-магазині",
  "⚠ \"4,95\" in Anführungszeichen wäre Text. Damit kann Calc nicht weiterrechnen.": "⚠ <code>\"4,95\"</code> у лапках було б текстом. З ним Calc не може рахувати.",
- "3 Rechen-Training in 3 Stufen 8 Min": "<span class=\"step-no\">3</span> Тренування обчислень: 3 рівні <span class=\"chip\">8 хв</span>",
  "Statt \"Ja\" und \"Nein\" darf eine Zahl oder eine Rechnung stehen.": "Замість <code>\"Ja\"</code> і <code>\"Nein\"</code> може стояти число або обчислення.",
  "Text in \"Anführungszeichen\" – Zahlen und Rechnungen ohne!": "Текст у <code>\"Anführungszeichen\"</code> (лапках) – числа й обчислення без!",
  "Lies jede Formel als Satz: Wenn …, dann …, sonst …": "Читай кожну формулу як речення: якщо …, тоді …, інакше …",
@@ -87,7 +84,6 @@
  "Statt \"Ja\" und \"Nein\" darf eine Zahl stehen: der Preis. Zahlen ohne Anführungszeichen!": "Замість <code>\"Ja\"</code> і <code>\"Nein\"</code> може стояти <strong>число</strong>: ціна. Числа без лапок!",
  "Nach unten ausfüllen: Tom ist 18, nicht jünger. Für ihn kommt der Sonst-Teil: 10 €.": "Заповнити вниз: Тому 18, він не молодший. Для нього діє частина Sonst: 10 €.",
  "Mit Zahlen kann Calc weiterrechnen: Zusammen zahlen beide 18 €.": "З числами Calc може рахувати далі: Разом обидва платять 18 €.",
- "Ohne Anführungszeichen stimmt die Summe wieder. WENN kann sogar rechnen – das zeigt das Beispiel unten.": "Без лапок сума знову правильна. WENN може навіть <strong>рахувати</strong> – це показує приклад нижче.",
  "Lisa ist 16. In C2 steht =WENN(B2<18;8;10). Was zeigt C2?": "Лізі 16. У C2 стоїть <code>=WENN(B2&lt;18;8;10)</code>. Що показує C2?",
  "16 ist jünger als 18. Die Frage stimmt, also kommt der Dann-Teil: 8.": "16 – молодше за 18. Відповідь на питання «так», тому діє частина Dann: 8.",
  "In A2 stehen 20 €. Was zeigt =WENN(A2<29;A2+4,95;A2)?": "У A2 стоїть 20 €. Що показує <code>=WENN(A2&lt;29;A2+4,95;A2)</code>?",
@@ -102,5 +98,10 @@
  "Was passiert, wenn die Zahlen in \"Anführungszeichen\" stehen? Schau auf die Summe in C4: noch 18 €.": "Що буде, якщо числа стоять у <code>\"Anführungszeichen\"</code> (лапках)? Дивись на суму в C4: поки 18 €.",
  "Mit Anführungszeichen wird die 8 zu Text. Die Summe zählt Text nicht mit – jetzt stimmt sie nicht mehr!": "З лапками 8 стає <strong>текстом</strong>. Сума не враховує текст – тепер вона неправильна!",
  "Heute neu: Abschnitt ② WENN rechnet. ① kennst du schon, ③ kommt in WENN 3.": "<strong>Сьогодні нове: розділ ② WENN rechnet (WENN рахує).</strong> ① ти вже знаєш, ③ буде в WENN 3.",
- "ODS Üben: Lebenspunkte – nie unter 0k9-04-wenn-rechnen-mehr-lebenspunkte.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: Очки життя – ніколи не менше 0</strong><small>k9-04-wenn-rechnen-mehr-lebenspunkte.ods</small></span>"
+ "ODS Üben: Lebenspunkte – nie unter 0k9-04-wenn-rechnen-mehr-lebenspunkte.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: Очки життя – ніколи не менше 0</strong><small>k9-04-wenn-rechnen-mehr-lebenspunkte.ods</small></span>",
+ "2 Statt Ja und Nein: rechnen 4 Min": "<span class=\"step-no\">2</span> Замість «так» і «ні»: рахувати <span class=\"chip\">4 хв</span>",
+ "3 Beispiel: Gesamtpreis im Online-Shop 3 Min": "<span class=\"step-no\">3</span> Приклад: загальна ціна в інтернет-магазині <span class=\"chip\">3 хв</span>",
+ "4 Rechen-Training in 3 Stufen 8 Min": "<span class=\"step-no\">4</span> Тренування обчислень: 3 рівні <span class=\"chip\">8 хв</span>",
+ "Ohne Anführungszeichen stimmt die Summe wieder. WENN kann sogar rechnen – das zeigt das nächste Beispiel.": "Без лапок сума знову правильна. WENN може навіть <strong>рахувати</strong> – це показує наступний приклад.",
+ "Online-Shop": "Інтернет-магазин"
 }
