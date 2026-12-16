@@ -262,15 +262,20 @@
   </section>
 
   <!-- Merke -->
-  <section class="card merke print-keep" id="merke">
-    <h2>Merke (Hefteintrag)</h2>
-    <ul>
-      <li><strong>Laute Fehler</strong> zeigt Calc an: <code>###</code> Spalte zu schmal · <code>#WERT!</code> mit Text gerechnet · <code>#DIV/0!</code> durch 0 geteilt · <code>#NAME?</code> Tippfehler.</li>
-      <li><strong>Stille Fehler</strong> zeigt Calc nicht an: getippte Zahlen, fehlendes <code>$</code>, Bereich zu kurz oder zu groß.</li>
-      <li><code>MAX</code>, <code>MIN</code> und <code>MITTELWERT</code> brauchen einen Bereich mit Doppelpunkt: <code>=MAX(F2:F4)</code>.</li>
-      <li>Detektiv-Tricks: Formel lesen · Wert testweise ändern · <strong>Ansicht → Formel anzeigen</strong>.</li>
-    </ul>
-    <div class="btn-row"><button class="btn secondary" type="button" onclick="window.print()">🖨 Merke drucken</button></div>
+  <section class="card merkblatt-block" id="merkblatt">
+    <a class="mb-vorschau" href="fehler-ratgeber.pdf"><img src="fehler-ratgeber.webp" width="496" height="702" loading="lazy"
+       alt="Vorschau des Ratgebers Fehlerdetektiv: laute und stille Fehler, Detektiv-Tricks, Steckbriefe der lauten Fehler, Beispieltabelle mit stillen Fehlern, Merke."></a>
+    <div>
+      <h2>📄 Ratgeber Fehlerdetektiv zum Mitnehmen</h2>
+      <p class="lead">Alle Fehler-Steckbriefe auf einer Seite. Druck es aus, heft es ab und hak ab, was du gelernt hast.</p>
+      <ul>
+        <li>Laute Fehler: Meldung, was los ist, so reparierst du</li>
+        <li>Stille Fehler: falsch und richtig an einer Beispieltabelle</li>
+        <li>Detektiv-Tricks und Merke</li>
+      </ul>
+      <p>Mit QR-Code: Er bringt dich vom Papier zurück zur Lektion.</p>
+      <div class="btn-row"><a class="btn" href="fehler-ratgeber.pdf">Ratgeber öffnen</a><a class="btn secondary" href="fehler-ratgeber.pdf" download>Herunterladen</a></div>
+    </div>
   </section>
 </main>
 

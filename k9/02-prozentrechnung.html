@@ -221,16 +221,20 @@
   </section>
 
   <!-- Merke -->
-  <section class="card merke print-keep" id="merke">
-    <h2>Merke (Hefteintrag)</h2>
-    <ul>
-      <li><strong>20 % ist für Calc die Zahl 0,2.</strong> Prozente immer mit %-Zeichen eintippen: <code>20%</code></li>
-      <li>Prozentwert: <code>=B5*$B$2</code> – kein <code>/100</code> nötig.</li>
-      <li>Neuer Preis nach Rabatt: <code>=B5-C5</code> oder <code>=B5*(1-$B$2)</code></li>
-      <li>Mit Mehrwertsteuer: <code>=Netto*(1+Steuersatz)</code></li>
-      <li>Anteil: <code>=Teil/Ganzes</code>, dann %-Knopf. Erst rechnen, dann formatieren!</li>
-    </ul>
-    <div class="btn-row"><button class="btn secondary" type="button" onclick="window.print()">🖨 Merke drucken</button></div>
+  <section class="card merkblatt-block" id="merkblatt">
+    <a class="mb-vorschau" href="prozent-ratgeber.pdf"><img src="prozent-ratgeber.webp" width="496" height="702" loading="lazy"
+       alt="Vorschau des Ratgebers Prozentrechnung: 20 % ist 0,2, die vier Formeln, Abschnitte Rabatt, Anteil mit %-Knopf und Mehrwertsteuer, typische Fallen, Merke."></a>
+    <div>
+      <h2>📄 Ratgeber Prozentrechnung zum Mitnehmen</h2>
+      <p class="lead">Alles zu Prozent in Calc auf einer Seite. Druck es aus, heft es ab und hak ab, was du gelernt hast.</p>
+      <ul>
+        <li>20 % = 0,2 und die vier wichtigsten Formeln</li>
+        <li>① Rabatt · ② Anteil · ③ Mehrwertsteuer – je mit Beispiel</li>
+        <li>Typische Fallen und Merke</li>
+      </ul>
+      <p>Mit QR-Code: Er bringt dich vom Papier zurück zur Lektion.</p>
+      <div class="btn-row"><a class="btn" href="prozent-ratgeber.pdf">Ratgeber öffnen</a><a class="btn secondary" href="prozent-ratgeber.pdf" download>Herunterladen</a></div>
+    </div>
   </section>
 </main>
 

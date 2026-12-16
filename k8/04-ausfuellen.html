@@ -277,18 +277,21 @@
   </section>
 
   <!-- Merke -->
-  <section class="card merke print-keep" id="merke">
-    <h2>Merke (Hefteintrag)</h2>
-    <ul>
-      <li><strong>Ausfüllkästchen:</strong> das kleine Quadrat unten rechts an der markierten Zelle.</li>
-      <li><strong>Nach unten</strong> ziehen: Die Zeilennummern zählen mit. <code>=B2*C2</code> wird zu <code>=B3*C3</code>.</li>
-      <li><strong>Nach rechts</strong> ziehen: Die Buchstaben zählen mit. <code>=SUMME(B5:B8)</code> wird zu <code>=SUMME(C5:C8)</code>.</li>
-      <li>Das heißt <strong>relativer Bezug</strong>: Jede Zeile rechnet mit ihren eigenen Zahlen.</li>
-      <li>Darum immer <strong>Zellen statt Zahlen</strong> in die Formel schreiben!</li>
-      <li>Calc setzt auch Reihen fort: Montag → Dienstag, Januar → Februar, 10 und 20 → 30.</li>
-      <li><strong>Probe:</strong> Die Gesamtsumme auf zwei Wegen rechnen. Gleich? Dann stimmt alles.</li>
-    </ul>
-    <div class="btn-row"><button class="btn secondary" type="button" onclick="window.print()">🖨 Merke drucken</button></div>
+  <section class="card merkblatt-block" id="merkblatt">
+    <a class="mb-vorschau" href="bezuege-ratgeber.pdf"><img src="bezuege-ratgeber.webp" width="496" height="702" loading="lazy"
+       alt="Vorschau des Ratgebers Ausfüllen und Dollarzeichen: relativer und absoluter Bezug, Faustregel, Abschnitte Formeln ausfüllen und Anker mit Beispieltabellen, typische Fallen, Merke."></a>
+    <div>
+      <h2>📄 Ratgeber Ausfüllen und $ zum Mitnehmen</h2>
+      <p class="lead">Alles zu Ausfüllen und $ auf einer Seite – für diese und die nächste Lektion. Druck es aus, heft es ab und hak ab, was du gelernt hast.</p>
+      <p class="mb-heute"><strong>Heute neu: Abschnitt ① Formeln ausfüllen.</strong> Abschnitt ② lernst du in der nächsten Stunde.</p>
+      <ul>
+        <li>Relativer und absoluter Bezug, Faustregel</li>
+        <li>① Ausfüllen · ② Der Anker $ – je mit Beispiel</li>
+        <li>Typische Fallen und Merke</li>
+      </ul>
+      <p>Mit QR-Code: Er bringt dich vom Papier zurück zur Lektion.</p>
+      <div class="btn-row"><a class="btn" href="bezuege-ratgeber.pdf">Ratgeber öffnen</a><a class="btn secondary" href="bezuege-ratgeber.pdf" download>Herunterladen</a></div>
+    </div>
   </section>
 </main>
 
