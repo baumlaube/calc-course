@@ -141,24 +141,24 @@
       <li><strong>Ansicht → Formel anzeigen</strong> zeigt alle Formeln auf einmal.</li>
     </ol>
 
-    <h3 class="sub">Steckbriefe: stille Fehler</h3>
-    <p>Alle Beispiele gehören zu dieser Tabelle. So sieht sie <strong>richtig</strong> aus:</p>
-    <div class="bild-wrap" id="bild-still"></div>
-    <div class="tbl-scroll">
-      <table class="plain">
-        <thead><tr><th>Zelle</th><th>Falsch</th><th>Was ist los?</th><th>Richtig</th></tr></thead>
-        <tbody>
-          <tr><td><strong>F2</strong></td><td><code>=SUMME(B2:E2)</code></td><td>Bereich zu groß: Der Preis in B2 wird mitgezählt.</td><td><code>=SUMME(C2:E2)</code></td></tr>
-          <tr><td><strong>G5</strong></td><td><code>=SUMME(G2:G3)</code></td><td>Bereich zu kurz: Der Muffin in Zeile 4 fehlt.</td><td><code>=SUMME(G2:G4)</code></td></tr>
-          <tr><td><strong>–</strong></td><td><code>=MAX(F2)</code></td><td>Nur eine Zelle. MAX, MIN und MITTELWERT brauchen einen Bereich.</td><td><code>=MAX(F2:F4)</code></td></tr>
-          <tr><td><strong>F3</strong></td><td><code>=C3+D3+D3</code></td><td>Eine Zelle doppelt, E3 fehlt.</td><td><code>=SUMME(C3:E3)</code></td></tr>
-          <tr><td><strong>G2</strong></td><td><code>33,3</code> oder <code>=37*0,9</code></td><td>Ergebnis oder Zahl getippt. Ändert sich etwas, stimmt es nicht mehr.</td><td><code>=F2*B2</code></td></tr>
-          <tr><td><strong>H2</strong></td><td><code>=G2/G5</code></td><td>Anteil: <code>$</code> fehlt. Beim Ziehen wandert G5 mit nach unten.</td><td><code>=G2/$G$5</code></td></tr>
-          <tr><td><strong>B2–B4</strong></td><td>0,90 → 1,90 → 2,90</td><td>Eine Zahl wurde gezogen. Calc zählt dann hoch.</td><td>Nur Formeln ziehen. Zahlen kopieren.</td></tr>
-        </tbody>
-      </table>
-    </div>
-    <p class="note"><strong>Aus still wird laut:</strong> Wandert ein Bezug ohne <code>$</code> auf eine leere Zelle oder auf Text, zeigt Calc weiter unten <code>#DIV/0!</code> oder <code>#WERT!</code>. Der Fehler steckt dann oben in der ersten Formel.</p>
+    <h3 class="sub">a) Der Bereich ist zu kurz</h3>
+    <div class="bild-wrap" id="still-a"></div>
+    <p>C5 soll alle Stück zusammenzählen: 37 + 23 + 18 = <strong>78</strong>. Calc zeigt aber <strong>60</strong>.</p>
+    <p>In C5 steht <code>=SUMME(C2:C3)</code>. Das heißt: C2 bis C3. Der Muffin in Zeile 4 fehlt.</p>
+    <p><strong>✔ <code>=SUMME(C2:C4)</code> → 78</strong></p>
+
+    <h3 class="sub">b) Das Ergebnis wurde getippt</h3>
+    <div class="bild-wrap" id="still-b"></div>
+    <p>In D2 hat jemand <strong>33,30&nbsp;€</strong> getippt. Das ist keine Formel.</p>
+    <p>Jetzt kostet die Brezel <strong>1,00&nbsp;€</strong>. 37 × 1,00&nbsp;€ = <strong>37,00&nbsp;€</strong>. D2 zeigt aber immer noch 33,30&nbsp;€.</p>
+    <p><strong>✔ <code>=C2*B2</code> → 37,00&nbsp;€. Dann rechnet Calc immer neu.</strong></p>
+
+    <h3 class="sub">c) Das $ fehlt</h3>
+    <div class="bild-wrap" id="still-c"></div>
+    <p>Lena bekommt 11&nbsp;€ pro Stunde. In C5 steht <code>=B5*B2</code>. Montag stimmt: 44,00&nbsp;€.</p>
+    <p>Nach unten gezogen wird daraus <code>=B6*B3</code>. Aber B3 ist leer. Darum zeigt C6 <strong>0,00&nbsp;€</strong>. Calc meldet nichts – ein stiller Fehler.</p>
+    <p>In C7 steht <code>=B7*B4</code>. In B4 steht das Wort <strong>Stunden</strong>. Jetzt meldet Calc <code>#WERT!</code>.</p>
+    <p><strong>✔ In C5: <code>=B5*$B$2</code>, dann nach unten ziehen → 66,00&nbsp;€ und 55,00&nbsp;€</strong></p>
   </section>
 
   <!-- 3 · Ausprobieren -->
@@ -264,13 +264,13 @@
   <!-- Merke -->
   <section class="card merkblatt-block" id="merkblatt">
     <a class="mb-vorschau" href="fehler-ratgeber.pdf"><img src="fehler-ratgeber.webp" width="496" height="702" loading="lazy"
-       alt="Vorschau des Ratgebers Fehlerdetektiv: laute und stille Fehler, Detektiv-Tricks, Steckbriefe der lauten Fehler, Beispieltabelle mit stillen Fehlern, Merke."></a>
+       alt="Vorschau des Ratgebers Fehlerdetektiv: laute Fehler mit Reparatur, drei stille Fehler je mit Tabellenausschnitt und Lösung, Detektiv-Tricks, Merke."></a>
     <div>
       <h2>📄 Ratgeber Fehlerdetektiv zum Mitnehmen</h2>
       <p class="lead">Alle Fehler-Steckbriefe auf einer Seite. Druck es aus, heft es ab und hak ab, was du gelernt hast.</p>
       <ul>
         <li>Laute Fehler: Meldung, was los ist, so reparierst du</li>
-        <li>Stille Fehler: falsch und richtig an einer Beispieltabelle</li>
+        <li>Stille Fehler: drei Fälle, je mit Tabelle und Lösung</li>
         <li>Detektiv-Tricks und Merke</li>
       </ul>
       <p>Mit QR-Code: Er bringt dich vom Papier zurück zur Lektion.</p>
@@ -347,14 +347,19 @@ document.addEventListener("DOMContentLoaded", () => {
   });
 
   /* ---------- 3 · Stille Fehler: Beispieltabelle ---------- */
-  Kurs.bild(document.getElementById("bild-still"), { cols: 7, rows: 5,
-    cells: { A1: "Artikel", B1: "Preis", C1: "Mo", D1: "Di", E1: "Mi", F1: "Stück", G1: "Einnahmen",
-             A2: "Brezel", B2: "0,90 €", C2: 12, D2: 15, E2: 10, F2: 37, G2: "33,30 €",
-             A3: "Kakao", B3: "1,20 €", C3: 8, D3: 6, E3: 9, F3: 23, G3: "27,60 €",
-             A4: "Muffin", B4: "1,50 €", C4: 5, D4: 7, E4: 6, F4: 18, G4: "27,00 €",
-             A5: "Summe", F5: 78, G5: "87,90 €" },
-    styles: { A1: "head", B1: "head", C1: "head", D1: "head", E1: "head", F1: "head", G1: "head", A5: "label",
-              B2: "num", B3: "num", B4: "num", G2: "num", G3: "num", G4: "num", G5: "num" } });
+  const kiosk = { A1: "Artikel", B1: "Preis", C1: "Stück", D1: "Einnahmen",
+    A2: "Brezel", B2: "0,90 €", C2: 37, D2: "33,30 €", A3: "Kakao", B3: "1,20 €", C3: 23, D3: "27,60 €",
+    A4: "Muffin", B4: "1,50 €", C4: 18, D4: "27,00 €", A5: "Summe", C5: 78, D5: "87,90 €" };
+  const kioskStil = { A1: "head", B1: "head", C1: "head", D1: "head", A5: "label",
+    B2: "num", B3: "num", B4: "num", D2: "num", D3: "num", D4: "num", D5: "num" };
+  Kurs.bild(document.getElementById("still-a"), { cols: 4, rows: 5,
+    cells: Object.assign({}, kiosk, { C5: "60 ✘" }), styles: Object.assign({ C5: "num" }, kioskStil), mark: "C5" });
+  Kurs.bild(document.getElementById("still-b"), { cols: 4, rows: 2,
+    cells: Object.assign({}, kiosk, { B2: "1,00 €", D2: "33,30 € ✘" }), styles: kioskStil, mark: "D2" });
+  Kurs.bild(document.getElementById("still-c"), { cols: 3, rows: 7,
+    cells: { A1: "Ferienjob Eisdiele", A2: "Stundenlohn:", B2: "11,00 €", A4: "Tag", B4: "Stunden", C4: "Verdienst",
+             A5: "Montag", B5: 4, C5: "44,00 €", A6: "Dienstag", B6: 6, C6: "0,00 € ✘", A7: "Mittwoch", B7: 5, C7: "#WERT!" },
+    styles: { A2: "label", A4: "head", B4: "head", C4: "head", B2: "num", C5: "num", C6: "num", C7: "num" }, mark: "C6" });
 
   /* ---------- 3 · Fehler-Labor ---------- */
   const fb2 = document.getElementById("fb2");
@@ -448,9 +453,9 @@ document.addEventListener("DOMContentLoaded", () => {
     { q: "D4 zeigt <code>#DIV/0!</code>. Wo steckt der Fehler meistens?",
       options: ["In der Zelle, durch die geteilt wird", "Immer in D4 selbst", "In der Spaltenbreite"], right: 0,
       why: "Die Formel ist oft richtig. Die Zelle, durch die geteilt wird, ist leer oder 0." },
-    { q: "In H2 steht <code>=G2/G5</code>. Du ziehst nach unten. Was fehlt?",
-      options: ["Ein <code>$</code>: <code>=G2/$G$5</code>", "Eine Klammer", "Nichts, das passt"], right: 0,
-      why: "Ohne $ wandert G5 mit nach unten. Das ist ein stiller Fehler." },
+    { q: "Der Lohn steht in B2. In C5 steht <code>=B5*B2</code>. Du ziehst nach unten. Was fehlt?",
+      options: ["Ein <code>$</code>: <code>=B5*$B$2</code>", "Eine Klammer", "Nichts, das passt"], right: 0,
+      why: "Ohne $ wandert B2 mit nach unten: B3, B4 … Dort steht kein Lohn. Das ist ein stiller Fehler." },
     { q: "Welcher Trick zeigt alle Formeln auf einmal?",
       options: ["Ansicht → Formel anzeigen", "Spalte breiter machen", "Strg + Z"], right: 0,
       why: "Ansicht → Formel anzeigen: Statt der Ergebnisse siehst du alle Formeln." },
