@@ -111,11 +111,15 @@
 
   <!-- 2 · Erklärung als Animation -->
   <section class="card" id="erklaerung" data-tab="Rechnen" data-wait>
-    <h2><span class="step-no">2</span> Statt Ja und Nein: rechnen <span class="chip">7 Min</span></h2>
+    <h2><span class="step-no">2</span> Statt Ja und Nein: rechnen <span class="chip">4 Min</span></h2>
     <div id="anim1"></div>
     <div class="rule">Statt <code>"Ja"</code> und <code>"Nein"</code> darf eine <strong>Zahl</strong> oder eine <strong>Rechnung</strong> stehen.<br>Zahlen und Rechnungen <strong>ohne</strong> Anführungszeichen.</div>
 
-    <h3 class="sub">Beispiel: Gesamtpreis im Online-Shop</h3>
+  </section>
+
+  <!-- 3 · Beispiel -->
+  <section class="card" id="beispiel" data-tab="Online-Shop" data-wait>
+    <h2><span class="step-no">3</span> Beispiel: Gesamtpreis im Online-Shop <span class="chip">3 Min</span></h2>
     <div id="calcBsp"></div>
     <p><strong>Klick B2 und B3 an.</strong> Ändere auch mal einen Warenwert in Spalte A.</p>
     <p class="fb" id="fbBsp" aria-live="polite"></p>
@@ -125,7 +129,7 @@
 
   <!-- 3 · Ausprobieren -->
   <section class="card" id="ausprobieren" data-tab="Training" data-wait>
-    <h2><span class="step-no">3</span> Rechen-Training in 3 Stufen <span class="chip">8 Min</span></h2>
+    <h2><span class="step-no">4</span> Rechen-Training in 3 Stufen <span class="chip">8 Min</span></h2>
     <div id="calc2"></div>
     <p class="fb" id="fb2" aria-live="polite"></p>
     <details class="spicker" open>
@@ -142,7 +146,7 @@
 
   <!-- 4 · Kurz-Check -->
   <section class="card" id="check" data-tab="Kurz-Check" data-wait>
-    <h2><span class="step-no">4</span> Kurz-Check <span class="chip">3 Min</span></h2>
+    <h2><span class="step-no">5</span> Kurz-Check <span class="chip">3 Min</span></h2>
     <p class="lead">Vier Fragen. Hast du es verstanden? Dann wartet das Minispiel.</p>
     <div id="quiz"></div>
   </section>
@@ -157,7 +161,7 @@
 
   <!-- 5 · In Calc: Pflicht, Plus, Freiwillig – eine Aufgabe = eine Datei mit FERTIG-Feld -->
   <section class="card calc-block" id="ueben">
-    <h2><span class="step-no">5</span> Jetzt in LibreOffice Calc <span class="chip">12 Min</span></h2>
+    <h2><span class="step-no">6</span> Jetzt in LibreOffice Calc <span class="chip">12 Min</span></h2>
     <p class="lead">Jede Aufgabe ist eine eigene Datei. Oben in der Datei steht <strong>✔ FERTIG!</strong>, wenn alles stimmt. Zeig es deiner Lehrkraft.</p>
     <h3 class="sub">🎬 So geht es in Calc</h3>
     <figure class="video">
@@ -307,7 +311,7 @@ document.addEventListener("DOMContentLoaded", () => {
         run: async (h) => { h.select("C2"); h.mark(["C2", "C4"]); } },
       { say: "Mit Anführungszeichen wird die 8 zu <strong>Text</strong>. Die Summe zählt Text nicht mit – jetzt stimmt sie nicht mehr!",
         run: async (h) => { await h.wait(500); await h.type("C2", '=WENN(B2<18;"8";"10")'); h.flash(["C4"]); await h.wait(900); } },
-      { say: "Ohne Anführungszeichen stimmt die Summe wieder. WENN kann sogar <strong>rechnen</strong> – das zeigt das Beispiel unten.",
+      { say: "Ohne Anführungszeichen stimmt die Summe wieder. WENN kann sogar <strong>rechnen</strong> – das zeigt das nächste Beispiel.",
         run: async (h) => { await h.type("C2", "=WENN(B2<18;8;10)"); h.flash(["C4"]); await h.wait(600); } },
     ],
     onDone: () => Register.done("erklaerung"),
@@ -315,11 +319,14 @@ document.addEventListener("DOMContentLoaded", () => {
 
   /* ---------- 2 · Beispiel Versand ---------- */
   const fbBsp = document.getElementById("fbBsp");
+  const gesehen = new Set();
   const explain = (c, a) => {
     const m = /^([AB])([23])$/.exec(a);
     if (!m) return;
     const r = m[2], w = c.get("A" + r);
     if (typeof w !== "number") { feedback(fbBsp, T(`In A${r} steht kein Warenwert.`), "info"); return; }
+    gesehen.add(r);
+    if (gesehen.size === 2) Register.done("beispiel");   // B2 und B3 angeschaut
     const f = (x) => c.format("B2", x);
     feedback(fbBsp, `<code class="long">=WENN(A${r}&lt;29;A${r}+4,95;A${r})</code><br>` + (w < 29
       ? T(`Frage: Ist ${f(w)} unter 29 €? <strong>Ja</strong> → Dann-Teil: A${r}+4,95 = ${f(w)} + 4,95 € = <strong>${f(w + 4.95)}</strong>`)

@@ -114,21 +114,26 @@
 
   <!-- 3 · Aufgaben-Würfel -->
   <section class="card" id="wuerfel" data-tab="Würfel" data-wait>
-    <h2><span class="step-no">3</span> Aufgaben-Würfel <span class="chip">12 Min</span></h2>
+    <h2><span class="step-no">3</span> Aufgaben-Würfel <span class="chip">9 Min</span></h2>
     <div id="calc2"></div>
     <p class="fb" id="fb2" aria-live="polite"></p>
-    <h3 class="sub">Und eine Farb-Aufgabe</h3>
-    <p class="lead" id="task2f"></p>
-    <div id="calc2f"></div>
-    <div id="dlg2f"></div>
-    <p class="fb" id="fb2f" aria-live="polite"></p>
     <div class="btn-row"><button class="btn" type="button" id="neu2">🎲 Neue Aufgaben würfeln</button></div>
     <p class="note">Jedes Mal andere Zahlen und Fragen – du kannst so lange üben, wie du willst.</p>
   </section>
 
+  <!-- 4 · Farb-Aufgabe -->
+  <section class="card" id="farbe" data-tab="Farbe" data-wait>
+    <h2><span class="step-no">4</span> Und eine Farb-Aufgabe <span class="chip">3 Min</span></h2>
+    <p class="lead" id="task2f"></p>
+    <div id="calc2f"></div>
+    <div id="dlg2f"></div>
+    <p class="fb" id="fb2f" aria-live="polite"></p>
+    <div class="btn-row"><button class="btn" type="button" id="neu2f">🎲 Neue Farb-Aufgabe würfeln</button></div>
+  </section>
+
   <!-- 4 · Große Wiederholung -->
   <section class="card" id="check" data-tab="Wiederholung" data-wait>
-    <h2><span class="step-no">4</span> Große Wiederholung <span class="chip">5 Min</span></h2>
+    <h2><span class="step-no">5</span> Große Wiederholung <span class="chip">5 Min</span></h2>
     <p class="lead">Acht Fragen quer durch Klasse 9. Hast du es geschafft? Dann wartet das Minispiel.</p>
     <div id="quiz"></div>
   </section>
@@ -143,7 +148,7 @@
 
   <!-- 4 · Übungsprobe in Calc -->
   <section class="card calc-block" id="ueben">
-    <h2><span class="step-no">5</span> Übungsprobe in Calc <span class="chip">15 Min</span></h2>
+    <h2><span class="step-no">6</span> Übungsprobe in Calc <span class="chip">15 Min</span></h2>
     <p class="lead">Arbeite wie in einer echten Probe: allein und ohne Merkzettel. Jedes ✔ ist ein Punkt. Auf dem Startblatt rechnet Calc deine Punkte zusammen – und mit WENN deine Note.</p>
     <h3 class="sub"><span class="badge basis">Pflicht</span> Das machen alle</h3>
     <div class="dl">
@@ -258,7 +263,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
   /* ---------- 3 · Aufgaben-Würfel ---------- */
   let formelnFertig = false, farbeFertig = false;
-  const wuerfelFertig = () => { if (formelnFertig && farbeFertig) Register.done("wuerfel"); };
+  const wuerfelFertig = () => { if (formelnFertig) Register.done("wuerfel"); if (farbeFertig) Register.done("farbe"); };
   const rnd = (a, b) => a + Math.floor(Math.random() * (b - a + 1));
   const pick = (arr) => arr[rnd(0, arr.length - 1)];
   const eur = (x) => x.toLocaleString("de-DE", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
@@ -302,7 +307,7 @@ document.addEventListener("DOMContentLoaded", () => {
     box2.innerHTML = "";
     const order = gens.map((_, i) => i).sort(() => Math.random() - 0.5);
     Stufen(box2, document.getElementById("fb2"), order.map((i) => gens[i]()).map((L, j, all) =>
-      Object.assign(L, { done: j === all.length - 1 ? T("🏆 Alle Formel-Aufgaben geschafft! Jetzt noch die Farb-Aufgabe darunter.") : T("✔ Richtig!") })),
+      Object.assign(L, { done: j === all.length - 1 ? T("🏆 Alle Formel-Aufgaben geschafft! Weiter geht es mit der Farb-Aufgabe.") : T("✔ Richtig!") })),
       { onDone: () => { formelnFertig = true; wuerfelFertig(); } });
   };
   /* Farb-Aufgabe: bedingte Formatierung mit Zufallswerten, ein Wert liegt genau auf der Grenze */
@@ -345,7 +350,8 @@ document.addEventListener("DOMContentLoaded", () => {
         feedback(fb2f, T("Noch nicht ganz. Prüfe Bedingung und Zahl."), "hint");
       } });
   };
-  document.getElementById("neu2").addEventListener("click", () => { roll(); farbe(); });
+  document.getElementById("neu2").addEventListener("click", () => roll());
+  document.getElementById("neu2f").addEventListener("click", () => farbe());
   roll();
   farbe();
 
