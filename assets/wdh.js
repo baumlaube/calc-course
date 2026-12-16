@@ -1,6 +1,6 @@
 /* „Weißt du noch?“ – kurze Abruf-Aufgaben zu früheren Bausteinen (ohne Punkte, ohne Nachschauen).
    Drei Sorten: "tippen" (Formel/Zahl in die Mini-Tabelle), "zelle" (richtige Zelle anklicken), "wahl" (eine Antwort anklicken).
-   mode "ueben": alle Aufgaben untereinander, mehrere Versuche, „Lösung zeigen“.
+   mode "ueben": eine Aufgabe nach der anderen („Weiter“ erst nach Lösung, „Zurück“ möglich), mehrere Versuche, „Lösung zeigen“.
    mode "diagnose": eine Aufgabe nach der anderen, ein Versuch – am Ende steht, welche Bausteine man wiederholen soll.
    Benutzt MiniCalc (minicalc.js) und Kurs.feedback (kurs.js).
    Lizenz: CC BY-SA 4.0 · herrseibert.de · Erstellt von der KI Claude von Anthropic. */
@@ -221,16 +221,37 @@
     const store = window.Kurs.store;
     const mem = window.Kurs.sitzung("wdh:" + (box.id || opts.key || "1"));
     if (opts.mode !== "diagnose") {
-      let open = items.length;
-      const end = el("p", "wdh-end");
-      const evs = (mem.get() || {}).evs || [];
-      items.forEach((item, k) => renderItem(item, box, false, () => {
-        if (--open === 0) {
-          end.innerHTML = T(opts.done || "Weiter geht es mit Schritt 1.");
-          if (opts.onDone) opts.onDone();
+      // Eine Aufgabe nach der anderen (Schüler ließen sich von mehreren Aufgaben untereinander verwirren).
+      // „Weiter“ erst, wenn die Aufgabe gelöst oder die Lösung gezeigt ist; „Zurück“ zeigt die alte Aufgabe gelöst.
+      const n = items.length, st = mem.get() || {};
+      const evs = st.evs || [];
+      let fertig = !!st.fertig;
+      const show = (i) => {
+        mem.set({ evs, i, fertig });
+        box.innerHTML = "";
+        if (n > 1) box.appendChild(el("p", "wdh-step", T(`Aufgabe ${i + 1} von ${n}`)));
+        const row = el("div", "btn-row");
+        const end = el("p", "wdh-end");
+        if (i > 0) {
+          const back = el("button", "btn secondary", T("← Zurück"));
+          back.type = "button";
+          back.addEventListener("click", () => show(i - 1));
+          row.appendChild(back);
         }
-      }, { ev: evs[k], save: (ev) => { evs[k] = ev; mem.set({ evs }); } }));
-      box.appendChild(end);
+        const next = el("button", "btn", T("Weiter →"));
+        next.type = "button";
+        next.hidden = true;
+        next.addEventListener("click", () => show(i + 1));
+        renderItem(items[i], box, false, () => {
+          if (i + 1 < n) { next.hidden = false; return; }
+          end.innerHTML = T(opts.done || "Weiter geht es mit Schritt 1.");
+          if (!fertig) { fertig = true; mem.set({ evs, i, fertig }); }
+          if (opts.onDone) opts.onDone();
+        }, { ev: evs[i], save: (ev) => { evs[i] = ev; mem.set({ evs, i, fertig }); } });
+        row.appendChild(next);
+        box.append(row, end);
+      };
+      show(Number.isInteger(st.i) && st.i >= 0 && st.i < n ? st.i : 0);
       return;
     }
 
