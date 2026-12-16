@@ -13,10 +13,6 @@
  "über / unter": "peste / sub",
  "gleich / ungleich": "egal / diferit",
  "Text steht in \"Anführungszeichen\". Zahlen und Zellen ohne.": "Textul între <code>\"Anführungszeichen\"</code> (ghilimele). Numerele și celulele fără.",
- "=WENN(Frage; Dann; Sonst) – z. B. =WENN(B5>=$B$2;\"bestanden\";\"nicht bestanden\")": "<code>=WENN(Frage; Dann; Sonst)</code> (întrebare; atunci; altfel) – de exemplu <code class=\"long\">=WENN(B5&gt;=$B$2;\"bestanden\";\"nicht bestanden\")</code>",
- "Vergleiche: > größer · < kleiner · >= mindestens · <= höchstens · = gleich · <> ungleich": "Comparații: <code>&gt;</code> mai mare · <code>&lt;</code> mai mic · <code>&gt;=</code> cel puțin · <code>&lt;=</code> cel mult · <code>=</code> egal · <code>&lt;&gt;</code> diferit",
- "„ab 15“ heißt >=15, „über 15“ heißt >15.": "„de la 15” înseamnă <code>&gt;=15</code>, „peste 15” înseamnă <code>&gt;15</code>.",
- "Grenzwerte in eine eigene Zelle schreiben und mit $ festhalten.": "Scrie limitele într-o celulă proprie și fixează-le cu <code>$</code>.",
  "✔ Genau – alle drei!": "✔ Exact – toate trei!",
  "Tippe ein anderes Alter ein und klick dann die Zelle in Spalte C daneben an.": "Scrie o altă vârstă și apoi dă clic pe celula de alături din coloana C.",
  "In B{} steht kein Alter.": "În B{} nu e nicio vârstă.",
@@ -126,5 +122,15 @@
  "5 Nur das Wichtige zeigen 3 Min": "<span class=\"step-no\">5</span> Arată doar ce e important <span class=\"chip\">3 min</span>",
  "7 Jetzt in LibreOffice Calc 13 Min": "<span class=\"step-no\">7</span> Acum în LibreOffice Calc <span class=\"chip\">13 min</span>",
  "Kinokarte": "Bilet la cinema",
- "Akku-Check 2": "Verificarea bateriei 2"
+ "Akku-Check 2": "Verificarea bateriei 2",
+ "„ab 15“ → >=15": "„ab 15“ (de la 15) → <code>&gt;=15</code>",
+ "„bis 10“ → <=10": "„bis 10“ (până la 10) → <code>&lt;=10</code>",
+ "„unter 14“ → <14": "„unter 14“ (sub 14) → <code>&lt;14</code>",
+ "„gleich ja“ → =\"ja\"": "„gleich ja“ (egal cu ja) → <code>=\"ja\"</code>",
+ "Sag zuerst den Satz: Wenn der Akku in B3 unter der Grenze in B1 ist, dann „laden!“, sonst „ok“.": "Spune mai întâi propoziția: <strong>Wenn</strong> (dacă) bateria din B3 e sub limita din B1, <strong>dann</strong> (atunci) „laden!“, <strong>sonst</strong> (altfel) „ok“.",
+ "Sag zuerst den Satz: Wenn der Akku in B3 unter der Grenze in B1 ist, dann „laden!“, sonst nichts.": "Spune mai întâi propoziția: <strong>Wenn</strong> (dacă) bateria din B3 e sub limita din B1, <strong>dann</strong> (atunci) „laden!“, <strong>sonst</strong> (altfel) nimic.",
+ "Dann die Formel bauen: =WENN(Frage; Dann; Sonst)": "Apoi construiește formula: <code>=WENN(Frage; Dann; Sonst)</code> (întrebare; atunci; altfel)",
+ "„unter 20 %“ heißt <. Mia hat genau 20 % – sie ist nicht unter 20 %, also „ok“.": "„unter 20 %“ (sub 20 %) înseamnă <code>&lt;</code>. Mia are exact 20 % – nu e sub 20 %, deci „ok“.",
+ "„unter 20 %“ heißt <. Mia hat genau 20 % – sie ist nicht unter 20 %, also steht bei ihr nichts.": "„unter 20 %“ (sub 20 %) înseamnă <code>&lt;</code>. Mia are exact 20 % – nu e sub 20 %, deci la ea nu scrie nimic.",
+ "Die Grenze in B1 mit $ festhalten: $B$1. Sonst wandert sie beim Ziehen mit nach unten.": "Fixează limita din B1 cu <code>$</code>: <code>$B$1</code>. Altfel, la tragere, alunecă și ea în jos."
 }

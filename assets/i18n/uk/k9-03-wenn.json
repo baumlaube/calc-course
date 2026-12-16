@@ -11,13 +11,11 @@
  "für Zahlen": "для чисел",
  "für Text": "для тексту",
  "gleich?": "дорівнює?",
- "✔ A5=\"Bus\"": "✔ <code>A5=\"Bus\"</code>",
  "nicht gleich?": "не дорівнює?",
  "kleiner? größer?": "менше? більше?",
  "höchstens? mindestens?": "щонайбільше? щонайменше?",
  "Text steht immer in \"Anführungszeichen\". Zahlen ohne.": "Текст завжди пишуть у <code>\"Anführungszeichen\"</code> (лапках). Числа – без.",
  "WENN stellt eine Frage, auf die es nur Ja oder Nein gibt: =WENN(Frage;\"Ja\";\"Nein\")": "WENN ставить запитання, на яке є лише відповідь «так» або «ні»: <code class=\"long\">=WENN(Frage;\"Ja\";\"Nein\")</code>",
- "Beispiel: =WENN(A6=\"Katze\";\"Ja\";\"Nein\") – Steht in A6 Katze?": "Приклад: <code class=\"long\">=WENN(A6=\"Katze\";\"Ja\";\"Nein\")</code> – чи стоїть в A6 Katze (кішка)?",
  "Statt \"Ja\" und \"Nein\" darf jeder Text stehen, z. B. \"bestanden\".": "Замість <code>\"Ja\"</code> і <code>\"Nein\"</code> можна взяти будь-який текст, напр. <code>\"bestanden\"</code>.",
  "=WENN(A{}{}{};\"Ja\";\"Nein\")": "=WENN(A{}{}{};\"Ja\";\"Nein\")",
  "=WENN(A2{}{};\"Ja\";\"Nein\")": "<code class=\"long\">=WENN(A2{}{};\"Ja\";\"Nein\")</code><br>",
@@ -54,7 +52,6 @@
  "Regnet es?": "Чи йде дощ?",
  "Ist das Wetter NICHT Regen?": "Чи погода НЕ Regen (дощ)?",
  "Ist A5 leer?": "Чи A5 порожня?",
- "✔ A5<>\"Bus\"": "✔ <code>A5&lt;&gt;\"Bus\"</code>",
  "<> heißt ungleich. Bei Sonne kommt also Ja, bei Regen Nein.": "<> означає «не дорівнює». Тож при Sonne (сонце) буде Ja, при Regen – Nein.",
  "Vergleichen: = gleich · <> ungleich · < kleiner · > größer · <= höchstens · >= mindestens": "Порівняння: <code>=</code> дорівнює · <code>&lt;&gt;</code> не дорівнює · <code>&lt;</code> менше · <code>&gt;</code> більше · <code>&lt;=</code> щонайбільше · <code>&gt;=</code> щонайменше",
  "Ist das Alter": "Вік",
@@ -142,5 +139,8 @@
  "3 Formel-Baukasten 4 Min": "<span class=\"step-no\">3</span> Конструктор формули <span class=\"chip\">4 хв</span>",
  "4 Frage-Training in 4 Stufen 6 Min": "<span class=\"step-no\">4</span> Тренування запитань: 4 рівні <span class=\"chip\">6 хв</span>",
  "6 Jetzt in LibreOffice Calc 10 Min": "<span class=\"step-no\">6</span> Тепер у LibreOffice Calc <span class=\"chip\">10 хв</span>",
- "Baukasten": "Конструктор"
+ "Baukasten": "Конструктор",
+ "Beispiel: =WENN(A2=\"Bus\";\"Ja\";\"Nein\") heißt: Steht in A2 das Wort Bus? Dann Ja, sonst Nein.": "Приклад: <code class=\"long\">=WENN(A2=\"Bus\";\"Ja\";\"Nein\")</code> означає: Чи стоїть в A2 слово Bus? Тоді Ja, інакше Nein.",
+ "✔ A2=\"Bus\"": "✔ <code>A2=\"Bus\"</code>",
+ "✔ A2<>\"Bus\"": "✔ <code>A2&lt;&gt;\"Bus\"</code>"
 }

@@ -13,10 +13,6 @@
  "über / unter": "أكثر من / أقل من",
  "gleich / ungleich": "يساوي / لا يساوي",
  "Text steht in \"Anführungszeichen\". Zahlen und Zellen ohne.": "النص بين <code>\"Anführungszeichen\"</code> (علامتي تنصيص). الأرقام والخلايا بدونها.",
- "=WENN(Frage; Dann; Sonst) – z. B. =WENN(B5>=$B$2;\"bestanden\";\"nicht bestanden\")": "<code>=WENN(Frage; Dann; Sonst)</code> (سؤال؛ عندها؛ وإلا) – مثلًا <code class=\"long\">=WENN(B5&gt;=$B$2;\"bestanden\";\"nicht bestanden\")</code>",
- "Vergleiche: > größer · < kleiner · >= mindestens · <= höchstens · = gleich · <> ungleich": "المقارنات: <code>&gt;</code> أكبر · <code>&lt;</code> أصغر · <code>&gt;=</code> على الأقل · <code>&lt;=</code> على الأكثر · <code>=</code> يساوي · <code>&lt;&gt;</code> لا يساوي",
- "„ab 15“ heißt >=15, „über 15“ heißt >15.": "«ابتداءً من 15» تعني <code>&gt;=15</code>، «أكثر من 15» تعني <code>&gt;15</code>.",
- "Grenzwerte in eine eigene Zelle schreiben und mit $ festhalten.": "اكتب الحدود في خلية خاصة وثبّتها بـ <code>$</code>.",
  "✔ Genau – alle drei!": "✔ بالضبط – الثلاث كلها!",
  "Tippe ein anderes Alter ein und klick dann die Zelle in Spalte C daneben an.": "اكتب عمرًا آخر ثم انقر على الخلية المجاورة في العمود C.",
  "In B{} steht kein Alter.": "في B{} لا يوجد عمر.",
@@ -126,5 +122,15 @@
  "5 Nur das Wichtige zeigen 3 Min": "<span class=\"step-no\">5</span> أظهِر المهمّ فقط <span class=\"chip\">3 د</span>",
  "7 Jetzt in LibreOffice Calc 13 Min": "<span class=\"step-no\">7</span> الآن في LibreOffice Calc <span class=\"chip\">13 د</span>",
  "Kinokarte": "تذكرة السينما",
- "Akku-Check 2": "فحص البطارية 2"
+ "Akku-Check 2": "فحص البطارية 2",
+ "„ab 15“ → >=15": "„ab 15“ (ابتداءً من 15) → <code>&gt;=15</code>",
+ "„bis 10“ → <=10": "„bis 10“ (حتى 10) → <code>&lt;=10</code>",
+ "„unter 14“ → <14": "„unter 14“ (أقل من 14) → <code>&lt;14</code>",
+ "„gleich ja“ → =\"ja\"": "„gleich ja“ (يساوي ja) → <code>=\"ja\"</code>",
+ "Sag zuerst den Satz: Wenn der Akku in B3 unter der Grenze in B1 ist, dann „laden!“, sonst „ok“.": "قل الجملة أولًا: <strong>Wenn</strong> (إذا) كانت البطارية في B3 أقل من الحد في B1، <strong>dann</strong> (عندها) „laden!“، <strong>sonst</strong> (وإلا) „ok“.",
+ "Sag zuerst den Satz: Wenn der Akku in B3 unter der Grenze in B1 ist, dann „laden!“, sonst nichts.": "قل الجملة أولًا: <strong>Wenn</strong> (إذا) كانت البطارية في B3 أقل من الحد في B1، <strong>dann</strong> (عندها) „laden!“، <strong>sonst</strong> (وإلا) لا شيء.",
+ "Dann die Formel bauen: =WENN(Frage; Dann; Sonst)": "ثم ركّب الصيغة: <code>=WENN(Frage; Dann; Sonst)</code> (سؤال؛ عندها؛ وإلا)",
+ "„unter 20 %“ heißt <. Mia hat genau 20 % – sie ist nicht unter 20 %, also „ok“.": "„unter 20 %“ (أقل من 20 %) تعني <code>&lt;</code>. لدى ميا 20 % بالضبط – ليست أقل من 20 %، إذن „ok“.",
+ "„unter 20 %“ heißt <. Mia hat genau 20 % – sie ist nicht unter 20 %, also steht bei ihr nichts.": "„unter 20 %“ (أقل من 20 %) تعني <code>&lt;</code>. لدى ميا 20 % بالضبط – ليست أقل من 20 %، إذن لا يظهر عندها شيء.",
+ "Die Grenze in B1 mit $ festhalten: $B$1. Sonst wandert sie beim Ziehen mit nach unten.": "ثبّت الحد في B1 بـ <code>$</code>: <code>$B$1</code>. وإلا ينتقل إلى الأسفل عند السحب."
 }

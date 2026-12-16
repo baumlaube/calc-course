@@ -15,14 +15,11 @@
  "für Zahlen": "cho số",
  "für Text": "cho chữ",
  "gleich?": "bằng?",
- "✔ A5=\"Bus\"": "✔ <code>A5=\"Bus\"</code>",
  "nicht gleich?": "khác?",
- "✔ A5<>\"Bus\"": "✔ <code>A5&lt;&gt;\"Bus\"</code>",
  "kleiner? größer?": "nhỏ hơn? lớn hơn?",
  "höchstens? mindestens?": "nhiều nhất? ít nhất?",
  "Text steht immer in \"Anführungszeichen\". Zahlen ohne.": "Chữ luôn nằm trong <code>\"Anführungszeichen\"</code> (dấu ngoặc kép). Số thì không.",
  "WENN stellt eine Frage, auf die es nur Ja oder Nein gibt: =WENN(Frage;\"Ja\";\"Nein\")": "WENN đặt một câu hỏi mà chỉ có câu trả lời có hoặc không: <code class=\"long\">=WENN(Frage;\"Ja\";\"Nein\")</code>",
- "Beispiel: =WENN(A6=\"Katze\";\"Ja\";\"Nein\") – Steht in A6 Katze?": "Ví dụ: <code class=\"long\">=WENN(A6=\"Katze\";\"Ja\";\"Nein\")</code> – Trong A6 có Katze (con mèo) không?",
  "Vergleichen: = gleich · <> ungleich · < kleiner · > größer · <= höchstens · >= mindestens": "So sánh: <code>=</code> bằng · <code>&lt;&gt;</code> khác · <code>&lt;</code> nhỏ hơn · <code>&gt;</code> lớn hơn · <code>&lt;=</code> nhiều nhất · <code>&gt;=</code> ít nhất",
  "Statt \"Ja\" und \"Nein\" darf jeder Text stehen, z. B. \"bestanden\".": "Thay vì <code>\"Ja\"</code> và <code>\"Nein\"</code> có thể là bất kỳ chữ nào, ví dụ <code>\"bestanden\"</code>.",
  "Frage: Ist das Alter in A2 {} {}?": "Câu hỏi: Tuổi trong A2 có <strong>{} {}</strong> không?",
@@ -142,5 +139,8 @@
  "3 Formel-Baukasten 4 Min": "<span class=\"step-no\">3</span> Bộ ghép công thức <span class=\"chip\">4 phút</span>",
  "4 Frage-Training in 4 Stufen 6 Min": "<span class=\"step-no\">4</span> Luyện đặt câu hỏi qua 4 cấp <span class=\"chip\">6 phút</span>",
  "6 Jetzt in LibreOffice Calc 10 Min": "<span class=\"step-no\">6</span> Bây giờ trong LibreOffice Calc <span class=\"chip\">10 phút</span>",
- "Baukasten": "Bộ ghép"
+ "Baukasten": "Bộ ghép",
+ "Beispiel: =WENN(A2=\"Bus\";\"Ja\";\"Nein\") heißt: Steht in A2 das Wort Bus? Dann Ja, sonst Nein.": "Ví dụ: <code class=\"long\">=WENN(A2=\"Bus\";\"Ja\";\"Nein\")</code> nghĩa là: Trong A2 có chữ Bus không? Thì Ja, nếu không thì Nein.",
+ "✔ A2=\"Bus\"": "✔ <code>A2=\"Bus\"</code>",
+ "✔ A2<>\"Bus\"": "✔ <code>A2&lt;&gt;\"Bus\"</code>"
 }

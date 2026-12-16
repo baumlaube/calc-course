@@ -13,10 +13,6 @@
  "über / unter": "больше / меньше",
  "gleich / ungleich": "равно / не равно",
  "Text steht in \"Anführungszeichen\". Zahlen und Zellen ohne.": "Текст пишут в <code>\"Anführungszeichen\"</code> (кавычках). Числа и ячейки – без.",
- "=WENN(Frage; Dann; Sonst) – z. B. =WENN(B5>=$B$2;\"bestanden\";\"nicht bestanden\")": "<code>=WENN(Frage; Dann; Sonst)</code> (вопрос; тогда; иначе) – напр. <code class=\"long\">=WENN(B5&gt;=$B$2;\"bestanden\";\"nicht bestanden\")</code>",
- "Vergleiche: > größer · < kleiner · >= mindestens · <= höchstens · = gleich · <> ungleich": "Сравнения: <code>&gt;</code> больше · <code>&lt;</code> меньше · <code>&gt;=</code> не меньше · <code>&lt;=</code> не больше · <code>=</code> равно · <code>&lt;&gt;</code> не равно",
- "„ab 15“ heißt >=15, „über 15“ heißt >15.": "«от 15» означает <code>&gt;=15</code>, «больше 15» означает <code>&gt;15</code>.",
- "Grenzwerte in eine eigene Zelle schreiben und mit $ festhalten.": "Записывай границы в отдельную ячейку и закрепляй знаком <code>$</code>.",
  "✔ Genau – alle drei!": "✔ Именно – все три!",
  "Tippe ein anderes Alter ein und klick dann die Zelle in Spalte C daneben an.": "Введи другой возраст, а потом щёлкни по соседней ячейке в столбце C.",
  "In B{} steht kein Alter.": "В B{} нет возраста.",
@@ -126,5 +122,15 @@
  "5 Nur das Wichtige zeigen 3 Min": "<span class=\"step-no\">5</span> Показать только важное <span class=\"chip\">3 мин</span>",
  "7 Jetzt in LibreOffice Calc 13 Min": "<span class=\"step-no\">7</span> Теперь в LibreOffice Calc <span class=\"chip\">13 мин</span>",
  "Kinokarte": "Билет в кино",
- "Akku-Check 2": "Проверка батареи 2"
+ "Akku-Check 2": "Проверка батареи 2",
+ "„ab 15“ → >=15": "„ab 15“ (от 15) → <code>&gt;=15</code>",
+ "„bis 10“ → <=10": "„bis 10“ (до 10) → <code>&lt;=10</code>",
+ "„unter 14“ → <14": "„unter 14“ (меньше 14) → <code>&lt;14</code>",
+ "„gleich ja“ → =\"ja\"": "„gleich ja“ (равно ja) → <code>=\"ja\"</code>",
+ "Sag zuerst den Satz: Wenn der Akku in B3 unter der Grenze in B1 ist, dann „laden!“, sonst „ok“.": "Сначала скажи предложение: <strong>Wenn</strong> (если) заряд в B3 ниже границы в B1, <strong>dann</strong> (тогда) „laden!“, <strong>sonst</strong> (иначе) „ok“.",
+ "Sag zuerst den Satz: Wenn der Akku in B3 unter der Grenze in B1 ist, dann „laden!“, sonst nichts.": "Сначала скажи предложение: <strong>Wenn</strong> (если) заряд в B3 ниже границы в B1, <strong>dann</strong> (тогда) „laden!“, <strong>sonst</strong> (иначе) ничего.",
+ "Dann die Formel bauen: =WENN(Frage; Dann; Sonst)": "Потом построй формулу: <code>=WENN(Frage; Dann; Sonst)</code> (вопрос; тогда; иначе)",
+ "„unter 20 %“ heißt <. Mia hat genau 20 % – sie ist nicht unter 20 %, also „ok“.": "„unter 20 %“ (меньше 20 %) значит <code>&lt;</code>. У Мии ровно 20 % – это не меньше 20 %, поэтому „ok“.",
+ "„unter 20 %“ heißt <. Mia hat genau 20 % – sie ist nicht unter 20 %, also steht bei ihr nichts.": "„unter 20 %“ (меньше 20 %) значит <code>&lt;</code>. У Мии ровно 20 % – это не меньше 20 %, поэтому у неё ничего не стоит.",
+ "Die Grenze in B1 mit $ festhalten: $B$1. Sonst wandert sie beim Ziehen mit nach unten.": "Закрепи границу в B1 с помощью <code>$</code>: <code>$B$1</code>. Иначе при перетаскивании она сдвигается вниз."
 }

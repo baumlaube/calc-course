@@ -11,14 +11,11 @@
  "für Zahlen": "pour les nombres",
  "für Text": "pour le texte",
  "gleich?": "égal ?",
- "✔ A5=\"Bus\"": "✔ <code>A5=\"Bus\"</code>",
  "nicht gleich?": "différent ?",
- "✔ A5<>\"Bus\"": "✔ <code>A5&lt;&gt;\"Bus\"</code>",
  "kleiner? größer?": "plus petit ? plus grand ?",
  "höchstens? mindestens?": "au plus ? au moins ?",
  "Text steht immer in \"Anführungszeichen\". Zahlen ohne.": "Le texte se met toujours entre <code>\"Anführungszeichen\"</code> (guillemets). Les nombres, sans.",
  "WENN stellt eine Frage, auf die es nur Ja oder Nein gibt: =WENN(Frage;\"Ja\";\"Nein\")": "WENN pose une question dont la réponse est seulement oui ou non : <code class=\"long\">=WENN(Frage;\"Ja\";\"Nein\")</code>",
- "Beispiel: =WENN(A6=\"Katze\";\"Ja\";\"Nein\") – Steht in A6 Katze?": "Exemple : <code class=\"long\">=WENN(A6=\"Katze\";\"Ja\";\"Nein\")</code> – Est-ce que A6 contient Katze (chat) ?",
  "Vergleichen: = gleich · <> ungleich · < kleiner · > größer · <= höchstens · >= mindestens": "Comparer : <code>=</code> égal · <code>&lt;&gt;</code> différent · <code>&lt;</code> plus petit · <code>&gt;</code> plus grand · <code>&lt;=</code> au plus · <code>&gt;=</code> au moins",
  "Statt \"Ja\" und \"Nein\" darf jeder Text stehen, z. B. \"bestanden\".": "Au lieu de <code>\"Ja\"</code> et <code>\"Nein\"</code>, tu peux utiliser n'importe quel texte, p. ex. <code>\"bestanden\"</code>.",
  "=WENN(A{}{}{};\"Ja\";\"Nein\")": "=WENN(A{}{}{};\"Ja\";\"Nein\")",
@@ -142,5 +139,8 @@
  "3 Formel-Baukasten 4 Min": "<span class=\"step-no\">3</span> Kit de construction de formule <span class=\"chip\">4 min</span>",
  "4 Frage-Training in 4 Stufen 6 Min": "<span class=\"step-no\">4</span> Entraînement aux questions en 4 niveaux <span class=\"chip\">6 min</span>",
  "6 Jetzt in LibreOffice Calc 10 Min": "<span class=\"step-no\">6</span> Maintenant dans LibreOffice Calc <span class=\"chip\">10 min</span>",
- "Baukasten": "Kit de construction"
+ "Baukasten": "Kit de construction",
+ "Beispiel: =WENN(A2=\"Bus\";\"Ja\";\"Nein\") heißt: Steht in A2 das Wort Bus? Dann Ja, sonst Nein.": "Exemple : <code class=\"long\">=WENN(A2=\"Bus\";\"Ja\";\"Nein\")</code> veut dire : Est-ce qu'il y a le mot Bus en A2 ? Alors Ja, sinon Nein.",
+ "✔ A2=\"Bus\"": "✔ <code>A2=\"Bus\"</code>",
+ "✔ A2<>\"Bus\"": "✔ <code>A2&lt;&gt;\"Bus\"</code>"
 }

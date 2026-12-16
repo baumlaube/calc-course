@@ -11,14 +11,11 @@
  "für Zahlen": "للأرقام",
  "für Text": "للنص",
  "gleich?": "يساوي؟",
- "✔ A5=\"Bus\"": "✔ <code>A5=\"Bus\"</code>",
  "nicht gleich?": "لا يساوي؟",
- "✔ A5<>\"Bus\"": "✔ <code>A5&lt;&gt;\"Bus\"</code>",
  "kleiner? größer?": "أصغر؟ أكبر؟",
  "höchstens? mindestens?": "على الأكثر؟ على الأقل؟",
  "Text steht immer in \"Anführungszeichen\". Zahlen ohne.": "النص يُكتب دائمًا بين <code>\"Anführungszeichen\"</code> (علامتي تنصيص). الأرقام بدونها.",
  "WENN stellt eine Frage, auf die es nur Ja oder Nein gibt: =WENN(Frage;\"Ja\";\"Nein\")": "WENN تطرح سؤالًا جوابه فقط نعم أو لا: <code class=\"long\">=WENN(Frage;\"Ja\";\"Nein\")</code>",
- "Beispiel: =WENN(A6=\"Katze\";\"Ja\";\"Nein\") – Steht in A6 Katze?": "مثال: <code class=\"long\">=WENN(A6=\"Katze\";\"Ja\";\"Nein\")</code> – هل في A6 كلمة Katze (قطة)؟",
  "Vergleichen: = gleich · <> ungleich · < kleiner · > größer · <= höchstens · >= mindestens": "المقارنة: <code>=</code> يساوي · <code>&lt;&gt;</code> لا يساوي · <code>&lt;</code> أصغر · <code>&gt;</code> أكبر · <code>&lt;=</code> على الأكثر · <code>&gt;=</code> على الأقل",
  "Statt \"Ja\" und \"Nein\" darf jeder Text stehen, z. B. \"bestanden\".": "بدل <code>\"Ja\"</code> و<code>\"Nein\"</code> يمكنك استخدام أي نص، مثلًا <code>\"bestanden\"</code>.",
  "=WENN(A{}{}{};\"Ja\";\"Nein\")": "=WENN(A{}{}{};\"Ja\";\"Nein\")",
@@ -142,5 +139,8 @@
  "3 Formel-Baukasten 4 Min": "<span class=\"step-no\">3</span> مجموعة تركيب الصيغة <span class=\"chip\">4 د</span>",
  "4 Frage-Training in 4 Stufen 6 Min": "<span class=\"step-no\">4</span> تدريب الأسئلة في 4 مستويات <span class=\"chip\">6 د</span>",
  "6 Jetzt in LibreOffice Calc 10 Min": "<span class=\"step-no\">6</span> الآن في LibreOffice Calc <span class=\"chip\">10 د</span>",
- "Baukasten": "مجموعة التركيب"
+ "Baukasten": "مجموعة التركيب",
+ "Beispiel: =WENN(A2=\"Bus\";\"Ja\";\"Nein\") heißt: Steht in A2 das Wort Bus? Dann Ja, sonst Nein.": "مثال: <code class=\"long\">=WENN(A2=\"Bus\";\"Ja\";\"Nein\")</code> تعني: هل في A2 كلمة Bus؟ عندها Ja، وإلا Nein.",
+ "✔ A2=\"Bus\"": "✔ <code>A2=\"Bus\"</code>",
+ "✔ A2<>\"Bus\"": "✔ <code>A2&lt;&gt;\"Bus\"</code>"
 }

@@ -13,10 +13,6 @@
  "über / unter": "mbi / nën",
  "gleich / ungleich": "i barabartë / jo i barabartë",
  "Text steht in \"Anführungszeichen\". Zahlen und Zellen ohne.": "Teksti në <code>\"Anführungszeichen\"</code> (thonjëza). Numrat dhe qelizat pa to.",
- "=WENN(Frage; Dann; Sonst) – z. B. =WENN(B5>=$B$2;\"bestanden\";\"nicht bestanden\")": "<code>=WENN(Frage; Dann; Sonst)</code> (pyetje; atëherë; përndryshe) – p.sh. <code class=\"long\">=WENN(B5&gt;=$B$2;\"bestanden\";\"nicht bestanden\")</code>",
- "Vergleiche: > größer · < kleiner · >= mindestens · <= höchstens · = gleich · <> ungleich": "Krahasimet: <code>&gt;</code> më i madh · <code>&lt;</code> më i vogël · <code>&gt;=</code> të paktën · <code>&lt;=</code> më së shumti · <code>=</code> i barabartë · <code>&lt;&gt;</code> jo i barabartë",
- "„ab 15“ heißt >=15, „über 15“ heißt >15.": "„nga 15” do të thotë <code>&gt;=15</code>, „mbi 15” do të thotë <code>&gt;15</code>.",
- "Grenzwerte in eine eigene Zelle schreiben und mit $ festhalten.": "Shkruaji kufijtë në qelizë të veçantë dhe fiksoji me <code>$</code>.",
  "✔ Genau – alle drei!": "✔ Pikërisht – të tria!",
  "Tippe ein anderes Alter ein und klick dann die Zelle in Spalte C daneben an.": "Shkruaj një moshë tjetër dhe pastaj kliko qelizën pranë në kolonën C.",
  "In B{} steht kein Alter.": "B{} nuk ka moshë.",
@@ -126,5 +122,15 @@
  "5 Nur das Wichtige zeigen 3 Min": "<span class=\"step-no\">5</span> Trego vetëm atë që është e rëndësishme <span class=\"chip\">3 min</span>",
  "7 Jetzt in LibreOffice Calc 13 Min": "<span class=\"step-no\">7</span> Tani në LibreOffice Calc <span class=\"chip\">13 min</span>",
  "Kinokarte": "Bileta e kinemasë",
- "Akku-Check 2": "Kontrolli i baterisë 2"
+ "Akku-Check 2": "Kontrolli i baterisë 2",
+ "„ab 15“ → >=15": "„ab 15“ (nga 15) → <code>&gt;=15</code>",
+ "„bis 10“ → <=10": "„bis 10“ (deri në 10) → <code>&lt;=10</code>",
+ "„unter 14“ → <14": "„unter 14“ (nën 14) → <code>&lt;14</code>",
+ "„gleich ja“ → =\"ja\"": "„gleich ja“ (e barabartë me ja) → <code>=\"ja\"</code>",
+ "Sag zuerst den Satz: Wenn der Akku in B3 unter der Grenze in B1 ist, dann „laden!“, sonst „ok“.": "Thuaje së pari fjalinë: <strong>Wenn</strong> (nëse) bateria në B3 është nën kufirin në B1, <strong>dann</strong> (atëherë) „laden!“, <strong>sonst</strong> (përndryshe) „ok“.",
+ "Sag zuerst den Satz: Wenn der Akku in B3 unter der Grenze in B1 ist, dann „laden!“, sonst nichts.": "Thuaje së pari fjalinë: <strong>Wenn</strong> (nëse) bateria në B3 është nën kufirin në B1, <strong>dann</strong> (atëherë) „laden!“, <strong>sonst</strong> (përndryshe) asgjë.",
+ "Dann die Formel bauen: =WENN(Frage; Dann; Sonst)": "Pastaj ndërto formulën: <code>=WENN(Frage; Dann; Sonst)</code> (pyetje; atëherë; përndryshe)",
+ "„unter 20 %“ heißt <. Mia hat genau 20 % – sie ist nicht unter 20 %, also „ok“.": "„unter 20 %“ (nën 20 %) do të thotë <code>&lt;</code>. Mia ka saktësisht 20 % – nuk është nën 20 %, pra „ok“.",
+ "„unter 20 %“ heißt <. Mia hat genau 20 % – sie ist nicht unter 20 %, also steht bei ihr nichts.": "„unter 20 %“ (nën 20 %) do të thotë <code>&lt;</code>. Mia ka saktësisht 20 % – nuk është nën 20 %, pra te ajo nuk shkruhet asgjë.",
+ "Die Grenze in B1 mit $ festhalten: $B$1. Sonst wandert sie beim Ziehen mit nach unten.": "Mbaje të fiksuar kufirin në B1 me <code>$</code>: <code>$B$1</code>. Përndryshe ai lëviz poshtë kur tërheq."
 }

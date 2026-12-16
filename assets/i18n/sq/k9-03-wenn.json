@@ -11,14 +11,11 @@
  "für Zahlen": "për numra",
  "für Text": "për tekst",
  "gleich?": "i barabartë?",
- "✔ A5=\"Bus\"": "✔ <code>A5=\"Bus\"</code>",
  "nicht gleich?": "jo i barabartë?",
- "✔ A5<>\"Bus\"": "✔ <code>A5&lt;&gt;\"Bus\"</code>",
  "kleiner? größer?": "më i vogël? më i madh?",
  "höchstens? mindestens?": "më së shumti? të paktën?",
  "Text steht immer in \"Anführungszeichen\". Zahlen ohne.": "Teksti shkon gjithmonë në <code>\"Anführungszeichen\"</code> (thonjëza). Numrat pa to.",
  "WENN stellt eine Frage, auf die es nur Ja oder Nein gibt: =WENN(Frage;\"Ja\";\"Nein\")": "WENN bën një pyetje që ka vetëm përgjigjen po ose jo: <code class=\"long\">=WENN(Frage;\"Ja\";\"Nein\")</code>",
- "Beispiel: =WENN(A6=\"Katze\";\"Ja\";\"Nein\") – Steht in A6 Katze?": "Shembull: <code class=\"long\">=WENN(A6=\"Katze\";\"Ja\";\"Nein\")</code> – A ka A6 Katze (mace)?",
  "Vergleichen: = gleich · <> ungleich · < kleiner · > größer · <= höchstens · >= mindestens": "Krahaso: <code>=</code> i barabartë · <code>&lt;&gt;</code> jo i barabartë · <code>&lt;</code> më i vogël · <code>&gt;</code> më i madh · <code>&lt;=</code> më së shumti · <code>&gt;=</code> të paktën",
  "Statt \"Ja\" und \"Nein\" darf jeder Text stehen, z. B. \"bestanden\".": "Në vend të <code>\"Ja\"</code> dhe <code>\"Nein\"</code> mund të përdorësh çdo tekst, p.sh. <code>\"bestanden\"</code>.",
  "=WENN(A{}{}{};\"Ja\";\"Nein\")": "=WENN(A{}{}{};\"Ja\";\"Nein\")",
@@ -142,5 +139,8 @@
  "3 Formel-Baukasten 4 Min": "<span class=\"step-no\">3</span> Kutia e formulave <span class=\"chip\">4 min</span>",
  "4 Frage-Training in 4 Stufen 6 Min": "<span class=\"step-no\">4</span> Stërvitje pyetjesh në 4 nivele <span class=\"chip\">6 min</span>",
  "6 Jetzt in LibreOffice Calc 10 Min": "<span class=\"step-no\">6</span> Tani në LibreOffice Calc <span class=\"chip\">10 min</span>",
- "Baukasten": "Kutia"
+ "Baukasten": "Kutia",
+ "Beispiel: =WENN(A2=\"Bus\";\"Ja\";\"Nein\") heißt: Steht in A2 das Wort Bus? Dann Ja, sonst Nein.": "Shembull: <code class=\"long\">=WENN(A2=\"Bus\";\"Ja\";\"Nein\")</code> do të thotë: A shkruhet te A2 fjala Bus? Atëherë Ja, përndryshe Nein.",
+ "✔ A2=\"Bus\"": "✔ <code>A2=\"Bus\"</code>",
+ "✔ A2<>\"Bus\"": "✔ <code>A2&lt;&gt;\"Bus\"</code>"
 }

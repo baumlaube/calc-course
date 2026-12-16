@@ -13,10 +13,6 @@
  "über / unter": "plus de / moins de",
  "gleich / ungleich": "égal / différent",
  "Text steht in \"Anführungszeichen\". Zahlen und Zellen ohne.": "Le texte se met entre <code>\"Anführungszeichen\"</code> (guillemets). Les nombres et les cellules, sans.",
- "=WENN(Frage; Dann; Sonst) – z. B. =WENN(B5>=$B$2;\"bestanden\";\"nicht bestanden\")": "<code>=WENN(Frage; Dann; Sonst)</code> (question ; alors ; sinon) – p. ex. <code class=\"long\">=WENN(B5&gt;=$B$2;\"bestanden\";\"nicht bestanden\")</code>",
- "Vergleiche: > größer · < kleiner · >= mindestens · <= höchstens · = gleich · <> ungleich": "Comparaisons : <code>&gt;</code> plus grand · <code>&lt;</code> plus petit · <code>&gt;=</code> au moins · <code>&lt;=</code> au plus · <code>=</code> égal · <code>&lt;&gt;</code> différent",
- "„ab 15“ heißt >=15, „über 15“ heißt >15.": "« à partir de 15 » veut dire <code>&gt;=15</code>, « plus de 15 » veut dire <code>&gt;15</code>.",
- "Grenzwerte in eine eigene Zelle schreiben und mit $ festhalten.": "Écris les limites dans leur propre cellule et fixe-les avec <code>$</code>.",
  "✔ Genau – alle drei!": "✔ Exactement – les trois !",
  "Tippe ein anderes Alter ein und klick dann die Zelle in Spalte C daneben an.": "Tape un autre âge, puis clique sur la cellule voisine dans la colonne C.",
  "In B{} steht kein Alter.": "B{} ne contient pas d'âge.",
@@ -126,5 +122,15 @@
  "5 Nur das Wichtige zeigen 3 Min": "<span class=\"step-no\">5</span> Montrer seulement l'important <span class=\"chip\">3 min</span>",
  "7 Jetzt in LibreOffice Calc 13 Min": "<span class=\"step-no\">7</span> Maintenant dans LibreOffice Calc <span class=\"chip\">13 min</span>",
  "Kinokarte": "Billet de cinéma",
- "Akku-Check 2": "Contrôle de batterie 2"
+ "Akku-Check 2": "Contrôle de batterie 2",
+ "„ab 15“ → >=15": "„ab 15“ (à partir de 15) → <code>&gt;=15</code>",
+ "„bis 10“ → <=10": "„bis 10“ (jusqu'à 10) → <code>&lt;=10</code>",
+ "„unter 14“ → <14": "„unter 14“ (moins de 14) → <code>&lt;14</code>",
+ "„gleich ja“ → =\"ja\"": "„gleich ja“ (égal à ja) → <code>=\"ja\"</code>",
+ "Sag zuerst den Satz: Wenn der Akku in B3 unter der Grenze in B1 ist, dann „laden!“, sonst „ok“.": "Dis d'abord la phrase : <strong>Wenn</strong> (si) la batterie en B3 est sous la limite en B1, <strong>dann</strong> (alors) „laden!“, <strong>sonst</strong> (sinon) „ok“.",
+ "Sag zuerst den Satz: Wenn der Akku in B3 unter der Grenze in B1 ist, dann „laden!“, sonst nichts.": "Dis d'abord la phrase : <strong>Wenn</strong> (si) la batterie en B3 est sous la limite en B1, <strong>dann</strong> (alors) „laden!“, <strong>sonst</strong> (sinon) rien.",
+ "Dann die Formel bauen: =WENN(Frage; Dann; Sonst)": "Ensuite, construis la formule : <code>=WENN(Frage; Dann; Sonst)</code> (question ; alors ; sinon)",
+ "„unter 20 %“ heißt <. Mia hat genau 20 % – sie ist nicht unter 20 %, also „ok“.": "„unter 20 %“ (moins de 20 %) veut dire <code>&lt;</code>. Mia a exactement 20 % – elle n'est pas sous 20 %, donc „ok“.",
+ "„unter 20 %“ heißt <. Mia hat genau 20 % – sie ist nicht unter 20 %, also steht bei ihr nichts.": "„unter 20 %“ (moins de 20 %) veut dire <code>&lt;</code>. Mia a exactement 20 % – elle n'est pas sous 20 %, donc rien ne s'affiche pour elle.",
+ "Die Grenze in B1 mit $ festhalten: $B$1. Sonst wandert sie beim Ziehen mit nach unten.": "Bloque la limite en B1 avec <code>$</code> : <code>$B$1</code>. Sinon, elle descend aussi quand tu tires."
 }

@@ -11,14 +11,11 @@
  "für Zahlen": "pentru numere",
  "für Text": "pentru text",
  "gleich?": "egal?",
- "✔ A5=\"Bus\"": "✔ <code>A5=\"Bus\"</code>",
  "nicht gleich?": "diferit?",
- "✔ A5<>\"Bus\"": "✔ <code>A5&lt;&gt;\"Bus\"</code>",
  "kleiner? größer?": "mai mic? mai mare?",
  "höchstens? mindestens?": "cel mult? cel puțin?",
  "Text steht immer in \"Anführungszeichen\". Zahlen ohne.": "Textul stă mereu între <code>\"Anführungszeichen\"</code> (ghilimele). Numerele fără.",
  "WENN stellt eine Frage, auf die es nur Ja oder Nein gibt: =WENN(Frage;\"Ja\";\"Nein\")": "WENN pune o întrebare care are doar răspunsul da sau nu: <code class=\"long\">=WENN(Frage;\"Ja\";\"Nein\")</code>",
- "Beispiel: =WENN(A6=\"Katze\";\"Ja\";\"Nein\") – Steht in A6 Katze?": "Exemplu: <code class=\"long\">=WENN(A6=\"Katze\";\"Ja\";\"Nein\")</code> – În A6 e Katze (pisică)?",
  "Vergleichen: = gleich · <> ungleich · < kleiner · > größer · <= höchstens · >= mindestens": "Comparare: <code>=</code> egal · <code>&lt;&gt;</code> diferit · <code>&lt;</code> mai mic · <code>&gt;</code> mai mare · <code>&lt;=</code> cel mult · <code>&gt;=</code> cel puțin",
  "Statt \"Ja\" und \"Nein\" darf jeder Text stehen, z. B. \"bestanden\".": "În loc de <code>\"Ja\"</code> și <code>\"Nein\"</code> poți folosi orice text, de exemplu <code>\"bestanden\"</code>.",
  "=WENN(A{}{}{};\"Ja\";\"Nein\")": "=WENN(A{}{}{};\"Ja\";\"Nein\")",
@@ -142,5 +139,8 @@
  "3 Formel-Baukasten 4 Min": "<span class=\"step-no\">3</span> Trusa de formule <span class=\"chip\">4 min</span>",
  "4 Frage-Training in 4 Stufen 6 Min": "<span class=\"step-no\">4</span> Antrenament cu întrebări în 4 niveluri <span class=\"chip\">6 min</span>",
  "6 Jetzt in LibreOffice Calc 10 Min": "<span class=\"step-no\">6</span> Acum în LibreOffice Calc <span class=\"chip\">10 min</span>",
- "Baukasten": "Trusa"
+ "Baukasten": "Trusa",
+ "Beispiel: =WENN(A2=\"Bus\";\"Ja\";\"Nein\") heißt: Steht in A2 das Wort Bus? Dann Ja, sonst Nein.": "Exemplu: <code class=\"long\">=WENN(A2=\"Bus\";\"Ja\";\"Nein\")</code> înseamnă: Scrie în A2 cuvântul Bus? Atunci Ja, altfel Nein.",
+ "✔ A2=\"Bus\"": "✔ <code>A2=\"Bus\"</code>",
+ "✔ A2<>\"Bus\"": "✔ <code>A2&lt;&gt;\"Bus\"</code>"
 }

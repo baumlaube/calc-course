@@ -13,10 +13,6 @@
  "über / unter": "powyżej / poniżej",
  "gleich / ungleich": "równe / różne",
  "Text steht in \"Anführungszeichen\". Zahlen und Zellen ohne.": "Tekst w <code>\"Anführungszeichen\"</code> (cudzysłów). Liczby i komórki bez.",
- "=WENN(Frage; Dann; Sonst) – z. B. =WENN(B5>=$B$2;\"bestanden\";\"nicht bestanden\")": "<code>=WENN(Frage; Dann; Sonst)</code> (pytanie; wtedy; w przeciwnym razie) – np. <code class=\"long\">=WENN(B5&gt;=$B$2;\"bestanden\";\"nicht bestanden\")</code>",
- "Vergleiche: > größer · < kleiner · >= mindestens · <= höchstens · = gleich · <> ungleich": "Porównania: <code>&gt;</code> większe · <code>&lt;</code> mniejsze · <code>&gt;=</code> co najmniej · <code>&lt;=</code> najwyżej · <code>=</code> równe · <code>&lt;&gt;</code> różne",
- "„ab 15“ heißt >=15, „über 15“ heißt >15.": "„od 15” znaczy <code>&gt;=15</code>, „powyżej 15” znaczy <code>&gt;15</code>.",
- "Grenzwerte in eine eigene Zelle schreiben und mit $ festhalten.": "Wpisuj progi do własnej komórki i unieruchamiaj je za pomocą <code>$</code>.",
  "✔ Genau – alle drei!": "✔ Dokładnie – wszystkie trzy!",
  "Tippe ein anderes Alter ein und klick dann die Zelle in Spalte C daneben an.": "Wpisz inny wiek, a potem kliknij komórkę obok w kolumnie C.",
  "In B{} steht kein Alter.": "W B{} nie ma wieku.",
@@ -126,5 +122,15 @@
  "5 Nur das Wichtige zeigen 3 Min": "<span class=\"step-no\">5</span> Pokaż tylko to, co ważne <span class=\"chip\">3 min</span>",
  "7 Jetzt in LibreOffice Calc 13 Min": "<span class=\"step-no\">7</span> Teraz w LibreOffice Calc <span class=\"chip\">13 min</span>",
  "Kinokarte": "Bilet do kina",
- "Akku-Check 2": "Sprawdzanie baterii 2"
+ "Akku-Check 2": "Sprawdzanie baterii 2",
+ "„ab 15“ → >=15": "„ab 15“ (od 15) → <code>&gt;=15</code>",
+ "„bis 10“ → <=10": "„bis 10“ (do 10) → <code>&lt;=10</code>",
+ "„unter 14“ → <14": "„unter 14“ (poniżej 14) → <code>&lt;14</code>",
+ "„gleich ja“ → =\"ja\"": "„gleich ja“ (równe ja) → <code>=\"ja\"</code>",
+ "Sag zuerst den Satz: Wenn der Akku in B3 unter der Grenze in B1 ist, dann „laden!“, sonst „ok“.": "Najpierw powiedz zdanie: <strong>Wenn</strong> (jeśli) bateria w B3 jest poniżej progu w B1, <strong>dann</strong> (wtedy) „laden!“, <strong>sonst</strong> (w przeciwnym razie) „ok“.",
+ "Sag zuerst den Satz: Wenn der Akku in B3 unter der Grenze in B1 ist, dann „laden!“, sonst nichts.": "Najpierw powiedz zdanie: <strong>Wenn</strong> (jeśli) bateria w B3 jest poniżej progu w B1, <strong>dann</strong> (wtedy) „laden!“, <strong>sonst</strong> (w przeciwnym razie) nic.",
+ "Dann die Formel bauen: =WENN(Frage; Dann; Sonst)": "Potem zbuduj formułę: <code>=WENN(Frage; Dann; Sonst)</code> (pytanie; wtedy; w przeciwnym razie)",
+ "„unter 20 %“ heißt <. Mia hat genau 20 % – sie ist nicht unter 20 %, also „ok“.": "„unter 20 %“ (poniżej 20 %) znaczy <code>&lt;</code>. Mia ma dokładnie 20 % – to nie jest poniżej 20 %, więc „ok“.",
+ "„unter 20 %“ heißt <. Mia hat genau 20 % – sie ist nicht unter 20 %, also steht bei ihr nichts.": "„unter 20 %“ (poniżej 20 %) znaczy <code>&lt;</code>. Mia ma dokładnie 20 % – to nie jest poniżej 20 %, więc u niej nic nie stoi.",
+ "Die Grenze in B1 mit $ festhalten: $B$1. Sonst wandert sie beim Ziehen mit nach unten.": "Zablokuj próg w B1 za pomocą <code>$</code>: <code>$B$1</code>. Inaczej przy przeciąganiu przesuwa się w dół."
 }

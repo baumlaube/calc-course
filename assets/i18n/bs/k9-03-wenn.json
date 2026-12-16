@@ -11,13 +11,10 @@
  "für Zahlen": "za brojeve",
  "für Text": "za tekst",
  "gleich?": "jednako?",
- "✔ A5=\"Bus\"": "✔ <code>A5=\"Bus\"</code>",
  "nicht gleich?": "nije jednako?",
- "✔ A5<>\"Bus\"": "✔ <code>A5&lt;&gt;\"Bus\"</code>",
  "kleiner? größer?": "manje? veće?",
  "höchstens? mindestens?": "najviše? najmanje?",
  "WENN stellt eine Frage, auf die es nur Ja oder Nein gibt: =WENN(Frage;\"Ja\";\"Nein\")": "WENN postavlja pitanje na koje postoji samo da ili ne: <code class=\"long\">=WENN(Frage;\"Ja\";\"Nein\")</code>",
- "Beispiel: =WENN(A6=\"Katze\";\"Ja\";\"Nein\") – Steht in A6 Katze?": "Primjer: <code class=\"long\">=WENN(A6=\"Katze\";\"Ja\";\"Nein\")</code> – stoji li u A6 Katze (mačka)?",
  "Vergleichen: = gleich · <> ungleich · < kleiner · > größer · <= höchstens · >= mindestens": "Poređenje: <code>=</code> jednako · <code>&lt;&gt;</code> nije jednako · <code>&lt;</code> manje · <code>&gt;</code> veće · <code>&lt;=</code> najviše · <code>&gt;=</code> najmanje",
  "Statt \"Ja\" und \"Nein\" darf jeder Text stehen, z. B. \"bestanden\".": "Umjesto <code>\"Ja\"</code> i <code>\"Nein\"</code> smije stajati bilo koji tekst, npr. <code>\"bestanden\"</code>.",
  "=WENN(A{}{}{};\"Ja\";\"Nein\")": "=WENN(A{}{}{};\"Ja\";\"Nein\")",
@@ -129,5 +126,8 @@
  "3 Formel-Baukasten 4 Min": "<span class=\"step-no\">3</span> Kutija za slaganje formula <span class=\"chip\">4 min</span>",
  "4 Frage-Training in 4 Stufen 6 Min": "<span class=\"step-no\">4</span> Trening pitanja u 4 nivoa <span class=\"chip\">6 min</span>",
  "6 Jetzt in LibreOffice Calc 10 Min": "<span class=\"step-no\">6</span> Sada u LibreOffice Calcu <span class=\"chip\">10 min</span>",
- "Baukasten": "Kutija za slaganje"
+ "Baukasten": "Kutija za slaganje",
+ "Beispiel: =WENN(A2=\"Bus\";\"Ja\";\"Nein\") heißt: Steht in A2 das Wort Bus? Dann Ja, sonst Nein.": "Primjer: <code class=\"long\">=WENN(A2=\"Bus\";\"Ja\";\"Nein\")</code> znači: Piše li u A2 riječ Bus? Onda Ja, inače Nein.",
+ "✔ A2=\"Bus\"": "✔ <code>A2=\"Bus\"</code>",
+ "✔ A2<>\"Bus\"": "✔ <code>A2&lt;&gt;\"Bus\"</code>"
 }

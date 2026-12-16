@@ -11,13 +11,11 @@
  "für Zahlen": "for numbers",
  "für Text": "for text",
  "gleich?": "equal?",
- "✔ A5=\"Bus\"": "✔ <code>A5=\"Bus\"</code>",
  "nicht gleich?": "not equal?",
  "kleiner? größer?": "less? greater?",
  "höchstens? mindestens?": "at most? at least?",
  "Text steht immer in \"Anführungszeichen\". Zahlen ohne.": "Text always goes in <code>\"Anführungszeichen\"</code> (quotation marks). Numbers without.",
  "WENN stellt eine Frage, auf die es nur Ja oder Nein gibt: =WENN(Frage;\"Ja\";\"Nein\")": "WENN asks a question that only has the answer yes or no: <code class=\"long\">=WENN(Frage;\"Ja\";\"Nein\")</code>",
- "Beispiel: =WENN(A6=\"Katze\";\"Ja\";\"Nein\") – Steht in A6 Katze?": "Example: <code class=\"long\">=WENN(A6=\"Katze\";\"Ja\";\"Nein\")</code> – Does A6 contain Katze (cat)?",
  "Statt \"Ja\" und \"Nein\" darf jeder Text stehen, z. B. \"bestanden\".": "Instead of <code>\"Ja\"</code> and <code>\"Nein\"</code> you can use any text, e.g. <code>\"bestanden\"</code>.",
  "=WENN(A{}{}{};\"Ja\";\"Nein\")": "=WENN(A{}{}{};\"Ja\";\"Nein\")",
  "=WENN(A2{}{};\"Ja\";\"Nein\")": "<code class=\"long\">=WENN(A2{}{};\"Ja\";\"Nein\")</code><br>",
@@ -54,7 +52,6 @@
  "Regnet es?": "Is it raining?",
  "Ist das Wetter NICHT Regen?": "Is the weather NOT Regen (rain)?",
  "Ist A5 leer?": "Is A5 empty?",
- "✔ A5<>\"Bus\"": "✔ <code>A5&lt;&gt;\"Bus\"</code>",
  "<> heißt ungleich. Bei Sonne kommt also Ja, bei Regen Nein.": "<> means not equal. So with Sonne (sun) you get Ja, with Regen Nein.",
  "Vergleichen: = gleich · <> ungleich · < kleiner · > größer · <= höchstens · >= mindestens": "Compare: <code>=</code> equal · <code>&lt;&gt;</code> not equal · <code>&lt;</code> less · <code>&gt;</code> greater · <code>&lt;=</code> at most · <code>&gt;=</code> at least",
  "Ist das Alter": "Is the age",
@@ -142,5 +139,8 @@
  "3 Formel-Baukasten 4 Min": "<span class=\"step-no\">3</span> Formula building kit <span class=\"chip\">4 min</span>",
  "4 Frage-Training in 4 Stufen 6 Min": "<span class=\"step-no\">4</span> Question training in 4 levels <span class=\"chip\">6 min</span>",
  "6 Jetzt in LibreOffice Calc 10 Min": "<span class=\"step-no\">6</span> Now in LibreOffice Calc <span class=\"chip\">10 min</span>",
- "Baukasten": "Building kit"
+ "Baukasten": "Building kit",
+ "Beispiel: =WENN(A2=\"Bus\";\"Ja\";\"Nein\") heißt: Steht in A2 das Wort Bus? Dann Ja, sonst Nein.": "Example: <code class=\"long\">=WENN(A2=\"Bus\";\"Ja\";\"Nein\")</code> means: Does A2 contain the word Bus? Then Ja, otherwise Nein.",
+ "✔ A2=\"Bus\"": "✔ <code>A2=\"Bus\"</code>",
+ "✔ A2<>\"Bus\"": "✔ <code>A2&lt;&gt;\"Bus\"</code>"
 }

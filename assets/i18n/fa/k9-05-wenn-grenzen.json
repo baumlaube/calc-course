@@ -13,10 +13,6 @@
  "über / unter": "بیشتر از / کمتر از",
  "gleich / ungleich": "مساوی / نامساوی",
  "Text steht in \"Anführungszeichen\". Zahlen und Zellen ohne.": "متن داخل <code>\"Anführungszeichen\"</code> (گیومه). عددها و خانه‌ها بدون آن.",
- "=WENN(Frage; Dann; Sonst) – z. B. =WENN(B5>=$B$2;\"bestanden\";\"nicht bestanden\")": "<code>=WENN(Frage; Dann; Sonst)</code> (سؤال؛ آنگاه؛ وگرنه) – مثلاً <code class=\"long\">=WENN(B5&gt;=$B$2;\"bestanden\";\"nicht bestanden\")</code>",
- "Vergleiche: > größer · < kleiner · >= mindestens · <= höchstens · = gleich · <> ungleich": "مقایسه‌ها: <code>&gt;</code> بزرگ‌تر · <code>&lt;</code> کوچک‌تر · <code>&gt;=</code> حداقل · <code>&lt;=</code> حداکثر · <code>=</code> مساوی · <code>&lt;&gt;</code> نامساوی",
- "„ab 15“ heißt >=15, „über 15“ heißt >15.": "«از 15» یعنی <code>&gt;=15</code>، «بیشتر از 15» یعنی <code>&gt;15</code>.",
- "Grenzwerte in eine eigene Zelle schreiben und mit $ festhalten.": "مرزها را در خانهٔ خودشان بنویس و با <code>$</code> ثابت کن.",
  "✔ Genau – alle drei!": "✔ دقیقاً – هر سه!",
  "Tippe ein anderes Alter ein und klick dann die Zelle in Spalte C daneben an.": "یک سن دیگر بنویس و بعد روی خانهٔ کنارش در ستون C کلیک کن.",
  "In B{} steht kein Alter.": "در B{} سنی نیست.",
@@ -126,5 +122,15 @@
  "5 Nur das Wichtige zeigen 3 Min": "<span class=\"step-no\">5</span> فقط چیزهای مهم را نشان بده <span class=\"chip\">3 دقیقه</span>",
  "7 Jetzt in LibreOffice Calc 13 Min": "<span class=\"step-no\">7</span> حالا در LibreOffice Calc <span class=\"chip\">13 دقیقه</span>",
  "Kinokarte": "بلیت سینما",
- "Akku-Check 2": "بررسی باتری 2"
+ "Akku-Check 2": "بررسی باتری 2",
+ "„ab 15“ → >=15": "„ab 15“ (از 15) → <code>&gt;=15</code>",
+ "„bis 10“ → <=10": "„bis 10“ (تا 10) → <code>&lt;=10</code>",
+ "„unter 14“ → <14": "„unter 14“ (کمتر از 14) → <code>&lt;14</code>",
+ "„gleich ja“ → =\"ja\"": "„gleich ja“ (برابر با ja) → <code>=\"ja\"</code>",
+ "Sag zuerst den Satz: Wenn der Akku in B3 unter der Grenze in B1 ist, dann „laden!“, sonst „ok“.": "اول جمله را بگو: <strong>Wenn</strong> (اگر) شارژ در B3 کمتر از مرز در B1 باشد، <strong>dann</strong> (آنگاه) „laden!“، <strong>sonst</strong> (وگرنه) „ok“.",
+ "Sag zuerst den Satz: Wenn der Akku in B3 unter der Grenze in B1 ist, dann „laden!“, sonst nichts.": "اول جمله را بگو: <strong>Wenn</strong> (اگر) شارژ در B3 کمتر از مرز در B1 باشد، <strong>dann</strong> (آنگاه) „laden!“، <strong>sonst</strong> (وگرنه) هیچ چیز.",
+ "Dann die Formel bauen: =WENN(Frage; Dann; Sonst)": "بعد فرمول را بساز: <code>=WENN(Frage; Dann; Sonst)</code> (سؤال؛ آنگاه؛ وگرنه)",
+ "„unter 20 %“ heißt <. Mia hat genau 20 % – sie ist nicht unter 20 %, also „ok“.": "„unter 20 %“ (کمتر از 20 %) یعنی <code>&lt;</code>. میا دقیقاً 20 % دارد – کمتر از 20 % نیست، پس „ok“.",
+ "„unter 20 %“ heißt <. Mia hat genau 20 % – sie ist nicht unter 20 %, also steht bei ihr nichts.": "„unter 20 %“ (کمتر از 20 %) یعنی <code>&lt;</code>. میا دقیقاً 20 % دارد – کمتر از 20 % نیست، پس جلوی او چیزی نوشته نمی‌شود.",
+ "Die Grenze in B1 mit $ festhalten: $B$1. Sonst wandert sie beim Ziehen mit nach unten.": "مرز در B1 را با <code>$</code> ثابت کن: <code>$B$1</code>. وگرنه هنگام کشیدن به پایین می‌رود."
 }

@@ -13,10 +13,6 @@
  "über / unter": "iznad / ispod",
  "gleich / ungleich": "jednako / nije jednako",
  "Text steht in \"Anführungszeichen\". Zahlen und Zellen ohne.": "Tekst stoji pod navodnicima: <code>\"Anführungszeichen\"</code>. Brojevi i ćelije bez.",
- "=WENN(Frage; Dann; Sonst) – z. B. =WENN(B5>=$B$2;\"bestanden\";\"nicht bestanden\")": "<code>=WENN(Frage; Dann; Sonst)</code> (pitanje; onda; inače) – npr. <code class=\"long\">=WENN(B5&gt;=$B$2;\"bestanden\";\"nicht bestanden\")</code>",
- "Vergleiche: > größer · < kleiner · >= mindestens · <= höchstens · = gleich · <> ungleich": "Poređenja: <code>&gt;</code> veće · <code>&lt;</code> manje · <code>&gt;=</code> najmanje · <code>&lt;=</code> najviše · <code>=</code> jednako · <code>&lt;&gt;</code> nije jednako",
- "„ab 15“ heißt >=15, „über 15“ heißt >15.": "„od 15“ znači <code>&gt;=15</code>, „iznad 15“ znači <code>&gt;15</code>.",
- "Grenzwerte in eine eigene Zelle schreiben und mit $ festhalten.": "Granične vrijednosti piši u vlastitu ćeliju i zadrži ih sa <code>$</code>.",
  "ODS Üben: Wochenlohnk9-05-wenn-grenzen-mehr-wochenlohn.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: sedmična plata</strong><small>k9-05-wenn-grenzen-mehr-wochenlohn.ods</small></span>",
  "ODS ★ Expedition: UNDk9-05-wenn-grenzen-expedition.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>★ Expedition: UND</strong><small>k9-05-wenn-grenzen-expedition.ods</small></span>",
  "✔ Genau – alle drei!": "✔ Tako je – sve tri!",
@@ -125,5 +121,15 @@
  "5 Nur das Wichtige zeigen 3 Min": "<span class=\"step-no\">5</span> Pokaži samo ono što je važno <span class=\"chip\">3 min</span>",
  "7 Jetzt in LibreOffice Calc 13 Min": "<span class=\"step-no\">7</span> Sada u LibreOffice Calcu <span class=\"chip\">13 min</span>",
  "Kinokarte": "Karta za kino",
- "Akku-Check 2": "Provjera baterije 2"
+ "Akku-Check 2": "Provjera baterije 2",
+ "„ab 15“ → >=15": "„ab 15“ (od 15) → <code>&gt;=15</code>",
+ "„bis 10“ → <=10": "„bis 10“ (do 10) → <code>&lt;=10</code>",
+ "„unter 14“ → <14": "„unter 14“ (ispod 14) → <code>&lt;14</code>",
+ "„gleich ja“ → =\"ja\"": "„gleich ja“ (jednako ja) → <code>=\"ja\"</code>",
+ "Sag zuerst den Satz: Wenn der Akku in B3 unter der Grenze in B1 ist, dann „laden!“, sonst „ok“.": "Prvo izgovori rečenicu: <strong>Wenn</strong> (ako) je baterija u B3 ispod granice u B1, <strong>dann</strong> (onda) „laden!“, <strong>sonst</strong> (inače) „ok“.",
+ "Sag zuerst den Satz: Wenn der Akku in B3 unter der Grenze in B1 ist, dann „laden!“, sonst nichts.": "Prvo izgovori rečenicu: <strong>Wenn</strong> (ako) je baterija u B3 ispod granice u B1, <strong>dann</strong> (onda) „laden!“, <strong>sonst</strong> (inače) ništa.",
+ "Dann die Formel bauen: =WENN(Frage; Dann; Sonst)": "Onda sastavi formulu: <code>=WENN(Frage; Dann; Sonst)</code> (pitanje; onda; inače)",
+ "„unter 20 %“ heißt <. Mia hat genau 20 % – sie ist nicht unter 20 %, also „ok“.": "„unter 20 %“ (ispod 20 %) znači <code>&lt;</code>. Mia ima tačno 20 % – nije ispod 20 %, dakle „ok“.",
+ "„unter 20 %“ heißt <. Mia hat genau 20 % – sie ist nicht unter 20 %, also steht bei ihr nichts.": "„unter 20 %“ (ispod 20 %) znači <code>&lt;</code>. Mia ima tačno 20 % – nije ispod 20 %, dakle kod nje ne piše ništa.",
+ "Die Grenze in B1 mit $ festhalten: $B$1. Sonst wandert sie beim Ziehen mit nach unten.": "Učvrsti granicu u B1 sa <code>$</code>: <code>$B$1</code>. Inače i ona ide nadolje pri povlačenju."
 }

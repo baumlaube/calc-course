@@ -11,14 +11,11 @@
  "für Zahlen": "sayılar için",
  "für Text": "metin için",
  "gleich?": "eşit mi?",
- "✔ A5=\"Bus\"": "✔ <code>A5=\"Bus\"</code>",
  "nicht gleich?": "eşit değil mi?",
- "✔ A5<>\"Bus\"": "✔ <code>A5&lt;&gt;\"Bus\"</code>",
  "kleiner? größer?": "küçük mü? büyük mü?",
  "höchstens? mindestens?": "en fazla mı? en az mı?",
  "Text steht immer in \"Anführungszeichen\". Zahlen ohne.": "Metin her zaman <code>\"Anführungszeichen\"</code> (tırnak işaretleri) içine yazılır. Sayılar tırnaksız.",
  "WENN stellt eine Frage, auf die es nur Ja oder Nein gibt: =WENN(Frage;\"Ja\";\"Nein\")": "WENN sadece evet veya hayır cevabı olan bir soru sorar: <code class=\"long\">=WENN(Frage;\"Ja\";\"Nein\")</code>",
- "Beispiel: =WENN(A6=\"Katze\";\"Ja\";\"Nein\") – Steht in A6 Katze?": "Örnek: <code class=\"long\">=WENN(A6=\"Katze\";\"Ja\";\"Nein\")</code> – A6'da Katze (kedi) var mı?",
  "Vergleichen: = gleich · <> ungleich · < kleiner · > größer · <= höchstens · >= mindestens": "Karşılaştır: <code>=</code> eşit · <code>&lt;&gt;</code> eşit değil · <code>&lt;</code> küçük · <code>&gt;</code> büyük · <code>&lt;=</code> en fazla · <code>&gt;=</code> en az",
  "Statt \"Ja\" und \"Nein\" darf jeder Text stehen, z. B. \"bestanden\".": "<code>\"Ja\"</code> ve <code>\"Nein\"</code> yerine istediğin metni kullanabilirsin, örneğin <code>\"bestanden\"</code>.",
  "=WENN(A{}{}{};\"Ja\";\"Nein\")": "=WENN(A{}{}{};\"Ja\";\"Nein\")",
@@ -142,5 +139,8 @@
  "3 Formel-Baukasten 4 Min": "<span class=\"step-no\">3</span> Formül yapım seti <span class=\"chip\">4 dk</span>",
  "4 Frage-Training in 4 Stufen 6 Min": "<span class=\"step-no\">4</span> 4 seviyede soru antrenmanı <span class=\"chip\">6 dk</span>",
  "6 Jetzt in LibreOffice Calc 10 Min": "<span class=\"step-no\">6</span> Şimdi LibreOffice Calc'ta <span class=\"chip\">10 dk</span>",
- "Baukasten": "Yapım seti"
+ "Baukasten": "Yapım seti",
+ "Beispiel: =WENN(A2=\"Bus\";\"Ja\";\"Nein\") heißt: Steht in A2 das Wort Bus? Dann Ja, sonst Nein.": "Örnek: <code class=\"long\">=WENN(A2=\"Bus\";\"Ja\";\"Nein\")</code> şu demek: A2'de Bus kelimesi mi yazıyor? Öyleyse Ja, değilse Nein.",
+ "✔ A2=\"Bus\"": "✔ <code>A2=\"Bus\"</code>",
+ "✔ A2<>\"Bus\"": "✔ <code>A2&lt;&gt;\"Bus\"</code>"
 }

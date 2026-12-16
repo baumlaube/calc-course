@@ -11,14 +11,11 @@
  "für Zahlen": "para números",
  "für Text": "para texto",
  "gleich?": "¿igual?",
- "✔ A5=\"Bus\"": "✔ <code>A5=\"Bus\"</code>",
  "nicht gleich?": "¿distinto?",
- "✔ A5<>\"Bus\"": "✔ <code>A5&lt;&gt;\"Bus\"</code>",
  "kleiner? größer?": "¿menor? ¿mayor?",
  "höchstens? mindestens?": "¿como máximo? ¿como mínimo?",
  "Text steht immer in \"Anführungszeichen\". Zahlen ohne.": "El texto va siempre entre <code>\"Anführungszeichen\"</code> (comillas). Los números, sin ellas.",
  "WENN stellt eine Frage, auf die es nur Ja oder Nein gibt: =WENN(Frage;\"Ja\";\"Nein\")": "WENN hace una pregunta que solo tiene respuesta sí o no: <code class=\"long\">=WENN(Frage;\"Ja\";\"Nein\")</code>",
- "Beispiel: =WENN(A6=\"Katze\";\"Ja\";\"Nein\") – Steht in A6 Katze?": "Ejemplo: <code class=\"long\">=WENN(A6=\"Katze\";\"Ja\";\"Nein\")</code> – ¿contiene A6 Katze (gato)?",
  "Vergleichen: = gleich · <> ungleich · < kleiner · > größer · <= höchstens · >= mindestens": "Comparar: <code>=</code> igual · <code>&lt;&gt;</code> distinto · <code>&lt;</code> menor · <code>&gt;</code> mayor · <code>&lt;=</code> como máximo · <code>&gt;=</code> como mínimo",
  "Statt \"Ja\" und \"Nein\" darf jeder Text stehen, z. B. \"bestanden\".": "En lugar de <code>\"Ja\"</code> y <code>\"Nein\"</code> puedes usar cualquier texto, p. ej. <code>\"bestanden\"</code>.",
  "=WENN(A{}{}{};\"Ja\";\"Nein\")": "=WENN(A{}{}{};\"Ja\";\"Nein\")",
@@ -142,5 +139,8 @@
  "3 Formel-Baukasten 4 Min": "<span class=\"step-no\">3</span> Kit para construir fórmulas <span class=\"chip\">4 min</span>",
  "4 Frage-Training in 4 Stufen 6 Min": "<span class=\"step-no\">4</span> Entrenamiento de preguntas en 4 niveles <span class=\"chip\">6 min</span>",
  "6 Jetzt in LibreOffice Calc 10 Min": "<span class=\"step-no\">6</span> Ahora en LibreOffice Calc <span class=\"chip\">10 min</span>",
- "Baukasten": "Kit para construir"
+ "Baukasten": "Kit para construir",
+ "Beispiel: =WENN(A2=\"Bus\";\"Ja\";\"Nein\") heißt: Steht in A2 das Wort Bus? Dann Ja, sonst Nein.": "Ejemplo: <code class=\"long\">=WENN(A2=\"Bus\";\"Ja\";\"Nein\")</code> significa: ¿Pone en A2 la palabra Bus? Entonces Ja, si no, Nein.",
+ "✔ A2=\"Bus\"": "✔ <code>A2=\"Bus\"</code>",
+ "✔ A2<>\"Bus\"": "✔ <code>A2&lt;&gt;\"Bus\"</code>"
 }
