@@ -34,12 +34,9 @@
  "Bei Höhe und Tempo tippst du nur die Zahl. Die Einheit kommt in die Überschrift: Ändere C1 in Höhe in m und D1 in Tempo in km/h.": "Với chiều cao và tốc độ, bạn <strong>chỉ gõ số</strong>. Đơn vị nằm ở tiêu đề: đổi C1 thành <code>Höhe in m</code> và D1 thành <code>Tempo in km/h</code>.",
  "Was gibt es beim Pausenverkauf? Klick auf eine gelbe Zelle und tipp oben ein: drei Artikel in Spalte A und ihre Preise in Spalte B. Mit Enter bestätigst du.": "Căng tin trường bán gì? Bấm vào một ô màu vàng rồi gõ ở trên: ba món hàng ở cột A và giá của chúng ở cột B. Nhấn <kbd>Enter</kbd> để xác nhận.",
  "Achte darauf: Wo landen die Wörter in der Zelle, wo die Preise? Probier auch mal 0.85 mit Punkt.": "<strong>Hãy để ý:</strong> Trong ô, chữ nằm ở đâu, giá nằm ở đâu? Thử cả <code>0.85</code> với dấu chấm.",
- "Jede Zelle hat eine Adresse: erst die Spalte (Buchstabe), dann die Zeile (Zahl). Beispiel: C4.": "Mỗi ô có một <strong>địa chỉ</strong>: trước là <strong>Spalte</strong> (cột, chữ cái), sau là <strong>Zeile</strong> (hàng, số). Ví dụ: <code>C4</code>.",
  "Eingeben: Zelle anklicken, tippen, Enter (nach unten) oder Tab (nach rechts).": "<strong>Nhập:</strong> bấm vào ô, gõ, <kbd>Enter</kbd> (xuống dưới) hoặc <kbd>Tab</kbd> (sang phải).",
  "Text steht links, Zahlen stehen rechts. Steht eine Zahl links, ist sie Text, und damit rechnet Calc nicht.": "<strong>Chữ nằm bên trái, số nằm bên phải.</strong> Nếu một số nằm bên trái thì nó là chữ – và Calc không tính được với nó.",
  "Zahlen ohne € und mit Komma tippen: 1,49. Das € kommt durch Formatieren.": "Gõ số <strong>không có €</strong> và với <strong>dấu phẩy</strong>: <code>1,49</code>. Dấu € có được nhờ định dạng.",
- "Eine Angabe pro Zelle. Einheiten wie m oder Stück gehören in die Überschrift: Höhe in m.": "<strong>Mỗi ô một thông tin.</strong> Đơn vị như m hoặc cái thuộc về tiêu đề: <code>Höhe in m</code>.",
- "Formatieren: Rechtsklick → Zellen formatieren … Dort stellst du auch die Nachkommastellen ein. Die Anzeige wird gerundet, gespeichert bleibt der genaue Wert.": "<strong>Định dạng:</strong> bấm chuột phải → <strong>Zellen formatieren …</strong> (định dạng ô). Ở đó bạn cũng chỉnh <strong>Nachkommastellen</strong> (chữ số thập phân). Phần hiển thị được làm tròn, nhưng giá trị chính xác vẫn được lưu.",
  "ODS Üben: Hunderter-Puzzlek8-01-erste-schritte-mehr-puzzle.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: Ghép hình bảng số 100</strong><small>k8-01-erste-schritte-mehr-puzzle.ods</small></span>",
  "ODS ★ Expedition: Springen statt klickenk8-01-erste-schritte-expedition.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>★ Expedition: Nhảy thay vì bấm</strong><small>k8-01-erste-schritte-expedition.ods</small></span>",
  "🏆 Alle 6 ohne Fehler! Du kannst Adressen lesen wie ein Profi. Schau mal oben links ins Namenfeld: Dort steht immer die Adresse der Zelle, die du gerade angeklickt hast.": "🏆 Cả 6 lần không sai! Bạn đọc địa chỉ như dân chuyên. Hãy nhìn lên góc trên bên trái vào <strong>Namenfeld</strong> (hộp tên): ở đó luôn hiện địa chỉ của ô bạn vừa bấm.",
@@ -127,5 +124,6 @@
  "Calc hat falsch gerechnet.": "Calc tính sai.",
  "In der Zelle steht wirklich 1.": "Trong ô thật sự là 1.",
  "Die Zelle rundet nur die Anzeige. Mit „Nachkommastelle hinzufügen“ siehst du die Cent.": "Ô chỉ làm tròn phần hiển thị. Với „Nachkommastelle hinzufügen“ (thêm chữ số thập phân) bạn thấy tiền xu.",
- "2 So ist Calc aufgebaut 6 Min": "<span class=\"step-no\">2</span> Calc được xây dựng như thế này <span class=\"chip\">6 phút</span>"
+ "2 So ist Calc aufgebaut 6 Min": "<span class=\"step-no\">2</span> Calc được xây dựng như thế này <span class=\"chip\">6 phút</span>",
+ "Heute neu: Abschnitt ① Zellen und Eingeben. Die Abschnitte ② und ③ lernst du in den nächsten zwei Stunden.": "<strong>Hôm nay mới: phần ① Zellen und Eingeben (ô và nhập dữ liệu).</strong> Phần ② và ③ bạn sẽ học ở hai tiết sau."
 }

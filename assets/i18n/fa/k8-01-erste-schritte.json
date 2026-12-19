@@ -22,11 +22,9 @@
  "In Calc: Rechtsklick → Zellen formatieren … → Zahlen → Nachkommastellen. Oder die Knöpfe „Nachkommastelle hinzufügen / löschen“ in der Symbolleiste.": "در Calc: کلیک راست → <strong>Zellen formatieren …</strong> (قالب‌بندی خانه‌ها) → <strong>Zahlen</strong> (عددها) → <strong>Nachkommastellen</strong> (رقم‌های اعشار). یا دکمه‌های „Nachkommastelle hinzufügen / löschen“ (افزودن / حذف رقم اعشار) در نوار ابزار.",
  "Was gibt es beim Pausenverkauf? Klick auf eine gelbe Zelle und tipp oben ein: drei Artikel in Spalte A und ihre Preise in Spalte B. Mit Enter bestätigst du.": "از بوفهٔ مدرسه چه می‌توانی بخری؟ روی یک خانهٔ زرد کلیک کن و بالا بنویس: سه جنس در ستون A و قیمتشان در ستون B. برای تأیید <kbd>Enter</kbd> را بزن.",
  "Achte darauf: Wo landen die Wörter in der Zelle, wo die Preise? Probier auch mal 0.85 mit Punkt.": "<strong>دقیق نگاه کن:</strong> کلمه‌ها کجای خانه قرار می‌گیرند و قیمت‌ها کجا؟ <code>0.85</code> را هم با نقطه امتحان کن.",
- "Jede Zelle hat eine Adresse: erst die Spalte (Buchstabe), dann die Zeile (Zahl). Beispiel: C4.": "هر خانه یک <strong>آدرس</strong> دارد: اول <strong>Spalte</strong> (ستون، حرف)، بعد <strong>Zeile</strong> (ردیف، عدد). مثال: <code>C4</code>.",
  "Eingeben: Zelle anklicken, tippen, Enter (nach unten) oder Tab (nach rechts).": "<strong>نوشتن:</strong> روی خانه کلیک کن، بنویس، <kbd>Enter</kbd> (پایین) یا <kbd>Tab</kbd> (راست).",
  "Text steht links, Zahlen stehen rechts. Steht eine Zahl links, ist sie Text, und damit rechnet Calc nicht.": "<strong>متن سمت چپ است، عددها سمت راست.</strong> اگر عددی سمت چپ باشد، متن است – و Calc نمی‌تواند با آن حساب کند.",
  "Zahlen ohne € und mit Komma tippen: 1,49. Das € kommt durch Formatieren.": "عددها را <strong>بدون €</strong> و با <strong>ویرگول</strong> بنویس: <code>1,49</code>. علامت € از قالب‌بندی می‌آید.",
- "Formatieren: Rechtsklick → Zellen formatieren … Dort stellst du auch die Nachkommastellen ein. Die Anzeige wird gerundet, gespeichert bleibt der genaue Wert.": "<strong>قالب‌بندی:</strong> کلیک راست → <strong>Zellen formatieren …</strong> (قالب‌بندی خانه‌ها). آنجا <strong>Nachkommastellen</strong> (رقم‌های اعشار) را هم تنظیم می‌کنی. نمایش گرد می‌شود، ولی مقدار دقیق ذخیره می‌ماند.",
  "🏆 Alle 6 ohne Fehler! Du kannst Adressen lesen wie ein Profi. Schau mal oben links ins Namenfeld: Dort steht immer die Adresse der Zelle, die du gerade angeklickt hast.": "🏆 هر 6 تا بدون اشتباه! آدرس‌ها را مثل یک حرفه‌ای می‌خوانی. بالا سمت چپ به <strong>Namenfeld</strong> (کادر نام) نگاه کن: همیشه آدرس خانه‌ای را که کلیک کردی نشان می‌دهد.",
  "✔ Geschafft! ({} × daneben) Tipp: Oben links im Namenfeld steht immer die Adresse der angeklickten Zelle.": "✔ تمام! ({} × اشتباه) نکته: <strong>Namenfeld</strong> (کادر نام) بالا سمت چپ همیشه آدرس خانهٔ کلیک‌شده را نشان می‌دهد.",
  "Runde {} von {}": "دور {} از {}",
@@ -56,7 +54,6 @@
  "📝 Blitzschlange (Abenteuerland Nord) – 32 Meter hoch, 80 km/h schnell": "📝 Blitzschlange (Abenteuerland Nord) – ۳۲ متر بلند، سرعت ۸۰ کیلومتر بر ساعت",
  "Zwei Achterbahn-Notizen, total durcheinander. Bring sie in die Tabelle: eine Angabe pro Zelle.": "دو یادداشت درباره ترن هوایی، کاملاً درهم. آن‌ها را در جدول بنویس: <strong>در هر خانه فقط یک اطلاعات</strong>.",
  "Bei Höhe und Tempo tippst du nur die Zahl. Die Einheit kommt in die Überschrift: Ändere C1 in Höhe in m und D1 in Tempo in km/h.": "برای ارتفاع و سرعت <strong>فقط عدد</strong> را تایپ کن. واحد در عنوان می‌آید: C1 را به <code>Höhe in m</code> و D1 را به <code>Tempo in km/h</code> تغییر بده.",
- "Eine Angabe pro Zelle. Einheiten wie m oder Stück gehören in die Überschrift: Höhe in m.": "<strong>در هر خانه فقط یک اطلاعات.</strong> واحدهایی مثل m یا عدد در عنوان می‌آیند: <code>Höhe in m</code>.",
  "ODS Üben: Hunderter-Puzzlek8-01-erste-schritte-mehr-puzzle.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: پازلِ صدتایی</strong><small>k8-01-erste-schritte-mehr-puzzle.ods</small></span>",
  "ODS ★ Expedition: Springen statt klickenk8-01-erste-schritte-expedition.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>★ Expedition: پریدن به‌جای کلیک کردن</strong><small>k8-01-erste-schritte-expedition.ods</small></span>",
  "In {}{} steht {}. Das ist Text, damit rechnet Calc nicht. Tippe nur die Zahl, die Einheit kommt in die Überschrift.": "در {}{} نوشته شده <code>{}</code>. این متن است و Calc با آن حساب نمی‌کند. <strong>فقط عدد</strong> را تایپ کن، واحد در عنوان می‌آید.",
@@ -127,5 +124,6 @@
  "Calc hat falsch gerechnet.": "‏Calc اشتباه حساب کرده.",
  "In der Zelle steht wirklich 1.": "در خانه واقعاً 1 هست.",
  "Die Zelle rundet nur die Anzeige. Mit „Nachkommastelle hinzufügen“ siehst du die Cent.": "خانه فقط نمایش را گرد می‌کند. با „Nachkommastelle hinzufügen“ (افزودن رقم اعشار) سنت‌ها را می‌بینی.",
- "2 So ist Calc aufgebaut 6 Min": "<span class=\"step-no\">2</span> ساختار Calc <span class=\"chip\">6 دقیقه</span>"
+ "2 So ist Calc aufgebaut 6 Min": "<span class=\"step-no\">2</span> ساختار Calc <span class=\"chip\">6 دقیقه</span>",
+ "Heute neu: Abschnitt ① Zellen und Eingeben. Die Abschnitte ② und ③ lernst du in den nächsten zwei Stunden.": "<strong>امروز جدید: بخش ① Zellen und Eingeben (خانه‌ها و نوشتن).</strong> بخش‌های ② و ③ را در دو جلسهٔ بعد یاد می‌گیری."
 }

@@ -11,8 +11,6 @@
  "Der Σ-Knopf rät den Bereich. Meistens stimmt er. Hier sind zwei Fallen versteckt!": "Dugme Σ <strong>pogađa</strong> raspon. Uglavnom je tačno. Ovdje su sakrivene dvije zamke!",
  "Klick B8 an und dann auf Σ Summe. Schau dir den farbigen Rahmen an, bevor du Enter drückst. Stimmt der Bereich nicht, verbessere ihn in der Eingabezeile. Dann dasselbe für C8.": "Klikni na B8 i onda na <strong>Σ Summe</strong>. Pogledaj obojeni okvir <strong>prije</strong> nego što pritisneš <kbd>Enter</kbd>. Ako raspon nije tačan, popravi ga u Eingabezeile (red za unos). Onda isto za C8.",
  "SUMME zählt zusammen · MITTELWERT = Durchschnitt · MIN = kleinster Wert · MAX = größter Wert.": "<strong>SUMME</strong> sabira · <strong>MITTELWERT</strong> = prosjek · <strong>MIN</strong> = najmanja vrijednost · <strong>MAX</strong> = najveća vrijednost.",
- "Der Σ-Knopf rät den Bereich. Rahmen prüfen, dann erst Enter.": "Dugme Σ pogađa raspon. <strong>Provjeri okvir</strong>, tek onda <kbd>Enter</kbd>.",
- "Leere Zellen zählen nicht mit.": "Prazne ćelije se ne broje.",
  "ODS Üben: Zeugnis-Schnittk8-03-funktionen-mehr-zeugnis-schnitt.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: prosjek u svjedočanstvu</strong><small>k8-03-funktionen-mehr-zeugnis-schnitt.ods</small></span>",
  "ODS ★ Expedition: Würfeln mit Calck8-03-funktionen-expedition.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>★ Expedition: bacanje kocke sa Calcom</strong><small>k8-03-funktionen-expedition.ods</small></span>",
  "SUMME zählt sie zusammen: 37.000 Schritte. Egal ob 5 oder 365 Zellen, die Formel bleibt kurz.": "SUMME ih sabira: <strong>37.000</strong> koraka. Svejedno je li 5 ili 365 ćelija, formula ostaje kratka.",
@@ -84,7 +82,6 @@
  "Fülle die vier gelben Zellen B7 bis B10. Nach =SUMME( kannst du hier mit gedrückter Maus von B2 bis B6 ziehen, wie in Calc.": "Popuni četiri žute ćelije B7 do B10. Poslije <code>=SUMME(</code> možeš ovdje, držeći miš, povući od B2 do B6, kao u Calcu.",
  "Eine Funktion schreibst du so: =NAME(Bereich), zum Beispiel =SUMME(B2:B6).": "Funkciju pišeš ovako: <code>=NAME(Bereich)</code> (ime(raspon)), na primjer <code>=SUMME(B2:B6)</code>.",
  "Der Doppelpunkt heißt „bis“: B2:B6 heißt B2 bis B6.": "Dvotačka znači <strong>„do“</strong>: <code>B2:B6</code> znači B2 do B6.",
- "Bereich markieren: Nach =SUMME( mit gedrückter Maustaste von B2 bis B6 ziehen. Lange Liste: erste Zahl anklicken, dann Strg + ⇧ + ↓.": "Označavanje raspona: poslije <code>=SUMME(</code> držeći taster miša povuci od B2 do B6. Duga lista: klikni na prvi broj, onda <kbd>Strg</kbd> + <kbd>⇧</kbd> + <kbd>↓</kbd>.",
  "Der Doppelpunkt heißt „bis“. Schau auf den farbigen Rahmen: B2:B6 umfasst alle fünf Zellen von B2 bis B6.": "Dvotačka znači <strong>„do“</strong>. Pogledaj obojeni okvir: <code>B2:B6</code> obuhvata svih pet ćelija od B2 do B6.",
  "In B4 steht jetzt Text. Tippe nur die Zahl, zum Beispiel 9000.": "Sada je u B4 tekst. Ukucaj samo broj, na primjer <code>9000</code>.",
  "In {} steht Text, keine Formel. Eine Formel beginnt mit =: ={}(B2:B6)": "U {} je tekst, a ne formula. Formula počinje sa <code>=</code>: <code>={}(B2:B6)</code>",
@@ -134,5 +131,6 @@
  "B4 ist geändert. Alle vier Formeln rechnen von selbst neu. 🎉": "B4 je promijenjena. Sve četiri formule same ponovo računaju. 🎉",
  "Calc zeigt #NAME?? Dann kennt Calc den Namen nicht – meist ein Tippfehler, z. B. =SUMM(…) statt =SUMME(…).": "Calc pokazuje <code>#NAME?</code>? Onda Calc ne poznaje to ime – obično greška u pisanju, npr. <code>=SUMM(…)</code> umjesto <code>=SUMME(…)</code>.",
  "{} zeigt #NAME?: Diesen Namen kennt Calc nicht – ein Tippfehler. Die Funktion heißt {}.": "{} pokazuje <strong>#NAME?</strong>: Calc ne poznaje ovo ime – greška u pisanju. Funkcija se zove <code>{}</code>.",
- "ODS Üben: Wie ist die Probe ausgefallen?k8-03-funktionen-mehr-notenspiegel.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: kako je ispala provjera?</strong><small>k8-03-funktionen-mehr-notenspiegel.ods</small></span>"
+ "ODS Üben: Wie ist die Probe ausgefallen?k8-03-funktionen-mehr-notenspiegel.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: kako je ispala provjera?</strong><small>k8-03-funktionen-mehr-notenspiegel.ods</small></span>",
+ "Heute neu: Abschnitt ③ Funktionen. Jetzt ist dein Ratgeber komplett.": "<strong>Danas novo: dio ③ Funktionen (funkcije).</strong> Sada je tvoj vodič potpun."
 }

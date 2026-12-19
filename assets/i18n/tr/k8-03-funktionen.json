@@ -8,7 +8,6 @@
  ") tippen und Enter.": "<code>)</code> yaz ve <kbd>Enter</kbd>'a bas.",
  "Abkürzung in Calc: der Knopf Σ links neben der Eingabezeile.": "Calc'ta kısa yol: <strong>Eingabezeile</strong> (giriş satırı) solundaki <strong>Σ</strong> düğmesi.",
  "SUMME zählt zusammen · MITTELWERT = Durchschnitt · MIN = kleinster Wert · MAX = größter Wert.": "<strong>SUMME</strong> toplar · <strong>MITTELWERT</strong> = ortalama · <strong>MIN</strong> = en küçük değer · <strong>MAX</strong> = en büyük değer.",
- "Leere Zellen zählen nicht mit.": "Boş hücreler sayılmaz.",
  "SUMME zählt sie zusammen: 37.000 Schritte. Egal ob 5 oder 365 Zellen, die Formel bleibt kurz.": "SUMME onları toplar: <strong>37.000</strong> adım. 5 hücre de olsa 365 hücre de – formül kısa kalır.",
  "die ganze Woche": "bütün hafta",
  "den kleinsten Wert": "en küçük değer",
@@ -29,7 +28,6 @@
  "Lange Liste, z. B. 365 Tage? Nach =SUMME( die erste Zahl anklicken, dann Strg + ⇧ + ↓: Alles bis zum Ende der Liste ist markiert.": "<strong>Uzun liste, örn. 365 gün?</strong> <code>=SUMME(</code> yazdıktan sonra ilk sayıya tıkla, sonra <kbd>Strg</kbd> + <kbd>⇧</kbd> + <kbd>↓</kbd>: listenin sonuna kadar her şey seçilir.",
  "Der Σ-Knopf rät den Bereich. Meistens stimmt er. Hier sind zwei Fallen versteckt!": "Σ düğmesi aralığı <strong>tahmin eder</strong>. Genelde doğrudur. Burada iki tuzak saklı!",
  "Klick B8 an und dann auf Σ Summe. Schau dir den farbigen Rahmen an, bevor du Enter drückst. Stimmt der Bereich nicht, verbessere ihn in der Eingabezeile. Dann dasselbe für C8.": "B8'e, sonra <strong>Σ Summe</strong>'ye tıkla. <kbd>Enter</kbd>'a basmadan <strong>önce</strong> renkli çerçeveye bak. Aralık yanlışsa Eingabezeile'de (giriş satırı) düzelt. Sonra aynısını C8 için yap.",
- "Der Σ-Knopf rät den Bereich. Rahmen prüfen, dann erst Enter.": "Σ düğmesi aralığı tahmin eder. <strong>Çerçeveyi kontrol et</strong>, sonra <kbd>Enter</kbd>.",
  "ODS Üben: Zeugnis-Schnittk8-03-funktionen-mehr-zeugnis-schnitt.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: Karne ortalaması</strong><small>k8-03-funktionen-mehr-zeugnis-schnitt.ods</small></span>",
  "ODS ★ Expedition: Würfeln mit Calck8-03-funktionen-expedition.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>★ Expedition: Calc ile zar atmak</strong><small>k8-03-funktionen-expedition.ods</small></span>",
  "Regen in mm": "mm cinsinden yağmur",
@@ -86,7 +84,6 @@
  "Fülle die vier gelben Zellen B7 bis B10. Nach =SUMME( kannst du hier mit gedrückter Maus von B2 bis B6 ziehen, wie in Calc.": "B7'den B10'a kadar dört sarı hücreyi doldur. <code>=SUMME(</code> yazdıktan sonra burada da fareyle B2'den B6'ya sürükleyebilirsin, aynen Calc'taki gibi.",
  "Eine Funktion schreibst du so: =NAME(Bereich), zum Beispiel =SUMME(B2:B6).": "Bir fonksiyon şöyle yazılır: <code>=NAME(Bereich)</code> (Bereich = aralık), örneğin <code>=SUMME(B2:B6)</code>.",
  "Der Doppelpunkt heißt „bis“: B2:B6 heißt B2 bis B6.": "İki nokta <strong>“-e kadar”</strong> demektir: <code>B2:B6</code>, B2'den B6'ya demektir.",
- "Bereich markieren: Nach =SUMME( mit gedrückter Maustaste von B2 bis B6 ziehen. Lange Liste: erste Zahl anklicken, dann Strg + ⇧ + ↓.": "Aralık seç: <code>=SUMME(</code> yazdıktan sonra fare tuşuna basılı tutarak B2'den B6'ya sürükle. Uzun liste: ilk sayıya tıkla, sonra <kbd>Strg</kbd> + <kbd>⇧</kbd> + <kbd>↓</kbd>.",
  "Der Doppelpunkt heißt „bis“. Schau auf den farbigen Rahmen: B2:B6 umfasst alle fünf Zellen von B2 bis B6.": "İki nokta <strong>“-e kadar”</strong> demektir. Renkli çerçeveye bak: <code>B2:B6</code>, B2'den B6'ya beş hücrenin hepsini kapsar.",
  "In B4 steht jetzt Text. Tippe nur die Zahl, zum Beispiel 9000.": "B4'te şimdi metin var. Sadece sayıyı yaz, örneğin <code>9000</code>.",
  "In {} steht Text, keine Formel. Eine Formel beginnt mit =: ={}(B2:B6)": "{} hücresinde formül değil, metin var. Formül <code>=</code> ile başlar: <code>={}(B2:B6)</code>",
@@ -136,5 +133,6 @@
  "B4 ist geändert. Alle vier Formeln rechnen von selbst neu. 🎉": "B4 değişti. Dört formül de kendiliğinden yeniden hesaplar. 🎉",
  "Calc zeigt #NAME?? Dann kennt Calc den Namen nicht – meist ein Tippfehler, z. B. =SUMM(…) statt =SUMME(…).": "Calc <code>#NAME?</code> mi gösteriyor? O zaman Calc bu adı tanımıyor – çoğu zaman yazım hatası, ör. <code>=SUMME(…)</code> yerine <code>=SUMM(…)</code>.",
  "{} zeigt #NAME?: Diesen Namen kennt Calc nicht – ein Tippfehler. Die Funktion heißt {}.": "{} <strong>#NAME?</strong> gösteriyor: Calc bu adı tanımıyor – yazım hatası. Fonksiyonun adı <code>{}</code>.",
- "ODS Üben: Wie ist die Probe ausgefallen?k8-03-funktionen-mehr-notenspiegel.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: Sınav nasıl geçti?</strong><small>k8-03-funktionen-mehr-notenspiegel.ods</small></span>"
+ "ODS Üben: Wie ist die Probe ausgefallen?k8-03-funktionen-mehr-notenspiegel.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: Sınav nasıl geçti?</strong><small>k8-03-funktionen-mehr-notenspiegel.ods</small></span>",
+ "Heute neu: Abschnitt ③ Funktionen. Jetzt ist dein Ratgeber komplett.": "<strong>Bugün yeni: Bölüm ③ Funktionen (fonksiyonlar).</strong> Artık rehberin tamam."
 }

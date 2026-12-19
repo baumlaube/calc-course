@@ -8,7 +8,6 @@
  ") tippen und Enter.": "Wpisz <code>)</code> i naciśnij <kbd>Enter</kbd>.",
  "Abkürzung in Calc: der Knopf Σ links neben der Eingabezeile.": "Skrót w Calc: przycisk <strong>Σ</strong> na lewo od <strong>Eingabezeile</strong> (wiersz wprowadzania).",
  "SUMME zählt zusammen · MITTELWERT = Durchschnitt · MIN = kleinster Wert · MAX = größter Wert.": "<strong>SUMME</strong> dodaje · <strong>MITTELWERT</strong> = średnia · <strong>MIN</strong> = najmniejsza wartość · <strong>MAX</strong> = największa wartość.",
- "Leere Zellen zählen nicht mit.": "Puste komórki się nie liczą.",
  "SUMME zählt sie zusammen: 37.000 Schritte. Egal ob 5 oder 365 Zellen, die Formel bleibt kurz.": "SUMME je dodaje: <strong>37.000</strong> kroków. Czy 5, czy 365 komórek – formuła zostaje krótka.",
  "die ganze Woche": "cały tydzień",
  "den kleinsten Wert": "najmniejszą wartość",
@@ -29,7 +28,6 @@
  "Lange Liste, z. B. 365 Tage? Nach =SUMME( die erste Zahl anklicken, dann Strg + ⇧ + ↓: Alles bis zum Ende der Liste ist markiert.": "<strong>Długa lista, np. 365 dni?</strong> Po <code>=SUMME(</code> kliknij pierwszą liczbę, potem <kbd>Strg</kbd> + <kbd>⇧</kbd> + <kbd>↓</kbd>: wszystko do końca listy jest zaznaczone.",
  "Der Σ-Knopf rät den Bereich. Meistens stimmt er. Hier sind zwei Fallen versteckt!": "Przycisk Σ <strong>zgaduje</strong> zakres. Zwykle trafnie. Tu ukryte są dwie pułapki!",
  "Klick B8 an und dann auf Σ Summe. Schau dir den farbigen Rahmen an, bevor du Enter drückst. Stimmt der Bereich nicht, verbessere ihn in der Eingabezeile. Dann dasselbe für C8.": "Kliknij B8, a potem <strong>Σ Summe</strong>. Spójrz na kolorową ramkę, <strong>zanim</strong> naciśniesz <kbd>Enter</kbd>. Jeśli zakres jest zły, popraw go w Eingabezeile (wiersz wprowadzania). Potem to samo dla C8.",
- "Der Σ-Knopf rät den Bereich. Rahmen prüfen, dann erst Enter.": "Przycisk Σ zgaduje zakres. <strong>Sprawdź ramkę</strong>, dopiero potem <kbd>Enter</kbd>.",
  "ODS Üben: Zeugnis-Schnittk8-03-funktionen-mehr-zeugnis-schnitt.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: Średnia na świadectwie</strong><small>k8-03-funktionen-mehr-zeugnis-schnitt.ods</small></span>",
  "ODS ★ Expedition: Würfeln mit Calck8-03-funktionen-expedition.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>★ Expedition: Rzucanie kostką w Calc</strong><small>k8-03-funktionen-expedition.ods</small></span>",
  "Regen in mm": "Deszcz w mm",
@@ -86,7 +84,6 @@
  "Fülle die vier gelben Zellen B7 bis B10. Nach =SUMME( kannst du hier mit gedrückter Maus von B2 bis B6 ziehen, wie in Calc.": "Wypełnij cztery żółte komórki od B7 do B10. Po <code>=SUMME(</code> możesz też tutaj przeciągnąć myszką od B2 do B6, tak jak w Calc.",
  "Eine Funktion schreibst du so: =NAME(Bereich), zum Beispiel =SUMME(B2:B6).": "Funkcję zapisuje się tak: <code>=NAME(Bereich)</code> (Bereich = zakres), np. <code>=SUMME(B2:B6)</code>.",
  "Der Doppelpunkt heißt „bis“: B2:B6 heißt B2 bis B6.": "Dwukropek znaczy <strong>„do”</strong>: <code>B2:B6</code> znaczy od B2 do B6.",
- "Bereich markieren: Nach =SUMME( mit gedrückter Maustaste von B2 bis B6 ziehen. Lange Liste: erste Zahl anklicken, dann Strg + ⇧ + ↓.": "Zaznacz zakres: po <code>=SUMME(</code> przytrzymaj przycisk myszy i przeciągnij od B2 do B6. Długa lista: kliknij pierwszą liczbę, potem <kbd>Strg</kbd> + <kbd>⇧</kbd> + <kbd>↓</kbd>.",
  "Der Doppelpunkt heißt „bis“. Schau auf den farbigen Rahmen: B2:B6 umfasst alle fünf Zellen von B2 bis B6.": "Dwukropek znaczy <strong>„do”</strong>. Spójrz na kolorową ramkę: <code>B2:B6</code> obejmuje wszystkie pięć komórek od B2 do B6.",
  "In B4 steht jetzt Text. Tippe nur die Zahl, zum Beispiel 9000.": "Teraz w B4 jest tekst. Wpisz tylko liczbę, na przykład <code>9000</code>.",
  "In {} steht Text, keine Formel. Eine Formel beginnt mit =: ={}(B2:B6)": "W {} jest tekst, a nie formuła. Formuła zaczyna się od <code>=</code>: <code>={}(B2:B6)</code>",
@@ -136,5 +133,6 @@
  "B4 ist geändert. Alle vier Formeln rechnen von selbst neu. 🎉": "B4 zmieniona. Wszystkie cztery formuły same przeliczają się od nowa. 🎉",
  "Calc zeigt #NAME?? Dann kennt Calc den Namen nicht – meist ein Tippfehler, z. B. =SUMM(…) statt =SUMME(…).": "Calc pokazuje <code>#NAME?</code>? To znaczy, że Calc nie zna tej nazwy – zwykle literówka, np. <code>=SUMM(…)</code> zamiast <code>=SUMME(…)</code>.",
  "{} zeigt #NAME?: Diesen Namen kennt Calc nicht – ein Tippfehler. Die Funktion heißt {}.": "{} pokazuje <strong>#NAME?</strong>: Calc nie zna tej nazwy – literówka. Funkcja nazywa się <code>{}</code>.",
- "ODS Üben: Wie ist die Probe ausgefallen?k8-03-funktionen-mehr-notenspiegel.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: Jak poszedł sprawdzian?</strong><small>k8-03-funktionen-mehr-notenspiegel.ods</small></span>"
+ "ODS Üben: Wie ist die Probe ausgefallen?k8-03-funktionen-mehr-notenspiegel.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: Jak poszedł sprawdzian?</strong><small>k8-03-funktionen-mehr-notenspiegel.ods</small></span>",
+ "Heute neu: Abschnitt ③ Funktionen. Jetzt ist dein Ratgeber komplett.": "<strong>Dziś nowe: część ③ Funktionen (funkcje).</strong> Teraz twój poradnik jest kompletny."
 }

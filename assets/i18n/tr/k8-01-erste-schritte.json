@@ -22,11 +22,9 @@
  "In Calc: Rechtsklick → Zellen formatieren … → Zahlen → Nachkommastellen. Oder die Knöpfe „Nachkommastelle hinzufügen / löschen“ in der Symbolleiste.": "Calc'ta: sağ tık → <strong>Zellen formatieren …</strong> (hücreleri biçimlendir) → <strong>Zahlen</strong> (sayılar) → <strong>Nachkommastellen</strong> (ondalık basamaklar). Ya da araç çubuğundaki „Nachkommastelle hinzufügen / löschen“ (ondalık basamak ekle / sil) düğmeleri.",
  "Was gibt es beim Pausenverkauf? Klick auf eine gelbe Zelle und tipp oben ein: drei Artikel in Spalte A und ihre Preise in Spalte B. Mit Enter bestätigst du.": "Okul büfesinden ne alabilirsin? Sarı bir hücreye tıkla ve yukarıya yaz: A sütununa üç ürün, B sütununa fiyatları. Onaylamak için <kbd>Enter</kbd>'a bas.",
  "Achte darauf: Wo landen die Wörter in der Zelle, wo die Preise? Probier auch mal 0.85 mit Punkt.": "<strong>Dikkatli bak:</strong> Kelimeler hücrenin neresinde duruyor, fiyatlar nerede? <code>0.85</code> değerini noktayla da dene.",
- "Jede Zelle hat eine Adresse: erst die Spalte (Buchstabe), dann die Zeile (Zahl). Beispiel: C4.": "Her hücrenin bir <strong>adresi</strong> var: önce <strong>Spalte</strong> (sütun, harf), sonra <strong>Zeile</strong> (satır, sayı). Örnek: <code>C4</code>.",
  "Eingeben: Zelle anklicken, tippen, Enter (nach unten) oder Tab (nach rechts).": "<strong>Yazmak:</strong> hücreye tıkla, yaz, <kbd>Enter</kbd> (aşağı) veya <kbd>Tab</kbd> (sağa).",
  "Text steht links, Zahlen stehen rechts. Steht eine Zahl links, ist sie Text, und damit rechnet Calc nicht.": "<strong>Metin solda, sayılar sağda durur.</strong> Bir sayı solda duruyorsa, o metindir – ve Calc onunla hesap yapamaz.",
  "Zahlen ohne € und mit Komma tippen: 1,49. Das € kommt durch Formatieren.": "Sayıları <strong>€ olmadan</strong> ve <strong>virgülle</strong> yaz: <code>1,49</code>. € işareti biçimlendirmeden gelir.",
- "Formatieren: Rechtsklick → Zellen formatieren … Dort stellst du auch die Nachkommastellen ein. Die Anzeige wird gerundet, gespeichert bleibt der genaue Wert.": "<strong>Biçimlendirmek:</strong> sağ tık → <strong>Zellen formatieren …</strong> (hücreleri biçimlendir). Orada <strong>Nachkommastellen</strong> (ondalık basamaklar) da ayarlanır. Gösterilen değer yuvarlanır, ama tam değer kayıtlı kalır.",
  "🏆 Alle 6 ohne Fehler! Du kannst Adressen lesen wie ein Profi. Schau mal oben links ins Namenfeld: Dort steht immer die Adresse der Zelle, die du gerade angeklickt hast.": "🏆 6'sı da hatasız! Adresleri bir uzman gibi okuyorsun. Sol üstteki <strong>Namenfeld</strong> (ad kutusu) içine bak: az önce tıkladığın hücrenin adresini hep gösterir.",
  "✔ Geschafft! ({} × daneben) Tipp: Oben links im Namenfeld steht immer die Adresse der angeklickten Zelle.": "✔ Tamam! ({} × ıskaladın) İpucu: sol üstteki <strong>Namenfeld</strong> (ad kutusu) tıklanan hücrenin adresini hep gösterir.",
  "Runde {} von {}": "Tur {} / {}",
@@ -56,7 +54,6 @@
  "📝 Blitzschlange (Abenteuerland Nord) – 32 Meter hoch, 80 km/h schnell": "📝 Blitzschlange (Abenteuerland Nord) – 32 metre yüksek, 80 km/s hızlı",
  "Zwei Achterbahn-Notizen, total durcheinander. Bring sie in die Tabelle: eine Angabe pro Zelle.": "İki hız treni notu, tamamen karışık. Onları tabloya yerleştir: <strong>her hücreye tek bilgi</strong>.",
  "Bei Höhe und Tempo tippst du nur die Zahl. Die Einheit kommt in die Überschrift: Ändere C1 in Höhe in m und D1 in Tempo in km/h.": "Yükseklik ve hız için <strong>sadece sayıyı</strong> yaz. Birim başlığa gider: C1'i <code>Höhe in m</code>, D1'i <code>Tempo in km/h</code> olarak değiştir.",
- "Eine Angabe pro Zelle. Einheiten wie m oder Stück gehören in die Überschrift: Höhe in m.": "<strong>Her hücreye tek bilgi.</strong> m veya adet gibi birimler başlığa aittir: <code>Höhe in m</code>.",
  "ODS Üben: Hunderter-Puzzlek8-01-erste-schritte-mehr-puzzle.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: Yüzlük yapboz</strong><small>k8-01-erste-schritte-mehr-puzzle.ods</small></span>",
  "ODS ★ Expedition: Springen statt klickenk8-01-erste-schritte-expedition.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>★ Expedition: Tıklamak yerine atla</strong><small>k8-01-erste-schritte-expedition.ods</small></span>",
  "In {}{} steht {}. Das ist Text, damit rechnet Calc nicht. Tippe nur die Zahl, die Einheit kommt in die Überschrift.": "{}{} hücresinde <code>{}</code> var. Bu metin, Calc onunla hesap yapmaz. <strong>Sadece sayıyı</strong> yaz, birim başlığa gider.",
@@ -127,5 +124,6 @@
  "Calc hat falsch gerechnet.": "Calc yanlış hesapladı.",
  "In der Zelle steht wirklich 1.": "Hücrede gerçekten 1 var.",
  "Die Zelle rundet nur die Anzeige. Mit „Nachkommastelle hinzufügen“ siehst du die Cent.": "Hücre sadece gösterimi yuvarlar. „Nachkommastelle hinzufügen“ (ondalık basamak ekle) ile kuruşları görürsün.",
- "2 So ist Calc aufgebaut 6 Min": "<span class=\"step-no\">2</span> Calc nasıl kurulmuş <span class=\"chip\">6 dk</span>"
+ "2 So ist Calc aufgebaut 6 Min": "<span class=\"step-no\">2</span> Calc nasıl kurulmuş <span class=\"chip\">6 dk</span>",
+ "Heute neu: Abschnitt ① Zellen und Eingeben. Die Abschnitte ② und ③ lernst du in den nächsten zwei Stunden.": "<strong>Bugün yeni: Bölüm ① Zellen und Eingeben (hücreler ve yazma).</strong> ② ve ③ bölümlerini sonraki iki derste öğreneceksin."
 }

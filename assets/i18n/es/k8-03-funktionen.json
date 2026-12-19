@@ -8,7 +8,6 @@
  ") tippen und Enter.": "Escribe <code>)</code> y pulsa <kbd>Enter</kbd>.",
  "Abkürzung in Calc: der Knopf Σ links neben der Eingabezeile.": "Atajo en Calc: el botón <strong>Σ</strong> a la izquierda de la <strong>Eingabezeile</strong> (línea de entrada).",
  "SUMME zählt zusammen · MITTELWERT = Durchschnitt · MIN = kleinster Wert · MAX = größter Wert.": "<strong>SUMME</strong> suma · <strong>MITTELWERT</strong> = promedio · <strong>MIN</strong> = valor más pequeño · <strong>MAX</strong> = valor más grande.",
- "Leere Zellen zählen nicht mit.": "Las celdas vacías no cuentan.",
  "SUMME zählt sie zusammen: 37.000 Schritte. Egal ob 5 oder 365 Zellen, die Formel bleibt kurz.": "SUMME las suma: <strong>37.000</strong> pasos. Sean 5 o 365 celdas, la fórmula sigue siendo corta.",
  "die ganze Woche": "toda la semana",
  "den kleinsten Wert": "el valor más pequeño",
@@ -29,7 +28,6 @@
  "Lange Liste, z. B. 365 Tage? Nach =SUMME( die erste Zahl anklicken, dann Strg + ⇧ + ↓: Alles bis zum Ende der Liste ist markiert.": "<strong>¿Lista larga, p. ej. 365 días?</strong> Después de <code>=SUMME(</code> haz clic en el primer número y luego <kbd>Strg</kbd> + <kbd>⇧</kbd> + <kbd>↓</kbd>: todo hasta el final de la lista queda seleccionado.",
  "Der Σ-Knopf rät den Bereich. Meistens stimmt er. Hier sind zwei Fallen versteckt!": "El botón Σ <strong>adivina</strong> el rango. Casi siempre acierta. ¡Aquí hay dos trampas escondidas!",
  "Klick B8 an und dann auf Σ Summe. Schau dir den farbigen Rahmen an, bevor du Enter drückst. Stimmt der Bereich nicht, verbessere ihn in der Eingabezeile. Dann dasselbe für C8.": "Haz clic en B8 y luego en <strong>Σ Summe</strong>. Mira el marco de color <strong>antes</strong> de pulsar <kbd>Enter</kbd>. Si el rango no está bien, corrígelo en la Eingabezeile (línea de entrada). Luego lo mismo para C8.",
- "Der Σ-Knopf rät den Bereich. Rahmen prüfen, dann erst Enter.": "El botón Σ adivina el rango. <strong>Revisa el marco</strong> y solo entonces <kbd>Enter</kbd>.",
  "ODS Üben: Zeugnis-Schnittk8-03-funktionen-mehr-zeugnis-schnitt.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: Nota media del boletín</strong><small>k8-03-funktionen-mehr-zeugnis-schnitt.ods</small></span>",
  "ODS ★ Expedition: Würfeln mit Calck8-03-funktionen-expedition.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>★ Expedition: Tirar dados con Calc</strong><small>k8-03-funktionen-expedition.ods</small></span>",
  "Regen in mm": "Lluvia en mm",
@@ -86,7 +84,6 @@
  "Fülle die vier gelben Zellen B7 bis B10. Nach =SUMME( kannst du hier mit gedrückter Maus von B2 bis B6 ziehen, wie in Calc.": "Rellena las cuatro celdas amarillas de B7 a B10. Después de <code>=SUMME(</code> puedes arrastrar aquí con el ratón de B2 a B6, igual que en Calc.",
  "Eine Funktion schreibst du so: =NAME(Bereich), zum Beispiel =SUMME(B2:B6).": "Una función se escribe así: <code>=NAME(Bereich)</code>, por ejemplo <code>=SUMME(B2:B6)</code>.",
  "Der Doppelpunkt heißt „bis“: B2:B6 heißt B2 bis B6.": "Los dos puntos significan <strong>«hasta»</strong>: <code>B2:B6</code> significa de B2 a B6.",
- "Bereich markieren: Nach =SUMME( mit gedrückter Maustaste von B2 bis B6 ziehen. Lange Liste: erste Zahl anklicken, dann Strg + ⇧ + ↓.": "Seleccionar un rango: después de <code>=SUMME(</code> mantén pulsado el botón del ratón y arrastra de B2 a B6. Lista larga: haz clic en el primer número y luego <kbd>Strg</kbd> + <kbd>⇧</kbd> + <kbd>↓</kbd>.",
  "Der Doppelpunkt heißt „bis“. Schau auf den farbigen Rahmen: B2:B6 umfasst alle fünf Zellen von B2 bis B6.": "Los dos puntos significan <strong>«hasta»</strong>. Mira el marco de color: <code>B2:B6</code> incluye las cinco celdas de B2 a B6.",
  "In B4 steht jetzt Text. Tippe nur die Zahl, zum Beispiel 9000.": "Ahora en B4 hay texto. Escribe solo el número, por ejemplo <code>9000</code>.",
  "In {} steht Text, keine Formel. Eine Formel beginnt mit =: ={}(B2:B6)": "En {} hay texto, no una fórmula. Una fórmula empieza con <code>=</code>: <code>={}(B2:B6)</code>",
@@ -136,5 +133,6 @@
  "B4 ist geändert. Alle vier Formeln rechnen von selbst neu. 🎉": "B4 ha cambiado. Las cuatro fórmulas se recalculan solas. 🎉",
  "Calc zeigt #NAME?? Dann kennt Calc den Namen nicht – meist ein Tippfehler, z. B. =SUMM(…) statt =SUMME(…).": "¿Calc muestra <code>#NAME?</code>? Entonces Calc no conoce el nombre – casi siempre es un error al escribir, p. ej. <code>=SUMM(…)</code> en vez de <code>=SUMME(…)</code>.",
  "{} zeigt #NAME?: Diesen Namen kennt Calc nicht – ein Tippfehler. Die Funktion heißt {}.": "{} muestra <strong>#NAME?</strong>: Calc no conoce este nombre – un error al escribir. La función se llama <code>{}</code>.",
- "ODS Üben: Wie ist die Probe ausgefallen?k8-03-funktionen-mehr-notenspiegel.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: ¿Cómo salió el examen?</strong><small>k8-03-funktionen-mehr-notenspiegel.ods</small></span>"
+ "ODS Üben: Wie ist die Probe ausgefallen?k8-03-funktionen-mehr-notenspiegel.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: ¿Cómo salió el examen?</strong><small>k8-03-funktionen-mehr-notenspiegel.ods</small></span>",
+ "Heute neu: Abschnitt ③ Funktionen. Jetzt ist dein Ratgeber komplett.": "<strong>Nuevo hoy: apartado ③ Funktionen (funciones).</strong> Ahora tu guía está completa."
 }

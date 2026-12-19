@@ -22,11 +22,9 @@
  "In Calc: Rechtsklick → Zellen formatieren … → Zahlen → Nachkommastellen. Oder die Knöpfe „Nachkommastelle hinzufügen / löschen“ in der Symbolleiste.": "في Calc: نقر يمين → <strong>Zellen formatieren …</strong> (تنسيق الخلايا) → <strong>Zahlen</strong> (أرقام) → <strong>Nachkommastellen</strong> (المنازل العشرية). أو الزرّان „Nachkommastelle hinzufügen / löschen“ (إضافة / حذف منزلة عشرية) في شريط الأدوات.",
  "Was gibt es beim Pausenverkauf? Klick auf eine gelbe Zelle und tipp oben ein: drei Artikel in Spalte A und ihre Preise in Spalte B. Mit Enter bestätigst du.": "ماذا يمكنك أن تشتري من كشك المدرسة؟ انقر على خلية صفراء واكتب في الأعلى: ثلاثة أصناف في العمود A وأسعارها في العمود B. أكّد بـ <kbd>Enter</kbd>.",
  "Achte darauf: Wo landen die Wörter in der Zelle, wo die Preise? Probier auch mal 0.85 mit Punkt.": "<strong>انظر جيدًا:</strong> أين تقع الكلمات في الخلية، وأين الأسعار؟ جرّب أيضًا <code>0.85</code> بنقطة.",
- "Jede Zelle hat eine Adresse: erst die Spalte (Buchstabe), dann die Zeile (Zahl). Beispiel: C4.": "لكل خلية <strong>عنوان</strong>: أولًا <strong>Spalte</strong> (العمود، حرف)، ثم <strong>Zeile</strong> (الصف، رقم). مثال: <code>C4</code>.",
  "Eingeben: Zelle anklicken, tippen, Enter (nach unten) oder Tab (nach rechts).": "<strong>الكتابة:</strong> انقر على خلية، اكتب، <kbd>Enter</kbd> (إلى الأسفل) أو <kbd>Tab</kbd> (إلى اليمين).",
  "Text steht links, Zahlen stehen rechts. Steht eine Zahl links, ist sie Text, und damit rechnet Calc nicht.": "<strong>النص يكون على اليسار، والأرقام على اليمين.</strong> إذا كان رقم على اليسار فهو نص – وCalc لا يستطيع الحساب به.",
  "Zahlen ohne € und mit Komma tippen: 1,49. Das € kommt durch Formatieren.": "اكتب الأرقام <strong>بدون €</strong> و<strong>بفاصلة</strong>: <code>1,49</code>. الـ € تأتي من التنسيق.",
- "Formatieren: Rechtsklick → Zellen formatieren … Dort stellst du auch die Nachkommastellen ein. Die Anzeige wird gerundet, gespeichert bleibt der genaue Wert.": "<strong>التنسيق:</strong> نقر يمين → <strong>Zellen formatieren …</strong> (تنسيق الخلايا). هناك تضبط أيضًا <strong>Nachkommastellen</strong> (المنازل العشرية). العرض مقرّب، لكن القيمة الدقيقة تبقى محفوظة.",
  "🏆 Alle 6 ohne Fehler! Du kannst Adressen lesen wie ein Profi. Schau mal oben links ins Namenfeld: Dort steht immer die Adresse der Zelle, die du gerade angeklickt hast.": "🏆 الست كلها بدون خطأ! أنت تقرأ العناوين كالمحترفين. انظر أعلى اليسار في <strong>Namenfeld</strong> (مربع الاسم): يُظهر دائمًا عنوان الخلية التي نقرت عليها للتو.",
  "✔ Geschafft! ({} × daneben) Tipp: Oben links im Namenfeld steht immer die Adresse der angeklickten Zelle.": "✔ انتهى! ({} × أخطأت) تلميح: <strong>Namenfeld</strong> (مربع الاسم) أعلى اليسار يُظهر دائمًا عنوان الخلية المنقورة.",
  "Runde {} von {}": "الجولة {} من {}",
@@ -56,7 +54,6 @@
  "📝 Blitzschlange (Abenteuerland Nord) – 32 Meter hoch, 80 km/h schnell": "📝 Blitzschlange (Abenteuerland Nord) – ارتفاعها 32 مترًا، وسرعتها 80 كم/س",
  "Zwei Achterbahn-Notizen, total durcheinander. Bring sie in die Tabelle: eine Angabe pro Zelle.": "ملاحظتان عن قطار الملاهي، مختلطتان تمامًا. ضعهما في الجدول: <strong>معلومة واحدة في كل خلية</strong>.",
  "Bei Höhe und Tempo tippst du nur die Zahl. Die Einheit kommt in die Überschrift: Ändere C1 in Höhe in m und D1 in Tempo in km/h.": "في الارتفاع والسرعة اكتب <strong>الرقم فقط</strong>. الوحدة تُكتب في العنوان: غيّر C1 إلى <code>Höhe in m</code> و D1 إلى <code>Tempo in km/h</code>.",
- "Eine Angabe pro Zelle. Einheiten wie m oder Stück gehören in die Überschrift: Höhe in m.": "<strong>معلومة واحدة في كل خلية.</strong> الوحدات مثل m أو Stück (قطعة) مكانها العنوان: <code>Höhe in m</code>.",
  "ODS Üben: Hunderter-Puzzlek8-01-erste-schritte-mehr-puzzle.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: أحجية المئة</strong><small>k8-01-erste-schritte-mehr-puzzle.ods</small></span>",
  "ODS ★ Expedition: Springen statt klickenk8-01-erste-schritte-expedition.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>★ Expedition: قفز بدل النقر</strong><small>k8-01-erste-schritte-expedition.ods</small></span>",
  "In {}{} steht {}. Das ist Text, damit rechnet Calc nicht. Tippe nur die Zahl, die Einheit kommt in die Überschrift.": "في {}{} يوجد <code>{}</code>. هذا نص، ولا يحسب Calc به. اكتب <strong>الرقم فقط</strong>، والوحدة في العنوان.",
@@ -127,5 +124,6 @@
  "Calc hat falsch gerechnet.": "‏Calc حسب خطأ.",
  "In der Zelle steht wirklich 1.": "في الخلية فعلًا 1.",
  "Die Zelle rundet nur die Anzeige. Mit „Nachkommastelle hinzufügen“ siehst du die Cent.": "الخلية تقرّب العرض فقط. مع „Nachkommastelle hinzufügen“ (إضافة منزلة عشرية) ترى السنتات.",
- "2 So ist Calc aufgebaut 6 Min": "<span class=\"step-no\">2</span> هكذا يُبنى Calc <span class=\"chip\">6 د</span>"
+ "2 So ist Calc aufgebaut 6 Min": "<span class=\"step-no\">2</span> هكذا يُبنى Calc <span class=\"chip\">6 د</span>",
+ "Heute neu: Abschnitt ① Zellen und Eingeben. Die Abschnitte ② und ③ lernst du in den nächsten zwei Stunden.": "<strong>جديد اليوم: القسم ① Zellen und Eingeben (الخلايا والإدخال).</strong> القسمان ② و③ تتعلّمهما في الحصتين القادمتين."
 }

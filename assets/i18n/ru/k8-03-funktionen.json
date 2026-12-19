@@ -8,7 +8,6 @@
  ") tippen und Enter.": "Введи <code>)</code> и нажми <kbd>Enter</kbd>.",
  "Abkürzung in Calc: der Knopf Σ links neben der Eingabezeile.": "Быстрый способ в Calc: кнопка <strong>Σ</strong> слева от <strong>Eingabezeile</strong> (строка ввода).",
  "SUMME zählt zusammen · MITTELWERT = Durchschnitt · MIN = kleinster Wert · MAX = größter Wert.": "<strong>SUMME</strong> складывает · <strong>MITTELWERT</strong> = среднее · <strong>MIN</strong> = наименьшее значение · <strong>MAX</strong> = наибольшее значение.",
- "Leere Zellen zählen nicht mit.": "Пустые ячейки не считаются.",
  "SUMME zählt sie zusammen: 37.000 Schritte. Egal ob 5 oder 365 Zellen, die Formel bleibt kurz.": "SUMME их складывает: <strong>37.000</strong> шагов. Хоть 5, хоть 365 ячеек – формула остаётся короткой.",
  "die ganze Woche": "вся неделя",
  "den kleinsten Wert": "наименьшее значение",
@@ -29,7 +28,6 @@
  "Lange Liste, z. B. 365 Tage? Nach =SUMME( die erste Zahl anklicken, dann Strg + ⇧ + ↓: Alles bis zum Ende der Liste ist markiert.": "<strong>Длинный список, напр. 365 дней?</strong> После <code>=SUMME(</code> щёлкни первое число, потом <kbd>Strg</kbd> + <kbd>⇧</kbd> + <kbd>↓</kbd>: всё до конца списка выделено.",
  "Der Σ-Knopf rät den Bereich. Meistens stimmt er. Hier sind zwei Fallen versteckt!": "Кнопка Σ <strong>угадывает</strong> диапазон. Обычно верно. Здесь спрятаны две ловушки!",
  "Klick B8 an und dann auf Σ Summe. Schau dir den farbigen Rahmen an, bevor du Enter drückst. Stimmt der Bereich nicht, verbessere ihn in der Eingabezeile. Dann dasselbe für C8.": "Щёлкни B8, а потом <strong>Σ Summe</strong>. Посмотри на цветную рамку, <strong>прежде чем</strong> нажать <kbd>Enter</kbd>. Если диапазон неверный, исправь его в Eingabezeile (строка ввода). Потом то же для C8.",
- "Der Σ-Knopf rät den Bereich. Rahmen prüfen, dann erst Enter.": "Кнопка Σ угадывает диапазон. <strong>Проверь рамку</strong>, только потом <kbd>Enter</kbd>.",
  "ODS Üben: Zeugnis-Schnittk8-03-funktionen-mehr-zeugnis-schnitt.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: Средний балл в табеле</strong><small>k8-03-funktionen-mehr-zeugnis-schnitt.ods</small></span>",
  "ODS ★ Expedition: Würfeln mit Calck8-03-funktionen-expedition.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>★ Expedition: Бросаем кубик в Calc</strong><small>k8-03-funktionen-expedition.ods</small></span>",
  "Regen in mm": "Дождь в мм",
@@ -86,7 +84,6 @@
  "Fülle die vier gelben Zellen B7 bis B10. Nach =SUMME( kannst du hier mit gedrückter Maus von B2 bis B6 ziehen, wie in Calc.": "Заполни четыре жёлтые ячейки от B7 до B10. После <code>=SUMME(</code> здесь можно протянуть мышкой от B2 до B6, как в Calc.",
  "Eine Funktion schreibst du so: =NAME(Bereich), zum Beispiel =SUMME(B2:B6).": "Функцию пишут так: <code>=NAME(Bereich)</code>, напр. <code>=SUMME(B2:B6)</code>.",
  "Der Doppelpunkt heißt „bis“: B2:B6 heißt B2 bis B6.": "Двоеточие означает <strong>«до»</strong>: <code>B2:B6</code> значит от B2 до B6.",
- "Bereich markieren: Nach =SUMME( mit gedrückter Maustaste von B2 bis B6 ziehen. Lange Liste: erste Zahl anklicken, dann Strg + ⇧ + ↓.": "Выделить диапазон: после <code>=SUMME(</code> зажми кнопку мыши и протяни от B2 до B6. Длинный список: щёлкни первое число, потом <kbd>Strg</kbd> + <kbd>⇧</kbd> + <kbd>↓</kbd>.",
  "Der Doppelpunkt heißt „bis“. Schau auf den farbigen Rahmen: B2:B6 umfasst alle fünf Zellen von B2 bis B6.": "Двоеточие означает <strong>«до»</strong>. Посмотри на цветную рамку: <code>B2:B6</code> включает все пять ячеек от B2 до B6.",
  "In B4 steht jetzt Text. Tippe nur die Zahl, zum Beispiel 9000.": "Теперь в B4 стоит текст. Введи только число, например <code>9000</code>.",
  "In {} steht Text, keine Formel. Eine Formel beginnt mit =: ={}(B2:B6)": "В {} стоит текст, а не формула. Формула начинается с <code>=</code>: <code>={}(B2:B6)</code>",
@@ -136,5 +133,6 @@
  "B4 ist geändert. Alle vier Formeln rechnen von selbst neu. 🎉": "B4 изменена. Все четыре формулы сами пересчитываются. 🎉",
  "Calc zeigt #NAME?? Dann kennt Calc den Namen nicht – meist ein Tippfehler, z. B. =SUMM(…) statt =SUMME(…).": "Calc показывает <code>#NAME?</code>? Значит, Calc не знает это имя – обычно это опечатка, напр. <code>=SUMM(…)</code> вместо <code>=SUMME(…)</code>.",
  "{} zeigt #NAME?: Diesen Namen kennt Calc nicht – ein Tippfehler. Die Funktion heißt {}.": "{} показывает <strong>#NAME?</strong>: это имя Calc не знает – опечатка. Функция называется <code>{}</code>.",
- "ODS Üben: Wie ist die Probe ausgefallen?k8-03-funktionen-mehr-notenspiegel.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: Как написали контрольную?</strong><small>k8-03-funktionen-mehr-notenspiegel.ods</small></span>"
+ "ODS Üben: Wie ist die Probe ausgefallen?k8-03-funktionen-mehr-notenspiegel.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: Как написали контрольную?</strong><small>k8-03-funktionen-mehr-notenspiegel.ods</small></span>",
+ "Heute neu: Abschnitt ③ Funktionen. Jetzt ist dein Ratgeber komplett.": "<strong>Сегодня новое: раздел ③ Funktionen (функции).</strong> Теперь твоя памятка полная."
 }

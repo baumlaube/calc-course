@@ -22,11 +22,9 @@
  "In Calc: Rechtsklick → Zellen formatieren … → Zahlen → Nachkommastellen. Oder die Knöpfe „Nachkommastelle hinzufügen / löschen“ in der Symbolleiste.": "W Calc: prawy przycisk → <strong>Zellen formatieren …</strong> (formatuj komórki) → <strong>Zahlen</strong> (liczby) → <strong>Nachkommastellen</strong> (miejsca po przecinku). Albo przyciski „Nachkommastelle hinzufügen / löschen“ (dodaj / usuń miejsce po przecinku) na pasku narzędzi.",
  "Was gibt es beim Pausenverkauf? Klick auf eine gelbe Zelle und tipp oben ein: drei Artikel in Spalte A und ihre Preise in Spalte B. Mit Enter bestätigst du.": "Co można kupić w szkolnym sklepiku? Kliknij żółtą komórkę i wpisz u góry: trzy produkty w kolumnie A i ich ceny w kolumnie B. Naciśnij <kbd>Enter</kbd>, żeby zatwierdzić.",
  "Achte darauf: Wo landen die Wörter in der Zelle, wo die Preise? Probier auch mal 0.85 mit Punkt.": "<strong>Przyjrzyj się:</strong> Gdzie w komórce lądują słowa, a gdzie ceny? Wypróbuj też <code>0.85</code> z kropką.",
- "Jede Zelle hat eine Adresse: erst die Spalte (Buchstabe), dann die Zeile (Zahl). Beispiel: C4.": "Każda komórka ma <strong>adres</strong>: najpierw <strong>Spalte</strong> (kolumna, litera), potem <strong>Zeile</strong> (wiersz, liczba). Przykład: <code>C4</code>.",
  "Eingeben: Zelle anklicken, tippen, Enter (nach unten) oder Tab (nach rechts).": "<strong>Wpisywanie:</strong> kliknij komórkę, pisz, <kbd>Enter</kbd> (w dół) albo <kbd>Tab</kbd> (w prawo).",
  "Text steht links, Zahlen stehen rechts. Steht eine Zahl links, ist sie Text, und damit rechnet Calc nicht.": "<strong>Tekst stoi po lewej, liczby po prawej.</strong> Jeśli liczba stoi po lewej, to jest tekst – a Calc nie może z nim liczyć.",
  "Zahlen ohne € und mit Komma tippen: 1,49. Das € kommt durch Formatieren.": "Liczby wpisuj <strong>bez €</strong> i z <strong>przecinkiem</strong>: <code>1,49</code>. Znak € pochodzi z formatowania.",
- "Formatieren: Rechtsklick → Zellen formatieren … Dort stellst du auch die Nachkommastellen ein. Die Anzeige wird gerundet, gespeichert bleibt der genaue Wert.": "<strong>Formatowanie:</strong> prawy przycisk → <strong>Zellen formatieren …</strong> (formatuj komórki). Tam ustawiasz też <strong>Nachkommastellen</strong> (miejsca po przecinku). Wyświetlanie jest zaokrąglone, ale dokładna wartość zostaje zapisana.",
  "🏆 Alle 6 ohne Fehler! Du kannst Adressen lesen wie ein Profi. Schau mal oben links ins Namenfeld: Dort steht immer die Adresse der Zelle, die du gerade angeklickt hast.": "🏆 Wszystkie 6 bez błędu! Adresy czytasz jak zawodowiec. Spójrz w lewy górny róg na <strong>Namenfeld</strong> (pole nazwy): zawsze pokazuje adres klikniętej komórki.",
  "✔ Geschafft! ({} × daneben) Tipp: Oben links im Namenfeld steht immer die Adresse der angeklickten Zelle.": "✔ Gotowe! ({} × pudło) Wskazówka: <strong>Namenfeld</strong> (pole nazwy) w lewym górnym rogu zawsze pokazuje adres klikniętej komórki.",
  "Runde {} von {}": "Runda {} z {}",
@@ -56,7 +54,6 @@
  "📝 Blitzschlange (Abenteuerland Nord) – 32 Meter hoch, 80 km/h schnell": "📝 Blitzschlange (Abenteuerland Nord) – 32 metry wysokości, 80 km/h",
  "Zwei Achterbahn-Notizen, total durcheinander. Bring sie in die Tabelle: eine Angabe pro Zelle.": "Dwie notatki o kolejkach górskich, zupełnie pomieszane. Wpisz je do tabeli: <strong>jedna informacja w jednej komórce</strong>.",
  "Bei Höhe und Tempo tippst du nur die Zahl. Die Einheit kommt in die Überschrift: Ändere C1 in Höhe in m und D1 in Tempo in km/h.": "Przy wysokości i prędkości wpisujesz <strong>tylko liczbę</strong>. Jednostka trafia do nagłówka: zmień C1 na <code>Höhe in m</code>, a D1 na <code>Tempo in km/h</code>.",
- "Eine Angabe pro Zelle. Einheiten wie m oder Stück gehören in die Überschrift: Höhe in m.": "<strong>Jedna informacja w jednej komórce.</strong> Jednostki jak m czy sztuki należą do nagłówka: <code>Höhe in m</code>.",
  "ODS Üben: Hunderter-Puzzlek8-01-erste-schritte-mehr-puzzle.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: Puzzle setki</strong><small>k8-01-erste-schritte-mehr-puzzle.ods</small></span>",
  "ODS ★ Expedition: Springen statt klickenk8-01-erste-schritte-expedition.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>★ Expedition: Skacz zamiast klikać</strong><small>k8-01-erste-schritte-expedition.ods</small></span>",
  "In {}{} steht {}. Das ist Text, damit rechnet Calc nicht. Tippe nur die Zahl, die Einheit kommt in die Überschrift.": "W {}{} jest <code>{}</code>. To tekst, Calc nim nie liczy. Wpisz <strong>tylko liczbę</strong>, jednostka idzie do nagłówka.",
@@ -127,5 +124,6 @@
  "Calc hat falsch gerechnet.": "Calc źle policzył.",
  "In der Zelle steht wirklich 1.": "W komórce naprawdę jest 1.",
  "Die Zelle rundet nur die Anzeige. Mit „Nachkommastelle hinzufügen“ siehst du die Cent.": "Komórka tylko zaokrągla wyświetlanie. Przez „Nachkommastelle hinzufügen“ (dodaj miejsce po przecinku) widzisz grosze.",
- "2 So ist Calc aufgebaut 6 Min": "<span class=\"step-no\">2</span> Jak zbudowany jest Calc <span class=\"chip\">6 min</span>"
+ "2 So ist Calc aufgebaut 6 Min": "<span class=\"step-no\">2</span> Jak zbudowany jest Calc <span class=\"chip\">6 min</span>",
+ "Heute neu: Abschnitt ① Zellen und Eingeben. Die Abschnitte ② und ③ lernst du in den nächsten zwei Stunden.": "<strong>Dziś nowe: część ① Zellen und Eingeben (komórki i wpisywanie).</strong> Części ② i ③ poznasz na dwóch następnych lekcjach."
 }

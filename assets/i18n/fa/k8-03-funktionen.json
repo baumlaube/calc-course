@@ -8,7 +8,6 @@
  ") tippen und Enter.": "<code>)</code> را بنویس و <kbd>Enter</kbd> را بزن.",
  "Abkürzung in Calc: der Knopf Σ links neben der Eingabezeile.": "میان‌بر در Calc: دکمهٔ <strong>Σ</strong> سمت چپ <strong>Eingabezeile</strong> (خط ورودی).",
  "SUMME zählt zusammen · MITTELWERT = Durchschnitt · MIN = kleinster Wert · MAX = größter Wert.": "<strong>SUMME</strong> جمع می‌زند · <strong>MITTELWERT</strong> = میانگین · <strong>MIN</strong> = کوچک‌ترین مقدار · <strong>MAX</strong> = بزرگ‌ترین مقدار.",
- "Leere Zellen zählen nicht mit.": "خانه‌های خالی حساب نمی‌شوند.",
  "SUMME zählt sie zusammen: 37.000 Schritte. Egal ob 5 oder 365 Zellen, die Formel bleibt kurz.": "SUMME آن‌ها را جمع می‌زند: <strong>37.000</strong> قدم. چه 5 خانه چه 365 خانه – فرمول کوتاه می‌ماند.",
  "die ganze Woche": "کل هفته",
  "den kleinsten Wert": "کوچک‌ترین مقدار",
@@ -29,7 +28,6 @@
  "Lange Liste, z. B. 365 Tage? Nach =SUMME( die erste Zahl anklicken, dann Strg + ⇧ + ↓: Alles bis zum Ende der Liste ist markiert.": "<strong>فهرست بلند، مثلاً ۳۶۵ روز؟</strong> بعد از <code>=SUMME(</code> روی اولین عدد کلیک کن، بعد <kbd>Strg</kbd> + <kbd>⇧</kbd> + <kbd>↓</kbd>: همه چیز تا آخر فهرست انتخاب می‌شود.",
  "Der Σ-Knopf rät den Bereich. Meistens stimmt er. Hier sind zwei Fallen versteckt!": "دکمه Σ محدوده را <strong>حدس می‌زند</strong>. بیشتر وقت‌ها درست است. این‌جا دو تله پنهان است!",
  "Klick B8 an und dann auf Σ Summe. Schau dir den farbigen Rahmen an, bevor du Enter drückst. Stimmt der Bereich nicht, verbessere ihn in der Eingabezeile. Dann dasselbe für C8.": "روی B8 و بعد روی <strong>Σ Summe</strong> کلیک کن. <strong>پیش از</strong> زدن <kbd>Enter</kbd> به قاب رنگی نگاه کن. اگر محدوده درست نیست، آن را در Eingabezeile (نوار ورودی) درست کن. بعد همین کار را برای C8 بکن.",
- "Der Σ-Knopf rät den Bereich. Rahmen prüfen, dann erst Enter.": "دکمه Σ محدوده را حدس می‌زند. <strong>قاب را بررسی کن</strong>، بعد <kbd>Enter</kbd>.",
  "ODS Üben: Zeugnis-Schnittk8-03-funktionen-mehr-zeugnis-schnitt.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: معدل کارنامه</strong><small>k8-03-funktionen-mehr-zeugnis-schnitt.ods</small></span>",
  "ODS ★ Expedition: Würfeln mit Calck8-03-funktionen-expedition.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>★ Expedition: تاس انداختن با Calc</strong><small>k8-03-funktionen-expedition.ods</small></span>",
  "Regen in mm": "باران به میلی‌متر",
@@ -86,7 +84,6 @@
  "Fülle die vier gelben Zellen B7 bis B10. Nach =SUMME( kannst du hier mit gedrückter Maus von B2 bis B6 ziehen, wie in Calc.": "چهار خانهٔ زرد B7 تا B10 را پر کن. بعد از <code>=SUMME(</code> اینجا هم می‌توانی با موس از B2 تا B6 بکشی، درست مثل Calc.",
  "Eine Funktion schreibst du so: =NAME(Bereich), zum Beispiel =SUMME(B2:B6).": "یک تابع را این‌طور می‌نویسی: <code>=NAME(Bereich)</code> (Bereich = محدوده)، مثلاً <code>=SUMME(B2:B6)</code>.",
  "Der Doppelpunkt heißt „bis“: B2:B6 heißt B2 bis B6.": "دو نقطه یعنی <strong>«تا»</strong>: <code>B2:B6</code> یعنی از B2 تا B6.",
- "Bereich markieren: Nach =SUMME( mit gedrückter Maustaste von B2 bis B6 ziehen. Lange Liste: erste Zahl anklicken, dann Strg + ⇧ + ↓.": "انتخاب محدوده: بعد از <code>=SUMME(</code> دکمه ماوس را نگه دار و از B2 تا B6 بکش. فهرست بلند: روی اولین عدد کلیک کن، بعد <kbd>Strg</kbd> + <kbd>⇧</kbd> + <kbd>↓</kbd>.",
  "Der Doppelpunkt heißt „bis“. Schau auf den farbigen Rahmen: B2:B6 umfasst alle fünf Zellen von B2 bis B6.": "دو نقطه یعنی <strong>«تا»</strong>. به قاب رنگی نگاه کن: <code>B2:B6</code> هر پنج خانه از B2 تا B6 را شامل می‌شود.",
  "In B4 steht jetzt Text. Tippe nur die Zahl, zum Beispiel 9000.": "حالا در B4 متن هست. فقط عدد را تایپ کن، مثلاً <code>9000</code>.",
  "In {} steht Text, keine Formel. Eine Formel beginnt mit =: ={}(B2:B6)": "در {} متن هست، نه فرمول. فرمول با <code>=</code> شروع می‌شود: <code>={}(B2:B6)</code>",
@@ -136,5 +133,6 @@
  "B4 ist geändert. Alle vier Formeln rechnen von selbst neu. 🎉": "B4 تغییر کرد. هر چهار فرمول خودشان دوباره حساب می‌کنند. 🎉",
  "Calc zeigt #NAME?? Dann kennt Calc den Namen nicht – meist ein Tippfehler, z. B. =SUMM(…) statt =SUMME(…).": "Calc <code>#NAME?</code> نشان می‌دهد؟ پس Calc این نام را نمی‌شناسد – معمولاً اشتباه تایپی، مثلاً <code>=SUMM(…)</code> به جای <code>=SUMME(…)</code>.",
  "{} zeigt #NAME?: Diesen Namen kennt Calc nicht – ein Tippfehler. Die Funktion heißt {}.": "{} <strong>#NAME?</strong> نشان می‌دهد: Calc این نام را نمی‌شناسد – اشتباه تایپی. نام تابع <code>{}</code> است.",
- "ODS Üben: Wie ist die Probe ausgefallen?k8-03-funktionen-mehr-notenspiegel.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: امتحان چطور شد؟</strong><small>k8-03-funktionen-mehr-notenspiegel.ods</small></span>"
+ "ODS Üben: Wie ist die Probe ausgefallen?k8-03-funktionen-mehr-notenspiegel.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: امتحان چطور شد؟</strong><small>k8-03-funktionen-mehr-notenspiegel.ods</small></span>",
+ "Heute neu: Abschnitt ③ Funktionen. Jetzt ist dein Ratgeber komplett.": "<strong>امروز جدید: بخش ③ Funktionen (تابع‌ها).</strong> حالا راهنمای تو کامل است."
 }

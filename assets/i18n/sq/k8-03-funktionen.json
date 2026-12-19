@@ -8,7 +8,6 @@
  ") tippen und Enter.": "Shkruaj <code>)</code> dhe shtyp <kbd>Enter</kbd>.",
  "Abkürzung in Calc: der Knopf Σ links neben der Eingabezeile.": "Shkurtore në Calc: butoni <strong>Σ</strong> në të majtë të <strong>Eingabezeile</strong> (rreshti i hyrjes).",
  "SUMME zählt zusammen · MITTELWERT = Durchschnitt · MIN = kleinster Wert · MAX = größter Wert.": "<strong>SUMME</strong> mbledh · <strong>MITTELWERT</strong> = mesatarja · <strong>MIN</strong> = vlera më e vogël · <strong>MAX</strong> = vlera më e madhe.",
- "Leere Zellen zählen nicht mit.": "Qelizat bosh nuk numërohen.",
  "SUMME zählt sie zusammen: 37.000 Schritte. Egal ob 5 oder 365 Zellen, die Formel bleibt kurz.": "SUMME i mbledh: <strong>37.000</strong> hapa. Qofshin 5 apo 365 qeliza – formula mbetet e shkurtër.",
  "die ganze Woche": "gjithë javën",
  "den kleinsten Wert": "vlerën më të vogël",
@@ -29,7 +28,6 @@
  "Lange Liste, z. B. 365 Tage? Nach =SUMME( die erste Zahl anklicken, dann Strg + ⇧ + ↓: Alles bis zum Ende der Liste ist markiert.": "<strong>Listë e gjatë, p.sh. 365 ditë?</strong> Pas <code>=SUMME(</code> kliko numrin e parë, pastaj <kbd>Strg</kbd> + <kbd>⇧</kbd> + <kbd>↓</kbd>: gjithçka deri në fund të listës zgjidhet.",
  "Der Σ-Knopf rät den Bereich. Meistens stimmt er. Hier sind zwei Fallen versteckt!": "Butoni Σ <strong>hamendëson</strong> zonën. Zakonisht ka të drejtë. Këtu janë fshehur dy kurthe!",
  "Klick B8 an und dann auf Σ Summe. Schau dir den farbigen Rahmen an, bevor du Enter drückst. Stimmt der Bereich nicht, verbessere ihn in der Eingabezeile. Dann dasselbe für C8.": "Kliko B8 dhe pastaj <strong>Σ Summe</strong>. Shiko kornizën me ngjyrë <strong>para se</strong> të shtypësh <kbd>Enter</kbd>. Nëse zona nuk është e saktë, korrigjoje në Eingabezeile (rreshti i hyrjes). Pastaj e njëjta për C8.",
- "Der Σ-Knopf rät den Bereich. Rahmen prüfen, dann erst Enter.": "Butoni Σ hamendëson zonën. <strong>Kontrollo kornizën</strong>, vetëm pastaj <kbd>Enter</kbd>.",
  "ODS Üben: Zeugnis-Schnittk8-03-funktionen-mehr-zeugnis-schnitt.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: Mesatarja në dëftesë</strong><small>k8-03-funktionen-mehr-zeugnis-schnitt.ods</small></span>",
  "ODS ★ Expedition: Würfeln mit Calck8-03-funktionen-expedition.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>★ Expedition: Hedhja e zarit me Calc</strong><small>k8-03-funktionen-expedition.ods</small></span>",
  "Regen in mm": "Shiu në mm",
@@ -86,7 +84,6 @@
  "Fülle die vier gelben Zellen B7 bis B10. Nach =SUMME( kannst du hier mit gedrückter Maus von B2 bis B6 ziehen, wie in Calc.": "Plotëso katër qelizat e verdha B7 deri te B10. Pas <code>=SUMME(</code> mund të tërheqësh edhe këtu me maus nga B2 te B6, njësoj si në Calc.",
  "Eine Funktion schreibst du so: =NAME(Bereich), zum Beispiel =SUMME(B2:B6).": "Një funksion shkruhet kështu: <code>=NAME(Bereich)</code> (Bereich = zona), p.sh. <code>=SUMME(B2:B6)</code>.",
  "Der Doppelpunkt heißt „bis“: B2:B6 heißt B2 bis B6.": "Dy pikat do të thonë <strong>„deri te”</strong>: <code>B2:B6</code> do të thotë nga B2 deri te B6.",
- "Bereich markieren: Nach =SUMME( mit gedrückter Maustaste von B2 bis B6 ziehen. Lange Liste: erste Zahl anklicken, dann Strg + ⇧ + ↓.": "Zgjidh një zonë: pas <code>=SUMME(</code> mbaj butonin e miut dhe tërhiq nga B2 në B6. Listë e gjatë: kliko numrin e parë, pastaj <kbd>Strg</kbd> + <kbd>⇧</kbd> + <kbd>↓</kbd>.",
  "Der Doppelpunkt heißt „bis“. Schau auf den farbigen Rahmen: B2:B6 umfasst alle fünf Zellen von B2 bis B6.": "Dy pikat do të thonë <strong>„deri te”</strong>. Shiko kornizën me ngjyrë: <code>B2:B6</code> përfshin të pesë qelizat nga B2 deri te B6.",
  "In B4 steht jetzt Text. Tippe nur die Zahl, zum Beispiel 9000.": "Tani në B4 ka tekst. Shkruaj vetëm numrin, për shembull <code>9000</code>.",
  "In {} steht Text, keine Formel. Eine Formel beginnt mit =: ={}(B2:B6)": "Në {} ka tekst, jo formulë. Një formulë fillon me <code>=</code>: <code>={}(B2:B6)</code>",
@@ -136,5 +133,6 @@
  "B4 ist geändert. Alle vier Formeln rechnen von selbst neu. 🎉": "B4 u ndryshua. Të katër formulat rillogarisin vetë. 🎉",
  "Calc zeigt #NAME?? Dann kennt Calc den Namen nicht – meist ein Tippfehler, z. B. =SUMM(…) statt =SUMME(…).": "Calc tregon <code>#NAME?</code>? Atëherë Calc nuk e njeh emrin – zakonisht gabim shkrimi, p.sh. <code>=SUMM(…)</code> në vend të <code>=SUMME(…)</code>.",
  "{} zeigt #NAME?: Diesen Namen kennt Calc nicht – ein Tippfehler. Die Funktion heißt {}.": "{} tregon <strong>#NAME?</strong>: Calc nuk e njeh këtë emër – gabim shkrimi. Funksioni quhet <code>{}</code>.",
- "ODS Üben: Wie ist die Probe ausgefallen?k8-03-funktionen-mehr-notenspiegel.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: Si doli provimi?</strong><small>k8-03-funktionen-mehr-notenspiegel.ods</small></span>"
+ "ODS Üben: Wie ist die Probe ausgefallen?k8-03-funktionen-mehr-notenspiegel.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: Si doli provimi?</strong><small>k8-03-funktionen-mehr-notenspiegel.ods</small></span>",
+ "Heute neu: Abschnitt ③ Funktionen. Jetzt ist dein Ratgeber komplett.": "<strong>E re sot: pjesa ③ Funktionen (funksionet).</strong> Tani udhëzuesi yt është i plotë."
 }

@@ -27,12 +27,9 @@
  "Bei Höhe und Tempo tippst du nur die Zahl. Die Einheit kommt in die Überschrift: Ändere C1 in Höhe in m und D1 in Tempo in km/h.": "Kod visine i brzine pišeš <strong>samo broj</strong>. Jedinica ide u naslov: promijeni C1 u <code>Höhe in m</code> i D1 u <code>Tempo in km/h</code>.",
  "Was gibt es beim Pausenverkauf? Klick auf eine gelbe Zelle und tipp oben ein: drei Artikel in Spalte A und ihre Preise in Spalte B. Mit Enter bestätigst du.": "Šta se prodaje na odmoru? Klikni na žutu ćeliju i upiši gore: tri artikla u kolonu A i njihove cijene u kolonu B. Sa <kbd>Enter</kbd> potvrđuješ.",
  "Achte darauf: Wo landen die Wörter in der Zelle, wo die Preise? Probier auch mal 0.85 mit Punkt.": "<strong>Obrati pažnju:</strong> Gdje u ćeliji završe riječi, a gdje cijene? Probaj i <code>0.85</code> sa tačkom.",
- "Jede Zelle hat eine Adresse: erst die Spalte (Buchstabe), dann die Zeile (Zahl). Beispiel: C4.": "Svaka ćelija ima <strong>adresu</strong>: prvo kolona (slovo), onda red (broj). Primjer: <code>C4</code>.",
  "Eingeben: Zelle anklicken, tippen, Enter (nach unten) oder Tab (nach rechts).": "<strong>Upisivanje:</strong> klikni na ćeliju, piši, <kbd>Enter</kbd> (nadolje) ili <kbd>Tab</kbd> (udesno).",
  "Text steht links, Zahlen stehen rechts. Steht eine Zahl links, ist sie Text, und damit rechnet Calc nicht.": "<strong>Tekst stoji lijevo, brojevi stoje desno.</strong> Ako broj stoji lijevo, on je tekst i s njim Calc ne računa.",
  "Zahlen ohne € und mit Komma tippen: 1,49. Das € kommt durch Formatieren.": "Brojeve piši <strong>bez €</strong> i sa <strong>zarezom</strong>: <code>1,49</code>. € dolazi formatiranjem.",
- "Eine Angabe pro Zelle. Einheiten wie m oder Stück gehören in die Überschrift: Höhe in m.": "<strong>Jedan podatak po ćeliji.</strong> Jedinice kao m ili Stück (komad) idu u naslov: <code>Höhe in m</code>.",
- "Formatieren: Rechtsklick → Zellen formatieren … Dort stellst du auch die Nachkommastellen ein. Die Anzeige wird gerundet, gespeichert bleibt der genaue Wert.": "<strong>Formatiranje:</strong> desni klik → Zellen formatieren … (formatiraj ćelije). Tamo podešavaš i <strong>Nachkommastellen</strong> (decimalna mjesta). Prikaz se zaokružuje, a sačuvana ostaje tačna vrijednost.",
  "ODS Üben: Hunderter-Puzzlek8-01-erste-schritte-mehr-puzzle.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: slagalica sa stotinom</strong><small>k8-01-erste-schritte-mehr-puzzle.ods</small></span>",
  "ODS ★ Expedition: Springen statt klickenk8-01-erste-schritte-expedition.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>★ Expedition: skakanje umjesto klikanja</strong><small>k8-01-erste-schritte-expedition.ods</small></span>",
  "🏆 Alle 6 ohne Fehler! Du kannst Adressen lesen wie ein Profi. Schau mal oben links ins Namenfeld: Dort steht immer die Adresse der Zelle, die du gerade angeklickt hast.": "🏆 Svih 6 bez greške! Čitaš adrese kao profesionalac. Pogledaj gore lijevo u <strong>Namenfeld</strong> (polje za ime): tamo uvijek stoji adresa ćelije na koju si upravo kliknuo/la.",
@@ -126,5 +123,6 @@
  "Calc hat falsch gerechnet.": "Calc je pogrešno izračunao.",
  "In der Zelle steht wirklich 1.": "U ćeliji je stvarno 1.",
  "Die Zelle rundet nur die Anzeige. Mit „Nachkommastelle hinzufügen“ siehst du die Cent.": "Ćelija samo zaokružuje prikaz. Sa „Nachkommastelle hinzufügen“ (dodaj decimalno mjesto) vidiš cente.",
- "2 So ist Calc aufgebaut 6 Min": "<span class=\"step-no\">2</span> Ovako je Calc napravljen <span class=\"chip\">6 min</span>"
+ "2 So ist Calc aufgebaut 6 Min": "<span class=\"step-no\">2</span> Ovako je Calc napravljen <span class=\"chip\">6 min</span>",
+ "Heute neu: Abschnitt ① Zellen und Eingeben. Die Abschnitte ② und ③ lernst du in den nächsten zwei Stunden.": "<strong>Danas novo: dio ① Zellen und Eingeben (ćelije i unos).</strong> Dijelove ② i ③ učiš na sljedeća dva časa."
 }

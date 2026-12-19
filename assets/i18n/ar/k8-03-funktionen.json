@@ -8,7 +8,6 @@
  ") tippen und Enter.": "اكتب <code>)</code> واضغط <kbd>Enter</kbd>.",
  "Abkürzung in Calc: der Knopf Σ links neben der Eingabezeile.": "اختصار في Calc: الزر <strong>Σ</strong> على يسار <strong>Eingabezeile</strong> (سطر الإدخال).",
  "SUMME zählt zusammen · MITTELWERT = Durchschnitt · MIN = kleinster Wert · MAX = größter Wert.": "<strong>SUMME</strong> تجمع · <strong>MITTELWERT</strong> = المتوسط · <strong>MIN</strong> = أصغر قيمة · <strong>MAX</strong> = أكبر قيمة.",
- "Leere Zellen zählen nicht mit.": "الخلايا الفارغة لا تُحسب.",
  "SUMME zählt sie zusammen: 37.000 Schritte. Egal ob 5 oder 365 Zellen, die Formel bleibt kurz.": "SUMME تجمعها: <strong>37.000</strong> خطوة. سواء 5 أو 365 خلية – الصيغة تبقى قصيرة.",
  "die ganze Woche": "الأسبوع كله",
  "den kleinsten Wert": "أصغر قيمة",
@@ -29,7 +28,6 @@
  "Lange Liste, z. B. 365 Tage? Nach =SUMME( die erste Zahl anklicken, dann Strg + ⇧ + ↓: Alles bis zum Ende der Liste ist markiert.": "<strong>قائمة طويلة، مثل 365 يومًا؟</strong> بعد <code>=SUMME(</code> انقر أول رقم، ثم <kbd>Strg</kbd> + <kbd>⇧</kbd> + <kbd>↓</kbd>: يتم تحديد كل شيء حتى نهاية القائمة.",
  "Der Σ-Knopf rät den Bereich. Meistens stimmt er. Hier sind zwei Fallen versteckt!": "زر Σ <strong>يخمّن</strong> النطاق. غالبًا يكون صحيحًا. هنا فخّان مخفيّان!",
  "Klick B8 an und dann auf Σ Summe. Schau dir den farbigen Rahmen an, bevor du Enter drückst. Stimmt der Bereich nicht, verbessere ihn in der Eingabezeile. Dann dasselbe für C8.": "انقر B8 ثم <strong>Σ Summe</strong>. انظر إلى الإطار الملوّن <strong>قبل</strong> أن تضغط <kbd>Enter</kbd>. إذا كان النطاق خطأ، صحّحه في Eingabezeile (سطر الإدخال). ثم الشيء نفسه لـ C8.",
- "Der Σ-Knopf rät den Bereich. Rahmen prüfen, dann erst Enter.": "زر Σ يخمّن النطاق. <strong>تحقّق من الإطار</strong>، ثم اضغط <kbd>Enter</kbd>.",
  "ODS Üben: Zeugnis-Schnittk8-03-funktionen-mehr-zeugnis-schnitt.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: معدّل الشهادة</strong><small>k8-03-funktionen-mehr-zeugnis-schnitt.ods</small></span>",
  "ODS ★ Expedition: Würfeln mit Calck8-03-funktionen-expedition.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>★ Expedition: رمي النرد مع Calc</strong><small>k8-03-funktionen-expedition.ods</small></span>",
  "Regen in mm": "المطر بالملم",
@@ -86,7 +84,6 @@
  "Fülle die vier gelben Zellen B7 bis B10. Nach =SUMME( kannst du hier mit gedrückter Maus von B2 bis B6 ziehen, wie in Calc.": "املأ الخلايا الصفراء الأربع من B7 إلى B10. بعد <code>=SUMME(</code> يمكنك هنا السحب بالفأرة من B2 إلى B6، تمامًا كما في Calc.",
  "Eine Funktion schreibst du so: =NAME(Bereich), zum Beispiel =SUMME(B2:B6).": "تكتب الدالة هكذا: <code>=NAME(Bereich)</code>، مثلًا <code>=SUMME(B2:B6)</code>.",
  "Der Doppelpunkt heißt „bis“: B2:B6 heißt B2 bis B6.": "النقطتان تعنيان <strong>«إلى»</strong>: <code>B2:B6</code> تعني من B2 إلى B6.",
- "Bereich markieren: Nach =SUMME( mit gedrückter Maustaste von B2 bis B6 ziehen. Lange Liste: erste Zahl anklicken, dann Strg + ⇧ + ↓.": "تحديد نطاق: بعد <code>=SUMME(</code> اضغط زر الفأرة واسحب من B2 إلى B6. قائمة طويلة: انقر أول رقم، ثم <kbd>Strg</kbd> + <kbd>⇧</kbd> + <kbd>↓</kbd>.",
  "Der Doppelpunkt heißt „bis“. Schau auf den farbigen Rahmen: B2:B6 umfasst alle fünf Zellen von B2 bis B6.": "النقطتان تعنيان <strong>«إلى»</strong>. انظر إلى الإطار الملوّن: <code>B2:B6</code> يشمل الخلايا الخمس كلها من B2 إلى B6.",
  "In B4 steht jetzt Text. Tippe nur die Zahl, zum Beispiel 9000.": "في B4 الآن نص. اكتب العدد فقط، مثلًا <code>9000</code>.",
  "In {} steht Text, keine Formel. Eine Formel beginnt mit =: ={}(B2:B6)": "في {} نص، وليس صيغة. الصيغة تبدأ بـ <code>=</code>: <code>={}(B2:B6)</code>",
@@ -136,5 +133,6 @@
  "B4 ist geändert. Alle vier Formeln rechnen von selbst neu. 🎉": "تم تغيير B4. الصيغ الأربع كلها تُعيد الحساب وحدها. 🎉",
  "Calc zeigt #NAME?? Dann kennt Calc den Namen nicht – meist ein Tippfehler, z. B. =SUMM(…) statt =SUMME(…).": "Calc يُظهر <code>#NAME?</code>؟ إذن Calc لا يعرف هذا الاسم – غالبًا خطأ في الكتابة، مثل <code>=SUMM(…)</code> بدل <code>=SUMME(…)</code>.",
  "{} zeigt #NAME?: Diesen Namen kennt Calc nicht – ein Tippfehler. Die Funktion heißt {}.": "{} تُظهر <strong>#NAME?</strong>: Calc لا يعرف هذا الاسم – خطأ في الكتابة. اسم الدالة <code>{}</code>.",
- "ODS Üben: Wie ist die Probe ausgefallen?k8-03-funktionen-mehr-notenspiegel.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: كيف كانت نتيجة الاختبار؟</strong><small>k8-03-funktionen-mehr-notenspiegel.ods</small></span>"
+ "ODS Üben: Wie ist die Probe ausgefallen?k8-03-funktionen-mehr-notenspiegel.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: كيف كانت نتيجة الاختبار؟</strong><small>k8-03-funktionen-mehr-notenspiegel.ods</small></span>",
+ "Heute neu: Abschnitt ③ Funktionen. Jetzt ist dein Ratgeber komplett.": "<strong>جديد اليوم: القسم ③ Funktionen (الدوال).</strong> الآن دليلك كامل."
 }

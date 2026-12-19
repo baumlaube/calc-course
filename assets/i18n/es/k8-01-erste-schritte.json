@@ -22,11 +22,9 @@
  "In Calc: Rechtsklick → Zellen formatieren … → Zahlen → Nachkommastellen. Oder die Knöpfe „Nachkommastelle hinzufügen / löschen“ in der Symbolleiste.": "En Calc: clic derecho → <strong>Zellen formatieren …</strong> (formato de celdas) → <strong>Zahlen</strong> (números) → <strong>Nachkommastellen</strong> (decimales). O los botones „Nachkommastelle hinzufügen / löschen“ (añadir / quitar decimal) de la barra de herramientas.",
  "Was gibt es beim Pausenverkauf? Klick auf eine gelbe Zelle und tipp oben ein: drei Artikel in Spalte A und ihre Preise in Spalte B. Mit Enter bestätigst du.": "¿Qué puedes comprar en la cafetería del colegio? Haz clic en una celda amarilla y escribe arriba: tres productos en la columna A y sus precios en la columna B. Confirma con <kbd>Enter</kbd>.",
  "Achte darauf: Wo landen die Wörter in der Zelle, wo die Preise? Probier auch mal 0.85 mit Punkt.": "<strong>Fíjate bien:</strong> ¿dónde quedan las palabras en la celda y dónde los precios? Prueba también <code>0.85</code> con punto.",
- "Jede Zelle hat eine Adresse: erst die Spalte (Buchstabe), dann die Zeile (Zahl). Beispiel: C4.": "Cada celda tiene una <strong>dirección</strong>: primero la <strong>Spalte</strong> (columna, letra), luego la <strong>Zeile</strong> (fila, número). Ejemplo: <code>C4</code>.",
  "Eingeben: Zelle anklicken, tippen, Enter (nach unten) oder Tab (nach rechts).": "<strong>Escribir:</strong> haz clic en una celda, escribe, <kbd>Enter</kbd> (abajo) o <kbd>Tab</kbd> (derecha).",
  "Text steht links, Zahlen stehen rechts. Steht eine Zahl links, ist sie Text, und damit rechnet Calc nicht.": "<strong>El texto se queda a la izquierda, los números a la derecha.</strong> Si un número está a la izquierda, es texto, y Calc no puede calcular con él.",
  "Zahlen ohne € und mit Komma tippen: 1,49. Das € kommt durch Formatieren.": "Escribe los números <strong>sin €</strong> y con <strong>coma</strong>: <code>1,49</code>. El € viene del formato.",
- "Formatieren: Rechtsklick → Zellen formatieren … Dort stellst du auch die Nachkommastellen ein. Die Anzeige wird gerundet, gespeichert bleibt der genaue Wert.": "<strong>Formato:</strong> clic derecho → <strong>Zellen formatieren …</strong> (formato de celdas). Ahí también ajustas los <strong>Nachkommastellen</strong> (decimales). Lo que se ve se redondea, pero el valor exacto se guarda.",
  "🏆 Alle 6 ohne Fehler! Du kannst Adressen lesen wie ein Profi. Schau mal oben links ins Namenfeld: Dort steht immer die Adresse der Zelle, die du gerade angeklickt hast.": "🏆 ¡Las 6 sin fallos! Lees direcciones como un profesional. Mira arriba a la izquierda, en el <strong>Namenfeld</strong> (cuadro de nombre): siempre muestra la dirección de la celda en la que acabas de hacer clic.",
  "✔ Geschafft! ({} × daneben) Tipp: Oben links im Namenfeld steht immer die Adresse der angeklickten Zelle.": "✔ ¡Hecho! ({} × fallado) Consejo: el <strong>Namenfeld</strong> (cuadro de nombre) de arriba a la izquierda siempre muestra la dirección de la celda pulsada.",
  "Runde {} von {}": "Ronda {} de {}",
@@ -56,7 +54,6 @@
  "📝 Blitzschlange (Abenteuerland Nord) – 32 Meter hoch, 80 km/h schnell": "📝 Blitzschlange (Abenteuerland Nord) – 32 metros de alto, 80 km/h",
  "Zwei Achterbahn-Notizen, total durcheinander. Bring sie in die Tabelle: eine Angabe pro Zelle.": "Dos notas sobre montañas rusas, totalmente revueltas. Ponlas en la tabla: <strong>un solo dato por celda</strong>.",
  "Bei Höhe und Tempo tippst du nur die Zahl. Die Einheit kommt in die Überschrift: Ändere C1 in Höhe in m und D1 in Tempo in km/h.": "En altura y velocidad escribes <strong>solo el número</strong>. La unidad va en el encabezado: cambia C1 a <code>Höhe in m</code> y D1 a <code>Tempo in km/h</code>.",
- "Eine Angabe pro Zelle. Einheiten wie m oder Stück gehören in die Überschrift: Höhe in m.": "<strong>Un solo dato por celda.</strong> Las unidades como m o piezas van en el encabezado: <code>Höhe in m</code>.",
  "ODS Üben: Hunderter-Puzzlek8-01-erste-schritte-mehr-puzzle.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: El puzle del cien</strong><small>k8-01-erste-schritte-mehr-puzzle.ods</small></span>",
  "ODS ★ Expedition: Springen statt klickenk8-01-erste-schritte-expedition.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>★ Expedition: Saltar en vez de hacer clic</strong><small>k8-01-erste-schritte-expedition.ods</small></span>",
  "In {}{} steht {}. Das ist Text, damit rechnet Calc nicht. Tippe nur die Zahl, die Einheit kommt in die Überschrift.": "En {}{} pone <code>{}</code>. Eso es texto, Calc no calcula con él. Escribe <strong>solo el número</strong>, la unidad va en el encabezado.",
@@ -127,5 +124,6 @@
  "Calc hat falsch gerechnet.": "Calc ha calculado mal.",
  "In der Zelle steht wirklich 1.": "En la celda hay de verdad un 1.",
  "Die Zelle rundet nur die Anzeige. Mit „Nachkommastelle hinzufügen“ siehst du die Cent.": "La celda solo redondea lo que muestra. Con „Nachkommastelle hinzufügen“ (añadir decimal) ves los céntimos.",
- "2 So ist Calc aufgebaut 6 Min": "<span class=\"step-no\">2</span> Así está hecho Calc <span class=\"chip\">6 min</span>"
+ "2 So ist Calc aufgebaut 6 Min": "<span class=\"step-no\">2</span> Así está hecho Calc <span class=\"chip\">6 min</span>",
+ "Heute neu: Abschnitt ① Zellen und Eingeben. Die Abschnitte ② und ③ lernst du in den nächsten zwei Stunden.": "<strong>Nuevo hoy: apartado ① Zellen und Eingeben (celdas y escribir).</strong> Los apartados ② y ③ los aprendes en las dos próximas clases."
 }
