@@ -7,3 +7,20 @@
     Header set X-Robots-Tag "noindex, noarchive"
   </FilesMatch>
 </IfModule>
+
+# Zusatzmodule sind am 20.12.2026 von extra/ nach wik/ umgezogen (Zufall & Spiele nach k9/).
+# Alte Adressen (Links aus dem WiK-Kurs, Lesezeichen, Suchmaschinen) leiten dauerhaft weiter.
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteRule ^extra/01-zaehlenwenn\.html$       /wik/12-zaehlenwenn.html [R=301,L,NE]
+  RewriteRule ^extra/02-haushaltsbuch\.html$     /wik/13-haushaltsbuch.html [R=301,L,NE]
+  RewriteRule ^extra/03-sortieren-filtern\.html$ /wik/14-sortieren-filtern.html [R=301,L,NE]
+  RewriteRule ^extra/04-drucken\.html$           /wik/15-drucken.html [R=301,L,NE]
+  RewriteRule ^extra/05-brutto-netto\.html$      /wik/16-brutto-netto.html [R=301,L,NE]
+  RewriteRule ^extra/06-handyvertrag\.html$      /wik/17-handyvertrag.html [R=301,L,NE]
+  RewriteRule ^extra/07-sverweis\.html$          /wik/18-sverweis.html [R=301,L,NE]
+  RewriteRule ^extra/08-datum\.html$             /wik/19-datum.html [R=301,L,NE]
+  RewriteRule ^extra/09-text\.html$              /wik/20-text.html [R=301,L,NE]
+  RewriteRule ^extra/10-zufall\.html$            /k9/zufall.html [R=301,L,NE]
+  RewriteRule ^extra/?$                          / [R=301,L]
+</IfModule>

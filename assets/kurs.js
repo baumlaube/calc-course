@@ -253,11 +253,10 @@
   }
 
   /* Die Startseite öffnet beim nächsten Mal gleich den Reiter der zuletzt besuchten Seite. */
-  /* Zusatzmodule (extra/) gehören seit 12/2026 zu einem Jahrgang – siehe docs/wik.md. */
-  const EXTRA_JG = { "01": "k9", "02": "k8", "03": "k9", "04": "k8", "05": "k9", "06": "k10", "07": "k10", "08": "k9", "09": "k9", "10": "k9" };
-  const WIK_JG = { "01": "k8", "02": "k8", "03": "k9", "06": "k10", "07": "k10", "04": "k9", "05": "k9", "08": "k9", "09": "k9", "10": "k8", "11": "k8" };   // WiK-Module (wik/): Jahrgang ihrer Kachel
-  const reiter = location.pathname.match(/\/(k\d+|extra|wik)\/(\d\d)?[^/]*\.html$/);
-  if (reiter) store.set("calc-klasse", reiter[1] === "extra" ? (EXTRA_JG[reiter[2]] || "k9") : reiter[1] === "wik" ? (WIK_JG[reiter[2]] || "k9") : reiter[1]);
+  /* WiK-Seiten (wik/, seit 20.12.2026 auch die früheren Zusatzmodule aus extra/) merken sich den Jahrgang ihrer Kachel – siehe docs/wik.md. */
+  const WIK_JG = { "01": "k8", "02": "k8", "03": "k9", "06": "k10", "07": "k10", "04": "k9", "05": "k9", "08": "k9", "09": "k9", "10": "k8", "11": "k8", "12": "k9", "13": "k8", "14": "k9", "15": "k8", "16": "k9", "17": "k10", "18": "k10", "19": "k9", "20": "k9" };   // WiK-Module (wik/): Jahrgang ihrer Kachel
+  const reiter = location.pathname.match(/\/(k\d+|wik)\/(\d\d)?[^/]*\.html$/);
+  if (reiter) store.set("calc-klasse", reiter[1] === "wik" ? (WIK_JG[reiter[2]] || "k9") : reiter[1]);
 
   /* Sprunglink „Zum Lerninhalt“: erstes Element der Seite, nur sichtbar beim Tab-Drücken.
      Für Tastatur und Screenreader – sie müssen nicht jedes Mal durch den Kopfbereich. */
