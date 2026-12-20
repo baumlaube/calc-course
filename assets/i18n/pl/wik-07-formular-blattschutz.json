@@ -19,8 +19,6 @@
  "Calc lässt Deniz nicht tippen.": "Calc nie pozwala Denizowi pisać.",
  "Calc fragt Deniz nach einem Kennwort.": "Calc pyta Deniza o hasło.",
  "🏁 Heute baust du Formulare, die man ausfüllen, aber nicht kaputt machen kann. Am Ende des Lernblocks wartet ein Minispiel auf dich.": "🏁 Dziś budujesz formularze, które można wypełnić, ale nie można zepsuć. Na końcu bloku nauki czeka na ciebie minigra.",
- "2 🧠 Weißt du noch? 3 Min": "<span class=\"step-no\">2</span> 🧠 Weißt du noch? (Pamiętasz?) <span class=\"chip\">3 min</span>",
- "Drei kurze Aufgaben zu dem, was du heute brauchst. Erst selbst überlegen, dann nachsehen.": "Trzy krótkie zadania o tym, czego dziś potrzebujesz. Najpierw pomyśl sam, potem sprawdź.",
  "3 So schützt die Chefin ihre Vorlage 8 Min": "<span class=\"step-no\">3</span> Tak szefowa chroni swój szablon <span class=\"chip\">8 min</span>",
  "① Eingabefelder entsperren · ② Tabelle schützen · ③ testen": "① <strong>odblokować</strong> pola do wpisywania · ② <strong>chronić</strong> arkusz · ③ <strong>sprawdzić</strong>",
  "Eingabefelder entsperren": "odblokować pola do wpisywania",
@@ -159,8 +157,6 @@
  "{} ist ein fester Wert. Den bestimmt nicht, wer das Formular ausfüllt. Lass ihn gesperrt.": "{} to stała wartość. Nie decyduje o niej ten, kto wypełnia formularz. Zostaw ją zablokowaną.",
  "{} ist eine Beschriftung. Die muss niemand ändern. Lass sie gesperrt.": "{} to opis. Nikt nie musi go zmieniać. Zostaw go zablokowanym.",
  "{} ist leer und gehört nicht zum Formular. Lass sie gesperrt.": "{} jest pusta i nie należy do formularza. Zostaw ją zablokowaną.",
- "Noch eine weitere Zelle stimmt nicht.": "Jeszcze jedna komórka się nie zgadza.",
- "Noch {} weitere Zellen stimmen nicht.": "Jeszcze tyle komórek się nie zgadza: {}.",
  "aus Klasse 9": "z klasy 9",
  "Welcher Bus ist günstiger? Schreib in B4 mit WENN: Ist B1 kleiner als B2, dann „Huber“, sonst „Kaya“.": "Który autobus jest tańszy? Napisz w B4 z WENN: jeśli B1 jest mniejsze niż B2, to „Huber“, w przeciwnym razie „Kaya“.",
  "=WENN(B1<B2;\"Huber\";\"Kaya\") – Text steht in Anführungszeichen.": "<code>=WENN(B1&lt;B2;\"Huber\";\"Kaya\")</code> – tekst pisze się w cudzysłowie.",
@@ -174,5 +170,6 @@
  "Zellen schützen": "Ochrona komórek",
  "Nächstes Formular ▶": "Następny formularz ▶",
  "Formular {} von {}": "Formularz {} z {}",
- "Hoodie-Bestellung": "Zamówienie bluz z kapturem"
+ "Hoodie-Bestellung": "Zamówienie bluz z kapturem",
+ "✎ Häkchen weg ▶": "✎ Usuń znaczek ▶"
 }

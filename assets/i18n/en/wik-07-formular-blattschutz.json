@@ -19,8 +19,6 @@
  "Calc lässt Deniz nicht tippen.": "Calc does not let Deniz type.",
  "Calc fragt Deniz nach einem Kennwort.": "Calc asks Deniz for a password.",
  "🏁 Heute baust du Formulare, die man ausfüllen, aber nicht kaputt machen kann. Am Ende des Lernblocks wartet ein Minispiel auf dich.": "🏁 Today you build forms that people can fill in but cannot break. At the end of the learning block a mini game is waiting for you.",
- "2 🧠 Weißt du noch? 3 Min": "<span class=\"step-no\">2</span> 🧠 Weißt du noch? (Do you remember?) <span class=\"chip\">3 min</span>",
- "Drei kurze Aufgaben zu dem, was du heute brauchst. Erst selbst überlegen, dann nachsehen.": "Three short tasks about what you need today. First think for yourself, then check.",
  "3 So schützt die Chefin ihre Vorlage 8 Min": "<span class=\"step-no\">3</span> How the boss protects her template <span class=\"chip\">8 min</span>",
  "① Eingabefelder entsperren · ② Tabelle schützen · ③ testen": "① <strong>unlock</strong> input fields · ② <strong>protect</strong> the sheet · ③ <strong>test</strong>",
  "Eingabefelder entsperren": "unlock input fields",
@@ -159,8 +157,6 @@
  "{} ist ein fester Wert. Den bestimmt nicht, wer das Formular ausfüllt. Lass ihn gesperrt.": "{} is a fixed value. The person filling in the form does not decide it. Leave it locked.",
  "{} ist eine Beschriftung. Die muss niemand ändern. Lass sie gesperrt.": "{} is a label. Nobody needs to change it. Leave it locked.",
  "{} ist leer und gehört nicht zum Formular. Lass sie gesperrt.": "{} is empty and does not belong to the form. Leave it locked.",
- "Noch eine weitere Zelle stimmt nicht.": "One more cell is not right yet.",
- "Noch {} weitere Zellen stimmen nicht.": "{} more cells are not right yet.",
  "aus Klasse 9": "from class 9",
  "Welcher Bus ist günstiger? Schreib in B4 mit WENN: Ist B1 kleiner als B2, dann „Huber“, sonst „Kaya“.": "Which bus is cheaper? Write in B4 with WENN: if B1 is smaller than B2, then „Huber“, otherwise „Kaya“.",
  "=WENN(B1<B2;\"Huber\";\"Kaya\") – Text steht in Anführungszeichen.": "<code>=WENN(B1&lt;B2;\"Huber\";\"Kaya\")</code> – text goes in quotation marks.",
@@ -174,5 +170,6 @@
  "Zellen schützen": "Protecting cells",
  "Nächstes Formular ▶": "Next form ▶",
  "Formular {} von {}": "Form {} of {}",
- "Hoodie-Bestellung": "Hoodie order"
+ "Hoodie-Bestellung": "Hoodie order",
+ "✎ Häkchen weg ▶": "✎ Remove the tick ▶"
 }

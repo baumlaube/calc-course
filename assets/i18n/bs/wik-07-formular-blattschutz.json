@@ -19,8 +19,6 @@
  "Calc lässt Deniz nicht tippen.": "Calc ne da Denizu da kuca.",
  "Calc fragt Deniz nach einem Kennwort.": "Calc traži od Deniza lozinku.",
  "🏁 Heute baust du Formulare, die man ausfüllen, aber nicht kaputt machen kann. Am Ende des Lernblocks wartet ein Minispiel auf dich.": "🏁 Danas praviš obrasce koje se može popuniti, ali ne i pokvariti. Na kraju bloka učenja čeka te mini igra.",
- "2 🧠 Weißt du noch? 3 Min": "<span class=\"step-no\">2</span> 🧠 Weißt du noch? (Sjećaš li se?) <span class=\"chip\">3 min</span>",
- "Drei kurze Aufgaben zu dem, was du heute brauchst. Erst selbst überlegen, dann nachsehen.": "Tri kratka zadatka o onome što ti danas treba. Prvo sam razmisli, onda provjeri.",
  "3 So schützt die Chefin ihre Vorlage 8 Min": "<span class=\"step-no\">3</span> Ovako šefica štiti svoj šablon <span class=\"chip\">8 min</span>",
  "① Eingabefelder entsperren · ② Tabelle schützen · ③ testen": "① <strong>otključati</strong> polja za unos · ② <strong>zaštititi</strong> list · ③ <strong>testirati</strong>",
  "Eingabefelder entsperren": "otključati polja za unos",
@@ -159,8 +157,6 @@
  "{} ist ein fester Wert. Den bestimmt nicht, wer das Formular ausfüllt. Lass ihn gesperrt.": "{} je fiksna vrijednost. Ne određuje je onaj ko popunjava obrazac. Ostavi je zaključanu.",
  "{} ist eine Beschriftung. Die muss niemand ändern. Lass sie gesperrt.": "{} je natpis. Niko ga ne treba mijenjati. Ostavi ga zaključanog.",
  "{} ist leer und gehört nicht zum Formular. Lass sie gesperrt.": "{} je prazna i ne pripada obrascu. Ostavi je zaključanu.",
- "Noch eine weitere Zelle stimmt nicht.": "Još jedna ćelija nije tačna.",
- "Noch {} weitere Zellen stimmen nicht.": "Još {} ćelija nije tačno.",
  "aus Klasse 9": "iz 9. razreda",
  "Welcher Bus ist günstiger? Schreib in B4 mit WENN: Ist B1 kleiner als B2, dann „Huber“, sonst „Kaya“.": "Koji autobus je jeftiniji? Napiši u B4 sa WENN: ako je B1 manje od B2, onda „Huber“, inače „Kaya“.",
  "=WENN(B1<B2;\"Huber\";\"Kaya\") – Text steht in Anführungszeichen.": "<code>=WENN(B1&lt;B2;\"Huber\";\"Kaya\")</code> – tekst stoji u navodnicima.",
@@ -174,5 +170,6 @@
  "Zellen schützen": "Zaštita ćelija",
  "Nächstes Formular ▶": "Sljedeći obrazac ▶",
  "Formular {} von {}": "Obrazac {} od {}",
- "Hoodie-Bestellung": "Narudžba duksarica"
+ "Hoodie-Bestellung": "Narudžba duksarica",
+ "✎ Häkchen weg ▶": "✎ Ukloni kvačicu ▶"
 }

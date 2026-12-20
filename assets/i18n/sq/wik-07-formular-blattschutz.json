@@ -19,8 +19,6 @@
  "Calc lässt Deniz nicht tippen.": "Calc nuk e lë Denizin të shtypë.",
  "Calc fragt Deniz nach einem Kennwort.": "Calc i kërkon Denizit një fjalëkalim.",
  "🏁 Heute baust du Formulare, die man ausfüllen, aber nicht kaputt machen kann. Am Ende des Lernblocks wartet ein Minispiel auf dich.": "🏁 Sot ndërton formularë që mund të plotësohen, por nuk mund të prishen. Në fund të bllokut të mësimit të pret një minilojë.",
- "2 🧠 Weißt du noch? 3 Min": "<span class=\"step-no\">2</span> 🧠 Weißt du noch? (A të kujtohet?) <span class=\"chip\">3 min</span>",
- "Drei kurze Aufgaben zu dem, was du heute brauchst. Erst selbst überlegen, dann nachsehen.": "Tri detyra të shkurtra për atë që të duhet sot. Fillimisht mendo vetë, pastaj kontrollo.",
  "3 So schützt die Chefin ihre Vorlage 8 Min": "<span class=\"step-no\">3</span> Kështu e mbron shefja shabllonin e saj <span class=\"chip\">8 min</span>",
  "① Eingabefelder entsperren · ② Tabelle schützen · ③ testen": "① <strong>zhblloko</strong> fushat e hyrjes · ② <strong>mbro</strong> fletën · ③ <strong>provo</strong>",
  "Eingabefelder entsperren": "të zhbllokosh fushat e hyrjes",
@@ -159,8 +157,6 @@
  "{} ist ein fester Wert. Den bestimmt nicht, wer das Formular ausfüllt. Lass ihn gesperrt.": "{} është vlerë fikse. Nuk e vendos ai që plotëson formularin. Lëre të kyçur.",
  "{} ist eine Beschriftung. Die muss niemand ändern. Lass sie gesperrt.": "{} është titull. Askush nuk ka nevojë ta ndryshojë. Lëre të kyçur.",
  "{} ist leer und gehört nicht zum Formular. Lass sie gesperrt.": "{} është bosh dhe nuk i përket formularit. Lëre të kyçur.",
- "Noch eine weitere Zelle stimmt nicht.": "Edhe një qelizë tjetër nuk është e saktë.",
- "Noch {} weitere Zellen stimmen nicht.": "Edhe {} qeliza të tjera nuk janë të sakta.",
  "aus Klasse 9": "nga klasa 9",
  "Welcher Bus ist günstiger? Schreib in B4 mit WENN: Ist B1 kleiner als B2, dann „Huber“, sonst „Kaya“.": "Cili autobus është më i lirë? Shkruaj në B4 me WENN: nëse B1 është më i vogël se B2, atëherë „Huber“, përndryshe „Kaya“.",
  "=WENN(B1<B2;\"Huber\";\"Kaya\") – Text steht in Anführungszeichen.": "<code>=WENN(B1&lt;B2;\"Huber\";\"Kaya\")</code> – teksti shkruhet në thonjëza.",
@@ -174,5 +170,6 @@
  "Zellen schützen": "Mbrojtja e qelizave",
  "Nächstes Formular ▶": "Formulari tjetër ▶",
  "Formular {} von {}": "Formulari {} nga {}",
- "Hoodie-Bestellung": "Porosia e bluzave me kapuç"
+ "Hoodie-Bestellung": "Porosia e bluzave me kapuç",
+ "✎ Häkchen weg ▶": "✎ Hiq shenjën ▶"
 }

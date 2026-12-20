@@ -19,8 +19,6 @@
  "Calc lässt Deniz nicht tippen.": "Calc ne laisse pas Deniz taper.",
  "Calc fragt Deniz nach einem Kennwort.": "Calc demande un mot de passe à Deniz.",
  "🏁 Heute baust du Formulare, die man ausfüllen, aber nicht kaputt machen kann. Am Ende des Lernblocks wartet ein Minispiel auf dich.": "🏁 Aujourd'hui, tu construis des formulaires qu'on peut remplir, mais pas casser. À la fin du bloc d'apprentissage, un mini-jeu t'attend.",
- "2 🧠 Weißt du noch? 3 Min": "<span class=\"step-no\">2</span> 🧠 Weißt du noch? (Tu te souviens ?) <span class=\"chip\">3 min</span>",
- "Drei kurze Aufgaben zu dem, was du heute brauchst. Erst selbst überlegen, dann nachsehen.": "Trois petites tâches sur ce dont tu as besoin aujourd'hui. D'abord réfléchis seul, puis vérifie.",
  "3 So schützt die Chefin ihre Vorlage 8 Min": "<span class=\"step-no\">3</span> Voici comment la patronne protège son modèle <span class=\"chip\">8 min</span>",
  "① Eingabefelder entsperren · ② Tabelle schützen · ③ testen": "① <strong>déverrouiller</strong> les champs de saisie · ② <strong>protéger</strong> la feuille · ③ <strong>tester</strong>",
  "Eingabefelder entsperren": "déverrouiller les champs de saisie",
@@ -159,8 +157,6 @@
  "{} ist ein fester Wert. Den bestimmt nicht, wer das Formular ausfüllt. Lass ihn gesperrt.": "{} est une valeur fixe. Ce n'est pas la personne qui remplit le formulaire qui la décide. Laisse-la verrouillée.",
  "{} ist eine Beschriftung. Die muss niemand ändern. Lass sie gesperrt.": "{} est un titre. Personne n'a besoin de le changer. Laisse-le verrouillé.",
  "{} ist leer und gehört nicht zum Formular. Lass sie gesperrt.": "{} est vide et ne fait pas partie du formulaire. Laisse-la verrouillée.",
- "Noch eine weitere Zelle stimmt nicht.": "Encore une cellule qui ne va pas.",
- "Noch {} weitere Zellen stimmen nicht.": "Encore {} cellules qui ne vont pas.",
  "aus Klasse 9": "de la classe de 9e",
  "Welcher Bus ist günstiger? Schreib in B4 mit WENN: Ist B1 kleiner als B2, dann „Huber“, sonst „Kaya“.": "Quel bus est le moins cher ? Écris dans B4 avec WENN : si B1 est plus petit que B2, alors « Huber », sinon « Kaya ».",
  "=WENN(B1<B2;\"Huber\";\"Kaya\") – Text steht in Anführungszeichen.": "<code>=WENN(B1&lt;B2;\"Huber\";\"Kaya\")</code> – le texte se met entre guillemets.",
@@ -174,5 +170,6 @@
  "Zellen schützen": "Protéger des cellules",
  "Nächstes Formular ▶": "Formulaire suivant ▶",
  "Formular {} von {}": "Formulaire {} sur {}",
- "Hoodie-Bestellung": "Commande de sweats à capuche"
+ "Hoodie-Bestellung": "Commande de sweats à capuche",
+ "✎ Häkchen weg ▶": "✎ Enlever la coche ▶"
 }

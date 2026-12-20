@@ -19,8 +19,6 @@
  "Calc lässt Deniz nicht tippen.": "Calc không cho Deniz gõ.",
  "Calc fragt Deniz nach einem Kennwort.": "Calc hỏi Deniz mật khẩu.",
  "🏁 Heute baust du Formulare, die man ausfüllen, aber nicht kaputt machen kann. Am Ende des Lernblocks wartet ein Minispiel auf dich.": "🏁 Hôm nay em làm các biểu mẫu mà người ta điền được nhưng không phá được. Cuối phần học có một trò chơi nhỏ đang chờ em.",
- "2 🧠 Weißt du noch? 3 Min": "<span class=\"step-no\">2</span> 🧠 Weißt du noch? (Em còn nhớ không?) <span class=\"chip\">3 phút</span>",
- "Drei kurze Aufgaben zu dem, was du heute brauchst. Erst selbst überlegen, dann nachsehen.": "Ba bài ngắn về những gì em cần hôm nay. Tự nghĩ trước, rồi mới xem.",
  "3 So schützt die Chefin ihre Vorlage 8 Min": "<span class=\"step-no\">3</span> Bà chủ bảo vệ mẫu của mình như thế này <span class=\"chip\">8 phút</span>",
  "① Eingabefelder entsperren · ② Tabelle schützen · ③ testen": "① <strong>mở khóa</strong> ô nhập · ② <strong>bảo vệ</strong> trang tính · ③ <strong>thử</strong>",
  "Eingabefelder entsperren": "mở khóa ô nhập",
@@ -159,8 +157,6 @@
  "{} ist ein fester Wert. Den bestimmt nicht, wer das Formular ausfüllt. Lass ihn gesperrt.": "{} là giá trị cố định. Người điền biểu mẫu không quyết định nó. Cứ để nó bị khóa.",
  "{} ist eine Beschriftung. Die muss niemand ändern. Lass sie gesperrt.": "{} là nhãn. Không ai cần sửa nó. Cứ để nó bị khóa.",
  "{} ist leer und gehört nicht zum Formular. Lass sie gesperrt.": "{} trống và không thuộc biểu mẫu. Cứ để nó bị khóa.",
- "Noch eine weitere Zelle stimmt nicht.": "Còn một ô nữa chưa đúng.",
- "Noch {} weitere Zellen stimmen nicht.": "Còn {} ô nữa chưa đúng.",
  "aus Klasse 9": "từ lớp 9",
  "Welcher Bus ist günstiger? Schreib in B4 mit WENN: Ist B1 kleiner als B2, dann „Huber“, sonst „Kaya“.": "Xe buýt nào rẻ hơn? Viết vào B4 bằng WENN: nếu B1 nhỏ hơn B2 thì „Huber“, nếu không thì „Kaya“.",
  "=WENN(B1<B2;\"Huber\";\"Kaya\") – Text steht in Anführungszeichen.": "<code>=WENN(B1&lt;B2;\"Huber\";\"Kaya\")</code> – chữ phải để trong dấu ngoặc kép.",
@@ -174,5 +170,6 @@
  "Zellen schützen": "Bảo vệ ô",
  "Nächstes Formular ▶": "Biểu mẫu tiếp theo ▶",
  "Formular {} von {}": "Biểu mẫu {} / {}",
- "Hoodie-Bestellung": "Đặt áo hoodie"
+ "Hoodie-Bestellung": "Đặt áo hoodie",
+ "✎ Häkchen weg ▶": "✎ Bỏ dấu tích ▶"
 }

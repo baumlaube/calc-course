@@ -19,8 +19,6 @@
  "Calc lässt Deniz nicht tippen.": "Calc no deja escribir a Deniz.",
  "Calc fragt Deniz nach einem Kennwort.": "Calc le pide una contraseña a Deniz.",
  "🏁 Heute baust du Formulare, die man ausfüllen, aber nicht kaputt machen kann. Am Ende des Lernblocks wartet ein Minispiel auf dich.": "🏁 Hoy construyes formularios que se pueden rellenar, pero no estropear. Al final del bloque de aprendizaje te espera un minijuego.",
- "2 🧠 Weißt du noch? 3 Min": "<span class=\"step-no\">2</span> 🧠 Weißt du noch? (¿Te acuerdas?) <span class=\"chip\">3 min</span>",
- "Drei kurze Aufgaben zu dem, was du heute brauchst. Erst selbst überlegen, dann nachsehen.": "Tres tareas cortas sobre lo que necesitas hoy. Primero piensa tú, luego comprueba.",
  "3 So schützt die Chefin ihre Vorlage 8 Min": "<span class=\"step-no\">3</span> Así protege la jefa su plantilla <span class=\"chip\">8 min</span>",
  "① Eingabefelder entsperren · ② Tabelle schützen · ③ testen": "① <strong>desbloquear</strong> los campos de entrada · ② <strong>proteger</strong> la hoja · ③ <strong>probar</strong>",
  "Eingabefelder entsperren": "desbloquear los campos de entrada",
@@ -159,8 +157,6 @@
  "{} ist ein fester Wert. Den bestimmt nicht, wer das Formular ausfüllt. Lass ihn gesperrt.": "{} es un valor fijo. No lo decide quien rellena el formulario. Déjalo bloqueado.",
  "{} ist eine Beschriftung. Die muss niemand ändern. Lass sie gesperrt.": "{} es un rótulo. Nadie tiene que cambiarlo. Déjalo bloqueado.",
  "{} ist leer und gehört nicht zum Formular. Lass sie gesperrt.": "{} está vacía y no forma parte del formulario. Déjala bloqueada.",
- "Noch eine weitere Zelle stimmt nicht.": "Todavía hay otra celda que no está bien.",
- "Noch {} weitere Zellen stimmen nicht.": "Todavía hay {} celdas más que no están bien.",
  "aus Klasse 9": "de la clase 9",
  "Welcher Bus ist günstiger? Schreib in B4 mit WENN: Ist B1 kleiner als B2, dann „Huber“, sonst „Kaya“.": "¿Qué autobús es más barato? Escribe en B4 con WENN: si B1 es menor que B2, entonces „Huber“, si no, „Kaya“.",
  "=WENN(B1<B2;\"Huber\";\"Kaya\") – Text steht in Anführungszeichen.": "<code>=WENN(B1&lt;B2;\"Huber\";\"Kaya\")</code> – el texto va entre comillas.",
@@ -174,5 +170,6 @@
  "Zellen schützen": "Proteger celdas",
  "Nächstes Formular ▶": "Siguiente formulario ▶",
  "Formular {} von {}": "Formulario {} de {}",
- "Hoodie-Bestellung": "Pedido de sudaderas"
+ "Hoodie-Bestellung": "Pedido de sudaderas",
+ "✎ Häkchen weg ▶": "✎ Quitar la marca ▶"
 }

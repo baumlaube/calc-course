@@ -19,8 +19,6 @@
  "Calc lässt Deniz nicht tippen.": "Calc не даёт Дениз печатать.",
  "Calc fragt Deniz nach einem Kennwort.": "Calc спрашивает у Дениз пароль.",
  "🏁 Heute baust du Formulare, die man ausfüllen, aber nicht kaputt machen kann. Am Ende des Lernblocks wartet ein Minispiel auf dich.": "🏁 Сегодня ты строишь формы, которые можно заполнить, но нельзя испортить. В конце учебного блока тебя ждёт мини-игра.",
- "2 🧠 Weißt du noch? 3 Min": "<span class=\"step-no\">2</span> 🧠 Weißt du noch? (Помнишь?) <span class=\"chip\">3 мин</span>",
- "Drei kurze Aufgaben zu dem, was du heute brauchst. Erst selbst überlegen, dann nachsehen.": "Три коротких задания о том, что тебе сегодня нужно. Сначала подумай сам, потом проверь.",
  "3 So schützt die Chefin ihre Vorlage 8 Min": "<span class=\"step-no\">3</span> Так хозяйка защищает свой шаблон <span class=\"chip\">8 мин</span>",
  "① Eingabefelder entsperren · ② Tabelle schützen · ③ testen": "① <strong>разблокировать</strong> поля ввода · ② <strong>защитить</strong> лист · ③ <strong>проверить</strong>",
  "Eingabefelder entsperren": "разблокировать поля ввода",
@@ -159,8 +157,6 @@
  "{} ist ein fester Wert. Den bestimmt nicht, wer das Formular ausfüllt. Lass ihn gesperrt.": "{} – это постоянное значение. Его определяет не тот, кто заполняет форму. Оставь его заблокированным.",
  "{} ist eine Beschriftung. Die muss niemand ändern. Lass sie gesperrt.": "{} – это подпись. Её никому не нужно менять. Оставь её заблокированной.",
  "{} ist leer und gehört nicht zum Formular. Lass sie gesperrt.": "{} пустая и не относится к форме. Оставь её заблокированной.",
- "Noch eine weitere Zelle stimmt nicht.": "Ещё одна ячейка неправильная.",
- "Noch {} weitere Zellen stimmen nicht.": "Неправильных ячеек осталось ещё: {}.",
  "aus Klasse 9": "из 9 класса",
  "Welcher Bus ist günstiger? Schreib in B4 mit WENN: Ist B1 kleiner als B2, dann „Huber“, sonst „Kaya“.": "Какой автобус дешевле? Напиши в B4 с WENN: если B1 меньше B2, то „Huber“, иначе „Kaya“.",
  "=WENN(B1<B2;\"Huber\";\"Kaya\") – Text steht in Anführungszeichen.": "<code>=WENN(B1&lt;B2;\"Huber\";\"Kaya\")</code> – текст пишут в кавычках.",
@@ -174,5 +170,6 @@
  "Zellen schützen": "Защита ячеек",
  "Nächstes Formular ▶": "Следующая форма ▶",
  "Formular {} von {}": "Форма {} из {}",
- "Hoodie-Bestellung": "Заказ худи"
+ "Hoodie-Bestellung": "Заказ худи",
+ "✎ Häkchen weg ▶": "✎ Убрать галочку ▶"
 }
