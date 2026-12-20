@@ -46,7 +46,9 @@
     const FEHLER = ["#WERT!", "#NAME?", "#DIV/0!", "#BEZUG!", "###"];
     const RETTUNGEN = 2;
     const fragen = api.fragen || [];
-    const TEMPO = 210, TEMPO_MAX = 330;   // Obergrenze: schneller flimmert das Gitter
+    // Tempo: in 20 s auf 330, danach langsam weiter bis 400 (nach gut einer Minute).
+    // Obergrenze, weil das Gitter sonst flimmert; Schüler fanden 330 als Ende zu langweilig (12/2026).
+    const TEMPO = 210, TEMPO_MITTE = 330, TEMPO_MAX = 400;
     let stapel = [];   // gemischte Fragen; erst wenn alle dran waren, kommt eine Frage wieder
     const mische = (a) => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 
@@ -182,7 +184,7 @@
 
       if (!api.uhr.verbrauche(dt)) { draw(); return; }   // Zeit um: die Auswahl übernimmt
 
-      speed = Math.min(TEMPO_MAX, speed + dt * 6);
+      speed = Math.min(TEMPO_MAX, speed + dt * (speed < TEMPO_MITTE ? 6 : 1.5));
       dist += speed * dt;
       score += speed * dt / 20;
       scroll = (scroll + speed * dt) % COL;
