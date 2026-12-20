@@ -15,7 +15,6 @@
  "WENN 2: Dann und Sonst können rechnen: =WENN(A6<29;A6+4,95;A6)": "<strong>WENN 2:</strong> Dann i Sonst mogą liczyć: <code class=\"long\">=WENN(A6&lt;29;A6+4,95;A6)</code>",
  "WENN 3: Grenzen in eine eigene Zelle und mit $ festhalten: =WENN(B5>=$B$2;\"bestanden\";\"durchgefallen\")": "<strong>WENN 3:</strong> progi daj do własnej komórki i unieruchom za pomocą <code>$</code>: <code class=\"long\">=WENN(B5&gt;=$B$2;\"bestanden\";\"durchgefallen\")</code>",
  "Bedingte Formatierung: markieren → Format → Bedingt → Bedingung … · erste passende Bedingung gewinnt · Text \"fehlt\" · Grenze $B$2": "<strong>Formatowanie warunkowe:</strong> zaznacz → Format → Bedingt → Bedingung … · wygrywa pierwszy pasujący warunek · tekst <code>\"fehlt\"</code> · próg <code>$B$2</code>",
- "🖨 Spickzettel drucken": "🖨 Drukuj ściągę",
  "04-wenn-rechnen.html": "04-wenn-rechnen.html",
  "05-wenn-grenzen.html": "05-wenn-grenzen.html",
  "06-bedingte-formatierung.html": "06-bedingte-formatierung.html",

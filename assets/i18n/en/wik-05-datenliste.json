@@ -97,8 +97,6 @@
  "Das ist {}. Emre steht in Zeile 3, der Nachname in Spalte B.": "That is {}. Emre is in row 3, the surname in column B.",
  "Kopfzeile": "Header row",
  "Fehlerjagd": "Error hunt",
- "In der Eingabezeile": "In the Eingabezeile (input line)",
- "Eine Fehlermeldung": "An error message",
  "Schau zu: So wird aus der Liste eine saubere Datenquelle. Erst siehst du jeden Fehler rot, dann reparierst du ihn mit einem Klick. Klick auf Start.": "Watch: This is how the list becomes a clean data source. First you see each mistake in red, then you fix it with one click. Click Start.",
  "Fehler 1: Writer liest Zeile 1 als Kopfzeile. Hier steht aber eine Überschrift.": "<strong>Mistake 1:</strong> Writer reads row 1 as the Kopfzeile (header row). But here there is a title.",
  "Fehler 2: Schau dir die Spaltennamen an. „Vor name“ hat ein Leerzeichen. „Straße“ hat ein ß.": "<strong>Mistake 2:</strong> Look at the column names. „Vor name“ has a space. „Straße“ has an ß.",

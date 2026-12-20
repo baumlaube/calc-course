@@ -15,7 +15,6 @@
  "WENN 2: Dann und Sonst können rechnen: =WENN(A6<29;A6+4,95;A6)": "<strong>WENN 2:</strong> Dann și Sonst pot calcula: <code class=\"long\">=WENN(A6&lt;29;A6+4,95;A6)</code>",
  "WENN 3: Grenzen in eine eigene Zelle und mit $ festhalten: =WENN(B5>=$B$2;\"bestanden\";\"durchgefallen\")": "<strong>WENN 3:</strong> pune limitele în celula lor și fixează-le cu <code>$</code>: <code class=\"long\">=WENN(B5&gt;=$B$2;\"bestanden\";\"durchgefallen\")</code>",
  "Bedingte Formatierung: markieren → Format → Bedingt → Bedingung … · erste passende Bedingung gewinnt · Text \"fehlt\" · Grenze $B$2": "<strong>Formatare condiționată:</strong> selectează → Format → Bedingt → Bedingung … · câștigă prima condiție care se potrivește · text <code>\"fehlt\"</code> · limită <code>$B$2</code>",
- "🖨 Spickzettel drucken": "🖨 Tipărește fițuica",
  "04-wenn-rechnen.html": "04-wenn-rechnen.html",
  "05-wenn-grenzen.html": "05-wenn-grenzen.html",
  "06-bedingte-formatierung.html": "06-bedingte-formatierung.html",

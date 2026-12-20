@@ -15,7 +15,6 @@
  "WENN 2: Dann und Sonst können rechnen: =WENN(A6<29;A6+4,95;A6)": "<strong>WENN 2:</strong> Dann i Sonst mogu računati: <code class=\"long\">=WENN(A6&lt;29;A6+4,95;A6)</code>",
  "WENN 3: Grenzen in eine eigene Zelle und mit $ festhalten: =WENN(B5>=$B$2;\"bestanden\";\"durchgefallen\")": "<strong>WENN 3:</strong> granice u vlastitu ćeliju i zadržati sa <code>$</code>: <code class=\"long\">=WENN(B5&gt;=$B$2;\"bestanden\";\"durchgefallen\")</code>",
  "Bedingte Formatierung: markieren → Format → Bedingt → Bedingung … · erste passende Bedingung gewinnt · Text \"fehlt\" · Grenze $B$2": "<strong>Bedingte Formatierung:</strong> označi → Format → Bedingt → Bedingung … · prvi odgovarajući uslov pobjeđuje · tekst <code>\"fehlt\"</code> · granica <code>$B$2</code>",
- "🖨 Spickzettel drucken": "🖨 Štampaj puškicu",
  "04-wenn-rechnen.html": "04-wenn-rechnen.html",
  "05-wenn-grenzen.html": "05-wenn-grenzen.html",
  "06-bedingte-formatierung.html": "06-bedingte-formatierung.html",

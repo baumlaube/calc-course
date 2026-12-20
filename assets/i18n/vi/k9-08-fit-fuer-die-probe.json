@@ -19,7 +19,6 @@
  "WENN 2: Dann und Sonst können rechnen: =WENN(A6<29;A6+4,95;A6)": "<strong>WENN 2:</strong> Dann và Sonst có thể tính toán: <code class=\"long\">=WENN(A6&lt;29;A6+4,95;A6)</code>",
  "WENN 3: Grenzen in eine eigene Zelle und mit $ festhalten: =WENN(B5>=$B$2;\"bestanden\";\"durchgefallen\")": "<strong>WENN 3:</strong> mốc để trong một ô riêng và giữ cố định bằng <code>$</code>: <code class=\"long\">=WENN(B5&gt;=$B$2;\"bestanden\";\"durchgefallen\")</code>",
  "Bedingte Formatierung: markieren → Format → Bedingt → Bedingung … · erste passende Bedingung gewinnt · Text \"fehlt\" · Grenze $B$2": "<strong>Định dạng có điều kiện:</strong> chọn → Format → Bedingt → Bedingung … · điều kiện khớp đầu tiên sẽ thắng · chữ <code>\"fehlt\"</code> · mốc <code>$B$2</code>",
- "🖨 Spickzettel drucken": "🖨 In giấy nhắc bài",
  "A2 hat genau {}. „mindestens“ heißt >= – die Grenze zählt mit.": "A2 có đúng {}. „ít nhất“ nghĩa là <code>&gt;=</code> – mốc cũng được tính.",
  "Ja/Nein-Frage": "Câu hỏi có/không",
  "Kostet der Snack weniger als {} €? Antwort Ja oder Nein.": "Món ăn vặt có giá <strong>ít hơn {} €</strong> không? Trả lời Ja hoặc Nein.",
