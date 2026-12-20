@@ -1,0 +1,460 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mehrere Tabellenblätter · Calc-Kurs WiK</title>
+<meta name="description" content="WiK, Klasse 9: Ein Blatt pro Monat und eine Übersicht, die sich die Zahlen holt – Bezüge auf andere Blätter wie =$Januar.B8, Blätter kopieren und umbenennen. Am Beispiel eines Sparplans.">
+<link rel="canonical" href="https://calc.herrseibert.de/wik/03-mehrere-blaetter.html">
+<!-- vorschau -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Calc-Kurs">
+<meta property="og:locale" content="de_DE">
+<meta property="og:url" content="https://calc.herrseibert.de/wik/03-mehrere-blaetter.html">
+<meta property="og:title" content="Mehrere Tabellenblätter · Calc-Kurs WiK">
+<meta property="og:description" content="WiK, Klasse 9: Ein Blatt pro Monat und eine Übersicht, die sich die Zahlen holt – Bezüge auf andere Blätter wie =$Januar.B8, Blätter kopieren und umbenennen. Am Beispiel eines Sparplans.">
+<meta property="og:image" content="https://calc.herrseibert.de/vorschau.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Calc-Kurs – LibreOffice Calc lernen, mit Sprachhilfe in 13 Sprachen">
+<meta name="twitter:card" content="summary_large_image">
+<!-- /vorschau -->
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/kurs.css?v=7c5edf7094">
+<script src="../assets/i18n.js?v=e2dd6b353a" data-page="wik-03-mehrere-blaetter" data-langs="de,en,uk,ar,ru,tr,fa,ro,sq,pl,vi,fr,es,bs"></script>
+<script src="../assets/kurs.js?v=5013150920"></script>
+<script src="../assets/minicalc.js?v=208f6d7783" defer></script>
+<script src="../assets/wdh.js?v=71bde3b920" defer></script>
+<script src="../assets/register.js?v=df52965537" defer></script>
+<script src="../assets/anim.js?v=cc7e24b403" defer></script>
+<script src="../assets/spiel.js?v=981633c4cf" defer></script>
+<script src="../assets/spiel-schiffe.js?v=fc42d4c791" defer></script>
+<script src="../assets/spiel-sudoku.js?v=914fc420a2" defer></script>
+<script src="../assets/spiel-verschmelzen.js?v=453e41a8ed" defer></script>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../index.html"><img class="logo" src="../favicon.svg" alt="" width="34" height="34"> Calc-Kurs <span>· LibreOffice Calc</span></a>
+    <span class="spacer"></span>
+    <button class="theme-btn" type="button" aria-label="Hell oder dunkel umschalten">◐ Hell/Dunkel</button>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <h1>Mehrere Tabellenblätter – ein Blatt pro Monat</h1>
+    <div class="meta">
+      <span class="chip">WiK · Klasse 9</span>
+      <span class="chip">⏱ eine Doppelstunde</span>
+      <span class="chip">Vorwissen: Klasse 8 und 9</span>
+    </div>
+  </section>
+
+  <!-- Calc-Wörter: kleine Wortliste (DaZ) -->
+  <details class="card woerter" id="woerter">
+    <summary><span class="t">📖 Calc-Wörter für diesen Baustein</span></summary>
+    <p class="note">Die Wörter links bleiben deutsch. So stehen sie in Calc und in den Aufgaben.</p>
+    <table class="plain">
+      <tbody>
+        <tr><th class="wort" lang="de">das Tabellenblatt <small>die Tabellenblätter</small></th><td>eine Seite in der Datei mit eigenen Zeilen und Spalten. In Calc heißt ein Blatt <strong>Tabelle</strong>.</td></tr>
+        <tr><th class="wort" lang="de">der Reiter <small>die Reiter</small></th><td>das kleine Schild unten links mit dem Namen des Blatts. Klick drauf – du bist auf dem Blatt.</td></tr>
+        <tr><th class="wort" lang="de">die Übersicht</th><td>ein Blatt, das die wichtigsten Zahlen von den anderen Blättern zusammenholt</td></tr>
+        <tr><th class="wort" lang="de">umbenennen</th><td>einem Blatt einen neuen Namen geben</td></tr>
+        <tr><th class="wort" lang="de">kopieren</th><td>ein Blatt doppelt machen – mit allen Zahlen und Formeln</td></tr>
+        <tr><th class="wort" lang="de">die Einnahme <small>die Einnahmen</small></th><td>Geld, das du bekommst, z. B. Taschengeld</td></tr>
+        <tr><th class="wort" lang="de">die Ausgabe <small>die Ausgaben</small></th><td>Geld, das du bezahlst, z. B. für das Handy</td></tr>
+        <tr><th class="wort" lang="de">sparen</th><td>Geld nicht ausgeben, sondern für später behalten</td></tr>
+      </tbody>
+    </table>
+  </details>
+
+  <!-- Lernschritte als Register (register.js) -->
+  <div id="lernen">
+  <!-- 1 · Einstieg mit Vorhersage -->
+  <section class="card" id="problem" data-tab="Start" data-wait>
+    <h2><span class="step-no">1</span> Das Sparziel <span class="chip">3 Min</span></h2>
+    <p class="lead">🎟️ Aylin spart für ein Festival-Ticket. Für jeden Monat hat sie ein eigenes Blatt: Januar, Februar, März. Auf dem Blatt <strong>Übersicht</strong> steht in B2 diese Formel. Du musst nichts eintippen.</p>
+    <div class="bild-wrap" id="bild1"></div>
+    <p><strong>Überleg:</strong> Was zeigt B2?</p>
+    <div class="choices" id="predict">
+      <button type="button" class="choice" data-v="januar">Gespart aus B8 auf dem Blatt Januar</button>
+      <button type="button" class="choice" data-v="hier">B8 auf diesem Blatt, der Übersicht</button>
+      <button type="button" class="choice" data-v="fehler">Eine Fehlermeldung</button>
+    </div>
+    <p class="fb" id="fb1" aria-live="polite"></p>
+    <div id="calc1"></div>
+    <p class="note">🏁 Heute rechnest du von Blatt zu Blatt. Am Ende des Lernblocks wartet ein Minispiel auf dich.</p>
+  </section>
+
+  <!-- 0 · Weißt du noch? -->
+  <section class="card wdh" id="wdh" data-tab="Weißt du noch?" data-wait>
+    <h2><span class="step-no">↺</span> Weißt du noch? <span class="chip">3 Min</span></h2>
+    <p class="lead">Zwei Aufgaben aus Klasse 8. Ohne Nachschauen!</p>
+    <div id="wdh-box"></div>
+  </section>
+
+  <!-- 2 · Erklärung als Animation -->
+  <section class="card" id="erklaerung" data-tab="Blatt zu Blatt" data-wait>
+    <h2><span class="step-no">2</span> Von Blatt zu Blatt <span class="chip">10 Min</span></h2>
+    <div id="anim1"></div>
+    <div class="rule">Bezug auf ein anderes Blatt: <code>=$Januar.B8</code><br>Blatt · Punkt · Zelle. Am einfachsten: <code>=</code> tippen, unten auf den Reiter klicken, Zelle klicken, Enter.</div>
+    <ul>
+      <li>Ändert sich auf dem Monatsblatt etwas, rechnet die Übersicht von selbst mit.</li>
+      <li>Alle Monatsblätter gleich bauen: Dann steht Gespart überall in derselben Zelle.</li>
+      <li>Nicht nach unten ziehen: Das Blatt bleibt gleich, nur die Zeile wandert. Jeder Monat bekommt seine eigene Formel.</li>
+    </ul>
+    <h3 class="sub">Blätter verwalten</h3>
+    <p class="lead">Alles passiert unten links an den Reitern. Die meisten Befehle findest du mit einem <strong>Rechtsklick auf den Reiter</strong>.</p>
+    <div class="tbl-scroll">
+      <table class="plain">
+        <thead><tr><th>Du willst …</th><th>So geht es in Calc</th></tr></thead>
+        <tbody>
+          <tr><td>auf ein anderes Blatt</td><td>Unten auf den Reiter klicken.</td></tr>
+          <tr><td>ein neues, leeres Blatt</td><td>Auf das <strong>+</strong> links neben den Reitern klicken.</td></tr>
+          <tr><td>einen neuen Monat mit gleichem Aufbau</td><td>Rechtsklick auf den Reiter → <strong>Tabelle verschieben/kopieren…</strong> → <strong>Kopieren</strong> wählen, bei <strong>Neuer Name</strong> den Monat eintippen → OK. Dann nur die Zahlen ändern.</td></tr>
+          <tr><td>einen anderen Namen</td><td>Rechtsklick auf den Reiter → <strong>Tabelle umbenennen…</strong></td></tr>
+          <tr><td>eine andere Reihenfolge</td><td>Den Reiter mit der Maus nach links oder rechts ziehen.</td></tr>
+          <tr><td>ein Blatt löschen</td><td>Rechtsklick auf den Reiter → <strong>Tabelle löschen…</strong> ⚠ Vorsicht, siehe unten.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <h3 class="sub">Was passiert mit <code>=$Januar.B8</code>, wenn …</h3>
+    <div class="tbl-scroll">
+      <table class="plain">
+        <thead><tr><th>… du das tust:</th><th>Calc zeigt</th><th>Warum?</th></tr></thead>
+        <tbody>
+          <tr><td>Blatt Januar umbenennen in <code>Jan</code></td><td>✔ weiter 50,00&nbsp;€</td><td>Calc ändert die Formel selbst in <code>=$Jan.B8</code>.</td></tr>
+          <tr><td>Blatt Januar löschen</td><td>✘ <code>#BEZUG!</code></td><td>Das Blatt gibt es nicht mehr. Die Zahl ist weg.</td></tr>
+          <tr><td>getippt: <code>=$Jaunar.B8</code></td><td>✘ <code>#NAME?</code></td><td>Tippfehler: Ein Blatt „Jaunar“ kennt Calc nicht.</td></tr>
+          <tr><td>getippt: <code>=Januar!B8</code></td><td>✘ <code>#NAME?</code></td><td>Das <code>!</code> kommt aus Excel. In Calc trennt der <strong>Punkt</strong> Blatt und Zelle.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note">💡 Tipp: Nicht tippen, sondern klicken: <code>=</code>, Reiter, Zelle, Enter. Dann schreibt Calc den Namen immer richtig.</p>
+  </section>
+
+  <!-- 3 · Training -->
+  <section class="card" id="training" data-tab="Training" data-wait>
+    <h2><span class="step-no">3</span> Training: Emres Ferienjob <span class="chip">7 Min</span></h2>
+    <p class="lead">💪 Emre hat in den Ferien gejobbt: ein Blatt für Juni, Juli und August. Hol auf der Übersicht in B2 bis B4, was er im Monat verdient hat. In B5 kommt die Summe.</p>
+    <ol class="howto">
+      <li>Klick in B2 und tipp <code>=</code></li>
+      <li>Klick unten auf den Reiter <strong>Juni</strong>.</li>
+      <li>Klick dort auf die Zelle mit der Summe. Drück Enter.</li>
+    </ol>
+    <p class="note">Schau zuerst auf ein Monatsblatt: Bei Emre steht die Summe nicht in B8!</p>
+    <div id="calc2"></div>
+    <p class="fb" id="fb2" aria-live="polite"></p>
+  </section>
+
+  <!-- 4 · Kurz-Check -->
+  <section class="card" id="check" data-tab="Kurz-Check" data-wait>
+    <h2><span class="step-no">4</span> Kurz-Check <span class="chip">3 Min</span></h2>
+    <p class="lead">Vier Fragen. Hast du es verstanden? Dann wartet das Minispiel.</p>
+    <div id="quiz"></div>
+  </section>
+
+  <!-- ★ · Belohnung -->
+  <section class="card" id="spiel" data-tab="Spiel">
+    <h2><span class="step-no">★</span> Minispiel <span class="chip">5 Min</span></h2>
+    <p class="lead">Geschafft! Du hast <strong>5 Minuten</strong> Spielzeit. Danach geht es in Calc weiter.</p>
+    <div id="spiel1"></div>
+  </section>
+  </div>
+
+  <!-- 5 · In Calc -->
+  <section class="card calc-block" id="ueben">
+    <h2><span class="step-no">5</span> Jetzt in LibreOffice Calc <span class="chip">40 Min</span></h2>
+    <p class="lead">Jede Aufgabe ist eine eigene Datei. Oben in der Datei steht <strong>✔ FERTIG!</strong>, wenn alles stimmt. Zeig es deiner Lehrkraft.</p>
+    <p class="note">Diese Dateien haben mehrere Blätter: unten links auf die Reiter klicken.</p>
+    <h3 class="sub"><span class="badge basis">Pflicht</span> Das machen alle</h3>
+    <div class="dl">
+      <a href="../downloads/w03-mehrere-blaetter-1.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Aufgabe 1 · Aylins Sparplan</strong><small>w03-mehrere-blaetter-1.ods</small></span>
+      </a>
+      <a class="sol" href="../downloads/w03-mehrere-blaetter-1-LOESUNG.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Lösung</strong><small>Erst selbst probieren, dann vergleichen!</small></span>
+      </a>
+    </div>
+    <div class="dl">
+      <a href="../downloads/w03-mehrere-blaetter-2.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Aufgabe 2 · Ein neuer Monat</strong><small>w03-mehrere-blaetter-2.ods</small></span>
+      </a>
+      <a class="sol" href="../downloads/w03-mehrere-blaetter-2-LOESUNG.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Lösung</strong><small>Erst selbst probieren, dann vergleichen!</small></span>
+      </a>
+    </div>
+    <h3 class="sub"><span class="badge plus">Plus</span> Nur wenn du mit Pflicht fertig bist</h3>
+    <div class="dl plus">
+      <a href="../downloads/w03-mehrere-blaetter-3.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Aufgabe 3 · Ziel erreicht?</strong><small>w03-mehrere-blaetter-3.ods</small></span>
+      </a>
+      <a class="sol" href="../downloads/w03-mehrere-blaetter-3-LOESUNG.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Lösung</strong><small>Erst selbst probieren, dann vergleichen!</small></span>
+      </a>
+    </div>
+    <div class="frei-box" id="freiwillig">
+      <h3 class="frei-titel"><span class="badge expedition">Freiwillig</span> Für alle, die mehr wollen</h3>
+      <div class="dl frei">
+        <a href="../downloads/w03-mehrere-blaetter-mehr-klassenkasse.ods" download>
+          <span class="ico" aria-hidden="true">ODS</span>
+          <span><strong>Üben · Klassenkasse</strong><small>w03-mehrere-blaetter-mehr-klassenkasse.ods</small></span>
+        </a>
+        <a class="sol" href="../downloads/w03-mehrere-blaetter-mehr-klassenkasse-LOESUNG.ods" download>
+          <span class="ico" aria-hidden="true">ODS</span>
+          <span><strong>Lösung</strong><small>Erst selbst probieren, dann vergleichen!</small></span>
+        </a>
+      </div>
+      <div class="dl frei">
+        <a href="../downloads/w03-mehrere-blaetter-expedition.ods" download>
+          <span class="ico" aria-hidden="true">ODS</span>
+          <span><strong>★ Expedition · Summe durch alle Blätter</strong><small>w03-mehrere-blaetter-expedition.ods</small></span>
+        </a>
+        <a class="sol" href="../downloads/w03-mehrere-blaetter-expedition-LOESUNG.ods" download>
+          <span class="ico" aria-hidden="true">ODS</span>
+          <span><strong>Lösung</strong><small>Erst selbst probieren, dann vergleichen!</small></span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Merke -->
+  <section class="card merke print-keep" id="merke">
+    <h2>Merke (Hefteintrag)</h2>
+    <ul>
+      <li>Eine Datei kann mehrere Blätter haben. Unten links stehen die Reiter. In Calc heißt ein Blatt <strong>Tabelle</strong>.</li>
+      <li>Bezug auf ein anderes Blatt: <code>=$Januar.B8</code> – Blatt, Punkt, Zelle.</li>
+      <li>Am einfachsten: <code>=</code> tippen, unten auf den Reiter klicken, Zelle klicken, Enter.</li>
+      <li>Ändert sich auf dem Monatsblatt etwas, rechnet die Übersicht von selbst mit.</li>
+      <li>Neuer Monat: Blatt kopieren (Rechtsklick auf den Reiter → Tabelle verschieben/kopieren…). Dann ist der Aufbau gleich.</li>
+      <li>Nicht nach unten ziehen: Das Blatt bleibt gleich, nur die Zeile wandert.</li>
+    </ul>
+    <div class="btn-row"><button class="btn secondary" type="button" onclick="window.print()">🖨 Merke drucken</button></div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap t">Lernmaterial von <a href="https://herrseibert.de">herrseibert.de</a> · Lizenz <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.de">CC BY-SA 4.0</a> · ohne Tracking, ohne Cookies<br>Erstellt von der KI Claude von Anthropic.</div>
+  <div class="wrap t gh">Fehler gefunden oder eine Idee? → <a href="https://github.com/baumlaube/calc-course">Kurs auf GitHub</a></div>
+  <div class="wrap legal"><a href="../impressum.html">Impressum</a> · <a href="../datenschutz.html">Datenschutz</a></div>
+</footer>
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const { feedback, kurzCheck } = window.Kurs;
+  const T = (x) => (window.T ? window.T(x) : x);
+
+  /* Aylins Datei (erfundene Werte) – genau wie in den Übungsdateien: Gespart steht auf jedem Monatsblatt in B8 */
+  const monat = (zeitung, essen, freizeit) => ({
+    A1: "Was", B1: "Einnahme", C1: "Ausgabe",
+    A2: "Taschengeld", B2: 30, A3: "Zeitung austragen", B3: zeitung,
+    A4: "Handy", C4: 15, A5: "Essen unterwegs", C5: essen, A6: "Freizeit", C6: freizeit,
+    A7: "Summe", B7: "=SUMME(B2:B6)", C7: "=SUMME(C2:C6)", A8: "Gespart", B8: "=B7-C7",
+  });
+  const MONAT_STIL = { A1: "head", B1: "head", C1: "head", A7: "label", A8: "label" };
+  const EUR = { B: "eur", C: "eur" };
+  const blatt = (name, cells) => ({ name, cells, styles: MONAT_STIL, formats: EUR });
+  const UEBERSICHT = { A1: "Monat", B1: "Gespart", A2: "Januar", A3: "Februar", A4: "März", A5: "Zusammen" };
+  const U_STIL = { A1: "head", B1: "head", A5: "label" };
+  const aylin = (u) => [
+    { name: "Übersicht", cells: Object.assign({}, UEBERSICHT, u), styles: U_STIL, formats: EUR },
+    blatt("Januar", monat(85, 28, 22)), blatt("Februar", monat(85, 34, 41)), blatt("März", monat(92, 21, 18)),
+  ];
+  const REITER = ["Übersicht", "Januar", "Februar", "März"];
+
+  /* ---------- 1 · Start: Was zeigt B2? ---------- */
+  const fb1 = document.getElementById("fb1");
+  const bild1 = document.getElementById("bild1");
+  Kurs.bild(bild1, { cols: 2, rows: 5, cells: Object.assign({}, UEBERSICHT, { B2: "=$Januar.B8" }), styles: U_STIL, mark: "B2", tabs: REITER, tab: "Übersicht" });
+  const predict = document.getElementById("predict");
+  predict.addEventListener("click", (ev) => {
+    const b = ev.target.closest(".choice");
+    if (!b || b.disabled) return;
+    predict.querySelectorAll(".choice").forEach((x) => { x.disabled = true; });
+    predict.querySelector('[data-v="januar"]').classList.add("right");
+    const ok = b.dataset.v === "januar";
+    if (!ok) b.classList.add("wrong");
+    bild1.innerHTML = "";
+    new MiniCalc(document.getElementById("calc1"), { cols: 3, rows: 8, sheets: aylin({ B2: "=$Januar.B8" }), sheet: "Übersicht", select: "B2" });
+    Register.done("problem");
+    feedback(fb1, (ok ? T("✔ Genau!") + " " : "") +
+      T("B2 zeigt <strong>50,00 €</strong>. <code>$Januar.B8</code> heißt: Blatt Januar, Zelle B8. Der Punkt trennt Blatt und Zelle.") + " " +
+      T("Klick unten auf den Reiter <strong>Januar</strong> und schau in B8 nach."), ok ? "ok" : "hint");
+  });
+
+  /* ---------- 2 · Erklär-Animation an Aylins Datei ---------- */
+  const rot = (h, cells) => cells.forEach((a) => { const t = h.c.tds[a]; if (t) t.classList.add("problem"); });
+  Anim(document.getElementById("anim1"), {
+    calc: { cols: 3, rows: 8, sheets: aylin({}), sheet: "Übersicht", select: "A1" },
+    intro: "Aylins Datei hat vier Blätter. Unten siehst du die Reiter: Übersicht, Januar, Februar, März. Klick auf Start.",
+    steps: [
+      { say: "Das ist das Blatt <strong>Januar</strong>. Oben die Einnahmen und Ausgaben. Unten in <mark>B8</mark>: Gespart 50,00 €.",
+        run: async (h) => { await h.blatt("Januar"); h.select("B8"); h.mark(["B8"]); } },
+      { say: "Blatt <strong>Februar</strong>: gleicher Aufbau. Gespart steht wieder in <mark>B8</mark>: 25,00 €.",
+        run: async (h) => { await h.blatt("Februar"); h.select("B8"); h.mark(["B8"]); } },
+      { say: "Blatt <strong>März</strong>: wieder <mark>B8</mark>, 68,00 €. Alle Monatsblätter sind gleich gebaut. Das ist der Trick.",
+        run: async (h) => { await h.blatt("März"); h.select("B8"); h.mark(["B8"]); } },
+      { say: "Zurück zur <strong>Übersicht</strong>. In B2 soll stehen, was Aylin im Januar gespart hat. Abtippen? Lieber nicht: Ändert sich im Januar etwas, wäre die Zahl falsch.",
+        run: async (h) => { await h.blatt("Übersicht"); h.select("B2"); h.mark(["B2"]); } },
+      { say: "Tipp in B2 ein <code>=</code> – noch nicht Enter drücken!",
+        run: async (h) => { await h.zeile("B2", "="); } },
+      { say: "Klick jetzt unten auf den Reiter <strong>Januar</strong>. Die Formel bleibt oben in der Eingabezeile stehen.",
+        run: async (h) => { await h.blatt("Januar", true); } },
+      { say: "Klick auf <mark>B8</mark>. Calc schreibt selbst: <code>$Januar.B8</code>.",
+        run: async (h) => { await h.zeile("B2", "=$Januar.B8"); h.zeileMark("$Januar.B8"); } },
+      { say: "Jetzt Enter: Calc springt zurück zur Übersicht. B2 zeigt 50,00 €.",
+        run: async (h) => { await h.enter("B2"); } },
+      { say: "Lies die Formel: <mark>$Januar</mark> ist das Blatt.",
+        run: async (h) => { h.zeileMark("$Januar"); } },
+      { say: "Der <mark>Punkt</mark> trennt Blatt und Zelle.",
+        run: async (h) => { h.zeileMark("."); } },
+      { say: "<mark>B8</mark> ist die Zelle auf diesem Blatt. Zusammen: Blatt Januar, Zelle B8.",
+        run: async (h) => { h.zeileMark("B8"); } },
+      { say: "Geht es schneller mit Ziehen? Schau auf B3 und B4: Gleich ziehen wir B2 nach unten.", knopf: "✎ Ziehen ▶",
+        run: async (h) => { h.select("B2"); h.mark(["B3", "B4"]); } },
+      { say: "Ziehen ergibt 0,00 €! In B3 steht <code>=$Januar.B9</code>. Das Blatt bleibt Januar, nur die Zeile wandert. Und B9 ist leer.",
+        run: async (h) => { await h.wait(500); await h.fill("B2", ["B3", "B4"]); h.select("B3"); rot(h, ["B3", "B4"]); } },
+      { say: "Darum bekommt jeder Monat seine eigene Formel: Februar und März.",
+        run: async (h) => { await h.type("B3", "=$Februar.B8"); await h.type("B4", "=$März.B8"); } },
+      { say: "Und die Summe: <code>=SUMME(B2:B4)</code>. Aylin hat 143,00 € gespart.",
+        run: async (h) => { await h.type("B5", "=SUMME(B2:B4)"); } },
+      { say: "Erst schauen: Im März verdient Aylin 20 € mehr. Schau auf B4 und B5 – noch 68,00 € und 143,00 €.", knopf: "✎ Ändern ▶",
+        run: async (h) => { h.select("B5"); h.mark(["B4", "B5"]); } },
+      { say: "Auf dem Blatt März: Zeitung austragen 112 statt 92. Gespart sind jetzt 88,00 €.",
+        run: async (h) => { await h.wait(500); await h.blatt("März"); await h.type("B3", "112"); h.select("B8"); h.flash(["B8"]); } },
+      { say: "Zurück zur Übersicht: März 88,00 €, zusammen 163,00 €. Die Übersicht rechnet von selbst mit. ✔",
+        run: async (h) => { await h.blatt("Übersicht"); h.select("B5"); h.flash(["B4", "B5"]); } },
+    ],
+    onDone: () => Register.done("erklaerung"),
+  });
+
+  /* ---------- 3 · Training: Emres Ferienjob (Summe steht in B5) ---------- */
+  const fb2 = document.getElementById("fb2");
+  const job = (rasen, nachhilfe) => ({ A1: "Job", B1: "Betrag", A2: "Rasen mähen", B2: rasen, A3: "Nachhilfe", B3: nachhilfe,
+    A4: "Hund ausführen", B4: 25, A5: "Summe", B5: "=SUMME(B2:B4)" });
+  const JOB_STIL = { A1: "head", B1: "head", A5: "label" };
+  const MON = [["B2", "Juni", 125], ["B3", "Juli", 95], ["B4", "August", 135]];
+  const calc2 = new MiniCalc(document.getElementById("calc2"), {
+    cols: 2, rows: 5, sheet: "Übersicht", select: "B2",
+    sheets: [
+      { name: "Übersicht", cells: { A1: "Monat", B1: "Verdient", A2: "Juni", A3: "Juli", A4: "August", A5: "Zusammen" },
+        styles: { A1: "head", B1: "head", A5: "label" }, formats: { B: "eur" }, editable: ["B2", "B3", "B4", "B5"] },
+      { name: "Juni", cells: job(40, 60), styles: JOB_STIL, formats: { B: "eur" } },
+      { name: "Juli", cells: job(40, 30), styles: JOB_STIL, formats: { B: "eur" } },
+      { name: "August", cells: job(20, 90), styles: JOB_STIL, formats: { B: "eur" } },
+    ],
+  });
+  let trainingFertig = false;
+  const pruefe = () => {
+    const U = calc2.sheets[0].raw;
+    const roh = (a) => String(U[a] ?? "").trim();
+    const wert = (a) => calc2.get(a, 0);
+    const fehler = [];
+    let gut = 0;
+    MON.forEach(([a, name, soll], i) => {
+      const r = roh(a), v = wert(a);
+      if (!r) return;
+      const klein = r.toLowerCase();
+      if (!r.startsWith("=")) fehler.push(T(`${a}: eine getippte Zahl. Ändert Emre im ${name} etwas, stimmt sie nicht mehr. Hol sie mit = vom Blatt ${name}.`));
+      else if (v instanceof MiniCalc.CalcError) fehler.push(v.code === "#NAME?"
+        ? T(`${a} zeigt #NAME?: Calc kennt dieses Blatt nicht. Prüf den Namen – und nimm den Punkt, nicht !`)
+        : T(`${a} zeigt ${v.code}. Klick die Zelle an und lies die Formel.`));
+      else if (i > 0 && klein.includes(MON[i - 1][1].toLowerCase())) fehler.push(T(`${a}: Da steht noch das Blatt ${MON[i - 1][1]} – nach unten gezogen? Hier brauchst du ${name}.`));
+      else if (!klein.includes(name.toLowerCase())) fehler.push(T(`${a} soll den Betrag vom Blatt ${name} holen.`));
+      else if (typeof v !== "number" || Math.abs(v - soll) > 0.005) fehler.push(T(`${a}: falsche Zelle. Schau auf das Blatt ${name}: Wo steht die Summe?`));
+      else gut++;
+    });
+    const r5 = roh("B5"), v5 = wert("B5");
+    if (r5) {
+      if (!r5.startsWith("=")) fehler.push(T("B5: Nimm eine Formel: =SUMME(B2:B4)"));
+      else if (typeof v5 === "number" && Math.abs(v5 - 355) < 0.005 && /SUMME|SUM/i.test(r5)) gut++;
+      else if (gut === 3) fehler.push(T("B5: Zähl B2 bis B4 zusammen: =SUMME(B2:B4)"));
+    }
+    if (gut === 4) {
+      feedback(fb2, T("🏆 Super! Emre hat in den Ferien 355,00 € verdient. Jeder Monat hat seine eigene Formel."), "ok");
+      if (!trainingFertig) { trainingFertig = true; Register.done("training"); }
+    } else if (fehler.length) feedback(fb2, "✘ " + fehler[0] + " " + T(`Richtig: ${gut} von 4`), "hint");
+    else if (gut) feedback(fb2, "✔ " + T(`Richtig: ${gut} von 4`), "ok");
+  };
+  calc2.on((c, src) => { if (src === "edit" || src === "fill") pruefe(); });
+
+  /* ---------- 5 · Kurz-Check ---------- */
+  const check = [
+    { q: "Was heißt <code>=$Februar.B8</code>?",
+      options: ["Zelle B8 auf dem Blatt Februar", "Februar mal B8", "Zelle B8 auf diesem Blatt"], right: 0,
+      why: "Blatt · Punkt · Zelle. Der Punkt trennt den Blattnamen von der Zelle.",
+      miss: [null, "Es wird nichts gerechnet. Februar ist der Name eines Blatts.", "Dann stünde nur <code>=B8</code> da. Februar ist ein anderes Blatt."] },
+    { q: "Du tippst <code>=Februar!B8</code>. Was zeigt Calc?",
+      options: ["Den Betrag aus B8 vom Blatt Februar", "<code>#NAME?</code>", "<code>#BEZUG!</code>"], right: 1,
+      why: "Das ! kommt aus Excel. In Calc trennt der Punkt Blatt und Zelle: <code>=$Februar.B8</code>.",
+      miss: ["Mit ! versteht Calc das nicht. In Calc braucht es einen Punkt.", null, "#BEZUG! kommt, wenn ein Blatt gelöscht wurde. Hier versteht Calc das ! nicht: #NAME?"] },
+    { q: "Aylin ändert auf dem Blatt März eine Ausgabe. Was passiert auf der Übersicht?",
+      options: ["Sie rechnet von selbst neu", "Aylin muss die Zahl neu abtippen", "Es kommt eine Fehlermeldung"], right: 0,
+      why: "Die Übersicht holt die Zahl mit einer Formel. Darum ist sie immer aktuell.",
+      miss: [null, "Nein – genau dafür gibt es die Formel. Sie holt die Zahl immer neu.", "Kein Fehler: Die Formel holt einfach den neuen Wert."] },
+    { q: "In B2 steht <code>=$Januar.B8</code>. Du ziehst B2 nach unten. Was steht in B3?",
+      options: ["<code>=$Februar.B8</code>", "<code>=$Januar.B9</code>", "<code>=$Januar.B8</code>"], right: 1,
+      why: "Beim Ziehen wandert die Zeile, das Blatt bleibt. Darum bekommt jeder Monat seine eigene Formel.",
+      miss: ["Calc weiß nicht, dass Februar nach Januar kommt. Das Blatt bleibt Januar.", null, "Ohne $ vor der 8 wandert die Zeile: B9."] },
+  ];
+
+  /* ---------- ★ · Minispiel als Belohnung ---------- */
+  const rettung = check.concat([
+    { q: "Aylin braucht ein Blatt für April – genauso gebaut wie März. Wie geht es am schnellsten?",
+      options: ["Rechtsklick auf den Reiter März → Tabelle verschieben/kopieren… → Kopieren", "Ein leeres Blatt anlegen und alles neu tippen", "Strg+C in A1 drücken"], right: 0,
+      why: "Die Kopie hat schon alle Formeln. Neuer Name: April – dann nur noch die Zahlen ändern." },
+    { q: "Das Blatt Januar wird gelöscht. Was zeigt <code>=$Januar.B8</code>?",
+      options: ["<code>0</code>", "<code>#BEZUG!</code>", "Den alten Betrag"], right: 1,
+      why: "Das Blatt gibt es nicht mehr. Calc zeigt #BEZUG! – der Bezug ist kaputt." },
+    { q: "Das Blatt März wird in „Maerz“ umbenannt. Was passiert mit <code>=$März.B8</code>?",
+      options: ["Calc ändert die Formel selbst in <code>=$Maerz.B8</code>", "<code>#NAME?</code>", "<code>#BEZUG!</code>"], right: 0,
+      why: "Beim Umbenennen passt Calc alle Formeln an. Nur beim Tippen musst du selbst auf den Namen achten." },
+    { q: "Du tippst <code>=$Jaunar.B8</code>. Was zeigt Calc?",
+      options: ["<code>#NAME?</code>", "50,00 €", "0"], right: 0,
+      why: "Ein Blatt „Jaunar“ gibt es nicht. Darum besser klicken statt tippen: =, Reiter, Zelle, Enter." },
+    { q: "Warum baut Aylin alle Monatsblätter gleich?",
+      options: ["Dann steht Gespart überall in derselben Zelle", "Calc kann sonst nicht rechnen", "Weil es schöner aussieht"], right: 0,
+      why: "Gleicher Aufbau: Gespart steht immer in B8. So findest du es sofort – und kannst ein Blatt einfach kopieren." },
+  ]);
+  // Kurz-Check: zufällige Runden aus allen Fragen (Kurz-Check + Rettungsfragen)
+  kurzCheck(document.getElementById("quiz"), rettung, { onDone: () => Register.done("check") });
+  Spiel(document.getElementById("spiel1"), { key: "w03", minuten: 5, nachfuellen: "check", after: "ueben", fragen: rettung });
+});
+</script>
+<script>
+/* Weißt du noch? – zwei Aufgaben aus Klasse 8 */
+document.addEventListener("DOMContentLoaded", () => {
+  Wdh(document.getElementById("wdh-box"), [
+    { type: "tippen", from: "aus Klasse 8", href: "../k8/03-funktionen.html",
+      q: "Aylins Einnahmen im Januar: Lass Calc in B4 zusammenzählen. Nimm eine Funktion.",
+      table: { cols: 2, rows: 4, cells: { A1: "Was", B1: "Einnahme", A2: "Taschengeld", B2: 30, A3: "Zeitung austragen", B3: 85, A4: "Summe" },
+        styles: { A1: "head", B1: "head", A4: "label" }, formats: { B: "eur" } },
+      cell: "B4", solution: "=SUMME(B2:B3)",
+      check: Wdh.checks.funktion({ fn: "SUMME", en: "SUM", value: 115 }),
+      why: "SUMME zählt alle Zellen von B2 bis B3 zusammen: 115,00 €." },
+    { type: "wahl", from: "aus Klasse 8", href: "../k8/04-ausfuellen.html",
+      q: "In C2 steht <code>=B2*2</code>. Du ziehst C2 eine Zeile nach unten. Was steht dann in C3?",
+      options: ["<code>=B3*2</code>", "<code>=B2*2</code>", "<code>=B3*3</code>"], right: 0,
+      why: "Beim Ziehen wandert der Bezug mit: aus B2 wird B3. Die Zahl 2 bleibt.",
+      miss: [null, "Beim Ziehen wandert der Bezug eine Zeile mit: B3.", "Die Zahl 2 ist kein Bezug – sie bleibt 2."] },
+  ], { onDone: () => Register.done("wdh") });
+});
+</script>
+<script>
+/* Register erst bauen, wenn alle Übungen fertig aufgebaut sind */
+document.addEventListener("DOMContentLoaded", () => {
+  Register(document.getElementById("lernen"), { key: "w03", after: "ueben", nr: "WiK" });
+});
+</script>
+</body>
+</html>

@@ -55,6 +55,7 @@
   }
 
   /* ---------------- Formeln lesen ---------------- */
+  const SHEET_REF = /^\$?(?:'([^']+)'|([A-Za-zÄÖÜäöü_][A-Za-zÄÖÜäöü_\d]*))\.(\$?[A-Za-z]\$?\d+(?::\$?[A-Za-z]\$?\d+)?)(?![A-Za-z\d])/;
   function tokenize(src) {
     const out = [];
     let i = 0;
@@ -64,6 +65,12 @@
       if (/^\s/.test(rest)) { i++; continue; }
       if ((m = /^[A-Za-zÄÖÜäöü]+(?=\s*\()/.exec(rest))) { out.push({ t: "fn", v: m[0].toUpperCase() }); i += m[0].length; continue; }
       if ((m = /^"([^"]*)"/.exec(rest))) { out.push({ t: "str", v: m[1] }); i += m[0].length; continue; }
+      // Bezug auf ein anderes Blatt wie in Calc: $Januar.B8, Januar.B2:B6, $'Mein Blatt'.A1 (Punkt trennt Blatt und Zelle)
+      if ((m = SHEET_REF.exec(rest))) {
+        const v = m[3].toUpperCase().replace(/\$/g, "");
+        out.push({ t: v.includes(":") ? "range" : "ref", v, s: m[1] || m[2] }); i += m[0].length; continue;
+      }
+      if (rest[0] === "!") { out.push({ t: "name", v: "!" }); i++; continue; }   // Excel-Schreibweise Januar!B8 → wie Calc #NAME?
       // Bezug nur, wenn kein Buchstabe direkt folgt – sonst ist es (wie in Calc) ein unbekannter Name: =B7C7 → #NAME?
       if ((m = /^\$?[A-Za-z]\$?\d+(:\$?[A-Za-z]\$?\d+)?(?![A-Za-z\d])/.exec(rest))) {
         out.push({ t: m[1] ? "range" : "ref", v: m[0].toUpperCase().replace(/\$/g, "") }); i += m[0].length; continue;
@@ -168,21 +175,21 @@
       while (isOp("%")) { p++; v = num(v) / 100; }   // wie Calc: =B4*20% rechnet mit 0,2
       return v;
     }
-    function rangeVals(r) {
+    function rangeVals(r, s) {
       const [a, b] = r.split(":").map(parseAddr);
       if (!a || !b) throw E.REF;
       const vals = [];
       for (let c = Math.min(a.c, b.c); c <= Math.max(a.c, b.c); c++)
-        for (let rr = Math.min(a.r, b.r); rr <= Math.max(a.r, b.r); rr++) vals.push(getVal(addr(c, rr)));
+        for (let rr = Math.min(a.r, b.r); rr <= Math.max(a.r, b.r); rr++) vals.push(getVal(addr(c, rr), s));
       return vals;
     }
-    function rangeGrid(r) {
+    function rangeGrid(r, s) {
       const [a, b] = r.split(":").map(parseAddr);
       if (!a || !b) throw E.REF;
       const rows = [];
       for (let rr = Math.min(a.r, b.r); rr <= Math.max(a.r, b.r); rr++) {
         const row = [];
-        for (let c = Math.min(a.c, b.c); c <= Math.max(a.c, b.c); c++) row.push(getVal(addr(c, rr)));
+        for (let c = Math.min(a.c, b.c); c <= Math.max(a.c, b.c); c++) row.push(getVal(addr(c, rr), s));
         rows.push(row);
       }
       return rows;
@@ -192,7 +199,7 @@
       if (!t) throw E.SYN;
       if (t.t === "num") { p++; return t.v; }
       if (t.t === "str") { p++; return t.v; }
-      if (t.t === "ref") { p++; const v = getVal(t.v); if (v instanceof CalcError) throw v; return v; }
+      if (t.t === "ref") { p++; const v = getVal(t.v, t.s); if (v instanceof CalcError) throw v; return v; }
       if (t.t === "op" && t.v === "(") { p++; const v = compare(); if (!isOp(")")) throw E.SYN; p++; return v; }
       if (t.t === "fn" && (t.v === "WENNFEHLER" || t.v === "IFERROR")) {
         // Argumente einzeln auswerten, damit ein Fehler im ersten Teil abgefangen werden kann
@@ -225,8 +232,8 @@
         if (!isOp(")")) {
           do {
             if (args.length) p++;
-            if (peek() && peek().t === "range" && RANGE_FNS.has(t.v)) { args.push({ grid: rangeGrid(tk[p++].v) }); }
-            else if (peek() && peek().t === "range") { args.push(...rangeVals(tk[p++].v)); }
+            if (peek() && peek().t === "range" && RANGE_FNS.has(t.v)) { const x = tk[p++]; args.push({ grid: rangeGrid(x.v, x.s) }); }
+            else if (peek() && peek().t === "range") { const x = tk[p++]; args.push(...rangeVals(x.v, x.s)); }
             else if (isOp(")") || isOp(";")) args.push(null);   // leeres Argument
             else args.push(compare());
           } while (isOp(";"));
@@ -360,16 +367,20 @@
   /** Liefert die Bezüge einer Formel in Reihenfolge (ohne $), für die farbigen Rahmen. */
   function formulaRefs(f) {
     const refs = [];
-    const re = /(?<![A-Za-zÄÖÜäöü])\$?([A-Za-z])\$?(\d+)(?::\$?([A-Za-z])\$?(\d+))?(?![\d(])/g;
+    // optional mit Blatt davor: $Januar.B8 → sheet "Januar"
+    const re = /(?<![A-Za-zÄÖÜäöü_\d.'$])(?:\$?(?:'([^']+)'|([A-Za-zÄÖÜäöü_][A-Za-zÄÖÜäöü_\d]*))\.)?\$?([A-Za-z])\$?(\d+)(?::\$?([A-Za-z])\$?(\d+))?(?![\d(])/g;
     let m;
     while ((m = re.exec(f))) {
-      const text = m[0].toUpperCase();
+      const sheet = m[1] || m[2] || null;
+      const dot = m[0].lastIndexOf(".");
+      const text = sheet ? m[0].slice(0, dot + 1) + m[0].slice(dot + 1).toUpperCase() : m[0].toUpperCase();
+      m = [m[0], m[3], m[4], m[5], m[6]];
       const a = { c: colNum(m[1].toUpperCase()), r: +m[2] };
       const b = m[3] ? { c: colNum(m[3].toUpperCase()), r: +m[4] } : a;
       const cells = [];
       for (let c = Math.min(a.c, b.c); c <= Math.max(a.c, b.c); c++)
         for (let r = Math.min(a.r, b.r); r <= Math.max(a.r, b.r); r++) cells.push(addr(c, r));
-      if (!refs.some((x) => x.text === text)) refs.push({ text, cells });
+      if (!refs.some((x) => x.text === text)) refs.push({ text, cells, sheet });
     }
     return refs;
   }
@@ -417,6 +428,9 @@
      *         formats:{C:"eur", B2:"eur"}, editable:["C5"], select:"C5", actions:[{label, onClick, touch}], onChange,
      *         drag: true (Ausfüllkästchen ziehen, Strg+D/Strg+R), fillable:["D6:D9"] (zusätzliche Zielzellen) }
      * Ausfüllen geht nur in Zellen aus editable oder fillable. actions mit touch: true sieht man nur auf Touch-Geräten.
+     * Mehrere Blätter wie in Calc: sheets:[{name, cells, styles, formats, editable}], sheet:"Januar" (Start) – dann gelten
+     * cells/styles/formats/editable je Blatt, unten erscheinen Reiter. Bezüge wie $Januar.B8; tippt man eine Formel und
+     * klickt einen Reiter, kann man auf dem anderen Blatt Zellen anklicken (Calc schreibt $Januar.B8), Enter springt zurück.
      */
     constructor(el, opts) {
       this.el = el;
@@ -426,9 +440,12 @@
       // wie LibreOffice (deutsch): "0,85 €" wird als Zahl erkannt, "0.85" bleibt Text
       // Tausenderpunkt wie in Calc: 9.000 und 1.234,5 sind Zahlen (nur mit genau drei Ziffern nach jedem Punkt)
       this.numRe = this.o.decimal === "comma" ? /^-?(?:\d{1,3}(?:\.\d{3})+|\d+)(?:,\d+)?(?:\s*€)?$/ : /^-?\d+(?:[.,]\d+)?$/;
-      this.raw = Object.assign({}, this.o.cells);
-      this.initial = Object.assign({}, this.o.cells);
-      this.editable = new Set(this.o.editable);
+      const sheets = this.o.sheets || [{ name: "", cells: this.o.cells, styles: this.o.styles, formats: this.o.formats, editable: this.o.editable }];
+      this.sheets = sheets.map((x) => ({ name: x.name, raw: Object.assign({}, x.cells), initial: Object.assign({}, x.cells),
+        styles: Object.assign({}, x.styles), formats: Object.assign({}, x.formats), editable: new Set(x.editable || []) }));
+      this.cur = Math.max(0, this.sheets.findIndex((x) => x.name === this.o.sheet));
+      this.editFrom = null;   // Formel auf einem anderen Blatt angefangen: {idx, sel}
+      this.useSheet(this.cur);
       this.fillable = new Set(expand(this.o.fillable));
       this.rng = null;   // markierter Bereich {c1, r1, c2, r2}; sel ist die aktive Zelle darin
       this.listeners = [];
@@ -440,21 +457,38 @@
     on(fn) { this.listeners.push(fn); }
     emit(src) { this.listeners.forEach((fn) => fn(this, src)); }
 
-    get(a) {
+    /** Blatt idx wird das aktuelle: raw, Formate und Eingabezellen zeigen auf dieses Blatt. */
+    useSheet(idx) {
+      const b = this.sheets[idx];
+      this.cur = idx;
+      this.raw = b.raw; this.initial = b.initial; this.editable = b.editable;
+      this.o.styles = b.styles; this.o.formats = b.formats;
+    }
+    /** Blatt nach Namen (Groß/klein egal wie in Calc), -1 = gibt es nicht. */
+    sheetIndex(name) { return this.sheets.findIndex((x) => x.name.toLowerCase() === String(name).toLowerCase()); }
+    sheetName() { return this.sheets[this.cur].name; }
+    /** Wert einer Zelle auf einem bestimmten Blatt. */
+    getIn(name, a) { return this.get(a, this.sheetIndex(name)); }
+    setIn(name, a, v) { this.sheets[this.sheetIndex(name)].raw[a] = v; this.render(); this.emit("set"); }
+
+    get(a, sheetIdx = this.cur) {
       // Ein Rechendurchgang pro render(): So zeigen Zufallszahlen und Formeln, die sie benutzen, dieselben Werte.
       const memo = this._memo || new Map();
       const stack = new Set();
-      const val = (x) => {
-        if (memo.has(x)) return memo.get(x);
-        const raw = this.raw[x];
+      const val = (x, si) => {
+        if (si < 0) return E.NAME;   // Blatt gibt es nicht (Tippfehler im Namen) – wie Calc #NAME?
+        const key = si + "!" + x;
+        if (memo.has(key)) return memo.get(key);
+        const raw = this.sheets[si].raw[x];
         let v;
         if (raw === undefined || raw === null || raw === "") v = null;
         else if (typeof raw === "number") v = raw;
         else if (typeof raw === "string" && raw.startsWith("=")) {
-          if (stack.has(x)) return E.CIRC;
-          stack.add(x);
-          try { v = evaluate(raw.slice(1), val); } catch (e) { v = e instanceof CalcError ? e : E.SYN; }
-          stack.delete(x);
+          if (stack.has(key)) return E.CIRC;
+          stack.add(key);
+          try { v = evaluate(raw.slice(1), (y, s) => val(y, s ? this.sheetIndex(s) : si)); } catch (e) { v = e instanceof CalcError ? e : E.SYN; }
+          if (v === null) v = 0;   // wie Calc: =B9 auf eine leere Zelle zeigt 0
+          stack.delete(key);
         } else if (typeof raw === "string" && raw.startsWith("'")) v = raw.slice(1);   // wie Calc: Hochkomma vorne = Text ('01067)
         else if (DATE_RE.test(String(raw).trim())) {
           const [d, m, y] = String(raw).trim().split(".").map(Number);
@@ -462,10 +496,10 @@
         } else if (PCT_RE.test(String(raw).trim())) v = parseFloat(String(raw).replace(",", ".")) / 100;
         else if (this.numRe.test(String(raw).trim())) v = this.toNum(String(raw));
         else v = String(raw);
-        memo.set(x, v);
+        memo.set(key, v);
         return v;
       };
-      return val(a);
+      return val(a, sheetIdx);
     }
     toNum(s) {
       s = s.replace("€", "").trim();
@@ -479,7 +513,10 @@
     }
     setFormat(a, f) { if (f) this.o.formats[a] = f; else delete this.o.formats[a]; this.render(); }
     set(a, value, src = "set") { this.raw[a] = value; this.render(); this.emit(src); }
-    reset() { this.raw = Object.assign({}, this.initial); this.render(); this.select(this.o.select || this.o.editable[0] || "A1", false); this.emit("reset"); }
+    reset() {
+      this.sheets.forEach((b) => { Object.keys(b.raw).forEach((k) => delete b.raw[k]); Object.assign(b.raw, b.initial); });
+      this.editFrom = null;
+      this.showSheet(Math.max(0, this.sheets.findIndex((x) => x.name === this.o.sheet))); this.select(this.o.select || this.o.editable[0] || "A1", false); this.emit("reset"); }
 
     format(a, v) {
       if (v === null) return "";
@@ -548,30 +585,37 @@
       this.tds = {};
       table.querySelectorAll("td").forEach((td) => { this.tds[td.dataset.a] = td; });
       if (o.drag) this.buildDrag(scroll);
+      if (this.o.sheets) this.buildTabs();
 
       // Wie in Calc: Während man eine Formel tippt, fügt ein Klick auf eine Zelle deren Adresse ein.
       table.addEventListener("mousedown", (ev) => {
         const td = ev.target.closest("td");
-        if (!td || !this.pointing()) return;
+        if (!td || !(this.pointing() || this.editFrom)) return;
         ev.preventDefault();
-        const inp = this.input, pos = inp.selectionStart ?? inp.value.length;
-        inp.value = inp.value.slice(0, pos) + td.dataset.a + inp.value.slice(inp.selectionEnd ?? pos);
-        const caret = pos + td.dataset.a.length;
+        const inp = this.input;
+        let pos = inp.selectionStart ?? inp.value.length, end = inp.selectionEnd ?? pos;
+        // Auf einem anderen Blatt ersetzt ein zweiter Klick den eben eingefügten Bezug (wie in Calc)
+        if (!this.pointing() && this._lastPoint) { pos = this._lastPoint.start; end = pos + this._lastPoint.len; }
+        const pre = this.refPrefix(), text = pre + td.dataset.a;
+        inp.value = inp.value.slice(0, pos) + text + inp.value.slice(end);
+        this._lastPoint = { start: pos, len: text.length };
+        const caret = pos + text.length;
         inp.setSelectionRange(caret, caret);
         this.showRefs(inp.value);
         this._skipClick = true;
-        this._drag = { start: pos, len: td.dataset.a.length, anchor: td.dataset.a };
+        this._drag = { start: pos, len: text.length, anchor: td.dataset.a, pre };
       });
       // Mit gedrückter Maustaste weiterziehen: aus B5 wird ein Bereich wie B5:B9.
       table.addEventListener("mouseover", (ev) => {
         const td = ev.target.closest("td");
         if (!td || !this._drag || !(ev.buttons & 1)) return;
         const A = parseAddr(this._drag.anchor), B = parseAddr(td.dataset.a);
-        const text = this._drag.anchor === td.dataset.a ? td.dataset.a
-          : addr(Math.min(A.c, B.c), Math.min(A.r, B.r)) + ":" + addr(Math.max(A.c, B.c), Math.max(A.r, B.r));
+        const text = this._drag.pre + (this._drag.anchor === td.dataset.a ? td.dataset.a
+          : addr(Math.min(A.c, B.c), Math.min(A.r, B.r)) + ":" + addr(Math.max(A.c, B.c), Math.max(A.r, B.r)));
         const inp = this.input, d = this._drag;
         inp.value = inp.value.slice(0, d.start) + text + inp.value.slice(d.start + d.len);
         d.len = text.length;
+        this._lastPoint = { start: d.start, len: d.len };
         inp.setSelectionRange(d.start + d.len, d.start + d.len);
         this.showRefs(inp.value);
       });
@@ -585,6 +629,7 @@
       this.input.addEventListener("input", () => { if (!this.input.readOnly) this.showRefs(this.input.value); });
       this.input.addEventListener("keydown", (ev) => {
         if (ev.key === "Enter" || ev.key === "Tab") {
+          if (this.editFrom) this.endPoint();
           const s = parseAddr(this.sel);
           const next = ev.key === "Enter" ? addr(s.c, s.r + (ev.shiftKey ? -1 : 1)) : addr(s.c + (ev.shiftKey ? -1 : 1), s.r);
           const go = this.editable.has(this.sel) && this.editable.has(next);
@@ -595,9 +640,12 @@
           return;
         }
         if (ev.key === "F4" && ev.shiftKey && !this.input.readOnly) { ev.preventDefault(); this.cycleRef(); return; }
-        if (ev.key === "Escape") { this.input.value = this.getRaw(this.sel); }
+        if (ev.key === "Escape") { if (this.editFrom) this.endPoint(); this.input.value = this.getRaw(this.sel); this.showRefs(); }
       });
-      this.input.addEventListener("blur", () => { if (this.editable.has(this.sel) && this.input.value !== this.getRaw(this.sel)) this.commit(); });
+      this.input.addEventListener("blur", () => {
+        if (this.editFrom) this.endPoint();
+        if (this.editable.has(this.sel) && this.input.value !== this.getRaw(this.sel)) this.commit();
+      });
 
       if (o.actions.length) {
         const act = document.createElement("div");
@@ -650,6 +698,116 @@
       this.showRefs(inp.value);
     }
 
+    /* ---------- Mehrere Blätter ---------- */
+    buildTabs() {
+      const bar = document.createElement("div");
+      bar.className = "mc-tabs";
+      bar.setAttribute("role", "tablist");
+      bar.setAttribute("aria-label", T("Tabellenblätter"));
+      this.tabEls = this.sheets.map((b, i) => {
+        const t = document.createElement("button");
+        t.type = "button";
+        t.className = "mc-tab";
+        t.setAttribute("role", "tab");
+        t.textContent = b.name;
+        // mousedown statt click: Die Eingabezeile behält den Fokus, eine angefangene Formel bleibt stehen (wie in Calc)
+        t.addEventListener("mousedown", (ev) => { if (this.pointing() || this.editFrom) { ev.preventDefault(); this.pointTo(i); } });
+        t.addEventListener("click", () => { if (!this._pointed) this.toSheet(i); this._pointed = false; });
+        bar.appendChild(t);
+        return t;
+      });
+      this.el.appendChild(bar);
+      this.markTabs();
+      // Spalten so breit wie der längste Inhalt auf irgendeinem Blatt: Beim Blattwechsel springt das Gitter nicht.
+      const cur = this.cur, len = new Array(this.o.cols + 1).fill(0);
+      this.sheets.forEach((b, i) => {
+        this.useSheet(i);
+        this._memo = new Map();
+        for (const a of Object.keys(b.raw)) {
+          const p = parseAddr(a);
+          if (p && p.c <= this.o.cols) len[p.c] = Math.max(len[p.c], String(this.format(a, this.get(a))).length);
+        }
+      });
+      this.useSheet(cur);
+      this.table.querySelectorAll("thead th[scope=col]").forEach((th, k) => {
+        if (len[k + 1]) th.style.minWidth = `calc(${len[k + 1]}ch + 20px)`;
+      });
+    }
+    markTabs() {
+      if (!this.tabEls) return;
+      this.tabEls.forEach((t, i) => { t.classList.toggle("on", i === this.cur); t.setAttribute("aria-selected", String(i === this.cur)); });
+      this.el.classList.toggle("mc-fremd", !!this.editFrom && this.editFrom.idx !== this.cur);
+    }
+    /** Normaler Klick auf einen Reiter: Eingabe speichern, Blatt wechseln. */
+    toSheet(i) {
+      if (i === this.cur && !this.editFrom) return;
+      if (this.editFrom) this.endPoint();
+      this.commitPending();
+      this.showSheet(i);
+      this.select(this.o.sheets[i].select || [...this.editable][0] || "A1", false);
+      if (this.o.onSheet) this.o.onSheet(this, this.sheetName());
+      this.emit("sheet");
+    }
+    /** Reiter-Klick beim Formeltippen: Blatt anzeigen, Formel bleibt in der Eingabezeile. */
+    pointTo(i) {
+      this._pointed = true;
+      if (!this.editFrom) this.editFrom = { idx: this.cur, sel: this.sel };
+      const v = this.input.value, pos = this.input.selectionStart ?? v.length;
+      this.showSheet(i, true);
+      this.input.value = v;
+      this.input.focus({ preventScroll: true });
+      this.input.setSelectionRange(pos, pos);
+      this.showRefs(v);
+    }
+    /** Zurück auf das Blatt, auf dem die Formel steht (vor Enter, Esc oder Verlassen). */
+    endPoint() {
+      if (!this.editFrom) return;
+      const v = this.input.value, from = this.editFrom;
+      this.editFrom = null;
+      this.showSheet(from.idx, true);
+      this.sel = from.sel;
+      Object.values(this.tds).forEach((td) => td.classList.remove("sel"));
+      if (this.tds[from.sel]) this.tds[from.sel].classList.add("sel");
+      this.nameEl.textContent = from.sel;
+      this.input.value = v;
+    }
+    /** Was vor eine angeklickte Zelle kommt: auf einem fremden Blatt „$Januar.“ (Namen mit Leerzeichen in '…'). */
+    refPrefix() {
+      if (!this.editFrom || this.editFrom.idx === this.cur) return "";
+      const n = this.sheetName();
+      return "$" + (/^[A-Za-zÄÖÜäöü_][A-Za-zÄÖÜäöü_\d]*$/.test(n) ? n : "'" + n + "'") + ".";
+    }
+    /** Blatt anzeigen. keep: Auswahl und Eingabezeile nicht anfassen (beim Zeigen auf ein anderes Blatt). */
+    showSheet(i, keep = false) {
+      if (typeof i === "string") i = this.sheetIndex(i);
+      if (i < 0) return;
+      this.useSheet(i);
+      for (const [a, td] of Object.entries(this.tds)) {
+        td.className = (this.o.styles[a] || "") + (this.editable.has(a) ? " input" : "");
+        td.removeAttribute("data-ref");
+      }
+      this.markTabs();
+      this.render();
+      if (keep) {
+        Object.values(this.tds).forEach((td) => td.classList.remove("sel", "insel"));
+        if (!this.editFrom && this.tds[this.sel]) this.tds[this.sel].classList.add("sel");
+      }
+    }
+    /** Für Erklär-Animationen: Blatt wechseln. Mit keep bleibt eine angefangene Formel stehen (wie Reiter-Klick beim Tippen). */
+    sheet(name, keep = false) {
+      const i = this.sheetIndex(name);
+      if (keep) {
+        if (!this.editFrom) this.editFrom = { idx: this.cur, sel: this.sel };
+        const v = this.input.value;
+        if (i === this.editFrom.idx) { this.endPoint(); return; }
+        this.showSheet(i, true);
+        this.input.value = v;
+        this.showRefs(v);
+      } else { if (this.editFrom) this.endPoint(); this.showSheet(i); this.select(this.sel || "A1", false, true); }
+      const t = this.tabEls && this.tabEls[i];
+      if (t) { t.classList.remove("flash"); void t.offsetWidth; t.classList.add("flash"); }
+    }
+
     select(a, focus, quiet) {
       this.sel = a;
       const p = parseAddr(a);
@@ -685,17 +843,19 @@
       }
       const refs = formulaRefs(raw);
       this.refsEl.innerHTML = `<span class="t">${T(refs.length ? "Diese Formel benutzt:" : "Keine Zellbezüge in der Formel.")}</span>`;
+      const home = this.editFrom ? this.editFrom.idx : this.cur;   // Blatt, auf dem die Formel steht
       refs.forEach((ref, i) => {
+        const si = ref.sheet ? this.sheetIndex(ref.sheet) : home;
         const color = REF_COLORS[i % REF_COLORS.length];
         const b = document.createElement("b");
         b.style.color = color;
         b.textContent = ref.text;
         this.refsEl.appendChild(b);
-        ref.cells.forEach((a) => {
+        if (si === this.cur) ref.cells.forEach((a) => {
           const td = this.tds[a];
           if (td) { td.setAttribute("data-ref", ""); td.style.setProperty("--refc", color); }
         });
-        const empty = ref.cells.length === 1 && this.get(ref.cells[0]) === null && this.tds[ref.cells[0]];
+        const empty = ref.cells.length === 1 && si >= 0 && this.get(ref.cells[0], si) === null && this.tds[ref.cells[0]];
         if (empty) {
           const s = document.createElement("span");
           s.textContent = T("← leer!");
@@ -756,7 +916,7 @@
       // Mit der Maus über mehrere Zellen ziehen markiert einen Bereich (am Handy scrollt der Finger die Seite).
       this.table.addEventListener("pointerdown", (ev) => {
         const td = ev.target.closest("td");
-        if (!td || ev.pointerType === "touch" || ev.button !== 0 || this.pointing()) return;
+        if (!td || ev.pointerType === "touch" || ev.button !== 0 || this.pointing() || this.editFrom) return;
         const p = parseAddr(td.dataset.a);
         if (ev.shiftKey) {
           ev.preventDefault();

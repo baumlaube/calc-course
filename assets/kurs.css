@@ -295,6 +295,15 @@ footer .legal a { color: inherit; }
 .mc-refs { display: flex; gap: 6px; flex-wrap: wrap; padding: 6px 10px; font-size: 13.5px; color: var(--muted); min-height: 32px; align-items: center; border-bottom: 1px solid var(--line); }
 .mc-refs b { font-family: ui-monospace, "DejaVu Sans Mono", Consolas, monospace; padding: 0 6px; border-radius: 4px; border: 2px solid currentColor; }
 .mc-scroll { overflow-x: auto; padding: 0 5px 5px 0; }   /* Platz für die Greiffläche des Ausfüllkästchens (ragt 5 px nach rechts/unten), sonst Scrollbalken */
+/* Blatt-Reiter unten wie in Calc (mehrere Tabellenblätter, MiniCalc-Option sheets) */
+.mc-tabs { display: flex; gap: 2px; flex-wrap: wrap; padding: 0 8px 6px; border-top: 1px solid var(--line); background: var(--surface-2); }
+.mc-tab { font: inherit; font-size: 13.5px; padding: 4px 12px 5px; border: 1px solid var(--line); border-top: 0; border-radius: 0 0 7px 7px;
+  background: var(--surface-2); color: var(--muted); cursor: pointer; margin-top: -1px; }
+.mc-tab:hover { color: var(--text); }
+.mc-tab.on { background: var(--surface); color: var(--text); font-weight: 700; border-color: var(--line); box-shadow: inset 0 -3px 0 var(--accent); }
+.mc-tab.flash { animation: mc-tabflash 1s ease-out; }
+@keyframes mc-tabflash { 0%, 40% { background: color-mix(in srgb, var(--accent) 30%, var(--surface)); } }
+.mc.mc-fremd .mc-scroll { outline: 2px dashed color-mix(in srgb, var(--accent) 60%, transparent); outline-offset: -2px; }
 .mc-grid { border-collapse: collapse; font-size: 15px; min-width: 100%; }
 .mc-grid th { background: var(--surface-2); color: var(--muted); font-weight: 600; font-size: 13px; padding: 3px 6px; border: 1px solid var(--line); text-align: center; min-width: 30px; }
 .mc-grid td { border: 1px solid var(--line); padding: 4px 8px; height: 32px; min-width: 70px; white-space: nowrap; cursor: pointer; position: relative; }
@@ -347,6 +356,7 @@ html:not(.mc-touch) .mc-touch-only { display: none !important; }
   .mc-grid { font-size: 13.5px; }
   .mc-grid td { min-width: 0; padding: 4px 5px; }
   .mc-name { width: 44px; padding: 7px 4px; }
+  .mc-tab { font-size: 12.5px; padding: 3px 8px 4px; }
 }
 
 /* ===================== Sprachhilfe (i18n.js) ===================== */
@@ -525,6 +535,9 @@ details.woerter td { text-align: start; }
 .bild td.num { text-align: right; }
 .bild td.f code { font-size: 14px; }
 .bild td.mark { outline: 3px solid var(--accent); outline-offset: -2px; }
+.bild:has(+ .bild-tabs) { margin-bottom: 0; }
+.bild-tabs { display: inline-flex; border-top: 0; margin: 0 0 10px; padding-left: 38px; background: none; }
+.bild-tabs .mc-tab { cursor: default; }
 .bild-wrap { overflow-x: auto; }
 @keyframes mc-blink { 0%, 100% { background: transparent; } 40% { background: #fff3a8; } }
 .mc-blink td.mc-sel, .mc-blink .mc-blink-cell { animation: mc-blink 1s ease-in-out 2; }

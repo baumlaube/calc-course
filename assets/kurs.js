@@ -255,8 +255,9 @@
   /* Die Startseite öffnet beim nächsten Mal gleich den Reiter der zuletzt besuchten Seite. */
   /* Zusatzmodule (extra/) gehören seit 12/2026 zu einem Jahrgang – siehe docs/wik.md. */
   const EXTRA_JG = { "01": "k9", "02": "k8", "03": "k9", "04": "k8", "05": "k9", "06": "k10", "07": "k10", "08": "k9", "09": "k9", "10": "k9" };
-  const reiter = location.pathname.match(/\/(k\d+|extra)\/(\d\d)?[^/]*\.html$/);
-  if (reiter) store.set("calc-klasse", reiter[1] === "extra" ? (EXTRA_JG[reiter[2]] || "k9") : reiter[1]);
+  const WIK_JG = { "03": "k9", "05": "k9" };   // WiK-Module (wik/): Jahrgang ihrer Kachel
+  const reiter = location.pathname.match(/\/(k\d+|extra|wik)\/(\d\d)?[^/]*\.html$/);
+  if (reiter) store.set("calc-klasse", reiter[1] === "extra" ? (EXTRA_JG[reiter[2]] || "k9") : reiter[1] === "wik" ? (WIK_JG[reiter[2]] || "k9") : reiter[1]);
 
   /* Sprunglink „Zum Lerninhalt“: erstes Element der Seite, nur sichtbar beim Tab-Drücken.
      Für Tastatur und Screenreader – sie müssen nicht jedes Mal durch den Kopfbereich. */
@@ -284,7 +285,7 @@
   /* Tabellen-Bild: eine feste Tabelle zum Anschauen (keine Eingabezeile, nichts anklickbar).
      Formeln stehen sichtbar in der Zelle – wie ein Ausschnitt aus Calc.
      opts: { cols, rows, cells: {A1: "…"}, styles: {A1: "head"}, mark: "B2", from: 1 }  (from: erste gezeigte Zeile) */
-  function bild(el, { cols, rows, cells = {}, styles = {}, mark, from = 1 }) {
+  function bild(el, { cols, rows, cells = {}, styles = {}, mark, from = 1, tabs, tab }) {
     const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
     let h = '<table class="bild"><thead><tr><th></th>';
     for (let c = 0; c < cols; c++) h += `<th>${String.fromCharCode(65 + c)}</th>`;
@@ -299,7 +300,11 @@
       }
       h += "</tr>";
     }
-    el.innerHTML = h + "</tbody></table>";
+    h += "</tbody></table>";
+    // Blatt-Reiter darunter wie in Calc (nur Bild): tabs: ["Übersicht", "Januar", …], tab: aktives Blatt
+    if (tabs) h += '<div class="mc-tabs bild-tabs" aria-hidden="true">' +
+      tabs.map((n) => `<span class="mc-tab${n === tab ? " on" : ""}">${esc(n)}</span>`).join("") + "</div>";
+    el.innerHTML = h;
   }
 
   /* Zwischenstand der Übungen, solange der Tab offen ist (sessionStorage): übersteht Sprachwechsel und F5,

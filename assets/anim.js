@@ -11,6 +11,9 @@
   /**
    * el: leeres div
    * opts: { calc: MiniCalc-Optionen (Startzustand), steps: [{ say: …, run: async (h) => {…}, knopf: Text des nächsten Knopfs (optional) }], onDone }
+   * Mehrere Blätter (calc.sheets): h.blatt(name) wechselt das Blatt; h.blatt(name, true) wie ein Reiter-Klick beim
+   *   Formeltippen (die Formel bleibt in der Eingabezeile), h.enter(a) schreibt die Formel aus der Eingabezeile nach a
+   *   und springt dafür aufs Blatt zurück, auf dem a steht (wie Enter in Calc).
    * Helfer h: h.c (die MiniCalc), h.select(a), h.type(a, text), h.flash([a…]), h.fill(src, [ziele]), h.wait(ms), h.set(a, v), h.mark([a…]), h.zeile(a, text) (nur Eingabezeile, Formel Stück für Stück), h.zeileMark(teil, n) (Stelle in der Eingabezeile gelb)
    * Muster „erst zeigen, dann ändern“: Schritt 1 sagt, was sich ändert, und markiert die Zellen (h.mark, knopf: "✎ Ändern ▶"),
    *   Schritt 2 wartet kurz und ändert erst dann. So sieht man den Zustand vorher, bevor er weg ist.
@@ -102,6 +105,15 @@
         o.appendChild(t);
         box.appendChild(o);
       },
+      async blatt(name, keep = false) { c.sheet(name, keep); await sleep(450); },
+      async enter(a) {
+        const v = c.input.value;
+        c.endPoint();
+        c.set(a, v, "anim");
+        c.select(a, false, true);
+        h.flash([a]);
+        await sleep(400);
+      },
       async fill(src, targets) {
         c.select(src, false, true);
         await sleep(300);
@@ -115,6 +127,7 @@
     function fresh() {
       box.innerHTML = "";
       const o = Object.assign({}, opts.calc, { cells: Object.assign({}, opts.calc.cells), editable: [], actions: [] });
+      if (o.sheets) o.sheets = o.sheets.map((x) => Object.assign({}, x, { cells: Object.assign({}, x.cells), editable: [] }));
       c = new MiniCalc(box, o);
       box.classList.add("anim-mc");
     }
