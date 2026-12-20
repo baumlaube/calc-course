@@ -1,0 +1,507 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kassenbuch · Calc-Kurs WiK</title>
+<meta name="description" content="WiK, Klasse 8: Ein Kassenbuch in LibreOffice Calc führen – Belege nach Datum eintragen, Einnahme oder Ausgabe, Bestand fortlaufend mit =F4+D5-E5, Beträge wie im Büro, Kassensturz. Am Beispiel des Pausenkiosks einer Schülerfirma.">
+<link rel="canonical" href="https://calc.herrseibert.de/wik/02-kassenbuch.html">
+<!-- vorschau -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Calc-Kurs">
+<meta property="og:locale" content="de_DE">
+<meta property="og:url" content="https://calc.herrseibert.de/wik/02-kassenbuch.html">
+<meta property="og:title" content="Kassenbuch · Calc-Kurs WiK">
+<meta property="og:description" content="WiK, Klasse 8: Ein Kassenbuch in LibreOffice Calc führen – Belege nach Datum eintragen, Einnahme oder Ausgabe, Bestand fortlaufend mit =F4+D5-E5, Beträge wie im Büro, Kassensturz. Am Beispiel des Pausenkiosks einer Schülerfirma.">
+<meta property="og:image" content="https://calc.herrseibert.de/vorschau.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Calc-Kurs – LibreOffice Calc lernen, mit Sprachhilfe in 13 Sprachen">
+<meta name="twitter:card" content="summary_large_image">
+<!-- /vorschau -->
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/kurs.css?v=3bc8995d4e">
+<script src="../assets/i18n.js?v=070fe8f71f" data-page="wik-02-kassenbuch" data-langs="de,en,uk,ar,ru,tr,fa,ro,sq,pl,vi,fr,es,bs"></script>
+<script src="../assets/kurs.js?v=b0a661c566"></script>
+<script src="../assets/minicalc.js?v=27a434f0ee" defer></script>
+<script src="../assets/wdh.js?v=71bde3b920" defer></script>
+<script src="../assets/register.js?v=df52965537" defer></script>
+<script src="../assets/anim.js?v=9203dfa7db" defer></script>
+<script src="../assets/spiel.js?v=981633c4cf" defer></script>
+<script src="../assets/spiel-schiffe.js?v=fc42d4c791" defer></script>
+<script src="../assets/spiel-sudoku.js?v=914fc420a2" defer></script>
+<script src="../assets/spiel-verschmelzen.js?v=453e41a8ed" defer></script>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../index.html"><img class="logo" src="../favicon.svg" alt="" width="34" height="34"> Calc-Kurs <span>· LibreOffice Calc</span></a>
+    <span class="spacer"></span>
+    <button class="theme-btn" type="button" aria-label="Hell oder dunkel umschalten">◐ Hell/Dunkel</button>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <h1>Kassenbuch</h1>
+    <div class="meta">
+      <span class="chip">WiK · Klasse 8</span>
+      <span class="chip">⏱ eine Doppelstunde</span>
+      <span class="chip">Vorwissen: Formeln, Ausfüllen, Formatieren wie im Büro</span>
+    </div>
+  </section>
+
+  <!-- Calc-Wörter: kleine Wortliste (DaZ) -->
+  <details class="card woerter" id="woerter">
+    <summary><span class="t">📖 Calc-Wörter für diesen Baustein</span></summary>
+    <p class="note">Die Wörter links bleiben deutsch. So stehen sie in Calc und in den Aufgaben.</p>
+    <table class="plain">
+      <tbody>
+        <tr><th class="wort" lang="de">die Kasse</th><td>die Box mit dem Bargeld, z. B. am Kiosk</td></tr>
+        <tr><th class="wort" lang="de">das Kassenbuch</th><td>eine Liste: Welches Geld kam in die Kasse, welches ging raus – und wie viel ist jetzt drin?</td></tr>
+        <tr><th class="wort" lang="de">der Beleg</th><td>ein Zettel, der eine Zahlung beweist: z. B. ein Kassenbon vom Einkauf oder eine Quittung</td></tr>
+        <tr><th class="wort" lang="de">die Einnahme</th><td>Geld, das in die Kasse kommt, z. B. vom Verkauf</td></tr>
+        <tr><th class="wort" lang="de">die Ausgabe</th><td>Geld, das aus der Kasse geht, z. B. für einen Einkauf</td></tr>
+        <tr><th class="wort" lang="de">der Bestand</th><td>so viel Geld muss gerade in der Kasse sein</td></tr>
+        <tr><th class="wort" lang="de">der Anfangsbestand</th><td>das Geld, das am Anfang schon in der Kasse ist</td></tr>
+        <tr><th class="wort" lang="de">chronologisch</th><td>nach der Zeit geordnet: das Älteste zuerst</td></tr>
+        <tr><th class="wort" lang="de">negativ</th><td>kleiner als null, mit Minus: −12,00 €</td></tr>
+        <tr><th class="wort" lang="de">der Kassensturz</th><td>das Geld in der Kasse zählen und mit dem Bestand vergleichen</td></tr>
+      </tbody>
+    </table>
+  </details>
+
+  <!-- Lernschritte als Register (register.js) -->
+  <div id="lernen">
+  <!-- 1 · Einstieg mit Vorhersage -->
+  <section class="card" id="problem" data-tab="Start" data-wait>
+    <h2><span class="step-no">1</span> Wo ist das Geld? <span class="chip">3 Min</span></h2>
+    <p class="lead">🥨 Jonas führt die Kasse vom Pausenkiosk. Am Anfang lagen <strong>50,00 €</strong> Wechselgeld in der Kasse. Dann hat er Brezeln für 27,00 € gekauft. In der Kasse liegen jetzt <strong>23,00 €</strong>.</p>
+    <div id="calc1"></div>
+    <p><strong>Überleg:</strong> Calc zeigt in F3 aber −27,00 €. Was ist falsch?</p>
+    <div class="choices" id="predict">
+      <button type="button" class="choice" data-v="alt">Die Formel vergisst den alten Bestand aus F2.</button>
+      <button type="button" class="choice" data-v="spalte">Die 27,00 € gehören in die Spalte Einnahme.</button>
+      <button type="button" class="choice" data-v="calc">Calc kann nicht mit Minus rechnen.</button>
+    </div>
+    <p class="fb" id="fb1" aria-live="polite"></p>
+    <p class="note">🏁 Heute führst du ein Kassenbuch wie im Büro: Bei jedem Beleg siehst du sofort, wie viel Geld in der Kasse sein muss. Am Ende des Lernblocks wartet ein Minispiel auf dich.</p>
+  </section>
+
+  <!-- 2 · Weißt du noch? -->
+  <section class="card wdh" id="wdh" data-tab="Weißt du noch?" data-wait>
+    <h2><span class="step-no">2</span> 🧠 Weißt du noch? <span class="chip">3 Min</span></h2>
+    <p class="lead">Drei kurze Aufgaben zu dem, was du heute brauchst. Erst selbst überlegen, dann nachsehen.</p>
+    <div id="wdh-box"></div>
+  </section>
+
+  <!-- 3 · Erklärung als Animation -->
+  <section class="card" id="erklaerung" data-tab="So geht's" data-wait>
+    <h2><span class="step-no">3</span> Jonas führt das Kassenbuch <span class="chip">8 Min</span></h2>
+    <div id="anim1"></div>
+    <div class="rule"><strong>Bestand = alter Bestand + Einnahme − Ausgabe</strong><br>In F5: <code>=F4+D5-E5</code> – dann nach unten ziehen.</div>
+    <div class="tbl-scroll">
+      <table class="plain">
+        <thead><tr><th>Du willst …</th><th>So geht es in Calc</th></tr></thead>
+        <tbody>
+          <tr><td>ein Kassenbuch anlegen</td><td>Kopfzeile: <strong>Nr. · Datum · Text · Einnahme · Ausgabe · Bestand</strong>. Die erste Zeile ist der Anfangsbestand.</td></tr>
+          <tr><td>einen Beleg eintragen</td><td>Nach Datum, der älteste zuerst. Nummern der Reihe nach: 1, 2, 3 … Der Betrag kommt in <strong>Einnahme oder Ausgabe</strong> – nie in beide.</td></tr>
+          <tr><td>das Datum tippen</td><td>Mit Punkten und Jahr: <code>8.3.2027</code>. Calc zeigt 08.03.27. Mit vier Stellen: Zellen formatieren … → Zahlen → Kategorie Datum → <strong>31.12.1999</strong></td></tr>
+          <tr><td>den Bestand rechnen</td><td><code>=F4+D5-E5</code>, dann das Ausfüllkästchen nach unten ziehen. Eine leere Zelle zählt als 0.</td></tr>
+          <tr><td>Beträge wie im Büro</td><td>D:F markieren → Knopf <strong>Als Währung formatieren</strong>: 1.234,56 €</td></tr>
+          <tr><td>prüfen, ob alles stimmt</td><td><strong>Kassensturz:</strong> das Geld in der Kasse zählen. Es muss genau so viel sein wie der letzte Bestand.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <h3 class="sub">Fallen</h3>
+    <div class="tbl-scroll">
+      <table class="plain">
+        <thead><tr><th>Wenn …</th><th>passiert das:</th><th>So ist es richtig</th></tr></thead>
+        <tbody>
+          <tr><td>du einen Verkauf bei Ausgabe einträgst</td><td>✘ Der Bestand wird zu klein – oft sogar negativ.</td><td>Geld kommt rein → Einnahme. Geld geht raus → Ausgabe.</td></tr>
+          <tr><td>du <code>=D5-E5</code> ohne alten Bestand rechnest</td><td>✘ Jede Zeile fängt bei 0 an.</td><td><code>=F4+D5-E5</code> – der Bestand von oben gehört dazu</td></tr>
+          <tr><td>du den Bestand im Kopf rechnest und tippst</td><td>✘ Ändert sich ein Betrag, bleibt die Zahl falsch stehen.</td><td>immer eine Formel</td></tr>
+          <tr><td>du <code>8.3.</code> ohne Jahr tippst</td><td>✘ Calc nimmt das Jahr von heute.</td><td>mit Jahr: <code>8.3.2027</code></td></tr>
+          <tr><td>du <code>44.10</code> mit Punkt tippst</td><td>✘ Text, steht links. Der Bestand zeigt #WERT!.</td><td><code>44,10</code> mit Komma</td></tr>
+          <tr><td>du die Belege so einträgst, wie sie auf dem Tisch liegen</td><td>✘ Der Bestand stimmt an keinem Tag.</td><td>erst nach Datum ordnen, dann eintragen</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="wissen" id="gut-zu-wissen">
+      <h3 class="sub">💡 Gut zu wissen: So ist es im Betrieb</h3>
+      <ul>
+        <li><strong>Keine Buchung ohne Beleg.</strong> Auf den Beleg kommt die Nummer aus dem Kassenbuch. Dann wird er abgeheftet.</li>
+        <li>Einnahmen und Ausgaben jeden Tag eintragen. Am Abend: Kassensturz.</li>
+        <li>Geld, das zur Bank gebracht wird, ist für die Kasse eine Ausgabe. Weg ist es nicht – es liegt jetzt auf dem Konto.</li>
+        <li>Im Kassenbuch eines Betriebs darf man nichts unkenntlich machen. Ein Fehler wird mit einer neuen Zeile berichtigt. Dein Kassenbuch in Calc ist zum Üben und für die Schülerfirma.</li>
+        <li>Viele Beträge tippen? Mit dem Ziffernblock rechts auf der Tastatur geht es schneller. Das übt die ★ Expedition.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 4 · Training -->
+  <section class="card" id="training" data-tab="Training" data-wait>
+    <h2><span class="step-no">4</span> Training: Belege buchen <span class="chip">7 Min</span></h2>
+    <p class="lead">💪 Drei Wochen am Kiosk. Klick den <strong>ältesten Beleg</strong> an. Dann entscheide: <strong>Einnahme</strong> oder <strong>Ausgabe</strong>?</p>
+    <div id="buchen"></div>
+    <p class="fb" id="fb2" aria-live="polite"></p>
+  </section>
+
+  <!-- 5 · Kurz-Check -->
+  <section class="card" id="check" data-tab="Kurz-Check" data-wait>
+    <h2><span class="step-no">5</span> Kurz-Check <span class="chip">3 Min</span></h2>
+    <p class="lead">Vier Fragen. Hast du es verstanden? Dann wartet das Minispiel.</p>
+    <div id="quiz"></div>
+  </section>
+
+  <!-- ★ · Belohnung -->
+  <section class="card" id="spiel" data-tab="Spiel">
+    <h2><span class="step-no">★</span> Minispiel <span class="chip">5 Min</span></h2>
+    <p class="lead">Geschafft! Du hast <strong>5 Minuten</strong> Spielzeit. Danach geht es in Calc weiter.</p>
+    <div id="spiel1"></div>
+  </section>
+  </div>
+
+  <!-- 6 · In Calc -->
+  <section class="card calc-block" id="ueben">
+    <h2><span class="step-no">6</span> Jetzt in LibreOffice Calc <span class="chip">45 Min</span></h2>
+    <p class="lead">Jede Aufgabe ist eine eigene Datei. Oben in der Datei steht <strong>✔ FERTIG!</strong>, wenn alles stimmt. Zeig es deiner Lehrkraft.</p>
+    <p class="note">Aufgabe 1: Die Kontrolle für die Währung rechnet erst, wenn du Frage A tippst. Zeigt sie ✘, obwohl du es verbessert hast: Tipp Frage A einfach noch einmal. Aufgabe 2: Die Kontrolle in Spalte G zeigt erst etwas, wenn du Frage A gelöst hast – erst selbst suchen!</p>
+    <h3 class="sub"><span class="badge basis">Pflicht</span> Das machen alle</h3>
+    <div class="dl">
+      <a href="../downloads/w02-kassenbuch-1.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Aufgabe 1 · Das Kassenbuch vom Kiosk</strong><small>w02-kassenbuch-1.ods</small></span>
+      </a>
+      <a class="sol" href="../downloads/w02-kassenbuch-1-LOESUNG.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Lösung</strong><small>Erst selbst probieren, dann vergleichen!</small></span>
+      </a>
+    </div>
+    <div class="dl">
+      <a href="../downloads/w02-kassenbuch-2.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Aufgabe 2 · Mias Kassenbuch</strong><small>w02-kassenbuch-2.ods</small></span>
+      </a>
+      <a class="sol" href="../downloads/w02-kassenbuch-2-LOESUNG.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Lösung</strong><small>Erst selbst probieren, dann vergleichen!</small></span>
+      </a>
+    </div>
+    <h3 class="sub"><span class="badge plus">Plus</span> Nur wenn du mit Pflicht fertig bist</h3>
+    <div class="dl plus">
+      <a href="../downloads/w02-kassenbuch-3.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Aufgabe 3 · Monatsabschluss März</strong><small>w02-kassenbuch-3.ods</small></span>
+      </a>
+      <a class="sol" href="../downloads/w02-kassenbuch-3-LOESUNG.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Lösung</strong><small>Erst selbst probieren, dann vergleichen!</small></span>
+      </a>
+    </div>
+    <div class="frei-box" id="freiwillig">
+      <h3 class="frei-titel"><span class="badge expedition">Freiwillig</span> Für alle, die mehr wollen</h3>
+      <div class="dl frei">
+        <a href="../downloads/w02-kassenbuch-expedition.ods" download>
+          <span class="ico" aria-hidden="true">ODS</span>
+          <span><strong>★ Expedition · Ziffernblock-Sprint</strong><small>w02-kassenbuch-expedition.ods</small></span>
+        </a>
+        <a class="sol" href="../downloads/w02-kassenbuch-expedition-LOESUNG.ods" download>
+          <span class="ico" aria-hidden="true">ODS</span>
+          <span><strong>Lösung</strong><small>Erst selbst probieren, dann vergleichen!</small></span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Merke -->
+  <section class="card merke print-keep" id="merke">
+    <h2>Merke (Hefteintrag)</h2>
+    <ul>
+      <li>Ein Kassenbuch hat die Spalten Nr. · Datum · Text · Einnahme · Ausgabe · Bestand. Keine Buchung ohne Beleg.</li>
+      <li>Belege nach Datum eintragen – der älteste zuerst. Die Nummern laufen der Reihe nach.</li>
+      <li>Geld kommt in die Kasse → Einnahme. Geld geht aus der Kasse → Ausgabe. Auch Geld für die Bank ist eine Ausgabe.</li>
+      <li>Bestand = alter Bestand + Einnahme − Ausgabe: <code>=F4+D5-E5</code>, dann nach unten ziehen.</li>
+      <li>Der Bestand ist nie negativ. Kassensturz: Das gezählte Geld muss gleich dem Bestand sein.</li>
+      <li>Wie im Büro: Datum 08.03.2027, Beträge mit Tausenderpunkt und zwei Nachkommastellen: 1.234,56 €.</li>
+    </ul>
+    <div class="btn-row"><button class="btn secondary" type="button" onclick="window.print()">🖨 Merke drucken</button></div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap t">Lernmaterial von <a href="https://herrseibert.de">herrseibert.de</a> · Lizenz <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.de">CC BY-SA 4.0</a> · ohne Tracking, ohne Cookies<br>Erstellt von der KI Claude von Anthropic.</div>
+  <div class="wrap t gh">Fehler gefunden oder eine Idee? → <a href="https://github.com/baumlaube/calc-course">Kurs auf GitHub</a></div>
+  <div class="wrap legal"><a href="../impressum.html">Impressum</a> · <a href="../datenschutz.html">Datenschutz</a></div>
+</footer>
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const { feedback, kurzCheck } = window.Kurs;
+  const T = (x) => (window.T ? window.T(x) : x);
+  /** Datum wie in Calc: Tage seit dem 30.12.1899 */
+  const tag = (d, m, j = 2027) => Math.round((Date.UTC(j, m - 1, d) - Date.UTC(1899, 11, 30)) / 864e5);
+  const KB_FORMATE = { B: "code:TT.MM.JJJJ", D: "eur", E: "eur", F: "eur" };
+
+  /* ---------- 1 · Start: Wo ist das Geld? ---------- */
+  const c1 = new MiniCalc(document.getElementById("calc1"), {
+    cols: 6, rows: 3, editable: [], decimal: "comma", select: "F3",
+    cells: { A1: "Nr.", B1: "Datum", C1: "Text", D1: "Einnahme", E1: "Ausgabe", F1: "Bestand",
+      B2: tag(1, 3), C2: "Anfangsbestand", F2: 50,
+      A3: 1, B3: tag(1, 3), C3: "Einkauf Brezeln", E3: 27, F3: "=D3-E3" },
+    styles: { A1: "head", B1: "head", C1: "head", D1: "head", E1: "head", F1: "head" }, formats: { ...KB_FORMATE } });
+  const fb1 = document.getElementById("fb1");
+  const predict = document.getElementById("predict");
+  predict.addEventListener("click", (ev) => {
+    const b = ev.target.closest(".choice");
+    if (!b || b.disabled) return;
+    predict.querySelectorAll(".choice").forEach((x) => { x.disabled = true; });
+    predict.querySelector('[data-v="alt"]').classList.add("right");
+    const ok = b.dataset.v === "alt";
+    if (!ok) b.classList.add("wrong");
+    c1.tds.F3.classList.add("problem");
+    Register.done("problem");
+    feedback(fb1, (ok ? T("✔ Genau!") + " " : "") +
+      T("<code>=D3-E3</code> rechnet nur diese Zeile: 0 − 27 = −27. Die 50,00 € vom Anfang fehlen.") + " " +
+      T("Ein Minus in der Kasse gibt es nicht – sie kann nicht weniger als leer sein.") + " " +
+      T("Gleich rechnet Jonas: alter Bestand + Einnahme − Ausgabe …"), ok ? "ok" : "hint");
+    setTimeout(() => {
+      c1.tds.F3.classList.remove("problem");
+      c1.set("F3", "=F2+D3-E3");
+      c1.select("F3", false);
+      c1.tds.F3.classList.remove("flash"); void c1.tds.F3.offsetWidth; c1.tds.F3.classList.add("flash");
+    }, 2400);
+  });
+
+  /* ---------- 3 · Erklär-Animation ---------- */
+  const KOPF = { A3: "Nr.", B3: "Datum", C3: "Text", D3: "Einnahme", E3: "Ausgabe", F3: "Bestand" };
+  const ROH = { C1: "Kassenbuch Kiosk 8b · März", ...KOPF, B4: tag(1, 3), C4: "Anfangsbestand", F4: 50 };
+  const animEl = document.getElementById("anim1");
+  const host = () => animEl.querySelector(".anim-calc");
+  const stil = (h, list, cls) => list.forEach((a) => {
+    h.c.o.styles[a] = ((h.c.o.styles[a] || "") + " " + cls).trim();
+    if (h.c.tds[a]) h.c.tds[a].classList.add(...cls.split(" "));
+  });
+  /** Eine Belegzeile auf einmal (Nr., Datum, Text, Betrag in Einnahme oder Ausgabe) */
+  const zeile = (h, r, nr, d, text, betrag, ein) => {
+    h.set("A" + r, nr); h.set("B" + r, tag(d, 3)); h.set("C" + r, text); h.set((ein ? "D" : "E") + r, betrag);
+    h.flash(["A" + r, "B" + r, "C" + r, (ein ? "D" : "E") + r]);
+  };
+  Anim(animEl, {
+    calc: { cols: 6, rows: 9, cells: ROH, styles: { C1: "f-titel", A3: "head", B3: "head", C3: "head", D3: "head", E3: "head", F3: "head" },
+      formats: { ...KB_FORMATE }, select: "F4", decimal: "comma" },
+    intro: "So sieht das Kassenbuch vom Kiosk am 1. März aus. Klick auf Start.",
+    steps: [
+      { say: "Jede Zeile ist ein Beleg: Nummer, Datum, Text, Einnahme oder Ausgabe. Ganz rechts der <strong>Bestand</strong> – so viel Geld muss in der Kasse sein. Am Anfang: <strong>50,00 €</strong> Wechselgeld.",
+        run: async (h) => { h.mark(["F4"]); await h.wait(300); } },
+      { say: "Beleg 1: Kassenbon der Bäckerei, 27,00 € für Brezeln. Das Geld geht aus der Kasse → Spalte <strong>Ausgabe</strong>.",
+        run: async (h) => {
+          await h.type("A5", "1"); await h.type("B5", "1.3.2027"); await h.type("C5", "Einkauf Brezeln"); await h.type("E5", "27");
+        } },
+      { say: "Der neue Bestand: <strong>alter Bestand + Einnahme − Ausgabe</strong>. In F5: <code>=F4+D5-E5</code>. Die leere Einnahme zählt als 0.",
+        run: async (h) => { await h.zeile("F5", "=F4+D5-E5"); await h.enter("F5"); } },
+      { say: "Beleg 2: Verkauf am Dienstag, 46,95 €. Jonas tippt den Betrag aus Versehen bei Ausgabe ein und zieht F5 nach unten. Stopp! <strong>−23,95 €</strong> – das kann nicht sein. In einer Kasse liegt nie weniger als 0 €.", knopf: "✎ Reparieren ▶",
+        run: async (h) => {
+          await h.type("A6", "2"); await h.type("B6", "2.3.2027"); await h.type("C6", "Verkauf Dienstag"); await h.type("E6", "46,95");
+          await h.fill("F5", ["F6"]); h.mark(["F6"]);
+        } },
+      { say: "Ein Verkauf bringt Geld <strong>in</strong> die Kasse → Einnahme. Jonas schiebt den Betrag nach D6. Jetzt stimmt der Bestand: 69,95 €.",
+        run: async (h) => { h.set("E6", ""); h.set("D6", 46.95); h.flash(["D6", "E6", "F6"]); await h.wait(400); } },
+      { say: "Die nächsten Belege – immer nach Datum, der älteste zuerst. Einnahme oder Ausgabe?",
+        run: async (h) => {
+          zeile(h, 7, 3, 3, "Verkauf Mittwoch", 52.4, true); await h.wait(500);
+          zeile(h, 8, 4, 4, "Einkauf Getränke", 64.8, false); await h.wait(500);
+          zeile(h, 9, 5, 5, "Verkauf Freitag", 38.15, true); await h.wait(300);
+        } },
+      { say: "F6 nach unten ziehen. Calc passt jede Zeile an: In F7 steht <code>=F6+D7-E7</code>.",
+        run: async (h) => { await h.fill("F6", ["F7", "F8", "F9"]); h.select("F7"); await h.wait(300); } },
+      { say: "Kassensturz am Freitag: Jonas zählt das Geld in der Kasse – <strong>95,70 €</strong>. Genau wie in F9. ✔ Das Kassenbuch stimmt.",
+        run: async (h) => {
+          const kopf = Object.keys(KOPF); stil(h, kopf, "f-fett f-hg");
+          const alle = []; for (const c of "ABCDEF") for (let r = 3; r <= 9; r++) alle.push(c + r);
+          stil(h, alle, "f-rahmen"); h.select("F9"); h.flash(["F9"]); await h.wait(400);
+        } },
+    ],
+    onDone: () => Register.done("erklaerung"),
+  });
+
+  /* ---------- 4 · Training: Belege buchen ---------- */
+  // Beleg: d = [Tag, Monat], art, von, was, betrag, ein (Einnahme?), warum (Hinweis bei falscher Spalte)
+  const W = {
+    einkauf: { why: "Der Kiosk bezahlt – das Geld geht aus der Kasse → Ausgabe." },
+    verkauf: { why: "Die Schüler bezahlen – das Geld kommt in die Kasse → Einnahme." },
+    spende: { why: "Der Elternbeirat schenkt Geld – es kommt in die Kasse → Einnahme." },
+    bank: { why: "Jonas bringt das Geld zur Bank. Aus der Kasse geht es raus → Ausgabe." },
+  };
+  const RUNDEN = [
+    { titel: "Woche 1", start: 20, belege: [
+      { d: [8, 6], art: "Kassenzettel", von: "Kiosk 8b", was: "Verkauf Dienstag", betrag: 31.4, ein: true, warum: W.verkauf },
+      { d: [7, 6], art: "Kassenbon", von: "Bäckerei Krume", was: "Brezeln", betrag: 13.5, ein: false, warum: W.einkauf },
+      { d: [9, 6], art: "Kassenzettel", von: "Kiosk 8b", was: "Verkauf Mittwoch", betrag: 27.8, ein: true, warum: W.verkauf } ] },
+    { titel: "Woche 2", start: 65.7, belege: [
+      { d: [16, 6], art: "Quittung", von: "Elternbeirat", was: "Spende für den Kiosk", betrag: 25, ein: true, warum: W.spende },
+      { d: [14, 6], art: "Kassenbon", von: "Großmarkt", was: "Getränke", betrag: 48.2, ein: false, warum: W.einkauf },
+      { d: [17, 6], art: "Kassenzettel", von: "Kiosk 8b", was: "Verkauf Donnerstag", betrag: 44.05, ein: true, warum: W.verkauf },
+      { d: [15, 6], art: "Kassenzettel", von: "Kiosk 8b", was: "Verkauf Dienstag", betrag: 39.6, ein: true, warum: W.verkauf } ] },
+    { titel: "Woche 3", start: 126.15, belege: [
+      { d: [22, 6], art: "Einzahlungsbeleg", von: "Bank", was: "Einzahlung aufs Schulkonto", betrag: 120, ein: false, warum: W.bank },
+      { d: [25, 6], art: "Kassenbon", von: "Bäckerei Krume", was: "Brezeln", betrag: 22.5, ein: false, warum: W.einkauf },
+      { d: [21, 6], art: "Kassenzettel", von: "Kiosk 8b", was: "Verkauf Montag", betrag: 36.9, ein: true, warum: W.verkauf },
+      { d: [24, 6], art: "Kassenzettel", von: "Kiosk 8b", was: "Verkauf Donnerstag", betrag: 41.75, ein: true, warum: W.verkauf },
+      { d: [23, 6], art: "Kassenbon", von: "Papier-Paul", was: "Servietten", betrag: 4.49, ein: false, warum: W.einkauf } ] },
+  ];
+  const eur = (x) => x.toLocaleString("de-DE", { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + " €";
+  const dat = ([d, m]) => `${String(d).padStart(2, "0")}.${String(m).padStart(2, "0")}.2027`;
+  const datKurz = ([d, m]) => `${String(d).padStart(2, "0")}.${String(m).padStart(2, "0")}.`;
+  const wert = ([d, m]) => m * 100 + d;
+  const bu = document.getElementById("buchen");
+  const fb2 = document.getElementById("fb2");
+  let runde = 0, gebucht = [], gewaehlt = null, fertig = false;
+
+  function neu() { gebucht = []; gewaehlt = null; zeige(); }
+  function bestand() { return gebucht.reduce((s, b) => Math.round((s + (b.ein ? b.betrag : -b.betrag)) * 100) / 100, RUNDEN[runde].start); }
+  function zeige(neueZeile) {
+    const R = RUNDEN[runde];
+    const offen = R.belege.filter((b) => !gebucht.includes(b));
+    let html = `<p class="wdh-step">${T(`Woche ${runde + 1} von ${RUNDEN.length}`)} · ${T("Anfangsbestand")}: <strong>${eur(R.start)}</strong></p>`;
+    if (offen.length) {
+      html += `<div class="kb-stapel" role="group" aria-label="Belegstapel">` + R.belege.map((b, i) => gebucht.includes(b) ? "" :
+        `<button type="button" class="beleg" data-i="${i}" aria-pressed="${gewaehlt === b}"><span class="b-art">${b.art}</span>` +
+        `<span>${b.von}</span><span>${dat(b.d)}</span><span>${b.was}</span><strong class="b-betrag">${eur(b.betrag)}</strong></button>`).join("") +
+        `</div><div class="kb-knoepfe"><button type="button" class="btn" data-k="ein"${gewaehlt ? "" : " disabled"}>＋ ${T("Einnahme")}</button>` +
+        `<button type="button" class="btn" data-k="aus"${gewaehlt ? "" : " disabled"}>− ${T("Ausgabe")}</button></div>`;
+    }
+    html += `<div class="tbl-scroll"><table class="mc-grid kb-grid"><thead><tr><th></th>` +
+      ["A", "B", "C", "D", "E", "F"].map((c) => `<th scope="col">${c}</th>`).join("") + `</tr></thead><tbody>` +
+      `<tr><th scope="row">1</th><td class="f-fett f-hg">Nr.</td><td class="f-fett f-hg">Datum</td><td class="f-fett f-hg">Text</td>` +
+      `<td class="f-fett f-hg">Einnahme</td><td class="f-fett f-hg">Ausgabe</td><td class="f-fett f-hg">Bestand</td></tr>` +
+      `<tr><th scope="row">2</th><td></td><td></td><td>Anfangsbestand</td><td></td><td></td><td class="num">${eur(R.start)}</td></tr>`;
+    let s = R.start;
+    gebucht.forEach((b, n) => {
+      s = Math.round((s + (b.ein ? b.betrag : -b.betrag)) * 100) / 100;
+      const nc = neueZeile === n ? " neu" : "";
+      html += `<tr><th scope="row">${n + 3}</th><td class="num${nc}">${n + 1}</td><td class="num${nc}">${dat(b.d)}</td><td class="${nc.trim()}">${b.art === "Kassenbon" ? "Einkauf " + b.was : b.was}</td>` +
+        `<td class="num${nc}">${b.ein ? eur(b.betrag) : ""}</td><td class="num${nc}">${b.ein ? "" : eur(b.betrag)}</td>` +
+        `<td class="num${nc}${s < 0 ? " minus" : ""}">${eur(s)}</td></tr>`;
+    });
+    html += `</tbody></table></div>`;
+    if (!offen.length) html += `<div class="btn-row"><button type="button" class="btn" id="kbWeiter"${runde < RUNDEN.length - 1 ? "" : " hidden"}>${T("Nächste Woche ▶")}</button></div>`;
+    bu.innerHTML = html;
+    const w = bu.querySelector("#kbWeiter");
+    if (w) w.addEventListener("click", () => { runde++; fb2.classList.remove("show"); neu(); });
+  }
+  bu.addEventListener("click", (ev) => {
+    const R = RUNDEN[runde];
+    const karte = ev.target.closest(".beleg");
+    if (karte) { const b = R.belege[+karte.dataset.i]; gewaehlt = gewaehlt === b ? null : b; zeige(); return; }
+    const k = ev.target.closest(".kb-knoepfe button");
+    if (!k || k.disabled) return;
+    const b = gewaehlt;
+    const offen = R.belege.filter((x) => !gebucht.includes(x));
+    const aelter = offen.filter((x) => wert(x.d) < wert(b.d)).sort((x, y) => wert(x.d) - wert(y.d))[0];
+    if (aelter) { feedback(fb2, "✘ " + T(`Erst der älteste Beleg: Es liegt noch einer vom ${datKurz(aelter.d)} da.`), "hint"); return; }
+    if ((k.dataset.k === "ein") !== b.ein) { feedback(fb2, "✘ " + T(b.warum.why), "hint"); return; }
+    gebucht.push(b); gewaehlt = null;
+    zeige(gebucht.length - 1);
+    const rest = R.belege.length - gebucht.length;
+    if (rest) { feedback(fb2, T(`✔ Beleg ${gebucht.length} gebucht. Bestand jetzt: ${eur(bestand())}`), "ok"); return; }
+    let msg = T(`✔ Alle Belege gebucht. Kassensturz: In der Kasse liegen ${eur(bestand())} – genau wie im Kassenbuch.`);
+    if (runde < RUNDEN.length - 1) { feedback(fb2, msg, "ok"); bu.querySelector("#kbWeiter").focus(); }
+    else {
+      feedback(fb2, msg + "<br>" + T("🏆 Drei Wochen gebucht! Du weißt: nach Datum, und Geld rein = Einnahme, Geld raus = Ausgabe."), "ok");
+      if (!fertig) { fertig = true; Register.done("training"); }
+    }
+  });
+  neu();
+
+  /* ---------- 5 · Kurz-Check ---------- */
+  const fragen = [
+    { q: "Welche Spalten hat ein Kassenbuch?",
+      options: ["Nr. · Datum · Text · Einnahme · Ausgabe · Bestand", "nur Einnahme und Ausgabe", "Artikel · Menge · Preis"], right: 0,
+      why: "Mit Nummer und Datum findet man jeden Beleg. Der Bestand zeigt, wie viel Geld in der Kasse sein muss.",
+      miss: [null, "Dann weiß man nie, wie viel Geld gerade in der Kasse ist.", "Das ist eine Preisliste, kein Kassenbuch."] },
+    { q: "Der alte Bestand steht in F5, Einnahme in D6, Ausgabe in E6. Was steht in F6?",
+      options: ["<code>=F5+D6-E6</code>", "<code>=D6-E6</code>", "<code>=F5+D6+E6</code>"], right: 0,
+      why: "Alter Bestand + Einnahme − Ausgabe.",
+      miss: [null, "Da fehlt der alte Bestand – jede Zeile finge bei 0 an.", "Eine Ausgabe nimmt Geld weg: Minus."] },
+    { q: "In F6 steht <code>=F5+D6-E6</code>. Du ziehst F6 nach unten. Was steht in F7?",
+      options: ["<code>=F6+D7-E7</code>", "<code>=F5+D6-E6</code>", "<code>=F5+D7-E7</code>"], right: 0,
+      why: "Alle Bezüge rutschen eine Zeile nach unten. So nimmt jede Zeile den Bestand von oben.",
+      miss: [null, "Beim Ziehen passt Calc die Zeilen an.", "Auch F5 rutscht mit – zu F6."] },
+    { q: "In welcher Reihenfolge trägst du die Belege ein?",
+      options: ["nach Datum, der älteste zuerst", "der größte Betrag zuerst", "so, wie sie auf dem Tisch liegen"], right: 0,
+      why: "Chronologisch: So stimmt der Bestand an jedem Tag.",
+      miss: [null, "Dann stimmt der Bestand an keinem Tag.", "Erst nach Datum ordnen, dann eintragen."] },
+    { q: "Ein Kassenbon vom Einkauf beim Bäcker: 13,50 €. Wohin?",
+      options: ["Ausgabe", "Einnahme", "Bestand"], right: 0,
+      why: "Der Kiosk bezahlt – das Geld geht aus der Kasse.",
+      miss: [null, "Beim Einkauf kommt kein Geld rein – es geht raus.", "Der Bestand wird gerechnet, nicht getippt."] },
+    { q: "Jonas bringt 120,00 € aus der Kasse zur Bank. Was trägt er ein?",
+      options: ["eine Ausgabe von 120,00 €", "eine Einnahme von 120,00 €", "nichts – das Geld gehört ja noch dem Kiosk"], right: 0,
+      why: "Für die Kasse ist es eine Ausgabe: Das Geld liegt nicht mehr drin.",
+      miss: [null, "In die Kasse kommt nichts – es geht raus.", "Dann stimmt der Kassensturz nicht mehr: 120 € fehlen in der Kasse."] },
+    { q: "Der Bestand zeigt −12,40 €. Was bedeutet das?",
+      options: ["Im Kassenbuch ist ein Fehler.", "Der Kiosk hat Schulden.", "Calc hat sich verrechnet."], right: 0,
+      why: "In einer Kasse liegt nie weniger als 0 €. Ein Betrag steht falsch oder ein Beleg fehlt.",
+      miss: [null, "Die Kasse kann nicht weniger als leer sein. Such den Fehler.", "Calc rechnet richtig – mit dem, was eingetragen ist."] },
+    { q: "Kassensturz: In der Kasse liegen 59,96 €. Das Kassenbuch zeigt 64,96 €. Was tust du?",
+      options: ["den Fehler suchen: Fehlt ein Beleg?", "den Bestand auf 59,96 € tippen", "nichts – 5 € sind nicht viel"], right: 0,
+      why: "Kassenbuch und Kasse müssen genau gleich sein. Oft fehlt ein Beleg.",
+      miss: [null, "Dann ist der Bestand getippt und der Fehler versteckt.", "Im Büro muss jeder Cent stimmen."] },
+    { q: "Du tippst <code>8.3.</code> ohne Jahr. Was macht Calc?",
+      options: ["Es nimmt das Jahr von heute.", "Es zeigt einen Fehler.", "Es macht Text daraus."], right: 0,
+      why: "Darum mit Jahr tippen: 8.3.2027.",
+      miss: [null, "Kein Fehler – aber vielleicht das falsche Jahr.", "Mit zwei Punkten erkennt Calc ein Datum."] },
+    { q: "Wie steht ein Betrag wie im Büro da?",
+      options: ["1.234,56 €", "1234,56", "1.234,6 €"], right: 0,
+      why: "Tausenderpunkt, zwei Nachkommastellen, €: Knopf Als Währung formatieren.",
+      miss: [null, "Ohne Tausenderpunkt und € liest man es schlecht.", "Geld immer mit zwei Nachkommastellen."] },
+    { q: "Bei Beleg 3 gibt es keine Einnahme. Was steht in D?",
+      options: ["nichts – die leere Zelle zählt als 0", "das Wort keine", "ein Minus"], right: 0,
+      why: "Leer lassen. Calc rechnet mit 0 weiter.",
+      miss: [null, "Mit Text kann Calc nicht rechnen: #WERT!.", "Ein Minus wäre ein falscher Betrag."] },
+    { q: "Mia hat den Bestand im Kopf gerechnet und als Zahl getippt. Was ist das Problem?",
+      options: ["Ändert sich oben ein Betrag, bleibt die Zahl falsch.", "Calc kann getippte Zahlen nicht lesen.", "Es gibt kein Problem."], right: 0,
+      why: "Nur eine Formel rechnet neu. Darum: immer =F…+D…-E…",
+      miss: [null, "Lesen kann Calc sie – aber nicht neu rechnen.", "Doch: Der Fehler fällt erst beim Kassensturz auf."] },
+  ];
+  // Kurz-Check: zufällige Runden aus allen Fragen
+  kurzCheck(document.getElementById("quiz"), fragen, { onDone: () => Register.done("check") });
+  Spiel(document.getElementById("spiel1"), { key: "w02", minuten: 5, nachfuellen: "check", after: "ueben", fragen });
+});
+</script>
+<script>
+/* 2 · Weißt du noch? – Formel mit Plus und Minus, Ausfüllen, Währung */
+document.addEventListener("DOMContentLoaded", () => {
+  Wdh(document.getElementById("wdh-box"), [
+    { type: "tippen", from: "aus Lektion 2", href: "../k8/02-erste-formeln.html",
+      q: "Im Portemonnaie sind 20 € (B1). Du bekommst 5 € (B2) und gibst 8 € aus (B3). Wie viel ist übrig? Schreib in B4 eine Formel.",
+      table: { cols: 2, rows: 4, cells: { A1: "im Portemonnaie", B1: 20, A2: "bekommen", B2: 5, A3: "ausgegeben", B3: 8, A4: "übrig" },
+        styles: { A4: "label" } },
+      cell: "B4", solution: "=B1+B2-B3",
+      check: Wdh.checks.formel({ refs: ["B1", "B2", "B3"], value: 17 }),
+      why: "Was du bekommst, kommt dazu (+). Was du ausgibst, geht weg (−): 20 + 5 − 8 = 17." },
+    { type: "wahl", from: "aus Lektion 4", href: "../k8/04-ausfuellen.html",
+      q: "In C2 steht <code>=C1+B2</code>. Du ziehst C2 nach unten. Was steht in C3?",
+      options: ["<code>=C2+B3</code>", "<code>=C1+B2</code>", "<code>=C1+B3</code>"], right: 0,
+      why: "Beim Ziehen rutschen alle Bezüge eine Zeile nach unten.",
+      miss: [null, "Beim Ziehen passt Calc die Bezüge an – sonst rechnet jede Zeile dasselbe.", "Auch C1 rutscht mit – zu C2."] },
+    { type: "wahl", from: "aus WiK: Formatieren wie im Büro", href: "01-formatieren.html",
+      q: "In der Zelle steht 1234,5. Du klickst auf „Als Währung formatieren“. Was zeigt Calc?",
+      options: ["1.234,50 €", "1234,5 €", "1.235 €"], right: 0,
+      why: "Zwei Nachkommastellen, Tausenderpunkt und € – mit einem Klick.",
+      miss: [null, "Die Währung bringt auch den Tausenderpunkt und zwei Nachkommastellen.", "Geld bekommt zwei Nachkommastellen – gerundet wird nicht."] },
+  ], { onDone: () => Register.done("wdh") });
+});
+</script>
+<script>
+/* Register erst bauen, wenn alle Übungen fertig aufgebaut sind */
+document.addEventListener("DOMContentLoaded", () => {
+  Register(document.getElementById("lernen"), { key: "w02", after: "ueben", nr: "WiK" });
+});
+</script>
+</body>
+</html>

@@ -791,3 +791,21 @@ details.woerter td { text-align: start; }
 .fw-grid td:focus-visible, .fw-grid th[data-col]:focus-visible { outline: 3px solid var(--accent); outline-offset: -3px; }
 .fw-grid.fertig td { cursor: default; }
 @media (max-width: 560px) { .fw-leiste button { min-width: 64px; } .fw-leiste small { font-size: 10px; } }
+
+/* Kassenbuch (WiK 02): Belegstapel zum Buchen – Belege wie kleine Zettel */
+.kb-stapel { direction: ltr; display: flex; flex-wrap: wrap; gap: 10px; margin: 8px 0 12px; }
+.beleg { display: flex; flex-direction: column; align-items: flex-start; gap: 1px; width: 150px; padding: 8px 10px 10px; text-align: left;
+  border: 1px dashed var(--muted); border-radius: 4px; background: #fffdf3; color: #1c2430; font: 13px/1.35 "DejaVu Sans Mono", Consolas, monospace;
+  cursor: pointer; box-shadow: var(--shadow); }
+.beleg:nth-child(odd) { transform: rotate(-1deg); }
+.beleg:nth-child(even) { transform: rotate(1deg); }
+.beleg:hover { border-color: var(--accent); }
+.beleg[aria-pressed="true"] { outline: 3px solid var(--accent); outline-offset: 2px; transform: none; }
+.beleg .b-art { font-weight: 700; text-transform: uppercase; font-size: 11px; letter-spacing: .04em; }
+.beleg .b-betrag { align-self: flex-end; font-size: 15px; margin-top: 4px; }
+.kb-knoepfe { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 12px; }
+.kb-knoepfe .btn:disabled { opacity: .5; cursor: default; }
+.kb-grid td.neu { animation: kb-neu 1.2s ease-out; }
+.kb-grid td.minus { color: #c62828; font-weight: 700; }
+@keyframes kb-neu { from { background: var(--leucht); } to { background: transparent; } }
+@media (prefers-reduced-motion: reduce) { .beleg { transform: none !important; } .kb-grid td.neu { animation: none; } }
