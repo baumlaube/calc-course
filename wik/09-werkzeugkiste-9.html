@@ -22,9 +22,9 @@
 <link rel="icon" href="../favicon.ico" sizes="any">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-<link rel="stylesheet" href="../assets/kurs.css?v=8addc51ab4">
+<link rel="stylesheet" href="../assets/kurs.css?v=c9270137d4">
 <script src="../assets/i18n.js?v=c1642a3413" data-page="wik-09-werkzeugkiste-9" data-langs="de,en,uk,ar,ru,tr,fa,ro,sq,pl,vi,fr,es,bs"></script>
-<script src="../assets/kurs.js?v=ad0e1d8af0"></script>
+<script src="../assets/kurs.js?v=5134fa1268"></script>
 <script src="../assets/minicalc.js?v=27a434f0ee" defer></script>
 <script src="../assets/wdh.js?v=71bde3b920" defer></script>
 <script src="../assets/register.js?v=df52965537" defer></script>
@@ -254,7 +254,10 @@ document.addEventListener("DOMContentLoaded", () => {
   const START = Object.assign({}, KOPF, {
     A6: "9a", B6: 24, A7: "9b", B7: 20, A8: "9c", B8: 15 });
   for (const r of [6, 7, 8]) Object.assign(START, { [`C${r}`]: `=B${r}*$B$3`, [`D${r}`]: `=WENN(B${r}>$B$1;C${r}*$B$2;0)`, [`E${r}`]: `=C${r}-D${r}` });
-  new MiniCalc(document.getElementById("calc1"), { cols: 5, rows: 8, cells: START, styles: STIL, formats: FMT, select: "D7" });
+  // D7 und E7 bleiben leer, bis eine Antwort gewählt ist – sonst steht das Ergebnis schon da
+  const START_D7 = START.D7, START_E7 = START.E7;
+  delete START.D7; delete START.E7;
+  const c1 = new MiniCalc(document.getElementById("calc1"), { cols: 5, rows: 8, cells: START, styles: STIL, formats: FMT, select: "D6" });
   const fb1 = document.getElementById("fb1");
   const predict = document.getElementById("predict");
   predict.addEventListener("click", (ev) => {
@@ -264,6 +267,9 @@ document.addEventListener("DOMContentLoaded", () => {
     predict.querySelector('[data-v="0"]').classList.add("right");
     const ok = b.dataset.v === "0";
     if (!ok) b.classList.add("wrong");
+    c1.set("D7", START_D7);
+    c1.set("E7", START_E7);
+    c1.select("D7", false);
     Register.done("problem");
     feedback(fb1, (ok ? T("✔ Genau!") + " " : "") +
       T("D7 zeigt <strong>0,00 €</strong>. In der Formel steht <code>&gt;</code> – „mehr als 20“. Die 9b hat genau 20 und bekommt keinen Rabatt, obwohl es im Angebot steht.") + " " +

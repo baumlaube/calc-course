@@ -1,0 +1,460 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stundenzettel · Calc-Kurs WiK</title>
+<meta name="description" content="WiK, Klasse 10: Arbeitszeit und Lohn mit LibreOffice Calc ausrechnen – Uhrzeiten richtig tippen, Ende minus Beginn minus Pause, Format HH:MM und [HH]:MM für die Wochensumme, Lohn mit mal 24. Am Beispiel eines Ferienjobs in der Eisdiele.">
+<link rel="canonical" href="https://calc.herrseibert.de/wik/06-stundenzettel.html">
+<!-- vorschau -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Calc-Kurs">
+<meta property="og:locale" content="de_DE">
+<meta property="og:url" content="https://calc.herrseibert.de/wik/06-stundenzettel.html">
+<meta property="og:title" content="Stundenzettel · Calc-Kurs WiK">
+<meta property="og:description" content="WiK, Klasse 10: Arbeitszeit und Lohn mit LibreOffice Calc ausrechnen – Uhrzeiten richtig tippen, Ende minus Beginn minus Pause, Format HH:MM und [HH]:MM für die Wochensumme, Lohn mit mal 24. Am Beispiel eines Ferienjobs in der Eisdiele.">
+<meta property="og:image" content="https://calc.herrseibert.de/vorschau.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Calc-Kurs – LibreOffice Calc lernen, mit Sprachhilfe in 13 Sprachen">
+<meta name="twitter:card" content="summary_large_image">
+<!-- /vorschau -->
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/kurs.css?v=c9270137d4">
+<script src="../assets/i18n.js?v=c1642a3413" data-page="wik-06-stundenzettel" data-langs="de,en,uk,ar,ru,tr,fa,ro,sq,pl,vi,fr,es,bs"></script>
+<script src="../assets/kurs.js?v=5134fa1268"></script>
+<script src="../assets/minicalc.js?v=27a434f0ee" defer></script>
+<script src="../assets/wdh.js?v=71bde3b920" defer></script>
+<script src="../assets/register.js?v=df52965537" defer></script>
+<script src="../assets/anim.js?v=9203dfa7db" defer></script>
+<script src="../assets/spiel.js?v=981633c4cf" defer></script>
+<script src="../assets/spiel-schiffe.js?v=fc42d4c791" defer></script>
+<script src="../assets/spiel-sudoku.js?v=914fc420a2" defer></script>
+<script src="../assets/spiel-verschmelzen.js?v=453e41a8ed" defer></script>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../index.html"><img class="logo" src="../favicon.svg" alt="" width="34" height="34"> Calc-Kurs <span>· LibreOffice Calc</span></a>
+    <span class="spacer"></span>
+    <button class="theme-btn" type="button" aria-label="Hell oder dunkel umschalten">◐ Hell/Dunkel</button>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <h1>Stundenzettel – Arbeitszeit und Lohn</h1>
+    <div class="meta">
+      <span class="chip">WiK · Klasse 10</span>
+      <span class="chip">⏱ eine Doppelstunde</span>
+      <span class="chip">Vorwissen: Formeln, $ und WENN aus Klasse 8 und 9</span>
+    </div>
+  </section>
+
+  <!-- Calc-Wörter: kleine Wortliste (DaZ) -->
+  <details class="card woerter" id="woerter">
+    <summary><span class="t">📖 Calc-Wörter für diesen Baustein</span></summary>
+    <p class="note">Die Wörter links bleiben deutsch. So stehen sie in Calc und in den Aufgaben.</p>
+    <table class="plain">
+      <tbody>
+        <tr><th class="wort" lang="de">der Ferienjob</th><td>Arbeit für Geld in den Schulferien, z. B. in einer Eisdiele</td></tr>
+        <tr><th class="wort" lang="de">der Stundenzettel</th><td>eine Liste: An welchem Tag hast du von wann bis wann gearbeitet?</td></tr>
+        <tr><th class="wort" lang="de">der Beginn · das Ende</th><td>Wann fängt die Arbeit an? Wann hört sie auf? Zum Beispiel 9:30 bis 15:30</td></tr>
+        <tr><th class="wort" lang="de">die Pause</th><td>Zeit zum Ausruhen und Essen. Sie zählt nicht zur Arbeitszeit.</td></tr>
+        <tr><th class="wort" lang="de">die Arbeitszeit</th><td>wie lange du wirklich gearbeitet hast: Ende − Beginn − Pause</td></tr>
+        <tr><th class="wort" lang="de">der Stundenlohn</th><td>so viel Geld bekommst du für eine Stunde Arbeit, z. B. 12 €</td></tr>
+        <tr><th class="wort" lang="de">der Lohn</th><td>das ganze Geld für deine Arbeit: Stunden · Stundenlohn</td></tr>
+        <tr><th class="wort" lang="de">der Format-Code</th><td>ein Feld in Calc. Dort steht, wie eine Zahl aussehen soll, z. B. HH:MM für Stunden und Minuten</td></tr>
+      </tbody>
+    </table>
+  </details>
+
+  <!-- Lernschritte als Register (register.js) -->
+  <div id="lernen">
+  <!-- 1 · Einstieg mit Vorhersage -->
+  <section class="card" id="problem" data-tab="Start" data-wait>
+    <h2><span class="step-no">1</span> Denizs erster Arbeitstag <span class="chip">3 Min</span></h2>
+    <p class="lead">🍦 Deniz (15) jobbt in den Sommerferien in einer Eisdiele: <strong>12 € pro Stunde</strong>. Am Montag arbeitet Deniz von 8:00 bis 11:30. Die Arbeitszeit hat Calc schon ausgerechnet: 03:30. Jetzt der Lohn: Deniz tippt in D3 <code>=C3*$B$1</code>.</p>
+    <div id="calc1"></div>
+    <p><strong>Überleg:</strong> Was zeigt D3?</p>
+    <div class="choices" id="predict">
+      <button type="button" class="choice" data-v="42">42,00 €</button>
+      <button type="button" class="choice" data-v="175">1,75 €</button>
+      <button type="button" class="choice" data-v="36">36,00 €</button>
+    </div>
+    <p class="fb" id="fb1" aria-live="polite"></p>
+    <p class="note">🏁 Heute rechnest du mit Uhrzeiten: Arbeitszeit, Wochenstunden und Lohn – so wie auf einem echten Stundenzettel. Am Ende des Lernblocks wartet ein Minispiel auf dich.</p>
+  </section>
+
+  <!-- 2 · Start-Check: Was aus Klasse 8 und 9 brauchst du heute? -->
+  <section class="card wdh" id="wdh" data-tab="Start-Check" data-wait>
+    <h2><span class="step-no">2</span> 🧰 Start-Check <span class="chip">4 Min</span></h2>
+    <p class="lead">Drei Aufgaben zu dem, was du heute brauchst: Euro-Format, <code>$</code> und WENN. Es zählt dein <strong>erster</strong> Versuch. Am Ende siehst du, was du noch wiederholen solltest.</p>
+    <div id="wdh-box"></div>
+  </section>
+
+  <!-- 3 · Erklärung als Animation -->
+  <section class="card" id="erklaerung" data-tab="Mit Uhrzeiten rechnen" data-wait>
+    <h2><span class="step-no">3</span> Denizs Stundenzettel <span class="chip">8 Min</span></h2>
+    <div id="anim1"></div>
+    <div class="rule">Arbeitszeit = <strong>Ende − Beginn − Pause</strong> · Stunden = Arbeitszeit <strong>· 24</strong> · Lohn = Stunden · Stundenlohn</div>
+    <div class="tbl-scroll">
+      <table class="plain">
+        <thead><tr><th>Du tippst …</th><th>Calc speichert …</th><th>Calc zeigt …</th></tr></thead>
+        <tbody>
+          <tr><td><code>12:00</code></td><td>0,5 – einen halben Tag</td><td>12:00:00 (mit HH:MM: 12:00)</td></tr>
+          <tr><td><code>6:00</code></td><td>0,25 – einen Viertel Tag</td><td>06:00:00</td></tr>
+          <tr><td><code>=C4-B4-D4</code> (5½ Stunden)</td><td>0,229 – ein Teil vom Tag</td><td>0,229… → Format-Code <code>HH:MM</code> → 05:30</td></tr>
+          <tr><td><code>=E4*24</code></td><td>5,5 – jetzt sind es Stunden</td><td>5,5 → damit rechnest du den Lohn</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <h3 class="sub">Fallen</h3>
+    <div class="tbl-scroll">
+      <table class="plain">
+        <thead><tr><th>Wenn …</th><th>passiert das:</th><th>So ist es richtig</th></tr></thead>
+        <tbody>
+          <tr><td>Uhrzeit mit Punkt getippt: <code>9.30</code></td><td>✘ Das ist Text. Calc zeigt <code>#WERT!</code>.</td><td>mit Doppelpunkt: <code>9:30</code></td></tr>
+          <tr><td>Pause als <code>30</code> getippt</td><td>✘ Für Calc sind das 30 Tage. Lohn im Minus.</td><td>30 Minuten sind <code>0:30</code></td></tr>
+          <tr><td>Lohn = <code>=E4*$B$1</code></td><td>✘ 2,75 € für 5½ Stunden – Calc rechnet mit dem Teil vom Tag.</td><td>erst · 24: <code>=E4*24*$B$1</code></td></tr>
+          <tr><td>die Summe hat den Format-Code <code>HH:MM</code></td><td>✘ 26:15 Stunden werden zu 02:15. Die Uhr fängt nach 23:59 wieder bei 00:00 an.</td><td>Format-Code <code>[HH]:MM</code> – die Stunden laufen weiter</td></tr>
+          <tr><td>5:45 von Hand als <code>5,45</code> Stunden</td><td>✘ 45 Minuten sind nicht 0,45 Stunden.</td><td>45 von 60 Minuten = <code>0,75</code> → 5,75 Stunden</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="wissen" id="gut-zu-wissen">
+      <h3 class="sub">⚖️ Gut zu wissen: Jobben mit 15, 16 und 17</h3>
+      <p>Für Jugendliche gilt das <a href="https://www.gesetze-im-internet.de/jarbschg/">Jugendarbeitsschutzgesetz</a>. Ein paar Regeln daraus:</p>
+      <ul>
+        <li>Höchstens <strong>8 Stunden am Tag</strong> und <strong>40 Stunden in der Woche</strong>.</li>
+        <li>Pausen: Bei mehr als 4,5 Stunden Arbeit mindestens <strong>30 Minuten</strong>, bei mehr als 6 Stunden <strong>60 Minuten</strong>. Die Pause zählt nicht zur Arbeitszeit.</li>
+        <li>Wer noch zur Schule geht, darf in den Ferien höchstens <strong>4 Wochen im Jahr</strong> arbeiten.</li>
+      </ul>
+      <p>Schreib deine Zeiten selbst auf. Mit deinem eigenen Stundenzettel kannst du deinen Lohn nachprüfen.</p>
+    </div>
+  </section>
+
+  <!-- 4 · Training -->
+  <section class="card" id="training" data-tab="Training" data-wait>
+    <h2><span class="step-no">4</span> Training: Stunden als Kommazahl <span class="chip">6 Min</span></h2>
+    <p class="lead">💪 Auf dem Lohnzettel stehen die Stunden als Kommazahl, z. B. 5,5 Stunden. Rechne sechs Schichten im Kopf aus.</p>
+    <div id="schicht"></div>
+    <p class="fb" id="fb2" aria-live="polite"></p>
+    <p class="note">Hilfe: 15 Minuten = 0,25 Stunden · 30 Minuten = 0,5 Stunden · 45 Minuten = 0,75 Stunden</p>
+  </section>
+
+  <!-- 5 · Kurz-Check -->
+  <section class="card" id="check" data-tab="Kurz-Check" data-wait>
+    <h2><span class="step-no">5</span> Kurz-Check <span class="chip">3 Min</span></h2>
+    <p class="lead">Vier Fragen. Hast du es verstanden? Dann wartet das Minispiel.</p>
+    <div id="quiz"></div>
+  </section>
+
+  <!-- ★ · Belohnung -->
+  <section class="card" id="spiel" data-tab="Spiel">
+    <h2><span class="step-no">★</span> Minispiel <span class="chip">5 Min</span></h2>
+    <p class="lead">Geschafft! Du hast <strong>5 Minuten</strong> Spielzeit. Danach geht es in Calc weiter.</p>
+    <div id="spiel1"></div>
+  </section>
+  </div>
+
+  <!-- 6 · In Calc -->
+  <section class="card calc-block" id="ueben">
+    <h2><span class="step-no">6</span> Jetzt in LibreOffice Calc <span class="chip">45 Min</span></h2>
+    <p class="lead">Jede Aufgabe ist eine eigene Datei. Oben in der Datei steht <strong>✔ FERTIG!</strong>, wenn alles stimmt. Zeig es deiner Lehrkraft.</p>
+    <p class="note" id="luecken" hidden></p>
+    <h3 class="sub"><span class="badge basis">Pflicht</span> Das machen alle</h3>
+    <div class="dl">
+      <a href="../downloads/w06-stundenzettel-1.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Aufgabe 1 · Denizs Woche in der Eisdiele</strong><small>w06-stundenzettel-1.ods</small></span>
+      </a>
+      <a class="sol" href="../downloads/w06-stundenzettel-1-LOESUNG.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Lösung</strong><small>Erst selbst probieren, dann vergleichen!</small></span>
+      </a>
+    </div>
+    <div class="dl">
+      <a href="../downloads/w06-stundenzettel-2.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Aufgabe 2 · Stimmt Maras Lohn?</strong><small>w06-stundenzettel-2.ods</small></span>
+      </a>
+      <a class="sol" href="../downloads/w06-stundenzettel-2-LOESUNG.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Lösung</strong><small>Erst selbst probieren, dann vergleichen!</small></span>
+      </a>
+    </div>
+    <h3 class="sub"><span class="badge plus">Plus</span> Nur wenn du mit Pflicht fertig bist</h3>
+    <div class="dl plus">
+      <a href="../downloads/w06-stundenzettel-3.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Aufgabe 3 · Darf Lina so lange?</strong><small>w06-stundenzettel-3.ods</small></span>
+      </a>
+      <a class="sol" href="../downloads/w06-stundenzettel-3-LOESUNG.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Lösung</strong><small>Erst selbst probieren, dann vergleichen!</small></span>
+      </a>
+    </div>
+    <div class="frei-box" id="freiwillig">
+      <h3 class="frei-titel"><span class="badge expedition">Freiwillig</span> Für alle, die mehr wollen</h3>
+      <div class="dl frei">
+        <a href="../downloads/w06-stundenzettel-expedition.ods" download>
+          <span class="ico" aria-hidden="true">ODS</span>
+          <span><strong>★ Expedition · Die Spätschicht</strong><small>w06-stundenzettel-expedition.ods</small></span>
+        </a>
+        <a class="sol" href="../downloads/w06-stundenzettel-expedition-LOESUNG.ods" download>
+          <span class="ico" aria-hidden="true">ODS</span>
+          <span><strong>Lösung</strong><small>Erst selbst probieren, dann vergleichen!</small></span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Merke -->
+  <section class="card merke print-keep" id="merke">
+    <h2>Merke (Hefteintrag)</h2>
+    <ul>
+      <li>Uhrzeiten tippst du mit Doppelpunkt: <code>9:30</code>. Eine Pause von 30 Minuten ist <code>0:30</code>.</li>
+      <li>Arbeitszeit = Ende − Beginn − Pause, z. B. <code>=C4-B4-D4</code>. Zeigt Calc eine Kommazahl: Format-Code <code>HH:MM</code>.</li>
+      <li>Calc speichert eine Uhrzeit als Teil vom Tag: 12:00 = 0,5. Mal 24 werden daraus Stunden: <code>=E4*24</code>.</li>
+      <li>Lohn = Stunden · Stundenlohn, z. B. <code>=F4*$B$1</code>. Ohne · 24 ist der Lohn viel zu klein.</li>
+      <li>Eine Summe über 24 Stunden braucht den Format-Code <code>[HH]:MM</code>.</li>
+      <li>45 Minuten sind 0,75 Stunden, nicht 0,45. Schreib deine Zeiten auf und prüf deinen Lohn nach.</li>
+    </ul>
+    <div class="btn-row"><button class="btn secondary" type="button" onclick="window.print()">🖨 Merke drucken</button></div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap t">Lernmaterial von <a href="https://herrseibert.de">herrseibert.de</a> · Lizenz <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.de">CC BY-SA 4.0</a> · ohne Tracking, ohne Cookies<br>Erstellt von der KI Claude von Anthropic.</div>
+  <div class="wrap t gh">Fehler gefunden oder eine Idee? → <a href="https://github.com/baumlaube/calc-course">Kurs auf GitHub</a></div>
+  <div class="wrap legal"><a href="../impressum.html">Impressum</a> · <a href="../datenschutz.html">Datenschutz</a></div>
+</footer>
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const { feedback, kurzCheck, store } = window.Kurs;
+  const T = (x) => (window.T ? window.T(x) : x);
+
+  /* ---------- 1 · Start: Lohn ohne · 24 ---------- */
+  // D3 bleibt leer, bis eine Antwort gewählt ist – sonst steht das Ergebnis schon da
+  const c1 = new MiniCalc(document.getElementById("calc1"), {
+    cols: 4, rows: 3, editable: [],
+    cells: { A1: "Stundenlohn", B1: 12, A2: "Beginn", B2: "Ende", C2: "Arbeitszeit", D2: "Lohn",
+      A3: "8:00", B3: "11:30", C3: "=B3-A3" },
+    styles: { A1: "label", B1: "fix", A2: "head", B2: "head", C2: "head", D2: "head" },
+    formats: { B1: "eur", A3: "code:HH:MM", B3: "code:HH:MM", C3: "code:HH:MM", D3: "eur" }, select: "D3" });
+  const fb1 = document.getElementById("fb1");
+  const predict = document.getElementById("predict");
+  predict.addEventListener("click", (ev) => {
+    const b = ev.target.closest(".choice");
+    if (!b || b.disabled) return;
+    predict.querySelectorAll(".choice").forEach((x) => { x.disabled = true; });
+    predict.querySelector('[data-v="175"]').classList.add("right");
+    const ok = b.dataset.v === "175";
+    if (!ok) b.classList.add("wrong");
+    c1.set("D3", "=C3*$B$1");
+    c1.select("D3", false);
+    Register.done("problem");
+    feedback(fb1, (ok ? T("✔ Genau!") + " " : "") +
+      T("D3 zeigt <strong>1,75 €</strong> – für 3½ Stunden Arbeit! Richtig wären 42,00 €.") + " " +
+      T("Calc rechnet mit Uhrzeiten anders, als du denkst. Wie, das siehst du gleich."), ok ? "ok" : "hint");
+  });
+
+  /* ---------- 3 · Erklär-Animation: Denizs Woche ---------- */
+  const WOCHE = {
+    A1: "Stundenlohn", B1: 12,
+    A3: "Tag", B3: "Beginn", C3: "Ende", D3: "Pause", E3: "Arbeitszeit", F3: "Stunden", G3: "Lohn",
+    A4: "Mo", A5: "Di", B5: "9:30", C5: "14:00", D5: "0:00", A6: "Mi", B6: "12:00", C6: "19:00", D6: "1:00",
+    A7: "Do", B7: "13:30", C7: "18:00", D7: "0:00", A8: "Fr", B8: "10:00", C8: "16:15", D8: "0:30", A9: "Woche" };
+  const W_STIL = { A1: "label", B1: "fix", A9: "label" };
+  "ABCDEFG".split("").forEach((c) => { W_STIL[c + "3"] = "head"; });
+  const W_FMT = { B1: "eur", B: "code:HH:MM", C: "code:HH:MM", D: "code:HH:MM", F: "dec2", G: "eur" };
+  const tage = ["5", "6", "7", "8"];
+  Anim(document.getElementById("anim1"), {
+    calc: { cols: 7, rows: 9, cells: WOCHE, styles: W_STIL, formats: W_FMT, select: "B4" },
+    intro: "Deniz schreibt die ganze Woche in einen Stundenzettel. Dienstag bis Freitag stehen schon drin. Klick auf Start.",
+    steps: [
+      { say: "Montag: Beginn 9:30, Ende 15:30, Pause 0:30. Deniz tippt immer mit <strong>Doppelpunkt</strong> – daran erkennt Calc eine Uhrzeit.",
+        run: async (h) => { await h.type("B4", "9:30"); await h.type("C4", "15:30"); await h.type("D4", "0:30"); } },
+      { say: "Arbeitszeit = Ende − Beginn − Pause.",
+        run: async (h) => { await h.type("E4", "=C4-B4-D4"); } },
+      { say: "Calc zeigt <strong>0,229…</strong>?! Calc speichert Zeit als <strong>Teil vom Tag</strong>: 24 Stunden sind 1. 5½ Stunden sind 0,229 vom Tag.",
+        run: async (h) => { h.select("E4"); h.mark(["E4"]); } },
+      { say: "Deniz markiert die ganze Spalte E bis zur Summe: Rechtsklick → Zellen formatieren … → Zahlen → Format-Code <code>HH:MM</code>. Jetzt steht da 05:30.", knopf: "✎ Formatieren ▶",
+        run: async (h) => { await h.format(["E4", "E5", "E6", "E7", "E8", "E9"], "HH:MM"); h.flash(["E4"]); } },
+      { say: "Runterziehen: Calc rechnet jeden Tag aus.",
+        run: async (h) => { await h.fill("E4", tage.map((r) => "E" + r)); } },
+      { say: "Und die ganze Woche? Deniz tippt in E9 <code>=SUMME(E4:E8)</code> … <strong>02:15</strong>? Deniz hat viel mehr gearbeitet!",
+        run: async (h) => { await h.type("E9", "=SUMME(E4:E8)"); h.mark(["E9"]); } },
+      { say: "<code>HH:MM</code> ist wie eine Uhr: Nach 23:59 fängt sie wieder bei 00:00 an. Für eine Summe nimmst du den Format-Code <code>[HH]:MM</code> – mit eckigen Klammern laufen die Stunden weiter: <strong>26:15</strong>.", knopf: "✎ Formatieren ▶",
+        run: async (h) => { await h.format(["E9"], "[HH]:MM"); h.flash(["E9"]); } },
+      { say: "Jetzt der Lohn. Deniz probiert <code>=E4*$B$1</code> … nur <strong>2,75 €</strong> für 5½ Stunden. ✘",
+        run: async (h) => { await h.type("G4", "=E4*$B$1"); h.mark(["G4"]); } },
+      { say: "Calc rechnet 0,229 · 12 €. Erst <strong>mal 24</strong> werden aus dem Teil vom Tag Stunden: 0,229 · 24 = 5,5 Stunden.",
+        run: async (h) => { await h.type("F4", "=E4*24"); h.flash(["F4"]); } },
+      { say: "Lohn = Stunden · Stundenlohn: <code>=F4*$B$1</code> – 66,00 €. ✔ Dann F4 und G4 runterziehen.",
+        run: async (h) => { await h.type("G4", "=F4*$B$1"); await h.fill("F4", tage.map((r) => "F" + r)); await h.fill("G4", tage.map((r) => "G" + r)); } },
+      { say: "Summen für Stunden und Lohn: 26,25 Stunden, 315,00 € in einer Woche. Das ist Denizs Stundenzettel. 🎉",
+        run: async (h) => { await h.type("F9", "=SUMME(F4:F8)"); await h.type("G9", "=SUMME(G4:G8)"); h.flash(["E9", "F9", "G9"]); await h.wait(500); } },
+    ],
+    onDone: () => Register.done("erklaerung"),
+  });
+
+  /* ---------- 4 · Training: Stunden als Kommazahl ---------- */
+  const fb2 = document.getElementById("fb2");
+  const LOHN = 12;
+  // [Beginn, Ende, Pause] in Minuten
+  const SCHICHT = [[600, 840, 0], [570, 930, 30], [720, 975, 0], [600, 975, 30], [825, 1080, 0], [480, 990, 60]];
+  const uhr = (m) => `${Math.floor(m / 60)}:${String(m % 60).padStart(2, "0")}`;
+  const komma = (x) => String(Math.round(x * 100) / 100).replace(".", ",");
+  const eur = (x) => x.toLocaleString("de-DE", { style: "currency", currency: "EUR" });
+  const sz = document.getElementById("schicht");
+  sz.innerHTML = '<p class="wdh-step" id="szNr"></p><p class="wdh-q" id="szText"></p>' +
+    '<p><label>' + T("Stunden:") + ' <input type="text" id="szIn" inputmode="decimal" autocomplete="off" size="6"></label> ' +
+    '<button type="button" class="btn" id="szOk">' + T("Prüfen") + '</button></p>' +
+    '<div class="btn-row"><button type="button" class="btn" id="szWeiter" hidden>' + T("Nächste Schicht ▶") + "</button></div>";
+  const inp = sz.querySelector("#szIn"), okBtn = sz.querySelector("#szOk"), weiter = sz.querySelector("#szWeiter");
+  let k = 0, fertig = false, geloest = false;
+  const zeige = () => {
+    const [b, e, p] = SCHICHT[k];
+    sz.querySelector("#szNr").textContent = T(`Schicht ${k + 1} von ${SCHICHT.length}`);
+    sz.querySelector("#szText").innerHTML = T("Beginn") + ` <strong>${uhr(b)}</strong> · ` + T("Ende") + ` <strong>${uhr(e)}</strong> · ` +
+      (p ? T("Pause") + ` <strong>${p} ` + T("Minuten") + "</strong>" : T("keine Pause")) + ". " + T("Wie viele Stunden sind das?");
+    inp.value = ""; inp.disabled = false; okBtn.disabled = false; geloest = false;
+    weiter.hidden = true;
+    fb2.classList.remove("show");
+  };
+  const pruefe = () => {
+    if (geloest) return;
+    const [b, e, p] = SCHICHT[k];
+    const txt = inp.value.trim().replace(/\s|std\.?|stunden/gi, "");
+    if (!txt) return;
+    if (/:/.test(txt)) { feedback(fb2, "✘ " + T("Gefragt ist eine Kommazahl wie 4,5 – keine Uhrzeit mit Doppelpunkt."), "hint"); return; }
+    const v = parseFloat(txt.replace(",", "."));
+    if (Number.isNaN(v)) { feedback(fb2, "✘ " + T("Tipp eine Zahl, z. B. 4,5."), "hint"); return; }
+    const min = e - b - p, soll = min / 60;
+    const h = Math.floor(min / 60), m = min % 60;
+    if (Math.abs(v - soll) < 0.001) {
+      geloest = true; inp.disabled = true; okBtn.disabled = true;
+      const msg = T("✔ Richtig!") + " " + T(`${uhr(min)} sind ${komma(soll)} Stunden.`) + " " + T(`Bei 12 € pro Stunde sind das ${eur(soll * LOHN)}.`);
+      if (k < SCHICHT.length - 1) { feedback(fb2, msg, "ok"); weiter.hidden = false; weiter.focus(); }
+      else {
+        feedback(fb2, msg + "<br>" + T("🏆 Alle sechs geschafft! Du kannst Arbeitszeit in Stunden umrechnen."), "ok");
+        if (!fertig) { fertig = true; Register.done("training"); }
+      }
+      return;
+    }
+    const minuten = (x) => Math.floor(x / 60) + (x % 60) / 100;   // typischer Fehler: 4:15 → 4,15
+    let hint;
+    if (m && Math.abs(v - (h + m / 100)) < 0.001) hint = T(`Die Arbeitszeit ${uhr(min)} stimmt. Aber ${m} Minuten sind nicht 0,${m} Stunden. Eine Stunde hat 60 Minuten: ${m} Minuten = ${komma(m / 60)} Stunden.`);
+    else if (p && Math.abs(v - (e - b) / 60) < 0.001) hint = T("Die Pause zählt nicht zur Arbeitszeit. Zieh sie ab.");
+    else if (p && Math.abs(v - minuten(e - b)) < 0.001) hint = T("Die Pause zählt nicht zur Arbeitszeit. Zieh sie ab. Und: Eine Stunde hat 60 Minuten, nicht 100.");
+    else hint = T("Rechne erst die Arbeitszeit: Ende − Beginn − Pause. Dann die Minuten in Stunden: 15 Minuten = 0,25 · 30 Minuten = 0,5 · 45 Minuten = 0,75.");
+    feedback(fb2, "✘ " + hint, "hint");
+  };
+  okBtn.addEventListener("click", pruefe);
+  inp.addEventListener("keydown", (ev) => { if (ev.key === "Enter") pruefe(); });
+  weiter.addEventListener("click", () => { k = Math.min(k + 1, SCHICHT.length - 1); zeige(); inp.focus(); });
+  zeige();
+
+  /* ---------- 5 · Kurz-Check ---------- */
+  const fragen = [
+    { q: "Deniz fängt um halb zehn an. Was tippst du?",
+      options: ["<code>9:30</code>", "<code>9.30</code>", "<code>9,30</code>"], right: 0,
+      why: "Mit Doppelpunkt erkennt Calc eine Uhrzeit.",
+      miss: [null, "Mit Punkt ist es für Calc Text – dann zeigt die Rechnung #WERT!.", "Mit Komma ist es die Zahl 9,3 – für Calc 9 Tage und ein bisschen."] },
+    { q: "In E4 steht <code>=C4-B4-D4</code>. Calc zeigt <code>0,229…</code>. Was tust du?",
+      options: ["Format-Code <code>HH:MM</code> einstellen", "Die Formel löschen und neu tippen", "<code>=C4-B4-D4*24</code> tippen"], right: 0,
+      why: "Die Rechnung stimmt. 0,229 ist der Teil vom Tag. Mit HH:MM sieht man 05:30.",
+      miss: [null, "Die Formel ist richtig. Es fehlt nur das Format.", "Die Arbeitszeit soll eine Uhrzeit bleiben. Mal 24 kommt erst in der Spalte Stunden."] },
+    { q: "Deniz hat 26:15 Stunden gearbeitet. Die Summe zeigt aber <code>02:15</code>. Was hilft?",
+      options: ["Format-Code <code>[HH]:MM</code>", "Spalte breiter ziehen", "Die Summe von Hand ausrechnen"], right: 0,
+      why: "HH:MM fängt nach 23:59 wieder bei 00:00 an. Mit [HH]:MM laufen die Stunden weiter.",
+      miss: [null, "Zu schmal wäre ###. Hier ist das Format schuld.", "Calc rechnet richtig – nur das Format zeigt zu wenig."] },
+    { q: "In E4 steht die Arbeitszeit 05:30, in B1 der Stundenlohn. Welche Formel rechnet den Lohn?",
+      options: ["<code>=E4*24*$B$1</code>", "<code>=E4*$B$1</code>", "<code>=E4*12</code>"], right: 0,
+      why: "Erst · 24 – dann sind es Stunden. Dann · Stundenlohn.",
+      miss: [null, "Dann rechnet Calc mit dem Teil vom Tag: 2,75 € statt 66 €.", "Ohne · 24 ist der Lohn viel zu klein. Und die 12 gehört nicht in die Formel."] },
+    { q: "Wie viele Stunden sind 45 Minuten?",
+      options: ["0,75", "0,45", "0,5"], right: 0,
+      why: "45 von 60 Minuten sind drei Viertel Stunde: 0,75.",
+      miss: [null, "Eine Stunde hat 60 Minuten, nicht 100. Darum sind 45 Minuten nicht 0,45 Stunden.", "0,5 Stunden sind 30 Minuten."] },
+    { q: "Deniz macht 30 Minuten Pause. Was tippst du in die Spalte Pause?",
+      options: ["<code>0:30</code>", "<code>30</code>", "<code>0,30</code>"], right: 0,
+      why: "30 Minuten als Uhrzeit: 0 Stunden und 30 Minuten.",
+      miss: [null, "30 ohne Doppelpunkt sind für Calc 30 Tage. Der Lohn wird negativ.", "0,30 ist für Calc ein Teil vom Tag: etwa 7 Stunden."] },
+    { q: "Beginn 10:00, Ende 16:15, Pause 0:30. Wie lange hat Deniz gearbeitet?",
+      options: ["5:45", "6:15", "5:15"], right: 0,
+      why: "16:15 − 10:00 = 6:15. Minus 30 Minuten Pause = 5:45.",
+      miss: [null, "Die Pause zählt nicht zur Arbeitszeit. Zieh sie ab.", "Von 6:15 eine halbe Stunde abziehen ergibt 5:45."] },
+    { q: "Für Calc ist <code>12:00</code> dasselbe wie …",
+      options: ["0,5", "12", "0,12"], right: 0,
+      why: "Ein ganzer Tag ist 1. 12 Stunden sind ein halber Tag: 0,5.",
+      miss: [null, "12 wären für Calc 12 Tage.", "Calc zählt in Tagen, nicht in Stunden mit Komma."] },
+    { q: "Lina ist 15. Wie lange darf sie höchstens an einem Tag arbeiten?",
+      options: ["8 Stunden", "10 Stunden", "6 Stunden"], right: 0,
+      why: "Jugendarbeitsschutzgesetz: höchstens 8 Stunden am Tag und 40 in der Woche.",
+      miss: [null, "Für Jugendliche sind es höchstens 8 Stunden.", "Bis 8 Stunden sind erlaubt – mit Pause."] },
+  ];
+  // Kurz-Check: zufällige Runden aus allen Fragen
+  kurzCheck(document.getElementById("quiz"), fragen, { onDone: () => Register.done("check") });
+  Spiel(document.getElementById("spiel1"), { key: "w06", minuten: 5, nachfuellen: "check", after: "ueben", fragen });
+
+  /* ---------- Lücken aus dem Start-Check im Calc-Block zeigen ---------- */
+  window.w06Luecken = () => {
+    const box = document.getElementById("luecken");
+    let wrong = [];
+    try { wrong = JSON.parse(store.get("calc-w06-start") || "[]"); } catch (e) { wrong = []; }
+    if (!Array.isArray(wrong) || !wrong.length || !window.w06Start) { box.hidden = true; return; }
+    box.innerHTML = T("🧰 Der Start-Check hat Lücken gezeigt. Schau dort zuerst noch einmal hinein:") + " " +
+      wrong.slice().sort((a, b) => a - b).map((i) => `<a href="${window.w06Start[i].href}">${T(window.w06Start[i].title)}</a>`).join(", ");
+    box.hidden = false;
+  };
+  window.w06Luecken();
+});
+</script>
+<script>
+/* 2 · Start-Check – Euro-Format, $ und WENN, am Ende die Liste zum Wiederholen */
+document.addEventListener("DOMContentLoaded", () => {
+  const START = [
+    { type: "wahl", href: "../k8/01-erste-schritte.html", title: "Klasse 8 · 1 · Erste Schritte (Format Währung)",
+      q: "In G4 steht 66. Dort soll <strong>66,00 €</strong> stehen. Was tust du?",
+      options: ["Rechtsklick → Zellen formatieren … → Währung", "<code>66 Euro</code> in die Zelle tippen", "Spalte G breiter ziehen"], right: 0,
+      why: "Das Format ändert nur das Aussehen. Die Zahl bleibt eine Zahl – Calc kann weiterrechnen.",
+      miss: [null, "„66 Euro“ ist Text. Damit kann Calc nicht weiterrechnen.", "Breiter ziehen hilft, wenn Calc ### zeigt. Das € kommt über das Format."] },
+    { type: "tippen", href: "../k8/05-absolute-bezuege.html", title: "Klasse 8 · 5 · Absolute Bezüge ($)",
+      q: "Rechne in B4 den Lohn aus: Stunden · Stundenlohn. Die Formel soll man nach unten ziehen können.",
+      table: { cols: 2, rows: 4, cells: { A1: "Stundenlohn", B1: 12, A3: "Stunden", B3: "Lohn", A4: 5 },
+        styles: { A1: "label", B1: "fix", A3: "head", B3: "head" }, formats: { B1: "eur", B4: "eur" } },
+      cell: "B4", solution: "=A4*$B$1",
+      check: Wdh.checks.dollar({ fix: "B1", move: "A4", value: 60 }),
+      why: "<code>=A4*$B$1</code> – der Stundenlohn bekommt ein $, damit er beim Ziehen bleibt." },
+    { type: "tippen", href: "../k9/03-wenn.html", title: "Klasse 9 · 3 · WENN",
+      q: "Mehr als 8 Stunden am Tag sind für Jugendliche zu lang. Schreib in B2 mit WENN: Ist A2 größer als 8, dann „zu lang“, sonst „ok“.",
+      table: { cols: 2, rows: 2, cells: { A1: "Stunden", B1: "erlaubt?", A2: 9 },
+        styles: { A1: "head", B1: "head" } },
+      cell: "B2", solution: "=WENN(A2>8;\"zu lang\";\"ok\")",
+      check: Wdh.checks.wenn({ cell: "A2", at: "B2", cases: [[9, "zu lang"], [8, "ok"], [5, "ok"]],
+        edge: [8, "Bei genau 8 Stunden zeigt deine Formel „zu lang“. 8 Stunden sind aber noch erlaubt: „mehr als 8“ heißt <code>&gt;</code>."] }),
+      why: "<code>=WENN(A2&gt;8;\"zu lang\";\"ok\")</code> – Text steht in Anführungszeichen." },
+  ];
+  window.w06Start = START;
+  if (window.w06Luecken) window.w06Luecken();
+  Wdh(document.getElementById("wdh-box"), START, {
+    mode: "diagnose", key: "w06-start", allGood: "🏆 Alles sitzt. Los geht's mit den Uhrzeiten!",
+    tip: "Schau dir dort die Erklärung und das Merke an. Diese Seite merkt sich, wo du warst – danach machst du hier weiter.",
+    onDone: () => { Register.done("wdh"); if (window.w06Luecken) window.w06Luecken(); } });
+});
+</script>
+<script>
+/* Register erst bauen, wenn alle Übungen fertig aufgebaut sind */
+document.addEventListener("DOMContentLoaded", () => {
+  Register(document.getElementById("lernen"), { key: "w06", after: "ueben", nr: "WiK" });
+});
+</script>
+</body>
+</html>
