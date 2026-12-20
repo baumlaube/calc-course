@@ -367,7 +367,7 @@ html:not(.mc-touch) .mc-touch-only { display: none !important; }
 .lang-menu ul a:hover, .lang-menu ul a[aria-current] { background: var(--surface-2); }
 .lang-note { margin: 16px 0 0; padding: 8px 14px; border-radius: 10px; background: var(--fix-bg); font-size: 15px; }
 /* Arabisch: Seite von rechts nach links – Tabellen, Formeln und Diagramme bleiben links nach rechts wie in Calc */
-[dir="rtl"] .mc, [dir="rtl"] .ui, [dir="rtl"] .chart-box, [dir="rtl"] code, [dir="rtl"] kbd,
+[dir="rtl"] .mc, [dir="rtl"] table.mc-grid, [dir="rtl"] .ui, [dir="rtl"] .chart-box, [dir="rtl"] code, [dir="rtl"] kbd,
 [dir="rtl"] .compare code, [dir="rtl"] .slider input { direction: ltr; unicode-bidi: isolate; }
 [dir="rtl"] .merke ul { padding: 0 20px 0 0; }
 [dir="rtl"] .lang-menu ul { right: auto; left: 0; }
