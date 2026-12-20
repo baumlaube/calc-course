@@ -619,6 +619,50 @@ details.woerter td { text-align: start; }
 .sv-meldung { min-height: 1.6em; margin: 8px 0 0; max-width: 24em; }
 .sv-meldung .btn { margin-top: 6px; }
 
+/* Sudoku (spiel-sudoku.js) */
+.sd-over { margin-bottom: 10px; }
+.sd-over .spiel-over { min-height: 0; padding: 14px 12px; }
+.sd[hidden] { display: none; }
+.sd { display: flex; flex-direction: column; align-items: flex-start; gap: 8px; }
+.sd-namen label { display: inline-flex; align-items: center; gap: 6px; font-weight: 700; }
+.sd-name { width: 4.5em; font: inherit; font-weight: 700; text-transform: uppercase; padding: 4px 8px; border: 2px solid var(--input-line); background: var(--input-bg); color: var(--text); border-radius: 6px; }
+.sd-wahl { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin-top: 4px; }
+.sd-brett { border-collapse: collapse; font-variant-numeric: tabular-nums; user-select: none; -webkit-user-select: none; outline: none; }
+.sd-brett:focus-visible { box-shadow: 0 0 0 3px var(--plus); }
+.sd-brett th, .vs-brett th { background: #e8eef6; color: #5a6573; font-size: .8rem; font-weight: 700; height: 26px; min-width: 26px; border: 1px solid #c9d2dd; }
+.sd-brett td { width: 48px; height: 48px; border: 1px solid #c9d2dd; background: #fff; color: #1f5fa8; text-align: center; font-weight: 800; font-size: 1.45rem; padding: 0; cursor: pointer; }
+.sd-brett.n6 td { width: 42px; height: 42px; font-size: 1.25rem; }
+.sd-brett td.kl { border-left: 3px solid #16324f; }
+.sd-brett td.ko { border-top: 3px solid #16324f; }
+.sd-brett td.vorgabe { color: #16324f; background: #eef1f5; cursor: default; }
+.sd-brett td.geholfen { color: #2e7d32; }
+.sd-brett td.linie { background: #f6f9fd; }
+.sd-brett td.doppelt { color: #c62828; background: #fde2e1; font-size: 1.05rem; }
+.sd-brett td.ziel { outline: 3px solid #1f5fa8; outline-offset: -3px; background: #fff8d6; }
+.sd-tasten { display: flex; flex-wrap: wrap; gap: 6px; }
+.sd-tasten .btn { min-width: 44px; padding: 6px 10px; font-size: 1.05rem; }
+.sd-meldung { min-height: 1.6em; margin: 0; max-width: 26em; }
+
+/* Zahlen verschmelzen (spiel-verschmelzen.js) */
+.vs-over { margin-bottom: 10px; }
+.vs-over .spiel-over { min-height: 0; padding: 14px 12px; }
+.vs { display: flex; flex-direction: column; align-items: flex-start; gap: 8px; }
+.vs-eingabe { display: flex; align-items: center; gap: 8px; min-height: 2em; width: min(100%, 26em); border: 1px solid #c9d2dd; border-radius: 6px; padding: 2px 8px; background: var(--input-bg); }
+.vs-fx { font-style: italic; font-weight: 700; color: #5a6573; }
+.vs-formel { font-family: "DejaVu Sans Mono", Consolas, monospace; font-size: .95rem; }
+.vs-brett { border-collapse: collapse; font-variant-numeric: tabular-nums; user-select: none; -webkit-user-select: none; touch-action: none; outline: none; }
+.vs-brett:focus-visible { box-shadow: 0 0 0 3px var(--plus); }
+.vs-brett td { width: 62px; height: 56px; border: 1px solid #c9d2dd; background: #fff; color: #16324f; text-align: center; font-weight: 800; font-size: 1.3rem; padding: 0; }
+.vs-brett td.w1 { background: #f3f6fa; } .vs-brett td.w2 { background: #e3ecf7; } .vs-brett td.w3 { background: #cfe0f3; }
+.vs-brett td.w4 { background: #b5d0ee; } .vs-brett td.w5 { background: #ffe9a8; } .vs-brett td.w6 { background: #ffd970; }
+.vs-brett td.w7 { background: #ffc44a; } .vs-brett td.w8 { background: #f7a35c; } .vs-brett td.w9 { background: #ec8a5a; color: #fff; }
+.vs-brett td.w10 { background: #c85a54; color: #fff; } .vs-brett td.w11 { background: #16324f; color: #fff; font-size: 1.1rem; }
+.vs-brett td.verschmolzen { box-shadow: inset 0 0 0 3px #2e7d32; }
+.vs-brett td.neu { box-shadow: inset 0 0 0 2px #e06000; }
+.vs-pfeile { display: grid; grid-template-columns: repeat(4, 48px); gap: 6px; }
+.vs-pfeile .btn { padding: 6px 0; font-size: 1.2rem; }
+@media (max-width: 420px) { .vs-brett td { width: 54px; height: 50px; } .sd-brett.n6 td { width: 38px; height: 38px; } }
+
 /* 9.8 Trainingstag: die sieben Level */
 .level-liste { display: flex; flex-wrap: wrap; gap: 6px; padding: 0; margin: 8px 0 12px; list-style: none; counter-reset: lv; }
 .level-liste li { counter-increment: lv; background: var(--surface-2); color: var(--text); border-radius: 999px; padding: 4px 12px; font-size: .92rem; }

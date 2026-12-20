@@ -4,7 +4,8 @@
    Ein Spiel meldet sich so an: SpielKatalog.push({ id, icon, name, info, neuBis?, start(buehne, api) → { stop() } }).
    neuBis: "JJJJ-MM-TT" = bis zu diesem Tag steht das Spiel als erste Kachel mit NEU-Schild.
    api.uhr.verbrauche(dt) zieht Spielzeit ab (false = Zeit um, das Spiel hält an), api.fragen = Rettungsfragen.
-   Eingebaut: „Zellen-Sprint“ (hier), „Schiffe versenken“ (spiel-schiffe.js).
+   Eingebaut: „Zellen-Sprint“ (hier), „Schiffe versenken“ (spiel-schiffe.js), „Sudoku“ (spiel-sudoku.js),
+   „Zahlen verschmelzen“ (spiel-verschmelzen.js).
    Zellen-Sprint: Die gelbe Zelle rennt über das Tabellenblatt, springt über Fehlermeldungen und sammelt ✔.
    Ohne Ton. Das Tempo steigt nur bis zu einer Obergrenze (schnelles Gitter flimmert auf Schulbildschirmen).
    Ist die Zeit um, gibt es neue Zeit nur, wenn man den Lernblock noch einmal durcharbeitet:
