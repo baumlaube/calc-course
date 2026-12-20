@@ -745,3 +745,27 @@ details.woerter td { text-align: start; }
 .dw-seite input { width: 18px; height: 18px; accent-color: var(--accent); }
 .dw .btn-row { margin-top: 10px; }
 @media (max-width: 640px) { .dw { grid-template-columns: 1fr; } }
+
+/* Formular mit Blattschutz (WiK 07): Formel-Zellen grau, Schlösser, Fenster wie in Calc */
+.mc-grid td.formel { background: var(--surface-2); color: var(--muted); font-style: italic; }
+.mc-grid td.schloss::after, .mc-grid td.offen::after { position: absolute; right: 2px; top: 1px; font-size: 11px; line-height: 1; font-style: normal; }
+.mc-grid td.schloss::after { content: "🔒"; opacity: .45; }
+.mc-grid td.offen::after { content: "🔓"; font-size: 14px; }
+.mc-grid td.offen { box-shadow: inset 0 0 0 3px var(--basis); }
+.schutz-grid td { min-width: 64px; }
+.schutz-grid td:focus-visible { outline: 3px solid var(--accent); outline-offset: -3px; }
+.schutz-grid.zu td { cursor: default; }
+.schutz-grid.zu td.schloss { background-image: linear-gradient(rgba(120, 120, 120, .12), rgba(120, 120, 120, .12)); }
+.start-calc { position: relative; }
+.anim-calc.geschuetzt .mc-grid { box-shadow: 0 0 0 3px var(--navy); }
+.calc-dlg { position: absolute; z-index: 5; left: 50%; top: 50%; transform: translate(-50%, -50%); width: max-content; max-width: 92%;
+  background: var(--surface); color: var(--text); border: 1px solid var(--line); border-radius: 10px; box-shadow: 0 8px 28px rgba(0, 0, 0, .3); font-size: 14px; text-align: left; }
+.calc-dlg .t { padding: 6px 12px; background: var(--surface-2); font-weight: 700; border-bottom: 1px solid var(--line); border-radius: 10px 10px 0 0; }
+.calc-dlg .b { padding: 10px 14px; white-space: normal; }
+.calc-dlg .b > div { padding: 2px 0; }
+.calc-dlg .cb.aus { color: var(--muted); }
+.calc-dlg .cb.neu { font-weight: 700; color: var(--accent); }
+.calc-dlg .kw span { display: inline-block; width: 110px; height: 1.2em; border: 1px solid var(--line); border-radius: 4px; vertical-align: middle; }
+.calc-dlg .ok { text-align: right; padding: 0 12px 10px; }
+.calc-dlg .ok span { display: inline-block; border: 1px solid var(--line); border-radius: 6px; padding: 2px 16px; background: var(--surface-2); }
+.calc-dlg.meldung .b::before { content: "⚠ "; color: #c62828; font-weight: 700; }

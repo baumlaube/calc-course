@@ -1,0 +1,529 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Formular mit Blattschutz · Calc-Kurs WiK</title>
+<meta name="description" content="WiK, Klasse 10: Ein Formular in LibreOffice Calc bauen und schützen – Eingabefelder entsperren, Tabelle schützen, mit Gültigkeit nur passende Werte zulassen und Auswahllisten anlegen. Am Beispiel einer Stundenzettel-Vorlage, eines Busvergleichs und einer Hoodie-Bestellung.">
+<link rel="canonical" href="https://calc.herrseibert.de/wik/07-formular-blattschutz.html">
+<!-- vorschau -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Calc-Kurs">
+<meta property="og:locale" content="de_DE">
+<meta property="og:url" content="https://calc.herrseibert.de/wik/07-formular-blattschutz.html">
+<meta property="og:title" content="Formular mit Blattschutz · Calc-Kurs WiK">
+<meta property="og:description" content="WiK, Klasse 10: Ein Formular in LibreOffice Calc bauen und schützen – Eingabefelder entsperren, Tabelle schützen, mit Gültigkeit nur passende Werte zulassen und Auswahllisten anlegen. Am Beispiel einer Stundenzettel-Vorlage, eines Busvergleichs und einer Hoodie-Bestellung.">
+<meta property="og:image" content="https://calc.herrseibert.de/vorschau.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Calc-Kurs – LibreOffice Calc lernen, mit Sprachhilfe in 13 Sprachen">
+<meta name="twitter:card" content="summary_large_image">
+<!-- /vorschau -->
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/kurs.css?v=67a3c0dc11">
+<script src="../assets/i18n.js?v=2736f656bd" data-page="wik-07-formular-blattschutz" data-langs="de,en,uk,ar,ru,tr,fa,ro,sq,pl,vi,fr,es,bs"></script>
+<script src="../assets/kurs.js?v=beac139c35"></script>
+<script src="../assets/minicalc.js?v=27a434f0ee" defer></script>
+<script src="../assets/wdh.js?v=71bde3b920" defer></script>
+<script src="../assets/register.js?v=df52965537" defer></script>
+<script src="../assets/anim.js?v=9203dfa7db" defer></script>
+<script src="../assets/spiel.js?v=981633c4cf" defer></script>
+<script src="../assets/spiel-schiffe.js?v=fc42d4c791" defer></script>
+<script src="../assets/spiel-sudoku.js?v=914fc420a2" defer></script>
+<script src="../assets/spiel-verschmelzen.js?v=453e41a8ed" defer></script>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../index.html"><img class="logo" src="../favicon.svg" alt="" width="34" height="34"> Calc-Kurs <span>· LibreOffice Calc</span></a>
+    <span class="spacer"></span>
+    <button class="theme-btn" type="button" aria-label="Hell oder dunkel umschalten">◐ Hell/Dunkel</button>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <h1>Formular mit Blattschutz</h1>
+    <div class="meta">
+      <span class="chip">WiK · Klasse 10</span>
+      <span class="chip">⏱ eine Doppelstunde</span>
+      <span class="chip">Vorwissen: Formeln, $ und WENN · Stundenzettel</span>
+    </div>
+  </section>
+
+  <!-- Calc-Wörter: kleine Wortliste (DaZ) -->
+  <details class="card woerter" id="woerter">
+    <summary><span class="t">📖 Calc-Wörter für diesen Baustein</span></summary>
+    <p class="note">Die Wörter links bleiben deutsch. So stehen sie in Calc und in den Aufgaben.</p>
+    <table class="plain">
+      <tbody>
+        <tr><th class="wort" lang="de">das Formular</th><td>ein Blatt zum Ausfüllen: Man trägt etwas in Felder ein, z. B. Name und Zeiten</td></tr>
+        <tr><th class="wort" lang="de">die Vorlage</th><td>ein fertiges Formular. Viele Menschen benutzen es immer wieder.</td></tr>
+        <tr><th class="wort" lang="de">das Eingabefeld</th><td>eine Zelle, in die jemand etwas eintragen soll</td></tr>
+        <tr><th class="wort" lang="de">gesperrt · entsperrt</th><td>gesperrt: Man kann nichts ändern. Entsperrt: Man darf etwas eintragen.</td></tr>
+        <tr><th class="wort" lang="de">der Zellschutz</th><td>ein Register im Fenster „Zellen formatieren“. Dort steht das Häkchen „Geschützt“.</td></tr>
+        <tr><th class="wort" lang="de">Tabelle schützen</th><td>ein Befehl im Menü Extras. Danach kann man gesperrte Zellen nicht mehr ändern.</td></tr>
+        <tr><th class="wort" lang="de">das Kennwort</th><td>ein geheimes Wort, wie ein Passwort. Nur wer es kennt, kann den Schutz aufheben.</td></tr>
+        <tr><th class="wort" lang="de">die Gültigkeit</th><td>eine Regel für eine Zelle: Nur passende Werte sind erlaubt, z. B. ganze Zahlen von 1 bis 50</td></tr>
+        <tr><th class="wort" lang="de">die Auswahlliste</th><td>eine kleine Liste in einer Zelle. Man wählt aus, statt zu tippen, z. B. S, M, L</td></tr>
+        <tr><th class="wort" lang="de">die Fehlermeldung</th><td>ein Fenster mit einem Hinweis: Das war nicht richtig.</td></tr>
+      </tbody>
+    </table>
+  </details>
+
+  <!-- Lernschritte als Register (register.js) -->
+  <div id="lernen">
+  <!-- 1 · Einstieg mit Vorhersage -->
+  <section class="card" id="problem" data-tab="Start" data-wait>
+    <h2><span class="step-no">1</span> Die Vorlage der Eisdiele <span class="chip">3 Min</span></h2>
+    <p class="lead">🍦 Die Chefin der Eisdiele hat einen Stundenzettel gebaut. Ihre Aushilfen tragen dort jede Woche ihre Zeiten ein. Letzte Woche hat jemand in die Formel für die Arbeitszeit getippt – jetzt rechnet sie falsch. Die Chefin wählt darum <strong>Extras → Tabelle schützen …</strong> und klickt OK.</p>
+    <div class="start-calc"><div id="calc1"></div></div>
+    <p><strong>Überleg:</strong> Danach will Deniz in B4 seinen Beginn tippen. Was passiert?</p>
+    <div class="choices" id="predict">
+      <button type="button" class="choice" data-v="geht">Es geht – B4 ist ja ein gelbes Eingabefeld.</button>
+      <button type="button" class="choice" data-v="gesperrt">Calc lässt Deniz nicht tippen.</button>
+      <button type="button" class="choice" data-v="kennwort">Calc fragt Deniz nach einem Kennwort.</button>
+    </div>
+    <p class="fb" id="fb1" aria-live="polite"></p>
+    <p class="note">🏁 Heute baust du Formulare, die man ausfüllen, aber nicht kaputt machen kann. Am Ende des Lernblocks wartet ein Minispiel auf dich.</p>
+  </section>
+
+  <!-- 2 · Weißt du noch? -->
+  <section class="card wdh" id="wdh" data-tab="Weißt du noch?" data-wait>
+    <h2><span class="step-no">2</span> 🧠 Weißt du noch? <span class="chip">3 Min</span></h2>
+    <p class="lead">Drei kurze Aufgaben zu dem, was du heute brauchst. Erst selbst überlegen, dann nachsehen.</p>
+    <div id="wdh-box"></div>
+  </section>
+
+  <!-- 3 · Erklärung als Animation -->
+  <section class="card" id="erklaerung" data-tab="Zellen schützen" data-wait>
+    <h2><span class="step-no">3</span> So schützt die Chefin ihre Vorlage <span class="chip">8 Min</span></h2>
+    <div id="anim1"></div>
+    <div class="rule">① Eingabefelder <strong>entsperren</strong> · ② Tabelle <strong>schützen</strong> · ③ <strong>testen</strong></div>
+    <div class="tbl-scroll">
+      <table class="plain">
+        <thead><tr><th>Du willst …</th><th>So geht es in Calc</th></tr></thead>
+        <tbody>
+          <tr><td>Eingabefelder entsperren</td><td>Felder markieren (mehrere mit Strg) → Rechtsklick → Zellen formatieren … → Register <strong>Zellschutz</strong> → Häkchen bei „Geschützt“ weg</td></tr>
+          <tr><td>das Blatt schützen</td><td><strong>Extras → Tabelle schützen …</strong> → OK. Kennwort: in der Schule leer lassen.</td></tr>
+          <tr><td>wieder etwas ändern</td><td>Extras → Tabelle schützen … noch einmal anklicken – der Schutz ist weg. Danach wieder schützen.</td></tr>
+          <tr><td>nur passende Werte zulassen</td><td><strong>Daten → Gültigkeit …</strong> → Zulassen: z. B. Ganze Zahl, Uhrzeit oder Liste. Register Fehlermeldung: Häkchen, Aktion „Anhalten“, eigener Text.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <h3 class="sub">Fallen</h3>
+    <div class="tbl-scroll">
+      <table class="plain">
+        <thead><tr><th>Wenn …</th><th>passiert das:</th><th>So ist es richtig</th></tr></thead>
+        <tbody>
+          <tr><td>du schützt, ohne vorher zu entsperren</td><td>✘ Niemand kann etwas eintragen – auch nicht in die gelben Felder.</td><td>Schutz aufheben, Eingabefelder entsperren, wieder schützen</td></tr>
+          <tr><td>du markierst alles und entsperrst</td><td>✘ Auch die Formeln sind offen. Jeder kann sie überschreiben.</td><td>nur die Eingabefelder markieren (mit Strg)</td></tr>
+          <tr><td>du willst auf dem geschützten Blatt eine Formel ändern</td><td>✘ Geht nicht – auch nicht für dich.</td><td>Schutz kurz aufheben, ändern, wieder schützen</td></tr>
+          <tr><td>du vergisst das Kennwort</td><td>✘ Du kommst nicht mehr an die Formeln.</td><td>In der Schule ohne Kennwort. Im Büro: aufschreiben und sicher aufheben.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="wissen" id="gut-zu-wissen">
+      <h3 class="sub">💡 Gut zu wissen: Formulare gibt es überall</h3>
+      <ul>
+        <li>Online-Bestellung, Bewerbung, Antrag: Überall gibt es Felder zum Ausfüllen. Alles andere kannst du nicht ändern.</li>
+        <li>„Bitte eine gültige Postleitzahl eingeben“ – das ist dieselbe Idee wie die <strong>Gültigkeit</strong> in Calc.</li>
+        <li>Blattschutz ist kein Tresor. Er schützt vor Versehen. Wer sich gut auskennt, kann ihn entfernen. Echte Geheimnisse gehören nicht in eine Tabelle, die du weitergibst.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 4 · Training -->
+  <section class="card" id="training" data-tab="Training" data-wait>
+    <h2><span class="step-no">4</span> Training: Welche Zellen entsperren? <span class="chip">6 Min</span></h2>
+    <p class="lead">💪 Vier Formulare. Am Anfang ist jede Zelle gesperrt 🔒. Klick die Zellen an, die jemand ausfüllen soll – sie werden entsperrt 🔓. Dann: <strong>Tabelle schützen</strong>.</p>
+    <div id="schutz"></div>
+    <p class="fb" id="fb2" aria-live="polite"></p>
+  </section>
+
+  <!-- 5 · Kurz-Check -->
+  <section class="card" id="check" data-tab="Kurz-Check" data-wait>
+    <h2><span class="step-no">5</span> Kurz-Check <span class="chip">3 Min</span></h2>
+    <p class="lead">Vier Fragen. Hast du es verstanden? Dann wartet das Minispiel.</p>
+    <div id="quiz"></div>
+  </section>
+
+  <!-- ★ · Belohnung -->
+  <section class="card" id="spiel" data-tab="Spiel">
+    <h2><span class="step-no">★</span> Minispiel <span class="chip">5 Min</span></h2>
+    <p class="lead">Geschafft! Du hast <strong>5 Minuten</strong> Spielzeit. Danach geht es in Calc weiter.</p>
+    <div id="spiel1"></div>
+  </section>
+  </div>
+
+  <!-- 6 · In Calc -->
+  <section class="card calc-block" id="ueben">
+    <h2><span class="step-no">6</span> Jetzt in LibreOffice Calc <span class="chip">45 Min</span></h2>
+    <p class="lead">Jede Aufgabe ist eine eigene Datei. Oben in der Datei steht <strong>✔ FERTIG!</strong>, wenn alles stimmt. Zeig es deiner Lehrkraft.</p>
+    <p class="note">Die Kontrolle merkt den Zellschutz erst, wenn du etwas in die Zelle tippst. Zeigt sie „noch geschützt“, obwohl du entsperrt hast: Tipp den Wert einfach noch einmal.</p>
+    <h3 class="sub"><span class="badge basis">Pflicht</span> Das machen alle</h3>
+    <div class="dl">
+      <a href="../downloads/w07-formular-blattschutz-1.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Aufgabe 1 · Die Vorlage der Eisdiele</strong><small>w07-formular-blattschutz-1.ods</small></span>
+      </a>
+      <a class="sol" href="../downloads/w07-formular-blattschutz-1-LOESUNG.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Lösung</strong><small>Erst selbst probieren, dann vergleichen!</small></span>
+      </a>
+    </div>
+    <div class="dl">
+      <a href="../downloads/w07-formular-blattschutz-2.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Aufgabe 2 · Welcher Bus ist günstiger?</strong><small>w07-formular-blattschutz-2.ods</small></span>
+      </a>
+      <a class="sol" href="../downloads/w07-formular-blattschutz-2-LOESUNG.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Lösung</strong><small>Erst selbst probieren, dann vergleichen!</small></span>
+      </a>
+    </div>
+    <h3 class="sub"><span class="badge plus">Plus</span> Nur wenn du mit Pflicht fertig bist</h3>
+    <div class="dl plus">
+      <a href="../downloads/w07-formular-blattschutz-3.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Aufgabe 3 · Sammelbestellung Hoodies</strong><small>w07-formular-blattschutz-3.ods</small></span>
+      </a>
+      <a class="sol" href="../downloads/w07-formular-blattschutz-3-LOESUNG.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Lösung</strong><small>Erst selbst probieren, dann vergleichen!</small></span>
+      </a>
+    </div>
+    <div class="frei-box" id="freiwillig">
+      <h3 class="frei-titel"><span class="badge expedition">Freiwillig</span> Für alle, die mehr wollen</h3>
+      <div class="dl frei">
+        <a href="../downloads/w07-formular-blattschutz-expedition.ods" download>
+          <span class="ico" aria-hidden="true">ODS</span>
+          <span><strong>★ Expedition · Die geheime Formel</strong><small>w07-formular-blattschutz-expedition.ods</small></span>
+        </a>
+        <a class="sol" href="../downloads/w07-formular-blattschutz-expedition-LOESUNG.ods" download>
+          <span class="ico" aria-hidden="true">ODS</span>
+          <span><strong>Lösung</strong><small>Erst selbst probieren, dann vergleichen!</small></span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Merke -->
+  <section class="card merke print-keep" id="merke">
+    <h2>Merke (Hefteintrag)</h2>
+    <ul>
+      <li>Jede Zelle ist von Anfang an „Geschützt“. Das wirkt erst, wenn du die Tabelle schützt.</li>
+      <li>Reihenfolge: ① Eingabefelder entsperren (Zellen formatieren … → Zellschutz → Häkchen weg) ② Extras → Tabelle schützen … ③ testen.</li>
+      <li>Entsperrt werden nur die Eingabefelder. Formeln und feste Werte bleiben gesperrt.</li>
+      <li>Auf einem geschützten Blatt meldet Calc: „Geschützte Zellen können nicht geändert werden.“ Ändern: Schutz aufheben, ändern, wieder schützen.</li>
+      <li>Daten → Gültigkeit … lässt nur passende Werte zu, z. B. ganze Zahlen von 1 bis 50 oder eine Auswahlliste.</li>
+      <li>Ein Kennwort schreibst du auf. Blattschutz schützt vor Versehen – er ist kein Tresor.</li>
+    </ul>
+    <div class="btn-row"><button class="btn secondary" type="button" onclick="window.print()">🖨 Merke drucken</button></div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap t">Lernmaterial von <a href="https://herrseibert.de">herrseibert.de</a> · Lizenz <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.de">CC BY-SA 4.0</a> · ohne Tracking, ohne Cookies<br>Erstellt von der KI Claude von Anthropic.</div>
+  <div class="wrap t gh">Fehler gefunden oder eine Idee? → <a href="https://github.com/baumlaube/calc-course">Kurs auf GitHub</a></div>
+  <div class="wrap legal"><a href="../impressum.html">Impressum</a> · <a href="../datenschutz.html">Datenschutz</a></div>
+</footer>
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const { feedback, kurzCheck } = window.Kurs;
+  const T = (x) => (window.T ? window.T(x) : x);
+  const MELDUNG = "Geschützte Zellen können nicht geändert werden.";
+
+  /** Ein Fenster wie in Calc über einer Tabelle (Texte bleiben deutsch wie in Calc). */
+  function fenster(host, titel, inhalt, cls = "") {
+    host.querySelectorAll(".calc-dlg").forEach((x) => x.remove());
+    const d = document.createElement("div");
+    d.className = "calc-dlg " + cls;
+    d.setAttribute("role", "dialog");
+    d.innerHTML = `<div class="t">${titel}</div><div class="b">${inhalt}</div><div class="ok"><span>OK</span></div>`;
+    host.appendChild(d);
+    return d;
+  }
+  const zu = (host) => host.querySelectorAll(".calc-dlg").forEach((x) => x.remove());
+
+  /* ---------- Stundenzettel-Vorlage (Start und Animation) ---------- */
+  const VORLAGE = {
+    A1: "Name", A2: "Stundenlohn", B2: 12,
+    A3: "Tag", B3: "Beginn", C3: "Ende", D3: "Pause", E3: "Arbeitszeit",
+    A4: "Mo", E4: "=C4-B4-D4", A5: "Di", E5: "=C5-B5-D5" };
+  const EINGABE = ["B1", "B4", "C4", "D4", "B5", "C5", "D5"];
+  const V_STIL = { A1: "label", A2: "label", B2: "fix", E4: "formel", E5: "formel" };
+  "ABCDE".split("").forEach((c) => { V_STIL[c + "3"] = "head"; });
+  EINGABE.forEach((a) => { V_STIL[a] = "input"; });
+  const V_FMT = { B2: "eur", B: "code:HH:MM", C: "code:HH:MM", D: "code:HH:MM", E: "code:HH:MM" };
+
+  /* ---------- 1 · Start: alles gesperrt ---------- */
+  const c1 = new MiniCalc(document.getElementById("calc1"), {
+    cols: 5, rows: 5, editable: [], cells: VORLAGE, styles: Object.assign({}, V_STIL), formats: V_FMT, select: "B4" });
+  const host1 = document.querySelector(".start-calc");
+  const fb1 = document.getElementById("fb1");
+  const predict = document.getElementById("predict");
+  predict.addEventListener("click", (ev) => {
+    const b = ev.target.closest(".choice");
+    if (!b || b.disabled) return;
+    predict.querySelectorAll(".choice").forEach((x) => { x.disabled = true; });
+    predict.querySelector('[data-v="gesperrt"]').classList.add("right");
+    const ok = b.dataset.v === "gesperrt";
+    if (!ok) b.classList.add("wrong");
+    c1.select("B4", false);
+    fenster(host1, "LibreOffice Calc", MELDUNG, "meldung");
+    Register.done("problem");
+    feedback(fb1, (ok ? T("✔ Genau!") + " " : "") +
+      T("Calc meldet: <em>„Geschützte Zellen können nicht geändert werden.“</em> Auch die gelben Felder sind gesperrt.") + " " +
+      T("Jede Zelle ist in Calc von Anfang an „Geschützt“ – man sieht es nur nicht. Die Chefin hätte die Eingabefelder zuerst entsperren müssen. Wie, das siehst du gleich."),
+      ok ? "ok" : "hint");
+  });
+
+  /* ---------- 3 · Erklär-Animation ---------- */
+  const ALLE = [];
+  for (const c of "ABCDE") for (let r = 1; r <= 5; r++) ALLE.push(c + r);
+  const animEl = document.getElementById("anim1");
+  const host = () => animEl.querySelector(".anim-calc");
+  /** Schloss-Symbole: zu = 🔒, auf = 🔓 (bleibt auch beim Neuzeichnen der Tabelle). */
+  const schloss = (h, list, art) => list.forEach((a) => {
+    const st = (h.c.o.styles[a] || "").replace(/\s*(schloss|offen)\b/g, "");
+    h.c.o.styles[a] = (st + " " + art).trim();
+    const td = h.c.tds[a];
+    if (td) { td.classList.remove("schloss", "offen"); td.classList.add(art); }
+  });
+  Anim(animEl, {
+    calc: { cols: 5, rows: 5, cells: VORLAGE, styles: V_STIL, formats: V_FMT, select: "B1" },
+    intro: "So sieht die Vorlage aus. Gelb: Hier trägt man etwas ein. Grau: Formeln. Blau: Das bestimmt die Chefin. Klick auf Start.",
+    steps: [
+      { say: "Jede Zelle hat ein Schloss 🔒 – von Anfang an. Man sieht es nur nicht. Es wirkt erst, wenn das Blatt geschützt ist.",
+        run: async (h) => { zu(host()); host().classList.remove("geschuetzt"); schloss(h, ALLE, "schloss"); h.flash(ALLE); await h.wait(500); } },
+      { say: "① Die Chefin markiert die gelben Felder: B1 und B4:D5 (mit Strg). Dann Rechtsklick → Zellen formatieren …",
+        run: async (h) => { zu(host()); h.mark(EINGABE); h.select("B1"); await h.wait(400); } },
+      { say: "Register <strong>Zellschutz</strong>: Sie nimmt das Häkchen bei „Geschützt“ weg und klickt OK.", knopf: "✎ Häkchen weg ▶",
+        run: async (h) => {
+          const d = fenster(host(), "Zellen formatieren · Zellschutz", '<div class="cb">☑ Geschützt</div><div class="cb aus">☐ Formel ausblenden</div><div class="cb aus">☐ Alles ausblenden</div>');
+          await h.wait(900);
+          d.querySelector(".cb").textContent = "☐ Geschützt";
+          d.querySelector(".cb").classList.add("neu");
+          await h.wait(900);
+          zu(host());
+          schloss(h, EINGABE, "offen");
+          h.flash(EINGABE);
+          await h.wait(400);
+        } },
+      { say: "② Jetzt <strong>Extras → Tabelle schützen …</strong> Ein Kennwort braucht sie nicht. OK.",
+        run: async (h) => {
+          fenster(host(), "Tabelle schützen", '<div class="cb">☑ Diese Tabelle und die Inhalte geschützter Zellen schützen</div><div class="kw">Kennwort: <span></span></div>');
+          await h.wait(1200);
+          zu(host());
+          host().classList.add("geschuetzt");
+          await h.wait(300);
+        } },
+      { say: "③ Test: Deniz tippt in die Formel E4 eine Zahl …",
+        run: async (h) => { h.select("E4"); h.mark(["E4"]); await h.wait(500); fenster(host(), "LibreOffice Calc", MELDUNG, "meldung"); } },
+      { say: "✔ Die Formel ist sicher. Aber in die gelben Felder kann Deniz tippen – und die Formel rechnet: 4:30 Stunden.",
+        run: async (h) => { zu(host()); await h.type("B1", "Deniz"); await h.type("B4", "10:00"); await h.type("C4", "15:00"); await h.type("D4", "0:30"); h.flash(["E4"]); } },
+      { say: "Noch besser: <strong>Daten → Gültigkeit …</strong> Zulassen: <strong>Uhrzeit</strong>. Im Register Fehlermeldung schreibt die Chefin einen eigenen Text.",
+        run: async (h) => {
+          h.select("B5"); h.mark(["B5", "C5", "D5"]);
+          fenster(host(), "Gültigkeit", '<div>Zulassen: <b>Uhrzeit</b> · ist zwischen 0:00 und 23:59</div><div class="cb">☑ Bei Eingabe ungültiger Werte Fehlermeldung anzeigen</div><div>Aktion: Anhalten</div>');
+          await h.wait(300);
+        } },
+      { say: "Jetzt tippt jemand <code>9.30</code> mit Punkt – im Stundenzettel ein Fehler. Calc lässt es gar nicht erst in die Zelle. 🎉",
+        run: async (h) => {
+          zu(host());
+          await h.zeile("B5", "9.30");
+          await h.wait(300);
+          fenster(host(), "Falsche Uhrzeit", "Bitte die Uhrzeit mit Doppelpunkt tippen, z. B. 9:30.", "meldung");
+          h.c.input.value = "";
+        } },
+    ],
+    onDone: () => Register.done("erklaerung"),
+  });
+
+  /* ---------- 4 · Training: Welche Zellen entsperren? ---------- */
+  // Typ: k = Beschriftung, h = Spaltenkopf, e = Eingabefeld, f = fester Wert, r = Formel (Rechnung)
+  const FORMULARE = [
+    { titel: "Stundenzettel der Eisdiele", story: "Die Aushilfen tragen ihren Namen und ihre Zeiten ein. Den Stundenlohn bestimmt die Chefin.",
+      cols: 5, rows: 5, cells: {
+        A1: ["Name", "k"], B1: ["", "e"], A2: ["Stundenlohn", "k"], B2: ["12,00 €", "f"],
+        A3: ["Tag", "h"], B3: ["Beginn", "h"], C3: ["Ende", "h"], D3: ["Pause", "h"], E3: ["Arbeitszeit", "h"],
+        A4: ["Mo", "k"], B4: ["", "e"], C4: ["", "e"], D4: ["", "e"], E4: ["=C4-B4-D4", "r"],
+        A5: ["Di", "k"], B5: ["", "e"], C5: ["", "e"], D5: ["", "e"], E5: ["=C5-B5-D5", "r"] } },
+    { titel: "Welcher Bus ist günstiger?", story: "Jeder darf Kilometer und Personen ändern und vergleichen. Die Preise der Busfirmen stehen fest.",
+      cols: 4, rows: 7, cells: {
+        A1: ["Kilometer", "k"], B1: ["580", "e"], A2: ["Personen", "k"], B2: ["44", "e"],
+        A4: ["Busfirma", "h"], B4: ["Grundpreis", "h"], C4: ["je km", "h"], D4: ["Gesamtpreis", "h"],
+        A5: ["Huber", "k"], B5: ["250,00 €", "f"], C5: ["1,20 €", "f"], D5: ["=B5+C5*$B$1", "r"],
+        A6: ["Kaya", "k"], B6: ["0,00 €", "f"], C6: ["2,00 €", "f"], D6: ["=B6+C6*$B$1", "r"],
+        A7: ["Günstiger", "k"], B7: ["=WENN(D5<D6;A5;A6)", "r"] } },
+    { titel: "Hoodie-Bestellung", story: "Jeder trägt Name, Größe und Anzahl ein. Den Preis legt die Schülerfirma fest.",
+      cols: 4, rows: 5, cells: {
+        A1: ["Preis", "k"], B1: ["25,00 €", "f"],
+        A3: ["Name", "h"], B3: ["Größe", "h"], C3: ["Anzahl", "h"], D3: ["Gesamt", "h"],
+        A4: ["Lea", "e"], B4: ["XL", "e"], C4: ["2", "e"], D4: ["=C4*$B$1", "r"],
+        A5: ["", "e"], B5: ["", "e"], C5: ["", "e"], D5: ["=C5*$B$1", "r"] } },
+    { titel: "Anmeldung zum Wandertag", story: "Jeder trägt seinen Namen ein und ob er mit dem Bus fährt (ja/nein). Den Fahrpreis und die Summe macht die Lehrkraft.",
+      cols: 3, rows: 7, cells: {
+        A1: ["Busfahrt", "k"], B1: ["8,00 €", "f"],
+        A3: ["Name", "h"], B3: ["Bus?", "h"], C3: ["Kosten", "h"],
+        A4: ["Mia", "e"], B4: ["ja", "e"], C4: ['=WENN(B4="ja";$B$1;0)', "r"],
+        A5: ["", "e"], B5: ["", "e"], C5: ['=WENN(B5="ja";$B$1;0)', "r"],
+        A7: ["Summe", "k"], C7: ["=SUMME(C4:C5)", "r"] } },
+  ];
+  const sch = document.getElementById("schutz");
+  const fb2 = document.getElementById("fb2");
+  let runde = 0, fertig = false;
+  const colName = (n) => String.fromCharCode(64 + n);
+  function zeige() {
+    const f = FORMULARE[runde];
+    let html = `<p class="wdh-step">${T(`Formular ${runde + 1} von ${FORMULARE.length}`)}: <strong>${T(f.titel)}</strong></p>` +
+      `<p class="wdh-q">${T(f.story)}</p><div class="tbl-scroll"><table class="mc-grid schutz-grid"><thead><tr><th></th>`;
+    for (let c = 1; c <= f.cols; c++) html += `<th scope="col">${colName(c)}</th>`;
+    html += "</tr></thead><tbody>";
+    for (let r = 1; r <= f.rows; r++) {
+      html += `<tr><th scope="row">${r}</th>`;
+      for (let c = 1; c <= f.cols; c++) {
+        const a = colName(c) + r, z = f.cells[a];
+        if (!z) { html += `<td data-a="${a}" class="leer schloss" tabindex="0" role="button" aria-pressed="false"></td>`; continue; }
+        const [v, typ] = z;
+        const cls = { k: "label", h: "head", e: "", f: "fix", r: "formel" }[typ];
+        html += `<td data-a="${a}" class="${cls} schloss" tabindex="0" role="button" aria-pressed="false">${v.replace(/</g, "&lt;")}</td>`;
+      }
+      html += "</tr>";
+    }
+    html += `</tbody></table></div><div class="btn-row"><button type="button" class="btn" id="scOk">🔒 ${T("Tabelle schützen")}</button>` +
+      `<button type="button" class="btn" id="scWeiter" hidden>${T("Nächstes Formular ▶")}</button></div>`;
+    sch.innerHTML = html;
+    fb2.classList.remove("show");
+    sch.querySelector("#scOk").addEventListener("click", pruefe);
+    sch.querySelector("#scWeiter").addEventListener("click", () => { runde = Math.min(runde + 1, FORMULARE.length - 1); zeige(); });
+  }
+  function umschalten(td) {
+    if (sch.querySelector(".schutz-grid.zu")) return;
+    const auf = td.classList.toggle("offen");
+    td.classList.toggle("schloss", !auf);
+    td.setAttribute("aria-pressed", String(auf));
+    fb2.classList.remove("show");
+  }
+  sch.addEventListener("click", (ev) => { const td = ev.target.closest(".schutz-grid td"); if (td) umschalten(td); });
+  sch.addEventListener("keydown", (ev) => {
+    const td = ev.target.closest(".schutz-grid td");
+    if (td && (ev.key === "Enter" || ev.key === " ")) { ev.preventDefault(); umschalten(td); }
+  });
+  function pruefe() {
+    const f = FORMULARE[runde];
+    const offen = new Set([...sch.querySelectorAll(".schutz-grid td.offen")].map((td) => td.dataset.a));
+    const typ = (a) => (f.cells[a] ? f.cells[a][1] : "leer");
+    const fehlt = Object.keys(f.cells).filter((a) => typ(a) === "e" && !offen.has(a));
+    const zuviel = [...offen].filter((a) => typ(a) !== "e");
+    sch.querySelectorAll(".schutz-grid td").forEach((td) => td.classList.remove("problem"));
+    if (!fehlt.length && !zuviel.length) {
+      sch.querySelector(".schutz-grid").classList.add("zu");
+      sch.querySelector("#scOk").disabled = true;
+      const msg = T("✔ Richtig! Entsperrt sind nur die Eingabefelder. Beschriftungen, feste Werte und Formeln bleiben gesperrt.");
+      if (runde < FORMULARE.length - 1) { feedback(fb2, msg, "ok"); const w = sch.querySelector("#scWeiter"); w.hidden = false; w.focus(); }
+      else {
+        feedback(fb2, msg + "<br>" + T("🏆 Alle vier Formulare geschützt! Du weißt, welche Zellen man entsperrt."), "ok");
+        if (!fertig) { fertig = true; Register.done("training"); }
+      }
+      return;
+    }
+    const a = fehlt[0] || zuviel[0];
+    sch.querySelector(`td[data-a="${a}"]`).classList.add("problem");
+    const t = typ(a);
+    let hint;
+    if (fehlt.length) hint = T(`${a} ist ein Eingabefeld – hier soll jemand etwas eintragen. Entsperr es.`);
+    else if (t === "r") hint = T(`${a} ist eine Formel. Wer dort tippt, macht sie kaputt. Lass sie gesperrt.`);
+    else if (t === "f") hint = T(`${a} ist ein fester Wert. Den bestimmt nicht, wer das Formular ausfüllt. Lass ihn gesperrt.`);
+    else if (t === "k" || t === "h") hint = T(`${a} ist eine Beschriftung. Die muss niemand ändern. Lass sie gesperrt.`);
+    else hint = T(`${a} ist leer und gehört nicht zum Formular. Lass sie gesperrt.`);
+    const rest = fehlt.length + zuviel.length - 1;
+    feedback(fb2, "✘ " + hint + (rest === 1 ? " " + T("Noch eine weitere Zelle stimmt nicht.") : rest > 1 ? " " + T(`Noch ${rest} weitere Zellen stimmen nicht.`) : ""), "hint");
+  }
+  zeige();
+
+  /* ---------- 5 · Kurz-Check ---------- */
+  const fragen = [
+    { q: "Du hast noch nichts eingestellt und wählst Extras → Tabelle schützen … Welche Zellen sind jetzt gesperrt?",
+      options: ["alle Zellen", "nur die Formeln", "keine Zelle"], right: 0,
+      why: "Jede Zelle ist von Anfang an „Geschützt“. Der Blattschutz sperrt sie alle.",
+      miss: [null, "Calc weiß nicht von selbst, was eine Eingabe ist. Ohne Entsperren ist alles gesperrt.", "Doch: Von Anfang an hat jede Zelle das Häkchen „Geschützt“."] },
+    { q: "In welcher Reihenfolge baust du ein geschütztes Formular?",
+      options: ["Eingabefelder entsperren, dann Tabelle schützen", "Tabelle schützen, dann Eingabefelder entsperren", "Formeln sperren, dann speichern"], right: 0,
+      why: "Erst entsperren, dann schützen. Auf einem geschützten Blatt kannst du den Zellschutz nicht mehr ändern.",
+      miss: [null, "Auf einem geschützten Blatt kannst du nichts mehr einstellen. Erst entsperren!", "Die Formeln sind schon gesperrt. Ohne „Tabelle schützen“ wirkt das aber nicht."] },
+    { q: "Wo nimmst du das Häkchen bei „Geschützt“ weg?",
+      options: ["Zellen formatieren … → Zellschutz", "Extras → Tabelle schützen …", "Daten → Gültigkeit …"], right: 0,
+      why: "Rechtsklick → Zellen formatieren … → Register Zellschutz.",
+      miss: [null, "Damit schützt du das ganze Blatt. Das Häkchen für einzelne Zellen ist im Fenster Zellen formatieren.", "Gültigkeit legt fest, welche Werte erlaubt sind – nicht den Schutz."] },
+    { q: "Welche Zellen entsperrst du in einem Stundenzettel?",
+      options: ["Beginn, Ende und Pause", "Arbeitszeit und Lohn", "den Stundenlohn"], right: 0,
+      why: "Entsperrt werden nur die Eingabefelder. Die Aushilfen tragen ihre Zeiten ein.",
+      miss: [null, "Das sind Formeln. Sie sollen gesperrt bleiben, damit niemand sie überschreibt.", "Den Stundenlohn bestimmt die Chefin. Er bleibt gesperrt."] },
+    { q: "Das Blatt ist geschützt. Jemand tippt in eine Formel. Was passiert?",
+      options: ["Calc meldet: Geschützte Zellen können nicht geändert werden.", "Die Formel wird überschrieben.", "Calc fragt nach einem neuen Kennwort."], right: 0,
+      why: "Gesperrte Zellen kann niemand ändern, solange das Blatt geschützt ist.",
+      miss: [null, "Genau das verhindert der Blattschutz.", "Calc fragt nur beim Aufheben des Schutzes nach dem Kennwort – wenn es eins gibt."] },
+    { q: "Die Größen S bis XXL sollen nur ausgewählt werden – nicht getippt. Was nimmst du?",
+      options: ["Daten → Gültigkeit … → Liste", "Bedingte Formatierung", "Tabelle schützen"], right: 0,
+      why: "Mit Gültigkeit „Liste“ bekommt die Zelle eine Auswahlliste.",
+      miss: [null, "Bedingte Formatierung färbt Zellen – sie verhindert keine falschen Werte.", "Der Schutz sperrt Zellen. Eine Auswahlliste macht die Gültigkeit."] },
+    { q: "In B6 dürfen nur ganze Zahlen von 1 bis 50 stehen. Was hilft?",
+      options: ["Gültigkeit: Ganze Zahl zwischen 1 und 50", "Format: Zahl ohne Nachkommastellen", "B6 sperren"], right: 0,
+      why: "Die Gültigkeit lässt nur passende Werte in die Zelle.",
+      miss: [null, "Das Format ändert nur das Aussehen. 60 oder 2,5 kann man trotzdem tippen.", "Dann kann niemand mehr etwas in B6 eintragen."] },
+    { q: "Du schützt ein Blatt mit Kennwort. Was ist wichtig?",
+      options: ["Kennwort aufschreiben und sicher aufheben", "Das Kennwort in eine Zelle schreiben", "Ein Kennwort ist immer Pflicht"], right: 0,
+      why: "Ohne Kennwort kommst du nicht mehr an die gesperrten Zellen.",
+      miss: [null, "Dann kann es jeder lesen.", "Ein Kennwort ist freiwillig. In der Schule lässt du es leer."] },
+    { q: "Die Chefin will den Stundenlohn ändern. Das Blatt ist geschützt. Was tut sie?",
+      options: ["Schutz aufheben, ändern, wieder schützen", "Eine neue Datei anlegen", "Den Lohn in eine andere Zelle tippen"], right: 0,
+      why: "Extras → Tabelle schützen … nimmt den Schutz weg. Nach dem Ändern schützt sie wieder.",
+      miss: [null, "Das ist viel zu viel Arbeit.", "Dann rechnen die Formeln weiter mit dem alten Lohn."] },
+    { q: "Ist ein Blatt mit Kennwort ein sicherer Tresor für Geheimnisse?",
+      options: ["Nein – Blattschutz schützt vor Versehen", "Ja, mit Kennwort ganz sicher", "Ja, wenn die Formeln grau sind"], right: 0,
+      why: "Wer sich gut auskennt, kann den Schutz entfernen. Echte Geheimnisse gehören nicht in eine Datei, die du weitergibst.",
+      miss: [null, "Der Schutz hilft gegen Versehen, nicht gegen Profis.", "Die Farbe schützt gar nichts."] },
+  ];
+  // Kurz-Check: zufällige Runden aus allen Fragen
+  kurzCheck(document.getElementById("quiz"), fragen, { onDone: () => Register.done("check") });
+  Spiel(document.getElementById("spiel1"), { key: "w07", minuten: 5, nachfuellen: "check", after: "ueben", fragen });
+});
+</script>
+<script>
+/* 2 · Weißt du noch? – WENN, $ und Uhrzeit */
+document.addEventListener("DOMContentLoaded", () => {
+  Wdh(document.getElementById("wdh-box"), [
+    { type: "tippen", from: "aus Klasse 9", href: "../k9/03-wenn.html",
+      q: "Welcher Bus ist günstiger? Schreib in B4 mit WENN: Ist B1 kleiner als B2, dann „Huber“, sonst „Kaya“.",
+      table: { cols: 2, rows: 4, cells: { A1: "Huber", B1: 430, A2: "Kaya", B2: 300, A4: "Günstiger" },
+        styles: { A4: "label" }, formats: { B1: "eur", B2: "eur" } },
+      cell: "B4", solution: "=WENN(B1<B2;\"Huber\";\"Kaya\")",
+      check: Wdh.checks.wenn({ cell: "B1", at: "B4", cases: [[430, "Kaya"], [200, "Huber"]] }),
+      why: "<code>=WENN(B1&lt;B2;\"Huber\";\"Kaya\")</code> – Text steht in Anführungszeichen." },
+    { type: "wahl", from: "aus Klasse 8", href: "../k8/05-absolute-bezuege.html",
+      q: "Die Kilometer stehen in B1. In D5 steht <code>=B5+C5*B1</code>. Du ziehst D5 nach unten. Was steht in D6?",
+      options: ["<code>=B6+C6*B2</code>", "<code>=B6+C6*B1</code>", "<code>=B5+C5*B1</code>"], right: 0,
+      why: "Ohne $ wandert jeder Bezug mit: Aus B1 wird B2 – dort stehen keine Kilometer. Darum schreibst du <code>=B5+C5*$B$1</code>.",
+      miss: [null, "B1 bliebe nur mit $ fest: <code>$B$1</code>. Ohne $ wandert auch B1 mit.", "Beim Ziehen wandern Bezüge ohne $ mit – aus 5 wird 6."] },
+    { type: "wahl", from: "aus dem Stundenzettel", href: "06-stundenzettel.html",
+      q: "Deniz macht 30 Minuten Pause. Was tippt Deniz in die Spalte Pause?",
+      options: ["<code>0:30</code>", "<code>30</code>", "<code>0.30</code>"], right: 0,
+      why: "30 Minuten als Uhrzeit: 0 Stunden und 30 Minuten.",
+      miss: [null, "30 ohne Doppelpunkt sind für Calc 30 Tage.", "Mit Punkt ist es für Calc Text – dann zeigt die Rechnung #WERT!."] },
+  ], { onDone: () => Register.done("wdh") });
+});
+</script>
+<script>
+/* Register erst bauen, wenn alle Übungen fertig aufgebaut sind */
+document.addEventListener("DOMContentLoaded", () => {
+  Register(document.getElementById("lernen"), { key: "w07", after: "ueben", nr: "WiK" });
+});
+</script>
+</body>
+</html>
