@@ -1,0 +1,549 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Werkzeugkiste 8 · Calc-Kurs WiK</title>
+<meta name="description" content="WiK, Klasse 8: Alle Werkzeuge aus Klasse 8 in einem echten Auftrag – richtig eintippen, Formeln, Funktionen, Ausfüllen, das $ als Anker und Diagramme. Mit Diagnose: Was sitzt, was wiederholst du? Am Beispiel einer Klasse, die den Pausenkiosk übernimmt.">
+<link rel="canonical" href="https://calc.herrseibert.de/wik/10-werkzeugkiste-8.html">
+<!-- vorschau -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Calc-Kurs">
+<meta property="og:locale" content="de_DE">
+<meta property="og:url" content="https://calc.herrseibert.de/wik/10-werkzeugkiste-8.html">
+<meta property="og:title" content="Werkzeugkiste 8 · Calc-Kurs WiK">
+<meta property="og:description" content="WiK, Klasse 8: Alle Werkzeuge aus Klasse 8 in einem echten Auftrag – richtig eintippen, Formeln, Funktionen, Ausfüllen, das $ als Anker und Diagramme. Mit Diagnose: Was sitzt, was wiederholst du? Am Beispiel einer Klasse, die den Pausenkiosk übernimmt.">
+<meta property="og:image" content="https://calc.herrseibert.de/vorschau.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Calc-Kurs – LibreOffice Calc lernen, mit Sprachhilfe in 13 Sprachen">
+<meta name="twitter:card" content="summary_large_image">
+<!-- /vorschau -->
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/kurs.css?v=3bc8995d4e">
+<script src="../assets/i18n.js?v=070fe8f71f" data-page="wik-10-werkzeugkiste-8" data-langs="de,en,uk,ar,ru,tr,fa,ro,sq,pl,vi,fr,es,bs"></script>
+<script src="../assets/kurs.js?v=441779d0d2"></script>
+<script src="../assets/minicalc.js?v=27a434f0ee" defer></script>
+<script src="../assets/minichart.js?v=8eed7d4abd" defer></script>
+<script src="../assets/wdh.js?v=71bde3b920" defer></script>
+<script src="../assets/register.js?v=df52965537" defer></script>
+<script src="../assets/anim.js?v=9203dfa7db" defer></script>
+<script src="../assets/spiel.js?v=981633c4cf" defer></script>
+<script src="../assets/spiel-schiffe.js?v=fc42d4c791" defer></script>
+<script src="../assets/spiel-sudoku.js?v=914fc420a2" defer></script>
+<script src="../assets/spiel-verschmelzen.js?v=453e41a8ed" defer></script>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../index.html"><img class="logo" src="../favicon.svg" alt="" width="34" height="34"> Calc-Kurs <span>· LibreOffice Calc</span></a>
+    <span class="spacer"></span>
+    <button class="theme-btn" type="button" aria-label="Hell oder dunkel umschalten">◐ Hell/Dunkel</button>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <h1>Werkzeugkiste 8 – alle Werkzeuge in einem Auftrag</h1>
+    <div class="meta">
+      <span class="chip">WiK · Klasse 8</span>
+      <span class="chip">⏱ eine Doppelstunde</span>
+      <span class="chip">Vorwissen: Klasse 8, Lektion 1–7</span>
+    </div>
+    <p class="note">Alles, was du hier brauchst, kennst du aus Informatik. Neu ist nur die Frage: Welches Werkzeug brauchst du für welchen Auftrag?</p>
+  </section>
+
+  <!-- Calc-Wörter: kleine Wortliste (DaZ) -->
+  <details class="card woerter" id="woerter">
+    <summary><span class="t">📖 Calc-Wörter für diesen Baustein</span></summary>
+    <p class="note">Die Wörter links bleiben deutsch. So stehen sie in Calc und in den Aufgaben.</p>
+    <table class="plain">
+      <tbody>
+        <tr><th class="wort" lang="de">der Pausenkiosk</th><td>ein kleiner Laden in der Schule. In der Pause kann man dort Essen und Getränke kaufen.</td></tr>
+        <tr><th class="wort" lang="de">der Großmarkt</th><td>ein großer Laden für Firmen. Dort kauft der Kiosk viele Sachen auf einmal ein.</td></tr>
+        <tr><th class="wort" lang="de">der Einkauf</th><td>alles, was der Kiosk kauft – und was das kostet</td></tr>
+        <tr><th class="wort" lang="de">pro Tag · pro Woche</th><td>an einem Tag · in einer ganzen Woche</td></tr>
+        <tr><th class="wort" lang="de">der Schultag <small>die Schultage</small></th><td>ein Tag mit Unterricht. Eine normale Woche hat 5 Schultage.</td></tr>
+        <tr><th class="wort" lang="de">der Feiertag</th><td>ein freier Tag, zum Beispiel der 1. Mai. Dann ist keine Schule.</td></tr>
+        <tr><th class="wort" lang="de">der Posten</th><td>eine Zeile in einer Liste, z. B. „Brezel: 90 €“. Der teuerste Posten kostet am meisten.</td></tr>
+        <tr><th class="wort" lang="de">die Einnahmen</th><td>das Geld, das der Kiosk bekommt</td></tr>
+        <tr><th class="wort" lang="de">der Gewinn</th><td>was übrig bleibt: Einnahmen minus Kosten</td></tr>
+        <tr><th class="wort" lang="de">das Werkzeug</th><td>hier: eine Rechenart oder Funktion aus dem Kurs, z. B. SUMME oder das $</td></tr>
+      </tbody>
+    </table>
+  </details>
+
+  <!-- Lernschritte als Register (register.js) -->
+  <div id="lernen">
+  <!-- 1 · Einstieg mit Vorhersage -->
+  <section class="card" id="problem" data-tab="Start" data-wait>
+    <h2><span class="step-no">1</span> 0 Apfelschorle? <span class="chip">3 Min</span></h2>
+    <p class="lead">🥨 Die 8b übernimmt den Pausenkiosk. Jonas plant den ersten Einkauf: Wie viel braucht der Kiosk für eine Woche? Er rechnet <strong>pro Tag · Schultage</strong>. Die Formel in C4 stimmt: 40 · 5 = 200 Brezeln.</p>
+    <div id="calc1"></div>
+    <p><strong>Überleg:</strong> Jonas zieht C4 nach unten bis C6. Was zeigt C5?</p>
+    <div class="choices" id="predict">
+      <button type="button" class="choice" data-v="125">125</button>
+      <button type="button" class="choice" data-v="0">0</button>
+      <button type="button" class="choice" data-v="wert">#WERT!</button>
+    </div>
+    <p class="fb" id="fb1" aria-live="polite"></p>
+    <p class="note">🏁 Heute prüfst du, welche Werkzeuge aus Klasse 8 sitzen. Dann setzt du sie zusammen ein – wie im Büro. Am Ende des Lernblocks wartet ein Minispiel auf dich.</p>
+  </section>
+
+  <!-- 2 · Werkzeugkiste: eine Aufgabe zu jeder Lektion, am Ende die Liste zum Wiederholen -->
+  <section class="card wdh" id="wdh" data-tab="Werkzeugkiste" data-wait>
+    <h2><span class="step-no">2</span> 🧰 Was sitzt? <span class="chip">7 Min</span></h2>
+    <p class="lead">Sieben Aufgaben zu den Lektionen 1 bis 6. Es zählt dein <strong>erster</strong> Versuch. Am Ende siehst du, was du noch wiederholen solltest.</p>
+    <div id="wdh-box"></div>
+  </section>
+
+  <!-- 3 · Erklärung als Animation -->
+  <section class="card" id="erklaerung" data-tab="Alles zusammen" data-wait>
+    <h2><span class="step-no">3</span> Alle Werkzeuge in einer Liste <span class="chip">8 Min</span></h2>
+    <div id="anim1"></div>
+    <div class="rule">Erst fragen: <strong>Was will der Auftrag?</strong> Dann das Werkzeug wählen.</div>
+    <div class="tbl-scroll">
+      <table class="plain">
+        <thead><tr><th>Der Auftrag fragt …</th><th>Werkzeug</th><th>Beispiel</th></tr></thead>
+        <tbody>
+          <tr><td>Ein Preis, eine Menge kommt in die Tabelle</td><td><a href="../k8/01-erste-schritte.html">Richtig eintippen</a></td><td><code>0,45</code> – nur die Zahl, mit Komma</td></tr>
+          <tr><td>Zwei Zellen verrechnen</td><td><a href="../k8/02-erste-formeln.html">Formel</a></td><td><code>=C4*D4</code></td></tr>
+          <tr><td>Ein ganzer Bereich: zusammen, größter, kleinster, Durchschnitt</td><td><a href="../k8/03-funktionen.html">Funktion</a></td><td><code>=SUMME(E4:E7)</code>, <code>=MAX(E4:E7)</code></td></tr>
+          <tr><td>Jede Zeile rechnet gleich</td><td><a href="../k8/04-ausfuellen.html">Ausfüllen</a></td><td>Quadrat unten rechts nach unten ziehen</td></tr>
+          <tr><td>Eine Zelle gilt für alle Zeilen</td><td><a href="../k8/05-absolute-bezuege.html">$ als Anker</a></td><td><code>=B4*$B$1</code></td></tr>
+          <tr><td>Auf einen Blick zeigen</td><td><a href="../k8/06-diagramme.html">Diagramm</a></td><td>Säule vergleicht · Kreis zeigt Anteile · Linie zeigt einen Verlauf</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <h3 class="sub">Fallen</h3>
+    <div class="tbl-scroll">
+      <table class="plain">
+        <thead><tr><th>Wenn …</th><th>passiert das:</th><th>So ist es richtig</th></tr></thead>
+        <tbody>
+          <tr><td>du <code>0.45</code> mit Punkt tippst</td><td>✘ Das ist Text. Calc zeigt <code>#WERT!</code>, wenn es damit rechnet.</td><td><code>0,45</code> mit Komma</td></tr>
+          <tr><td><code>=B4*B1</code> nach unten gezogen</td><td>✘ B1 rutscht mit: B2, B3 … – Calc zeigt 0 oder <code>#WERT!</code></td><td><code>=B4*$B$1</code></td></tr>
+          <tr><td>die 5 in der Formel steht: <code>=B4*5</code></td><td>✘ Ändern sich die Schultage, rechnet die Zeile nicht mit.</td><td>Die 5 steht in B1. In der Formel: <code>$B$1</code></td></tr>
+          <tr><td><code>=SUMME(E4;E7)</code> mit Semikolon</td><td>✘ Calc nimmt nur E4 und E7 – die Mitte fehlt.</td><td><code>=SUMME(E4:E7)</code> – der Doppelpunkt heißt „bis“</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- 4 · Training -->
+  <section class="card" id="training" data-tab="Training" data-wait>
+    <h2><span class="step-no">4</span> Training: Welches Werkzeug – und wie? <span class="chip">7 Min</span></h2>
+    <p class="lead">💪 Die Klasse gibt Jonas acht Aufträge. Erst wählst du das Werkzeug. Dann: Wie genau?</p>
+    <div id="werkzeug"></div>
+    <p class="fb" id="fb2" aria-live="polite"></p>
+  </section>
+
+  <!-- 5 · Kurz-Check -->
+  <section class="card" id="check" data-tab="Kurz-Check" data-wait>
+    <h2><span class="step-no">5</span> Kurz-Check <span class="chip">3 Min</span></h2>
+    <p class="lead">Vier Fragen. Hast du es verstanden? Dann wartet das Minispiel.</p>
+    <div id="quiz"></div>
+  </section>
+
+  <!-- ★ · Belohnung -->
+  <section class="card" id="spiel" data-tab="Spiel">
+    <h2><span class="step-no">★</span> Minispiel <span class="chip">5 Min</span></h2>
+    <p class="lead">Geschafft! Du hast <strong>5 Minuten</strong> Spielzeit. Danach geht es in Calc weiter.</p>
+    <div id="spiel1"></div>
+  </section>
+  </div>
+
+  <!-- 6 · In Calc -->
+  <section class="card calc-block" id="ueben">
+    <h2><span class="step-no">6</span> Jetzt in LibreOffice Calc <span class="chip">40 Min</span></h2>
+    <p class="lead">Jede Aufgabe ist eine eigene Datei. Oben in der Datei steht <strong>✔ FERTIG!</strong>, wenn alles stimmt. Zeig es deiner Lehrkraft.</p>
+    <p class="note" id="luecken" hidden></p>
+    <h3 class="sub"><span class="badge basis">Pflicht</span> Das machen alle</h3>
+    <div class="dl">
+      <a href="../downloads/w10-werkzeugkiste-8-1.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Aufgabe 1 · Die erste Einkaufsliste</strong><small>w10-werkzeugkiste-8-1.ods</small></span>
+      </a>
+      <a class="sol" href="../downloads/w10-werkzeugkiste-8-1-LOESUNG.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Lösung</strong><small>Erst selbst probieren, dann vergleichen!</small></span>
+      </a>
+    </div>
+    <div class="dl">
+      <a href="../downloads/w10-werkzeugkiste-8-2.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Aufgabe 2 · Die Liste vom Vorjahr</strong><small>w10-werkzeugkiste-8-2.ods</small></span>
+      </a>
+      <a class="sol" href="../downloads/w10-werkzeugkiste-8-2-LOESUNG.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Lösung</strong><small>Erst selbst probieren, dann vergleichen!</small></span>
+      </a>
+    </div>
+    <h3 class="sub"><span class="badge plus">Plus</span> Nur wenn du mit Pflicht fertig bist</h3>
+    <div class="dl plus">
+      <a href="../downloads/w10-werkzeugkiste-8-3.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Aufgabe 3 · Die erste Kiosk-Woche</strong><small>w10-werkzeugkiste-8-3.ods</small></span>
+      </a>
+      <a class="sol" href="../downloads/w10-werkzeugkiste-8-3-LOESUNG.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Lösung</strong><small>Erst selbst probieren, dann vergleichen!</small></span>
+      </a>
+    </div>
+    <div class="frei-box" id="freiwillig">
+      <h3 class="frei-titel"><span class="badge expedition">Freiwillig</span> Für alle, die mehr wollen</h3>
+      <div class="dl frei">
+        <a href="../downloads/w10-werkzeugkiste-8-expedition.ods" download>
+          <span class="ico" aria-hidden="true">ODS</span>
+          <span><strong>★ Expedition · Die Preistabelle</strong><small>w10-werkzeugkiste-8-expedition.ods</small></span>
+        </a>
+        <a class="sol" href="../downloads/w10-werkzeugkiste-8-expedition-LOESUNG.ods" download>
+          <span class="ico" aria-hidden="true">ODS</span>
+          <span><strong>Lösung</strong><small>Erst selbst probieren, dann vergleichen!</small></span>
+        </a>
+      </div>
+      <p class="note">Eine einzige Formel für die ganze Tabelle: Das $ hält nur die Spalte oder nur die Zeile fest – <code>$A7</code> und <code>B$6</code>.</p>
+    </div>
+  </section>
+
+  <!-- Merke -->
+  <section class="card merke print-keep" id="merke">
+    <h2>Merke (Hefteintrag)</h2>
+    <ul>
+      <li>Erst fragen: <strong>Was will der Auftrag?</strong> Dann das Werkzeug wählen.</li>
+      <li>Eintippen: nur die Zahl, mit Komma – <code>0,45</code>. Das € kommt über das Format.</li>
+      <li>Zwei Zellen: Formel, z. B. <code>=C4*D4</code>. Keine Zahl in die Formel – nimm die Zellen.</li>
+      <li>Ein ganzer Bereich: Funktion mit Doppelpunkt, z. B. <code>=SUMME(E4:E7)</code> oder <code>=MAX(E4:E7)</code>.</li>
+      <li>Eine Zelle für alle Zeilen (z. B. die Schultage): in der Formel mit <code>$</code>, dann nach unten ziehen.</li>
+      <li>Diagramm: Säule vergleicht · Kreis zeigt Anteile vom Ganzen · Linie zeigt einen Verlauf über die Zeit.</li>
+    </ul>
+    <div class="btn-row"><button class="btn secondary" type="button" onclick="window.print()">🖨 Merke drucken</button></div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap t">Lernmaterial von <a href="https://herrseibert.de">herrseibert.de</a> · Lizenz <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.de">CC BY-SA 4.0</a> · ohne Tracking, ohne Cookies<br>Erstellt von der KI Claude von Anthropic.</div>
+  <div class="wrap t gh">Fehler gefunden oder eine Idee? → <a href="https://github.com/baumlaube/calc-course">Kurs auf GitHub</a></div>
+  <div class="wrap legal"><a href="../impressum.html">Impressum</a> · <a href="../datenschutz.html">Datenschutz</a></div>
+</footer>
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const { feedback, kurzCheck, store } = window.Kurs;
+  const T = (x) => (window.T ? window.T(x) : x);
+
+  /* ---------- 1 · Start: =B4*B1 ohne $ gezogen ---------- */
+  const START = { A1: "Schultage", B1: 5, A3: "Artikel", B3: "pro Tag", C3: "pro Woche",
+    A4: "Brezel", B4: 40, C4: "=B4*B1", A5: "Apfelschorle", B5: 25, A6: "Müsliriegel", B6: 18 };
+  const c1 = new MiniCalc(document.getElementById("calc1"), { cols: 3, rows: 6, cells: START,
+    styles: { A1: "label", B1: "fix", A3: "head", B3: "head", C3: "head" }, select: "C4", decimal: "comma" });
+  const fb1 = document.getElementById("fb1");
+  const predict = document.getElementById("predict");
+  predict.addEventListener("click", (ev) => {
+    const b = ev.target.closest(".choice");
+    if (!b || b.disabled) return;
+    predict.querySelectorAll(".choice").forEach((x) => { x.disabled = true; });
+    predict.querySelector('[data-v="0"]').classList.add("right");
+    const ok = b.dataset.v === "0";
+    if (!ok) b.classList.add("wrong");
+    c1.set("C5", "=B5*B2");
+    c1.set("C6", "=B6*B3");
+    c1.select("C5", false);
+    Register.done("problem");
+    feedback(fb1, (ok ? T("✔ Genau!") + " " : "") +
+      T("C5 zeigt <strong>0</strong>. Beim Ziehen wird aus B1 erst B2, dann B3. B2 ist leer – also 0. In B3 steht „pro Tag“ – mit Text kann Calc nicht rechnen: <code>#WERT!</code>.") + " " +
+      T("Jonas hätte 0 Apfelschorle bestellt. Ein fehlendes $ – und am Montag ist der Kiosk leer. Darum prüfst du jetzt deine Werkzeuge."), ok ? "ok" : "hint");
+  });
+
+  /* ---------- 3 · Erklär-Animation: Jonas baut die Einkaufsliste ---------- */
+  const LISTE = { A1: "Schultage", B1: 5,
+    A3: "Artikel", B3: "pro Tag", C3: "pro Woche", D3: "Preis", E3: "Kosten",
+    A4: "Brezel", B4: 40, D4: 0.45, A5: "Apfelschorle", B5: 25, D5: 0.55,
+    A6: "Müsliriegel", B6: 18, D6: 0.6, A7: "Apfelsaft", B7: 12,
+    A8: "zusammen", A9: "teuerster Posten" };
+  const STIL = { A1: "label", B1: "fix", A3: "head", B3: "head", C3: "head", D3: "head", E3: "head", A8: "label", A9: "label" };
+  const animEl = document.getElementById("anim1");
+  const animChart = document.createElement("div");
+  const zeichne = (h) => {
+    animChart.innerHTML = "";
+    MiniChart.render(animChart, { type: "bar", title: T("Einkauf pro Woche"), labels: [4, 5, 6, 7].map((r) => h.c.get("A" + r)),
+      values: [4, 5, 6, 7].map((r) => Number(h.c.get("E" + r)) || 0), yTitle: "€" });
+  };
+  Anim(animEl, {
+    calc: { cols: 5, rows: 9, cells: LISTE, styles: STIL, formats: { D: "eur", E: "eur" }, select: "B1", decimal: "comma" },
+    intro: "Jonas baut die Einkaufsliste für die erste Woche. Schau zu, welches Werkzeug er wann nimmt. Klick auf Start.",
+    steps: [
+      { say: "Die Schultage stehen in einer eigenen Zelle: B1. Dann muss Jonas sie nur an einer Stelle ändern.",
+        run: async (h) => { animChart.innerHTML = ""; h.mark(["B1"]); } },
+      { say: "Der Apfelsaft kostet 0,89 €. Jonas tippt nur die Zahl, mit Komma. Das € kommt über das Format. (Lektion 1)",
+        run: async (h) => { await h.type("D7", "0,89"); } },
+      { say: "pro Woche = pro Tag · Schultage. B1 bekommt ein <code>$</code>: So bleibt es beim Ziehen fest. (Lektion 2 und 5)",
+        run: async (h) => { await h.zeile("C4", "=B4*$B$1"); h.zeileMark("$B$1"); } },
+      { say: "Enter und nach unten ziehen. (Lektion 4) Jede Zeile rechnet mit B1 – keine 0, kein <code>#WERT!</code>. ✔",
+        run: async (h) => { await h.zeile("C4", "=B4*$B$1"); await h.enter("C4"); await h.fill("C4", ["C5", "C6", "C7"]); h.select("C5"); h.mark(["C5"]); } },
+      { say: "Kosten = pro Woche · Preis. Eintippen, nach unten ziehen – fertig gerechnet.",
+        run: async (h) => { await h.type("E4", "=C4*D4"); await h.fill("E4", ["E5", "E6", "E7"]); } },
+      { say: "Was kostet alles zusammen? Ein ganzer Bereich – also eine Funktion: <code>=SUMME(E4:E7)</code>. Der Doppelpunkt heißt „bis“. (Lektion 3)",
+        run: async (h) => { await h.type("E8", "=SUMME(E4:E7)"); } },
+      { say: "Und welcher Posten ist der teuerste? <code>=MAX(E4:E7)</code> sucht den größten Wert: die Brezeln.",
+        run: async (h) => { await h.type("E9", "=MAX(E4:E7)"); h.mark(["E4"]); } },
+      { say: "Die Klasse will es auf einen Blick sehen. Säulen vergleichen die Artikel. (Lektion 6)",
+        run: async (h) => { zeichne(h); await h.wait(600); } },
+      { say: "Am Freitag ist Feiertag – nur 4 Schultage. Jonas ändert nur <strong>B1</strong>.", knopf: "✎ Ändern ▶",
+        run: async (h) => { if (!animChart.innerHTML) zeichne(h); h.select("B1"); h.mark(["B1"]); } },
+      { say: "Alles rechnet neu: jede Zeile, die Summe – und das Diagramm. Eine Zelle geändert, fertig. 🎉",
+        run: async (h) => { await h.type("B1", "4"); zeichne(h); h.flash(["C4", "C5", "C6", "C7", "E8"]); await h.wait(500); } },
+    ],
+    onDone: () => Register.done("erklaerung"),
+  });
+  animEl.querySelector(".anim-calc").after(animChart);
+  animChart.className = "chart-box anim-chart";
+
+  /* ---------- 4 · Training: Welches Werkzeug – und wie? ---------- */
+  const fb2 = document.getElementById("fb2");
+  const WZ = [
+    { k: "eingabe", label: "⌨️ Richtig eintippen" }, { k: "formel", label: "✖️ Formel" }, { k: "funktion", label: "Σ Funktion" },
+    { k: "ausfuellen", label: "⬇️ Ausfüllen" }, { k: "dollar", label: "⚓ $ als Anker" }, { k: "diagramm", label: "📊 Diagramm" },
+  ];
+  // q: Auftrag · ok: das richtige Werkzeug · falsch: Hinweise für naheliegende falsche Werkzeuge
+  // options: zweite Frage „Wie genau?“ (die erste Antwort ist richtig) · miss: Hinweise dazu · done: zum Schluss
+  const AUFTRAG = [
+    { q: "Was kosten 200 Brezeln? Die Stückzahl steht in C4, der Preis in D4.", ok: "formel",
+      falsch: { funktion: { why: "Eine Funktion nimmst du für einen ganzen Bereich. Hier sind es nur zwei Zellen." } },
+      options: ["<code>=C4*D4</code>", "<code>=200*0,45</code>", "<code>=C4+D4</code>"],
+      miss: [null, "Das Ergebnis stimmt – aber ändert sich die Stückzahl, rechnet die Formel nicht mit. Nimm die Zellen.", "Plus zählt zusammen. Kosten = Stück mal Preis."],
+      done: "Stück mal Preis, mit Zellen: <code>=C4*D4</code> = 90,00 €." },
+    { q: "Was kostet der ganze Einkauf? Die Kosten stehen in E4 bis E9.", ok: "funktion",
+      falsch: { formel: { why: "Mit + geht es auch – aber bei sechs Zellen ist eine Funktion schneller und sicherer." } },
+      options: ["<code>=SUMME(E4:E9)</code>", "<code>=SUMME(E4;E9)</code>", "<code>=MAX(E4:E9)</code>"],
+      miss: [null, "Mit ; nimmt Calc nur E4 und E9. „bis“ ist der Doppelpunkt.", "MAX sucht den größten Wert. Zusammenzählen macht SUMME."],
+      done: "Ein ganzer Bereich: <code>=SUMME(E4:E9)</code> – der Doppelpunkt heißt „bis“." },
+    { q: "An welchem Tag hat der Kiosk am meisten eingenommen? Die Einnahmen stehen in B2 bis B6.", ok: "funktion",
+      falsch: { diagramm: { why: "Im Diagramm siehst du es auch – aber der Auftrag will den Betrag in einer Zelle." } },
+      options: ["<code>=MAX(B2:B6)</code>", "<code>=MIN(B2:B6)</code>", "<code>=MITTELWERT(B2:B6)</code>"],
+      miss: [null, "MIN sucht den kleinsten Wert – den schwächsten Tag.", "MITTELWERT rechnet den Durchschnitt aus."],
+      done: "<code>=MAX(B2:B6)</code> findet den größten Wert im Bereich." },
+    { q: "Die Formel in E4 stimmt. E5 bis E9 sollen genauso rechnen.", ok: "ausfuellen",
+      falsch: { formel: { why: "Die Formel gibt es schon. Du musst sie nicht neu schreiben." } },
+      options: ["E4 anklicken, das Quadrat unten rechts bis E9 ziehen", "In E5 bis E9 jede Formel neu tippen", "Die Ergebnisse im Kopf rechnen und eintippen"],
+      miss: [null, "Das geht – aber es dauert, und jeder Tippfehler ist ein neuer Fehler.", "Getippte Zahlen rechnen nicht mit, wenn sich etwas ändert."],
+      done: "Ziehen: Calc passt die Zeilennummern selbst an – aus E4 wird E5, E6 …" },
+    { q: "In C4 steht <code>=B4*B1</code>. Die Schultage stehen nur in B1. Nach dem Ziehen zeigt C5 eine 0.", ok: "dollar",
+      falsch: { ausfuellen: { why: "Beim Ziehen ist der Fehler passiert: B1 ist mitgewandert. Was hält B1 fest?" } },
+      options: ["<code>=B4*$B$1</code>", "<code>=$B$4*$B$1</code>", "<code>=B4*B1</code> noch einmal ziehen"],
+      miss: [null, "Mit $B$4 rechnet jede Zeile mit den Brezeln aus Zeile 4.", "Ohne $ rutscht B1 wieder nach unten – wieder 0."],
+      done: "<code>=B4*$B$1</code>: B4 wandert mit, B1 bleibt fest." },
+    { q: "Der Großmarkt hat einen neuen Preis: Kakao kostet 0,70 €. Was tippst du in D8?", ok: "eingabe",
+      falsch: { formel: { why: "Hier wird nichts gerechnet. Ein Preis wird eingetippt." } },
+      options: ["<code>0,7</code>", "<code>0.70</code>", "<code>0,70 Euro</code>"],
+      miss: [null, "Mit Punkt ist es für Calc Text. Damit rechnet es nicht.", "Mit einem Wort wird es Text. Das € kommt über das Format."],
+      done: "Nur die Zahl, mit Komma. Als Währung formatiert zeigt Calc 0,70 €." },
+    { q: "Die Klasse will sehen: Wie haben sich die Einnahmen von Montag bis Freitag entwickelt?", ok: "diagramm",
+      falsch: { funktion: { why: "Eine Funktion gibt eine Zahl. Der Auftrag will etwas zum Sehen." } },
+      options: ["Linie", "Kreis", "Säule"],
+      miss: [null, "Ein Kreis zeigt Anteile von einem Ganzen. Fünf Tage nacheinander sind ein Verlauf.", "Säulen vergleichen. Für einen Verlauf über die Zeit ist die Linie besser."],
+      done: "Montag bis Freitag ist ein Verlauf über die Zeit – das zeigt die Linie." },
+    { q: "Wofür geht das Einkaufsgeld drauf? Jeder Artikel ist ein Teil vom Ganzen.", ok: "diagramm",
+      falsch: { funktion: { why: "Eine Funktion gibt eine Zahl. Der Auftrag will etwas zum Sehen." } },
+      options: ["Kreis", "Linie", "Säule"],
+      miss: [null, "Eine Linie zeigt einen Verlauf über die Zeit. Zwischen Brezel und Kakao verläuft nichts.", "Säulen vergleichen gut – aber Anteile vom Ganzen zeigt der Kreis."],
+      done: "Teile von einem Ganzen zeigt der Kreis." },
+  ];
+  const WEG = {
+    eingabe: { why: "Hier wird nichts eingetippt. Lies den Auftrag noch einmal: Was soll Calc tun?" },
+    formel: { why: "Eine Formel rechnet mit einzelnen Zellen. Lies den Auftrag noch einmal." },
+    funktion: { why: "Eine Funktion rechnet einen ganzen Bereich aus. Lies den Auftrag noch einmal." },
+    ausfuellen: { why: "Ziehen kopiert eine Formel, die schon stimmt. Lies den Auftrag noch einmal." },
+    dollar: { why: "Das $ hält eine Zelle beim Ziehen fest. Lies den Auftrag noch einmal." },
+    diagramm: { why: "Ein Diagramm zeigt Zahlen als Bild. Der Auftrag will etwas anderes." },
+  };
+  const wz = document.getElementById("werkzeug");
+  wz.innerHTML = '<p class="wdh-step" id="wzNr"></p><p class="wdh-q" id="wzText"></p>' +
+    '<div class="choices" id="wzWahl">' + WZ.map((w) => `<button type="button" class="choice" data-k="${w.k}">${T(w.label)}</button>`).join("") + "</div>" +
+    '<div id="wzWieBox" hidden><p class="wdh-q"><strong>' + T("Und wie genau?") + '</strong></p><div class="choices" id="wzWie"></div></div>' +
+    '<div class="btn-row"><button type="button" class="btn" id="wzWeiter" hidden>' + T("Nächster Auftrag ▶") + "</button></div>";
+  const wahl = wz.querySelector("#wzWahl"), wieBox = wz.querySelector("#wzWieBox"), wie = wz.querySelector("#wzWie"), weiter = wz.querySelector("#wzWeiter");
+  let k = 0, fertig = false;
+  const mische = (n) => { const a = [...Array(n).keys()]; for (let i = n - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+  const zeige = () => {
+    const a = AUFTRAG[k];
+    wz.querySelector("#wzNr").textContent = T(`Auftrag ${k + 1} von ${AUFTRAG.length}`);
+    wz.querySelector("#wzText").innerHTML = T(a.q);
+    wahl.querySelectorAll(".choice").forEach((b) => { b.disabled = false; b.classList.remove("right", "wrong"); });
+    wie.innerHTML = mische(a.options.length).map((i) => `<button type="button" class="choice" data-i="${i}">${T(a.options[i])}</button>`).join("");
+    wieBox.hidden = true;
+    weiter.hidden = true;
+    fb2.classList.remove("show");
+  };
+  wahl.addEventListener("click", (ev) => {
+    const b = ev.target.closest(".choice");
+    if (!b || b.disabled) return;
+    const a = AUFTRAG[k], key = b.dataset.k;
+    if (key !== a.ok) {
+      b.classList.add("wrong");
+      b.disabled = true;
+      feedback(fb2, "✘ " + T((a.falsch[key] || WEG[key]).why), "hint");
+      return;
+    }
+    wahl.querySelectorAll(".choice").forEach((x) => { x.disabled = true; });
+    b.classList.add("right");
+    wieBox.hidden = false;
+    feedback(fb2, T("✔ Richtig! Und wie genau?"), "ok");
+    wie.querySelector(".choice").focus();
+  });
+  wie.addEventListener("click", (ev) => {
+    const b = ev.target.closest(".choice");
+    if (!b || b.disabled) return;
+    const a = AUFTRAG[k], i = Number(b.dataset.i);
+    if (i !== 0) {
+      b.classList.add("wrong");
+      b.disabled = true;
+      feedback(fb2, "✘ " + T(a.miss[i]), "hint");
+      return;
+    }
+    wie.querySelectorAll(".choice").forEach((x) => { x.disabled = true; });
+    b.classList.add("right");
+    if (k < AUFTRAG.length - 1) {
+      feedback(fb2, T("✔ Richtig!") + " " + T(a.done), "ok");
+      weiter.hidden = false;
+      weiter.focus();
+    } else {
+      feedback(fb2, T("✔ Richtig!") + " " + T(a.done) + "<br>" + T("🏆 Alle acht geschafft! Du weißt, welches Werkzeug in welchen Auftrag gehört."), "ok");
+      if (!fertig) { fertig = true; Register.done("training"); }
+    }
+  });
+  weiter.addEventListener("click", () => { k = Math.min(k + 1, AUFTRAG.length - 1); zeige(); });
+  zeige();
+
+  /* ---------- 5 · Kurz-Check ---------- */
+  const fragen = [
+    { q: "Ein Müsliriegel kostet 0,60 €. Was tippst du in die Zelle?",
+      options: ["<code>0,6</code>", "<code>0.60</code>", "<code>0,60 Euro</code>"], right: 0,
+      why: "Nur die Zahl, mit Komma. Das € kommt über das Format.",
+      miss: [null, "Mit Punkt ist es für Calc Text.", "Ein Wort in der Zelle macht alles zu Text."] },
+    { q: "In C4 steht die Stückzahl, in D4 der Preis. Welche Formel rechnet die Kosten?",
+      options: ["<code>=C4*D4</code>", "<code>C4*D4</code>", "<code>=C4xD4</code>"], right: 0,
+      why: "Eine Formel beginnt mit = . Mal ist das Sternchen *.",
+      miss: [null, "Ohne = schreibt Calc nur den Text hin.", "Mal ist in Calc das Sternchen *, nicht x."] },
+    { q: "Welche Formel zählt E4 <strong>bis</strong> E9 zusammen?",
+      options: ["<code>=SUMME(E4:E9)</code>", "<code>=SUMME(E4;E9)</code>", "<code>=SUMME(E4-E9)</code>"], right: 0,
+      why: "Der Doppelpunkt heißt „bis“: E4, E5, E6, E7, E8, E9.",
+      miss: [null, "Mit ; nimmt Calc nur E4 und E9.", "Minus rechnet E4 − E9. Das ist kein Bereich."] },
+    { q: "Welche Funktion findet den <strong>schwächsten</strong> Tag?",
+      options: ["<code>MIN</code>", "<code>MAX</code>", "<code>MITTELWERT</code>"], right: 0,
+      why: "MIN sucht den kleinsten Wert.",
+      miss: [null, "MAX sucht den größten Wert – den besten Tag.", "MITTELWERT rechnet den Durchschnitt."] },
+    { q: "Der Kiosk hat 300 € eingenommen, an 5 Tagen. Was zeigt <code>=MITTELWERT(…)</code>?",
+      options: ["60 € pro Tag im Schnitt", "300 € zusammen", "den besten Tag"], right: 0,
+      why: "MITTELWERT ist der Durchschnitt: 300 € : 5 = 60 €.",
+      miss: [null, "Zusammen rechnet SUMME.", "Den besten Tag findet MAX."] },
+    { q: "In E4 steht <code>=C4*D4</code>. Du ziehst nach unten. Was steht in E7?",
+      options: ["<code>=C7*D7</code>", "<code>=C4*D4</code>", "<code>=C7*D4</code>"], right: 0,
+      why: "Drei Zeilen tiefer – beide Zeilennummern zählen um 3 weiter.",
+      miss: [null, "Beim Ziehen wandert die Formel mit.", "Ohne $ wandern beide Zellen mit, nicht nur eine."] },
+    { q: "Die Schultage stehen in B1. Welche Formel in C4 kannst du nach unten ziehen?",
+      options: ["<code>=B4*$B$1</code>", "<code>=B4*B1</code>", "<code>=$B$4*$B$1</code>"], right: 0,
+      why: "B4 soll mitwandern, B1 nicht. Darum bekommt nur B1 das $.",
+      miss: [null, "Beim Ziehen wird aus B1 dann B2, B3 … – dort stehen keine Schultage.", "Mit $B$4 rechnet jede Zeile mit den Brezeln."] },
+    { q: "C5 zeigt 0, obwohl 25 Apfelschorle pro Tag verkauft werden. In C5 steht <code>=B5*B2</code>. Warum?",
+      options: ["B1 ist beim Ziehen zu B2 gerutscht – B2 ist leer", "Apfelschorle ist zu billig", "Spalte C ist zu schmal"], right: 0,
+      why: "Ohne $ rutscht B1 mit. In B2 steht nichts, also rechnet Calc mal 0.",
+      miss: [null, "Der Preis spielt in dieser Formel keine Rolle.", "Ist eine Spalte zu schmal, zeigt Calc ###."] },
+    { q: "In C6 steht <code>#WERT!</code>. In D6 steht <code>0.55</code>. Was tust du?",
+      options: ["In D6 <code>0,55</code> mit Komma tippen", "Die Formel in C6 löschen", "Spalte C breiter ziehen"], right: 0,
+      why: "0.55 mit Punkt ist Text. Mit Text kann Calc nicht rechnen.",
+      miss: [null, "Die Formel ist nicht schuld. Die Ursache steckt in D6.", "Bei ### hilft breiter ziehen. #WERT! heißt: Text in der Rechnung."] },
+    { q: "In C7 steht <code>=B7*5</code>. Am Freitag ist Feiertag, B1 wird 4. Was passiert in C7?",
+      options: ["C7 rechnet weiter mit 5", "C7 rechnet mit 4", "C7 zeigt #WERT!"], right: 0,
+      why: "Die 5 ist getippt. Sie ändert sich nicht. Richtig: <code>=B7*$B$1</code>.",
+      miss: [null, "In C7 steht gar kein B1 – nur eine getippte 5.", "Die Formel rechnet weiter – nur mit der falschen Zahl."] },
+    { q: "Welches Diagramm zeigt: Welcher Artikel kostet am meisten?",
+      options: ["Säule", "Linie", "gar keins"], right: 0,
+      why: "Säulen vergleichen Werte. Die höchste Säule kostet am meisten.",
+      miss: [null, "Eine Linie zeigt einen Verlauf über die Zeit. Zwischen den Artikeln verläuft nichts.", "Ein Diagramm zeigt es auf einen Blick."] },
+    { q: "Am Freitag ist Feiertag. Was muss Jonas in seiner Liste ändern?",
+      options: ["nur B1, die Schultage", "jede Formel in Spalte C", "die Summe"], right: 0,
+      why: "Die Schultage stehen nur in B1. Alle Formeln holen sie mit $B$1 – und rechnen neu.",
+      miss: [null, "Mit $B$1 holen alle Formeln die Schultage aus B1. Du änderst nur B1.", "Die Summe rechnet von selbst neu."] },
+  ];
+  // Kurz-Check: zufällige Runden aus allen Fragen
+  kurzCheck(document.getElementById("quiz"), fragen, { onDone: () => Register.done("check") });
+  Spiel(document.getElementById("spiel1"), { key: "w10", minuten: 5, nachfuellen: "check", after: "ueben", fragen });
+
+  /* ---------- Lücken aus der Werkzeugkiste im Calc-Block zeigen ---------- */
+  window.w10Luecken = () => {
+    const box = document.getElementById("luecken");
+    let wrong = [];
+    try { wrong = JSON.parse(store.get("calc-w10-kiste") || "[]"); } catch (e) { wrong = []; }
+    if (!Array.isArray(wrong) || !wrong.length || !window.w10Kiste) { box.hidden = true; return; }
+    box.innerHTML = T("🧰 Deine Werkzeugkiste hat Lücken gezeigt. Schau dort zuerst noch einmal hinein:") + " " +
+      wrong.slice().sort((a, b) => a - b).map((i) => `<a href="${window.w10Kiste[i].href}">${T(window.w10Kiste[i].title)}</a>`).join(", ");
+    box.hidden = false;
+  };
+  window.w10Luecken();
+});
+</script>
+<script>
+/* 2 · Werkzeugkiste – sieben Aufgaben zu den Lektionen 1–6 aus Klasse 8, am Ende die Liste zum Wiederholen */
+document.addEventListener("DOMContentLoaded", () => {
+  const KISTE = [
+    { type: "wahl", href: "../k8/01-erste-schritte.html", title: "1 · Erste Schritte",
+      q: "Eine Brezel kostet 0,45 €. Was tippst du in die Zelle?",
+      options: ["<code>0,45</code>", "<code>0.45</code>", "<code>45 Cent</code>"], right: 0,
+      why: "Nur die Zahl, mit Komma. Das € kommt beim Formatieren dazu.",
+      miss: [null, "Mit Punkt ist es für Calc Text. Damit rechnet es nicht.", "Mit einem Wort wird es Text. Tipp nur die Zahl."] },
+    { type: "tippen", href: "../k8/02-erste-formeln.html", title: "2 · Erste Formeln",
+      q: "Was kosten 200 Brezeln? Rechne in C2.",
+      table: { cols: 3, rows: 2, cells: { A1: "Stück", B1: "Preis", C1: "Kosten", A2: 200, B2: 0.45 },
+        styles: { A1: "head", B1: "head", C1: "head" }, formats: { B: "eur", C: "eur" } },
+      cell: "C2", solution: "=A2*B2", check: Wdh.checks.formel({ refs: ["A2", "B2"], value: 90 }),
+      why: "Stück mal Preis: 200 · 0,45 € = 90,00 €." },
+    { type: "tippen", href: "../k8/03-funktionen.html", title: "3 · Funktionen: SUMME",
+      q: "Zähle in B5 alle Einnahmen zusammen. Nimm eine <strong>Funktion</strong>.",
+      table: { cols: 2, rows: 5, cells: { A1: "Tag", B1: "Einnahmen", A2: "Montag", B2: 84.2, A3: "Dienstag", B3: 97.45, A4: "Mittwoch", B4: 71.9, A5: "zusammen" },
+        styles: { A1: "head", B1: "head", A5: "label" }, formats: { B: "eur" } },
+      cell: "B5", solution: "=SUMME(B2:B4)", check: Wdh.checks.funktion({ fn: "SUMME", en: "SUM", value: 253.55 }),
+      why: "SUMME zählt den ganzen Bereich von B2 bis B4 zusammen: 253,55 €." },
+    { type: "tippen", href: "../k8/03-funktionen.html", title: "3 · Funktionen: MAX",
+      q: "Wie viel hat der beste Tag gebracht? Lass Calc in B5 suchen. Nimm eine <strong>Funktion</strong>.",
+      table: { cols: 2, rows: 5, cells: { A1: "Tag", B1: "Einnahmen", A2: "Montag", B2: 84.2, A3: "Dienstag", B3: 97.45, A4: "Mittwoch", B4: 71.9, A5: "bester Tag" },
+        styles: { A1: "head", B1: "head", A5: "label" }, formats: { B: "eur" } },
+      cell: "B5", solution: "=MAX(B2:B4)",
+      check: Wdh.checks.funktion({ fn: "MAX", en: "MAX", value: 97.45,
+        wrong: { MIN: "MIN sucht den kleinsten Wert. Der beste Tag ist der größte: MAX.", SUMME: "SUMME zählt zusammen. Den größten Wert findet MAX.", MITTELWERT: "MITTELWERT rechnet den Durchschnitt. Den größten Wert findet MAX." } }),
+      why: "<code>=MAX(B2:B4)</code> findet den größten Wert: 97,45 € am Dienstag." },
+    { type: "wahl", href: "../k8/04-ausfuellen.html", title: "4 · Ausfüllen",
+      q: "In E4 steht <code>=C4*D4</code>. Du ziehst nach unten bis E8. Was steht in E6?",
+      options: ["<code>=C6*D6</code>", "<code>=C4*D4</code>", "<code>=C8*D8</code>"], right: 0,
+      why: "Zwei Zeilen tiefer → beide Zeilennummern zählen um 2 weiter: 4 → 6.",
+      miss: [null, "Beim Ziehen wandert die Formel mit. Sie bleibt nicht gleich.", "E8 ist die letzte Zelle. E6 ist zwei Zeilen unter E4."] },
+    { type: "tippen", href: "../k8/05-absolute-bezuege.html", title: "5 · Absolute Bezüge",
+      q: "Die Schultage stehen in B1. Rechne in C3: pro Woche = pro Tag · Schultage. Die Formel soll man nach unten ziehen können.",
+      table: { cols: 3, rows: 4, cells: { A1: "Schultage", B1: 5, A2: "Artikel", B2: "pro Tag", C2: "pro Woche", A3: "Brezel", B3: 40, A4: "Waffel", B4: 10 },
+        styles: { A1: "label", B1: "fix", A2: "head", B2: "head", C2: "head" } },
+      cell: "C3", solution: "=B3*$B$1", check: Wdh.checks.dollar({ fix: "B1", move: "B3", value: 200 }),
+      why: "<code>=B3*$B$1</code> – B3 wandert beim Ziehen mit, B1 bleibt fest." },
+    { type: "wahl", href: "../k8/06-diagramme.html", title: "6 · Diagramme",
+      q: "Jonas will zeigen, wie die Einnahmen von Montag bis Freitag steigen und fallen. Welches Diagramm passt?",
+      options: ["Linie", "Kreis", "Säule"], right: 0,
+      why: "Montag bis Freitag ist ein Verlauf über die Zeit. Den zeigt die Linie.",
+      miss: [null, "Ein Kreis zeigt Anteile von einem Ganzen. Hier geht es um einen Verlauf.", "Säulen vergleichen einzelne Werte. Für einen Verlauf über die Zeit ist die Linie besser."] },
+  ];
+  window.w10Kiste = KISTE;
+  if (window.w10Luecken) window.w10Luecken();
+  Wdh(document.getElementById("wdh-box"), KISTE, {
+    mode: "diagnose", key: "w10-kiste", allGood: "🏆 Deine Werkzeugkiste ist voll. Los geht's mit dem Kiosk!",
+    tip: "Schau dir dort die Erklärung und das Merke an. Diese Seite merkt sich, wo du warst – danach machst du hier weiter.",
+    onDone: () => { Register.done("wdh"); if (window.w10Luecken) window.w10Luecken(); } });
+});
+</script>
+<script>
+/* Register erst bauen, wenn alle Übungen fertig aufgebaut sind */
+document.addEventListener("DOMContentLoaded", () => {
+  Register(document.getElementById("lernen"), { key: "w10", after: "ueben", nr: "WiK" });
+});
+</script>
+</body>
+</html>
