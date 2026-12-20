@@ -23,7 +23,7 @@
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="stylesheet" href="../assets/kurs.css?v=8addc51ab4">
-<script src="../assets/i18n.js?v=e2dd6b353a" data-page="wik-08-drucken-2" data-langs="de,en,uk,ar,ru,tr,fa,ro,sq,pl,vi,fr,es,bs"></script>
+<script src="../assets/i18n.js?v=c1642a3413" data-page="wik-08-drucken-2" data-langs="de,en,uk,ar,ru,tr,fa,ro,sq,pl,vi,fr,es,bs"></script>
 <script src="../assets/kurs.js?v=2e9b66a443"></script>
 <script src="../assets/minicalc.js?v=27a434f0ee" defer></script>
 <script src="../assets/wdh.js?v=71bde3b920" defer></script>
@@ -272,14 +272,14 @@ document.addEventListener("DOMContentLoaded", () => {
         const f = typeof raw === "string" && raw.startsWith("=");
         const text = st.formeln && f ? raw : spar.format(a, v);
         const num = typeof v === "number";
-        t += `<td class="${[num ? "num" : "", st.formeln && f ? "f" : ""].join(" ").trim()}">${esc(text === "" ? "" : T(String(text)))}</td>`;
+        t += `<td class="${[num ? "num" : "", st.formeln && f ? "f" : ""].join(" ").trim()}">${esc(String(text))}</td>`;   // Papier = deutscher Calc-Ausdruck: Wörter nicht übersetzen
       }
       t += "</tr>";
     }
     t += "</table>";
     const cls = ["papier", st.quer ? "quer" : "", st.koepfe ? "koepfe" : "", st.gitter ? "gitter" : "", st.h ? "zh" : "", st.v ? "zv" : "", st.achtung ? "achtung" : ""].filter(Boolean).join(" ");
-    box.innerHTML = `<div class="papier-box"><div class="${cls}" role="img" aria-label="${esc(T("Druckvorschau"))}">` +
-      `<div class="p-kopf">Sparplan</div><div class="p-body">${t}</div><div class="p-fuss">${esc(T("Seite"))} 1</div></div>` +
+    box.innerHTML = `<div class="papier-box"><div class="${cls}" dir="ltr" role="img" aria-label="${esc(T("Druckvorschau"))}">` +
+      `<div class="p-kopf">Sparplan</div><div class="p-body">${t}</div><div class="p-fuss">Seite 1</div></div>` +
       `<p class="papier-lab">${label || T("🖨 Druckvorschau")}</p></div>`;
   }
 
