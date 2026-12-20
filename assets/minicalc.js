@@ -964,11 +964,16 @@
       });
     }
 
+    /** Wie Ansicht → Formel in Calc: Zellen mit Formel zeigen die Formel statt des Ergebnisses.
+        Feste Zahlen behalten ihr Format (1.000,00 €, 3 %) – so zeigt es auch LibreOffice 24.2. */
+    formeln(on) { this.o.formeln = !!on; this.el.classList.toggle("mc-formeln", !!on); this.render(); }
+
     render() {
       this._memo = new Map();
       for (const [a, td] of Object.entries(this.tds)) {
         const v = this.get(a);
-        td.textContent = this.format(a, v);
+        const r = this.raw[a];
+        td.textContent = this.o.formeln && typeof r === "string" && r.startsWith("=") ? r : this.format(a, v);
         td.classList.toggle("num", typeof v === "number" || typeof v === "boolean");
         td.classList.toggle("err", v instanceof CalcError);
       }

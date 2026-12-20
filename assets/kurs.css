@@ -702,3 +702,40 @@ details.woerter td { text-align: start; }
 .fw-ziel { border-style: dashed; font-weight: 700; }
 .fw-vorschau.gleich { border: 2px solid var(--basis); background: var(--ok-bg); color: var(--ok-fg); font-weight: 700; }
 @media (max-width: 520px) { .fw-row { grid-template-columns: 1fr; gap: 4px; } }
+
+/* Papier (WiK 08 Drucken 2): kleine Druckvorschau – ein A4-Blatt mit Kopf- und Fußzeile wie in Calc.
+   Immer weißes Papier, auch im dunklen Modus. Die Tabelle steht oben links oder in der Mitte (Tabellenausrichtung). */
+.papier-wrap { display: flex; flex-wrap: wrap; gap: 14px; align-items: flex-start; justify-content: center; padding: 12px; background: var(--surface-2); border-radius: 10px; }
+.papier { position: relative; background: #fff; color: #222; border: 1px solid #999; box-shadow: 0 2px 8px rgba(0,0,0,.25); width: 240px; aspect-ratio: 210 / 297; display: flex; flex-direction: column; padding: 14px 16px; box-sizing: border-box; font: 8.5px/1.25 "Liberation Sans", Arial, sans-serif; transition: width .3s; }
+.papier.quer { width: 320px; aspect-ratio: 297 / 210; }
+.papier .p-kopf, .papier .p-fuss { text-align: center; color: #444; flex: none; }
+.papier .p-body { flex: 1; display: flex; flex-direction: column; justify-content: flex-start; align-items: flex-start; padding: 6px 0; min-height: 0; }
+.papier.zh .p-body { align-items: center; }
+.papier.zv .p-body { justify-content: center; }
+.papier table { border-collapse: collapse; }
+.papier td, .papier th { padding: 1px 4px; white-space: nowrap; border: 1px solid transparent; }
+.papier td.num { text-align: right; }
+.papier td.f { font-family: "Liberation Sans", Arial, sans-serif; }
+.papier th { font-weight: 400; border-color: #333; background: #fff; text-align: center; min-width: 1.2em; }
+.papier.koepfe table { border: 1px solid #333; }
+.papier.gitter td { border-color: #333; }
+.papier.achtung { outline: 3px solid var(--accent); outline-offset: 3px; }
+.papier-lab { margin: 4px 0 0; text-align: center; font-size: 13px; color: var(--muted); }
+.papier-box { display: flex; flex-direction: column; align-items: center; }
+@media (max-width: 420px) { .papier { width: 210px; } .papier.quer { width: 290px; } }
+
+/* Druck-Werkstatt (WiK 08): nachgebaut wie Format → Seitenvorlage … mit den Reitern Seite und Tabelle */
+.dw { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 14px; align-items: start; }
+.dw-auftrag { grid-column: 1 / -1; margin: 0; padding: 10px 12px; border-left: 4px solid var(--accent); background: var(--surface-2); border-radius: 8px; }
+.dw-dlg { border: 1px solid var(--line); border-radius: 10px; background: var(--surface); overflow: hidden; }
+.dw-titel { margin: 0; padding: 6px 12px; background: var(--surface-2); font-weight: 700; font-size: 14px; border-bottom: 1px solid var(--line); }
+.dw-reiter { display: flex; gap: 2px; padding: 6px 8px 0; border-bottom: 1px solid var(--line); }
+.dw-reiter button { font: inherit; font-size: 14px; padding: 5px 14px; border: 1px solid var(--line); border-bottom: 0; border-radius: 7px 7px 0 0; background: var(--surface-2); color: var(--muted); cursor: pointer; }
+.dw-reiter button[aria-selected="true"] { background: var(--surface); color: var(--text); font-weight: 700; box-shadow: inset 0 3px 0 var(--accent); }
+.dw-seite { padding: 10px 14px 12px; }
+.dw-seite fieldset { border: 0; margin: 0 0 8px; padding: 0; }
+.dw-seite legend { font-weight: 700; font-size: 14px; margin-bottom: 4px; padding: 0; }
+.dw-seite label { display: flex; gap: 8px; align-items: center; padding: 4px 0; cursor: pointer; }
+.dw-seite input { width: 18px; height: 18px; accent-color: var(--accent); }
+.dw .btn-row { margin-top: 10px; }
+@media (max-width: 640px) { .dw { grid-template-columns: 1fr; } }

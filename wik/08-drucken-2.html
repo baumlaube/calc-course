@@ -1,0 +1,498 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Drucken, Teil 2 · Calc-Kurs WiK</title>
+<meta name="description" content="WiK, Klasse 9: Formeln drucken, Zeilen- und Spaltenköpfe mitdrucken und die Tabelle auf der Seite zentrieren – in LibreOffice Calc. Ansicht → Formel zum Kontrollieren. Am Beispiel eines Sparplans mit Zinsen.">
+<link rel="canonical" href="https://calc.herrseibert.de/wik/08-drucken-2.html">
+<!-- vorschau -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Calc-Kurs">
+<meta property="og:locale" content="de_DE">
+<meta property="og:url" content="https://calc.herrseibert.de/wik/08-drucken-2.html">
+<meta property="og:title" content="Drucken, Teil 2 · Calc-Kurs WiK">
+<meta property="og:description" content="WiK, Klasse 9: Formeln drucken, Zeilen- und Spaltenköpfe mitdrucken und die Tabelle auf der Seite zentrieren – in LibreOffice Calc. Ansicht → Formel zum Kontrollieren. Am Beispiel eines Sparplans mit Zinsen.">
+<meta property="og:image" content="https://calc.herrseibert.de/vorschau.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Calc-Kurs – LibreOffice Calc lernen, mit Sprachhilfe in 13 Sprachen">
+<meta name="twitter:card" content="summary_large_image">
+<!-- /vorschau -->
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/kurs.css?v=8addc51ab4">
+<script src="../assets/i18n.js?v=e2dd6b353a" data-page="wik-08-drucken-2" data-langs="de,en,uk,ar,ru,tr,fa,ro,sq,pl,vi,fr,es,bs"></script>
+<script src="../assets/kurs.js?v=2e9b66a443"></script>
+<script src="../assets/minicalc.js?v=27a434f0ee" defer></script>
+<script src="../assets/wdh.js?v=71bde3b920" defer></script>
+<script src="../assets/register.js?v=df52965537" defer></script>
+<script src="../assets/anim.js?v=9203dfa7db" defer></script>
+<script src="../assets/spiel.js?v=981633c4cf" defer></script>
+<script src="../assets/spiel-schiffe.js?v=fc42d4c791" defer></script>
+<script src="../assets/spiel-sudoku.js?v=914fc420a2" defer></script>
+<script src="../assets/spiel-verschmelzen.js?v=453e41a8ed" defer></script>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../index.html"><img class="logo" src="../favicon.svg" alt="" width="34" height="34"> Calc-Kurs <span>· LibreOffice Calc</span></a>
+    <span class="spacer"></span>
+    <button class="theme-btn" type="button" aria-label="Hell oder dunkel umschalten">◐ Hell/Dunkel</button>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <h1>Drucken, Teil 2 – Formeln aufs Papier, Tabelle in die Mitte</h1>
+    <div class="meta">
+      <span class="chip">WiK · Klasse 9</span>
+      <span class="chip">⏱ eine Doppelstunde</span>
+      <span class="chip">Vorwissen: Klasse 8 und 9</span>
+    </div>
+    <p class="note">Teil 1 aus Klasse 8: <a href="../extra/04-drucken.html">Drucken wie ein Profi</a> – Druckvorschau, Querformat, alles auf eine Seite.</p>
+  </section>
+
+  <!-- Calc-Wörter: kleine Wortliste (DaZ) -->
+  <details class="card woerter" id="woerter">
+    <summary><span class="t">📖 Calc-Wörter für diesen Baustein</span></summary>
+    <p class="note">Die Wörter links bleiben deutsch. So stehen sie in Calc und in den Aufgaben.</p>
+    <table class="plain">
+      <tbody>
+        <tr><th class="wort" lang="de">der Ausdruck <small>die Ausdrucke</small></th><td>das Blatt Papier, das aus dem Drucker kommt</td></tr>
+        <tr><th class="wort" lang="de">die Druckvorschau</th><td>zeigt am Bildschirm, wie das Blatt gedruckt aussehen wird</td></tr>
+        <tr><th class="wort" lang="de">die Seitenvorlage</th><td>das Fenster mit allen Einstellungen für die gedruckte Seite</td></tr>
+        <tr><th class="wort" lang="de">die Zeilen- und Spaltenköpfe</th><td>die Buchstaben A, B, C oben und die Zahlen 1, 2, 3 links</td></tr>
+        <tr><th class="wort" lang="de">die Gitterlinien</th><td>dünne Linien um jede Zelle – wie Kästchen im Heft</td></tr>
+        <tr><th class="wort" lang="de">zentrieren</th><td>in die Mitte stellen</td></tr>
+        <tr><th class="wort" lang="de">das Guthaben</th><td>das Geld, das dir auf dem Konto gehört</td></tr>
+        <tr><th class="wort" lang="de">die Zinsen</th><td>Geld, das dir die Bank für dein Guthaben dazugibt. Hast du Schulden, zahlst du Zinsen.</td></tr>
+        <tr><th class="wort" lang="de">der Zinssatz</th><td>wie viel Prozent Zinsen es im Jahr gibt, z. B. 3 %</td></tr>
+      </tbody>
+    </table>
+  </details>
+
+  <!-- Lernschritte als Register (register.js) -->
+  <div id="lernen">
+  <!-- 1 · Einstieg mit Vorhersage -->
+  <section class="card" id="problem" data-tab="Start" data-wait>
+    <h2><span class="step-no">1</span> Lenis Sparplan <span class="chip">3 Min</span></h2>
+    <p class="lead">💶 Leni hat von ihrer Oma 1.000 € bekommen. Die Bank gibt 3 % Zinsen im Jahr. Leni hat ausgerechnet, wie das Geld wächst. Ihre Lehrkraft sagt: „Druck mir deine <strong>Formeln</strong> aus. Ich will sehen, wie du gerechnet hast.“</p>
+    <p>Leni klickt <strong>Ansicht → Formel</strong>. So sieht jetzt ihr Bildschirm aus:</p>
+    <div id="calc1"></div>
+    <p><strong>Überleg:</strong> Leni klickt auf Drucken. Was steht auf dem Papier?</p>
+    <div class="choices" id="predict">
+      <button type="button" class="choice" data-v="formeln">Die Formeln – wie auf dem Bildschirm</button>
+      <button type="button" class="choice" data-v="zahlen">Die Ergebnisse – nur Zahlen</button>
+      <button type="button" class="choice" data-v="leer">Ein leeres Blatt</button>
+    </div>
+    <p class="fb" id="fb1" aria-live="polite"></p>
+    <div class="papier-wrap" id="papier1" hidden></div>
+    <p class="note">🏁 Heute bringst du die Formeln aufs Papier und stellst die Tabelle in die Mitte. Am Ende des Lernblocks wartet ein Minispiel auf dich.</p>
+  </section>
+
+  <!-- 0 · Weißt du noch? -->
+  <section class="card wdh" id="wdh" data-tab="Weißt du noch?" data-wait>
+    <h2><span class="step-no">↺</span> Weißt du noch? <span class="chip">3 Min</span></h2>
+    <p class="lead">Zwei Aufgaben aus Klasse 8. Ohne Nachschauen!</p>
+    <div id="wdh-box"></div>
+  </section>
+
+  <!-- 2 · Erklärung als Animation -->
+  <section class="card" id="erklaerung" data-tab="Formeln drucken" data-wait>
+    <h2><span class="step-no">2</span> Formeln aufs Papier <span class="chip">10 Min</span></h2>
+    <div id="anim1"></div>
+    <div class="papier-wrap" id="papier2"></div>
+    <div class="rule"><strong>Ansicht → Formel</strong> ändert nur den Bildschirm.<br>Fürs Papier: Format → Seitenvorlage … → Reiter <strong>Tabelle</strong> → Drucken: ☑ Formeln ☑ Zeilen- und Spaltenköpfe</div>
+    <div class="tbl-scroll">
+      <table class="plain">
+        <thead><tr><th>Ich will …</th><th>So geht's</th></tr></thead>
+        <tbody>
+          <tr><td>alle Formeln am Bildschirm sehen</td><td>Ansicht → <strong>Formel</strong> (noch einmal klicken: wieder aus)</td></tr>
+          <tr><td>Formeln drucken</td><td>Format → Seitenvorlage … → Reiter <strong>Tabelle</strong> → ☑ Formeln</td></tr>
+          <tr><td>A, B, C und 1, 2, 3 mitdrucken</td><td>Format → Seitenvorlage … → Reiter <strong>Tabelle</strong> → ☑ Zeilen- und Spaltenköpfe</td></tr>
+          <tr><td>Kästchen um jede Zelle</td><td>Format → Seitenvorlage … → Reiter <strong>Tabelle</strong> → ☑ Gitterlinien</td></tr>
+          <tr><td>Tabelle in die Mitte vom Blatt</td><td>Format → Seitenvorlage … → Reiter <strong>Seite</strong> → Tabellenausrichtung: ☑ Horizontal ☑ Vertikal</td></tr>
+          <tr><td>prüfen, bevor ich drucke</td><td>Datei → Druckvorschau</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <h3 class="sub">Fallen</h3>
+    <div class="tbl-scroll">
+      <table class="plain">
+        <thead><tr><th>Wenn …</th><th>passiert das:</th><th>So ist es richtig</th></tr></thead>
+        <tbody>
+          <tr><td>du nur Ansicht → Formel einschaltest</td><td>✘ Auf dem Papier stehen trotzdem Zahlen.</td><td>Seitenvorlage → Tabelle → ☑ Formeln</td></tr>
+          <tr><td>die Köpfe fehlen</td><td>✘ <code>=B5*$B$2</code> – aber wo ist B5? Niemand kann die Formel prüfen.</td><td>☑ Zeilen- und Spaltenköpfe dazu</td></tr>
+          <tr><td>eine Formel zu lang für die Spalte ist</td><td>✘ Auf dem Papier steht <code>###</code>.</td><td>Spalte breiter ziehen, dann noch einmal in die Druckvorschau</td></tr>
+          <tr><td>in einer Zelle eine getippte Zahl steht</td><td>✘ Sie sieht aus wie ein Ergebnis, rechnet aber nicht mit.</td><td>Ansicht → Formel: Dort fällt sie sofort auf.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- 3 · Training -->
+  <section class="card" id="training" data-tab="Training" data-wait>
+    <h2><span class="step-no">3</span> Training: Die Druck-Werkstatt <span class="chip">7 Min</span></h2>
+    <p class="lead">💪 Das ist das Fenster <strong>Seitenvorlage</strong> aus Calc. Wer braucht welchen Ausdruck? Stell es ein. Die Druckvorschau zeigt sofort, was aufs Papier kommt. Fünf Aufträge.</p>
+    <div id="werkstatt"></div>
+    <p class="fb" id="fb2" aria-live="polite"></p>
+  </section>
+
+  <!-- 4 · Kurz-Check -->
+  <section class="card" id="check" data-tab="Kurz-Check" data-wait>
+    <h2><span class="step-no">4</span> Kurz-Check <span class="chip">3 Min</span></h2>
+    <p class="lead">Vier Fragen. Hast du es verstanden? Dann wartet das Minispiel.</p>
+    <div id="quiz"></div>
+  </section>
+
+  <!-- ★ · Belohnung -->
+  <section class="card" id="spiel" data-tab="Spiel">
+    <h2><span class="step-no">★</span> Minispiel <span class="chip">5 Min</span></h2>
+    <p class="lead">Geschafft! Du hast <strong>5 Minuten</strong> Spielzeit. Danach geht es in Calc weiter.</p>
+    <div id="spiel1"></div>
+  </section>
+  </div>
+
+  <!-- 5 · In Calc -->
+  <section class="card calc-block" id="ueben">
+    <h2><span class="step-no">5</span> Jetzt in LibreOffice Calc <span class="chip">40 Min</span></h2>
+    <p class="lead">Jede Aufgabe ist eine eigene Datei. Oben in der Datei steht <strong>✔ FERTIG!</strong>, wenn alles stimmt. Zeig es deiner Lehrkraft.</p>
+    <p class="note">Was du in der Seitenvorlage einstellst, kann die Datei nicht prüfen. Darum gibt es Fragen, die du nur mit der Druckvorschau beantworten kannst, und eine Checkliste.</p>
+    <h3 class="sub"><span class="badge basis">Pflicht</span> Das machen alle</h3>
+    <div class="dl">
+      <a href="../downloads/w08-drucken-2-1.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Aufgabe 1 · Lenis Sparplan</strong><small>w08-drucken-2-1.ods</small></span>
+      </a>
+      <a class="sol" href="../downloads/w08-drucken-2-1-LOESUNG.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Lösung</strong><small>Erst selbst probieren, dann vergleichen!</small></span>
+      </a>
+    </div>
+    <div class="dl">
+      <a href="../downloads/w08-drucken-2-2.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Aufgabe 2 · Formel-Detektiv</strong><small>w08-drucken-2-2.ods</small></span>
+      </a>
+      <a class="sol" href="../downloads/w08-drucken-2-2-LOESUNG.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Lösung</strong><small>Erst selbst probieren, dann vergleichen!</small></span>
+      </a>
+    </div>
+    <h3 class="sub"><span class="badge plus">Plus</span> Nur wenn du mit Pflicht fertig bist</h3>
+    <div class="dl plus">
+      <a href="../downloads/w08-drucken-2-3.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Aufgabe 3 · Sparen oder Schulden?</strong><small>w08-drucken-2-3.ods</small></span>
+      </a>
+      <a class="sol" href="../downloads/w08-drucken-2-3-LOESUNG.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Lösung</strong><small>Erst selbst probieren, dann vergleichen!</small></span>
+      </a>
+    </div>
+    <div class="frei-box" id="freiwillig">
+      <h3 class="frei-titel"><span class="badge expedition">Freiwillig</span> Für alle, die mehr wollen</h3>
+      <div class="dl frei">
+        <a href="../downloads/k9-04-wenn-rechnen-mehr-zinsen.ods" download>
+          <span class="ico" aria-hidden="true">ODS</span>
+          <span><strong>Üben · Zinsen bei der Bank</strong><small>k9-04-wenn-rechnen-mehr-zinsen.ods</small></span>
+        </a>
+        <a class="sol" href="../downloads/k9-04-wenn-rechnen-mehr-zinsen-LOESUNG.ods" download>
+          <span class="ico" aria-hidden="true">ODS</span>
+          <span><strong>Lösung</strong><small>Erst selbst probieren, dann vergleichen!</small></span>
+        </a>
+      </div>
+      <div class="dl frei">
+        <a href="../downloads/w08-drucken-2-expedition.ods" download>
+          <span class="ico" aria-hidden="true">ODS</span>
+          <span><strong>★ Expedition · Wann ist das Geld doppelt so viel?</strong><small>w08-drucken-2-expedition.ods</small></span>
+        </a>
+        <a class="sol" href="../downloads/w08-drucken-2-expedition-LOESUNG.ods" download>
+          <span class="ico" aria-hidden="true">ODS</span>
+          <span><strong>Lösung</strong><small>Erst selbst probieren, dann vergleichen!</small></span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Merke -->
+  <section class="card merke print-keep" id="merke">
+    <h2>Merke (Hefteintrag)</h2>
+    <ul>
+      <li><strong>Ansicht → Formel</strong> zeigt alle Formeln – nur auf dem Bildschirm. Gut zum Kontrollieren: Eine getippte Zahl fällt sofort auf.</li>
+      <li>Formeln drucken: Format → Seitenvorlage … → Tabelle → ☑ Formeln.</li>
+      <li>Immer dazu: ☑ Zeilen- und Spaltenköpfe. Sonst weiß niemand, welche Zelle B5 ist.</li>
+      <li>In die Mitte: Format → Seitenvorlage … → Seite → Tabellenausrichtung: Horizontal und Vertikal.</li>
+      <li>Zinsen = Guthaben · Zinssatz. Der Zinssatz steht in einer eigenen Zelle und bekommt in der Formel ein <code>$</code>.</li>
+    </ul>
+    <div class="btn-row"><button class="btn secondary" type="button" onclick="window.print()">🖨 Merke drucken</button></div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap t">Lernmaterial von <a href="https://herrseibert.de">herrseibert.de</a> · Lizenz <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.de">CC BY-SA 4.0</a> · ohne Tracking, ohne Cookies<br>Erstellt von der KI Claude von Anthropic.</div>
+  <div class="wrap t gh">Fehler gefunden oder eine Idee? → <a href="https://github.com/baumlaube/calc-course">Kurs auf GitHub</a></div>
+  <div class="wrap legal"><a href="../impressum.html">Impressum</a> · <a href="../datenschutz.html">Datenschutz</a></div>
+</footer>
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const { feedback, kurzCheck } = window.Kurs;
+  const T = (x) => (window.T ? window.T(x) : x);
+  const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+
+  /* Lenis Sparplan (wie in Aufgabe 1, dort 5 Jahre): 1.000 € von Oma, 3 % Zinsen im Jahr.
+     Zinsen = Guthaben am Anfang · Zinssatz ($B$2), Ende = Anfang + Zinsen, das nächste Jahr fängt mit dem Ende an. */
+  const SPAR = {
+    A1: "Startbetrag", B1: 1000,
+    A2: "Zinssatz", B2: 0.03,
+    A4: "Jahr", B4: "Anfang", C4: "Zinsen", D4: "Ende",
+    A5: 1, B5: "=B1", C5: "=B5*$B$2", D5: "=B5+C5",
+    A6: 2, B6: "=D5", C6: "=B6*$B$2", D6: "=B6+C6",
+    A7: 3, B7: "=D6", C7: "=B7*$B$2", D7: "=B7+C7",
+  };
+  const STIL = { A1: "label", A2: "label", A4: "head", B4: "head", C4: "head", D4: "head" };
+  const FMT = { B1: "eur", B2: "pct", B: "eur", C: "eur", D: "eur" };
+  const COLS = "ABCD", ROWS = 7;
+  // Unsichtbare Rechentabelle: liefert für das Papier Ergebnisse (mit Format) und Formeln
+  const spar = new MiniCalc(document.createElement("div"), { cols: 4, rows: ROWS, cells: SPAR, styles: STIL, formats: FMT });
+
+  /** Papier: eine kleine Druckvorschau. st = { formeln, koepfe, gitter, h, v, quer } – alles aus = so druckt Calc ohne Einstellungen. */
+  function papier(box, st, label) {
+    spar._memo = new Map();
+    let t = "<table>";
+    if (st.koepfe) t += "<tr><th></th>" + [...COLS].map((c) => `<th>${c}</th>`).join("") + "</tr>";
+    for (let r = 1; r <= ROWS; r++) {
+      t += "<tr>" + (st.koepfe ? `<th>${r}</th>` : "");
+      for (const c of COLS) {
+        const a = c + r, raw = spar.raw[a], v = spar.get(a);
+        const f = typeof raw === "string" && raw.startsWith("=");
+        const text = st.formeln && f ? raw : spar.format(a, v);
+        const num = typeof v === "number";
+        t += `<td class="${[num ? "num" : "", st.formeln && f ? "f" : ""].join(" ").trim()}">${esc(text === "" ? "" : T(String(text)))}</td>`;
+      }
+      t += "</tr>";
+    }
+    t += "</table>";
+    const cls = ["papier", st.quer ? "quer" : "", st.koepfe ? "koepfe" : "", st.gitter ? "gitter" : "", st.h ? "zh" : "", st.v ? "zv" : "", st.achtung ? "achtung" : ""].filter(Boolean).join(" ");
+    box.innerHTML = `<div class="papier-box"><div class="${cls}" role="img" aria-label="${esc(T("Druckvorschau"))}">` +
+      `<div class="p-kopf">Sparplan</div><div class="p-body">${t}</div><div class="p-fuss">${esc(T("Seite"))} 1</div></div>` +
+      `<p class="papier-lab">${label || T("🖨 Druckvorschau")}</p></div>`;
+  }
+
+  /* ---------- 1 · Start: Was steht auf dem Papier? ---------- */
+  const fb1 = document.getElementById("fb1");
+  const c1 = new MiniCalc(document.getElementById("calc1"), { cols: 4, rows: ROWS, cells: SPAR, styles: STIL, formats: FMT, select: "C5" });
+  c1.formeln(true);
+  const predict = document.getElementById("predict");
+  predict.addEventListener("click", (ev) => {
+    const b = ev.target.closest(".choice");
+    if (!b || b.disabled) return;
+    predict.querySelectorAll(".choice").forEach((x) => { x.disabled = true; });
+    predict.querySelector('[data-v="zahlen"]').classList.add("right");
+    const ok = b.dataset.v === "zahlen";
+    if (!ok) b.classList.add("wrong");
+    const p1 = document.getElementById("papier1");
+    p1.hidden = false;
+    papier(p1, {});
+    Register.done("problem");
+    feedback(fb1, (ok ? T("✔ Genau!") + " " : "") +
+      T("Auf dem Papier stehen nur <strong>Zahlen</strong>. Ansicht → Formel ändert nur den Bildschirm, nicht den Ausdruck.") + " " +
+      T("Wie die Formeln aufs Papier kommen, zeigt dir der Reiter „Formeln drucken“."), ok ? "ok" : "hint");
+  });
+
+  /* ---------- 2 · Erklär-Animation: Bildschirm oben, Papier unten ---------- */
+  const p2 = document.getElementById("papier2");
+  papier(p2, {});
+  const alle = ["B5", "C5", "D5", "B6", "C6", "D6", "B7", "C7", "D7"];
+  Anim(document.getElementById("anim1"), {
+    calc: { cols: 4, rows: ROWS, cells: SPAR, styles: STIL, formats: FMT, select: "D7" },
+    intro: "Oben ist Lenis Bildschirm, unten das Papier aus der Druckvorschau. Klick auf Start.",
+    steps: [
+      { say: "Lenis Sparplan: Startbetrag 1.000 €, Zinssatz 3 %. Nach 3 Jahren hat sie 1.092,73 €. Auf dem Papier stehen nur Zahlen.",
+        run: async (h) => { papier(p2, {}); h.select("D7"); h.mark(["D7"]); } },
+      { say: "Leni klickt <strong>Ansicht → Formel</strong>. Schau auf den Bildschirm.", knopf: "✎ Ansicht → Formel ▶",
+        run: async (h) => { papier(p2, {}); h.c.formeln(false); h.mark(alle); } },
+      { say: "Jetzt zeigt jede Zelle ihre Formel, z. B. <mark>C5</mark>: <code>=B5*$B$2</code> – Zinsen = Anfang mal Zinssatz.",
+        run: async (h) => { papier(p2, {}); await h.wait(300); h.c.formeln(true); h.select("C5"); h.flash(alle); } },
+      { say: "Aber schau aufs Papier: Da stehen immer noch Zahlen! <strong>Ansicht → Formel</strong> ändert nur den Bildschirm.",
+        run: async (h) => { h.c.formeln(true); papier(p2, { achtung: true }); } },
+      { say: "Fürs Papier gibt es eine eigene Einstellung: Format → Seitenvorlage … → Reiter <strong>Tabelle</strong> → Drucken: ☑ <strong>Formeln</strong>.", knopf: "✎ OK ▶",
+        run: async (h) => { h.c.formeln(true); papier(p2, {}); } },
+      { say: "Jetzt stehen die Formeln auf dem Papier. Aber: <code>=B5*$B$2</code> – wo ist B5? Auf dem Papier fehlen A, B, C und 1, 2, 3.",
+        run: async (h) => { h.c.formeln(true); papier(p2, { formeln: true, achtung: true }); } },
+      { say: "Im selben Reiter: ☑ <strong>Zeilen- und Spaltenköpfe</strong>.", knopf: "✎ OK ▶",
+        run: async (h) => { h.c.formeln(true); papier(p2, { formeln: true }); } },
+      { say: "Jetzt stehen A, B, C oben und 1, 2, 3 links. Die Lehrkraft findet B5 und kann jede Formel prüfen.",
+        run: async (h) => { h.c.formeln(true); papier(p2, { formeln: true, koepfe: true, achtung: true }); } },
+      { say: "Noch schöner: ☑ <strong>Gitterlinien</strong> – Kästchen um jede Zelle, wie im Heft.",
+        run: async (h) => { h.c.formeln(true); papier(p2, { formeln: true, koepfe: true, gitter: true, achtung: true }); } },
+      { say: "Die Tabelle klebt oben links. Reiter <strong>Seite</strong> → Tabellenausrichtung: ☑ Horizontal ☑ Vertikal.", knopf: "✎ OK ▶",
+        run: async (h) => { h.c.formeln(true); papier(p2, { formeln: true, koepfe: true, gitter: true }); } },
+      { say: "Fertig: Formeln mit Köpfen, in der Mitte vom Blatt. Leni speichert es als PDF: Datei → Exportieren als PDF. ✔",
+        run: async (h) => { h.c.formeln(true); papier(p2, { formeln: true, koepfe: true, gitter: true, h: true, v: true, achtung: true }); } },
+    ],
+    onDone: () => Register.done("erklaerung"),
+  });
+
+  /* ---------- 3 · Training: Druck-Werkstatt (wie Format → Seitenvorlage …) ---------- */
+  const fb2 = document.getElementById("fb2");
+  // soll: true = muss an, false = muss aus, fehlt = egal
+  const AUFTRAG = [
+    { text: "Deine Lehrkraft will prüfen, wie du gerechnet hast. Sie muss bei jeder Formel sehen, welche Zelle gemeint ist.",
+      soll: { formeln: true, koepfe: true } },
+    { text: "Der Sparplan kommt an die Pinnwand. Nur die Ergebnisse – genau in der Mitte vom Blatt.",
+      soll: { formeln: false, koepfe: false, h: true, v: true } },
+    { text: "Für Oma: Sie will die Zahlen sehen, mit Kästchen wie im Heft. Formeln braucht sie nicht.",
+      soll: { formeln: false, gitter: true } },
+    { text: "Im Praktikum: Dein Chef will am Telefon sagen können: „In Zeile 6 stimmt etwas nicht.“ Formeln braucht er nicht.",
+      soll: { formeln: false, koepfe: true } },
+    { text: "Eine breite Tabelle: quer aufs Blatt und in die Mitte zwischen links und rechts. Oben darf sie bleiben.",
+      soll: { quer: true, h: true, v: false } },
+  ];
+  const HINWEIS = {
+    formeln: [T("Auf dem Papier stehen Formeln. Die braucht hier niemand: Reiter Tabelle → Formeln aus."),
+      T("Auf dem Papier fehlen die Formeln: Reiter Tabelle → ☑ Formeln.")],
+    koepfe: [T("A, B, C und 1, 2, 3 stören hier: Reiter Tabelle → Zeilen- und Spaltenköpfe aus."),
+      T("Ohne A, B, C und 1, 2, 3 weiß niemand, welche Zelle gemeint ist: Reiter Tabelle → ☑ Zeilen- und Spaltenköpfe.")],
+    gitter: [T("Hier sind keine Kästchen gewünscht: Reiter Tabelle → Gitterlinien aus."),
+      T("Kästchen um jede Zelle: Reiter Tabelle → ☑ Gitterlinien.")],
+    h: [T("Die Tabelle soll links bleiben: Reiter Seite → Horizontal aus."),
+      T("Die Tabelle soll in die Mitte zwischen links und rechts: Reiter Seite → ☑ Horizontal.")],
+    v: [T("Die Tabelle soll oben bleiben: Reiter Seite → Vertikal aus."),
+      T("Die Tabelle soll in die Mitte zwischen oben und unten: Reiter Seite → ☑ Vertikal.")],
+    quer: [T("Hochformat reicht hier: Reiter Seite → Hochformat."),
+      T("Eine breite Tabelle braucht Querformat: Reiter Seite → Querformat.")],
+  };
+  const ws = document.getElementById("werkstatt");
+  const chk = (k, lab) => `<label><input type="checkbox" data-k="${k}"> ${T(lab)}</label>`;
+  ws.innerHTML =
+    '<div class="dw">' +
+    '<p class="dw-auftrag"></p>' +
+    '<div class="dw-dlg" role="group" aria-label="' + esc(T("Seitenvorlage")) + '">' +
+    '<p class="dw-titel">' + T("Seitenvorlage: Standard") + "</p>" +
+    '<div class="dw-reiter" role="tablist">' +
+    '<button type="button" role="tab" aria-selected="true" data-r="seite">' + T("Seite") + "</button>" +
+    '<button type="button" role="tab" aria-selected="false" data-r="tabelle">' + T("Tabelle") + "</button></div>" +
+    '<div class="dw-seite" data-r="seite">' +
+    "<fieldset><legend>" + T("Ausrichtung") + "</legend>" +
+    '<label><input type="radio" name="dwAus" data-k="hoch" checked> ' + T("Hochformat") + "</label>" +
+    '<label><input type="radio" name="dwAus" data-k="quer"> ' + T("Querformat") + "</label></fieldset>" +
+    "<fieldset><legend>" + T("Tabellenausrichtung") + "</legend>" + chk("h", "Horizontal") + chk("v", "Vertikal") + "</fieldset></div>" +
+    '<div class="dw-seite" data-r="tabelle" hidden>' +
+    "<fieldset><legend>" + T("Drucken") + "</legend>" +
+    chk("koepfe", "Zeilen- und Spaltenköpfe") + chk("gitter", "Gitterlinien") + chk("formeln", "Formeln") + "</fieldset></div>" +
+    "</div>" +
+    '<div class="dw-vorschau"></div>' +
+    '<div class="btn-row" style="grid-column:1/-1"><button type="button" class="btn dw-ok">' + T("✔ So drucken") + "</button>" +
+    '<button type="button" class="btn dw-weiter" hidden>' + T("Nächster Auftrag ▶") + "</button></div>" +
+    "</div>";
+  const auftragEl = ws.querySelector(".dw-auftrag"), vorschau = ws.querySelector(".dw-vorschau"),
+    okBtn = ws.querySelector(".dw-ok"), weiterBtn = ws.querySelector(".dw-weiter");
+  const st = {};
+  const lesen = () => {
+    ws.querySelectorAll("input[data-k]").forEach((i) => { st[i.dataset.k] = i.checked; });
+    papier(vorschau, st);
+  };
+  ws.querySelectorAll(".dw-reiter button").forEach((b) => b.addEventListener("click", () => {
+    ws.querySelectorAll(".dw-reiter button").forEach((x) => x.setAttribute("aria-selected", String(x === b)));
+    ws.querySelectorAll(".dw-seite").forEach((s) => { s.hidden = s.dataset.r !== b.dataset.r; });
+  }));
+  ws.addEventListener("change", lesen);
+  let k = 0, fertig = false;
+  const zeige = () => {
+    auftragEl.innerHTML = "<strong>" + T(`Auftrag ${k + 1} von ${AUFTRAG.length}`) + ":</strong> " + T(AUFTRAG[k].text);
+    ws.querySelectorAll("input[data-k]").forEach((i) => { i.checked = i.dataset.k === "hoch"; i.disabled = false; });
+    lesen();
+    okBtn.hidden = false; weiterBtn.hidden = true;
+    fb2.classList.remove("show");
+  };
+  okBtn.addEventListener("click", () => {
+    lesen();
+    const soll = AUFTRAG[k].soll;
+    const falsch = ["formeln", "koepfe", "gitter", "quer", "h", "v"].find((x) => x in soll && !!st[x] !== soll[x]);
+    if (falsch) { feedback(fb2, "✘ " + HINWEIS[falsch][soll[falsch] ? 1 : 0], "hint"); return; }
+    ws.querySelectorAll("input[data-k]").forEach((i) => { i.disabled = true; });
+    okBtn.hidden = true;
+    if (k < AUFTRAG.length - 1) { weiterBtn.hidden = false; feedback(fb2, T("✔ Genau so braucht man den Ausdruck!"), "ok"); weiterBtn.focus(); }
+    else {
+      feedback(fb2, T("🏆 Alle fünf geschafft! Du weißt, wer welchen Ausdruck braucht – und wo du es einstellst."), "ok");
+      if (!fertig) { fertig = true; Register.done("training"); }
+    }
+  });
+  weiterBtn.addEventListener("click", () => { k = Math.min(k + 1, AUFTRAG.length - 1); zeige(); });
+  zeige();
+
+  /* ---------- 4 · Kurz-Check ---------- */
+  const check = [
+    { q: "Leni schaltet <strong>Ansicht → Formel</strong> ein und druckt. Was steht auf dem Papier?",
+      options: ["Die Ergebnisse", "Die Formeln", "Nichts"], right: 0,
+      why: "Ansicht → Formel ändert nur den Bildschirm. Fürs Papier: Seitenvorlage → Tabelle → Formeln.",
+      miss: [null, "Das wäre schön – aber Ansicht → Formel gilt nur für den Bildschirm.", "Gedruckt wird schon – nur eben die Zahlen."] },
+    { q: "Wo stellst du ein, dass die Formeln gedruckt werden?",
+      options: ["Format → Seitenvorlage … → Tabelle → Formeln", "Ansicht → Formel", "Datei → Druckvorschau"], right: 0,
+      why: "Alles, was auf das Papier kommt, steht in der Seitenvorlage. Formeln: Reiter Tabelle.",
+      miss: [null, "Das ändert nur den Bildschirm.", "Dort schaust du nur. Einstellen kannst du da nichts davon."] },
+    { q: "Warum druckst du zu den Formeln die <strong>Zeilen- und Spaltenköpfe</strong> mit?",
+      options: ["Damit man sieht, welche Zelle B5 ist", "Damit das Blatt voller aussieht", "Damit die Formeln rechnen"], right: 0,
+      why: "In der Formel steht B5. Ohne A, B, C und 1, 2, 3 findet niemand B5 auf dem Papier.",
+      miss: [null, "Es geht nicht ums Aussehen: Ohne Köpfe kann niemand die Formel prüfen.", "Auf dem Papier rechnet nichts. Die Köpfe helfen beim Lesen."] },
+    { q: "Die Tabelle soll genau in die Mitte vom Blatt. Was stellst du ein?",
+      options: ["Seite → Tabellenausrichtung: Horizontal und Vertikal", "Nur Horizontal", "Querformat"], right: 0,
+      why: "Horizontal: Mitte zwischen links und rechts. Vertikal: Mitte zwischen oben und unten. Beides zusammen: genau in der Mitte.",
+      miss: [null, "Dann steht sie in der Mitte zwischen links und rechts – aber noch oben.", "Querformat dreht nur das Blatt."] },
+  ];
+
+  /* ---------- ★ · Minispiel als Belohnung ---------- */
+  const rettung = check.concat([
+    { q: "Wofür ist <strong>Ansicht → Formel</strong> gut?",
+      options: ["Alle Formeln auf einmal sehen und prüfen", "Formeln drucken", "Formeln löschen"], right: 0,
+      why: "Auf einen Blick siehst du jede Formel. Eine getippte Zahl fällt dann sofort auf." },
+    { q: "In der Formel-Ansicht steht in C7 <code>34,61</code>, in allen anderen Zellen eine Formel. Was ist das Problem?",
+      options: ["C7 rechnet nicht mit, wenn sich etwas ändert", "Nichts – die Zahl stimmt ja", "C7 ist zu schmal"], right: 0,
+      why: "Eine getippte Zahl bleibt immer gleich. Ändert sich der Zinssatz, stimmt sie nicht mehr." },
+    { q: "Auf dem Papier steht in einer Zelle <code>###</code>. Was tust du?",
+      options: ["Spalte breiter ziehen", "Formel löschen", "Kleiner drucken"], right: 0,
+      why: "Die Formel ist zu lang für die Spalte. Zieh die Spalte breiter und schau noch einmal in die Druckvorschau." },
+    { q: "1.000 € Guthaben, 3 % Zinsen im Jahr. Wie viel Zinsen gibt es im ersten Jahr?",
+      options: ["30 €", "3 €", "300 €"], right: 0,
+      why: "Zinsen = Guthaben · Zinssatz: 1.000 € · 3 % = 30 €." },
+    { q: "Der Zinssatz steht in B2. Wie schreibst du ihn in die Formel, damit du sie runterziehen kannst?",
+      options: ["<code>$B$2</code>", "<code>B2</code>", "<code>3%</code>"], right: 0,
+      why: "Mit $ bleibt B2 beim Ziehen fest. Und die 3 % tippst du nicht in die Formel – sonst musst du bei jeder Änderung alles neu machen." },
+  ]);
+  // Kurz-Check: zufällige Runden aus allen Fragen (Kurz-Check + Rettungsfragen)
+  kurzCheck(document.getElementById("quiz"), rettung, { onDone: () => Register.done("check") });
+  Spiel(document.getElementById("spiel1"), { key: "w08", minuten: 5, nachfuellen: "check", after: "ueben", fragen: rettung });
+});
+</script>
+<script>
+/* Weißt du noch? – zwei Aufgaben aus Klasse 8 */
+document.addEventListener("DOMContentLoaded", () => {
+  Wdh(document.getElementById("wdh-box"), [
+    { type: "wahl", from: "aus Klasse 8", href: "../extra/04-drucken.html",
+      q: "Du willst vor dem Drucken sehen, wie das Blatt aussieht. Wo klickst du?",
+      options: ["Datei → Druckvorschau", "Ansicht → Zoom", "Einfügen → Seite"], right: 0,
+      why: "Die Druckvorschau zeigt jede Seite genau so, wie sie gedruckt wird.",
+      miss: [null, "Zoom macht nur die Tabelle am Bildschirm größer oder kleiner.", "So etwas gibt es in Calc nicht."] },
+    { type: "tippen", from: "aus Klasse 8", href: "../k8/05-absolute-bezuege.html",
+      q: "Rechne in C3 die Zinsen: Guthaben mal Zinssatz. Die Formel soll man nach unten ziehen können.",
+      table: { cols: 3, rows: 4, cells: { A1: "Zinssatz", B1: 0.03, A2: "Jahr", B2: "Guthaben", C2: "Zinsen", A3: 1, B3: 1000, A4: 2, B4: 1030 },
+        styles: { A1: "label", A2: "head", B2: "head", C2: "head" }, formats: { B1: "pct", B: "eur", C: "eur" } },
+      cell: "C3", solution: "=B3*$B$1",
+      check: Wdh.checks.dollar({ fix: "B1", move: "B3", value: 30 }),
+      why: "Guthaben mal Zinssatz: 1.000 € · 3 % = 30,00 €. B1 bekommt ein $, damit es beim Ziehen bleibt." },
+  ], { onDone: () => Register.done("wdh") });
+});
+</script>
+<script>
+/* Register erst bauen, wenn alle Übungen fertig aufgebaut sind */
+document.addEventListener("DOMContentLoaded", () => {
+  Register(document.getElementById("lernen"), { key: "w08", after: "ueben", nr: "WiK" });
+});
+</script>
+</body>
+</html>
