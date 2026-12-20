@@ -11,11 +11,9 @@
  "③ Grenze aus einer Zelle: als Wert $B$1 eintragen – mit $, wie bei WENN 3.": "<strong>③</strong> Межа з клітинки: як значення введи <code>$B$1</code> – зі знаком <code>$</code>, як у WENN 3.",
  "Falsche Reihenfolge? Format → Bedingt → Verwalten … → Bearbeiten. Dort kannst du Bedingungen nach oben und unten schieben.": "Неправильний порядок? <strong>Format → Bedingt → Verwalten … → Bearbeiten</strong> (керувати → редагувати). Там умови можна пересувати вгору і вниз.",
  "3 Regel-Labor in 3 Stufen 10 Min": "<span class=\"step-no\">3</span> Лабораторія правил: 3 рівні <span class=\"chip\">10 хв</span>",
- "Mehrere Bedingungen: Calc nimmt die erste, die passt. Darum die strengste Bedingung zuerst.": "Кілька умов: Calc бере <strong>першу</strong>, яка підходить. Тому найсуворішу умову став першою.",
  "Ampel: 1. kleiner als 20% → Schlecht · 2. kleiner als 50% → Neutral · 3. größer oder gleich 50% → Gut": "Світлофор: 1. kleiner als 20% → Schlecht · 2. kleiner als 50% → Neutral · 3. größer oder gleich 50% → Gut",
  "Text im Dialog in Anführungszeichen: Zellwert ist · gleich · \"fehlt\"": "Текст у діалозі в лапках: Zellwert ist · gleich · <code>\"fehlt\"</code>",
  "Grenze aus einer Zelle: als Wert $B$2 eintragen – mit $, wie bei WENN.": "Межа з клітинки: як значення введи <code>$B$2</code> – зі знаком <code>$</code>, як у WENN.",
- "Regeln ansehen, ändern, löschen: Format → Bedingt → Verwalten …": "Переглянути, змінити, видалити правила: <strong>Format → Bedingt → Verwalten …</strong>",
  "✔ Genau – gelb!": "✔ Саме так – жовтого!",
  "Calc prüft von oben nach unten: 15 % ist kleiner als 50 % – Bedingung 1 passt schon. Bedingung 2 wird gar nicht mehr angeschaut.": "Calc перевіряє згори вниз: 15 % менше ніж 50 % – <strong>умова 1 вже підходить</strong>. На умову 2 Calc навіть не дивиться.",
  "Klick auf ⇅ Reihenfolge tauschen.": "Натисни <strong>⇅ Reihenfolge tauschen</strong> (поміняти порядок).",
@@ -110,5 +108,6 @@
  "Der Pirat hat genau 50 % – das ist schon grün: größer oder gleich 50 %.": "У пірата рівно 50 % – це вже зелений: <strong>größer oder gleich</strong> (більше або дорівнює) 50 %.",
  "Der Roboter hat genau 20 % – das ist nicht mehr rot, sondern gelb.": "У робота рівно 20 % – це вже не червоний, а жовтий.",
  "Neue Regel: Heiltrank schon unter 40 %. Die Hexe hat 35 % – noch ist sie gelb. Du änderst nur B1.": "Нове правило: зілля здоров'я вже нижче 40 %. У відьми 35 % – вона ще жовта. Ти змінюєш тільки B1.",
- "B1 ist geändert – die Hexe wird auch rot. Ändert sich die Grenze, färbt Calc alles neu. 🎉": "B1 змінено – відьма теж стає червоною. Змінюється межа – Calc усе перефарбовує. 🎉"
+ "B1 ist geändert – die Hexe wird auch rot. Ändert sich die Grenze, färbt Calc alles neu. 🎉": "B1 змінено – відьма теж стає червоною. Змінюється межа – Calc усе перефарбовує. 🎉",
+ "Heute neu: Abschnitt ② Ampel, Text und Grenzen. Jetzt ist dein Ratgeber komplett.": "<strong>Сьогодні нове: розділ ② Ampel, Text und Grenzen (світлофор, текст і межі).</strong> Тепер твій порадник повний."
 }

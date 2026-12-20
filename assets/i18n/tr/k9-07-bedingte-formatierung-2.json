@@ -11,11 +11,9 @@
  "③ Grenze aus einer Zelle: als Wert $B$1 eintragen – mit $, wie bei WENN 3.": "<strong>③</strong> Hücreden sınır: değer olarak <code>$B$1</code> gir – <code>$</code> ile, WENN 3'teki gibi.",
  "Falsche Reihenfolge? Format → Bedingt → Verwalten … → Bearbeiten. Dort kannst du Bedingungen nach oben und unten schieben.": "Sıra yanlış mı? <strong>Format → Bedingt → Verwalten … → Bearbeiten</strong> (yönet → düzenle). Orada koşulları yukarı ve aşağı taşıyabilirsin.",
  "3 Regel-Labor in 3 Stufen 10 Min": "<span class=\"step-no\">3</span> 3 seviyede kural laboratuvarı <span class=\"chip\">10 dk</span>",
- "Mehrere Bedingungen: Calc nimmt die erste, die passt. Darum die strengste Bedingung zuerst.": "Birkaç koşul: Calc uyan <strong>ilk</strong> koşulu alır. Bu yüzden en sıkı koşulu başa koy.",
  "Ampel: 1. kleiner als 20% → Schlecht · 2. kleiner als 50% → Neutral · 3. größer oder gleich 50% → Gut": "Trafik ışığı: 1. kleiner als 20% → Schlecht · 2. kleiner als 50% → Neutral · 3. größer oder gleich 50% → Gut",
  "Text im Dialog in Anführungszeichen: Zellwert ist · gleich · \"fehlt\"": "Penceredeki metin tırnak içinde: Zellwert ist · gleich · <code>\"fehlt\"</code>",
  "Grenze aus einer Zelle: als Wert $B$2 eintragen – mit $, wie bei WENN.": "Hücreden sınır: değer olarak <code>$B$2</code> gir – <code>$</code> ile, WENN'deki gibi.",
- "Regeln ansehen, ändern, löschen: Format → Bedingt → Verwalten …": "Kuralları görmek, değiştirmek, silmek: <strong>Format → Bedingt → Verwalten …</strong>",
  "✔ Genau – gelb!": "✔ Aynen – sarı!",
  "Calc prüft von oben nach unten: 15 % ist kleiner als 50 % – Bedingung 1 passt schon. Bedingung 2 wird gar nicht mehr angeschaut.": "Calc yukarıdan aşağıya kontrol eder: %15, %50'den küçük – <strong>koşul 1 zaten uyuyor</strong>. Koşul 2'ye hiç bakılmaz.",
  "Klick auf ⇅ Reihenfolge tauschen.": "<strong>⇅ Reihenfolge tauschen</strong> (sırayı değiştir) düğmesine tıkla.",
@@ -110,5 +108,6 @@
  "Der Pirat hat genau 50 % – das ist schon grün: größer oder gleich 50 %.": "Korsanın tam %50'si var – bu zaten yeşil: <strong>größer oder gleich</strong> (büyük veya eşit) 50 %.",
  "Der Roboter hat genau 20 % – das ist nicht mehr rot, sondern gelb.": "Robotun tam %20'si var – bu artık kırmızı değil, sarı.",
  "Neue Regel: Heiltrank schon unter 40 %. Die Hexe hat 35 % – noch ist sie gelb. Du änderst nur B1.": "Yeni kural: can iksiri artık %40'ın altında. Cadının %35'i var – hâlâ sarı. Sadece B1'i değiştiriyorsun.",
- "B1 ist geändert – die Hexe wird auch rot. Ändert sich die Grenze, färbt Calc alles neu. 🎉": "B1 değişti – cadı da kırmızı olur. Sınır değişince Calc her şeyi yeniden boyar. 🎉"
+ "B1 ist geändert – die Hexe wird auch rot. Ändert sich die Grenze, färbt Calc alles neu. 🎉": "B1 değişti – cadı da kırmızı olur. Sınır değişince Calc her şeyi yeniden boyar. 🎉",
+ "Heute neu: Abschnitt ② Ampel, Text und Grenzen. Jetzt ist dein Ratgeber komplett.": "<strong>Bugün yeni: Bölüm ② Ampel, Text und Grenzen (trafik ışığı, metin ve sınırlar).</strong> Artık rehberin tamam."
 }

@@ -11,11 +11,9 @@
  "③ Grenze aus einer Zelle: als Wert $B$1 eintragen – mit $, wie bei WENN 3.": "<strong>③</strong> Limite tirée d'une cellule : entre <code>$B$1</code> comme valeur – avec <code>$</code>, comme dans WENN 3.",
  "Falsche Reihenfolge? Format → Bedingt → Verwalten … → Bearbeiten. Dort kannst du Bedingungen nach oben und unten schieben.": "Mauvais ordre ? <strong>Format → Bedingt → Verwalten … → Bearbeiten</strong> (gérer → modifier). Là, tu peux monter et descendre les conditions.",
  "3 Regel-Labor in 3 Stufen 10 Min": "<span class=\"step-no\">3</span> Le labo des règles en 3 niveaux <span class=\"chip\">10 min</span>",
- "Mehrere Bedingungen: Calc nimmt die erste, die passt. Darum die strengste Bedingung zuerst.": "Plusieurs conditions : Calc prend la <strong>première</strong> qui convient. Mets donc la condition la plus stricte en premier.",
  "Ampel: 1. kleiner als 20% → Schlecht · 2. kleiner als 50% → Neutral · 3. größer oder gleich 50% → Gut": "Feu tricolore : 1. kleiner als 20% → Schlecht · 2. kleiner als 50% → Neutral · 3. größer oder gleich 50% → Gut",
  "Text im Dialog in Anführungszeichen: Zellwert ist · gleich · \"fehlt\"": "Texte entre guillemets dans la boîte de dialogue : Zellwert ist · gleich · <code>\"fehlt\"</code>",
  "Grenze aus einer Zelle: als Wert $B$2 eintragen – mit $, wie bei WENN.": "Limite tirée d'une cellule : entre <code>$B$2</code> comme valeur – avec <code>$</code>, comme avec WENN.",
- "Regeln ansehen, ändern, löschen: Format → Bedingt → Verwalten …": "Voir, modifier, supprimer les règles : <strong>Format → Bedingt → Verwalten …</strong>",
  "✔ Genau – gelb!": "✔ Exactement – jaune !",
  "Calc prüft von oben nach unten: 15 % ist kleiner als 50 % – Bedingung 1 passt schon. Bedingung 2 wird gar nicht mehr angeschaut.": "Calc vérifie de haut en bas : 15 % est inférieur à 50 % – <strong>la condition 1 convient déjà</strong>. La condition 2 n'est même pas regardée.",
  "Klick auf ⇅ Reihenfolge tauschen.": "Clique sur <strong>⇅ Reihenfolge tauschen</strong> (inverser l'ordre).",
@@ -110,5 +108,6 @@
  "Der Pirat hat genau 50 % – das ist schon grün: größer oder gleich 50 %.": "Le pirate a exactement 50 % – c'est déjà vert : <strong>größer oder gleich</strong> (supérieur ou égal) 50 %.",
  "Der Roboter hat genau 20 % – das ist nicht mehr rot, sondern gelb.": "Le robot a exactement 20 % – ce n'est plus rouge, mais jaune.",
  "Neue Regel: Heiltrank schon unter 40 %. Die Hexe hat 35 % – noch ist sie gelb. Du änderst nur B1.": "Nouvelle règle : potion de soin déjà en dessous de 40 %. La sorcière a 35 % – elle est encore jaune. Tu ne changes que B1.",
- "B1 ist geändert – die Hexe wird auch rot. Ändert sich die Grenze, färbt Calc alles neu. 🎉": "B1 est modifiée – la sorcière devient rouge aussi. Si la limite change, Calc recolore tout. 🎉"
+ "B1 ist geändert – die Hexe wird auch rot. Ändert sich die Grenze, färbt Calc alles neu. 🎉": "B1 est modifiée – la sorcière devient rouge aussi. Si la limite change, Calc recolore tout. 🎉",
+ "Heute neu: Abschnitt ② Ampel, Text und Grenzen. Jetzt ist dein Ratgeber komplett.": "<strong>Nouveau aujourd'hui : partie ② Ampel, Text und Grenzen (feu tricolore, texte et limites).</strong> Maintenant, ton guide est complet."
 }

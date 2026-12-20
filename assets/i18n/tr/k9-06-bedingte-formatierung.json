@@ -15,8 +15,6 @@
  "Die drei wichtigsten Vorlagen:": "En önemli üç stil:",
  "Weitere Bedingungen für dieselben Zellen: im Dialog auf Hinzufügen. Ändern oder löschen: Format → Bedingt → Verwalten …": "Aynı hücreler için daha çok koşul: pencerede <strong>Hinzufügen</strong> (ekle) düğmesine tıkla. Değiştirmek veya silmek: <strong>Format → Bedingt → Verwalten …</strong> (yönet)",
  "3 Regel-Labor 8 Min": "<span class=\"step-no\">3</span> Kural laboratuvarı <span class=\"chip\">8 dk</span>",
- "Bedingte Formatierung ist WENN für Farben: Wenn der Zellwert … ist, dann färbe die Zelle.": "Koşullu biçimlendirme renkler için WENN'dir: hücre değeri … ise, hücreyi boya.",
- "So geht's: Zellen markieren → Format → Bedingt → Bedingung …": "Nasıl: hücreleri seç → <strong>Format → Bedingt → Bedingung …</strong>",
  "Im Dialog: Zellwert ist · größer als · 30 · Vorlage Schlecht (rot) → OK": "Pencerede: Zellwert ist · größer als · 30 · stil <strong>Schlecht</strong> (kötü, kırmızı) → OK",
  "Vorlagen: Gut = grün · Neutral = gelb · Schlecht = rot": "Stiller: <strong>Gut</strong> (iyi) = yeşil · <strong>Neutral</strong> (nötr) = sarı · <strong>Schlecht</strong> (kötü) = kırmızı",
  "Ändert sich die Zahl, ändert sich die Farbe – ganz von selbst.": "Sayı değişince renk de değişir – tamamen kendiliğinden.",
@@ -116,5 +114,6 @@
  "Regel-Labor": "Kural laboratuvarı",
  "Lea ändert B4 auf 60. Was passiert mit der roten Farbe?": "Lea B4'ü 60 yapıyor. Kırmızı renge ne olur?",
  "Die Zelle bleibt rot – obwohl 60 kein Lag ist. Die Farbe klebt fest.": "Hücre kırmızı kalır – 60 lag olmadığı hâlde. Renk yapışıp kalır.",
- "Jetzt ändern sich zwei Zahlen: Runde 1 bekommt 140, Runde 5 bekommt 90. Schau auf die Farben!": "Şimdi iki sayı değişiyor: 1. tur 140, 5. tur 90 alıyor. Renklere bak!"
+ "Jetzt ändern sich zwei Zahlen: Runde 1 bekommt 140, Runde 5 bekommt 90. Schau auf die Farben!": "Şimdi iki sayı değişiyor: 1. tur 140, 5. tur 90 alıyor. Renklere bak!",
+ "Heute neu: Abschnitt ① WENN für Farben. Abschnitt ② lernst du in der nächsten Stunde.": "<strong>Bugün yeni: Bölüm ① WENN für Farben (renkler için WENN).</strong> ② bölümünü sonraki derste öğreneceksin."
 }

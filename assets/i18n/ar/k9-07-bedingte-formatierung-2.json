@@ -11,11 +11,9 @@
  "③ Grenze aus einer Zelle: als Wert $B$1 eintragen – mit $, wie bei WENN 3.": "<strong>③</strong> حدّ من خلية: أدخل كقيمة <code>$B$1</code> – مع <code>$</code>، كما في WENN 3.",
  "Falsche Reihenfolge? Format → Bedingt → Verwalten … → Bearbeiten. Dort kannst du Bedingungen nach oben und unten schieben.": "ترتيب خاطئ؟ <strong>Format → Bedingt → Verwalten … → Bearbeiten</strong> (إدارة → تحرير). هناك يمكنك تحريك الشروط إلى الأعلى والأسفل.",
  "3 Regel-Labor in 3 Stufen 10 Min": "<span class=\"step-no\">3</span> مختبر القواعد في 3 مستويات <span class=\"chip\">10 د</span>",
- "Mehrere Bedingungen: Calc nimmt die erste, die passt. Darum die strengste Bedingung zuerst.": "عدة شروط: Calc يأخذ <strong>أول</strong> شرط يناسب. لذلك ضع الشرط الأشدّ أولًا.",
  "Ampel: 1. kleiner als 20% → Schlecht · 2. kleiner als 50% → Neutral · 3. größer oder gleich 50% → Gut": "إشارة المرور: 1. kleiner als 20% → Schlecht · 2. kleiner als 50% → Neutral · 3. größer oder gleich 50% → Gut",
  "Text im Dialog in Anführungszeichen: Zellwert ist · gleich · \"fehlt\"": "النص في مربع الحوار بين علامتي تنصيص: Zellwert ist · gleich · <code>\"fehlt\"</code>",
  "Grenze aus einer Zelle: als Wert $B$2 eintragen – mit $, wie bei WENN.": "حدّ من خلية: أدخل كقيمة <code>$B$2</code> – مع <code>$</code>، كما في WENN.",
- "Regeln ansehen, ändern, löschen: Format → Bedingt → Verwalten …": "عرض القواعد وتغييرها وحذفها: <strong>Format → Bedingt → Verwalten …</strong>",
  "✔ Genau – gelb!": "✔ بالضبط – أصفر!",
  "Calc prüft von oben nach unten: 15 % ist kleiner als 50 % – Bedingung 1 passt schon. Bedingung 2 wird gar nicht mehr angeschaut.": "Calc يفحص من الأعلى إلى الأسفل: 15 % أصغر من 50 % – <strong>الشرط 1 يناسب أصلًا</strong>. الشرط 2 لا يُنظر إليه أبدًا.",
  "Klick auf ⇅ Reihenfolge tauschen.": "انقر على <strong>⇅ Reihenfolge tauschen</strong> (تبديل الترتيب).",
@@ -110,5 +108,6 @@
  "Der Pirat hat genau 50 % – das ist schon grün: größer oder gleich 50 %.": "لدى القرصان 50 % بالضبط – هذا أخضر: <strong>größer oder gleich</strong> (أكبر من أو يساوي) 50 %.",
  "Der Roboter hat genau 20 % – das ist nicht mehr rot, sondern gelb.": "لدى الروبوت 20 % بالضبط – هذا لم يعد أحمر، بل أصفر.",
  "Neue Regel: Heiltrank schon unter 40 %. Die Hexe hat 35 % – noch ist sie gelb. Du änderst nur B1.": "قاعدة جديدة: جرعة الشفاء من تحت 40 %. الساحرة لديها 35 % – وما زالت صفراء. أنت تغيّر B1 فقط.",
- "B1 ist geändert – die Hexe wird auch rot. Ändert sich die Grenze, färbt Calc alles neu. 🎉": "تم تغيير B1 – وتصبح الساحرة حمراء أيضًا. إذا تغيّر الحد، يعيد Calc تلوين كل شيء. 🎉"
+ "B1 ist geändert – die Hexe wird auch rot. Ändert sich die Grenze, färbt Calc alles neu. 🎉": "تم تغيير B1 – وتصبح الساحرة حمراء أيضًا. إذا تغيّر الحد، يعيد Calc تلوين كل شيء. 🎉",
+ "Heute neu: Abschnitt ② Ampel, Text und Grenzen. Jetzt ist dein Ratgeber komplett.": "<strong>جديد اليوم: القسم ② Ampel, Text und Grenzen (إشارة المرور والنص والحدود).</strong> الآن دليلك كامل."
 }

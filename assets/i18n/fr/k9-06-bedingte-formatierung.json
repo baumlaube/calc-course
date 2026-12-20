@@ -15,8 +15,6 @@
  "Die drei wichtigsten Vorlagen:": "Les trois styles les plus importants :",
  "Weitere Bedingungen für dieselben Zellen: im Dialog auf Hinzufügen. Ändern oder löschen: Format → Bedingt → Verwalten …": "D'autres conditions pour les mêmes cellules : clique sur <strong>Hinzufügen</strong> (ajouter) dans la boîte de dialogue. Modifier ou supprimer : <strong>Format → Bedingt → Verwalten …</strong> (gérer)",
  "3 Regel-Labor 8 Min": "<span class=\"step-no\">3</span> Le labo des règles <span class=\"chip\">8 min</span>",
- "Bedingte Formatierung ist WENN für Farben: Wenn der Zellwert … ist, dann färbe die Zelle.": "La mise en forme conditionnelle, c'est WENN pour les couleurs : si la valeur de la cellule est …, colorie la cellule.",
- "So geht's: Zellen markieren → Format → Bedingt → Bedingung …": "Comment : sélectionner les cellules → <strong>Format → Bedingt → Bedingung …</strong>",
  "Im Dialog: Zellwert ist · größer als · 30 · Vorlage Schlecht (rot) → OK": "Dans la boîte de dialogue : Zellwert ist · größer als · 30 · style <strong>Schlecht</strong> (mauvais, rouge) → OK",
  "Vorlagen: Gut = grün · Neutral = gelb · Schlecht = rot": "Styles : <strong>Gut</strong> (bon) = vert · <strong>Neutral</strong> (neutre) = jaune · <strong>Schlecht</strong> (mauvais) = rouge",
  "Ändert sich die Zahl, ändert sich die Farbe – ganz von selbst.": "Quand le nombre change, la couleur change – toute seule.",
@@ -116,5 +114,6 @@
  "Regel-Labor": "Le labo des règles",
  "Lea ändert B4 auf 60. Was passiert mit der roten Farbe?": "Lea change B4 en 60. Que se passe-t-il avec la couleur rouge ?",
  "Die Zelle bleibt rot – obwohl 60 kein Lag ist. Die Farbe klebt fest.": "La cellule reste rouge – alors que 60 n'est pas du lag. La couleur reste collée.",
- "Jetzt ändern sich zwei Zahlen: Runde 1 bekommt 140, Runde 5 bekommt 90. Schau auf die Farben!": "Maintenant deux nombres changent : la manche 1 reçoit 140, la manche 5 reçoit 90. Regarde les couleurs !"
+ "Jetzt ändern sich zwei Zahlen: Runde 1 bekommt 140, Runde 5 bekommt 90. Schau auf die Farben!": "Maintenant deux nombres changent : la manche 1 reçoit 140, la manche 5 reçoit 90. Regarde les couleurs !",
+ "Heute neu: Abschnitt ① WENN für Farben. Abschnitt ② lernst du in der nächsten Stunde.": "<strong>Nouveau aujourd'hui : partie ① WENN für Farben (WENN pour les couleurs).</strong> Tu apprends la partie ② à la prochaine heure."
 }

@@ -15,8 +15,6 @@
  "Die drei wichtigsten Vorlagen:": "Три найважливіші стилі:",
  "Weitere Bedingungen für dieselben Zellen: im Dialog auf Hinzufügen. Ändern oder löschen: Format → Bedingt → Verwalten …": "Більше умов для тих самих клітинок: натисни в діалозі <strong>Hinzufügen</strong> (додати). Змінити або видалити: <strong>Format → Bedingt → Verwalten …</strong> (керувати)",
  "3 Regel-Labor 8 Min": "<span class=\"step-no\">3</span> Лабораторія правил <span class=\"chip\">8 хв</span>",
- "Bedingte Formatierung ist WENN für Farben: Wenn der Zellwert … ist, dann färbe die Zelle.": "Умовне форматування – це WENN для кольорів: якщо значення клітинки …, пофарбуй клітинку.",
- "So geht's: Zellen markieren → Format → Bedingt → Bedingung …": "Як: виділити клітинки → <strong>Format → Bedingt → Bedingung …</strong>",
  "Im Dialog: Zellwert ist · größer als · 30 · Vorlage Schlecht (rot) → OK": "У діалозі: Zellwert ist · größer als · 30 · стиль <strong>Schlecht</strong> (погано, червоний) → OK",
  "Vorlagen: Gut = grün · Neutral = gelb · Schlecht = rot": "Стилі: <strong>Gut</strong> (добре) = зелений · <strong>Neutral</strong> (нейтрально) = жовтий · <strong>Schlecht</strong> (погано) = червоний",
  "Ändert sich die Zahl, ändert sich die Farbe – ganz von selbst.": "Коли число змінюється, змінюється й колір – сам собою.",
@@ -116,5 +114,6 @@
  "Regel-Labor": "Лабораторія правил",
  "Lea ändert B4 auf 60. Was passiert mit der roten Farbe?": "Леа змінює B4 на 60. Що станеться з червоним кольором?",
  "Die Zelle bleibt rot – obwohl 60 kein Lag ist. Die Farbe klebt fest.": "Клітинка залишається червоною – хоча 60 – це не лаг. Колір «прилип».",
- "Jetzt ändern sich zwei Zahlen: Runde 1 bekommt 140, Runde 5 bekommt 90. Schau auf die Farben!": "Тепер змінюються два числа: раунд 1 отримує 140, раунд 5 – 90. Дивись на кольори!"
+ "Jetzt ändern sich zwei Zahlen: Runde 1 bekommt 140, Runde 5 bekommt 90. Schau auf die Farben!": "Тепер змінюються два числа: раунд 1 отримує 140, раунд 5 – 90. Дивись на кольори!",
+ "Heute neu: Abschnitt ① WENN für Farben. Abschnitt ② lernst du in der nächsten Stunde.": "<strong>Сьогодні нове: розділ ① WENN für Farben (WENN для кольорів).</strong> Розділ ② ти вивчиш на наступному уроці."
 }

@@ -15,8 +15,6 @@
  "Die drei wichtigsten Vorlagen:": "Los tres estilos más importantes:",
  "Weitere Bedingungen für dieselben Zellen: im Dialog auf Hinzufügen. Ändern oder löschen: Format → Bedingt → Verwalten …": "Más condiciones para las mismas celdas: haz clic en <strong>Hinzufügen</strong> (añadir) en el cuadro de diálogo. Cambiar o borrar: <strong>Format → Bedingt → Verwalten …</strong> (gestionar)",
  "3 Regel-Labor 8 Min": "<span class=\"step-no\">3</span> El laboratorio de reglas <span class=\"chip\">8 min</span>",
- "Bedingte Formatierung ist WENN für Farben: Wenn der Zellwert … ist, dann färbe die Zelle.": "El formato condicional es WENN para colores: si el valor de la celda es …, colorea la celda.",
- "So geht's: Zellen markieren → Format → Bedingt → Bedingung …": "Así: seleccionar celdas → <strong>Format → Bedingt → Bedingung …</strong>",
  "Im Dialog: Zellwert ist · größer als · 30 · Vorlage Schlecht (rot) → OK": "En el cuadro de diálogo: Zellwert ist · größer als · 30 · estilo <strong>Schlecht</strong> (malo, rojo) → OK",
  "Vorlagen: Gut = grün · Neutral = gelb · Schlecht = rot": "Estilos: <strong>Gut</strong> (bueno) = verde · <strong>Neutral</strong> (neutro) = amarillo · <strong>Schlecht</strong> (malo) = rojo",
  "Ändert sich die Zahl, ändert sich die Farbe – ganz von selbst.": "Cuando el número cambia, el color cambia, solo.",
@@ -116,5 +114,6 @@
  "Regel-Labor": "El laboratorio de reglas",
  "Lea ändert B4 auf 60. Was passiert mit der roten Farbe?": "Lea cambia B4 a 60. ¿Qué pasa con el color rojo?",
  "Die Zelle bleibt rot – obwohl 60 kein Lag ist. Die Farbe klebt fest.": "La celda sigue roja – aunque 60 no es lag. El color se queda pegado.",
- "Jetzt ändern sich zwei Zahlen: Runde 1 bekommt 140, Runde 5 bekommt 90. Schau auf die Farben!": "Ahora cambian dos números: la ronda 1 recibe 140, la ronda 5 recibe 90. ¡Mira los colores!"
+ "Jetzt ändern sich zwei Zahlen: Runde 1 bekommt 140, Runde 5 bekommt 90. Schau auf die Farben!": "Ahora cambian dos números: la ronda 1 recibe 140, la ronda 5 recibe 90. ¡Mira los colores!",
+ "Heute neu: Abschnitt ① WENN für Farben. Abschnitt ② lernst du in der nächsten Stunde.": "<strong>Nuevo hoy: apartado ① WENN für Farben (WENN para colores).</strong> El apartado ② lo aprendes en la próxima clase."
 }

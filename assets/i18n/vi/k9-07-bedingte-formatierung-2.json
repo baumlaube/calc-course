@@ -17,11 +17,9 @@
  "Falsche Reihenfolge? Format → Bedingt → Verwalten … → Bearbeiten. Dort kannst du Bedingungen nach oben und unten schieben.": "Sai thứ tự? <strong>Format → Bedingt → Verwalten … → Bearbeiten</strong> (quản lý → sửa). Ở đó bạn di chuyển được các điều kiện lên trên và xuống dưới.",
  "3 Regel-Labor in 3 Stufen 10 Min": "<span class=\"step-no\">3</span> Phòng thí nghiệm quy tắc qua 3 cấp <span class=\"chip\">10 phút</span>",
  "Nächste Stufe →": "Nächste Stufe → (cấp tiếp theo)",
- "Mehrere Bedingungen: Calc nimmt die erste, die passt. Darum die strengste Bedingung zuerst.": "Nhiều điều kiện: Calc lấy điều kiện <strong>đầu tiên</strong> khớp. Vì vậy điều kiện chặt nhất đặt trước.",
  "Ampel: 1. kleiner als 20% → Schlecht · 2. kleiner als 50% → Neutral · 3. größer oder gleich 50% → Gut": "Đèn giao thông: 1. kleiner als 20% → Schlecht · 2. kleiner als 50% → Neutral · 3. größer oder gleich 50% → Gut",
  "Text im Dialog in Anführungszeichen: Zellwert ist · gleich · \"fehlt\"": "Chữ trong hộp thoại nằm trong dấu ngoặc kép: Zellwert ist · gleich · <code>\"fehlt\"</code>",
  "Grenze aus einer Zelle: als Wert $B$2 eintragen – mit $, wie bei WENN.": "Mốc lấy từ một ô: điền giá trị là <code>$B$2</code> – có <code>$</code>, giống như ở WENN.",
- "Regeln ansehen, ändern, löschen: Format → Bedingt → Verwalten …": "Xem, sửa, xóa quy tắc: <strong>Format → Bedingt → Verwalten …</strong>",
  "ODS Üben: Doppelte findenk9-07-bedingte-formatierung-2-mehr-doppelte.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: Tìm tên trùng</strong><small>k9-07-bedingte-formatierung-2-mehr-doppelte.ods</small></span>",
  "ODS ★ Expedition: Ganze Zeile färbenk9-07-bedingte-formatierung-2-expedition.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>★ Expedition: Tô màu cả hàng</strong><small>k9-07-bedingte-formatierung-2-expedition.ods</small></span>",
  "✔ Genau – gelb!": "✔ Chính xác – màu vàng!",
@@ -111,5 +109,6 @@
  "Der Pirat hat genau 50 % – das ist schon grün: größer oder gleich 50 %.": "Cướp biển có đúng 50 % – thế là đã xanh: <strong>größer oder gleich</strong> (lớn hơn hoặc bằng) 50 %.",
  "Der Roboter hat genau 20 % – das ist nicht mehr rot, sondern gelb.": "Rô-bốt có đúng 20 % – thế là không còn đỏ nữa, mà là vàng.",
  "Neue Regel: Heiltrank schon unter 40 %. Die Hexe hat 35 % – noch ist sie gelb. Du änderst nur B1.": "Luật mới: bình hồi máu từ dưới 40 %. Phù thủy có 35 % – vẫn còn màu vàng. Bạn chỉ đổi B1.",
- "B1 ist geändert – die Hexe wird auch rot. Ändert sich die Grenze, färbt Calc alles neu. 🎉": "B1 đã đổi – phù thủy cũng thành màu đỏ. Khi giới hạn thay đổi, Calc tô màu lại tất cả. 🎉"
+ "B1 ist geändert – die Hexe wird auch rot. Ändert sich die Grenze, färbt Calc alles neu. 🎉": "B1 đã đổi – phù thủy cũng thành màu đỏ. Khi giới hạn thay đổi, Calc tô màu lại tất cả. 🎉",
+ "Heute neu: Abschnitt ② Ampel, Text und Grenzen. Jetzt ist dein Ratgeber komplett.": "<strong>Hôm nay mới: phần ② Ampel, Text und Grenzen (đèn giao thông, chữ và mốc giới hạn).</strong> Bây giờ tài liệu của bạn đã đầy đủ."
 }

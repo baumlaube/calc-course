@@ -15,8 +15,6 @@
  "Die drei wichtigsten Vorlagen:": "The three most important styles:",
  "Weitere Bedingungen für dieselben Zellen: im Dialog auf Hinzufügen. Ändern oder löschen: Format → Bedingt → Verwalten …": "More conditions for the same cells: click <strong>Hinzufügen</strong> (add) in the dialog. Change or delete: <strong>Format → Bedingt → Verwalten …</strong> (manage)",
  "3 Regel-Labor 8 Min": "<span class=\"step-no\">3</span> Rule lab <span class=\"chip\">8 min</span>",
- "Bedingte Formatierung ist WENN für Farben: Wenn der Zellwert … ist, dann färbe die Zelle.": "Conditional formatting is WENN for colours: if the cell value is …, colour the cell.",
- "So geht's: Zellen markieren → Format → Bedingt → Bedingung …": "How: select cells → <strong>Format → Bedingt → Bedingung …</strong>",
  "Im Dialog: Zellwert ist · größer als · 30 · Vorlage Schlecht (rot) → OK": "In the dialog: Zellwert ist · größer als · 30 · style <strong>Schlecht</strong> (bad, red) → OK",
  "Vorlagen: Gut = grün · Neutral = gelb · Schlecht = rot": "Styles: <strong>Gut</strong> (good) = green · <strong>Neutral</strong> = yellow · <strong>Schlecht</strong> (bad) = red",
  "Ändert sich die Zahl, ändert sich die Farbe – ganz von selbst.": "When the number changes, the colour changes – all by itself.",
@@ -116,5 +114,6 @@
  "Regel-Labor": "Rule lab",
  "Lea ändert B4 auf 60. Was passiert mit der roten Farbe?": "Lea changes B4 to 60. What happens to the red colour?",
  "Die Zelle bleibt rot – obwohl 60 kein Lag ist. Die Farbe klebt fest.": "The cell stays red – although 60 is not lag. The colour sticks.",
- "Jetzt ändern sich zwei Zahlen: Runde 1 bekommt 140, Runde 5 bekommt 90. Schau auf die Farben!": "Now two numbers change: round 1 gets 140, round 5 gets 90. Look at the colours!"
+ "Jetzt ändern sich zwei Zahlen: Runde 1 bekommt 140, Runde 5 bekommt 90. Schau auf die Farben!": "Now two numbers change: round 1 gets 140, round 5 gets 90. Look at the colours!",
+ "Heute neu: Abschnitt ① WENN für Farben. Abschnitt ② lernst du in der nächsten Stunde.": "<strong>New today: section ① WENN für Farben (WENN for colours).</strong> You learn section ② in the next lesson."
 }

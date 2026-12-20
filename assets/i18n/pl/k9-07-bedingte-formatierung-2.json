@@ -11,11 +11,9 @@
  "③ Grenze aus einer Zelle: als Wert $B$1 eintragen – mit $, wie bei WENN 3.": "<strong>③</strong> Próg z komórki: jako wartość wpisz <code>$B$1</code> – z <code>$</code>, jak w WENN 3.",
  "Falsche Reihenfolge? Format → Bedingt → Verwalten … → Bearbeiten. Dort kannst du Bedingungen nach oben und unten schieben.": "Zła kolejność? <strong>Format → Bedingt → Verwalten … → Bearbeiten</strong> (zarządzaj → edytuj). Tam można przesuwać warunki w górę i w dół.",
  "3 Regel-Labor in 3 Stufen 10 Min": "<span class=\"step-no\">3</span> Laboratorium reguł w 3 poziomach <span class=\"chip\">10 min</span>",
- "Mehrere Bedingungen: Calc nimmt die erste, die passt. Darum die strengste Bedingung zuerst.": "Kilka warunków: Calc bierze <strong>pierwszy</strong> pasujący. Więc najostrzejszy warunek daj na początek.",
  "Ampel: 1. kleiner als 20% → Schlecht · 2. kleiner als 50% → Neutral · 3. größer oder gleich 50% → Gut": "Sygnalizacja: 1. kleiner als 20% → Schlecht · 2. kleiner als 50% → Neutral · 3. größer oder gleich 50% → Gut",
  "Text im Dialog in Anführungszeichen: Zellwert ist · gleich · \"fehlt\"": "Tekst w oknie w cudzysłowie: Zellwert ist · gleich · <code>\"fehlt\"</code>",
  "Grenze aus einer Zelle: als Wert $B$2 eintragen – mit $, wie bei WENN.": "Próg z komórki: jako wartość wpisz <code>$B$2</code> – z <code>$</code>, jak przy WENN.",
- "Regeln ansehen, ändern, löschen: Format → Bedingt → Verwalten …": "Oglądanie, zmiana, usuwanie reguł: <strong>Format → Bedingt → Verwalten …</strong>",
  "✔ Genau – gelb!": "✔ Dokładnie – żółty!",
  "Calc prüft von oben nach unten: 15 % ist kleiner als 50 % – Bedingung 1 passt schon. Bedingung 2 wird gar nicht mehr angeschaut.": "Calc sprawdza od góry do dołu: 15 % to mniej niż 50 % – <strong>warunek 1 już pasuje</strong>. Na warunek 2 Calc w ogóle nie patrzy.",
  "Klick auf ⇅ Reihenfolge tauschen.": "Kliknij <strong>⇅ Reihenfolge tauschen</strong> (zamień kolejność).",
@@ -110,5 +108,6 @@
  "Der Pirat hat genau 50 % – das ist schon grün: größer oder gleich 50 %.": "Pirat ma dokładnie 50 % – to już zielony: <strong>größer oder gleich</strong> (większe lub równe) 50 %.",
  "Der Roboter hat genau 20 % – das ist nicht mehr rot, sondern gelb.": "Robot ma dokładnie 20 % – to już nie czerwony, tylko żółty.",
  "Neue Regel: Heiltrank schon unter 40 %. Die Hexe hat 35 % – noch ist sie gelb. Du änderst nur B1.": "Nowa reguła: eliksir zdrowia już poniżej 40 %. Czarownica ma 35 % – jest jeszcze żółta. Zmieniasz tylko B1.",
- "B1 ist geändert – die Hexe wird auch rot. Ändert sich die Grenze, färbt Calc alles neu. 🎉": "B1 zmieniona – czarownica też robi się czerwona. Gdy zmienia się granica, Calc koloruje wszystko od nowa. 🎉"
+ "B1 ist geändert – die Hexe wird auch rot. Ändert sich die Grenze, färbt Calc alles neu. 🎉": "B1 zmieniona – czarownica też robi się czerwona. Gdy zmienia się granica, Calc koloruje wszystko od nowa. 🎉",
+ "Heute neu: Abschnitt ② Ampel, Text und Grenzen. Jetzt ist dein Ratgeber komplett.": "<strong>Dziś nowe: część ② Ampel, Text und Grenzen (sygnalizacja świetlna, tekst i progi).</strong> Teraz twój poradnik jest kompletny."
 }

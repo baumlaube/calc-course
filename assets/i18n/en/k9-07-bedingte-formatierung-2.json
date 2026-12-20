@@ -11,11 +11,9 @@
  "③ Grenze aus einer Zelle: als Wert $B$1 eintragen – mit $, wie bei WENN 3.": "<strong>③</strong> Limit from a cell: enter <code>$B$1</code> as the value – with <code>$</code>, like in WENN 3.",
  "Falsche Reihenfolge? Format → Bedingt → Verwalten … → Bearbeiten. Dort kannst du Bedingungen nach oben und unten schieben.": "Wrong order? <strong>Format → Bedingt → Verwalten … → Bearbeiten</strong> (manage → edit). There you can move conditions up and down.",
  "3 Regel-Labor in 3 Stufen 10 Min": "<span class=\"step-no\">3</span> Rule lab in 3 levels <span class=\"chip\">10 min</span>",
- "Mehrere Bedingungen: Calc nimmt die erste, die passt. Darum die strengste Bedingung zuerst.": "Several conditions: Calc takes the <strong>first</strong> one that fits. So put the strictest condition first.",
  "Ampel: 1. kleiner als 20% → Schlecht · 2. kleiner als 50% → Neutral · 3. größer oder gleich 50% → Gut": "Traffic light: 1. kleiner als 20% → Schlecht · 2. kleiner als 50% → Neutral · 3. größer oder gleich 50% → Gut",
  "Text im Dialog in Anführungszeichen: Zellwert ist · gleich · \"fehlt\"": "Text in the dialog in quotation marks: Zellwert ist · gleich · <code>\"fehlt\"</code>",
  "Grenze aus einer Zelle: als Wert $B$2 eintragen – mit $, wie bei WENN.": "Limit from a cell: enter <code>$B$2</code> as the value – with <code>$</code>, like with WENN.",
- "Regeln ansehen, ändern, löschen: Format → Bedingt → Verwalten …": "View, change, delete rules: <strong>Format → Bedingt → Verwalten …</strong>",
  "✔ Genau – gelb!": "✔ Exactly – yellow!",
  "Calc prüft von oben nach unten: 15 % ist kleiner als 50 % – Bedingung 1 passt schon. Bedingung 2 wird gar nicht mehr angeschaut.": "Calc checks from top to bottom: 15 % is less than 50 % – <strong>condition 1 already fits</strong>. Condition 2 is not even looked at.",
  "Klick auf ⇅ Reihenfolge tauschen.": "Click <strong>⇅ Reihenfolge tauschen</strong> (swap order).",
@@ -110,5 +108,6 @@
  "Der Pirat hat genau 50 % – das ist schon grün: größer oder gleich 50 %.": "The pirate has exactly 50 % – that is already green: <strong>größer oder gleich</strong> (greater or equal) 50 %.",
  "Der Roboter hat genau 20 % – das ist nicht mehr rot, sondern gelb.": "The robot has exactly 20 % – that is not red any more, but yellow.",
  "Neue Regel: Heiltrank schon unter 40 %. Die Hexe hat 35 % – noch ist sie gelb. Du änderst nur B1.": "New rule: healing potion already below 40 %. The witch has 35 % – she is still yellow. You only change B1.",
- "B1 ist geändert – die Hexe wird auch rot. Ändert sich die Grenze, färbt Calc alles neu. 🎉": "B1 is changed – the witch turns red too. If the limit changes, Calc recolours everything. 🎉"
+ "B1 ist geändert – die Hexe wird auch rot. Ändert sich die Grenze, färbt Calc alles neu. 🎉": "B1 is changed – the witch turns red too. If the limit changes, Calc recolours everything. 🎉",
+ "Heute neu: Abschnitt ② Ampel, Text und Grenzen. Jetzt ist dein Ratgeber komplett.": "<strong>New today: section ② Ampel, Text und Grenzen (traffic light, text and limits).</strong> Now your guide is complete."
 }

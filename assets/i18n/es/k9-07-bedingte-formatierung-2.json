@@ -11,11 +11,9 @@
  "③ Grenze aus einer Zelle: als Wert $B$1 eintragen – mit $, wie bei WENN 3.": "<strong>③</strong> Límite desde una celda: introduce <code>$B$1</code> como valor, con <code>$</code>, como en WENN 3.",
  "Falsche Reihenfolge? Format → Bedingt → Verwalten … → Bearbeiten. Dort kannst du Bedingungen nach oben und unten schieben.": "¿Orden equivocado? <strong>Format → Bedingt → Verwalten … → Bearbeiten</strong> (gestionar → editar). Ahí puedes subir y bajar las condiciones.",
  "3 Regel-Labor in 3 Stufen 10 Min": "<span class=\"step-no\">3</span> Laboratorio de reglas en 3 niveles <span class=\"chip\">10 min</span>",
- "Mehrere Bedingungen: Calc nimmt die erste, die passt. Darum die strengste Bedingung zuerst.": "Varias condiciones: Calc toma la <strong>primera</strong> que encaja. Por eso pon primero la condición más estricta.",
  "Ampel: 1. kleiner als 20% → Schlecht · 2. kleiner als 50% → Neutral · 3. größer oder gleich 50% → Gut": "Semáforo: 1. kleiner als 20% → Schlecht · 2. kleiner als 50% → Neutral · 3. größer oder gleich 50% → Gut",
  "Text im Dialog in Anführungszeichen: Zellwert ist · gleich · \"fehlt\"": "Texto entre comillas en el cuadro de diálogo: Zellwert ist · gleich · <code>\"fehlt\"</code>",
  "Grenze aus einer Zelle: als Wert $B$2 eintragen – mit $, wie bei WENN.": "Límite desde una celda: introduce <code>$B$2</code> como valor, con <code>$</code>, como en WENN.",
- "Regeln ansehen, ändern, löschen: Format → Bedingt → Verwalten …": "Ver, cambiar y borrar reglas: <strong>Format → Bedingt → Verwalten …</strong>",
  "✔ Genau – gelb!": "✔ ¡Exacto, amarillo!",
  "Calc prüft von oben nach unten: 15 % ist kleiner als 50 % – Bedingung 1 passt schon. Bedingung 2 wird gar nicht mehr angeschaut.": "Calc comprueba de arriba abajo: 15 % es menor que 50 %, <strong>la condición 1 ya encaja</strong>. La condición 2 ni siquiera se mira.",
  "Klick auf ⇅ Reihenfolge tauschen.": "Haz clic en <strong>⇅ Reihenfolge tauschen</strong> (cambiar el orden).",
@@ -110,5 +108,6 @@
  "Der Pirat hat genau 50 % – das ist schon grün: größer oder gleich 50 %.": "El pirata tiene exactamente 50 % – eso ya es verde: <strong>größer oder gleich</strong> (mayor o igual) 50 %.",
  "Der Roboter hat genau 20 % – das ist nicht mehr rot, sondern gelb.": "El robot tiene exactamente 20 % – eso ya no es rojo, sino amarillo.",
  "Neue Regel: Heiltrank schon unter 40 %. Die Hexe hat 35 % – noch ist sie gelb. Du änderst nur B1.": "Nueva regla: poción de curación ya por debajo del 40 %. La bruja tiene 35 % – todavía está amarilla. Solo cambias B1.",
- "B1 ist geändert – die Hexe wird auch rot. Ändert sich die Grenze, färbt Calc alles neu. 🎉": "B1 ha cambiado – la bruja también se pone roja. Si cambia el límite, Calc vuelve a colorear todo. 🎉"
+ "B1 ist geändert – die Hexe wird auch rot. Ändert sich die Grenze, färbt Calc alles neu. 🎉": "B1 ha cambiado – la bruja también se pone roja. Si cambia el límite, Calc vuelve a colorear todo. 🎉",
+ "Heute neu: Abschnitt ② Ampel, Text und Grenzen. Jetzt ist dein Ratgeber komplett.": "<strong>Nuevo hoy: apartado ② Ampel, Text und Grenzen (semáforo, texto y límites).</strong> Ahora tu guía está completa."
 }

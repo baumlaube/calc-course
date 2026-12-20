@@ -15,8 +15,6 @@
  "Die drei wichtigsten Vorlagen:": "Три самых важных стиля:",
  "Weitere Bedingungen für dieselben Zellen: im Dialog auf Hinzufügen. Ändern oder löschen: Format → Bedingt → Verwalten …": "Больше условий для тех же ячеек: нажми в диалоге <strong>Hinzufügen</strong> (добавить). Изменить или удалить: <strong>Format → Bedingt → Verwalten …</strong> (управление)",
  "3 Regel-Labor 8 Min": "<span class=\"step-no\">3</span> Лаборатория правил <span class=\"chip\">8 мин</span>",
- "Bedingte Formatierung ist WENN für Farben: Wenn der Zellwert … ist, dann färbe die Zelle.": "Условное форматирование – это WENN для цветов: если значение ячейки …, раскрась ячейку.",
- "So geht's: Zellen markieren → Format → Bedingt → Bedingung …": "Как: выделить ячейки → <strong>Format → Bedingt → Bedingung …</strong>",
  "Im Dialog: Zellwert ist · größer als · 30 · Vorlage Schlecht (rot) → OK": "В диалоге: Zellwert ist · größer als · 30 · стиль <strong>Schlecht</strong> (плохо, красный) → OK",
  "Vorlagen: Gut = grün · Neutral = gelb · Schlecht = rot": "Стили: <strong>Gut</strong> (хорошо) = зелёный · <strong>Neutral</strong> (нейтрально) = жёлтый · <strong>Schlecht</strong> (плохо) = красный",
  "Ändert sich die Zahl, ändert sich die Farbe – ganz von selbst.": "Когда число меняется, меняется и цвет – сам собой.",
@@ -116,5 +114,6 @@
  "Regel-Labor": "Лаборатория правил",
  "Lea ändert B4 auf 60. Was passiert mit der roten Farbe?": "Леа меняет B4 на 60. Что будет с красным цветом?",
  "Die Zelle bleibt rot – obwohl 60 kein Lag ist. Die Farbe klebt fest.": "Ячейка остаётся красной – хотя 60 это не лаг. Цвет «прилип».",
- "Jetzt ändern sich zwei Zahlen: Runde 1 bekommt 140, Runde 5 bekommt 90. Schau auf die Farben!": "Теперь меняются два числа: раунд 1 получает 140, раунд 5 – 90. Смотри на цвета!"
+ "Jetzt ändern sich zwei Zahlen: Runde 1 bekommt 140, Runde 5 bekommt 90. Schau auf die Farben!": "Теперь меняются два числа: раунд 1 получает 140, раунд 5 – 90. Смотри на цвета!",
+ "Heute neu: Abschnitt ① WENN für Farben. Abschnitt ② lernst du in der nächsten Stunde.": "<strong>Сегодня новое: раздел ① WENN für Farben (WENN для цветов).</strong> Раздел ② ты выучишь на следующем уроке."
 }

@@ -11,11 +11,9 @@
  "③ Grenze aus einer Zelle: als Wert $B$1 eintragen – mit $, wie bei WENN 3.": "<strong>③</strong> Kufi nga një qelizë: fut si vlerë <code>$B$1</code> – me <code>$</code>, si te WENN 3.",
  "Falsche Reihenfolge? Format → Bedingt → Verwalten … → Bearbeiten. Dort kannst du Bedingungen nach oben und unten schieben.": "Radhë e gabuar? <strong>Format → Bedingt → Verwalten … → Bearbeiten</strong> (menaxho → redakto). Aty mund t'i lëvizësh kushtet lart e poshtë.",
  "3 Regel-Labor in 3 Stufen 10 Min": "<span class=\"step-no\">3</span> Laboratori i rregullave në 3 nivele <span class=\"chip\">10 min</span>",
- "Mehrere Bedingungen: Calc nimmt die erste, die passt. Darum die strengste Bedingung zuerst.": "Disa kushte: Calc merr të <strong>parin</strong> që përshtatet. Prandaj vendose kushtin më të rreptë në fillim.",
  "Ampel: 1. kleiner als 20% → Schlecht · 2. kleiner als 50% → Neutral · 3. größer oder gleich 50% → Gut": "Semafori: 1. kleiner als 20% → Schlecht · 2. kleiner als 50% → Neutral · 3. größer oder gleich 50% → Gut",
  "Text im Dialog in Anführungszeichen: Zellwert ist · gleich · \"fehlt\"": "Teksti në dritare në thonjëza: Zellwert ist · gleich · <code>\"fehlt\"</code>",
  "Grenze aus einer Zelle: als Wert $B$2 eintragen – mit $, wie bei WENN.": "Kufi nga një qelizë: fut si vlerë <code>$B$2</code> – me <code>$</code>, si te WENN.",
- "Regeln ansehen, ändern, löschen: Format → Bedingt → Verwalten …": "Shiko, ndrysho, fshi rregullat: <strong>Format → Bedingt → Verwalten …</strong>",
  "✔ Genau – gelb!": "✔ Pikërisht – e verdhë!",
  "Calc prüft von oben nach unten: 15 % ist kleiner als 50 % – Bedingung 1 passt schon. Bedingung 2 wird gar nicht mehr angeschaut.": "Calc kontrollon nga lart poshtë: 15 % është më pak se 50 % – <strong>kushti 1 përshtatet tashmë</strong>. Kushti 2 nuk shikohet fare.",
  "Klick auf ⇅ Reihenfolge tauschen.": "Kliko <strong>⇅ Reihenfolge tauschen</strong> (ndërro radhën).",
@@ -110,5 +108,6 @@
  "Der Pirat hat genau 50 % – das ist schon grün: größer oder gleich 50 %.": "Pirati ka saktësisht 50 % – kjo është tashmë e gjelbër: <strong>größer oder gleich</strong> (më i madh ose i barabartë) 50 %.",
  "Der Roboter hat genau 20 % – das ist nicht mehr rot, sondern gelb.": "Roboti ka saktësisht 20 % – kjo nuk është më e kuqe, por e verdhë.",
  "Neue Regel: Heiltrank schon unter 40 %. Die Hexe hat 35 % – noch ist sie gelb. Du änderst nur B1.": "Rregull i ri: ilaçi i shërimit qysh nën 40 %. Shtriga ka 35 % – ende është e verdhë. Ti ndryshon vetëm B1.",
- "B1 ist geändert – die Hexe wird auch rot. Ändert sich die Grenze, färbt Calc alles neu. 🎉": "B1 u ndryshua – edhe shtriga bëhet e kuqe. Kur ndryshon kufiri, Calc i ringjyros të gjitha. 🎉"
+ "B1 ist geändert – die Hexe wird auch rot. Ändert sich die Grenze, färbt Calc alles neu. 🎉": "B1 u ndryshua – edhe shtriga bëhet e kuqe. Kur ndryshon kufiri, Calc i ringjyros të gjitha. 🎉",
+ "Heute neu: Abschnitt ② Ampel, Text und Grenzen. Jetzt ist dein Ratgeber komplett.": "<strong>E re sot: pjesa ② Ampel, Text und Grenzen (semafori, teksti dhe kufijtë).</strong> Tani udhëzuesi yt është i plotë."
 }

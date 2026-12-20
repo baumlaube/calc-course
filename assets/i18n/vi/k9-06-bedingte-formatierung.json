@@ -21,8 +21,6 @@
  "Die drei wichtigsten Vorlagen:": "Ba kiểu mẫu quan trọng nhất:",
  "Weitere Bedingungen für dieselben Zellen: im Dialog auf Hinzufügen. Ändern oder löschen: Format → Bedingt → Verwalten …": "Thêm điều kiện cho cùng các ô đó: trong hộp thoại bấm <strong>Hinzufügen</strong> (thêm). Sửa hoặc xóa: <strong>Format → Bedingt → Verwalten …</strong> (quản lý)",
  "3 Regel-Labor 8 Min": "<span class=\"step-no\">3</span> Phòng thí nghiệm quy tắc <span class=\"chip\">8 phút</span>",
- "Bedingte Formatierung ist WENN für Farben: Wenn der Zellwert … ist, dann färbe die Zelle.": "Định dạng có điều kiện là WENN cho màu sắc: Nếu giá trị ô là …, thì tô màu ô.",
- "So geht's: Zellen markieren → Format → Bedingt → Bedingung …": "Cách làm: chọn các ô → <strong>Format → Bedingt → Bedingung …</strong>",
  "Im Dialog: Zellwert ist · größer als · 30 · Vorlage Schlecht (rot) → OK": "Trong hộp thoại: Zellwert ist · größer als · 30 · kiểu mẫu <strong>Schlecht</strong> (kém, màu đỏ) → OK",
  "Vorlagen: Gut = grün · Neutral = gelb · Schlecht = rot": "Kiểu mẫu: <strong>Gut</strong> (tốt) = xanh lá · <strong>Neutral</strong> (trung bình) = vàng · <strong>Schlecht</strong> (kém) = đỏ",
  "Ändert sich die Zahl, ändert sich die Farbe – ganz von selbst.": "Khi con số thay đổi, màu cũng thay đổi – hoàn toàn tự động.",
@@ -116,5 +114,6 @@
  "Regel-Labor": "Phòng thí nghiệm quy tắc",
  "Lea ändert B4 auf 60. Was passiert mit der roten Farbe?": "Lea đổi B4 thành 60. Màu đỏ sẽ ra sao?",
  "Die Zelle bleibt rot – obwohl 60 kein Lag ist. Die Farbe klebt fest.": "Ô vẫn đỏ – dù 60 không phải lag. Màu bị dính lại.",
- "Jetzt ändern sich zwei Zahlen: Runde 1 bekommt 140, Runde 5 bekommt 90. Schau auf die Farben!": "Bây giờ hai số thay đổi: vòng 1 thành 140, vòng 5 thành 90. Hãy nhìn các màu!"
+ "Jetzt ändern sich zwei Zahlen: Runde 1 bekommt 140, Runde 5 bekommt 90. Schau auf die Farben!": "Bây giờ hai số thay đổi: vòng 1 thành 140, vòng 5 thành 90. Hãy nhìn các màu!",
+ "Heute neu: Abschnitt ① WENN für Farben. Abschnitt ② lernst du in der nächsten Stunde.": "<strong>Hôm nay mới: phần ① WENN für Farben (WENN cho màu sắc).</strong> Phần ② bạn sẽ học ở tiết sau."
 }

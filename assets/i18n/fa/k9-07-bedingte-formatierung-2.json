@@ -11,11 +11,9 @@
  "③ Grenze aus einer Zelle: als Wert $B$1 eintragen – mit $, wie bei WENN 3.": "<strong>③</strong> مرز از یک خانه: به عنوان مقدار <code>$B$1</code> را وارد کن – با <code>$</code>، مثل WENN 3.",
  "Falsche Reihenfolge? Format → Bedingt → Verwalten … → Bearbeiten. Dort kannst du Bedingungen nach oben und unten schieben.": "ترتیب غلط است؟ <strong>Format → Bedingt → Verwalten … → Bearbeiten</strong> (مدیریت → ویرایش). آنجا می‌توانی شرط‌ها را بالا و پایین ببری.",
  "3 Regel-Labor in 3 Stufen 10 Min": "<span class=\"step-no\">3</span> آزمایشگاه قانون در 3 مرحله <span class=\"chip\">10 دقیقه</span>",
- "Mehrere Bedingungen: Calc nimmt die erste, die passt. Darum die strengste Bedingung zuerst.": "چند شرط: Calc <strong>اولین</strong> شرطی را که جور است می‌گیرد. پس سخت‌گیرترین شرط را اول بگذار.",
  "Ampel: 1. kleiner als 20% → Schlecht · 2. kleiner als 50% → Neutral · 3. größer oder gleich 50% → Gut": "چراغ راهنما: 1. kleiner als 20% → Schlecht · 2. kleiner als 50% → Neutral · 3. größer oder gleich 50% → Gut",
  "Text im Dialog in Anführungszeichen: Zellwert ist · gleich · \"fehlt\"": "متن در پنجره داخل گیومه: Zellwert ist · gleich · <code>\"fehlt\"</code>",
  "Grenze aus einer Zelle: als Wert $B$2 eintragen – mit $, wie bei WENN.": "مرز از یک خانه: به عنوان مقدار <code>$B$2</code> را وارد کن – با <code>$</code>، مثل WENN.",
- "Regeln ansehen, ändern, löschen: Format → Bedingt → Verwalten …": "دیدن، تغییر دادن، حذف قانون‌ها: <strong>Format → Bedingt → Verwalten …</strong>",
  "✔ Genau – gelb!": "✔ دقیقاً – زرد!",
  "Calc prüft von oben nach unten: 15 % ist kleiner als 50 % – Bedingung 1 passt schon. Bedingung 2 wird gar nicht mehr angeschaut.": "Calc از بالا به پایین بررسی می‌کند: 15 % کمتر از 50 % است – <strong>شرط 1 از قبل جور است</strong>. اصلاً به شرط 2 نگاه نمی‌شود.",
  "Klick auf ⇅ Reihenfolge tauschen.": "روی <strong>⇅ Reihenfolge tauschen</strong> (عوض کردن ترتیب) کلیک کن.",
@@ -110,5 +108,6 @@
  "Der Pirat hat genau 50 % – das ist schon grün: größer oder gleich 50 %.": "دزد دریایی دقیقاً 50 % دارد – این دیگر سبز است: <strong>größer oder gleich</strong> (بزرگ‌تر یا مساوی) 50 %.",
  "Der Roboter hat genau 20 % – das ist nicht mehr rot, sondern gelb.": "ربات دقیقاً 20 % دارد – این دیگر قرمز نیست، زرد است.",
  "Neue Regel: Heiltrank schon unter 40 %. Die Hexe hat 35 % – noch ist sie gelb. Du änderst nur B1.": "قانون جدید: معجون شفا از زیر 40 %. جادوگر 35 % دارد – هنوز زرد است. تو فقط B1 را تغییر می‌دهی.",
- "B1 ist geändert – die Hexe wird auch rot. Ändert sich die Grenze, färbt Calc alles neu. 🎉": "B1 تغییر کرد – جادوگر هم قرمز می‌شود. اگر مرز عوض شود، Calc همه چیز را دوباره رنگ می‌کند. 🎉"
+ "B1 ist geändert – die Hexe wird auch rot. Ändert sich die Grenze, färbt Calc alles neu. 🎉": "B1 تغییر کرد – جادوگر هم قرمز می‌شود. اگر مرز عوض شود، Calc همه چیز را دوباره رنگ می‌کند. 🎉",
+ "Heute neu: Abschnitt ② Ampel, Text und Grenzen. Jetzt ist dein Ratgeber komplett.": "<strong>امروز جدید: بخش ② Ampel, Text und Grenzen (چراغ راهنما، متن و مرزها).</strong> حالا راهنمای تو کامل است."
 }
