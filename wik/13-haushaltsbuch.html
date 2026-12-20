@@ -3,16 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Haushaltsbuch · Calc-Kurs Zusatzmodul</title>
-<meta name="description" content="Zusatzmodul: Haushaltsbuch – Einnahmen und Ausgaben, Rest und Status mit WENN, Sparziel planen, Azubi-Budget mit der 50-30-20-Regel.">
+<title>Haushaltsbuch · Calc-Kurs WiK</title>
+<meta name="description" content="WiK, Klasse 8: Ein Haushaltsbuch in LibreOffice Calc führen – Einnahmen und Ausgaben nach Datum, eine Spalte je Ausgabenart, Bestand fortlaufend mit =H4+C5-SUMME(D5:G5), Monatsabschluss mit Probe, Plan für den nächsten Monat. Am Beispiel von Selins Taschengeld.">
 <link rel="canonical" href="https://calc.herrseibert.de/wik/13-haushaltsbuch.html">
 <!-- vorschau -->
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Calc-Kurs">
 <meta property="og:locale" content="de_DE">
 <meta property="og:url" content="https://calc.herrseibert.de/wik/13-haushaltsbuch.html">
-<meta property="og:title" content="Haushaltsbuch · Calc-Kurs Zusatzmodul">
-<meta property="og:description" content="Zusatzmodul: Haushaltsbuch – Einnahmen und Ausgaben, Rest und Status mit WENN, Sparziel planen, Azubi-Budget mit der 50-30-20-Regel.">
+<meta property="og:title" content="Haushaltsbuch · Calc-Kurs WiK">
+<meta property="og:description" content="WiK, Klasse 8: Ein Haushaltsbuch in LibreOffice Calc führen – Einnahmen und Ausgaben nach Datum, eine Spalte je Ausgabenart, Bestand fortlaufend mit =H4+C5-SUMME(D5:G5), Monatsabschluss mit Probe, Plan für den nächsten Monat. Am Beispiel von Selins Taschengeld.">
 <meta property="og:image" content="https://calc.herrseibert.de/vorschau.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -26,7 +26,13 @@
 <script src="../assets/i18n.js?v=070fe8f71f" data-page="wik-13-haushaltsbuch" data-langs="de,en,uk,ar,ru,tr,fa,ro,sq,pl,vi,fr,es,bs"></script>
 <script src="../assets/kurs.js?v=56af62979d"></script>
 <script src="../assets/minicalc.js?v=27a434f0ee" defer></script>
-<script src="../assets/fragen.js?v=19f0445020" defer></script>
+<script src="../assets/wdh.js?v=71bde3b920" defer></script>
+<script src="../assets/register.js?v=df52965537" defer></script>
+<script src="../assets/anim.js?v=7348d88fa2" defer></script>
+<script src="../assets/spiel.js?v=981633c4cf" defer></script>
+<script src="../assets/spiel-schiffe.js?v=fc42d4c791" defer></script>
+<script src="../assets/spiel-sudoku.js?v=914fc420a2" defer></script>
+<script src="../assets/spiel-verschmelzen.js?v=453e41a8ed" defer></script>
 </head>
 <body>
 
@@ -40,77 +46,189 @@
 
 <main class="wrap">
   <section class="hero">
-    <h1>Haushaltsbuch – mein Geld im Griff</h1>
+    <h1>Haushaltsbuch</h1>
     <div class="meta">
-      <span class="chip">Zusatzmodul · freiwillig</span>
-      <span class="chip">⏱ ca. 35 Minuten</span>
-      <span class="chip">Vorwissen: SUMME, WENN, Prozent</span>
+      <span class="chip">WiK · Klasse 8</span>
+      <span class="chip">⏱ eine Doppelstunde</span>
+      <span class="chip">Vorwissen: SUMME, Ausfüllen, Formatieren wie im Büro</span>
     </div>
-    <p class="erklaerung">Am Ende vom Monat ist das Geld weg. Aber wofür? In einem Haushaltsbuch schreibst du auf, was du bekommst und was du ausgibst. Dann siehst du sofort, ob das Geld reicht. Das brauchst du spätestens mit dem ersten Lohn in der Ausbildung.</p>
   </section>
 
-  <section class="card" id="problem">
-    <h2><span class="step-no">1</span> Das Problem <span class="chip">5 Min</span></h2>
+  <!-- Calc-Wörter: kleine Wortliste (DaZ) -->
+  <details class="card woerter" id="woerter">
+    <summary><span class="t">📖 Calc-Wörter für diesen Baustein</span></summary>
+    <p class="note">Die Wörter links bleiben deutsch. So stehen sie in Calc und in den Aufgaben.</p>
+    <table class="plain">
+      <tbody>
+        <tr><th class="wort" lang="de">das Haushaltsbuch</th><td>eine Liste für dein eigenes Geld: Was kam, was ging – und wofür?</td></tr>
+        <tr><th class="wort" lang="de">die Einnahme</th><td>Geld, das du bekommst, z. B. Taschengeld</td></tr>
+        <tr><th class="wort" lang="de">die Ausgabe</th><td>Geld, das du bezahlst, z. B. für ein Eis</td></tr>
+        <tr><th class="wort" lang="de">die Ausgabenart</th><td>wofür das Geld weggeht: Essen, Handy, Freizeit oder Sonstiges</td></tr>
+        <tr><th class="wort" lang="de">der Bestand</th><td>so viel Geld hast du gerade noch</td></tr>
+        <tr><th class="wort" lang="de">der Anfangsbestand</th><td>das Geld, das du am Anfang schon hast</td></tr>
+        <tr><th class="wort" lang="de">der Kassenzettel</th><td>der Zettel vom Einkauf. Er zeigt Datum und Betrag.</td></tr>
+        <tr><th class="wort" lang="de">chronologisch</th><td>nach der Zeit geordnet: das Älteste zuerst</td></tr>
+        <tr><th class="wort" lang="de">die Summenzeile</th><td>die Zeile unten: In jeder Spalte steht die SUMME.</td></tr>
+        <tr><th class="wort" lang="de">die Probe</th><td>noch einmal auf einem anderen Weg rechnen. Kommt dasselbe heraus, stimmt es.</td></tr>
+      </tbody>
+    </table>
+  </details>
+
+  <!-- Lernschritte als Register (register.js) -->
+  <div id="lernen">
+  <!-- 1 · Einstieg mit Vorhersage -->
+  <section class="card" id="problem" data-tab="Start" data-wait>
+    <h2><span class="step-no">1</span> Wo ist mein Geld hin? <span class="chip">3 Min</span></h2>
+    <p class="lead">👛 Selin hat Anfang April Taschengeld bekommen. Nach einer Woche ist schon viel weg. Das hat sie ausgegeben:</p>
     <div id="calc1"></div>
-    <p class="lead">💡 Lena bekommt <strong>60 € Taschengeld</strong> im Monat. Das hat sie diesen Monat ausgegeben.</p>
-    <p><strong>Überleg:</strong> Reicht ihr Geld?</p>
+    <p><strong>Überleg:</strong> Wofür hat Selin bisher am meisten Geld ausgegeben?</p>
     <div class="choices" id="predict">
-      <button type="button" class="choice" data-v="plus">Ja, es bleibt etwas übrig.</button>
-      <button type="button" class="choice" data-v="null">Genau aufgebraucht.</button>
-      <button type="button" class="choice" data-v="minus">Nein, es fehlt Geld.</button>
+      <button type="button" class="choice" data-v="handy">Fürs Handy – das Guthaben war am teuersten.</button>
+      <button type="button" class="choice" data-v="essen">Für Essen.</button>
+      <button type="button" class="choice" data-v="kino">Für Freizeit – das Kino.</button>
     </div>
     <p class="fb" id="fb1" aria-live="polite"></p>
+    <p class="note">🏁 Heute führst du ein Haushaltsbuch: Du siehst jeden Tag, wie viel Geld du noch hast – und am Monatsende, wofür es weggegangen ist. Am Ende des Lernblocks wartet ein Minispiel auf dich.</p>
   </section>
 
-  <section class="card" id="erklaerung">
-    <h2><span class="step-no">2</span> So ist ein Haushaltsbuch aufgebaut <span class="chip">7 Min</span></h2>
-    <div class="rule"><strong>Einnahmen − Ausgaben = Rest</strong><br>Ist der Rest negativ, reicht das Geld nicht.</div>
-    <div id="calcBsp"></div>
-    <p><strong>Klick B4, B9, B10 und B11 an.</strong> Ändere auch mal eine Ausgabe.</p>
-    <p class="fb" id="fbBsp" aria-live="polite"></p>
+  <!-- 2 · Weißt du noch? -->
+  <section class="card wdh" id="wdh" data-tab="Weißt du noch?" data-wait>
+    <h2><span class="step-no">2</span> 🧠 Weißt du noch? <span class="chip">3 Min</span></h2>
+    <p class="lead">Drei kurze Aufgaben zu dem, was du heute brauchst. Erst selbst überlegen, dann nachsehen.</p>
+    <div id="wdh-box"></div>
   </section>
 
-  <section class="card" id="ausprobieren">
-    <h2><span class="step-no">3</span> Dein Monat <span class="chip">8 Min</span></h2>
-    <div id="calc2"></div>
+  <!-- 3 · Erklärung als Animation -->
+  <section class="card" id="erklaerung" data-tab="So geht's" data-wait>
+    <h2><span class="step-no">3</span> Selin führt ihr Haushaltsbuch <span class="chip">8 Min</span></h2>
+    <div id="anim1"></div>
+    <div class="rule"><strong>Bestand = alter Bestand + Einnahme − Ausgaben</strong><br>In H5: <code>=H4+C5-SUMME(D5:G5)</code> – dann nach unten ziehen.</div>
+    <div class="tbl-scroll">
+      <table class="plain">
+        <thead><tr><th>Du willst …</th><th>So geht es in Calc</th></tr></thead>
+        <tbody>
+          <tr><td>ein Haushaltsbuch anlegen</td><td>Kopfzeile: <strong>Datum · Text · Einnahme · Essen · Handy · Freizeit · Sonstiges · Bestand</strong>. Die erste Zeile ist der Anfangsbestand.</td></tr>
+          <tr><td>einen Zettel eintragen</td><td>Nach Datum, der älteste zuerst. Der Betrag kommt in <strong>genau eine Spalte</strong>: Einnahme oder die passende Ausgabenart.</td></tr>
+          <tr><td>das Datum tippen</td><td>Mit Punkten und Jahr: <code>2.4.2027</code>. Calc zeigt 02.04.27.</td></tr>
+          <tr><td>den Bestand rechnen</td><td><code>=H4+C5-SUMME(D5:G5)</code>, dann das Ausfüllkästchen nach unten ziehen. Leere Zellen zählen als 0.</td></tr>
+          <tr><td>Beträge wie im Büro</td><td>C:H markieren → Knopf <strong>Als Währung formatieren</strong>: 1.234,56 €</td></tr>
+          <tr><td>den Monat abschließen</td><td><strong>Summenzeile:</strong> <code>=SUMME(C5:C10)</code>, dann nach rechts ziehen. <strong>Probe:</strong> Anfangsbestand + Einnahmen − Ausgaben = letzter Bestand.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <h3 class="sub">Fallen</h3>
+    <div class="tbl-scroll">
+      <table class="plain">
+        <thead><tr><th>Wenn …</th><th>passiert das:</th><th>So ist es richtig</th></tr></thead>
+        <tbody>
+          <tr><td>du eine Ausgabe bei Einnahme einträgst</td><td>✘ Der Bestand steigt, obwohl du bezahlt hast.</td><td>Geld kommt → Einnahme. Geld geht → Spalte der Ausgabenart.</td></tr>
+          <tr><td>du einen Betrag in zwei Spalten tippst</td><td>✘ Er wird doppelt gerechnet.</td><td>jeder Betrag nur in einer Spalte</td></tr>
+          <tr><td>du <code>=H4+C5-D5</code> rechnest</td><td>✘ Nur Essen wird abgezogen. Handy, Freizeit und Sonstiges fehlen.</td><td><code>=H4+C5-SUMME(D5:G5)</code> – alle Ausgabenarten</td></tr>
+          <tr><td>du den Bestand im Kopf rechnest und tippst</td><td>✘ Ändert sich ein Betrag, bleibt die Zahl falsch stehen.</td><td>immer eine Formel</td></tr>
+          <tr><td>du <code>4.99</code> mit Punkt tippst</td><td>✘ Text, steht links. Der Bestand zeigt #WERT!.</td><td><code>4,99</code> mit Komma</td></tr>
+          <tr><td>du einen Kassenzettel wegwirfst</td><td>✘ Die Ausgabe fehlt. Dein Geldbeutel und der Bestand passen nicht mehr zusammen.</td><td>Zettel aufheben – oder gleich im Handy notieren</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="wissen" id="gut-zu-wissen">
+      <h3 class="sub">💡 Gut zu wissen</h3>
+      <ul>
+        <li>Der Kassenzettel ist dein <strong>Beleg</strong>: Er zeigt, wann du wie viel bezahlt hast. Heb ihn auf, bis du ihn eingetragen hast.</li>
+        <li>Einmal in der Woche eintragen reicht. Dann das Geld im Geldbeutel zählen: Passt es zum Bestand?</li>
+        <li>Die Ausgabenarten wählst du selbst – z. B. Kleidung statt Sonstiges. Aber nicht zu viele: vier oder fünf reichen.</li>
+        <li>Viele Familien führen ein Haushaltsbuch – auf Papier, in Calc oder in einer App. Ein Betrieb führt ein <a href="02-kassenbuch.html">Kassenbuch</a>: Das kommt als Nächstes.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 4 · Training -->
+  <section class="card" id="training" data-tab="Training" data-wait>
+    <h2><span class="step-no">4</span> Training: Zettel einsortieren <span class="chip">7 Min</span></h2>
+    <p class="lead">💪 Selins Juni. Wohin gehört der Zettel? <strong>Einnahme</strong> – oder welche <strong>Ausgabenart</strong>?</p>
+    <div id="sortieren"></div>
     <p class="fb" id="fb2" aria-live="polite"></p>
   </section>
 
-  <section class="card" id="ueben">
-    <h2><span class="step-no">4</span> Jetzt in LibreOffice Calc <span class="chip">12 Min</span></h2>
-    <div class="dl">
-      <a href="../downloads/x02-haushaltsbuch.ods" download>
-        <span class="ico" aria-hidden="true">ODS</span>
-        <span><strong>Übungsdatei</strong><small>x02-haushaltsbuch.ods</small></span>
-      </a>
-      <a class="sol" href="../downloads/x02-haushaltsbuch-LOESUNG.ods" download>
-        <span class="ico" aria-hidden="true">ODS</span>
-        <span><strong>Lösungsdatei</strong><small>Erst selbst probieren, dann vergleichen!</small></span>
-      </a>
-    </div>
-  </section>
-
-  <section class="card" id="check">
+  <!-- 5 · Kurz-Check -->
+  <section class="card" id="check" data-tab="Kurz-Check" data-wait>
     <h2><span class="step-no">5</span> Kurz-Check <span class="chip">3 Min</span></h2>
+    <p class="lead">Vier Fragen. Hast du es verstanden? Dann wartet das Minispiel.</p>
     <div id="quiz"></div>
   </section>
 
+  <!-- ★ · Belohnung -->
+  <section class="card" id="spiel" data-tab="Spiel">
+    <h2><span class="step-no">★</span> Minispiel <span class="chip">5 Min</span></h2>
+    <p class="lead">Geschafft! Du hast <strong>5 Minuten</strong> Spielzeit. Danach geht es in Calc weiter.</p>
+    <div id="spiel1"></div>
+  </section>
+  </div>
+
+  <!-- 6 · In Calc -->
+  <section class="card calc-block" id="ueben">
+    <h2><span class="step-no">6</span> Jetzt in LibreOffice Calc <span class="chip">45 Min</span></h2>
+    <p class="lead">Jede Aufgabe ist eine eigene Datei. Oben in der Datei steht <strong>✔ FERTIG!</strong>, wenn alles stimmt. Zeig es deiner Lehrkraft.</p>
+    <p class="note">Aufgabe 1: Die Kontrolle für die Währung rechnet erst, wenn du Frage A tippst. Zeigt sie ✘, obwohl du es verbessert hast: Tipp Frage A einfach noch einmal.</p>
+    <h3 class="sub"><span class="badge basis">Pflicht</span> Das machen alle</h3>
+    <div class="dl">
+      <a href="../downloads/w13-haushaltsbuch-1.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Aufgabe 1 · Selins April</strong><small>w13-haushaltsbuch-1.ods</small></span>
+      </a>
+      <a class="sol" href="../downloads/w13-haushaltsbuch-1-LOESUNG.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Lösung</strong><small>Erst selbst probieren, dann vergleichen!</small></span>
+      </a>
+    </div>
+    <div class="dl">
+      <a href="../downloads/w13-haushaltsbuch-2.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Aufgabe 2 · Monatsabschluss April</strong><small>w13-haushaltsbuch-2.ods</small></span>
+      </a>
+      <a class="sol" href="../downloads/w13-haushaltsbuch-2-LOESUNG.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Lösung</strong><small>Erst selbst probieren, dann vergleichen!</small></span>
+      </a>
+    </div>
+    <h3 class="sub"><span class="badge plus">Plus</span> Nur wenn du mit Pflicht fertig bist</h3>
+    <div class="dl plus">
+      <a href="../downloads/w13-haushaltsbuch-3.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Aufgabe 3 · Plan für Mai</strong><small>w13-haushaltsbuch-3.ods</small></span>
+      </a>
+      <a class="sol" href="../downloads/w13-haushaltsbuch-3-LOESUNG.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Lösung</strong><small>Erst selbst probieren, dann vergleichen!</small></span>
+      </a>
+    </div>
+    <div class="frei-box" id="freiwillig">
+      <h3 class="frei-titel"><span class="badge expedition">Freiwillig</span> Für alle, die mehr wollen</h3>
+      <div class="dl frei">
+        <a href="../downloads/w13-haushaltsbuch-expedition.ods" download>
+          <span class="ico" aria-hidden="true">ODS</span>
+          <span><strong>★ Expedition · Mein Haushaltsbuch</strong><small>w13-haushaltsbuch-expedition.ods</small></span>
+        </a>
+        <a class="sol" href="../downloads/w13-haushaltsbuch-expedition-LOESUNG.ods" download>
+          <span class="ico" aria-hidden="true">ODS</span>
+          <span><strong>Beispiel</strong><small>Selins April – so kann es aussehen</small></span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Merke -->
   <section class="card merke print-keep" id="merke">
     <h2>Merke (Hefteintrag)</h2>
     <ul>
-      <li>Einnahmen − Ausgaben = Rest. Ist der Rest negativ, reicht das Geld nicht.</li>
-      <li>Summen mit <code>=SUMME(…)</code>, Rest mit <code>=B4-B9</code>.</li>
-      <li>Status mit WENN: <code class="long">=WENN(B10&lt;0;"Minus!";"im Plus")</code></li>
-      <li>Sparplan: Sparstand = Vormonat + Sparrate – <code>=B5+$B$3</code> nach unten ausfüllen.</li>
-      <li>50-30-20-Regel: 50 % Bedürfnisse · 30 % Wünsche · 20 % Sparen.</li>
+      <li>Ein Haushaltsbuch zeigt: Wie viel Geld kommt, wie viel geht – und wofür.</li>
+      <li>Spalten: Datum · Text · Einnahme · eine Spalte je Ausgabenart · Bestand.</li>
+      <li>Nach Datum eintragen, der älteste Zettel zuerst. Jeder Betrag steht in genau einer Spalte.</li>
+      <li>Bestand = alter Bestand + Einnahme − Ausgaben: <code>=H4+C5-SUMME(D5:G5)</code>, dann nach unten ziehen.</li>
+      <li>Monatsabschluss: SUMME unter jede Spalte. Probe: Anfangsbestand + Einnahmen − Ausgaben = letzter Bestand.</li>
+      <li>Viele kleine Beträge machen zusammen viel aus.</li>
     </ul>
     <div class="btn-row"><button class="btn secondary" type="button" onclick="window.print()">🖨 Merke drucken</button></div>
   </section>
-
-  <nav class="pager" aria-label="Weiter">
-    <a href="../index.html#k8-wik">← Übersicht</a>
-    <a href="15-drucken.html">Drucken wie ein Profi →</a>
-  </nav>
 </main>
 
 <footer>
@@ -121,84 +239,260 @@
 
 <script>
 document.addEventListener("DOMContentLoaded", () => {
-  const { feedback, quiz } = window.Kurs;
+  const { feedback, kurzCheck } = window.Kurs;
   const T = (x) => (window.T ? window.T(x) : x);
+  /** Datum wie in Calc: Tage seit dem 30.12.1899 */
+  const tag = (d, m, j = 2027) => Math.round((Date.UTC(j, m - 1, d) - Date.UTC(1899, 11, 30)) / 864e5);
+  const HB_FORMATE = { A: "code:TT.MM.JJJJ", C: "eur", D: "eur", E: "eur", F: "eur", G: "eur", H: "eur" };
 
-  /* 1 · Vorhersage */
+  /* ---------- 1 · Start: Wo ist mein Geld hin? ---------- */
+  const c1 = new MiniCalc(document.getElementById("calc1"), {
+    cols: 2, rows: 6, editable: [], decimal: "comma",
+    cells: { A1: "Ausgabe", B1: "Betrag", A2: "Döner", B2: 6, A3: "Handy-Guthaben", B3: 10, A4: "Kino", B4: 8.5,
+      A5: "Bäckerei", B5: 2.8, A6: "Snacks Kiosk", B6: 3.2 },
+    styles: { A1: "head", B1: "head" }, formats: { B: "eur" } });
   const fb1 = document.getElementById("fb1");
-  const calc1 = new MiniCalc(document.getElementById("calc1"), {
-    cols: 2, rows: 7, decimal: "comma",
-    cells: { A1: "Ausgabe", B1: "Betrag", A2: "Handy", B2: 15, A3: "Snacks", B3: 22, A4: "Kino", B4: 12, A5: "T-Shirt", B5: 18 },
-    styles: { A1: "head", B1: "head" }, formats: { B: "eur" }, select: "B2",
-  });
   const predict = document.getElementById("predict");
   predict.addEventListener("click", (ev) => {
     const b = ev.target.closest(".choice");
     if (!b || b.disabled) return;
     predict.querySelectorAll(".choice").forEach((x) => { x.disabled = true; });
-    predict.querySelector('[data-v="minus"]').classList.add("right");
-    if (b.dataset.v !== "minus") b.classList.add("wrong");
-    calc1.set("A6", "Summe"); calc1.set("B6", "=SUMME(B2:B5)");
-    calc1.set("A7", "Rest"); calc1.set("B7", "=60-B6");
-    calc1.select("B7");
-    feedback(fb1, (b.dataset.v === "minus" ? T("✔ Genau!") + " " : "") +
-      T("Zusammen sind es <strong>67 €</strong> – 7 € mehr als das Taschengeld. Im Kopf merkt man das leicht nicht. Ein Haushaltsbuch zeigt es sofort."),
-      b.dataset.v === "minus" ? "ok" : "hint");
+    predict.querySelector('[data-v="essen"]').classList.add("right");
+    const ok = b.dataset.v === "essen";
+    if (!ok) b.classList.add("wrong");
+    ["A2", "B2", "A5", "B5", "A6", "B6"].forEach((a) => c1.tds[a].classList.add("achtung"));
+    Register.done("problem");
+    feedback(fb1, (ok ? T("✔ Genau!") + " " : "") +
+      T("Döner, Bäckerei und Snacks sind Essen: 6,00 € + 2,80 € + 3,20 € = 12,00 €. Das ist mehr als die 10,00 € fürs Handy.") + " " +
+      T("Viele kleine Beträge machen zusammen viel aus – aber in einer langen Liste sieht man das nicht.") + " " +
+      T("Gleich bekommt jede Ausgabenart ihre eigene Spalte …"), ok ? "ok" : "hint");
   });
 
-  /* 2 · Beispiel */
-  const fbBsp = document.getElementById("fbBsp");
-  const texts = {
-    B4: "<code>=SUMME(B2:B3)</code> – alle Einnahmen zusammen.",
-    B9: "<code>=SUMME(B6:B8)</code> – alle Ausgaben zusammen.",
-    B10: "<code>=B4-B9</code> – Einnahmen minus Ausgaben = Rest.",
-    B11: "<code>=WENN(B10&lt;0;\"Minus!\";\"im Plus\")</code> – WENN schaut, ob der Rest unter 0 ist.",
+  /* ---------- 3 · Erklär-Animation ---------- */
+  const KOPF = { A3: "Datum", B3: "Text", C3: "Einnahme", D3: "Essen", E3: "Handy", F3: "Freizeit", G3: "Sonstiges", H3: "Bestand" };
+  const ROH = { B1: "Haushaltsbuch Selin · April", ...KOPF, A4: tag(1, 4), B4: "Anfangsbestand", H4: 12 };
+  const stil = (h, list, cls) => list.forEach((a) => {
+    h.c.o.styles[a] = ((h.c.o.styles[a] || "") + " " + cls).trim();
+    if (h.c.tds[a]) h.c.tds[a].classList.add(...cls.split(" "));
+  });
+  /** Eine Zeile auf einmal: Datum, Text, Betrag in der Spalte s */
+  const zeile = (h, r, d, text, s, betrag) => {
+    h.set("A" + r, tag(d, 4)); h.set("B" + r, text); h.set(s + r, betrag);
+    h.flash(["A" + r, "B" + r, s + r]);
   };
-  const show = (c, a) => { if (texts[a]) feedback(fbBsp, T(texts[a]) + "<br>" + T(`Ergebnis: <strong>${c.format(a, c.get(a))}</strong>`), "info"); };
-  const cb = new MiniCalc(document.getElementById("calcBsp"), {
-    cols: 2, rows: 11, decimal: "comma",
-    cells: { A1: "Einnahmen", B1: "Betrag", A2: "Taschengeld", B2: 60, A3: "Rasen mähen", B3: 15, A4: "Summe", B4: "=SUMME(B2:B3)",
-             A5: "Ausgaben", B5: "Betrag", A6: "Handy", B6: 15, A7: "Snacks", B7: 30, A8: "Kino", B8: 24, A9: "Summe", B9: "=SUMME(B6:B8)",
-             A10: "Rest", B10: "=B4-B9", A11: "Status", B11: '=WENN(B10<0;"Minus!";"im Plus")' },
-    styles: { A1: "head", B1: "head", A5: "head", B5: "head", A4: "label", A9: "label", A10: "label", A11: "label" },
-    formats: { B: "eur" }, editable: ["B2", "B3", "B6", "B7", "B8"], select: "B10", onSelect: show,
-  });
-  cb.on((c, src) => { if (src === "edit") show(c, "B10"); });
-  show(cb, "B10");
-
-  /* 3 · Labor */
-  Fragen(document.getElementById("calc2"), document.getElementById("fb2"), {
-    cols: 2, rows: 12,
-    cells: { A1: "Einnahmen", B1: "Betrag", A2: "Taschengeld", B2: 50, A3: "Babysitten", B3: 30, A4: "Summe",
-             A6: "Ausgaben", B6: "Betrag", A7: "Handy", B7: 15, A8: "Essen", B8: 40, A9: "Kino", B9: 20, A10: "Summe", A11: "Rest", A12: "Status" },
-    styles: { A1: "head", B1: "head", A6: "head", B6: "head", A4: "label", A10: "label", A11: "label", A12: "label" },
-    formats: { B: "eur" },
-    tasks: [
-      { cell: "B4", q: "Summe der Einnahmen", fn: /(SUMME|SUM)\(/, fnName: "SUMME", want: (c) => c.get("B2") + c.get("B3"),
-        hint: () => T("<code>=SUMME(B2:B3)</code>") },
-      { cell: "B10", q: "Summe der Ausgaben", fn: /(SUMME|SUM)\(/, fnName: "SUMME", want: (c) => c.get("B7") + c.get("B8") + c.get("B9"),
-        hint: () => T("Alle Ausgaben B7 bis B9.") },
-      { cell: "B11", q: "Rest = Einnahmen − Ausgaben", want: (c) => (c.get("B2") + c.get("B3")) - (c.get("B7") + c.get("B8") + c.get("B9")),
-        hint: () => T("<code>=B4-B10</code>") },
-      { cell: "B12", q: "Status: „Minus!“ oder „im Plus“", fn: /(WENN|IF)\(/, fnName: "WENN",
-        want: (c) => ((c.get("B2") + c.get("B3")) - (c.get("B7") + c.get("B8") + c.get("B9")) < 0 ? "Minus!" : "im Plus"),
-        hint: () => T("<code>=WENN(B11&lt;0;\"Minus!\";\"im Plus\")</code>") },
+  const animEl = document.getElementById("anim1");
+  Anim(animEl, {
+    calc: { cols: 8, rows: 11, cells: ROH,
+      styles: { B1: "f-titel", A3: "head", B3: "head", C3: "head", D3: "head", E3: "head", F3: "head", G3: "head", H3: "head" },
+      formats: { ...HB_FORMATE }, select: "H4", decimal: "comma" },
+    intro: "So sieht Selins Haushaltsbuch am 1. April aus. Klick auf Start.",
+    steps: [
+      { say: "Neu: Jede <strong>Ausgabenart</strong> hat ihre eigene Spalte – Essen, Handy, Freizeit, Sonstiges. Ganz rechts der <strong>Bestand</strong>: so viel Geld hat Selin noch. Am Anfang <strong>12,00 €</strong> vom März.",
+        run: async (h) => { h.mark(["D3", "E3", "F3", "G3", "H4"]); await h.wait(300); } },
+      { say: "1. April: Taschengeld, 40,00 €. Selin bekommt Geld → Spalte <strong>Einnahme</strong>.",
+        run: async (h) => { await h.type("A5", "1.4.2027"); await h.type("B5", "Taschengeld"); await h.type("C5", "40"); } },
+      { say: "Der neue Bestand: <strong>alter Bestand + Einnahme − Ausgaben</strong>. Die Ausgaben stehen in D bis G – darum <code>SUMME(D5:G5)</code>. Leere Zellen zählen als 0.",
+        run: async (h) => { await h.zeile("H5", "=H4+C5-SUMME(D5:G5)"); h.zeileMark("SUMME(D5:G5)"); await h.wait(900); await h.enter("H5"); } },
+      { say: "2. April: Döner, 6,00 €. Ein Döner ist Essen → Spalte D. H5 nach unten ziehen: <strong>46,00 €</strong>.",
+        run: async (h) => {
+          await h.type("A6", "2.4.2027"); await h.type("B6", "Döner"); await h.type("D6", "6");
+          await h.fill("H5", ["H6"]);
+        } },
+      { say: "3. April: Handy-Guthaben, 10,00 €. Selin tippt den Betrag aus Versehen bei Einnahme. Stopp! Der Bestand <strong>steigt</strong> auf 56,00 € – Guthaben kaufen bringt doch kein Geld.", knopf: "✎ Reparieren ▶",
+        run: async (h) => {
+          await h.type("A7", "3.4.2027"); await h.type("B7", "Handy-Guthaben"); await h.type("C7", "10");
+          await h.fill("H6", ["H7"]); h.mark(["H7"]);
+        } },
+      { say: "Selin bezahlt → Ausgabe, Art Handy → Spalte E. Jetzt stimmt es: <strong>36,00 €</strong>.",
+        run: async (h) => { h.set("C7", ""); h.set("E7", 10); h.flash(["C7", "E7", "H7"]); await h.wait(400); } },
+      { say: "Die nächsten Zettel – nach Datum, der älteste zuerst: Kino → Freizeit. Bäckerei und Snacks → Essen. H7 nach unten ziehen.",
+        run: async (h) => {
+          zeile(h, 8, 5, "Kino", "F", 8.5); await h.wait(500);
+          zeile(h, 9, 7, "Bäckerei", "D", 2.8); await h.wait(500);
+          zeile(h, 10, 8, "Snacks Kiosk", "D", 3.2); await h.wait(300);
+          await h.fill("H7", ["H8", "H9", "H10"]);
+        } },
+      { say: "Zwischenabschluss: unter jede Spalte die <strong>SUMME</strong>. In C11: <code>=SUMME(C5:C10)</code> – dann nach rechts ziehen bis G11.",
+        run: async (h) => {
+          h.set("B11", "Summe"); stil(h, ["B11"], "f-fett");
+          await h.type("C11", "=SUMME(C5:C10)");
+          await h.fill("C11", ["D11", "E11", "F11", "G11"]);
+        } },
+      { say: "Jetzt siehst du es: Für <strong>Essen</strong> ging am meisten weg – 12,00 €. Dabei war kein Essen so teuer wie das Handy-Guthaben. Viele kleine Beträge machen zusammen viel aus.",
+        run: async (h) => {
+          stil(h, Object.keys(KOPF), "f-fett f-hg");
+          const alle = []; for (const c of "ABCDEFGH") for (let r = 3; r <= 11; r++) alle.push(c + r);
+          stil(h, alle, "f-rahmen"); stil(h, ["C11", "D11", "E11", "F11", "G11"], "f-fett");
+          h.select("D11"); h.mark(["D11"]); await h.wait(400);
+        } },
+      { say: "Die <strong>Probe</strong>: Anfangsbestand + Einnahmen − alle Ausgaben = 12,00 + 40,00 − 30,50 = <strong>21,50 €</strong>. Genau wie in H10. ✔ Das Haushaltsbuch stimmt.",
+        run: async (h) => { h.select("H10"); h.flash(["H4", "C11", "D11", "E11", "F11", "G11", "H10"]); await h.wait(400); } },
     ],
-    done: "🏆 Dein Haushaltsbuch rechnet! 5 € bleiben übrig – noch im Plus.",
+    onDone: () => Register.done("erklaerung"),
   });
 
-  quiz(document.getElementById("quiz"), [
-    { q: "Einnahmen 120 €, Ausgaben 135 €. Was zeigt der Rest?",
-      options: ["15 €", "−15 €", "255 €"], right: 1, why: "120 − 135 = −15. Es fehlt Geld." },
-    { q: "Welche Formel zeigt „Minus!“, wenn der Rest in B10 negativ ist?",
-      options: ["<code>=WENN(B10&lt;0;\"Minus!\";\"im Plus\")</code>", "<code>=WENN(B10&gt;0;\"Minus!\";\"im Plus\")</code>", "<code>=B10-\"Minus!\"</code>"], right: 0,
-      why: "Negativ heißt: kleiner als 0." },
-    { q: "Sparplan: In B5 steht der Start, in B3 die Sparrate. Was kommt in B6?",
-      options: ["<code>=B5+$B$3</code>", "<code>=B5+B3</code>", "<code>=$B$5+B3</code>"], right: 0,
-      why: "Der Vormonat soll mitwandern, die Sparrate bleibt fest." },
-    { q: "Nach der 50-30-20-Regel: Wie viel sparst du von 850 €?",
-      options: ["85 €", "170 €", "255 €"], right: 1, why: "20 % von 850 € = 170 €." },
-  ]);
+  /* ---------- 4 · Training: Zettel einsortieren ---------- */
+  const SP = { C: "Einnahme", D: "Essen", E: "Handy", F: "Freizeit", G: "Sonstiges" };
+  const WARUM = {
+    C: "Selin bekommt Geld → Einnahme.",
+    D: "Alles zum Essen und Trinken → Essen.",
+    E: "Guthaben, Apps und Abos fürs Handy → Handy.",
+    F: "Kino, Schwimmbad, Ausflüge → Freizeit.",
+    G: "Geschenke, Kleidung und alles andere → Sonstiges.",
+  };
+  const RUNDEN = [
+    { start: 15, zettel: [
+      { d: 2, art: "Notiz", von: "Mama", was: "Taschengeld", betrag: 40, s: "C" },
+      { d: 3, art: "Kassenbon", von: "Pizzeria Roma", was: "Pizza-Stück", betrag: 2.5, s: "D" },
+      { d: 4, art: "Kinokarte", von: "Kino am Markt", was: "Kino", betrag: 8.5, s: "F" },
+      { d: 6, art: "SMS", von: "Mobilfunk", was: "Handy-Guthaben", betrag: 10, s: "E" },
+      { d: 7, art: "Kassenbon", von: "Spielwaren Klein", was: "Geschenk für Ben", betrag: 9.99, s: "G" } ] },
+    { start: 24.01, zettel: [
+      { d: 9, art: "Notiz", von: "Nachbar Weber", was: "Rasen mähen", betrag: 10, s: "C" },
+      { d: 10, art: "Kassenbon", von: "Kiosk", was: "Cola und Chips", betrag: 2.8, s: "D" },
+      { d: 12, art: "E-Mail", von: "App-Store", was: "Spiel-App", betrag: 3.99, s: "E" },
+      { d: 13, art: "Eintrittskarte", von: "Minigolf", was: "Minigolf", betrag: 6, s: "F" },
+      { d: 15, art: "Kassenbon", von: "Drogerie", was: "Haargummis", betrag: 1.99, s: "G" },
+      { d: 16, art: "Kassenbon", von: "Bäckerei", was: "Brezel", betrag: 1.2, s: "D" } ] },
+  ];
+  const eur = (x) => x.toLocaleString("de-DE", { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + " €";
+  const dat = (d) => `${String(d).padStart(2, "0")}.06.2027`;
+  const so = document.getElementById("sortieren");
+  const fb2 = document.getElementById("fb2");
+  let runde = 0, n = 0, fertig = false;
+  const plus = (s, z) => Math.round((s + (z.s === "C" ? z.betrag : -z.betrag)) * 100) / 100;
+
+  function zeige(neu) {
+    const R = RUNDEN[runde];
+    const z = R.zettel[n];
+    let html = `<p class="wdh-step">${T(`Woche ${runde + 1} von ${RUNDEN.length}`)} · ${T("Anfangsbestand")}: <strong>${eur(R.start)}</strong></p>`;
+    if (z) {
+      html += `<div class="kb-stapel"><div class="beleg"><span class="b-art">${z.art}</span><span>${z.von}</span><span>${dat(z.d)}</span>` +
+        `<span>${z.was}</span><strong class="b-betrag">${eur(z.betrag)}</strong></div></div>` +
+        `<div class="kb-knoepfe" role="group" aria-label="${T("Spalte wählen")}">` +
+        Object.entries(SP).map(([s, name]) => `<button type="button" class="btn${s === "C" ? "" : " secondary"}" data-s="${s}">${s === "C" ? "＋ " : "− "}${name}</button>`).join("") + `</div>`;
+    }
+    html += `<div class="tbl-scroll"><table class="mc-grid kb-grid"><thead><tr><th></th>` +
+      ["A", "B", "C", "D", "E", "F", "G", "H"].map((c) => `<th scope="col">${c}</th>`).join("") + `</tr></thead><tbody>` +
+      `<tr><th scope="row">1</th>` + ["Datum", "Text", "Einnahme", "Essen", "Handy", "Freizeit", "Sonstiges", "Bestand"].map((x) => `<td class="f-fett f-hg">${x}</td>`).join("") + `</tr>` +
+      `<tr><th scope="row">2</th><td class="num">01.06.2027</td><td>Anfangsbestand</td><td></td><td></td><td></td><td></td><td></td><td class="num">${eur(R.start)}</td></tr>`;
+    let s = R.start;
+    R.zettel.slice(0, n).forEach((x, k) => {
+      s = plus(s, x);
+      const nc = neu === k ? " neu" : "";
+      html += `<tr><th scope="row">${k + 3}</th><td class="num${nc}">${dat(x.d)}</td><td class="${nc.trim()}">${x.was}</td>` +
+        "CDEFG".split("").map((c) => `<td class="num${nc}">${x.s === c ? eur(x.betrag) : ""}</td>`).join("") +
+        `<td class="num${nc}">${eur(s)}</td></tr>`;
+    });
+    html += `</tbody></table></div>`;
+    if (!z && runde < RUNDEN.length - 1) html += `<div class="btn-row"><button type="button" class="btn" id="soWeiter">${T("Nächste Woche ▶")}</button></div>`;
+    so.innerHTML = html;
+    const w = so.querySelector("#soWeiter");
+    if (w) w.addEventListener("click", () => { runde++; n = 0; fb2.classList.remove("show"); zeige(); });
+  }
+  so.addEventListener("click", (ev) => {
+    const k = ev.target.closest(".kb-knoepfe button");
+    if (!k) return;
+    const R = RUNDEN[runde];
+    const z = R.zettel[n];
+    if (!z) return;
+    if (k.dataset.s !== z.s) {
+      const msg = z.s !== "C" && k.dataset.s === "C" ? T("Selin bezahlt – das Geld geht weg. Also eine Ausgabe: Welche Art?") : T(WARUM[z.s]);
+      feedback(fb2, "✘ " + msg, "hint"); return;
+    }
+    n++;
+    const best = R.zettel.slice(0, n).reduce(plus, R.start);
+    zeige(n - 1);
+    if (n < R.zettel.length) { feedback(fb2, T(`✔ ${SP[z.s]}. Bestand jetzt: ${eur(best)}`), "ok"); return; }
+    const msg = T(`✔ Alle Zettel eingetragen. Selin hat jetzt ${eur(best)}.`);
+    if (runde < RUNDEN.length - 1) { feedback(fb2, msg, "ok"); so.querySelector("#soWeiter").focus(); }
+    else {
+      feedback(fb2, msg + "<br>" + T("🏆 Zwei Wochen einsortiert! Du weißt: Geld kommt = Einnahme, Geld geht = die passende Ausgabenart."), "ok");
+      if (!fertig) { fertig = true; Register.done("training"); }
+    }
+  });
+  zeige();
+
+  /* ---------- 5 · Kurz-Check ---------- */
+  const fragen = [
+    { q: "Warum hat das Haushaltsbuch eine Spalte für jede Ausgabenart?",
+      options: ["Am Monatsende sieht man, wofür das Geld weggeht.", "Damit die Tabelle breiter wird.", "Weil Calc das so will."], right: 0,
+      why: "Mit einer SUMME unter jeder Spalte siehst du sofort: So viel für Essen, so viel fürs Handy …",
+      miss: [null, "Breiter ist nicht besser – die Spalten haben einen Zweck.", "Calc ist das egal. Die Spalten helfen dir."] },
+    { q: "Kassenzettel: Bubble Tea, 5,20 €. In welche Spalte?",
+      options: ["Essen", "Einnahme", "Freizeit"], right: 0,
+      why: "Alles zum Essen und Trinken → Essen.",
+      miss: [null, "Selin bezahlt – das Geld geht weg. Das ist keine Einnahme.", "Getränke gehören zu Essen."] },
+    { q: "Oma schenkt Selin 20,00 € zum Geburtstag. Wohin?",
+      options: ["Einnahme", "Sonstiges", "nirgends – Geschenke zählen nicht"], right: 0,
+      why: "Selin bekommt Geld → Einnahme.",
+      miss: [null, "Sonstiges ist eine Ausgabenart. Hier kommt aber Geld dazu.", "Doch: Das Geld ist jetzt im Geldbeutel. Sonst stimmt der Bestand nicht."] },
+    { q: "Alter Bestand in H5, Einnahme in C6, Ausgaben in D6 bis G6. Was steht in H6?",
+      options: ["<code>=H5+C6-SUMME(D6:G6)</code>", "<code>=C6-SUMME(D6:G6)</code>", "<code>=H5+C6-D6</code>"], right: 0,
+      why: "Alter Bestand + Einnahme − alle Ausgaben der Zeile.",
+      miss: [null, "Da fehlt der alte Bestand – jede Zeile finge bei 0 an.", "Dann zieht Calc nur Essen ab. Handy, Freizeit und Sonstiges fehlen."] },
+    { q: "In H6 steht <code>=H5+C6-SUMME(D6:G6)</code>. Du ziehst H6 nach unten. Was steht in H7?",
+      options: ["<code>=H6+C7-SUMME(D7:G7)</code>", "<code>=H5+C6-SUMME(D6:G6)</code>", "<code>=H5+C7-SUMME(D7:G7)</code>"], right: 0,
+      why: "Alle Bezüge rutschen eine Zeile nach unten. So nimmt jede Zeile den Bestand von oben.",
+      miss: [null, "Beim Ziehen passt Calc die Zeilen an.", "Auch H5 rutscht mit – zu H6."] },
+    { q: "In C11 steht <code>=SUMME(C5:C10)</code>. Du ziehst C11 nach rechts. Was steht in D11?",
+      options: ["<code>=SUMME(D5:D10)</code>", "<code>=SUMME(C5:C10)</code>", "<code>=SUMME(C6:C11)</code>"], right: 0,
+      why: "Nach rechts ziehen: Die Spalte rutscht mit, die Zeilen bleiben.",
+      miss: [null, "Beim Ziehen passt Calc die Bezüge an.", "Nach rechts ändert sich die Spalte, nicht die Zeile."] },
+    { q: "Der teuerste Einkauf war das Handy-Guthaben: 10,00 €. Fürs Essen: 6,00 € · 2,80 € · 3,20 €. Wofür ging mehr weg?",
+      options: ["Essen: 12,00 €", "Handy: 10,00 €", "beides gleich viel"], right: 0,
+      why: "Viele kleine Beträge machen zusammen viel aus.",
+      miss: [null, "Rechne die drei Beträge fürs Essen zusammen.", "6,00 + 2,80 + 3,20 = 12,00 – das ist mehr als 10,00."] },
+    { q: "Wozu ist die Probe am Monatsende?",
+      options: ["Sie rechnet den Monat auf einem zweiten Weg. Kommt dasselbe heraus, stimmt das Haushaltsbuch.", "Sie zeigt, wofür am meisten Geld weggeht.", "Sie macht das Haushaltsbuch schöner."], right: 0,
+      why: "Anfangsbestand + Einnahmen − Ausgaben muss gleich dem letzten Bestand sein.",
+      miss: [null, "Das zeigen die Summen der Ausgabenarten.", "Die Probe ist eine Kontrolle, kein Schmuck."] },
+    { q: "Selin trägt das Handy-Guthaben aus Versehen bei Einnahme ein. Was passiert?",
+      options: ["Der Bestand steigt, obwohl sie bezahlt hat.", "Calc zeigt eine Fehlermeldung.", "Nichts – das ist egal."], right: 0,
+      why: "Calc rechnet mit dem, was eingetragen ist. Den Fehler musst du selbst finden.",
+      miss: [null, "Calc merkt das nicht – für Calc ist es nur eine Zahl.", "Der Bestand stimmt dann nicht mehr mit dem Geldbeutel."] },
+    { q: "In welcher Reihenfolge trägst du die Zettel ein?",
+      options: ["nach Datum, der älteste zuerst", "der größte Betrag zuerst", "zuerst alle Einnahmen, dann die Ausgaben"], right: 0,
+      why: "Chronologisch: So stimmt der Bestand an jedem Tag.",
+      miss: [null, "Dann stimmt der Bestand an keinem Tag.", "Dann stimmt der Bestand zwischendurch nicht."] },
+    { q: "Du tippst <code>4.99</code> mit Punkt. Was passiert?",
+      options: ["Calc macht Text daraus. Der Bestand zeigt #WERT!.", "Calc rechnet mit 4,99 €.", "Calc rundet auf 5 €."], right: 0,
+      why: "Im deutschen Calc kommt ein Komma: 4,99.",
+      miss: [null, "Mit Punkt erkennt das deutsche Calc keine Zahl.", "Gerundet wird nicht – es wird Text."] },
+  ];
+  // Kurz-Check: zufällige Runden aus allen Fragen
+  kurzCheck(document.getElementById("quiz"), fragen, { onDone: () => Register.done("check") });
+  Spiel(document.getElementById("spiel1"), { key: "w13", minuten: 5, nachfuellen: "check", after: "ueben", fragen });
+});
+</script>
+<script>
+/* 2 · Weißt du noch? – SUMME, nach rechts ziehen, Kreisdiagramm */
+document.addEventListener("DOMContentLoaded", () => {
+  Wdh(document.getElementById("wdh-box"), [
+    { type: "tippen", from: "aus Lektion 3", href: "../k8/03-funktionen.html",
+      q: "Selins Ausgaben stehen in B2 bis B5. Schreib in B6 die Summe mit einer Funktion.",
+      table: { cols: 2, rows: 6, cells: { A1: "Ausgabe", B1: "Betrag", A2: "Döner", B2: 6, A3: "Eis", B3: 4, A4: "Kino", B4: 9, A5: "Socken", B5: 7, A6: "Summe" },
+        styles: { A1: "head", B1: "head", A6: "label" } },
+      cell: "B6", solution: "=SUMME(B2:B5)",
+      check: Wdh.checks.funktion({ fn: "SUMME", en: "SUM", value: 26 }),
+      why: "=SUMME(B2:B5) rechnet alle Zellen von B2 bis B5 zusammen: 6 + 4 + 9 + 7 = 26." },
+    { type: "wahl", from: "aus Lektion 4", href: "../k8/04-ausfuellen.html",
+      q: "In C11 steht <code>=SUMME(C5:C10)</code>. Du ziehst C11 nach rechts. Was steht in D11?",
+      options: ["<code>=SUMME(D5:D10)</code>", "<code>=SUMME(C5:C10)</code>", "<code>=SUMME(C6:C11)</code>"], right: 0,
+      why: "Nach rechts ziehen: Der Buchstabe rutscht mit, die Zeilen bleiben.",
+      miss: [null, "Beim Ziehen passt Calc die Bezüge an – sonst rechnet jede Spalte dasselbe.", "Nach rechts ändert sich die Spalte, nicht die Zeile."] },
+    { type: "wahl", from: "aus Lektion 6", href: "../k8/06-diagramme.html",
+      q: "Du willst zeigen, wie sich dein Geld auf Essen, Handy und Freizeit aufteilt. Welches Diagramm passt am besten?",
+      options: ["Kreisdiagramm", "Liniendiagramm", "gar keins"], right: 0,
+      why: "Ein Kreis zeigt, wie sich ein Ganzes in Teile aufteilt.",
+      miss: [null, "Eine Linie zeigt, wie sich etwas mit der Zeit ändert.", "Ein Bild zeigt die Aufteilung auf einen Blick."] },
+  ], { onDone: () => Register.done("wdh") });
+});
+</script>
+<script>
+/* Register erst bauen, wenn alle Übungen fertig aufgebaut sind */
+document.addEventListener("DOMContentLoaded", () => {
+  Register(document.getElementById("lernen"), { key: "w13", after: "ueben", nr: "WiK" });
 });
 </script>
 </body>

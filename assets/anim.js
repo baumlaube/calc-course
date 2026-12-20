@@ -31,11 +31,24 @@
     const steps = opts.steps;
     dots.innerHTML = steps.map(() => "<i></i>").join("");
     let c, i = -1, busy = false, done = false;
+    /** Am Handy ist die Tabelle breiter als der Bildschirm: zur Zelle scrollen, in der gerade etwas passiert. */
+    const sicht = (a) => {
+      const td = c && c.tds[a];
+      if (!td) return;
+      let s = td.parentElement;
+      while (s && s !== box && !(s.scrollWidth > s.clientWidth + 1)) s = s.parentElement;
+      if (!s || s === box) return;
+      const sr = s.getBoundingClientRect(), tr = td.getBoundingClientRect();
+      let d = 0;
+      if (tr.right > sr.right) d = tr.right - sr.right + 12;
+      else if (tr.left < sr.left + 40) d = tr.left - sr.left - 44;
+      if (d) s.scrollBy({ left: d, behavior: reduce() ? "auto" : "smooth" });
+    };
 
     const h = {
       get c() { return c; },
       wait: sleep,
-      select(a) { c.select(a, false, true); },
+      select(a) { c.select(a, false, true); sicht(a); },
       set(a, v) { c.set(a, v, "anim"); },
       /** „Schau hier hin“: Zellen umrahmen, bevor sich etwas ändert. Verschwindet beim nächsten Schritt von selbst. */
       mark(list) { list.forEach((a) => { const td = c.tds[a]; if (td) td.classList.add("achtung"); }); },
@@ -45,6 +58,7 @@
       /** Tippt text Zeichen für Zeichen in die Eingabezeile und schreibt es dann in die Zelle. */
       async type(a, text) {
         c.select(a, false, true);
+        sicht(a);
         c.input.classList.add("anim-typing");
         const speed = text.length > 20 ? 35 : 70;
         for (let k = 1; k <= text.length; k++) {
@@ -62,7 +76,7 @@
       /** Tippt nur in die Eingabezeile, ohne Enter: So entsteht eine Formel Teil für Teil über mehrere Schritte.
           Beginnt text mit dem, was schon in der Zeile steht, wird nur der Rest getippt. Fertig macht sie erst h.type(). */
       async zeile(a, text) {
-        if (c.sel !== a) c.select(a, false, true);
+        if (c.sel !== a) { c.select(a, false, true); sicht(a); }
         let cur = c.input.value;
         if (!text.startsWith(cur)) cur = "";
         c.input.classList.add("anim-typing");
@@ -125,7 +139,9 @@
       async fill(src, targets) {
         c.select(src, false, true);
         await sleep(300);
+        sicht(src);
         await c.fill(src, targets, 300);
+        sicht(targets[targets.length - 1]);
         await sleep(300);
       },
     };
