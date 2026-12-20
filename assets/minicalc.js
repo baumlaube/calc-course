@@ -390,7 +390,91 @@
   // „20%“ oder „20 %“ tippen ergibt wie in Calc die Zahl 0,2 im Prozentformat
   const PCT_RE = /^-?\d+(?:,\d+)?\s*%$/;
   const DATE_RE = /^\d{1,2}\.\d{1,2}\.\d{2,4}$/;   // 24.12.2026 wird wie in Calc ein Datum
+  const TIME_RE = /^\d{1,2}:\d{2}(?::\d{2})?$/;   // 16:30 wird wie in Calc eine Uhrzeit (Teil vom Tag)
   const fmtNum = new Intl.NumberFormat("de-DE", { maximumFractionDigits: 6 });
+
+  /* Eigene Formatcodes wie in Calc (deutsche Oberfläche, getestet mit LibreOffice 24.2):
+     Datum/Zeit: T TT, M MM MMM MMMM, JJ JJJJ, NN (Mo) NNN (Montag) NNNN (Montag, ), H HH, MM nach H = Minuten, SS, [HH];
+     Zahl: 0 # . , – Text in "…" oder nach \, Zeichen wie € - / : ( ) und Leerzeichen bleiben stehen. Groß/klein egal.
+     Teile mit ; : positiv;negativ;null. Farben wie [ROT] werden übersprungen.
+     Ungültig (Calc lehnt ab): Buchstaben ohne Anführungszeichen, z. B. 0 Min. → wirft FormatCodeError. */
+  class FormatCodeError extends Error {}
+  const MON_KURZ = ["Jan", "Feb", "Mär", "Apr", "Mai", "Jun", "Jul", "Aug", "Sep", "Okt", "Nov", "Dez"];
+  const MON_LANG = ["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August", "September", "Oktober", "November", "Dezember"];
+  const TAG_KURZ = ["So", "Mo", "Di", "Mi", "Do", "Fr", "Sa"];
+  const TAG_LANG = ["Sonntag", "Montag", "Dienstag", "Mittwoch", "Donnerstag", "Freitag", "Samstag"];
+  function codeTokens(code) {
+    const out = [];
+    for (let i = 0; i < code.length;) {
+      const ch = code[i];
+      if (ch === '"') { const e = code.indexOf('"', i + 1); if (e < 0) throw new FormatCodeError("quote"); out.push({ t: "lit", v: code.slice(i + 1, e) }); i = e + 1; continue; }
+      if (ch === "\\") { out.push({ t: "lit", v: code[i + 1] || "" }); i += 2; continue; }
+      if (ch === "[") {
+        const e = code.indexOf("]", i); if (e < 0) throw new FormatCodeError("bracket");
+        const inner = code.slice(i + 1, e);
+        if (/^h+$/i.test(inner)) out.push({ t: "dt", v: "[H]", n: inner.length });
+        else if (inner[0] === "$") out.push({ t: "lit", v: inner.slice(1).split("-")[0] });   // [$€-407] → €
+        i = e + 1; continue;   // [ROT], [$€-407] …: Farbe/Währung – nur das Zeichen zählt
+      }
+      if (/[tmjnhs]/i.test(ch)) { let e = i; while (e < code.length && code[e].toLowerCase() === ch.toLowerCase()) e++; out.push({ t: "dt", v: ch.toUpperCase(), n: e - i }); i = e; continue; }
+      if (/[0#.,]/.test(ch)) { out.push({ t: "num", v: ch }); i++; continue; }
+      if (/[A-Za-zÄÖÜäöüß]/.test(ch)) throw new FormatCodeError("letter");
+      out.push({ t: "lit", v: ch }); i++;
+    }
+    return out;
+  }
+  const isDtCode = (code) => { try { return codeTokens(String(code).split(";")[0]).some((t) => t.t === "dt"); } catch (e) { return false; } };
+  function formatCode(v, code) {
+    const parts = []; let cur = "", q = false;
+    for (const ch of String(code)) { if (ch === '"') q = !q; if (ch === ";" && !q) { parts.push(cur); cur = ""; } else cur += ch; }
+    parts.push(cur);
+    let part = parts[0], neg = false;
+    if (v < 0 && parts.length > 1) { part = parts[1]; v = -v; } else if (v === 0 && parts.length > 2) part = parts[2];
+    else if (v < 0) neg = true;
+    const toks = codeTokens(part);
+    const hasDt = toks.some((t) => t.t === "dt"), hasNum = toks.some((t) => t.t === "num" && t.v !== "." && t.v !== ",");
+    if (hasDt && hasNum) throw new FormatCodeError("mixed");
+    if (hasDt) {
+      if (neg) v = -v;
+      const d = fromSerial(v);
+      let secs = Math.round((v - Math.floor(v)) * 86400);
+      const H = Math.floor(secs / 3600), Mi = Math.floor((secs % 3600) / 60), S = secs % 60;
+      const pad = (x, n) => String(x).padStart(n, "0");
+      return toks.map((t, k) => {
+        if (t.t !== "dt") return t.v;
+        const n = t.n;
+        switch (t.v) {
+          case "T": return n >= 2 ? pad(d.getUTCDate(), 2) : String(d.getUTCDate());
+          case "J": return n <= 2 ? pad(d.getUTCFullYear() % 100, 2) : String(d.getUTCFullYear());
+          case "N": return n <= 2 ? TAG_KURZ[d.getUTCDay()] : TAG_LANG[d.getUTCDay()] + (n >= 4 ? ", " : "");
+          case "H": return pad(H, n);
+          case "[H]": return pad(Math.floor(v * 24 + 1e-9), n);
+          case "S": return pad(S, n);
+          case "M": {
+            // M direkt nach H oder vor S (nur Zeichen dazwischen) = Minuten, sonst Monat
+            const dts = toks.filter((x) => x.t === "dt"), j = dts.indexOf(t);
+            const prev = dts[j - 1], nxt = dts[j + 1];
+            if (n <= 2 && ((prev && /H/.test(prev.v)) || (nxt && nxt.v === "S"))) return pad(Mi, n);
+            const m = d.getUTCMonth();
+            return n === 1 ? String(m + 1) : n === 2 ? pad(m + 1, 2) : n === 3 ? MON_KURZ[m] : MON_LANG[m];
+          }
+        }
+        return "";
+      }).join("");
+    }
+    // Zahl: erster Block aus 0 # . , ist das Muster, alles andere bleibt stehen
+    const pat = toks.filter((t) => t.t === "num").map((t) => t.v).join("");
+    const [ip, dp = ""] = pat.split(",");
+    const minInt = (ip.match(/0/g) || []).length, grp = /[0#]\.[0#]/.test(ip);
+    const minDec = (dp.match(/0/g) || []).length, maxDec = dp.replace(/\./g, "").length;
+    let txt = Math.abs(v).toLocaleString("de-DE", { minimumFractionDigits: minDec, maximumFractionDigits: maxDec, useGrouping: grp });
+    if (minInt > 1) { const [a, b] = txt.split(","); txt = a.padStart(minInt, "0") + (b !== undefined ? "," + b : ""); }
+    if (minInt === 0 && txt.startsWith("0")) txt = txt.slice(1);
+    if (!pat) txt = "";
+    let out = "", done = false;
+    toks.forEach((t) => { if (t.t !== "num") out += t.v; else if (!done) { out += txt; done = true; } });
+    return (neg && Math.abs(v) > 0 && pat ? "-" : "") + out;
+  }
 
   /* Touch-Geräte erkennen: Touchscreen vorhanden oder die erste Berührung kam vom Finger.
      Dann bekommt <html> die Klasse mc-touch und Knöpfe mit touch: true werden sichtbar. */
@@ -493,6 +577,9 @@
         else if (DATE_RE.test(String(raw).trim())) {
           const [d, m, y] = String(raw).trim().split(".").map(Number);
           v = serial(y < 100 ? 2000 + y : y, m, d);
+        } else if (TIME_RE.test(String(raw).trim())) {
+          const [h, m, sec = 0] = String(raw).trim().split(":").map(Number);
+          v = (h * 3600 + m * 60 + sec) / 86400;   // wie Calc: 16:30 ist ein Teil vom Tag
         } else if (PCT_RE.test(String(raw).trim())) v = parseFloat(String(raw).replace(",", ".")) / 100;
         else if (this.numRe.test(String(raw).trim())) v = this.toNum(String(raw));
         else v = String(raw);
@@ -509,6 +596,16 @@
     getRaw(a) {
       const r = this.raw[a];
       if (r === undefined || r === null) return "";
+      if (typeof r === "number") {
+        // wie Calc: Hat die Zelle ein Datums-/Zeitformat, zeigt die Eingabezeile Datum bzw. Uhrzeit statt der Zahl
+        const f = this.o.formats[a] || this.o.formats[a[0]];
+        if (f && f.startsWith("code:") && isDtCode(f.slice(5))) {
+          const t = [];
+          if (r >= 1) t.push(formatCode(r, "TT.MM.JJJJ"));
+          if (r % 1) t.push(formatCode(r, "HH:MM:SS"));
+          return t.join(" ") || "00:00:00";
+        }
+      }
       return typeof r === "number" ? String(r).replace(".", ",") : String(r);  // deutsche Schreibweise
     }
     setFormat(a, f) { if (f) this.o.formats[a] = f; else delete this.o.formats[a]; this.render(); }
@@ -526,8 +623,10 @@
         let f = this.o.formats[a] || this.o.formats[a[0]];
         if (!f && PCT_RE.test(String(this.raw[a] || "").trim())) f = "pct";
         if (!f && DATE_RE.test(String(this.raw[a] || "").trim())) f = "date";
+        if (!f && TIME_RE.test(String(this.raw[a] || "").trim())) f = "code:HH:MM:SS";
         if (f === "date") { const d = fromSerial(v); return [d.getUTCDate(), d.getUTCMonth() + 1, d.getUTCFullYear()].map((x, i) => (i < 2 ? String(x).padStart(2, "0") : x)).join("."); }
         if (f === "eur") return fmtEUR.format(v);
+        if (f && f.startsWith("code:")) { try { return formatCode(v, f.slice(5)); } catch (e) { return "###"; } }
         if (f === "plain") return String(v).replace(".", ",");   // ohne Tausenderpunkt, z. B. Jahreszahlen
         const pc = /^pct(\d?)$/.exec(f || "");   // Prozentformat: 0,2 → „20 %“
         if (pc) {
@@ -1184,6 +1283,8 @@
   MiniCalc.shiftFormula = shiftFormula;
   MiniCalc.formulaRefs = formulaRefs;
   MiniCalc.CalcError = CalcError;
+  MiniCalc.formatCode = formatCode;
+  MiniCalc.FormatCodeError = FormatCodeError;
   MiniCalc.evaluate = evaluate;
   window.MiniCalc = MiniCalc;
 })();

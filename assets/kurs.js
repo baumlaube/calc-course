@@ -255,7 +255,7 @@
   /* Die Startseite öffnet beim nächsten Mal gleich den Reiter der zuletzt besuchten Seite. */
   /* Zusatzmodule (extra/) gehören seit 12/2026 zu einem Jahrgang – siehe docs/wik.md. */
   const EXTRA_JG = { "01": "k9", "02": "k8", "03": "k9", "04": "k8", "05": "k9", "06": "k10", "07": "k10", "08": "k9", "09": "k9", "10": "k9" };
-  const WIK_JG = { "03": "k9", "05": "k9" };   // WiK-Module (wik/): Jahrgang ihrer Kachel
+  const WIK_JG = { "03": "k9", "04": "k9", "05": "k9" };   // WiK-Module (wik/): Jahrgang ihrer Kachel
   const reiter = location.pathname.match(/\/(k\d+|extra|wik)\/(\d\d)?[^/]*\.html$/);
   if (reiter) store.set("calc-klasse", reiter[1] === "extra" ? (EXTRA_JG[reiter[2]] || "k9") : reiter[1] === "wik" ? (WIK_JG[reiter[2]] || "k9") : reiter[1]);
 
@@ -293,9 +293,11 @@
     for (let r = from; r <= rows; r++) {
       h += `<tr><th>${r}</th>`;
       for (let c = 0; c < cols; c++) {
-        const a = String.fromCharCode(65 + c) + r, v = cells[a];
+        const a = String.fromCharCode(65 + c) + r;
+        let v = cells[a], zahl = typeof v === "number";
+        if (v && typeof v === "object") { zahl = !!v.num; v = v.text; }   // {text: "45 Min.", num: true}: formatierte Zahl, rechtsbündig wie in Calc
         const f = typeof v === "string" && v.startsWith("=");
-        const cls = [styles[a] || "", f ? "f" : "", typeof v === "number" ? "num" : "", a === mark ? "mark" : ""].filter(Boolean).join(" ");
+        const cls = [styles[a] || "", f ? "f" : "", zahl ? "num" : "", a === mark ? "mark" : ""].filter(Boolean).join(" ");
         h += `<td${cls ? ` class="${cls}"` : ""}>${v === undefined ? "" : f ? `<code>${esc(v)}</code>` : esc(T(String(v)))}</td>`;
       }
       h += "</tr>";

@@ -106,6 +106,14 @@
         box.appendChild(o);
       },
       async blatt(name, keep = false) { c.sheet(name, keep); await sleep(450); },
+      /** Format-Code wie im Dialog „Zellen formatieren“ setzen (null = Standard). Die Werte bleiben gleich, nur die Anzeige ändert sich. */
+      async format(list, code) {
+        list.forEach((a) => { if (code) c.o.formats[a] = "code:" + code; else delete c.o.formats[a]; });
+        c.render();
+        if (c.sel) c.select(c.sel, false, true);   // Eingabezeile neu: bei Datum/Uhrzeit zeigt Calc dort 01.03.2027 bzw. 16:30:00
+        h.flash(list);
+        await sleep(450);
+      },
       async enter(a) {
         const v = c.input.value;
         c.endPoint();

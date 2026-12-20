@@ -690,3 +690,15 @@ details.woerter td { text-align: start; }
 .mb-heute { background: var(--merke-bg); border-left: 4px solid var(--basis); border-radius: 8px; padding: 8px 12px; }
 @media (max-width: 560px) { .merkblatt-block { grid-template-columns: 1fr; } .mb-vorschau { width: 160px; margin: 0 auto; } }
 @media (prefers-reduced-motion: reduce) { .mb-vorschau img { transform: none; transition: none; } }
+
+/* Format-Werkstatt (WiK 04): nachgebaut wie das Feld Format-Code mit Vorschau im Fenster „Zellen formatieren“ */
+.fw { border: 1px solid var(--line); border-radius: 12px; background: var(--surface-2); padding: 12px 14px; }
+.fw-nr { margin: 0 0 6px; font-weight: 700; color: var(--muted); }
+.fw-row { display: grid; grid-template-columns: 9.5em 1fr; gap: 10px; align-items: center; margin: 8px 0; }
+.fw-lab { font-weight: 600; }
+.fw-code { font: 18px ui-monospace, "DejaVu Sans Mono", Consolas, monospace; padding: 8px 10px; border: 2px solid var(--accent); border-radius: 8px; background: var(--surface); color: var(--text); width: 100%; min-width: 0; box-sizing: border-box; }
+.fw-code:disabled { border-color: var(--basis); opacity: 1; }
+.fw-box { display: block; min-height: 1.6em; padding: 8px 12px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); font-size: 18px; text-align: right; font-variant-numeric: tabular-nums; }
+.fw-ziel { border-style: dashed; font-weight: 700; }
+.fw-vorschau.gleich { border: 2px solid var(--basis); background: var(--ok-bg); color: var(--ok-fg); font-weight: 700; }
+@media (max-width: 520px) { .fw-row { grid-template-columns: 1fr; gap: 4px; } }
