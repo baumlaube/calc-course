@@ -1,0 +1,601 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Formatieren wie im Büro · Calc-Kurs WiK</title>
+<meta name="description" content="WiK, Klasse 8: In LibreOffice Calc Text und Zahl unterscheiden, Preise als Währung formatieren, Stückzahlen mit Tausenderpunkt, Nachkommastellen, Rahmen und Hintergrundfarbe – dazu AutoEingabe und Funktionsvorschlag. Am Beispiel des Pausenkiosks einer Schülerfirma.">
+<link rel="canonical" href="https://calc.herrseibert.de/wik/01-formatieren.html">
+<!-- vorschau -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Calc-Kurs">
+<meta property="og:locale" content="de_DE">
+<meta property="og:url" content="https://calc.herrseibert.de/wik/01-formatieren.html">
+<meta property="og:title" content="Formatieren wie im Büro · Calc-Kurs WiK">
+<meta property="og:description" content="WiK, Klasse 8: In LibreOffice Calc Text und Zahl unterscheiden, Preise als Währung formatieren, Stückzahlen mit Tausenderpunkt, Nachkommastellen, Rahmen und Hintergrundfarbe – dazu AutoEingabe und Funktionsvorschlag. Am Beispiel des Pausenkiosks einer Schülerfirma.">
+<meta property="og:image" content="https://calc.herrseibert.de/vorschau.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Calc-Kurs – LibreOffice Calc lernen, mit Sprachhilfe in 13 Sprachen">
+<meta name="twitter:card" content="summary_large_image">
+<!-- /vorschau -->
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/kurs.css?v=f9b890c8a7">
+<script src="../assets/i18n.js?v=6e7ac6f5d8" data-page="wik-01-formatieren" data-langs="de,en,uk,ar,ru,tr,fa,ro,sq,pl,vi,fr,es,bs"></script>
+<script src="../assets/kurs.js?v=010e25a7e9"></script>
+<script src="../assets/minicalc.js?v=27a434f0ee" defer></script>
+<script src="../assets/wdh.js?v=71bde3b920" defer></script>
+<script src="../assets/register.js?v=df52965537" defer></script>
+<script src="../assets/anim.js?v=9203dfa7db" defer></script>
+<script src="../assets/spiel.js?v=981633c4cf" defer></script>
+<script src="../assets/spiel-schiffe.js?v=fc42d4c791" defer></script>
+<script src="../assets/spiel-sudoku.js?v=914fc420a2" defer></script>
+<script src="../assets/spiel-verschmelzen.js?v=453e41a8ed" defer></script>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../index.html"><img class="logo" src="../favicon.svg" alt="" width="34" height="34"> Calc-Kurs <span>· LibreOffice Calc</span></a>
+    <span class="spacer"></span>
+    <button class="theme-btn" type="button" aria-label="Hell oder dunkel umschalten">◐ Hell/Dunkel</button>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <h1>Formatieren wie im Büro</h1>
+    <div class="meta">
+      <span class="chip">WiK · Klasse 8</span>
+      <span class="chip">⏱ eine Doppelstunde</span>
+      <span class="chip">Vorwissen: Erste Schritte, Formeln, SUMME</span>
+    </div>
+  </section>
+
+  <!-- Calc-Wörter: kleine Wortliste (DaZ) -->
+  <details class="card woerter" id="woerter">
+    <summary><span class="t">📖 Calc-Wörter für diesen Baustein</span></summary>
+    <p class="note">Die Wörter links bleiben deutsch. So stehen sie in Calc und in den Aufgaben.</p>
+    <table class="plain">
+      <tbody>
+        <tr><th class="wort" lang="de">die Zahl · der Text</th><td>Mit Zahlen rechnet Calc. Text sind Wörter – damit rechnet Calc nicht.</td></tr>
+        <tr><th class="wort" lang="de">formatieren</th><td>das Aussehen einer Zelle ändern: z. B. €, fett, Farbe, Rahmen</td></tr>
+        <tr><th class="wort" lang="de">die Währung</th><td>Geld mit Zeichen, z. B. 1.855,20 €</td></tr>
+        <tr><th class="wort" lang="de">die Nachkommastelle</th><td>eine Ziffer hinter dem Komma. 0,60 hat zwei Nachkommastellen.</td></tr>
+        <tr><th class="wort" lang="de">das Tausendertrennzeichen</th><td>der Punkt in großen Zahlen: 1.200 statt 1200. Man liest die Zahl leichter.</td></tr>
+        <tr><th class="wort" lang="de">fett</th><td>dicke Schrift, z. B. für Überschriften</td></tr>
+        <tr><th class="wort" lang="de">die Hintergrundfarbe</th><td>die Farbe hinter dem Text in einer Zelle</td></tr>
+        <tr><th class="wort" lang="de">die Umrandung</th><td>Linien um Zellen – ein Rahmen</td></tr>
+        <tr><th class="wort" lang="de">die AutoEingabe</th><td>Calc ergänzt ein Wort, das schon in der Spalte steht. Enter übernimmt es.</td></tr>
+        <tr><th class="wort" lang="de">markieren</th><td>Zellen auswählen, z. B. mit der Maus über mehrere Zellen ziehen</td></tr>
+      </tbody>
+    </table>
+  </details>
+
+  <!-- Lernschritte als Register (register.js) -->
+  <div id="lernen">
+  <!-- 1 · Einstieg mit Vorhersage -->
+  <section class="card" id="problem" data-tab="Start" data-wait>
+    <h2><span class="step-no">1</span> Jonas' Einkaufszettel <span class="chip">3 Min</span></h2>
+    <p class="lead">🥨 Die 8b betreibt den Pausenkiosk. Jonas hat die Preise für den Einkauf in Calc getippt. Im Kopf rechnet er: zusammen <strong>2,49 €</strong>.</p>
+    <div id="calc1"></div>
+    <p><strong>Überleg:</strong> Calc zeigt in B6 nur 2,04. Warum?</p>
+    <div class="choices" id="predict">
+      <button type="button" class="choice" data-v="falsch">Calc hat sich verrechnet.</button>
+      <button type="button" class="choice" data-v="text">Ein Preis ist für Calc Text – SUMME lässt ihn aus.</button>
+      <button type="button" class="choice" data-v="euro">Das €-Zeichen in B5 stört.</button>
+    </div>
+    <p class="fb" id="fb1" aria-live="polite"></p>
+    <p class="note">🏁 Heute machst du aus Jonas' Listen Listen wie im Büro: richtig getippt, gut zu lesen. Am Ende des Lernblocks wartet ein Minispiel auf dich.</p>
+  </section>
+
+  <!-- 2 · Weißt du noch? -->
+  <section class="card wdh" id="wdh" data-tab="Weißt du noch?" data-wait>
+    <h2><span class="step-no">2</span> 🧠 Weißt du noch? <span class="chip">3 Min</span></h2>
+    <p class="lead">Drei kurze Aufgaben zu dem, was du heute brauchst. Erst selbst überlegen, dann nachsehen.</p>
+    <div id="wdh-box"></div>
+  </section>
+
+  <!-- 3 · Erklärung als Animation -->
+  <section class="card" id="erklaerung" data-tab="Wie im Büro" data-wait>
+    <h2><span class="step-no">3</span> Vom Zettel zur Büro-Liste <span class="chip">8 Min</span></h2>
+    <div id="anim1"></div>
+    <div class="rule">Geld → <strong>Als Währung formatieren</strong> · Stückzahlen → ganze Zahl mit <strong>Tausenderpunkt</strong> · Text links, Zahlen rechts</div>
+    <div class="tbl-scroll">
+      <table class="plain">
+        <thead><tr><th>Du willst …</th><th>So geht es in Calc</th></tr></thead>
+        <tbody>
+          <tr><td>Preise in Euro</td><td>Zellen markieren → Knopf <strong>Als Währung formatieren</strong>. Oder: Rechtsklick → Zellen formatieren … → Register Zahlen → Kategorie Währung</td></tr>
+          <tr><td>mehr oder weniger Nachkommastellen</td><td>Knopf <strong>Dezimalstelle hinzufügen</strong> oder <strong>Dezimalstelle entfernen</strong>. Oder: Zellen formatieren … → Zahlen → Nachkommastellen</td></tr>
+          <tr><td>Tausenderpunkt (1.200)</td><td><strong>Format → Zahlenformat → Tausendertrennzeichen</strong>. Oder: Zellen formatieren … → Zahlen → Häkchen bei Tausendertrennzeichen</td></tr>
+          <tr><td>fett und Hintergrundfarbe</td><td>Knopf <strong>Fett</strong> und Knopf <strong>Hintergrundfarbe</strong> (der Farbeimer)</td></tr>
+          <tr><td>Rahmen um die Tabelle</td><td>Tabelle markieren → Knopf <strong>Umrandung</strong> → Alle Umrandungen. Oder: Zellen formatieren … → Register Umrandung</td></tr>
+          <tr><td>ein Wort nicht noch einmal ganz tippen</td><td>Die ersten Buchstaben tippen – die <strong>AutoEingabe</strong> ergänzt. Enter übernimmt. Ein und aus: Extras → AutoEingabe</td></tr>
+          <tr><td>eine Funktion schnell tippen</td><td><code>=SU</code> tippen – Calc schlägt SUMME vor. Enter übernimmt: <code>=SUMME(</code></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <h3 class="sub">Fallen</h3>
+    <div class="tbl-scroll">
+      <table class="plain">
+        <thead><tr><th>Wenn …</th><th>passiert das:</th><th>So ist es richtig</th></tr></thead>
+        <tbody>
+          <tr><td>du <code>0.45</code> mit Punkt tippst</td><td>✘ Text, steht links. SUMME lässt ihn aus, eine Rechnung zeigt #WERT!.</td><td><code>0,45</code> mit Komma</td></tr>
+          <tr><td>du <code>1200 Stück</code> oder <code>0,55 Euro</code> tippst</td><td>✘ Mit dem Wort ist es Text.</td><td>nur die Zahl tippen – das Wort gehört in die Überschrift</td></tr>
+          <tr><td>du die Menge als Währung formatierst</td><td>✘ 1.200,00 € Brezeln – Stückzahlen sind kein Geld.</td><td>ganze Zahl mit Tausenderpunkt: 1.200</td></tr>
+          <tr><td>du bei Preisen Dezimalstellen entfernst</td><td>✘ 0,89 sieht aus wie 1 €. Calc rechnet aber weiter mit 0,89.</td><td>Geld immer mit zwei Nachkommastellen</td></tr>
+          <tr><td>die AutoEingabe „Apfelsaft“ vorschlägt, du aber „Apfel“ willst</td><td>✘ Enter nimmt den Vorschlag: Apfelsaft.</td><td>Entf drücken, dann Enter</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="wissen" id="gut-zu-wissen">
+      <h3 class="sub">💡 Gut zu wissen: So sieht es im Büro aus</h3>
+      <ul>
+        <li>Beträge in Rechnungen und Briefen: <strong>1.855,20 €</strong> – zwei Nachkommastellen, Tausenderpunkt, ein Leerzeichen vor dem €.</li>
+        <li>Zahlen stehen rechts. So steht Komma unter Komma – man kann die Beträge gut vergleichen.</li>
+        <li>Weniger ist mehr: eine Hintergrundfarbe für die Kopfzeile reicht. Fünf Farben machen eine Liste unruhig.</li>
+        <li>Fett, Farben und Rahmen gibt es auch in Writer. Dort gelten dieselben Regeln.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 4 · Training -->
+  <section class="card" id="training" data-tab="Training" data-wait>
+    <h2><span class="step-no">4</span> Training: Format-Werkstatt <span class="chip">7 Min</span></h2>
+    <p class="lead">💪 Vier Listen vom Kiosk. Klick Zellen an – oder oben den Buchstaben für die ganze Spalte. Dann klick einen Knopf. Zum Schluss: <strong>Prüfen</strong>.</p>
+    <div id="werkstatt"></div>
+    <p class="fb" id="fb2" aria-live="polite"></p>
+  </section>
+
+  <!-- 5 · Kurz-Check -->
+  <section class="card" id="check" data-tab="Kurz-Check" data-wait>
+    <h2><span class="step-no">5</span> Kurz-Check <span class="chip">3 Min</span></h2>
+    <p class="lead">Vier Fragen. Hast du es verstanden? Dann wartet das Minispiel.</p>
+    <div id="quiz"></div>
+  </section>
+
+  <!-- ★ · Belohnung -->
+  <section class="card" id="spiel" data-tab="Spiel">
+    <h2><span class="step-no">★</span> Minispiel <span class="chip">5 Min</span></h2>
+    <p class="lead">Geschafft! Du hast <strong>5 Minuten</strong> Spielzeit. Danach geht es in Calc weiter.</p>
+    <div id="spiel1"></div>
+  </section>
+  </div>
+
+  <!-- 6 · In Calc -->
+  <section class="card calc-block" id="ueben">
+    <h2><span class="step-no">6</span> Jetzt in LibreOffice Calc <span class="chip">45 Min</span></h2>
+    <p class="lead">Jede Aufgabe ist eine eigene Datei. Oben in der Datei steht <strong>✔ FERTIG!</strong>, wenn alles stimmt. Zeig es deiner Lehrkraft.</p>
+    <p class="note">Die Kontrollen für das Zahlenformat rechnen erst, wenn du die Antwort darunter tippst. Zeigen sie ✘, obwohl du es verbessert hast: Tipp die Antwort einfach noch einmal. Fett, Farben und Rahmen kann keine Formel prüfen – dafür gibt es eine Checkliste und die Lösung zum Vergleichen.</p>
+    <h3 class="sub"><span class="badge basis">Pflicht</span> Das machen alle</h3>
+    <div class="dl">
+      <a href="../downloads/w01-formatieren-1.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Aufgabe 1 · Jonas' Einkaufsliste</strong><small>w01-formatieren-1.ods</small></span>
+      </a>
+      <a class="sol" href="../downloads/w01-formatieren-1-LOESUNG.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Lösung</strong><small>Erst selbst probieren, dann vergleichen!</small></span>
+      </a>
+    </div>
+    <div class="dl">
+      <a href="../downloads/w01-formatieren-2.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Aufgabe 2 · Kassenbericht für die Schulleitung</strong><small>w01-formatieren-2.ods</small></span>
+      </a>
+      <a class="sol" href="../downloads/w01-formatieren-2-LOESUNG.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Lösung</strong><small>Erst selbst probieren, dann vergleichen!</small></span>
+      </a>
+    </div>
+    <h3 class="sub"><span class="badge plus">Plus</span> Nur wenn du mit Pflicht fertig bist</h3>
+    <div class="dl plus">
+      <a href="../downloads/w01-formatieren-3.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Aufgabe 3 · Brezeln pro Tag</strong><small>w01-formatieren-3.ods</small></span>
+      </a>
+      <a class="sol" href="../downloads/w01-formatieren-3-LOESUNG.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Lösung</strong><small>Erst selbst probieren, dann vergleichen!</small></span>
+      </a>
+    </div>
+    <div class="frei-box" id="freiwillig">
+      <h3 class="frei-titel"><span class="badge expedition">Freiwillig</span> Für alle, die mehr wollen</h3>
+      <div class="dl frei">
+        <a href="../downloads/w01-formatieren-expedition.ods" download>
+          <span class="ico" aria-hidden="true">ODS</span>
+          <span><strong>★ Expedition · Der Format-Pinsel</strong><small>w01-formatieren-expedition.ods</small></span>
+        </a>
+        <a class="sol" href="../downloads/w01-formatieren-expedition-LOESUNG.ods" download>
+          <span class="ico" aria-hidden="true">ODS</span>
+          <span><strong>Lösung</strong><small>Erst selbst probieren, dann vergleichen!</small></span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Merke -->
+  <section class="card merke print-keep" id="merke">
+    <h2>Merke (Hefteintrag)</h2>
+    <ul>
+      <li>Zahlen stehen rechts, Text links. Steht eine Zahl links, ist sie Text – damit rechnet Calc nicht.</li>
+      <li>Zahlen mit Komma und ohne Wort tippen: 0,45 – nicht 0.45 und nicht 0,45 Euro.</li>
+      <li>Geld: Knopf „Als Währung formatieren“ → 1.855,20 €. Stückzahlen: ganze Zahl, ab 1.000 mit Tausenderpunkt.</li>
+      <li>Das Format ändert nur das Aussehen. Calc rechnet immer mit der ganzen Zahl.</li>
+      <li>Wie im Büro: Kopfzeile fett mit Hintergrundfarbe, Umrandung, Summe fett. Eine Farbe reicht.</li>
+      <li>AutoEingabe und Funktionsvorschlag: Calc schlägt vor, Enter übernimmt. Du willst etwas anderes? Weitertippen.</li>
+    </ul>
+    <div class="btn-row"><button class="btn secondary" type="button" onclick="window.print()">🖨 Merke drucken</button></div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap t">Lernmaterial von <a href="https://herrseibert.de">herrseibert.de</a> · Lizenz <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.de">CC BY-SA 4.0</a> · ohne Tracking, ohne Cookies<br>Erstellt von der KI Claude von Anthropic.</div>
+  <div class="wrap t gh">Fehler gefunden oder eine Idee? → <a href="https://github.com/baumlaube/calc-course">Kurs auf GitHub</a></div>
+  <div class="wrap legal"><a href="../impressum.html">Impressum</a> · <a href="../datenschutz.html">Datenschutz</a></div>
+</footer>
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const { feedback, kurzCheck } = window.Kurs;
+  const T = (x) => (window.T ? window.T(x) : x);
+
+  /* ---------- 1 · Start: Jonas' Einkaufszettel ---------- */
+  const c1 = new MiniCalc(document.getElementById("calc1"), {
+    cols: 2, rows: 6, editable: [], decimal: "comma", select: "B6",
+    cells: { A1: "Artikel", B1: "Preis", A2: "Apfelsaft", B2: "0,89", A3: "Brezel", B3: "0.45",
+      A4: "Müsliriegel", B4: "0,6", A5: "Apfelschorle", B5: "0,55 €", A6: "Summe", B6: "=SUMME(B2:B5)" },
+    styles: { A1: "head", B1: "head", A6: "label" }, formats: { B5: "eur" } });
+  const fb1 = document.getElementById("fb1");
+  const predict = document.getElementById("predict");
+  predict.addEventListener("click", (ev) => {
+    const b = ev.target.closest(".choice");
+    if (!b || b.disabled) return;
+    predict.querySelectorAll(".choice").forEach((x) => { x.disabled = true; });
+    predict.querySelector('[data-v="text"]').classList.add("right");
+    const ok = b.dataset.v === "text";
+    if (!ok) b.classList.add("wrong");
+    c1.tds.B3.classList.add("problem");
+    c1.select("B3", false);
+    Register.done("problem");
+    feedback(fb1, (ok ? T("✔ Genau!") + " " : "") +
+      T("<code>0.45</code> mit Punkt ist für Calc Text – darum steht es links. SUMME lässt Text einfach aus.") + " " +
+      T("Das €-Zeichen stört nicht: <code>0,55 €</code> ist eine Zahl.") + " " +
+      T("Gleich tippt Jonas <code>0,45</code> mit Komma …"), ok ? "ok" : "hint");
+    setTimeout(() => {
+      c1.tds.B3.classList.remove("problem");
+      c1.set("B3", 0.45);
+      c1.select("B6", false);
+      [c1.tds.B3, c1.tds.B6].forEach((td) => { td.classList.remove("flash"); void td.offsetWidth; td.classList.add("flash"); });
+    }, 2200);
+  });
+
+  /* ---------- 3 · Erklär-Animation ---------- */
+  const ROH = {
+    A1: "Einkauf Pausenkiosk", A2: "Artikel", B2: "Menge", C2: "Preis", D2: "Gesamt",
+    A3: "Apfelsaft", B3: 480, C3: 0.89, D3: "=B3*C3",
+    A4: "Brezel", B4: 1200, C4: 0.45, D4: "=B4*C4",
+    A5: "Müsliriegel", B5: 600, C5: 0.6, D5: "=B5*C5",
+    A7: "Summe" };
+  const animEl = document.getElementById("anim1");
+  const host = () => animEl.querySelector(".anim-calc");
+  /** Fett, Hintergrund, Rahmen wie in Calc: Klasse an die Zelle (bleibt auch beim Neuzeichnen). */
+  const stil = (h, list, cls) => list.forEach((a) => {
+    h.c.o.styles[a] = ((h.c.o.styles[a] || "") + " " + cls).trim();
+    if (h.c.tds[a]) h.c.tds[a].classList.add(...cls.split(" "));
+  });
+  const bereich = (von, bis) => {
+    const out = [];
+    for (let c = von.charCodeAt(0); c <= bis.charCodeAt(0); c++)
+      for (let r = +von.slice(1); r <= +bis.slice(1); r++) out.push(String.fromCharCode(c) + r);
+    return out;
+  };
+  /** Kleiner Hinweis unter der Eingabezeile – wie der Funktionsvorschlag in Calc. */
+  const tipp = (text) => {
+    host().querySelectorAll(".calc-tipp").forEach((x) => x.remove());
+    if (!text) return;
+    const d = document.createElement("div");
+    d.className = "calc-tipp";
+    d.textContent = text;
+    host().appendChild(d);
+  };
+  Anim(animEl, {
+    calc: { cols: 4, rows: 7, cells: ROH, styles: {}, formats: { B: "plain", C: "plain", D: "plain" }, select: "A6", decimal: "comma" },   // wie Calc im Format Standard: ohne Tausenderpunkt
+    intro: "So hat Jonas den Einkauf fürs Halbjahr getippt. Eine Zeile fehlt noch. Klick auf Start.",
+    steps: [
+      { say: "Jonas tippt in A6 ein <strong>A</strong>. Calc kennt „Apfelsaft“ aus der Spalte und ergänzt es (gelb) – das ist die <strong>AutoEingabe</strong>.",
+        run: async (h) => { tipp(""); await h.zeile("A6", "A"); await h.wait(300); h.c.input.value = "Apfelsaft"; h.zeileMark("pfelsaft"); } },
+      { say: "Enter würde „Apfelsaft“ übernehmen. Jonas will aber <strong>Apfelschorle</strong>: Er tippt einfach weiter. Dann noch Menge und Preis.",
+        run: async (h) => {
+          h.c.input.value = "A";
+          await h.type("A6", "Apfelschorle"); await h.type("B6", "960"); await h.type("C6", "0,55");
+          h.set("D6", "=B6*C6"); h.flash(["D6"]); await h.wait(300);
+        } },
+      { say: "Jetzt die Summe in D7. Jonas tippt <code>=SU</code> – Calc schlägt <strong>SUMME</strong> vor. Enter übernimmt: <code>=SUMME(</code>",
+        run: async (h) => {
+          await h.zeile("D7", "=SU"); tipp("SUMME"); await h.wait(1200); tipp("");
+          await h.zeile("D7", "=SUMME("); await h.wait(400); await h.zeile("D7", "=SUMME(D3:D6)"); await h.enter("D7");
+        } },
+      { say: "Alles gerechnet – aber schwer zu lesen: 0,6 statt 0,60, 1855,2 ohne Tausenderpunkt und ohne €.", knopf: "✎ Formatieren ▶",
+        run: async (h) => { h.mark(["C5", "D7", "B4"]); } },
+      { say: "Preise und Beträge markieren (C3:D7) → Knopf <strong>Als Währung formatieren</strong>. Zwei Nachkommastellen, Tausenderpunkt und € – mit einem Klick.",
+        run: async (h) => {
+          const l = bereich("C3", "D7"); h.mark(l); await h.wait(500);
+          l.forEach((a) => { h.c.o.formats[a] = "eur"; }); h.c.render(); h.flash(l); await h.wait(300);
+        } },
+      { say: "Die Menge ist kein Geld: kein €, keine Nachkommastellen – halbe Brezeln gibt es nicht. Nur ein Tausenderpunkt: <strong>Format → Zahlenformat → Tausendertrennzeichen</strong>.",
+        run: async (h) => { const l = bereich("B3", "B6"); h.mark(l); await h.wait(500); await h.format(l, "#.##0"); } },
+      { say: "Die Kopfzeile bekommt die Knöpfe <strong>Fett</strong> und <strong>Hintergrundfarbe</strong>. Die Summe und die Überschrift werden auch fett.",
+        run: async (h) => {
+          const l = bereich("A2", "D2"); stil(h, l, "f-fett f-hg"); stil(h, ["A7", "D7"], "f-fett"); stil(h, ["A1"], "f-titel");
+          h.flash([...l, "A7", "D7", "A1"]); await h.wait(400);
+        } },
+      { say: "Zum Schluss A2:D7 markieren → Knopf <strong>Umrandung</strong> → Alle Umrandungen. So sieht eine Liste im Büro aus. ✔",
+        run: async (h) => {
+          const l = bereich("A2", "D7"); stil(h, l, "f-rahmen"); stil(h, bereich("A7", "D7"), "f-summe");
+          host().classList.add("buero"); h.flash(l); await h.wait(400);
+        } },
+    ],
+    onDone: () => Register.done("erklaerung"),
+  });
+
+  /* ---------- 4 · Training: Format-Werkstatt ---------- */
+  // Zellen: Zahl oder Text. Ziel je Zelle: fmt ("eur" | "tsd" = ganze Zahl mit Tausenderpunkt | "stk" = ganze Zahl | "dez1"),
+  // b (fett), h (Hintergrundfarbe: true = muss, false = darf nicht), r (Umrandung). Start: s = schon formatiert.
+  const RUNDEN = [
+    { titel: "Preisliste am Kiosk", auftrag: "Die Liste hängt am Kiosk. Alle Preise sollen als Euro mit zwei Nachkommastellen dastehen.",
+      cols: 2, rows: 5,
+      cells: { A1: "Artikel", B1: "Preis", A2: "Apfelsaft", B2: 0.89, A3: "Brezel", B3: 0.45, A4: "Müsliriegel", B4: 0.6, A5: "Apfelschorle", B5: 0.55 },
+      ziel: { B2: { fmt: "eur" }, B3: { fmt: "eur" }, B4: { fmt: "eur" }, B5: { fmt: "eur" } } },
+    { titel: "Verkauf im Halbjahr", auftrag: "Stückzahlen: ganze Zahl mit Tausenderpunkt (2.300). Umsatz: Euro.",
+      cols: 3, rows: 5,
+      cells: { A1: "Artikel", B1: "Stück", C1: "Umsatz", A2: "Apfelsaft", B2: 1250, C2: 1112.5, A3: "Brezel", B3: 2300, C3: 1035,
+        A4: "Müsliriegel", B4: 840, C4: 504, A5: "Apfelschorle", B5: 960, C5: 528 },
+      ziel: { B2: { fmt: "tsd" }, B3: { fmt: "tsd" }, B4: { fmt: "tsd" }, B5: { fmt: "tsd" },
+        C2: { fmt: "eur" }, C3: { fmt: "eur" }, C4: { fmt: "eur" }, C5: { fmt: "eur" } } },
+    { titel: "Kassenbericht für die Schulleitung", auftrag: "Kopfzeile fett mit Hintergrundfarbe. Umrandung um die ganze Tabelle. Die Summe (Zeile 5) fett.",
+      cols: 3, rows: 5,
+      cells: { A1: "Tag", B1: "Stück", C1: "Umsatz", A2: "Mo", B2: 85, C2: 53.21, A3: "Di", B3: 76, C3: 46.96, A4: "Mi", B4: 73, C4: 34.65,
+        A5: "Summe", B5: 234, C5: 134.82 },
+      start: { C2: "eur", C3: "eur", C4: "eur", C5: "eur" },
+      ziel: (() => {
+        const z = {};
+        for (const c of "ABC") for (let r = 1; r <= 5; r++) z[c + r] = { r: true, h: r === 1 };
+        ["A1", "B1", "C1", "A5", "B5", "C5"].forEach((a) => { z[a].b = true; });
+        ["B2", "B3", "B4", "B5"].forEach((a) => { z[a].fmt = "stk"; });
+        ["C2", "C3", "C4", "C5"].forEach((a) => { z[a].fmt = "eur"; });
+        return z;
+      })() },
+    { titel: "Brezeln pro Schultag", auftrag: "B1 mit Tausenderpunkt (1.782). B3 mit genau einer Nachkommastelle.",
+      cols: 2, rows: 3,
+      cells: { A1: "Brezeln im Halbjahr", B1: 1782, A2: "Schultage", B2: 96, A3: "pro Schultag", B3: 1782 / 96 },
+      ziel: { B1: { fmt: "tsd" }, B2: { fmt: "stk" }, B3: { fmt: "dez1" } } },
+  ];
+  const KNOEPFE = [
+    ["eur", "€", "Als Währung formatieren"], ["dez", "0,00", "Als Dezimalzahl formatieren"],
+    ["plus", "+,0", "Dezimalstelle hinzufügen"], ["minus", "−,0", "Dezimalstelle entfernen"],
+    ["tsd", "1.000", "Tausendertrennzeichen"], ["fett", "F", "Fett"], ["hg", "🪣", "Hintergrundfarbe"], ["rahmen", "▦", "Umrandung"]];
+  const ws = document.getElementById("werkstatt");
+  const fb2 = document.getElementById("fb2");
+  let runde = 0, fertig = false, F = {};
+  const colName = (n) => String.fromCharCode(64 + n);
+  /** Wie viele Nachkommastellen zeigt Calc im Format Standard? (höchstens 7) */
+  const sichtbar = (v) => { const t = String(Math.round(v * 1e7) / 1e7); return t.includes(".") ? t.split(".")[1].length : 0; };
+  const zeigeZahl = (v, f) => {
+    if (f.k === "std") return String(Math.round(v * 1e7) / 1e7).replace(".", ",");
+    const t = v.toLocaleString("de-DE", { minimumFractionDigits: f.d, maximumFractionDigits: f.d, useGrouping: f.g });
+    return f.k === "eur" ? t + " €" : t;
+  };
+  function neu() {
+    const R = RUNDEN[runde];
+    F = {};
+    for (const a of Object.keys(R.cells)) {
+      F[a] = { k: "std", d: 0, g: false, b: false, h: false, r: false };
+      if (R.start && R.start[a] === "eur") Object.assign(F[a], { k: "eur", d: 2, g: true });
+    }
+    zeige();
+  }
+  function zeige() {
+    const R = RUNDEN[runde];
+    let html = `<p class="wdh-step">${T(`Liste ${runde + 1} von ${RUNDEN.length}`)}: <strong>${T(R.titel)}</strong></p>` +
+      `<p class="wdh-q">${T(R.auftrag)}</p><div class="fw-leiste" role="toolbar" aria-label="Formatierung">` +
+      KNOEPFE.map(([k, i, t]) => `<button type="button" data-k="${k}" title="${t}"><span class="i">${i}</span><small>${t}</small></button>`).join("") +
+      `</div><div class="tbl-scroll"><table class="mc-grid fw-grid"><thead><tr><th></th>`;
+    for (let c = 1; c <= R.cols; c++) html += `<th scope="col" data-col="${colName(c)}" tabindex="0" role="button">${colName(c)}</th>`;
+    html += "</tr></thead><tbody>";
+    for (let r = 1; r <= R.rows; r++) {
+      html += `<tr><th scope="row">${r}</th>`;
+      for (let c = 1; c <= R.cols; c++) {
+        const a = colName(c) + r, v = R.cells[a], f = F[a] || {};
+        const cls = [typeof v === "number" ? "num" : "", f.b ? "f-fett" : "", f.h ? "f-hg" : "", f.r ? "f-rahmen" : ""].join(" ").trim();
+        const txt = v === undefined ? "" : typeof v === "number" ? zeigeZahl(v, f) : String(v);
+        html += `<td data-a="${a}" class="${cls}" tabindex="0" role="button" aria-pressed="false">${txt}</td>`;
+      }
+      html += "</tr>";
+    }
+    html += `</tbody></table></div><div class="btn-row"><button type="button" class="btn" id="fwOk">✔ ${T("Prüfen")}</button>` +
+      `<button type="button" class="btn secondary" id="fwReset">↺ ${T("Von vorn")}</button>` +
+      `<button type="button" class="btn" id="fwWeiter" hidden>${T("Nächste Liste ▶")}</button></div>`;
+    const alt = [...ws.querySelectorAll(".fw-grid td.insel")].map((td) => td.dataset.a);
+    ws.innerHTML = html;
+    alt.forEach((a) => { const td = ws.querySelector(`td[data-a="${a}"]`); if (td) { td.classList.add("insel"); td.setAttribute("aria-pressed", "true"); } });
+    ws.querySelector("#fwOk").addEventListener("click", pruefe);
+    ws.querySelector("#fwReset").addEventListener("click", () => { fb2.classList.remove("show"); neu(); });
+    ws.querySelector("#fwWeiter").addEventListener("click", () => { runde = Math.min(runde + 1, RUNDEN.length - 1); fb2.classList.remove("show"); neu(); });
+  }
+  const markiert = () => [...ws.querySelectorAll(".fw-grid td.insel")].map((td) => td.dataset.a).filter((a) => a in F);
+  function knopf(k) {
+    const R = RUNDEN[runde], sel = markiert();
+    if (!sel.length) { feedback(fb2, T("Erst Zellen markieren: Zellen anklicken oder oben auf den Spalten-Buchstaben."), "hint"); return; }
+    const toggle = (p) => { const an = !sel.every((a) => F[a][p]); sel.forEach((a) => { F[a][p] = an; }); };
+    if (k === "fett") toggle("b");
+    else if (k === "hg") toggle("h");
+    else if (k === "rahmen") toggle("r");
+    else sel.forEach((a) => {
+      const f = F[a], v = R.cells[a];
+      if (typeof v !== "number") return;
+      if (k === "eur") Object.assign(f, { k: "eur", d: 2, g: true });
+      else if (k === "dez") Object.assign(f, { k: "num", d: 2, g: true });
+      else if (k === "plus") { if (f.k === "std") Object.assign(f, { k: "num", d: sichtbar(v) + 1, g: false }); else f.d = Math.min(f.d + 1, 7); }
+      else if (k === "minus") { if (f.k === "std") Object.assign(f, { k: "num", d: Math.max(sichtbar(v) - 1, 0), g: false }); else f.d = Math.max(f.d - 1, 0); }
+      else if (k === "tsd") { if (f.k === "std") Object.assign(f, { k: "num", d: 0, g: true }); else f.g = !f.g; }
+    });
+    fb2.classList.remove("show");
+    zeige();
+  }
+  ws.addEventListener("click", (ev) => {
+    if (ws.querySelector(".fw-grid.fertig")) return;
+    const b = ev.target.closest(".fw-leiste button");
+    if (b) { knopf(b.dataset.k); return; }
+    const th = ev.target.closest(".fw-grid th[data-col]");
+    if (th) {
+      const tds = [...ws.querySelectorAll(`.fw-grid td[data-a^="${th.dataset.col}"]`)].filter((td) => td.dataset.a in F);
+      const an = !tds.every((td) => td.classList.contains("insel"));
+      tds.forEach((td) => { td.classList.toggle("insel", an); td.setAttribute("aria-pressed", String(an)); });
+      return;
+    }
+    const td = ev.target.closest(".fw-grid td");
+    if (td) { const an = td.classList.toggle("insel"); td.setAttribute("aria-pressed", String(an)); }
+  });
+  ws.addEventListener("keydown", (ev) => {
+    const el = ev.target.closest(".fw-grid td, .fw-grid th[data-col]");
+    if (el && (ev.key === "Enter" || ev.key === " ")) { ev.preventDefault(); el.click(); }
+  });
+  /** Erster Fehler einer Zelle als Hinweis – oder null. */
+  function fehler(a) {
+    const R = RUNDEN[runde], z = R.ziel[a] || {}, f = F[a], v = R.cells[a];
+    if (typeof v === "number" && z.fmt) {
+      if (z.fmt === "eur") {
+        if (f.k !== "eur") return T(`${a} ist Geld – Als Währung formatieren.`);
+        if (f.d !== 2) return T(`${a}: Geld immer mit zwei Nachkommastellen.`);
+      } else {
+        if (f.k === "eur") return T(`${a} ist kein Geld – kein €.`);
+        if (z.fmt === "dez1") {
+          if (f.k === "std") return T(`${a} zeigt noch alle Nachkommastellen. Tipp: erst Als Dezimalzahl formatieren (zwei Stellen), dann einmal Dezimalstelle entfernen.`);
+          if (f.d !== 1) return T(`${a}: genau eine Nachkommastelle – jetzt sind es ${f.d}.`);
+        } else {
+          if (f.k !== "std" && f.d > 0) return T(`${a}: Halbe Brezeln gibt es nicht – keine Nachkommastellen.`);
+          if (z.fmt === "tsd" && !(f.k === "num" && f.g)) return T(`${a}: Der Tausenderpunkt fehlt – Tausendertrennzeichen.`);
+        }
+      }
+    }
+    if (z.b && !f.b) return T(a[1] === "1" ? `${a}: Die Kopfzeile ist fett.` : `${a}: Die Summe ist fett.`);
+    if (z.h === true && !f.h) return T(`${a}: Die Kopfzeile bekommt eine Hintergrundfarbe.`);
+    if (z.h === false && f.h) return T(`${a}: Hintergrundfarbe nur für die Kopfzeile – sonst wird es bunt.`);
+    if (z.r && !f.r) return T(`${a}: Die Umrandung fehlt – die ganze Tabelle markieren, dann Umrandung.`);
+    return null;
+  }
+  function pruefe() {
+    const R = RUNDEN[runde];
+    const falsch = Object.keys(F).map((a) => [a, fehler(a)]).filter(([, x]) => x);
+    ws.querySelectorAll(".fw-grid td").forEach((td) => td.classList.remove("problem"));
+    if (!falsch.length) {
+      ws.querySelector(".fw-grid").classList.add("fertig");
+      ws.querySelectorAll(".fw-grid td").forEach((td) => td.classList.remove("insel"));
+      ws.querySelectorAll(".fw-leiste button, #fwOk, #fwReset").forEach((b) => { b.disabled = true; });
+      let msg = T("✔ Richtig – so sieht es im Büro aus!");
+      if (runde === RUNDEN.length - 1) msg += " " + T("Calc zeigt 18,6 – und rechnet weiter mit 18,5625.");
+      if (runde < RUNDEN.length - 1) { feedback(fb2, msg, "ok"); const w = ws.querySelector("#fwWeiter"); w.hidden = false; w.focus(); }
+      else {
+        feedback(fb2, msg + "<br>" + T("🏆 Alle vier Listen fertig! Du weißt, welches Format wohin gehört."), "ok");
+        if (!fertig) { fertig = true; Register.done("training"); }
+      }
+      return;
+    }
+    const [a, hint] = falsch[0];
+    ws.querySelector(`td[data-a="${a}"]`).classList.add("problem");
+    const rest = falsch.length - 1;
+    feedback(fb2, "✘ " + hint + (rest === 1 ? " " + T("Noch eine weitere Zelle stimmt nicht.") : rest > 1 ? " " + T(`Noch ${rest} weitere Zellen stimmen nicht.`) : ""), "hint");
+  }
+  neu();
+
+  /* ---------- 5 · Kurz-Check ---------- */
+  const fragen = [
+    { q: "Jonas tippt <code>0.45</code> mit Punkt. Was macht Calc daraus?",
+      options: ["Text – er steht links, SUMME lässt ihn aus", "die Zahl 0,45", "ein Datum"], right: 0,
+      why: "Mit Punkt ist es für Calc Text. Mit Komma tippen: 0,45.",
+      miss: [null, "Eine Zahl wäre es nur mit Komma: 0,45.", "Kein Datum – aber auch keine Zahl. Calc speichert es als Text."] },
+    { q: "Wie tippst du den Preis 2,50 Euro?",
+      options: ["<code>2,50</code>", "<code>2.50</code>", "<code>2,50 Euro</code>"], right: 0,
+      why: "Nur die Zahl, mit Komma. Das € kommt durch das Format.",
+      miss: [null, "Mit Punkt ist es Text.", "Mit dem Wort Euro ist es Text."] },
+    { q: "Woran erkennst du in einer neuen Tabelle, dass eine Zahl Text ist?",
+      options: ["Sie steht links in der Zelle.", "Sie steht rechts in der Zelle.", "Sie ist fett."], right: 0,
+      why: "Zahlen stehen rechts, Text links.",
+      miss: [null, "Rechts stehen die richtigen Zahlen.", "Fett ist nur das Aussehen."] },
+    { q: "Welcher Knopf macht aus 1855,2 die Anzeige 1.855,20 €?",
+      options: ["Als Währung formatieren", "Dezimalstelle entfernen", "Fett"], right: 0,
+      why: "Als Währung formatieren: zwei Nachkommastellen, Tausenderpunkt und €.",
+      miss: [null, "Dann zeigt Calc 1855 – ohne Cent.", "Fett ändert nur die Schrift."] },
+    { q: "Der Kiosk kauft 1200 Brezeln. Wie soll die Menge aussehen?",
+      options: ["1.200", "1.200,00 €", "1200,00"], right: 0,
+      why: "Stückzahlen: ganze Zahl, ab 1.000 mit Tausenderpunkt.",
+      miss: [null, "Brezeln sind kein Geld – kein €.", "Halbe Brezeln gibt es nicht – keine Nachkommastellen."] },
+    { q: "In C5 steht 0,89. Du klickst zweimal auf „Dezimalstelle entfernen“. Calc zeigt 1 €. Mit welcher Zahl rechnet Calc?",
+      options: ["mit 0,89", "mit 1", "mit 0,9"], right: 0,
+      why: "Das Format ändert nur das Aussehen. Calc rechnet mit der ganzen Zahl.",
+      miss: [null, "1 € ist nur die Anzeige. Oben in der Eingabezeile steht 0,89.", "Calc rundet nur die Anzeige – gerechnet wird mit 0,89."] },
+    { q: "Was ändert ein Zahlenformat?",
+      options: ["nur das Aussehen", "die Zahl in der Zelle", "die Formel"], right: 0,
+      why: "Der Wert bleibt gleich. Nur die Anzeige ändert sich.",
+      miss: [null, "Die Zahl bleibt gleich – schau in die Eingabezeile.", "Formeln ändert das Format nicht."] },
+    { q: "Du tippst in A6 „Ap“. Calc ergänzt „Apfelsaft“. Du willst Apfelsaft. Was drückst du?",
+      options: ["Enter", "Entf", "Esc"], right: 0,
+      why: "Enter übernimmt den Vorschlag der AutoEingabe.",
+      miss: [null, "Entf löscht den Vorschlag. Dann steht nur „Ap“ da.", "Esc bricht die ganze Eingabe ab."] },
+    { q: "Calc ergänzt „Apfelsaft“. Du willst aber nur „Apfel“. Was tust du?",
+      options: ["Entf drücken, dann Enter", "Enter drücken", "Calc neu starten"], right: 0,
+      why: "Entf löscht den Vorschlag. Dann nimmt Enter nur das, was du getippt hast.",
+      miss: [null, "Enter nimmt den Vorschlag: Apfelsaft.", "Das ist viel zu viel. Entf reicht."] },
+    { q: "Du tippst <code>=SU</code> und Calc zeigt SUMME. Du drückst Enter. Was steht dann in der Zelle?",
+      options: ["<code>=SUMME(</code>", "<code>=SU</code>", "#NAME?"], right: 0,
+      why: "Enter übernimmt den Vorschlag mit Klammer. Jetzt fehlt nur noch der Bereich.",
+      miss: [null, "Enter übernimmt den Vorschlag – nicht nur =SU.", "Den Fehler gibt es nur, wenn Calc den Namen nicht kennt."] },
+    { q: "Was gehört zu einer Liste wie im Büro?",
+      options: ["Kopfzeile fett mit Hintergrundfarbe, Umrandung", "jede Zeile in einer anderen Farbe", "alle Zahlen fett"], right: 0,
+      why: "Eine Farbe für die Kopfzeile, Rahmen, Summe fett – mehr braucht es nicht.",
+      miss: [null, "Zu bunt – das macht die Liste unruhig.", "Fett ist für Überschriften und Summen."] },
+    { q: "Wo stellst du Rahmen ein?",
+      options: ["Knopf Umrandung oder Zellen formatieren … → Umrandung", "Format → Zahlenformat", "Extras → AutoEingabe"], right: 0,
+      why: "Rahmen heißen in Calc Umrandung.",
+      miss: [null, "Dort stellst du ein, wie Zahlen aussehen.", "Das schaltet die AutoEingabe ein oder aus."] },
+  ];
+  // Kurz-Check: zufällige Runden aus allen Fragen
+  kurzCheck(document.getElementById("quiz"), fragen, { onDone: () => Register.done("check") });
+  Spiel(document.getElementById("spiel1"), { key: "w01", minuten: 5, nachfuellen: "check", after: "ueben", fragen });
+});
+</script>
+<script>
+/* 2 · Weißt du noch? – Text oder Zahl, SUMME, Formel */
+document.addEventListener("DOMContentLoaded", () => {
+  Wdh(document.getElementById("wdh-box"), [
+    { type: "wahl", from: "aus Lektion 1", href: "../k8/01-erste-schritte.html",
+      q: "Welche Eingabe ist für Calc eine Zahl?",
+      options: ["<code>2,50</code>", "<code>2.50</code>", "<code>2,50 Euro</code>"], right: 0,
+      why: "Mit Komma und ohne Wort. Dann steht die Zahl rechts.",
+      miss: [null, "Mit Punkt ist es Text – es steht links.", "Mit dem Wort Euro ist es Text."] },
+    { type: "tippen", from: "aus Lektion 3", href: "../k8/03-funktionen.html",
+      q: "Der Kiosk hat diese Woche Brezeln verkauft. Lass Calc in B5 zusammenzählen. Nimm eine Funktion.",
+      table: { cols: 2, rows: 5, cells: { A1: "Mo", B1: 51, A2: "Di", B2: 47, A3: "Mi", B3: 55, A4: "Do", B4: 49, A5: "Summe" },
+        styles: { A5: "label" } },
+      cell: "B5", solution: "=SUMME(B1:B4)",
+      check: Wdh.checks.funktion({ fn: "SUMME", en: "SUM", value: 202 }),
+      why: "SUMME zählt alle Zellen von B1 bis B4 zusammen: 202." },
+    { type: "wahl", from: "aus Lektion 2", href: "../k8/02-erste-formeln.html",
+      q: "Die Menge steht in B2, der Preis in C2. Was schreibst du in D2 für den Gesamtpreis?",
+      options: ["<code>=B2*C2</code>", "<code>=B2+C2</code>", "<code>B2*C2</code>"], right: 0,
+      why: "Gesamtpreis = Menge mal Preis. Mal ist in Calc das Sternchen.",
+      miss: [null, "Plus zählt Menge und Preis zusammen – das ergibt keinen Gesamtpreis.", "Ohne = ist es Text. Calc rechnet nicht."] },
+  ], { onDone: () => Register.done("wdh") });
+});
+</script>
+<script>
+/* Register erst bauen, wenn alle Übungen fertig aufgebaut sind */
+document.addEventListener("DOMContentLoaded", () => {
+  Register(document.getElementById("lernen"), { key: "w01", after: "ueben", nr: "WiK" });
+});
+</script>
+</body>
+</html>
