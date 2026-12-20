@@ -758,7 +758,7 @@ details.woerter td { text-align: start; }
 .schutz-grid.zu td.schloss { background-image: linear-gradient(rgba(120, 120, 120, .12), rgba(120, 120, 120, .12)); }
 .start-calc { position: relative; }
 .anim-calc.geschuetzt .mc-grid { box-shadow: 0 0 0 3px var(--navy); }
-.calc-dlg { position: absolute; z-index: 5; left: 50%; top: 50%; transform: translate(-50%, -50%); width: max-content; max-width: 92%;
+.calc-dlg { direction: ltr; position: absolute; z-index: 5; left: 50%; top: 50%; transform: translate(-50%, -50%); width: max-content; max-width: 92%;
   background: var(--surface); color: var(--text); border: 1px solid var(--line); border-radius: 10px; box-shadow: 0 8px 28px rgba(0, 0, 0, .3); font-size: 14px; text-align: left; }
 .calc-dlg .t { padding: 6px 12px; background: var(--surface-2); font-weight: 700; border-bottom: 1px solid var(--line); border-radius: 10px 10px 0 0; }
 .calc-dlg .b { padding: 10px 14px; white-space: normal; }
