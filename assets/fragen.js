@@ -42,6 +42,7 @@
       if (!raw.startsWith("=")) return T("Eine Formel beginnt <strong>immer</strong> mit <code>=</code>.");
       const v = c.get(t.cell);
       if (v instanceof MiniCalc.CalcError) {
+        if (/;[<>=]/.test(raw)) return T("Ein Vergleich als Kriterium steht in Anführungszeichen, z. B. <code>\"&gt;=20\"</code>.");
         return v.code === "#NAME?"
           ? T(`${t.cell} zeigt #NAME?: Funktionsname richtig? Text und Vergleiche in Anführungszeichen?`)
           : T(`${t.cell} zeigt ${v.code}. Prüfe Bereiche, Semikolons und Klammern.`);

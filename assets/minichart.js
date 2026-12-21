@@ -25,6 +25,8 @@
   /**
    * render(container, { type: "bar"|"pie"|"line", labels, values, title, yTitle, yMin, unit })
    * Mehrere Linien: { type: "line", labels, series: [{ name, values }], … } – mit Legende.
+   * Nur Säulen: colors (Farbe je Säule), legend (Text: Legende rechts, wie Calc sie von selbst zeigt),
+   * valueLabels: false (keine Zahlen an den Säulen). Leerer title: kein Titel.
    */
   function render(container, o) {
     container.innerHTML = "";
@@ -34,7 +36,7 @@
       ? o.series.map((s) => `${s.name}: ` + o.labels.map((l, i) => `${l} ${fmt(s.values[i])}`).join(", ")).join("; ")
       : o.labels.map((l, i) => `${l} ${fmt(o.values[i])}`).join(", ");
     const svg = el("svg", { viewBox: `0 0 ${W} ${H}`, class: "mchart", role: "img", "aria-label": `${o.title}: ${label}` }, container);
-    el("text", { x: W / 2, y: 20, class: "mc-title", "text-anchor": "middle" }, svg, o.title);
+    if (o.title) el("text", { x: W / 2, y: 20, class: "mc-title", "text-anchor": "middle" }, svg, o.title);
 
     if (o.type === "pie") {
       const total = o.values.reduce((a, b) => a + Math.max(b, 0), 0) || 1;
@@ -61,7 +63,13 @@
       return;
     }
 
-    const L = 52, R = 14, T = o.series ? 58 : 38, B = 44;
+    const leg = o.type === "bar" && o.legend ? o.legend : "";
+    const L = 52, R = leg ? 34 + leg.length * 7.5 : 14, T = o.series ? 58 : 38, B = 44;
+    if (leg) {   // Legende rechts, wie in Calc
+      const lx = W - R + 12, ly = T + 40;
+      el("rect", { x: lx, y: ly - 10, width: 12, height: 12, rx: 2, fill: (o.colors && o.colors[0]) || PALETTE[0] }, svg);
+      el("text", { x: lx + 17, y: ly, class: "mc-lbl" }, svg, leg);
+    }
     const pw = W - L - R, ph = H - T - B;
     const all = series.flatMap((s) => s.values.filter((v) => typeof v === "number"));
     const max = Math.max(...all, 0);
@@ -75,7 +83,8 @@
       });
     }
     const step = niceStep(max - yMin, 5);
-    const yMax = Math.ceil(max / step) * step || step;
+    let yMax = Math.ceil(max / step) * step || step;
+    if (o.type === "bar" && o.valueLabels !== false && yMax - max < step / 2) yMax += step;   // Platz für die Zahl über der höchsten Säule
     const y = (v) => T + ph - ((Math.max(v, yMin) - yMin) / (yMax - yMin)) * ph;
     for (let t = yMin; t <= yMax + 1e-9; t += step) {
       el("line", { x1: L, x2: W - R, y1: y(t), y2: y(t), class: "mc-grid" }, svg);
@@ -87,13 +96,16 @@
 
     const n = o.labels.length, slot = pw / n;
     const xc = (i) => L + slot * (i + 0.5);
-    o.labels.forEach((l, i) => el("text", { x: xc(i), y: T + ph + 18, "text-anchor": "middle", class: "mc-lbl" }, svg, l));
+    // Lange Namen in schmalen Spalten: abwechselnd oben und unten, damit sie sich nicht überlappen
+    const eng = o.labels.some((l) => String(l).length * 7 > slot - 4);
+    o.labels.forEach((l, i) => el("text", { x: xc(i), y: T + ph + 18 + (eng && i % 2 ? 15 : 0), "text-anchor": "middle", class: "mc-lbl" }, svg, l));
 
     if (o.type === "bar") {
       const bw = Math.min(slot * 0.62, 56);
       o.values.forEach((v, i) => {
         const top = y(v);
-        el("rect", { x: xc(i) - bw / 2, y: top, width: bw, height: Math.max(T + ph - top, 0), rx: 3, fill: PALETTE[0], class: "mc-bar" }, svg);
+        el("rect", { x: xc(i) - bw / 2, y: top, width: bw, height: Math.max(T + ph - top, 0), rx: 3,
+          fill: (o.colors && o.colors[i]) || PALETTE[0], class: "mc-bar" }, svg);
         if (o.valueLabels !== false) el("text", { x: xc(i), y: top - 6, "text-anchor": "middle", class: "mc-val" }, svg, fmt(v));
       });
     } else {

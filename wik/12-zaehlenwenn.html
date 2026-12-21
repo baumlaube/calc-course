@@ -3,16 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ZÄHLENWENN · Calc-Kurs Zusatzmodul</title>
-<meta name="description" content="Zusatzmodul: ZÄHLENWENN und SUMMEWENN – zählen und addieren, was passt. Umfrage, Sporttest, Klassenkasse, Klassensprecherwahl.">
+<title>Umfrage auswerten mit ZÄHLENWENN · Calc-Kurs WiK</title>
+<meta name="description" content="WiK, Klasse 9: Eine Umfrage in LibreOffice Calc auswerten – Stimmen zählen mit =ZÄHLENWENN($B$5:$B$29;D5), Vergleiche wie &quot;&gt;=4&quot; in Anführungszeichen, Probe mit der Summe, Diagramm für die Schülerzeitung anpassen: Legende aus, Datenbeschriftungen, eine Säule färben, Diagrammtyp wechseln. Am Beispiel von Miras Umfrage zum Pausenverkauf.">
 <link rel="canonical" href="https://calc.herrseibert.de/wik/12-zaehlenwenn.html">
 <!-- vorschau -->
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Calc-Kurs">
 <meta property="og:locale" content="de_DE">
 <meta property="og:url" content="https://calc.herrseibert.de/wik/12-zaehlenwenn.html">
-<meta property="og:title" content="ZÄHLENWENN · Calc-Kurs Zusatzmodul">
-<meta property="og:description" content="Zusatzmodul: ZÄHLENWENN und SUMMEWENN – zählen und addieren, was passt. Umfrage, Sporttest, Klassenkasse, Klassensprecherwahl.">
+<meta property="og:title" content="Umfrage auswerten mit ZÄHLENWENN · Calc-Kurs WiK">
+<meta property="og:description" content="WiK, Klasse 9: Eine Umfrage in LibreOffice Calc auswerten – Stimmen zählen mit =ZÄHLENWENN($B$5:$B$29;D5), Vergleiche wie &quot;&gt;=4&quot; in Anführungszeichen, Probe mit der Summe, Diagramm für die Schülerzeitung anpassen: Legende aus, Datenbeschriftungen, eine Säule färben, Diagrammtyp wechseln. Am Beispiel von Miras Umfrage zum Pausenverkauf.">
 <meta property="og:image" content="https://calc.herrseibert.de/vorschau.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -26,7 +26,20 @@
 <script src="../assets/i18n.js?v=070fe8f71f" data-page="wik-12-zaehlenwenn" data-langs="de,en,uk,ar,ru,tr,fa,ro,sq,pl,vi,fr,es,bs"></script>
 <script src="../assets/kurs.js?v=56af62979d"></script>
 <script src="../assets/minicalc.js?v=27a434f0ee" defer></script>
-<script src="../assets/fragen.js?v=19f0445020" defer></script>
+<script src="../assets/minichart.js?v=2184b58419" defer></script>
+<script src="../assets/fragen.js?v=bb7058ce4b" defer></script>
+<script src="../assets/wdh.js?v=71bde3b920" defer></script>
+<script src="../assets/register.js?v=df52965537" defer></script>
+<script src="../assets/anim.js?v=7348d88fa2" defer></script>
+<script src="../assets/spiel.js?v=981633c4cf" defer></script>
+<script src="../assets/spiel-schiffe.js?v=fc42d4c791" defer></script>
+<script src="../assets/spiel-sudoku.js?v=914fc420a2" defer></script>
+<script src="../assets/spiel-verschmelzen.js?v=453e41a8ed" defer></script>
+<style>
+.red-fall { margin: 0 0 10px; padding: 10px 12px; border-left: 4px solid var(--accent); background: var(--surface-2); border-radius: 8px; }
+.red-wahl { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 8px; margin: 12px 0; }
+.red-wahl .choice { text-align: left; }
+</style>
 </head>
 <body>
 
@@ -40,85 +53,214 @@
 
 <main class="wrap">
   <section class="hero">
-    <h1>ZÄHLENWENN – zählen, was passt</h1>
+    <h1>Umfrage auswerten mit ZÄHLENWENN</h1>
     <div class="meta">
-      <span class="chip">Zusatzmodul · freiwillig</span>
-      <span class="chip">⏱ ca. 35 Minuten</span>
-      <span class="chip">Vorwissen: WENN, $-Anker</span>
+      <span class="chip">WiK · Klasse 9</span>
+      <span class="chip">⏱ eine Doppelstunde</span>
+      <span class="chip">Vorwissen: $-Anker, WENN, Diagramme</span>
     </div>
-    <p class="erklaerung">Wie viele in der Klasse mögen Sport am liebsten? <code>ZÄHLENWENN</code> zählt nur die Zellen, die passen. <code>SUMMEWENN</code> zählt nur passende Beträge zusammen, zum Beispiel alles, was du für Essen ausgegeben hast.</p>
   </section>
 
-  <!-- 1 · Vorhersage -->
-  <section class="card" id="problem">
-    <h2><span class="step-no">1</span> Das Problem <span class="chip">5 Min</span></h2>
+  <!-- Calc-Wörter: kleine Wortliste (DaZ) -->
+  <details class="card woerter" id="woerter">
+    <summary><span class="t">📖 Calc-Wörter für diesen Baustein</span></summary>
+    <p class="note">Die Wörter links bleiben deutsch. So stehen sie in Calc und in den Aufgaben.</p>
+    <table class="plain">
+      <tbody>
+        <tr><th class="wort" lang="de">die Umfrage</th><td>Viele Leute bekommen dieselbe Frage. Jede Antwort steht auf einem Zettel.</td></tr>
+        <tr><th class="wort" lang="de">die Stimme</th><td>eine Antwort für einen Wunsch – so wie bei einer Wahl</td></tr>
+        <tr><th class="wort" lang="de">ZÄHLENWENN</th><td>die Funktion, die zählt, wie oft etwas in einem Bereich vorkommt</td></tr>
+        <tr><th class="wort" lang="de">der Bereich</th><td>die Zellen, in denen Calc sucht, z. B. B2:B13</td></tr>
+        <tr><th class="wort" lang="de">das Kriterium</th><td>das, was Calc zählen soll: ein Wort, eine Zahl oder ein Vergleich wie "&gt;=4"</td></tr>
+        <tr><th class="wort" lang="de">die Anführungszeichen</th><td>die Zeichen " … " um einen Text oder einen Vergleich</td></tr>
+        <tr><th class="wort" lang="de">die Legende</th><td>das Kästchen neben dem Diagramm. Es erklärt die Farben.</td></tr>
+        <tr><th class="wort" lang="de">die Datenbeschriftung</th><td>die Zahl direkt an der Säule</td></tr>
+        <tr><th class="wort" lang="de">der Datenpunkt</th><td>eine einzelne Säule (oder ein Stück vom Kreis)</td></tr>
+        <tr><th class="wort" lang="de">der Diagrammtyp</th><td>die Form des Diagramms: Säule, Kreis, Linie …</td></tr>
+        <tr><th class="wort" lang="de">der Anteil</th><td>welcher Teil vom Ganzen, oft in Prozent: 8 von 25 = 32 %</td></tr>
+      </tbody>
+    </table>
+  </details>
+
+  <!-- Lernschritte als Register (register.js) -->
+  <div id="lernen">
+  <!-- 1 · Einstieg mit Vorhersage -->
+  <section class="card" id="problem" data-tab="Start" data-wait>
+    <h2><span class="step-no">1</span> Was hat gewonnen? <span class="chip">3 Min</span></h2>
+    <p class="lead">📰 Mira schreibt für die Schülerzeitung. Sie hat gefragt: <strong>Was soll es im Pausenverkauf neu geben?</strong> Die ersten 12 Zettel hat sie schon abgetippt:</p>
     <div id="calc1"></div>
-    <p class="lead">💡 Acht Schüler haben ihr Lieblingsfach genannt. In D2 kommt: <code class="long">=ZÄHLENWENN(B2:B9;"Sport")</code></p>
-    <p><strong>Überleg:</strong> Was zeigt D2?</p>
+    <p><strong>Überleg:</strong> Welcher Wunsch hat die meisten Stimmen?</p>
     <div class="choices" id="predict">
-      <button type="button" class="choice" data-v="1">1</button>
-      <button type="button" class="choice" data-v="3">3</button>
-      <button type="button" class="choice" data-v="8">8</button>
+      <button type="button" class="choice" data-v="wrap">Wrap</button>
+      <button type="button" class="choice" data-v="pizza">Pizzaschnecke</button>
+      <button type="button" class="choice" data-v="gleich">Beide gleich viele</button>
     </div>
     <p class="fb" id="fb1" aria-live="polite"></p>
+    <p class="note">🏁 Heute lässt du Calc zählen – und machst aus dem Ergebnis ein Diagramm für die Schülerzeitung. Am Ende des Lernblocks wartet ein Minispiel auf dich.</p>
   </section>
 
-  <!-- 2 · Erklärung -->
-  <section class="card" id="erklaerung">
-    <h2><span class="step-no">2</span> So zählt Calc <span class="chip">7 Min</span></h2>
-    <div class="rule"><code class="long">=ZÄHLENWENN(Bereich; Kriterium)</code><br>Zählt, wie oft das Kriterium im Bereich passt.</div>
-    <h3 class="sub">Beispiel: Weitsprung</h3>
+  <!-- 2 · Weißt du noch? -->
+  <section class="card wdh" id="wdh" data-tab="Weißt du noch?" data-wait>
+    <h2><span class="step-no">2</span> 🧠 Weißt du noch? <span class="chip">3 Min</span></h2>
+    <p class="lead">Drei kurze Aufgaben zu dem, was du heute brauchst. Erst selbst überlegen, dann nachsehen.</p>
+    <div id="wdh-box"></div>
+  </section>
+
+  <!-- 3 · Erklärung als Animation -->
+  <section class="card" id="erklaerung" data-tab="So geht's" data-wait>
+    <h2><span class="step-no">3</span> Mira wertet aus <span class="chip">10 Min</span></h2>
+    <div id="anim1"></div>
+    <div class="rule"><code class="long">=ZÄHLENWENN(Bereich; Kriterium)</code><br>Zählt, wie oft das Kriterium im Bereich vorkommt. In E2: <code class="long">=ZÄHLENWENN($B$2:$B$13;D2)</code> – dann nach unten ziehen.</div>
+    <h3 class="sub">Mit Zahlen zählen: Sterne für den Pausenverkauf</h3>
+    <p>Mira hat auch gefragt: Wie zufrieden bist du? 1 bis 5 Sterne. <strong>Klick D2, D3 und D4 an.</strong></p>
     <div id="calcBsp"></div>
-    <p><strong>Klick D2, D3 und D4 an.</strong></p>
     <p class="fb" id="fbBsp" aria-live="polite"></p>
-    <p class="note">⚠ Anders als bei WENN steht der Vergleich bei ZÄHLENWENN <strong>in</strong> Anführungszeichen: <code>"&gt;=4"</code>.</p>
-    <div class="rule"><code class="long">=SUMMEWENN(Bereich; Kriterium; Summenbereich)</code><br>Zählt nur die Beträge zusammen, bei denen das Kriterium passt.</div>
+    <p class="note">⚠ Bei <strong>WENN</strong> steht der Vergleich ohne Anführungszeichen: <code>=WENN(B2&gt;=4;…)</code>. Bei <strong>ZÄHLENWENN</strong> steht er <strong>in</strong> Anführungszeichen: <code>"&gt;=4"</code>.</p>
+    <div class="tbl-scroll">
+      <table class="plain">
+        <thead><tr><th>Du willst …</th><th>So geht es in Calc</th></tr></thead>
+        <tbody>
+          <tr><td>zählen, wie oft ein Wort vorkommt</td><td><code class="long">=ZÄHLENWENN(B2:B13;"Wrap")</code> – oder das Wort aus einer Zelle: <code class="long">=ZÄHLENWENN($B$2:$B$13;D2)</code></td></tr>
+          <tr><td>zählen, wie oft eine Zahl vorkommt</td><td><code class="long">=ZÄHLENWENN(B2:B11;5)</code> – eine Zahl allein braucht keine Anführungszeichen</td></tr>
+          <tr><td>mit einem Vergleich zählen</td><td><code>"&gt;=4"</code> mindestens · <code>"&gt;4"</code> mehr als · <code>"&lt;=2"</code> höchstens · <code>"&lt;3"</code> weniger als · <code>"&lt;&gt;3"</code> nicht 3</td></tr>
+          <tr><td>prüfen, ob du richtig gezählt hast</td><td><strong>Probe:</strong> Alle Stimmen zusammen (SUMME) = Zahl der Zettel</td></tr>
+          <tr><td>ein Diagramm machen</td><td>Tabelle mit Überschriften markieren → <strong>Einfügen → Diagramm …</strong> → Säule. Bei „Diagrammelemente“: Titel, Haken bei „Legende anzeigen“ weg.</td></tr>
+          <tr><td>Zahlen an die Säulen</td><td>Doppelklick aufs Diagramm → <strong>Einfügen → Datenbeschriftungen …</strong> → „Wert als Zahl“</td></tr>
+          <tr><td>eine Säule anders färben</td><td>Doppelklick aufs Diagramm. Auf eine Säule klicken, dann noch einmal auf <strong>diese</strong> Säule → Rechtsklick → <strong>Datenpunkt formatieren …</strong> → Fläche → Farbe</td></tr>
+          <tr><td>den Diagrammtyp wechseln</td><td>Doppelklick aufs Diagramm → Rechtsklick → <strong>Diagrammtyp …</strong> → z. B. Kreis</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <h3 class="sub">Fallen</h3>
+    <div class="tbl-scroll">
+      <table class="plain">
+        <thead><tr><th>Wenn du …</th><th>passiert das:</th><th>So ist es richtig</th></tr></thead>
+        <tbody>
+          <tr><td><code>=ZÄHLENWENN(B2:B13;Wrap)</code> tippst</td><td>✘ #NAME? – Calc hält Wrap für einen Namen.</td><td><code>"Wrap"</code> in Anführungszeichen – oder die Zelle D2</td></tr>
+          <tr><td><code>=ZÄHLENWENN(B2:B11;&gt;=4)</code> tippst</td><td>✘ Calc meldet einen Fehler in der Formel.</td><td><code>"&gt;=4"</code> in Anführungszeichen</td></tr>
+          <tr><td>ohne $ nach unten ziehst</td><td>✘ Der Bereich rutscht mit. Oben fehlen Zettel, es wird zu wenig gezählt.</td><td><code>$B$2:$B$13</code></td></tr>
+          <tr><td><code>"&gt;4"</code> für „mindestens 4“ nimmst</td><td>✘ Die 4 zählt nicht mit.</td><td><code>"&gt;=4"</code></td></tr>
+          <tr><td>„Pizza-Schnecke“ statt „Pizzaschnecke“ abtippst</td><td>✘ Der Zettel wird nicht mitgezählt.</td><td>eine Schreibweise. Die Probe zeigt den Fehler.</td></tr>
+          <tr><td>die Legende bei einer Säulen-Reihe anlässt</td><td>✘ Da steht nur „Stimmen“ – das sagt nichts.</td><td>Legende aus. Beim Kreis bleibt sie an.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="wissen" id="gut-zu-wissen">
+      <h3 class="sub">💡 Gut zu wissen</h3>
+      <ul>
+        <li>Groß oder klein ist ZÄHLENWENN egal: wrap = Wrap. Ein Leerzeichen am Ende ist aber nicht egal: „Wrap “ wird nicht gezählt.</li>
+        <li>Bei einer echten Umfrage gibst du die Antworten zum Ankreuzen vor. Dann gibt es nur eine Schreibweise – wie in der <a href="05-datenliste.html">sauberen Datenliste</a>.</li>
+        <li>Prozente für die Zeitung: Anteil = Stimmen ÷ alle Stimmen, als % formatiert – wie in <a href="../k9/02-prozentrechnung.html">Lektion 2</a>.</li>
+        <li>Eine Farbe für den Gewinner lenkt den Blick. Mach nicht jede Säule bunt – sonst fällt nichts auf.</li>
+        <li><strong>SUMMEWENN</strong> zählt nicht, es addiert: <code class="long">=SUMMEWENN(B2:B16;"Wrap";C2:C16)</code> addiert alle Beträge aus C, bei denen in B „Wrap“ steht. Das probierst du in der Expedition.</li>
+      </ul>
+    </div>
   </section>
 
-  <!-- 3 · Ausprobieren -->
-  <section class="card" id="ausprobieren">
-    <h2><span class="step-no">3</span> Zähl-Labor <span class="chip">8 Min</span></h2>
+  <!-- 4 · Training -->
+  <section class="card" id="training" data-tab="Training" data-wait>
+    <h2><span class="step-no">4</span> Training <span class="chip">10 Min</span></h2>
+    <h3 class="sub">Teil 1: Die Zähl-Werkstatt</h3>
+    <p class="lead">💪 Die 9b plant den Wandertag. Schreib in jede gelbe Zelle eine Formel mit ZÄHLENWENN.</p>
     <div id="calc2"></div>
     <p class="fb" id="fb2" aria-live="polite"></p>
-  </section>
-
-  <!-- 4 · In Calc -->
-  <section class="card" id="ueben">
-    <h2><span class="step-no">4</span> Jetzt in LibreOffice Calc <span class="chip">12 Min</span></h2>
-    <div class="dl">
-      <a href="../downloads/x01-zaehlenwenn.ods" download>
-        <span class="ico" aria-hidden="true">ODS</span>
-        <span><strong>Übungsdatei</strong><small>x01-zaehlenwenn.ods</small></span>
-      </a>
-      <a class="sol" href="../downloads/x01-zaehlenwenn-LOESUNG.ods" download>
-        <span class="ico" aria-hidden="true">ODS</span>
-        <span><strong>Lösungsdatei</strong><small>Erst selbst probieren, dann vergleichen!</small></span>
-      </a>
+    <div id="teil2" hidden>
+      <h3 class="sub">Teil 2: Die Redaktion hat Wünsche</h3>
+      <p class="lead">📰 Mira zeigt der Redaktion ihr Diagramm. Wähl, was Mira in Calc tun muss.</p>
+      <div id="redaktion"></div>
+      <p class="fb" id="fb3" aria-live="polite"></p>
     </div>
   </section>
 
   <!-- 5 · Kurz-Check -->
-  <section class="card" id="check">
+  <section class="card" id="check" data-tab="Kurz-Check" data-wait>
     <h2><span class="step-no">5</span> Kurz-Check <span class="chip">3 Min</span></h2>
+    <p class="lead">Vier Fragen. Hast du es verstanden? Dann wartet das Minispiel.</p>
     <div id="quiz"></div>
   </section>
 
+  <!-- ★ · Belohnung -->
+  <section class="card" id="spiel" data-tab="Spiel">
+    <h2><span class="step-no">★</span> Minispiel <span class="chip">5 Min</span></h2>
+    <p class="lead">Geschafft! Du hast <strong>5 Minuten</strong> Spielzeit. Danach geht es in Calc weiter.</p>
+    <div id="spiel1"></div>
+  </section>
+  </div>
+
+  <!-- 6 · In Calc -->
+  <section class="card calc-block" id="ueben">
+    <h2><span class="step-no">6</span> Jetzt in LibreOffice Calc <span class="chip">40 Min</span></h2>
+    <p class="lead">Jede Aufgabe ist eine eigene Datei. Oben in der Datei steht <strong>✔ FERTIG!</strong>, wenn alles stimmt. Zeig es deiner Lehrkraft.</p>
+    <h3 class="sub"><span class="badge basis">Pflicht</span> Das machen alle</h3>
+    <div class="dl">
+      <a href="../downloads/w12-zaehlenwenn-1.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Aufgabe 1 · Miras Umfrage</strong><small>w12-zaehlenwenn-1.ods</small></span>
+      </a>
+      <a class="sol" href="../downloads/w12-zaehlenwenn-1-LOESUNG.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Lösung</strong><small>Erst selbst probieren, dann vergleichen!</small></span>
+      </a>
+    </div>
+    <div class="dl">
+      <a href="../downloads/w12-zaehlenwenn-2.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Aufgabe 2 · Das Diagramm für die Schülerzeitung</strong><small>w12-zaehlenwenn-2.ods</small></span>
+      </a>
+      <a class="sol" href="../downloads/w12-zaehlenwenn-2-LOESUNG.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Lösung</strong><small>Erst selbst probieren, dann vergleichen!</small></span>
+      </a>
+    </div>
+    <div class="dl">
+      <a href="../downloads/w12-zaehlenwenn-3.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Aufgabe 3 · Sterne für den Pausenverkauf</strong><small>w12-zaehlenwenn-3.ods</small></span>
+      </a>
+      <a class="sol" href="../downloads/w12-zaehlenwenn-3-LOESUNG.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Lösung</strong><small>Erst selbst probieren, dann vergleichen!</small></span>
+      </a>
+    </div>
+    <h3 class="sub"><span class="badge plus">Plus</span> Nur wenn du mit Pflicht fertig bist</h3>
+    <div class="dl plus">
+      <a href="../downloads/w12-zaehlenwenn-4.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Aufgabe 4 · Wie viel Prozent?</strong><small>w12-zaehlenwenn-4.ods</small></span>
+      </a>
+      <a class="sol" href="../downloads/w12-zaehlenwenn-4-LOESUNG.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Lösung</strong><small>Erst selbst probieren, dann vergleichen!</small></span>
+      </a>
+    </div>
+    <div class="frei-box" id="freiwillig">
+      <h3 class="frei-titel"><span class="badge expedition">Freiwillig</span> Für alle, die mehr wollen</h3>
+      <div class="dl frei">
+        <a href="../downloads/w12-zaehlenwenn-expedition.ods" download>
+          <span class="ico" aria-hidden="true">ODS</span>
+          <span><strong>★ Expedition · Was bringt am meisten ein?</strong><small>w12-zaehlenwenn-expedition.ods · neu: SUMMEWENN</small></span>
+        </a>
+        <a class="sol" href="../downloads/w12-zaehlenwenn-expedition-LOESUNG.ods" download>
+          <span class="ico" aria-hidden="true">ODS</span>
+          <span><strong>Lösung</strong><small>Erst selbst probieren, dann vergleichen!</small></span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Merke -->
   <section class="card merke print-keep" id="merke">
     <h2>Merke (Hefteintrag)</h2>
     <ul>
-      <li><code class="long">=ZÄHLENWENN(Bereich; Kriterium)</code> zählt, wie oft das Kriterium passt.</li>
-      <li>Beispiele: <code class="long">=ZÄHLENWENN(B4:B23;"Sport")</code> · <code class="long">=ZÄHLENWENN(B4:B13;"&gt;=4")</code></li>
-      <li>Vergleiche stehen bei ZÄHLENWENN <strong>in</strong> Anführungszeichen – anders als bei WENN!</li>
-      <li>Kriterium aus einer Zelle: <code class="long">=ZÄHLENWENN($B$4:$B$23;D5)</code> – Bereich mit <code>$</code>.</li>
-      <li><code class="long">=SUMMEWENN(Bereich; Kriterium; Summenbereich)</code> addiert nur passende Beträge.</li>
+      <li><code class="long">=ZÄHLENWENN(Bereich; Kriterium)</code> zählt, wie oft das Kriterium im Bereich vorkommt.</li>
+      <li>Kriterium aus einer Zelle, Bereich mit $: <code class="long">=ZÄHLENWENN($B$2:$B$13;D2)</code> – dann nach unten ziehen.</li>
+      <li>Text und Vergleiche stehen in Anführungszeichen: <code>"Wrap"</code>, <code>"&gt;=4"</code>. Eine Zahl allein nicht: <code>5</code>.</li>
+      <li>Probe: Alle Stimmen zusammen = Zahl der Zettel.</li>
+      <li>Diagramm für andere: Titel, Legende nur wenn nötig, Zahlen an den Säulen, das Wichtigste in einer eigenen Farbe.</li>
+      <li>Säule vergleicht. Kreis zeigt Anteile von einem Ganzen.</li>
     </ul>
     <div class="btn-row"><button class="btn secondary" type="button" onclick="window.print()">🖨 Merke drucken</button></div>
   </section>
-
-  <nav class="pager" aria-label="Weiter">
-    <a href="19-datum.html">← Datum &amp; Zeit</a>
-    <a href="16-brutto-netto.html">Brutto und Netto →</a>
-  </nav>
 </main>
 
 <footer>
@@ -129,85 +271,309 @@
 
 <script>
 document.addEventListener("DOMContentLoaded", () => {
-  const { feedback, quiz } = window.Kurs;
+  const { feedback, kurzCheck } = window.Kurs;
   const T = (x) => (window.T ? window.T(x) : x);
+  const C = window.MiniChart;
 
-  /* 1 · Vorhersage */
+  /* Miras erste 12 Zettel – so gewählt, dass ohne $ ab E3 jede Zeile zu wenig zählt */
+  const ZETTEL = ["Pizzaschnecke", "Smoothie", "Obstbecher", "Wrap", "Pizzaschnecke", "Wrap", "Pizzaschnecke", "Wrap",
+    "Smoothie", "Pizzaschnecke", "Wrap", "Pizzaschnecke"];
+  const WUENSCHE = ["Wrap", "Pizzaschnecke", "Smoothie", "Obstbecher"];
+  const liste = (extra) => {
+    const cells = { A1: "Nr.", B1: "Wunsch" };
+    ZETTEL.forEach((z, i) => { cells["A" + (i + 2)] = i + 1; cells["B" + (i + 2)] = z; });
+    return Object.assign(cells, extra || {});
+  };
+
+  /* ---------- 1 · Start: Was hat gewonnen? ---------- */
+  const c1 = new MiniCalc(document.getElementById("calc1"), {
+    cols: 2, rows: 13, editable: [], cells: liste(), styles: { A1: "head", B1: "head" } });
   const fb1 = document.getElementById("fb1");
-  const faecher = ["Sport", "Mathe", "Kunst", "Sport", "Deutsch", "Kunst", "Sport", "Mathe"];
-  const c1 = { A1: "Nr.", B1: "Fach", C1: "", D1: "Sport" };
-  faecher.forEach((f, i) => { c1["A" + (i + 2)] = i + 1; c1["B" + (i + 2)] = f; });
-  const calc1 = new MiniCalc(document.getElementById("calc1"), {
-    cols: 4, rows: 9, cells: c1, styles: { A1: "head", B1: "head", D1: "head" }, select: "B2",
-  });
   const predict = document.getElementById("predict");
   predict.addEventListener("click", (ev) => {
     const b = ev.target.closest(".choice");
     if (!b || b.disabled) return;
     predict.querySelectorAll(".choice").forEach((x) => { x.disabled = true; });
-    predict.querySelector('[data-v="3"]').classList.add("right");
-    if (b.dataset.v !== "3") b.classList.add("wrong");
-    calc1.set("D2", '=ZÄHLENWENN(B2:B9;"Sport")');
-    calc1.select("D2");
-    feedback(fb1, (b.dataset.v === "3" ? T("✔ Genau!") + " " : "") +
-      T("ZÄHLENWENN geht B2 bis B9 durch und zählt jede Zelle, in der „Sport“ steht: Zeile 2, 5 und 8 – also <strong>3</strong>.") + " " +
-      T("Bei 8 wären alle gezählt – das macht ANZAHL2."), b.dataset.v === "3" ? "ok" : "hint");
+    predict.querySelector('[data-v="pizza"]').classList.add("right");
+    const ok = b.dataset.v === "pizza";
+    if (!ok) b.classList.add("wrong");
+    ZETTEL.forEach((z, i) => { if (z === "Pizzaschnecke") c1.tds["B" + (i + 2)].classList.add("achtung"); });
+    Register.done("problem");
+    feedback(fb1, (ok ? T("✔ Genau!") + " " : "") +
+      T("Pizzaschnecke hat <strong>5</strong> Stimmen, Wrap nur 4. Es war knapp – beim Abzählen verrutscht man leicht.") + " " +
+      T("Und das waren erst 12 Zettel. Bei 300 Zetteln aus der ganzen Schule zählst du lieber nicht mit dem Finger.") + " " +
+      T("Gleich zählt Calc für dich …"), ok ? "ok" : "hint");
   });
 
-  /* 2 · Beispiel Weitsprung */
+  /* ---------- 3 · Erklär-Animation mit Diagramm ---------- */
+  const KOPF = { D1: "Wunsch", E1: "Stimmen", D2: "Wrap", D3: "Pizzaschnecke", D4: "Smoothie", D5: "Obstbecher" };
+  const animEl = document.getElementById("anim1");
+  const animChart = document.createElement("div");
+  const ORANGE = "var(--ch2)";
+  let dia = null;   // Zustand des Diagramms
+  const zeichne = (h) => {
+    animChart.innerHTML = "";
+    if (!dia) return;
+    const werte = [2, 3, 4, 5].map((r) => Number(h.c.get("E" + r)) || 0);
+    if (dia.typ === "pie") {
+      C.render(animChart, { type: "pie", title: T(dia.titel), labels: WUENSCHE, values: werte });
+      return;
+    }
+    C.render(animChart, { type: "bar", title: dia.titel ? T(dia.titel) : "", labels: WUENSCHE, values: werte,
+      legend: dia.legende ? T("Stimmen") : "", valueLabels: dia.zahlen,
+      colors: WUENSCHE.map((w) => (dia.farbe && w === "Pizzaschnecke" ? ORANGE : undefined)) });
+  };
+  const bereich = (h, list, an) => list.forEach((a) => {
+    const td = h.c.tds[a];
+    if (!td) return;
+    if (an) { td.setAttribute("data-ref", ""); td.style.setProperty("--refc", "var(--accent)"); }
+    else { td.removeAttribute("data-ref"); td.style.removeProperty("--refc"); }
+  });
+  const ZELLEN_B = Array.from({ length: 12 }, (_, i) => "B" + (i + 2));
+  const TAB_DE = ["D1", "E1", "D2", "E2", "D3", "E3", "D4", "E4", "D5", "E5"];
+  Anim(animEl, {
+    calc: { cols: 5, rows: 13, cells: liste(KOPF),
+      styles: { A1: "head", B1: "head", D1: "head", E1: "head" }, select: "E2" },
+    intro: "Mira lässt Calc zählen – und macht ein Diagramm daraus. Klick auf Start.",
+    steps: [
+      { say: "Links die 12 Zettel, rechts die vier Wünsche. In E2 soll stehen, wie oft <strong>Wrap</strong> vorkommt.",
+        run: async (h) => { dia = null; zeichne(h); h.mark(["D2", "D3", "D4", "D5"]); await h.wait(300); } },
+      { say: "<code>=ZÄHLENWENN(B2:B13;D2)</code> – <strong>Bereich</strong>: alle Zettel, B2 bis B13. <strong>Kriterium</strong>: das Wort in D2. Calc zählt: <strong>4</strong>.",
+        run: async (h) => {
+          bereich(h, ZELLEN_B, true);
+          await h.zeile("E2", "=ZÄHLENWENN(B2:B13;D2)"); h.zeileMark("B2:B13"); await h.wait(700);
+          h.zeileMark("D2"); await h.wait(700); await h.enter("E2"); bereich(h, ZELLEN_B, false);
+        } },
+      { say: "Mira zieht E2 nach unten. Stopp! Pizzaschnecke hat doch <strong>5</strong> – Calc zeigt 4. Und Obstbecher 0?", knopf: "🔍 Warum? ▶",
+        run: async (h) => { await h.fill("E2", ["E3", "E4", "E5"]); h.mark(["E3", "E4", "E5"]); } },
+      { say: "In E5 steht <code>=ZÄHLENWENN(B5:B16;D5)</code>. Der <strong>Bereich ist mitgerutscht</strong>: B2 bis B4 fehlen – und in B4 steht der Obstbecher.",
+        run: async (h) => { h.select("E5"); bereich(h, ["B5", "B6", "B7", "B8", "B9", "B10", "B11", "B12", "B13"], true); h.mark(["B2", "B3", "B4"]); await h.wait(900); } },
+      { say: "Der Bereich soll fest bleiben: <code>$B$2:$B$13</code>. D2 bleibt ohne $ – es soll mitwandern. Neu ziehen: <strong>4 · 5 · 2 · 1</strong>.",
+        run: async (h) => {
+          bereich(h, ZELLEN_B, false);
+          await h.zeile("E2", "=ZÄHLENWENN($B$2:$B$13;D2)"); h.zeileMark("$B$2:$B$13"); await h.wait(900); await h.enter("E2");
+          await h.fill("E2", ["E3", "E4", "E5"]);
+        } },
+      { say: "Die <strong>Probe</strong>: 4 + 5 + 2 + 1 = 12. Genau so viele Zettel hat Mira. ✔ Kein Zettel fehlt, keiner ist doppelt.",
+        run: async (h) => { h.set("D6", "Summe"); await h.type("E6", "=SUMME(E2:E5)"); h.flash(["E6"]); } },
+      { say: "Jetzt das Diagramm: D1:E5 markieren – mit Überschriften. <strong>Einfügen → Diagramm …</strong> → Säule. So sieht es zuerst aus.",
+        run: async (h) => { bereich(h, TAB_DE, true); await h.wait(600); dia = { titel: "", legende: true, zahlen: false, farbe: false }; zeichne(h); } },
+      { say: "Kein Titel – worum geht es? Und rechts die <strong>Legende</strong> „Stimmen“: Bei nur einer Reihe sagt sie nichts. Bei „Diagrammelemente“: Titel eintippen, Haken bei „Legende anzeigen“ weg.",
+        run: async (h) => { bereich(h, TAB_DE, false); await h.wait(400); dia.titel = "Was wünscht ihr euch im Pausenverkauf?"; dia.legende = false; zeichne(h); } },
+      { say: "Die Leser sollen nicht an der Achse ablesen. Doppelklick aufs Diagramm → <strong>Einfügen → Datenbeschriftungen …</strong> → „Wert als Zahl“.",
+        run: async (h) => { await h.wait(300); dia.zahlen = true; zeichne(h); } },
+      { say: "Der Gewinner soll auffallen: Säule Pizzaschnecke zweimal anklicken → Rechtsklick → <strong>Datenpunkt formatieren …</strong> → Fläche → Orange. Fertig für die Zeitung! 🎉",
+        run: async (h) => { await h.wait(300); dia.farbe = true; zeichne(h); } },
+    ],
+    onDone: () => Register.done("erklaerung"),
+  });
+  animEl.querySelector(".anim-calc").after(animChart);
+  animChart.className = "chart-box anim-chart";
+
+  /* Beispiel: Sterne mit Zahl und Vergleich */
   const fbBsp = document.getElementById("fbBsp");
-  const sprung = [["Ali", 4.2], ["Bea", 3.45], ["Can", 3.9], ["Dila", 3.1], ["Emre", 4.55], ["Fiona", 3.5]];
-  const cb = { A1: "Name", B1: "Meter", D1: "Ergebnis",
-    D2: '=ZÄHLENWENN(B2:B7;">=4")', D3: '=ZÄHLENWENN(B2:B7;"<3,5")', D4: "=ZÄHLENWENN(B2:B7;3,5)" };
-  sprung.forEach(([n, m], i) => { cb["A" + (i + 2)] = n; cb["B" + (i + 2)] = m; });
+  const STERNE = [4, 5, 3, 4, 2, 5, 4, 1, 3, 4];
+  const cb = { A1: "Nr.", B1: "Sterne", D1: "Ergebnis",
+    D2: "=ZÄHLENWENN(B2:B11;5)", D3: '=ZÄHLENWENN(B2:B11;">=4")', D4: '=ZÄHLENWENN(B2:B11;"<3")' };
+  STERNE.forEach((s, i) => { cb["A" + (i + 2)] = i + 1; cb["B" + (i + 2)] = s; });
   const texts = {
-    D2: "<code>\"&gt;=4\"</code>: Wer ist mindestens 4 m gesprungen? Ali und Emre → <strong>2</strong>.",
-    D3: "<code>\"&lt;3,5\"</code>: Wer ist unter 3,5 m? Bea und Dila → <strong>2</strong>. Fiona hat genau 3,5 – zählt nicht.",
-    D4: "<code>3,5</code>: Genau 3,5 m? Nur Fiona → <strong>1</strong>. Eine Zahl allein braucht keine Anführungszeichen.",
+    D2: "<code>5</code>: Wie viele geben genau 5 Sterne? Zeile 3 und 7 → <strong>2</strong>. Eine Zahl allein braucht keine Anführungszeichen.",
+    D3: "<code>\"&gt;=4\"</code>: Wie viele geben mindestens 4 Sterne? Die Vieren und die Fünfen → <strong>6</strong>. Der Vergleich steht in Anführungszeichen.",
+    D4: "<code>\"&lt;3\"</code>: Wie viele geben weniger als 3 Sterne? Die 2 und die 1 → <strong>2</strong>. Die 3 zählt nicht mit.",
   };
   new MiniCalc(document.getElementById("calcBsp"), {
-    cols: 4, rows: 7, decimal: "comma", cells: cb, styles: { A1: "head", B1: "head", D1: "head" },
-    formats: { B: "dec2" }, select: "D2", onSelect: (c, a) => { if (texts[a]) feedback(fbBsp, T(texts[a]), "info"); },
+    cols: 4, rows: 11, cells: cb, editable: [], styles: { A1: "head", B1: "head", D1: "head" },
+    select: "D2", onSelect: (c, a) => { if (texts[a]) feedback(fbBsp, T(texts[a]), "info"); },
   });
   feedback(fbBsp, T(texts.D2), "info");
 
-  /* 3 · Zähl-Labor */
-  const cl = { A1: "Name", B1: "HA da?", C1: "Punkte", D1: "Spende" };
-  [["Ayşe", "ja", 18, 5], ["Ben", "nein", 9, 0], ["Chris", "ja", 15, 3], ["Dilan", "ja", 20, 5], ["Elias", "nein", 11, 2], ["Farah", "ja", 16, 4]]
-    .forEach(([n, h, p, s], i) => { const r = i + 2; cl["A" + r] = n; cl["B" + r] = h; cl["C" + r] = p; cl["D" + r] = s; });
-  const cnt = (c, col, f) => [2, 3, 4, 5, 6, 7].filter((r) => f(c.get(col + r))).length;
-  Fragen(document.getElementById("calc2"), document.getElementById("fb2"), {
-    cols: 4, rows: 10, cells: Object.assign(cl, { A8: "Frage", A9: "Antwort" }), styles: { A1: "head", B1: "head", C1: "head", D1: "head", A8: "label", A9: "label" },
-    formats: { D: "eur" },
+  /* ---------- 4 · Training, Teil 1: Zähl-Werkstatt ---------- */
+  const fb2 = document.getElementById("fb2");
+  const WT = [["Ayşe", "Kletterwald", 25], ["Ben", "Zoo", 8], ["Chiara", "Kletterwald", 15], ["Dario", "Freizeitpark", 30],
+    ["Elif", "Zoo", 20], ["Finn", "Kletterwald", 5], ["Gül", "Freizeitpark", 12], ["Hamza", "Kletterwald", 20]];
+  const cw = { A1: "Name", B1: "Ziel", C1: "Schulweg (Min.)", E1: "Antwort" };
+  WT.forEach(([n, z, m], i) => { cw["A" + (i + 2)] = n; cw["B" + (i + 2)] = z; cw["C" + (i + 2)] = m; });
+  Object.assign(cw, { D2: "Kletterwald?", D3: "mind. 20 Min.?", D4: "unter 10 Min.?" });
+  const zaehle = (c, col, f) => [2, 3, 4, 5, 6, 7, 8, 9].filter((r) => f(c.get(col + r))).length;
+  let teil1 = false;
+  Fragen(document.getElementById("calc2"), fb2, {
+    cols: 5, rows: 9, cells: cw, styles: { A1: "head", B1: "head", C1: "head", E1: "head", D2: "label", D3: "label", D4: "label" },
     tasks: [
-      { cell: "B9", q: "Wie viele haben die Hausaufgabe (ja)?", fn: /(ZÄHLENWENN|COUNTIF)\(/, fnName: "ZÄHLENWENN",
-        want: (c) => cnt(c, "B", (v) => String(v).toLowerCase() === "ja"),
-        hint: () => T("Bereich B2:B7, Kriterium <code>\"ja\"</code>.") },
-      { cell: "C9", q: "Wie viele haben mindestens 15 Punkte?", fn: /(ZÄHLENWENN|COUNTIF)\(/, fnName: "ZÄHLENWENN",
-        want: (c) => cnt(c, "C", (v) => v >= 15),
-        hint: (c, v) => T(v === 3 ? "Fast: Chris hat genau 15. „mindestens“ heißt <code>\"&gt;=15\"</code>." : "Kriterium mit Vergleich in Anführungszeichen: <code>\"&gt;=15\"</code>.") },
-      { cell: "D9", q: "Wie viel haben die mit Hausaufgabe gespendet?", fn: /(SUMMEWENN|SUMIF)\(/, fnName: "SUMMEWENN",
-        want: (c) => [2, 3, 4, 5, 6, 7].reduce((s, r) => s + (String(c.get("B" + r)).toLowerCase() === "ja" ? c.get("D" + r) : 0), 0),
-        hint: () => T("<code>=SUMMEWENN(B2:B7;\"ja\";D2:D7)</code> – suchen in B, addieren aus D.") },
+      { cell: "E2", q: "Wie viele wollen in den Kletterwald?", fn: /(ZÄHLENWENN|COUNTIF)\(/, fnName: "ZÄHLENWENN",
+        want: (c) => zaehle(c, "B", (v) => String(v).toLowerCase() === "kletterwald"),
+        hint: () => T("Bereich B2:B9, Kriterium <code>\"Kletterwald\"</code> – Text in Anführungszeichen.") },
+      { cell: "E3", q: "Wie viele brauchen mindestens 20 Minuten zur Schule?", fn: /(ZÄHLENWENN|COUNTIF)\(/, fnName: "ZÄHLENWENN",
+        want: (c) => zaehle(c, "C", (v) => v >= 20),
+        hint: (c, v) => T(v === zaehle(c, "C", (x) => x > 20)
+          ? "Fast: Elif und Hamza brauchen genau 20 Minuten. „mindestens“ heißt: 20 zählt mit → <code>\"&gt;=20\"</code>."
+          : "Bereich C2:C9, Vergleich in Anführungszeichen: <code>\"&gt;=20\"</code>.") },
+      { cell: "E4", q: "Wie viele brauchen weniger als 10 Minuten?", fn: /(ZÄHLENWENN|COUNTIF)\(/, fnName: "ZÄHLENWENN",
+        want: (c) => zaehle(c, "C", (v) => v < 10),
+        hint: () => T("weniger als 10 → <code>\"&lt;10\"</code>, Bereich C2:C9.") },
     ],
-    done: "🏆 Alles gezählt! 4 mit Hausaufgabe, 4 mit mindestens 15 Punkten, 17 € Spenden.",
+    done: "🏆 Alles gezählt! 4 für den Kletterwald, 4 mit mindestens 20 Minuten, 2 unter 10 Minuten. Weiter mit Teil 2 ↓",
+    onDone: () => {
+      if (teil1) return;
+      teil1 = true;
+      const t2 = document.getElementById("teil2");
+      t2.hidden = false;
+      t2.scrollIntoView({ behavior: "smooth", block: "start" });
+    },
   });
 
-  /* 5 · Quiz */
-  quiz(document.getElementById("quiz"), [
-    { q: "Was zählt <code>=ZÄHLENWENN(B2:B9;\"ja\")</code>?",
-      options: ["Wie oft „ja“ in B2:B9 steht", "Ob in B2 „ja“ steht", "Alle Zellen in B2:B9"], right: 0,
-      why: "ZÄHLENWENN geht den ganzen Bereich durch und zählt die Treffer." },
-    { q: "Welche Formel zählt alle Noten ab 5?",
-      options: ["<code>=ZÄHLENWENN(B2:B9;&gt;=5)</code>", "<code>=ZÄHLENWENN(B2:B9;\"&gt;=5\")</code>", "<code>=ZÄHLENWENN(\"B2:B9\";5)</code>"], right: 1,
-      why: "Bei ZÄHLENWENN steht der Vergleich in Anführungszeichen." },
-    { q: "Du füllst <code>=ZÄHLENWENN(B4:B23;D5)</code> nach unten aus. Was fehlt?",
-      options: ["Ein $ beim Bereich: $B$4:$B$23", "Ein $ bei D5", "Anführungszeichen um D5"], right: 0,
-      why: "Der Bereich soll gleich bleiben, das Kriterium D5 soll mitwandern." },
-    { q: "Was addiert <code>=SUMMEWENN(B5:B12;\"Essen\";C5:C12)</code>?",
-      options: ["Alle Beträge in C", "Nur die Beträge, bei denen in B „Essen“ steht", "Wie oft „Essen“ vorkommt"], right: 1,
-      why: "Gesucht wird in B, addiert wird aus C." },
-  ]);
+  /* ---------- 4 · Training, Teil 2: Die Redaktion hat Wünsche ---------- */
+  const fb3 = document.getElementById("fb3");
+  const ERG = [4, 5, 2, 1];
+  const WAHL = [
+    ["titel", "🏷 Einfügen → Titel …"],
+    ["legende", "▭ Einfügen → Legende … → Haken bei „Anzeigen“ weg"],
+    ["zahlen", "🔢 Einfügen → Datenbeschriftungen … → Wert als Zahl"],
+    ["farbe", "🎨 Säule anklicken → Rechtsklick → Datenpunkt formatieren … → Fläche"],
+    ["kreis", "🔄 Rechtsklick → Diagrammtyp … → Kreis"],
+  ];
+  const WAS = {
+    titel: "Ein Titel sagt, worum es geht.",
+    legende: "Die Legende erklärt Farben.",
+    zahlen: "Datenbeschriftungen schreiben die Zahl an jede Säule.",
+    farbe: "So bekommt eine einzelne Säule eine eigene Farbe.",
+    kreis: "Ein Kreis zeigt Anteile von einem Ganzen.",
+  };
+  const FAELLE = [
+    { text: "Tim aus der Redaktion: „Was ist das überhaupt? Da steht nirgends, worum es geht.“", ok: "titel" },
+    { text: "Lea: „Was soll das Kästchen rechts mit ‚Stimmen‘? Das bringt nichts.“", ok: "legende" },
+    { text: "Tim: „Wie viele waren es genau? An der Achse kann ich das schlecht ablesen.“", ok: "zahlen" },
+    { text: "Lea: „Man sieht nicht sofort, wer gewonnen hat.“", ok: "farbe" },
+    { text: "Die Chefredakteurin: „Für die Zeitung will ich sehen, welcher Teil von allen Stimmen auf jeden Wunsch fällt.“", ok: "kreis" },
+  ];
+  const red = document.getElementById("redaktion");
+  red.innerHTML = '<p class="red-fall"></p><div class="chart-box red-chart"></div>' +
+    '<div class="red-wahl">' + WAHL.map(([k, l]) => `<button type="button" class="choice" data-k="${k}">${T(l)}</button>`).join("") + "</div>" +
+    '<div class="btn-row"><button type="button" class="btn red-weiter" hidden>' + T("Nächster Wunsch ▶") + "</button></div>";
+  const fallEl = red.querySelector(".red-fall"), chartEl = red.querySelector(".red-chart"), weiter = red.querySelector(".red-weiter");
+  const st = { titel: false, legende: true, zahlen: false, farbe: false, kreis: false };
+  const male = () => {
+    if (st.kreis) { C.render(chartEl, { type: "pie", title: T("Was wünscht ihr euch im Pausenverkauf?"), labels: WUENSCHE, values: ERG }); return; }
+    C.render(chartEl, { type: "bar", title: st.titel ? T("Was wünscht ihr euch im Pausenverkauf?") : "", labels: WUENSCHE, values: ERG,
+      legend: st.legende ? T("Stimmen") : "", valueLabels: st.zahlen,
+      colors: WUENSCHE.map((w) => (st.farbe && w === "Pizzaschnecke" ? ORANGE : undefined)) });
+  };
+  let f = 0, fertig = false;
+  const zeigeFall = () => {
+    fallEl.innerHTML = "<strong>" + T(`Wunsch ${f + 1} von ${FAELLE.length}`) + ":</strong> " + T(FAELLE[f].text);
+    red.querySelectorAll(".red-wahl .choice").forEach((b) => { b.disabled = false; b.classList.remove("right", "wrong"); });
+    weiter.hidden = true;
+    fb3.classList.remove("show");
+    male();
+  };
+  red.querySelector(".red-wahl").addEventListener("click", (ev) => {
+    const b = ev.target.closest(".choice");
+    if (!b || b.disabled) return;
+    const k = b.dataset.k, F = FAELLE[f];
+    if (k === F.ok) {
+      b.classList.add("right");
+      red.querySelectorAll(".red-wahl .choice").forEach((x) => { x.disabled = true; });
+      if (k === "legende") st.legende = false; else st[k] = true;
+      male();
+      const msg = T("✔ Genau!") + " " + T(k === "legende" ? "Bei nur einer Reihe gibt es keine Farben zu erklären – weg mit der Legende." : WAS[k]);
+      if (f < FAELLE.length - 1) { feedback(fb3, msg, "ok"); weiter.hidden = false; weiter.focus(); }
+      else {
+        feedback(fb3, msg + " " + T("Beim Kreis bleibt die Legende an – sie sagt, welche Farbe welcher Wunsch ist.") + "<br>" +
+          T("🏆 Alle Wünsche erfüllt! Du weißt, wie du ein Diagramm für andere fertig machst."), "ok");
+        if (!fertig) { fertig = true; Register.done("training"); }
+      }
+    } else {
+      b.classList.add("wrong");
+      b.disabled = true;
+      const schon = (k === "legende" && !st.legende) || (k !== "legende" && st[k]);
+      feedback(fb3, "✘ " + (schon ? T("Das ist schon erledigt.") : T(WAS[k]) + " " + T("Aber das wünscht sich die Redaktion gerade nicht.")) +
+        " " + T("Lies den Wunsch noch einmal."), "hint");
+    }
+  });
+  weiter.addEventListener("click", () => { f = Math.min(f + 1, FAELLE.length - 1); zeigeFall(); });
+  zeigeFall();
+
+  /* ---------- 5 · Kurz-Check ---------- */
+  const fragen = [
+    { q: "Was zählt <code>=ZÄHLENWENN(B2:B26;\"Wrap\")</code>?",
+      options: ["Wie oft „Wrap“ in B2 bis B26 steht", "Ob in B2 „Wrap“ steht", "Wie viele Zellen B2 bis B26 hat"], right: 0,
+      why: "ZÄHLENWENN geht den ganzen Bereich durch und zählt die Treffer.",
+      miss: [null, "Das wäre eine Frage für WENN. ZÄHLENWENN geht alle Zellen durch.", "Das macht ANZAHL2. ZÄHLENWENN zählt nur, was passt."] },
+    { q: "Welche Formel zählt, wie viele mindestens 4 Sterne geben?",
+      options: ["<code>=ZÄHLENWENN(B2:B21;\"&gt;=4\")</code>", "<code>=ZÄHLENWENN(B2:B21;&gt;=4)</code>", "<code>=ZÄHLENWENN(B2:B21;\"&gt;4\")</code>"], right: 0,
+      why: "Bei ZÄHLENWENN steht der Vergleich in Anführungszeichen. „mindestens“ heißt &gt;=.",
+      miss: [null, "Ohne Anführungszeichen meldet Calc einen Fehler.", "\"&gt;4\" heißt mehr als 4 – dann fehlt die 4."] },
+    { q: "Welche Formel zählt, wie viele genau 5 Sterne geben?",
+      options: ["<code>=ZÄHLENWENN(B2:B21;5)</code>", "<code>=ZÄHLENWENN(B2:B21;\"&gt;5\")</code>", "<code>=ZÄHLENWENN(5;B2:B21)</code>"], right: 0,
+      why: "Eine Zahl allein ist das Kriterium – ohne Anführungszeichen.",
+      miss: [null, "Mehr als 5 Sterne gibt es gar nicht.", "Erst kommt der Bereich, dann das Kriterium."] },
+    { q: "Du ziehst <code>=ZÄHLENWENN(B2:B13;D2)</code> nach unten. Was fehlt?",
+      options: ["$ beim Bereich: <code>$B$2:$B$13</code>", "$ bei D2", "Anführungszeichen um D2"], right: 0,
+      why: "Der Bereich soll gleich bleiben. D2 soll mitwandern – zu D3, D4 …",
+      miss: [null, "Dann zählt jede Zeile denselben Wunsch.", "Dann sucht Calc das Wort „D2“."] },
+    { q: "Ohne $ gezogen: In E5 steht <code>=ZÄHLENWENN(B5:B16;D5)</code>. Was ist das Problem?",
+      options: ["Die Zettel in B2 bis B4 werden nicht mitgezählt", "Calc zeigt #NAME?", "Nichts – das stimmt so"], right: 0,
+      why: "Der Bereich ist mitgerutscht. Oben fehlen Zettel – Calc zählt zu wenig.",
+      miss: [null, "Calc rechnet – nur falsch. Das merkt man an der Probe.", "Die ersten drei Zettel fehlen."] },
+    { q: "Wozu ist die Probe mit der SUMME der Stimmen?",
+      options: ["Sie muss gleich der Zahl der Zettel sein. Dann fehlt keiner.", "Sie zeigt den Gewinner.", "Sie macht das Diagramm."], right: 0,
+      why: "Jeder Zettel ist eine Stimme. Fehlt einer oder ist er falsch geschrieben, geht die Probe nicht auf.",
+      miss: [null, "Den Gewinner siehst du an der größten Zahl.", "Das Diagramm machst du mit Einfügen → Diagramm …"] },
+    { q: "Ein Zettel heißt „Pizza-Schnecke“. Was passiert?",
+      options: ["Er wird bei Pizzaschnecke nicht mitgezählt.", "Calc zählt ihn trotzdem.", "Calc zeigt einen Fehler."], right: 0,
+      why: "ZÄHLENWENN vergleicht genau. Nur Groß und klein ist egal.",
+      miss: [null, "Calc vergleicht Buchstabe für Buchstabe. Der Bindestrich stört.", "Calc rechnet – nur zählt es einen Zettel zu wenig."] },
+    { q: "Das Säulendiagramm hat rechts eine Legende mit „Stimmen“. Was tust du?",
+      options: ["Ausschalten – bei einer Reihe sagt sie nichts", "Größer machen", "Anlassen – eine Legende muss immer da sein"], right: 0,
+      why: "Die Legende erklärt Farben. Bei nur einer Farbe gibt es nichts zu erklären.",
+      miss: [null, "Größer wird sie nicht hilfreicher.", "Beim Kreis ja – bei einer Säulen-Reihe nicht."] },
+    { q: "Die Zahlen sollen direkt an den Säulen stehen. Wo findest du das?",
+      options: ["Einfügen → Datenbeschriftungen …", "Einfügen → Titel …", "Format → Zellen …"], right: 0,
+      why: "Erst Doppelklick aufs Diagramm. Dann Einfügen → Datenbeschriftungen … → Wert als Zahl.",
+      miss: [null, "Ein Titel steht über dem Diagramm, nicht an den Säulen.", "Das formatiert Zellen in der Tabelle, nicht das Diagramm."] },
+    { q: "Nur die Säule des Gewinners soll orange sein. Wie?",
+      options: ["Säule zweimal anklicken → Rechtsklick → Datenpunkt formatieren …", "Rechtsklick → Datenreihe formatieren …", "Die Zelle in der Tabelle orange färben"], right: 0,
+      why: "Ein Datenpunkt ist eine einzelne Säule. Die Datenreihe sind alle Säulen.",
+      miss: [null, "Dann werden alle Säulen orange.", "Die Zellfarbe ändert das Diagramm nicht."] },
+    { q: "Welcher Diagrammtyp zeigt, welcher Teil von allen Stimmen auf jeden Wunsch fällt?",
+      options: ["Kreis", "Linie", "Säule ohne Zahlen"], right: 0,
+      why: "Ein Kreis zeigt Anteile von einem Ganzen.",
+      miss: [null, "Eine Linie zeigt einen Verlauf über die Zeit.", "Säulen vergleichen – Anteile zeigt der Kreis."] },
+    { q: "Du willst wissen, wie viel Geld die Wraps eingebracht haben. Welche Funktion?",
+      options: ["SUMMEWENN", "ZÄHLENWENN", "ANZAHL"], right: 0,
+      why: "SUMMEWENN addiert die Beträge, bei denen das Kriterium passt.",
+      miss: [null, "ZÄHLENWENN sagt nur, wie oft Wrap verkauft wurde.", "ANZAHL zählt Zahlen – ohne Kriterium."] },
+  ];
+  // Kurz-Check: zufällige Runden aus allen Fragen
+  kurzCheck(document.getElementById("quiz"), fragen, { onDone: () => Register.done("check") });
+  Spiel(document.getElementById("spiel1"), { key: "w12", minuten: 5, nachfuellen: "check", after: "ueben", fragen });
+});
+</script>
+<script>
+/* 2 · Weißt du noch? – $-Anker, WENN-Vergleich, Diagramm markieren */
+document.addEventListener("DOMContentLoaded", () => {
+  Wdh(document.getElementById("wdh-box"), [
+    { type: "wahl", from: "aus Klasse 8", href: "../k8/05-absolute-bezuege.html",
+      q: "In C2 steht <code>=B2*$B$1</code>. Du ziehst C2 nach unten. Was steht in C3?",
+      options: ["<code>=B3*$B$1</code>", "<code>=B3*$B$2</code>", "<code>=B2*$B$1</code>"], right: 0,
+      why: "B2 wandert mit zu B3. $B$1 bleibt fest – dafür ist das $.",
+      miss: [null, "Mit $ bleibt B1 fest. Ohne $ würde es zu B2.", "Ohne $ wandert B2 beim Ziehen mit."] },
+    { type: "wahl", from: "aus Lektion 3", href: "../k9/03-wenn.html",
+      q: "Welche Formel prüft, ob in B2 mindestens 4 steht?",
+      options: ["<code>=WENN(B2&gt;=4;\"gut\";\"\")</code>", "<code>=WENN(B2=&gt;4;\"gut\";\"\")</code>", "<code>=WENN(\"B2&gt;=4\";\"gut\";\"\")</code>"], right: 0,
+      why: "Bei WENN steht der Vergleich ohne Anführungszeichen, und es heißt &gt;=, nicht =&gt;. Heute lernst du: Bei ZÄHLENWENN ist es anders.",
+      miss: [null, "Erst das Größer-Zeichen, dann das Gleich: &gt;=.", "In Anführungszeichen ist es Text – WENN kann damit nicht vergleichen."] },
+    { type: "wahl", from: "aus Klasse 8", href: "../k8/06-diagramme.html",
+      q: "In D1:E5 stehen die Wünsche und die Stimmen. Was markierst du für ein Diagramm?",
+      options: ["D1 bis E5 – mit den Überschriften", "nur E2 bis E5", "die ganze Liste mit allen Zetteln"], right: 0,
+      why: "Mit den Überschriften weiß Calc, wie die Säulen heißen.",
+      miss: [null, "Dann fehlen die Namen unter den Säulen.", "Dann bekommt jeder Zettel eine Säule – das will niemand lesen."] },
+  ], { onDone: () => Register.done("wdh") });
+});
+</script>
+<script>
+/* Register erst bauen, wenn alle Übungen fertig aufgebaut sind */
+document.addEventListener("DOMContentLoaded", () => {
+  Register(document.getElementById("lernen"), { key: "w12", after: "ueben", nr: "WiK" });
 });
 </script>
 </body>
