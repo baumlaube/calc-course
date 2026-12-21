@@ -62,7 +62,6 @@
  "Prozente für die Zeitung: Anteil = Stimmen ÷ alle Stimmen, als % formatiert – wie in Lektion 2.": "Des pourcentages pour le journal : part = voix ÷ toutes les voix, en format % – comme dans la <a href=\"../k9/02-prozentrechnung.html\">leçon 2</a>.",
  "Eine Farbe für den Gewinner lenkt den Blick. Mach nicht jede Säule bunt – sonst fällt nichts auf.": "Une couleur pour le gagnant attire le regard. Ne mets pas toutes les colonnes en couleur – sinon rien ne ressort.",
  "SUMMEWENN zählt nicht, es addiert: =SUMMEWENN(B2:B16;\"Wrap\";C2:C16) addiert alle Beträge aus C, bei denen in B „Wrap“ steht. Das probierst du in der Expedition.": "<strong>SUMMEWENN</strong> (SOMME.SI) ne compte pas, il additionne : <code class=\"long\">=SUMMEWENN(B2:B16;\"Wrap\";C2:C16)</code> additionne tous les montants de C pour lesquels il y a « Wrap » dans B. Tu l'essaies dans l'expédition.",
- "4 Training 10 Min": "<span class=\"step-no\">4</span> Entraînement <span class=\"chip\">10 min</span>",
  "Teil 1: Die Zähl-Werkstatt": "Partie 1 : L'atelier du comptage",
  "💪 Die 9b plant den Wandertag. Schreib in jede gelbe Zelle eine Formel mit ZÄHLENWENN.": "💪 La 9b prépare la sortie de randonnée. Écris dans chaque cellule jaune une formule avec ZÄHLENWENN.",
  "Teil 2: Die Redaktion hat Wünsche": "Partie 2 : La rédaction a des souhaits",
@@ -195,13 +194,11 @@
  "Tim: „Wie viele waren es genau? An der Achse kann ich das schlecht ablesen.“": "Tim : « Combien exactement ? Sur l'axe, je n'arrive pas bien à lire. »",
  "Lea: „Man sieht nicht sofort, wer gewonnen hat.“": "Lea : « On ne voit pas tout de suite qui a gagné. »",
  "Die Chefredakteurin: „Für die Zeitung will ich sehen, welcher Teil von allen Stimmen auf jeden Wunsch fällt.“": "La rédactrice en chef : « Pour le journal, je veux voir quelle part de toutes les voix va à chaque souhait. »",
- "Wunsch {} von {}": "Souhait {} sur {}",
  "Bei nur einer Reihe gibt es keine Farben zu erklären – weg mit der Legende.": "Avec une seule série, il n'y a pas de couleurs à expliquer – enlève la légende.",
  "Beim Kreis bleibt die Legende an – sie sagt, welche Farbe welcher Wunsch ist.": "Avec le graphique en secteurs, la légende reste – elle dit quelle couleur est quel souhait.",
  "🏆 Alle Wünsche erfüllt! Du weißt, wie du ein Diagramm für andere fertig machst.": "🏆 Tous les souhaits sont réalisés ! Tu sais comment finir un graphique pour les autres.",
  "Das ist schon erledigt.": "C'est déjà fait.",
  "Aber das wünscht sich die Redaktion gerade nicht.": "Mais ce n'est pas ce que la rédaction veut maintenant.",
- "Lies den Wunsch noch einmal.": "Relis le souhait.",
  "In C2 steht =B2*$B$1. Du ziehst C2 nach unten. Was steht in C3?": "En C2, il y a <code>=B2*$B$1</code>. Tu tires C2 vers le bas. Qu'y a-t-il en C3 ?",
  "B2 wandert mit zu B3. $B$1 bleibt fest – dafür ist das $.": "B2 se déplace vers B3. $B$1 reste fixe – c'est à ça que sert le $.",
  "Mit $ bleibt B1 fest. Ohne $ würde es zu B2.": "Avec $, B1 reste fixe. Sans $, il deviendrait B2.",
@@ -215,6 +212,5 @@
  "nur E2 bis E5": "seulement E2 à E5",
  "die ganze Liste mit allen Zetteln": "toute la liste avec tous les papiers",
  "Mit den Überschriften weiß Calc, wie die Säulen heißen.": "Avec les titres, Calc sait comment s'appellent les colonnes.",
- "Dann bekommt jeder Zettel eine Säule – das will niemand lesen.": "Alors chaque papier reçoit une colonne – personne ne veut lire ça.",
- "Nächster Wunsch ▶": "Souhait suivant ▶"
+ "Dann bekommt jeder Zettel eine Säule – das will niemand lesen.": "Alors chaque papier reçoit une colonne – personne ne veut lire ça."
 }

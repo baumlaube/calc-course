@@ -62,7 +62,6 @@
  "Prozente für die Zeitung: Anteil = Stimmen ÷ alle Stimmen, als % formatiert – wie in Lektion 2.": "درصد برای روزنامه: سهم = رأی‌ها ÷ همهٔ رأی‌ها، با قالب % – مثل <a href=\"../k9/02-prozentrechnung.html\">درس ‏2</a>.",
  "Eine Farbe für den Gewinner lenkt den Blick. Mach nicht jede Säule bunt – sonst fällt nichts auf.": "یک رنگ برای برنده چشم را می‌کشد. همهٔ ستون‌ها را رنگی نکن – وگرنه هیچ چیز دیده نمی‌شود.",
  "SUMMEWENN zählt nicht, es addiert: =SUMMEWENN(B2:B16;\"Wrap\";C2:C16) addiert alle Beträge aus C, bei denen in B „Wrap“ steht. Das probierst du in der Expedition.": "<strong>SUMMEWENN</strong> نمی‌شمارد، جمع می‌زند: ‏<code class=\"long\">=SUMMEWENN(B2:B16;\"Wrap\";C2:C16)</code> همهٔ مبلغ‌های ستون C را جمع می‌زند که در B کنارشان «Wrap» نوشته شده. این را در اکتشاف امتحان می‌کنی.",
- "4 Training 10 Min": "<span class=\"step-no\">4</span> تمرین <span class=\"chip\">10 دقیقه</span>",
  "Teil 1: Die Zähl-Werkstatt": "بخش ‏1: کارگاه شمارش",
  "💪 Die 9b plant den Wandertag. Schreib in jede gelbe Zelle eine Formel mit ZÄHLENWENN.": "💪 کلاس ‏9b روز گردش را برنامه‌ریزی می‌کند. در هر خانهٔ زرد یک فرمول با ZÄHLENWENN بنویس.",
  "Teil 2: Die Redaktion hat Wünsche": "بخش ‏2: تحریریه خواسته‌هایی دارد",
@@ -195,13 +194,11 @@
  "Tim: „Wie viele waren es genau? An der Achse kann ich das schlecht ablesen.“": "Tim: «دقیقاً چند تا بود؟ از روی محور سخت می‌توانم بخوانم.»",
  "Lea: „Man sieht nicht sofort, wer gewonnen hat.“": "Lea: «آدم فوری نمی‌بیند چه کسی برنده شده.»",
  "Die Chefredakteurin: „Für die Zeitung will ich sehen, welcher Teil von allen Stimmen auf jeden Wunsch fällt.“": "سردبیر: «برای روزنامه می‌خواهم ببینم چه بخشی از همهٔ رأی‌ها به هر خواسته می‌رسد.»",
- "Wunsch {} von {}": "خواستهٔ ‏{} از ‏{}",
  "Bei nur einer Reihe gibt es keine Farben zu erklären – weg mit der Legende.": "وقتی فقط یک سری هست، رنگی برای توضیح نیست – راهنما را بردار.",
  "Beim Kreis bleibt die Legende an – sie sagt, welche Farbe welcher Wunsch ist.": "در نمودار دایره‌ای راهنما می‌ماند – می‌گوید کدام رنگ کدام خواسته است.",
  "🏆 Alle Wünsche erfüllt! Du weißt, wie du ein Diagramm für andere fertig machst.": "🏆 همهٔ خواسته‌ها انجام شد! می‌دانی چطور یک نمودار را برای دیگران آماده کنی.",
  "Das ist schon erledigt.": "این قبلاً انجام شده.",
  "Aber das wünscht sich die Redaktion gerade nicht.": "ولی تحریریه الان این را نمی‌خواهد.",
- "Lies den Wunsch noch einmal.": "خواسته را یک بار دیگر بخوان.",
  "In C2 steht =B2*$B$1. Du ziehst C2 nach unten. Was steht in C3?": "در C2 نوشته ‏<code>=B2*$B$1</code>. خانهٔ C2 را به پایین می‌کشی. در C3 چه نوشته می‌شود؟",
  "B2 wandert mit zu B3. $B$1 bleibt fest – dafür ist das $.": "B2 با آن به B3 می‌رود. $B$1 ثابت می‌ماند – $ برای همین است.",
  "Mit $ bleibt B1 fest. Ohne $ würde es zu B2.": "با $، خانهٔ B1 ثابت می‌ماند. بدون $ به B2 تبدیل می‌شد.",
@@ -215,6 +212,5 @@
  "nur E2 bis E5": "فقط E2 تا E5",
  "die ganze Liste mit allen Zetteln": "کل فهرست با همهٔ کاغذها",
  "Mit den Überschriften weiß Calc, wie die Säulen heißen.": "با عنوان‌ها Calc می‌داند اسم ستون‌ها چیست.",
- "Dann bekommt jeder Zettel eine Säule – das will niemand lesen.": "آن‌وقت هر کاغذ یک ستون می‌گیرد – کسی نمی‌خواهد این را بخواند.",
- "Nächster Wunsch ▶": "خواستهٔ بعدی ▶"
+ "Dann bekommt jeder Zettel eine Säule – das will niemand lesen.": "آن‌وقت هر کاغذ یک ستون می‌گیرد – کسی نمی‌خواهد این را بخواند."
 }

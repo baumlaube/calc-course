@@ -62,7 +62,6 @@
  "Prozente für die Zeitung: Anteil = Stimmen ÷ alle Stimmen, als % formatiert – wie in Lektion 2.": "Phần trăm cho báo: tỉ lệ = số phiếu ÷ tất cả phiếu, định dạng thành % – như trong <a href=\"../k9/02-prozentrechnung.html\">bài 2</a>.",
  "Eine Farbe für den Gewinner lenkt den Blick. Mach nicht jede Säule bunt – sonst fällt nichts auf.": "Một màu riêng cho món thắng sẽ thu hút ánh nhìn. Đừng tô màu mọi cột – nếu không thì chẳng có gì nổi bật.",
  "SUMMEWENN zählt nicht, es addiert: =SUMMEWENN(B2:B16;\"Wrap\";C2:C16) addiert alle Beträge aus C, bei denen in B „Wrap“ steht. Das probierst du in der Expedition.": "<strong>SUMMEWENN</strong> (TỔNG NẾU) không đếm, mà cộng: <code class=\"long\">=SUMMEWENN(B2:B16;\"Wrap\";C2:C16)</code> cộng tất cả số tiền ở cột C mà ở cột B có „Wrap“. Bạn thử điều này trong Expedition (phần khám phá).",
- "4 Training 10 Min": "<span class=\"step-no\">4</span> Luyện tập <span class=\"chip\">10 phút</span>",
  "Teil 1: Die Zähl-Werkstatt": "Phần 1: Xưởng đếm",
  "💪 Die 9b plant den Wandertag. Schreib in jede gelbe Zelle eine Formel mit ZÄHLENWENN.": "💪 Lớp 9b lên kế hoạch cho ngày dã ngoại. Viết vào mỗi ô màu vàng một công thức với ZÄHLENWENN.",
  "Teil 2: Die Redaktion hat Wünsche": "Phần 2: Ban biên tập có yêu cầu",
@@ -195,13 +194,11 @@
  "Tim: „Wie viele waren es genau? An der Achse kann ich das schlecht ablesen.“": "Tim: „Chính xác là bao nhiêu? Nhìn trục thì mình khó đọc ra.“",
  "Lea: „Man sieht nicht sofort, wer gewonnen hat.“": "Lea: „Không nhìn ra ngay ai thắng.“",
  "Die Chefredakteurin: „Für die Zeitung will ich sehen, welcher Teil von allen Stimmen auf jeden Wunsch fällt.“": "Chị tổng biên tập: „Cho báo, mình muốn thấy mỗi mong muốn chiếm phần nào trong tất cả các phiếu.“",
- "Wunsch {} von {}": "Yêu cầu {} trên {}",
  "Bei nur einer Reihe gibt es keine Farben zu erklären – weg mit der Legende.": "Khi chỉ có một dãy thì không có màu nào để giải thích – bỏ chú giải đi.",
  "Beim Kreis bleibt die Legende an – sie sagt, welche Farbe welcher Wunsch ist.": "Ở biểu đồ tròn thì giữ chú giải – nó cho biết màu nào là mong muốn nào.",
  "🏆 Alle Wünsche erfüllt! Du weißt, wie du ein Diagramm für andere fertig machst.": "🏆 Mọi yêu cầu đều đã xong! Bạn biết cách hoàn thiện một biểu đồ cho người khác.",
  "Das ist schon erledigt.": "Việc này đã xong rồi.",
  "Aber das wünscht sich die Redaktion gerade nicht.": "Nhưng ban biên tập đang không yêu cầu điều đó.",
- "Lies den Wunsch noch einmal.": "Đọc lại yêu cầu một lần nữa.",
  "In C2 steht =B2*$B$1. Du ziehst C2 nach unten. Was steht in C3?": "Trong C2 là <code>=B2*$B$1</code>. Bạn kéo C2 xuống dưới. Trong C3 là gì?",
  "B2 wandert mit zu B3. $B$1 bleibt fest – dafür ist das $.": "B2 đi theo thành B3. $B$1 giữ cố định – $ dùng để làm việc đó.",
  "Mit $ bleibt B1 fest. Ohne $ würde es zu B2.": "Có $ thì B1 giữ cố định. Không có $ thì nó sẽ thành B2.",
@@ -215,6 +212,5 @@
  "nur E2 bis E5": "chỉ E2 đến E5",
  "die ganze Liste mit allen Zetteln": "cả danh sách với tất cả tờ phiếu",
  "Mit den Überschriften weiß Calc, wie die Säulen heißen.": "Có tiêu đề thì Calc biết các cột tên là gì.",
- "Dann bekommt jeder Zettel eine Säule – das will niemand lesen.": "Khi đó mỗi tờ phiếu có một cột – chẳng ai muốn đọc như vậy.",
- "Nächster Wunsch ▶": "Yêu cầu tiếp theo ▶"
+ "Dann bekommt jeder Zettel eine Säule – das will niemand lesen.": "Khi đó mỗi tờ phiếu có một cột – chẳng ai muốn đọc như vậy."
 }

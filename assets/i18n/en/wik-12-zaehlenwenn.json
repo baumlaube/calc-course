@@ -62,7 +62,6 @@
  "Prozente für die Zeitung: Anteil = Stimmen ÷ alle Stimmen, als % formatiert – wie in Lektion 2.": "Percentages for the newspaper: share = votes ÷ all votes, formatted as % – like in <a href=\"../k9/02-prozentrechnung.html\">Lesson 2</a>.",
  "Eine Farbe für den Gewinner lenkt den Blick. Mach nicht jede Säule bunt – sonst fällt nichts auf.": "One colour for the winner catches the eye. Don't make every column colourful – then nothing stands out.",
  "SUMMEWENN zählt nicht, es addiert: =SUMMEWENN(B2:B16;\"Wrap\";C2:C16) addiert alle Beträge aus C, bei denen in B „Wrap“ steht. Das probierst du in der Expedition.": "<strong>SUMMEWENN</strong> (SUMIF) does not count, it adds: <code class=\"long\">=SUMMEWENN(B2:B16;\"Wrap\";C2:C16)</code> adds all amounts from C where B says „Wrap“. You try this in the expedition.",
- "4 Training 10 Min": "<span class=\"step-no\">4</span> Training <span class=\"chip\">10 min</span>",
  "Teil 1: Die Zähl-Werkstatt": "Part 1: The counting workshop",
  "💪 Die 9b plant den Wandertag. Schreib in jede gelbe Zelle eine Formel mit ZÄHLENWENN.": "💪 Class 9b is planning the hiking day. Write a formula with ZÄHLENWENN in every yellow cell.",
  "Teil 2: Die Redaktion hat Wünsche": "Part 2: The editors have wishes",
@@ -195,13 +194,11 @@
  "Tim: „Wie viele waren es genau? An der Achse kann ich das schlecht ablesen.“": "Tim: “How many were there exactly? It's hard to read that off the axis.”",
  "Lea: „Man sieht nicht sofort, wer gewonnen hat.“": "Lea: “You can't see straight away who won.”",
  "Die Chefredakteurin: „Für die Zeitung will ich sehen, welcher Teil von allen Stimmen auf jeden Wunsch fällt.“": "The editor-in-chief: “For the newspaper I want to see what part of all votes goes to each wish.”",
- "Wunsch {} von {}": "Request {} of {}",
  "Bei nur einer Reihe gibt es keine Farben zu erklären – weg mit der Legende.": "With only one row there are no colours to explain – away with the legend.",
  "Beim Kreis bleibt die Legende an – sie sagt, welche Farbe welcher Wunsch ist.": "With a pie chart the legend stays on – it says which colour is which wish.",
  "🏆 Alle Wünsche erfüllt! Du weißt, wie du ein Diagramm für andere fertig machst.": "🏆 All requests done! You know how to finish a chart for others.",
  "Das ist schon erledigt.": "That is already done.",
  "Aber das wünscht sich die Redaktion gerade nicht.": "But that is not what the editors want right now.",
- "Lies den Wunsch noch einmal.": "Read the wish again.",
  "In C2 steht =B2*$B$1. Du ziehst C2 nach unten. Was steht in C3?": "C2 contains <code>=B2*$B$1</code>. You drag C2 down. What is in C3?",
  "B2 wandert mit zu B3. $B$1 bleibt fest – dafür ist das $.": "B2 moves along to B3. $B$1 stays fixed – that is what the $ is for.",
  "Mit $ bleibt B1 fest. Ohne $ würde es zu B2.": "With $ B1 stays fixed. Without $ it would become B2.",
@@ -215,6 +212,5 @@
  "nur E2 bis E5": "only E2 to E5",
  "die ganze Liste mit allen Zetteln": "the whole list with all slips",
  "Mit den Überschriften weiß Calc, wie die Säulen heißen.": "With the headings Calc knows what the columns are called.",
- "Dann bekommt jeder Zettel eine Säule – das will niemand lesen.": "Then every slip gets its own column – nobody wants to read that.",
- "Nächster Wunsch ▶": "Next request ▶"
+ "Dann bekommt jeder Zettel eine Säule – das will niemand lesen.": "Then every slip gets its own column – nobody wants to read that."
 }

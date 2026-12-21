@@ -62,7 +62,6 @@
  "Prozente für die Zeitung: Anteil = Stimmen ÷ alle Stimmen, als % formatiert – wie in Lektion 2.": "نسب مئوية للجريدة: الحصة = الأصوات ÷ كل الأصوات، بتنسيق % – كما في <a href=\"../k9/02-prozentrechnung.html\">الدرس 2</a>.",
  "Eine Farbe für den Gewinner lenkt den Blick. Mach nicht jede Säule bunt – sonst fällt nichts auf.": "لون خاص للفائز يجذب النظر. لا تلوّن كل عمود بلون مختلف – وإلا فلن يلفت شيء الانتباه.",
  "SUMMEWENN zählt nicht, es addiert: =SUMMEWENN(B2:B16;\"Wrap\";C2:C16) addiert alle Beträge aus C, bei denen in B „Wrap“ steht. Das probierst du in der Expedition.": "<strong>SUMMEWENN</strong> لا تعدّ، بل تجمع: ‏<code class=\"long\">=SUMMEWENN(B2:B16;\"Wrap\";C2:C16)</code> تجمع كل المبالغ من C التي يوجد بجانبها في B „Wrap“. هذا تجرّبه في الرحلة الاستكشافية.",
- "4 Training 10 Min": "<span class=\"step-no\">4</span> تدريب <span class=\"chip\">10 د</span>",
  "Teil 1: Die Zähl-Werkstatt": "الجزء 1: ورشة العدّ",
  "💪 Die 9b plant den Wandertag. Schreib in jede gelbe Zelle eine Formel mit ZÄHLENWENN.": "💪 الصف 9b يخطط ليوم الرحلة. اكتب في كل خلية صفراء صيغة فيها ZÄHLENWENN.",
  "Teil 2: Die Redaktion hat Wünsche": "الجزء 2: لهيئة التحرير رغبات",
@@ -195,13 +194,11 @@
  "Tim: „Wie viele waren es genau? An der Achse kann ich das schlecht ablesen.“": "Tim: „كم كانوا بالضبط؟ من المحور يصعب عليّ قراءة ذلك.“",
  "Lea: „Man sieht nicht sofort, wer gewonnen hat.“": "Lea: „لا يرى المرء فورًا من فاز.“",
  "Die Chefredakteurin: „Für die Zeitung will ich sehen, welcher Teil von allen Stimmen auf jeden Wunsch fällt.“": "رئيسة التحرير: „للجريدة أريد أن أرى أيّ جزء من كل الأصوات يذهب لكل رغبة.“",
- "Wunsch {} von {}": "الرغبة {} من {}",
  "Bei nur einer Reihe gibt es keine Farben zu erklären – weg mit der Legende.": "مع سلسلة واحدة فقط لا توجد ألوان تحتاج إلى شرح – احذف وسيلة الإيضاح.",
  "Beim Kreis bleibt die Legende an – sie sagt, welche Farbe welcher Wunsch ist.": "في الرسم الدائري تبقى وسيلة الإيضاح – فهي تقول أيّ لون لأيّ رغبة.",
  "🏆 Alle Wünsche erfüllt! Du weißt, wie du ein Diagramm für andere fertig machst.": "🏆 تحقّقت كل الرغبات! أنت تعرف كيف تُجهّز رسمًا بيانيًا للآخرين.",
  "Das ist schon erledigt.": "هذا تمّ من قبل.",
  "Aber das wünscht sich die Redaktion gerade nicht.": "لكن هيئة التحرير لا تطلب هذا الآن.",
- "Lies den Wunsch noch einmal.": "اقرأ الرغبة مرة أخرى.",
  "In C2 steht =B2*$B$1. Du ziehst C2 nach unten. Was steht in C3?": "في C2 توجد ‏<code>=B2*$B$1</code>. تسحب C2 إلى الأسفل. ماذا يوجد في C3؟",
  "B2 wandert mit zu B3. $B$1 bleibt fest – dafür ist das $.": "B2 تتحرك معها إلى B3. ‏$B$1 تبقى ثابتة – لهذا وُجدت $.",
  "Mit $ bleibt B1 fest. Ohne $ würde es zu B2.": "مع $ تبقى B1 ثابتة. بدون $ تصبح B2.",
@@ -215,6 +212,5 @@
  "nur E2 bis E5": "فقط من E2 إلى E5",
  "die ganze Liste mit allen Zetteln": "القائمة كلها مع كل الأوراق",
  "Mit den Überschriften weiß Calc, wie die Säulen heißen.": "مع العناوين يعرف Calc أسماء الأعمدة.",
- "Dann bekommt jeder Zettel eine Säule – das will niemand lesen.": "عندها تحصل كل ورقة على عمود – ولا أحد يريد قراءة ذلك.",
- "Nächster Wunsch ▶": "الرغبة التالية ▶"
+ "Dann bekommt jeder Zettel eine Säule – das will niemand lesen.": "عندها تحصل كل ورقة على عمود – ولا أحد يريد قراءة ذلك."
 }

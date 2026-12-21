@@ -62,7 +62,6 @@
  "Prozente für die Zeitung: Anteil = Stimmen ÷ alle Stimmen, als % formatiert – wie in Lektion 2.": "Проценты для газеты: доля = голоса ÷ все голоса, в формате % – как в <a href=\"../k9/02-prozentrechnung.html\">уроке 2</a>.",
  "Eine Farbe für den Gewinner lenkt den Blick. Mach nicht jede Säule bunt – sonst fällt nichts auf.": "Один цвет для победителя привлекает взгляд. Не делай все столбцы цветными – иначе ничего не бросается в глаза.",
  "SUMMEWENN zählt nicht, es addiert: =SUMMEWENN(B2:B16;\"Wrap\";C2:C16) addiert alle Beträge aus C, bei denen in B „Wrap“ steht. Das probierst du in der Expedition.": "<strong>SUMMEWENN</strong> не считает, а складывает: <code class=\"long\">=SUMMEWENN(B2:B16;\"Wrap\";C2:C16)</code> складывает все суммы из C, у которых в B стоит «Wrap». Это ты попробуешь в экспедиции.",
- "4 Training 10 Min": "<span class=\"step-no\">4</span> Тренировка <span class=\"chip\">10 мин</span>",
  "Teil 1: Die Zähl-Werkstatt": "Часть 1: Мастерская подсчёта",
  "💪 Die 9b plant den Wandertag. Schreib in jede gelbe Zelle eine Formel mit ZÄHLENWENN.": "💪 9b планирует день похода. Напиши в каждую жёлтую ячейку формулу с ZÄHLENWENN.",
  "Teil 2: Die Redaktion hat Wünsche": "Часть 2: У редакции есть пожелания",
@@ -195,13 +194,11 @@
  "Tim: „Wie viele waren es genau? An der Achse kann ich das schlecht ablesen.“": "Tim: «Сколько их было точно? По оси мне трудно это прочитать.»",
  "Lea: „Man sieht nicht sofort, wer gewonnen hat.“": "Lea: «Не видно сразу, кто победил.»",
  "Die Chefredakteurin: „Für die Zeitung will ich sehen, welcher Teil von allen Stimmen auf jeden Wunsch fällt.“": "Главный редактор: «Для газеты я хочу видеть, какая часть всех голосов приходится на каждое пожелание.»",
- "Wunsch {} von {}": "Пожелание {} из {}",
  "Bei nur einer Reihe gibt es keine Farben zu erklären – weg mit der Legende.": "При одном ряде нет цветов, которые надо объяснять, – легенду убираем.",
  "Beim Kreis bleibt die Legende an – sie sagt, welche Farbe welcher Wunsch ist.": "У круговой диаграммы легенда остаётся – она говорит, какой цвет какому пожеланию соответствует.",
  "🏆 Alle Wünsche erfüllt! Du weißt, wie du ein Diagramm für andere fertig machst.": "🏆 Все пожелания выполнены! Ты знаешь, как довести диаграмму до готовности для других.",
  "Das ist schon erledigt.": "Это уже сделано.",
  "Aber das wünscht sich die Redaktion gerade nicht.": "Но сейчас редакция хочет не этого.",
- "Lies den Wunsch noch einmal.": "Прочитай пожелание ещё раз.",
  "In C2 steht =B2*$B$1. Du ziehst C2 nach unten. Was steht in C3?": "В C2 стоит <code>=B2*$B$1</code>. Ты протягиваешь C2 вниз. Что стоит в C3?",
  "B2 wandert mit zu B3. $B$1 bleibt fest – dafür ist das $.": "B2 сдвигается на B3. $B$1 остаётся на месте – для этого и нужен $.",
  "Mit $ bleibt B1 fest. Ohne $ würde es zu B2.": "С $ B1 остаётся на месте. Без $ она стала бы B2.",
@@ -215,6 +212,5 @@
  "nur E2 bis E5": "только от E2 до E5",
  "die ganze Liste mit allen Zetteln": "весь список со всеми записками",
  "Mit den Überschriften weiß Calc, wie die Säulen heißen.": "С заголовками Calc знает, как называются столбцы.",
- "Dann bekommt jeder Zettel eine Säule – das will niemand lesen.": "Тогда каждая записка получит свой столбец – это никто не захочет читать.",
- "Nächster Wunsch ▶": "Следующее пожелание ▶"
+ "Dann bekommt jeder Zettel eine Säule – das will niemand lesen.": "Тогда каждая записка получит свой столбец – это никто не захочет читать."
 }

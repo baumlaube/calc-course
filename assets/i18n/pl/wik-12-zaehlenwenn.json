@@ -62,7 +62,6 @@
  "Prozente für die Zeitung: Anteil = Stimmen ÷ alle Stimmen, als % formatiert – wie in Lektion 2.": "Procenty do gazetki: udział = głosy ÷ wszystkie głosy, sformatowane jako % – jak w <a href=\"../k9/02-prozentrechnung.html\">lekcji 2</a>.",
  "Eine Farbe für den Gewinner lenkt den Blick. Mach nicht jede Säule bunt – sonst fällt nichts auf.": "Jeden kolor dla zwycięzcy przyciąga wzrok. Nie koloruj każdej kolumny – wtedy nic się nie wyróżnia.",
  "SUMMEWENN zählt nicht, es addiert: =SUMMEWENN(B2:B16;\"Wrap\";C2:C16) addiert alle Beträge aus C, bei denen in B „Wrap“ steht. Das probierst du in der Expedition.": "<strong>SUMMEWENN</strong> nie liczy sztuk, tylko dodaje: <code class=\"long\">=SUMMEWENN(B2:B16;\"Wrap\";C2:C16)</code> dodaje wszystkie kwoty z C, przy których w B jest „Wrap”. Wypróbujesz to w ekspedycji.",
- "4 Training 10 Min": "<span class=\"step-no\">4</span> Trening <span class=\"chip\">10 min</span>",
  "Teil 1: Die Zähl-Werkstatt": "Część 1: Warsztat liczenia",
  "💪 Die 9b plant den Wandertag. Schreib in jede gelbe Zelle eine Formel mit ZÄHLENWENN.": "💪 Klasa 9b planuje dzień wycieczki. Wpisz w każdą żółtą komórkę formułę z ZÄHLENWENN.",
  "Teil 2: Die Redaktion hat Wünsche": "Część 2: Redakcja ma życzenia",
@@ -195,13 +194,11 @@
  "Tim: „Wie viele waren es genau? An der Achse kann ich das schlecht ablesen.“": "Tim: „Ile ich było dokładnie? Na osi trudno to odczytać.”",
  "Lea: „Man sieht nicht sofort, wer gewonnen hat.“": "Lea: „Nie widać od razu, kto wygrał.”",
  "Die Chefredakteurin: „Für die Zeitung will ich sehen, welcher Teil von allen Stimmen auf jeden Wunsch fällt.“": "Redaktor naczelna: „Do gazetki chcę widzieć, jaka część wszystkich głosów przypada na każde życzenie.”",
- "Wunsch {} von {}": "Życzenie {} z {}",
  "Bei nur einer Reihe gibt es keine Farben zu erklären – weg mit der Legende.": "Przy tylko jednej serii nie ma kolorów do wyjaśnienia – precz z legendą.",
  "Beim Kreis bleibt die Legende an – sie sagt, welche Farbe welcher Wunsch ist.": "Przy wykresie kołowym legenda zostaje – mówi, jaki kolor to jakie życzenie.",
  "🏆 Alle Wünsche erfüllt! Du weißt, wie du ein Diagramm für andere fertig machst.": "🏆 Wszystkie życzenia spełnione! Wiesz, jak przygotować wykres dla innych.",
  "Das ist schon erledigt.": "To jest już zrobione.",
  "Aber das wünscht sich die Redaktion gerade nicht.": "Ale tego redakcja teraz nie chce.",
- "Lies den Wunsch noch einmal.": "Przeczytaj życzenie jeszcze raz.",
  "In C2 steht =B2*$B$1. Du ziehst C2 nach unten. Was steht in C3?": "W C2 jest <code>=B2*$B$1</code>. Przeciągasz C2 w dół. Co jest w C3?",
  "B2 wandert mit zu B3. $B$1 bleibt fest – dafür ist das $.": "B2 przesuwa się do B3. $B$1 zostaje stałe – po to jest $.",
  "Mit $ bleibt B1 fest. Ohne $ würde es zu B2.": "Z $ B1 zostaje stałe. Bez $ zmieniłoby się w B2.",
@@ -215,6 +212,5 @@
  "nur E2 bis E5": "tylko E2 do E5",
  "die ganze Liste mit allen Zetteln": "całą listę ze wszystkimi karteczkami",
  "Mit den Überschriften weiß Calc, wie die Säulen heißen.": "Z nagłówkami Calc wie, jak nazywają się kolumny.",
- "Dann bekommt jeder Zettel eine Säule – das will niemand lesen.": "Wtedy każda karteczka dostaje kolumnę – tego nikt nie chce czytać.",
- "Nächster Wunsch ▶": "Następne życzenie ▶"
+ "Dann bekommt jeder Zettel eine Säule – das will niemand lesen.": "Wtedy każda karteczka dostaje kolumnę – tego nikt nie chce czytać."
 }
