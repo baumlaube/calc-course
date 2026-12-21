@@ -332,7 +332,7 @@ document.addEventListener("DOMContentLoaded", () => {
         run: async (h) => { h.c.formeln(true); papier(p2, { formeln: true, koepfe: true, gitter: true, achtung: true }); } },
       { say: "Die Tabelle klebt oben links. Reiter <strong>Seite</strong> → Tabellenausrichtung: ☑ Horizontal ☑ Vertikal.", knopf: "✎ OK ▶",
         run: async (h) => { h.c.formeln(true); papier(p2, { formeln: true, koepfe: true, gitter: true }); } },
-      { say: "Fertig: Formeln mit Köpfen, in der Mitte vom Blatt. Leni speichert es als PDF: Datei → Exportieren als PDF. ✔",
+      { say: "Fertig: Formeln mit Köpfen, in der Mitte vom Blatt. Leni speichert es als PDF: Datei → Als PDF exportieren … ✔",
         run: async (h) => { h.c.formeln(true); papier(p2, { formeln: true, koepfe: true, gitter: true, h: true, v: true, achtung: true }); } },
     ],
     onDone: () => Register.done("erklaerung"),

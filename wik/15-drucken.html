@@ -3,16 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Drucken wie ein Profi · Calc-Kurs Zusatzmodul</title>
-<meta name="description" content="Zusatzmodul: Drucken wie ein Profi – Druckvorschau, Querformat, auf eine Seite anpassen, Kopfzeile, Wiederholungszeile, Druckbereich und PDF-Export.">
+<title>Drucken wie ein Profi · Calc-Kurs WiK</title>
+<meta name="description" content="WiK, Klasse 8: Eine Tabelle mit Diagramm sauber auf ein Blatt bringen – Druckvorschau, Druckbereich, Querformat, auf eine Seite verkleinern, Kopfzeile mit Name und Datum, Wiederholungszeilen und PDF-Export in LibreOffice Calc. Am Beispiel eines Preisvergleichs und der Klassenkasse.">
 <link rel="canonical" href="https://calc.herrseibert.de/wik/15-drucken.html">
 <!-- vorschau -->
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Calc-Kurs">
 <meta property="og:locale" content="de_DE">
 <meta property="og:url" content="https://calc.herrseibert.de/wik/15-drucken.html">
-<meta property="og:title" content="Drucken wie ein Profi · Calc-Kurs Zusatzmodul">
-<meta property="og:description" content="Zusatzmodul: Drucken wie ein Profi – Druckvorschau, Querformat, auf eine Seite anpassen, Kopfzeile, Wiederholungszeile, Druckbereich und PDF-Export.">
+<meta property="og:title" content="Drucken wie ein Profi · Calc-Kurs WiK">
+<meta property="og:description" content="WiK, Klasse 8: Eine Tabelle mit Diagramm sauber auf ein Blatt bringen – Druckvorschau, Druckbereich, Querformat, auf eine Seite verkleinern, Kopfzeile mit Name und Datum, Wiederholungszeilen und PDF-Export in LibreOffice Calc. Am Beispiel eines Preisvergleichs und der Klassenkasse.">
 <meta property="og:image" content="https://calc.herrseibert.de/vorschau.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -25,18 +25,43 @@
 <link rel="stylesheet" href="../assets/kurs.css?v=3bc8995d4e">
 <script src="../assets/i18n.js?v=070fe8f71f" data-page="wik-15-drucken" data-langs="de,en,uk,ar,ru,tr,fa,ro,sq,pl,vi,fr,es,bs"></script>
 <script src="../assets/kurs.js?v=56af62979d"></script>
+<script src="../assets/minicalc.js?v=27a434f0ee" defer></script>
+<script src="../assets/wdh.js?v=71bde3b920" defer></script>
+<script src="../assets/register.js?v=df52965537" defer></script>
+<script src="../assets/anim.js?v=7348d88fa2" defer></script>
+<script src="../assets/spiel.js?v=981633c4cf" defer></script>
+<script src="../assets/spiel-schiffe.js?v=fc42d4c791" defer></script>
+<script src="../assets/spiel-sudoku.js?v=914fc420a2" defer></script>
+<script src="../assets/spiel-verschmelzen.js?v=453e41a8ed" defer></script>
 <style>
-  .preview { display: flex; gap: 10px; flex-wrap: wrap; padding: 12px; background: var(--surface-2); border-radius: 10px; min-height: 140px; align-items: flex-start; }
-  .sheet { background: #fff; color: #222; border: 1px solid #999; box-shadow: 0 2px 6px rgba(0,0,0,.2); position: relative; padding: 6px; font: 10px system-ui, sans-serif; display: flex; flex-direction: column; gap: 3px; }
-  .sheet .hd { color: #555; display: flex; justify-content: space-between; border-bottom: 1px dashed #bbb; padding-bottom: 2px; }
-  .sheet .tbl { flex: 1; background: repeating-linear-gradient(0deg, #e6eef8 0 6px, #fff 6px 9px); border: 1px solid #9bb; display: flex; align-items: center; justify-content: center; text-align: center; color: #234; font-weight: 600; }
-  .sheet .ft { color: #777; text-align: center; }
-  .toggles { display: flex; gap: 8px; flex-wrap: wrap; margin: 10px 0; }
-  .toggles label { display: inline-flex; gap: 6px; align-items: center; padding: 6px 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); cursor: pointer; }
+/* Mehrere kleine Blätter nebeneinander (Druckvorschau). Maße in cm wie in Calc: A4 mit 1,5 cm Rand. */
+.blaetter .papier { width: 210px; padding: 10px 11px; font-size: 7px; }
+.blaetter .papier.quer { width: 297px; }
+.blaetter .p-body { overflow: hidden; }
+.blaetter table { table-layout: fixed; }
+.blaetter td, .blaetter th { overflow: hidden; text-overflow: clip; padding: 0 2px; border: 1px solid #c8ced6; }
+.blaetter th { background: #dfe7f1; font-weight: 700; text-align: left; border-color: #c8ced6; }
+.blaetter td.num { text-align: right; }
+.blaetter td.f { background: #fff4c2; }
+.blaetter td.notiz { color: #8a4200; font-style: italic; border-color: transparent; }
+.blaetter td.weiter { text-align: center; border-color: transparent; color: #666; }
+.blaetter .p-kopf { display: flex; justify-content: space-between; text-align: left; padding: 0 0 3px; }
+.blaetter .p-kopf.leer { visibility: hidden; }
+.blaetter .p-chart { margin-top: 8px; border: 1px solid #ccc; background: #f6f6f6; display: flex; flex-direction: column; flex: none; }
+.blaetter .p-chart b { text-align: center; font-weight: 400; padding: 2px 0; }
+.blaetter .p-bars { flex: 1; display: flex; align-items: flex-end; justify-content: space-around; padding: 1.4em 6% 2px; gap: 6%; }
+.blaetter .p-bars span { flex: 1; background: #004586; position: relative; }
+.blaetter .p-bars span i { position: absolute; top: -1.3em; left: 50%; transform: translateX(-50%); font-style: normal; white-space: nowrap; }
+.blaetter .p-namen { display: flex; justify-content: space-around; padding: 0 3%; gap: 2%; }
+.blaetter .p-namen span { flex: 1; text-align: center; overflow: hidden; white-space: nowrap; }
+.blaetter .papier.leer-seite .p-body { justify-content: center; align-items: center; color: #999; font-size: 48px; }
+.blaetter .skala { position: absolute; right: 6px; bottom: 4px; color: #b00; font-weight: 700; }
+.doc-wahl { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 8px; margin: 12px 0; }
+.doc-wahl .choice { text-align: left; }
+.doc-fall { margin: 0 0 10px; padding: 10px 12px; border-left: 4px solid var(--accent); background: var(--surface-2); border-radius: 8px; }
 </style>
 </head>
 <body>
-
 <header class="top">
   <div class="wrap">
     <a class="brand" href="../index.html"><img class="logo" src="../favicon.svg" alt="" width="34" height="34"> Calc-Kurs <span>· LibreOffice Calc</span></a>
@@ -47,90 +72,190 @@
 
 <main class="wrap">
   <section class="hero">
-    <h1>Drucken wie ein Profi</h1>
+    <h1>Drucken wie ein Profi – alles auf ein Blatt</h1>
     <div class="meta">
-      <span class="chip">Zusatzmodul · freiwillig</span>
-      <span class="chip">⏱ ca. 35 Minuten</span>
-      <span class="chip">brauchst du bei jeder Abgabe</span>
+      <span class="chip">WiK · Klasse 8</span>
+      <span class="chip">⏱ eine Doppelstunde</span>
+      <span class="chip">Vorwissen: Diagramme (8.6)</span>
     </div>
-    <p class="erklaerung">Auf dem Bildschirm sieht die Tabelle gut aus. Auf dem Papier fehlt plötzlich die Hälfte. Hier lernst du, die Tabelle richtig auf ein Blatt zu bringen. Du speicherst sie auch als PDF, zum Abgeben oder Verschicken.</p>
+    <p class="note">Klasse 9: Formeln drucken und die Tabelle in die Mitte stellen – <a href="08-drucken-2.html">Drucken, Teil 2</a>.</p>
   </section>
 
-  <section class="card" id="problem">
-    <h2><span class="step-no">1</span> Das Problem <span class="chip">5 Min</span></h2>
-    <div class="preview" id="prev1"></div>
-    <p class="lead">💡 Deine Notenliste ist <strong>30 cm breit</strong>. Auf ein A4-Blatt hochkant passen nur etwa <strong>17 cm</strong>.</p>
-    <p><strong>Überleg:</strong> Was passiert, wenn du einfach auf Drucken klickst?</p>
+  <!-- Calc-Wörter: kleine Wortliste (DaZ) -->
+  <details class="card woerter" id="woerter">
+    <summary><span class="t">📖 Calc-Wörter für diesen Baustein</span></summary>
+    <p class="note">Die Wörter links bleiben deutsch. So stehen sie in Calc und in den Aufgaben.</p>
+    <table class="plain">
+      <tbody>
+        <tr><th class="wort" lang="de">der Ausdruck <small>die Ausdrucke</small></th><td>das Blatt Papier, das aus dem Drucker kommt</td></tr>
+        <tr><th class="wort" lang="de">die Druckvorschau</th><td>zeigt am Bildschirm, wie das Blatt gedruckt aussehen wird</td></tr>
+        <tr><th class="wort" lang="de">das Hochformat</th><td>das Blatt steht – schmal und hoch</td></tr>
+        <tr><th class="wort" lang="de">das Querformat</th><td>das Blatt liegt – breit und niedrig</td></tr>
+        <tr><th class="wort" lang="de">die Seitenvorlage</th><td>das Fenster mit allen Einstellungen für die gedruckte Seite</td></tr>
+        <tr><th class="wort" lang="de">der Druckbereich</th><td>der Teil der Tabelle, der gedruckt wird</td></tr>
+        <tr><th class="wort" lang="de">verkleinern</th><td>kleiner machen. Calc druckt dann alles ein bisschen kleiner.</td></tr>
+        <tr><th class="wort" lang="de">die Kopfzeile</th><td>eine Zeile ganz oben auf jedem Blatt, z. B. mit Name und Datum</td></tr>
+        <tr><th class="wort" lang="de">die Wiederholungszeile</th><td>eine Zeile, die oben auf jeder Seite noch einmal gedruckt wird</td></tr>
+        <tr><th class="wort" lang="de">der Seitenumbruch</th><td>die Stelle, an der eine neue Seite anfängt</td></tr>
+        <tr><th class="wort" lang="de">exportieren</th><td>in einem anderen Format speichern, z. B. als PDF</td></tr>
+      </tbody>
+    </table>
+  </details>
+
+  <!-- Lernschritte als Register (register.js) -->
+  <div id="lernen">
+
+  <!-- 1 · Einstieg mit Vorhersage -->
+  <section class="card" id="problem" data-tab="Start" data-wait>
+    <h2><span class="step-no">1</span> Aylins Preisvergleich <span class="chip">3 Min</span></h2>
+    <p class="lead">👕 Die 8b bestellt T-Shirts für die Abschlussfahrt. Aylin hat vier Shops verglichen – mit Tabelle und Diagramm. Morgen soll sie den Vergleich <strong>ausgedruckt</strong> mitbringen.</p>
+    <p>Ihre Tabelle ist <strong>19 cm</strong> breit. Auf ein A4-Blatt hochkant passen nur etwa <strong>18 cm</strong>.</p>
+    <div class="papier-wrap blaetter" id="papier1"></div>
+    <p><strong>Überleg:</strong> Aylin klickt einfach auf Drucken. Was passiert?</p>
     <div class="choices" id="predict">
-      <button type="button" class="choice" data-v="klein">Calc macht alles kleiner – passt auf ein Blatt.</button>
+      <button type="button" class="choice" data-v="klein">Calc macht alles kleiner – es passt auf ein Blatt.</button>
       <button type="button" class="choice" data-v="zwei">Der Rest kommt auf ein zweites Blatt.</button>
       <button type="button" class="choice" data-v="weg">Der Rest wird abgeschnitten.</button>
     </div>
     <p class="fb" id="fb1" aria-live="polite"></p>
+    <p class="note">🏁 Heute bringst du eine Tabelle sauber aufs Papier – und als PDF. Am Ende des Lernblocks wartet ein Minispiel auf dich.</p>
   </section>
 
-  <section class="card" id="erklaerung">
-    <h2><span class="step-no">2</span> Druckvorschau-Simulator <span class="chip">8 Min</span></h2>
-    <div class="preview" id="prev2"></div>
-    <div class="toggles" id="tog">
-      <label><input type="checkbox" data-k="quer"> Querformat</label>
-      <label><input type="checkbox" data-k="fit"> Auf 1 Seite</label>
-      <label><input type="checkbox" data-k="kopf"> Kopfzeile</label>
-    </div>
-    <p class="fb" id="fb2" aria-live="polite"></p>
-    <div class="rule"><strong>Erst schauen, dann drucken:</strong> Datei → Druckvorschau (<kbd>Strg</kbd>+<kbd>Umschalt</kbd>+<kbd>O</kbd>)</div>
+  <!-- 0 · Weißt du noch? -->
+  <section class="card wdh" id="wdh" data-tab="Weißt du noch?" data-wait>
+    <h2><span class="step-no">↺</span> Weißt du noch? <span class="chip">3 Min</span></h2>
+    <p class="lead">Zwei Aufgaben aus Klasse 8. Ohne Nachschauen!</p>
+    <div id="wdh-box"></div>
+  </section>
+
+  <!-- 2 · Erklärung als Animation -->
+  <section class="card" id="erklaerung" data-tab="Aufs Papier" data-wait>
+    <h2><span class="step-no">2</span> Aylins Vergleich aufs Papier <span class="chip">10 Min</span></h2>
+    <div id="anim1"></div>
+    <div class="papier-wrap blaetter" id="papier2"></div>
+    <div class="rule"><strong>Erst schauen, dann drucken:</strong> Datei → Druckvorschau.<br>Zu breit? Erst <strong>Querformat</strong>. Reicht das nicht: <strong>auf 1 Seite verkleinern</strong>.</div>
     <div class="tbl-scroll">
       <table class="plain">
         <thead><tr><th>Ich will …</th><th>So geht's</th></tr></thead>
         <tbody>
-          <tr><td>Querformat</td><td>Format → Seitenvorlage … → <strong>Seite</strong> → Ausrichtung: Querformat</td></tr>
-          <tr><td>alles auf 1 Seite</td><td>Format → Seitenvorlage … → <strong>Tabelle</strong> → Skalierungsmodus: Druckbereich(e) auf Seitenanzahl verkleinern → Seitenanzahl: 1</td></tr>
-          <tr><td>Name und Datum oben</td><td>Format → Seitenvorlage … → <strong>Kopfzeile</strong> → Bearbeiten …</td></tr>
-          <tr><td>Überschrift auf jeder Seite</td><td>Format → Druckbereiche → Bearbeiten … → Wiederholungszeile</td></tr>
-          <tr><td>nur einen Teil drucken</td><td>Bereich markieren → Format → Druckbereiche → Festlegen</td></tr>
-          <tr><td>als PDF abgeben</td><td>Datei → Exportieren als PDF …</td></tr>
+          <tr><td>sehen, wie es gedruckt aussieht</td><td>Datei → <strong>Druckvorschau</strong></td></tr>
+          <tr><td>nur einen Teil drucken</td><td>Bereich markieren → Format → Druckbereiche → <strong>Festlegen</strong></td></tr>
+          <tr><td>das Blatt quer legen</td><td>Format → Seitenvorlage … → Reiter <strong>Seite</strong> → Ausrichtung: Querformat</td></tr>
+          <tr><td>alles auf 1 Seite</td><td>Format → Seitenvorlage … → Reiter <strong>Tabelle</strong> → Skalierungsmodus: Druckbereich(e) auf Seitenanzahl verkleinern → Seitenanzahl: 1</td></tr>
+          <tr><td>Name und Datum oben</td><td>Einfügen → <strong>Kopf-/Fußzeilen …</strong> → Reiter Kopfzeile</td></tr>
+          <tr><td>die Überschrift auf jeder Seite</td><td>Format → Druckbereiche → Bearbeiten … → <strong>Wiederholungszeilen</strong></td></tr>
+          <tr><td>ohne Papier abgeben</td><td>Datei → <strong>Als PDF exportieren …</strong></td></tr>
         </tbody>
       </table>
     </div>
-  </section>
-
-  <section class="card" id="ueben">
-    <h2><span class="step-no">3</span> Jetzt in LibreOffice Calc <span class="chip">15 Min</span></h2>
-    <p class="lead">Mach die Listen druckfertig. Die Checkliste in der Datei hilft dir. Zum Schluss: als PDF exportieren.</p>
-    <div class="dl">
-      <a href="../downloads/x04-drucken.ods" download>
-        <span class="ico" aria-hidden="true">ODS</span>
-        <span><strong>Übungsdatei</strong><small>x04-drucken.ods</small></span>
-      </a>
-      <a class="sol" href="../downloads/x04-drucken-LOESUNG.ods" download>
-        <span class="ico" aria-hidden="true">ODS</span>
-        <span><strong>Lösungsdatei</strong><small>Notenliste fertig eingestellt – schau in die Druckvorschau</small></span>
-      </a>
+    <h3 class="sub">Fallen</h3>
+    <div class="tbl-scroll">
+      <table class="plain">
+        <thead><tr><th>Wenn …</th><th>passiert das:</th><th>So ist es richtig</th></tr></thead>
+        <tbody>
+          <tr><td>du gleich auf Drucken klickst</td><td>✘ Drei Blätter – eins nur mit deinen Notizen.</td><td>Erst Datei → Druckvorschau</td></tr>
+          <tr><td>der Druckbereich nur die Tabelle hat</td><td>✘ Das Diagramm fehlt auf dem Papier.</td><td>Tabelle <strong>und</strong> Diagramm markieren</td></tr>
+          <tr><td>du eine lange Liste auf 1 Seite verkleinerst</td><td>✘ Die Schrift ist winzig. Niemand kann sie lesen.</td><td>Lieber die Überschrift wiederholen</td></tr>
+          <tr><td>du eine lange Liste quer legst</td><td>✘ Es werden noch mehr Seiten.</td><td>Hochformat lassen</td></tr>
+        </tbody>
+      </table>
     </div>
+    <h3 class="sub">💡 Gut zu wissen</h3>
+    <ul>
+      <li>Ein PDF sieht auf jedem Gerät gleich aus. Darum wollen Betriebe Bewerbungen und Rechnungen oft als PDF.</li>
+      <li>Druckt erst, wenn die Druckvorschau stimmt. Das spart Papier und Tinte.</li>
+      <li>Calc trennt eine lange Liste von selbst, wenn die Seite voll ist. Wo eine neue Seite anfangen soll, kannst du auch selbst festlegen: Tabelle → Seitenumbruch einfügen → Zeilenumbruch.</li>
+    </ul>
   </section>
 
-  <section class="card" id="check">
+  <!-- 3 · Training -->
+  <section class="card" id="training" data-tab="Training" data-wait>
+    <h2><span class="step-no">3</span> Training: Der Druck-Doktor <span class="chip">7 Min</span></h2>
+    <p class="lead">💪 Fünf Ausdrucke sind krank. Schau die Druckvorschau an: Was ist das Problem? Wähl die Einstellung, die hilft. Eine falsche Wahl zeigt dir, was dann passieren würde.</p>
+    <div id="doktor"></div>
+    <p class="fb" id="fb2" aria-live="polite"></p>
+  </section>
+
+  <!-- 4 · Kurz-Check -->
+  <section class="card" id="check" data-tab="Kurz-Check" data-wait>
     <h2><span class="step-no">4</span> Kurz-Check <span class="chip">3 Min</span></h2>
+    <p class="lead">Vier Fragen. Hast du es verstanden? Dann wartet das Minispiel.</p>
     <div id="quiz"></div>
   </section>
 
+  <!-- ★ · Belohnung -->
+  <section class="card" id="spiel" data-tab="Spiel">
+    <h2><span class="step-no">★</span> Minispiel <span class="chip">5 Min</span></h2>
+    <p class="lead">Geschafft! Du hast <strong>5 Minuten</strong> Spielzeit. Danach geht es in Calc weiter.</p>
+    <div id="spiel1"></div>
+  </section>
+
+  </div>
+
+  <!-- 5 · In Calc -->
+  <section class="card calc-block" id="ueben">
+    <h2><span class="step-no">5</span> Jetzt in LibreOffice Calc <span class="chip">40 Min</span></h2>
+    <p class="lead">Jede Aufgabe ist eine eigene Datei. Oben in der Datei steht <strong>✔ FERTIG!</strong>, wenn alles stimmt. Zeig es deiner Lehrkraft.</p>
+    <p class="note">Was du in der Seitenvorlage einstellst, kann die Datei nicht prüfen. Darum gibt es Fragen, die du nur mit der Druckvorschau beantworten kannst, und eine Checkliste.</p>
+    <h3 class="sub"><span class="badge basis">Pflicht</span> Das machen alle</h3>
+    <div class="dl">
+      <a href="../downloads/w15-drucken-1.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Aufgabe 1 · Aylins Preisvergleich</strong><small>w15-drucken-1.ods</small></span>
+      </a>
+      <a class="sol" href="../downloads/w15-drucken-1-LOESUNG.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Lösung</strong><small>Erst selbst probieren, dann vergleichen!</small></span>
+      </a>
+    </div>
+    <div class="dl">
+      <a href="../downloads/w15-drucken-2.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Aufgabe 2 · Klassenkasse: Wer hat bezahlt?</strong><small>w15-drucken-2.ods</small></span>
+      </a>
+      <a class="sol" href="../downloads/w15-drucken-2-LOESUNG.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Lösung</strong><small>Erst selbst probieren, dann vergleichen!</small></span>
+      </a>
+    </div>
+    <h3 class="sub"><span class="badge plus">Plus</span> Nur wenn du mit Pflicht fertig bist</h3>
+    <div class="dl plus">
+      <a href="../downloads/w15-drucken-3.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Aufgabe 3 · Das lange Kassenbuch</strong><small>w15-drucken-3.ods</small></span>
+      </a>
+      <a class="sol" href="../downloads/w15-drucken-3-LOESUNG.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Lösung</strong><small>Erst selbst probieren, dann vergleichen!</small></span>
+      </a>
+    </div>
+    <div class="frei-box" id="freiwillig">
+      <h3 class="frei-titel"><span class="badge expedition">Freiwillig</span> Für alle, die mehr wollen</h3>
+      <div class="dl frei">
+        <a href="../downloads/w15-drucken-expedition.ods" download>
+          <span class="ico" aria-hidden="true">ODS</span>
+          <span><strong>★ Expedition · Jedes Halbjahr auf eine eigene Seite</strong><small>w15-drucken-expedition.ods</small></span>
+        </a>
+        <a class="sol" href="../downloads/w15-drucken-expedition-LOESUNG.ods" download>
+          <span class="ico" aria-hidden="true">ODS</span>
+          <span><strong>Lösung</strong><small>Erst selbst probieren, dann vergleichen!</small></span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Merke -->
   <section class="card merke print-keep" id="merke">
     <h2>Merke (Hefteintrag)</h2>
     <ul>
       <li>Erst schauen, dann drucken: <strong>Datei → Druckvorschau</strong>.</li>
-      <li>Querformat: Format → Seitenvorlage … → Seite → Querformat.</li>
-      <li>Auf 1 Seite: Format → Seitenvorlage … → Tabelle → Skalierungsmodus → Seitenanzahl: 1.</li>
-      <li>Kopfzeile: Format → Seitenvorlage … → Kopfzeile → Bearbeiten …</li>
-      <li>Nur einen Teil: markieren → Format → Druckbereiche → Festlegen. Abgabe: Datei → Exportieren als PDF.</li>
+      <li>Nur das Wichtige drucken: markieren → Format → Druckbereiche → Festlegen. Das Diagramm mit markieren!</li>
+      <li>Zu breit: erst Querformat. Reicht das nicht: Skalierungsmodus → auf 1 Seite verkleinern.</li>
+      <li>Zu lang: nicht quetschen – die Überschrift wiederholen (Wiederholungszeilen).</li>
+      <li>Name und Datum: Einfügen → Kopf-/Fußzeilen … Abgeben: Datei → Als PDF exportieren …</li>
     </ul>
     <div class="btn-row"><button class="btn secondary" type="button" onclick="window.print()">🖨 Merke drucken</button></div>
   </section>
-
-  <nav class="pager" aria-label="Weiter">
-    <a href="13-haushaltsbuch.html">← Haushaltsbuch</a>
-    <a href="../index.html#k8-wik">Übersicht →</a>
-  </nav>
-  <p class="note">Klasse 9 (WiK): Formeln drucken und die Tabelle in die Mitte stellen – <a href="../wik/08-drucken-2.html">Drucken, Teil 2</a>.</p>
 </main>
 
 <footer>
@@ -141,66 +266,337 @@
 
 <script>
 document.addEventListener("DOMContentLoaded", () => {
-  const { feedback, quiz } = window.Kurs;
+  const { feedback, kurzCheck } = window.Kurs;
   const T = (x) => (window.T ? window.T(x) : x);
-  const TABLE_W = 30, TABLE_H = 14;        // cm
-  const COLS = ["A–G", "H–N", "O"];
+  const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+  const eur = (x) => x.toFixed(2).replace(".", ",").replace(/\B(?=(\d{3})+(?!\d),)/g, ".") + " €";
 
-  /** Zeichnet die Druckvorschau: Seiten als kleine Blätter */
-  function draw(box, opt) {
-    const pw = opt.quer ? 29.7 : 21, ph = opt.quer ? 21 : 29.7, m = 2;
-    const w = pw - 2 * m, h = ph - 2 * m - (opt.kopf ? 1 : 0);
-    let nx = Math.ceil(TABLE_W / w), ny = Math.ceil(TABLE_H / h), scale = 100;
-    if (opt.fit) { scale = Math.floor(Math.min(1, w / TABLE_W, h / TABLE_H) * 100); nx = 1; ny = 1; }
-    const px = 4.2;   // Pixel pro cm
-    const parts = nx === 1 ? ["A–O"] : nx === 2 ? ["A–H", "I–O"] : COLS;
-    box.innerHTML = parts.map((p, i) => `<div class="sheet" style="width:${pw * px}px;height:${ph * px}px">` +
-      (opt.kopf ? `<div class="hd"><span>Lea Muster</span><span>10.11.</span></div>` : "") +
-      `<div class="tbl" style="flex:none;height:${Math.min(TABLE_H * px * (scale / 100), (ph - 4) * px)}px">${T("Spalten")} ${p}</div>` +
-      `<div class="ft" style="margin-top:auto">${T("Seite")} ${i + 1} ${T("von")} ${parts.length}</div></div>`).join("");
-    return { pages: parts.length, scale };
+  /* ---------- Tabellen wie in den Übungsdateien (Breiten in cm) ---------- */
+  // Aylins Preisvergleich (Aufgabe 1): Gesamt = (Preis + Druck) · Anzahl + Versand
+  const SHOPS = [["Shirt-Express", 4.90, 3.50, 6.90], ["Druckwerk", 3.95, 4.80, 0], ["TeeTime", 5.50, 2.20, 4.95], ["Bio-Shirt", 7.90, 2.90, 0]];
+  const gesamt = (s) => (s[1] + s[2]) * 24 + s[3];
+  const PREIS = {
+    cols: [["Shop", 4.6], ["Preis je Shirt", 3.0], ["Druck je Shirt", 3.0], ["Versand", 2.8], ["Anzahl", 2.6], ["Gesamt", 3.2]],
+    rows: SHOPS.map((s) => [s[0], eur(s[1]), eur(s[2]), eur(s[3]), "24", eur(gesamt(s))]),
+    fcol: 5,                                            // Spalte mit Formel (gelb)
+    notiz: [["Notizen", 6.0, 0.5], ["Frau K. fragen!"], ["Größen sammeln"]],   // Aylins Notizen rechts daneben
+    chart: { titel: "Was kosten 24 T-Shirts?", w: 14, h: 7, werte: SHOPS.map((s) => [s[0], gesamt(s)]) },
+  };
+  // Klassenkasse (Aufgabe 2): Name + 10 Monate + Summe = 27,8 cm
+  const MON = ["Sep", "Okt", "Nov", "Dez", "Jan", "Feb", "Mär", "Apr", "Mai", "Jun"];
+  const KNAMEN = ["Ali", "Aylin", "Ben", "Can", "Dila", "Elif", "Emre", "Finn", "Hakan", "Ida", "Jonas", "Kim", "Lea", "Leon", "Lina", "Luca", "Mia", "Noah", "Paula", "Sara", "Tom", "Yusuf", "Zeynep", "Zoe"];
+  const KASSE = {
+    cols: [["Name", 3.2]].concat(MON.map((m) => [m, 2.2])).concat([["Summe", 2.6]]),
+    rows: KNAMEN.map((n, i) => [n].concat(MON.map((_, j) => ((i * 7 + j * 3) % 17 === 0 ? "" : "2,00 €"))).concat([eur(MON.filter((_, j) => (i * 7 + j * 3) % 17 !== 0).length * 2)])),
+    fcol: 11,
+  };
+  // Kassenbuch der Klassenkasse (Aufgabe 3): 110 Buchungen
+  const TEXTE = ["Beiträge", "Bastelmaterial", "Kuchenverkauf", "Geburtstagskarte", "Pfandflaschen", "Kopien Elternbrief", "Waffelverkauf", "Plakatkarton"];
+  const BUCH = {
+    cols: [["Nr.", 1.2], ["Datum", 2.5], ["Text", 5.5], ["Einnahme", 2.6], ["Ausgabe", 2.6], ["Bestand", 2.8]],
+    rows: Array.from({ length: 110 }, (_, i) => {
+      const t = TEXTE[i % TEXTE.length], ein = i % TEXTE.length % 2 === 0;
+      const tag = new Date(2026, 8, 2 + Math.floor(i * 2.8));
+      return [String(i + 1), tag.toLocaleDateString("de-DE", { day: "2-digit", month: "2-digit", year: "numeric" }), t,
+        ein ? eur(20 + (i * 13) % 30) : "", ein ? "" : eur(2 + (i * 7) % 12), eur(40 + i * 8.5)];
+    }),
+  };
+
+  /* ---------- Druckvorschau: so verteilt Calc die Tabelle auf Blätter ----------
+     st = { bereich, quer, eins, wdh, kopf }. A4 mit 1,5 cm Rand: hochkant 18 × 25 cm, quer 26,7 × 16,3 cm. Zeile 0,5 cm. */
+  function layout(t, st) {
+    const [W, H] = st.quer ? [26.7, 16.3] : [18, 25];
+    let cols = t.cols.map((c, i) => ({ h: c[0], w: c[1], i }));
+    const mitNotiz = t.notiz && !st.bereich;
+    if (mitNotiz) cols.push({ h: "", w: t.notiz[0][2], i: -2 }, { h: t.notiz[0][0], w: t.notiz[0][1], i: -1 });
+    const breite = cols.reduce((s, c) => s + c.w, 0);
+    const hoehe = (t.rows.length + 1) * 0.5 + (t.chart ? t.chart.h + 1 : 0);
+    let skala = 1, spalten = [], proSeite = Infinity;
+    if (st.eins) { skala = Math.min(1, W / breite, H / hoehe); spalten = [cols]; }
+    else {
+      let akt = [], sum = 0;
+      for (const c of cols) {
+        if (sum + c.w > W && akt.length) { spalten.push(akt); akt = []; sum = 0; }
+        akt.push(c); sum += c.w;
+      }
+      spalten.push(akt);
+      if (!t.chart) proSeite = Math.floor(H / 0.5) - 1;
+    }
+    const seiten = [];
+    for (const sp of spalten) {
+      for (let r = 0; r < t.rows.length; r += proSeite) {
+        seiten.push({ sp, von: r, bis: Math.min(t.rows.length, r + proSeite), kopfZeile: r === 0 || st.wdh,
+          chart: t.chart && sp.some((c) => c.i === 0) && r + proSeite >= t.rows.length });
+      }
+    }
+    return { seiten, skala, quer: !!st.quer, kopf: !!st.kopf };
   }
 
-  /* 1 · Vorhersage */
-  const fb1 = document.getElementById("fb1");
-  draw(document.getElementById("prev1"), { fit: true });
-  document.getElementById("prev1").querySelector(".tbl").textContent = "?";
+  const HEUTE = new Date().toLocaleDateString("de-DE");
+  /** Zeichnet die Druckvorschau. markier = Liste von Seiten-Nummern (ab 1), die rot umrandet werden. */
+  function zeige(box, t, st, opt = {}) {
+    const L = layout(t, st);
+    const pxCm = L.quer ? (297 - 22) / 26.7 : (210 - 22) / 18;   // Innenbreite des Blatts (CSS oben) durch nutzbare Breite in cm
+    const fs = Math.max(2.2, 7.5 * L.skala);
+    // Lange Liste auf 1 Seite gequetscht: alle Zeilen zeigen, winzig – so sieht man, warum das nichts taugt.
+    const gequetscht = L.skala < 1 && t.rows.length > 30;
+    const html = L.seiten.map((p, k) => {
+      const zeilen = [];
+      if (p.kopfZeile) zeilen.push("<tr>" + p.sp.map((c) => `<th>${esc(c.h)}</th>`).join("") + "</tr>");
+      let luecke = false;
+      for (let i = p.von; i < p.bis; i++) {
+        if (!gequetscht && p.bis - p.von > 6 && !(i < p.von + 3 || i === p.bis - 1)) {
+          if (!luecke) { zeilen.push(`<tr><td class="weiter" colspan="${p.sp.length}">⋮</td></tr>`); luecke = true; }
+          continue;
+        }
+        zeilen.push("<tr>" + p.sp.map((c) => {
+          if (c.i === -2) return "<td class=\"weiter\"></td>";
+          if (c.i === -1) { const n = t.notiz[i + 1]; return `<td class="notiz">${n ? esc(n[0]) : ""}</td>`; }
+          const v = t.rows[i][c.i];
+          return `<td class="${[/€$|^\d+$/.test(v) ? "num" : "", c.i === t.fcol ? "f" : ""].join(" ").trim()}">${esc(v)}</td>`;
+        }).join("") + "</tr>");
+      }
+      const colg = "<colgroup>" + p.sp.map((c) => `<col style="width:${(c.w * pxCm * L.skala).toFixed(1)}px">`).join("") + "</colgroup>";
+      let chart = "";
+      if (p.chart) {
+        const max = Math.max(...t.chart.werte.map((x) => x[1])) * 1.15;
+        chart = `<div class="p-chart" style="width:${(t.chart.w * pxCm * L.skala).toFixed(0)}px;height:${(t.chart.h * pxCm * L.skala).toFixed(0)}px">` +
+          `<b>${esc(t.chart.titel)}</b><div class="p-bars">` +
+          t.chart.werte.map((x) => `<span style="height:${(x[1] / max * 100).toFixed(0)}%"><i>${esc(eur(x[1]))}</i></span>`).join("") +
+          `</div><div class="p-namen">${t.chart.werte.map((x) => `<span>${esc(x[0])}</span>`).join("")}</div></div>`;
+      }
+      const rot = (opt.markier || []).includes(k + 1);
+      return `<div class="papier-box"><div class="papier${L.quer ? " quer" : ""}${rot ? " achtung" : ""}" dir="ltr" role="img" ` +
+        `aria-label="${esc(T("Druckvorschau"))} ${k + 1}/${L.seiten.length}" style="font-size:${fs.toFixed(1)}px">` +
+        `<div class="p-kopf${L.kopf ? "" : " leer"}"><span>${esc(opt.name || "Aylin Demir")}</span><span>${HEUTE}</span></div>` +
+        `<div class="p-body"><table style="${gequetscht ? `font-size:${(250 / (t.rows.length + 1) * 0.8).toFixed(1)}px;line-height:1;` : ""}width:${(p.sp.reduce((x, c) => x + c.w, 0) * pxCm * L.skala).toFixed(1)}px">${colg}${zeilen.join("")}</table>${chart}</div>` +
+        (L.skala < 1 ? `<span class="skala">${Math.round(L.skala * 100)} %</span>` : "") +
+        `<div class="p-fuss">Seite ${k + 1} von ${L.seiten.length}</div></div>` +
+        `<p class="papier-lab">${T(`Seite ${k + 1} von ${L.seiten.length}`)}</p></div>`;
+    }).join("");
+    box.innerHTML = html;
+    return L;
+  }
+
+  /* ---------- 1 · Start: Was passiert beim Drucken? ---------- */
+  const fb1 = document.getElementById("fb1"), p1 = document.getElementById("papier1");
+  p1.innerHTML = '<div class="papier-box"><div class="papier leer-seite" dir="ltr"><div class="p-body">?</div></div>' +
+    `<p class="papier-lab">${T("A4 hochkant")}</p></div>`;
   const predict = document.getElementById("predict");
   predict.addEventListener("click", (ev) => {
     const b = ev.target.closest(".choice");
     if (!b || b.disabled) return;
     predict.querySelectorAll(".choice").forEach((x) => { x.disabled = true; });
     predict.querySelector('[data-v="zwei"]').classList.add("right");
-    if (b.dataset.v !== "zwei") b.classList.add("wrong");
-    draw(document.getElementById("prev1"), {});
-    feedback(fb1, (b.dataset.v === "zwei" ? T("✔ Genau!") + " " : "") +
-      T("Calc verteilt die Tabelle auf mehrere Blätter – Spalte O landet allein auf Blatt 2. Darum: <strong>erst die Druckvorschau</strong>, dann drucken."),
-      b.dataset.v === "zwei" ? "ok" : "hint");
+    const ok = b.dataset.v === "zwei";
+    if (!ok) b.classList.add("wrong");
+    zeige(p1, PREIS, { bereich: true }, { markier: [2] });
+    Register.done("problem");
+    feedback(fb1, (ok ? T("✔ Genau!") + " " : "") +
+      T("Calc verteilt die Tabelle auf zwei Blätter. Auf Blatt 2 steht nur die Spalte <strong>Gesamt</strong> – ausgerechnet das Wichtigste!") + " " +
+      T("Darum: <strong>erst die Druckvorschau</strong>, dann drucken. Wie es richtig geht, zeigt der Reiter „Aufs Papier“."), ok ? "ok" : "hint");
   });
 
-  /* 2 · Simulator */
-  const fb2 = document.getElementById("fb2"), prev2 = document.getElementById("prev2");
-  const opt = {};
-  const update = () => {
-    const r = draw(prev2, opt);
-    if (opt.fit && opt.kopf) feedback(fb2, T(`🏆 Druckfertig: 1 Seite, Maßstab ${r.scale} %, mit Name und Datum. So gibst du ab!`) + (opt.quer ? " " + T("Im Querformat wird die Schrift größer als hochkant.") : " " + T("Tipp: Mit Querformat wird die Schrift größer.")), "ok");
-    else if (opt.fit) feedback(fb2, T(`✔ Alles auf einem Blatt – Calc verkleinert auf ${r.scale} %. Fehlt noch die Kopfzeile mit deinem Namen.`), "info");
-    else if (opt.quer) feedback(fb2, T(`Querformat: breiter, aber immer noch ${r.pages} Seiten. Probier „Auf 1 Seite“.`), "info");
-    else feedback(fb2, T(`Hochkant: ${r.pages} Seiten. Schalte unten die Einstellungen ein.`), "info");
-  };
-  document.getElementById("tog").addEventListener("change", (ev) => { opt[ev.target.dataset.k] = ev.target.checked; update(); });
-  update();
+  /* ---------- 2 · Erklär-Animation: Bildschirm oben, Papier unten ---------- */
+  const p2 = document.getElementById("papier2");
+  const CELLS = { A1: "Shop", B1: "Preis je Shirt", C1: "Druck je Shirt", D1: "Versand", E1: "Anzahl", F1: "Gesamt", H1: "Notizen", H2: "Frau K. fragen!", H3: "Größen sammeln" };
+  SHOPS.forEach((s, i) => {
+    const r = i + 2;
+    Object.assign(CELLS, { ["A" + r]: s[0], ["B" + r]: s[1], ["C" + r]: s[2], ["D" + r]: s[3], ["E" + r]: 24, ["F" + r]: `=(B${r}+C${r})*E${r}+D${r}` });
+  });
+  const STIL = { A1: "head", B1: "head", C1: "head", D1: "head", E1: "head", F1: "head", H1: "label" };
+  const FMT = { B: "eur", C: "eur", D: "eur", F: "eur" };
+  const TAB = ["A1", "B1", "C1", "D1", "E1", "F1", "A5", "F5"];
+  Anim(document.getElementById("anim1"), {
+    calc: { cols: 8, rows: 5, cells: CELLS, styles: STIL, formats: FMT, select: "F5" },
+    intro: "Oben ist Aylins Bildschirm, unten die Druckvorschau. Unter der Tabelle steht ihr Diagramm. Klick auf Start.",
+    steps: [
+      { say: "Aylin klickt <strong>Datei → Druckvorschau</strong>. Zwei Seiten! Auf Seite 2 stehen Gesamt und ihre Notizen.",
+        run: async (h) => { zeige(p2, PREIS, {}, { markier: [2] }); h.select("H2"); h.mark(["H1", "H2", "H3"]); } },
+      { say: "Die Notizen gehören nicht aufs Papier. Aylin markiert nur Tabelle und Diagramm …", knopf: "✎ Format → Druckbereiche → Festlegen ▶",
+        run: async (h) => { zeige(p2, PREIS, {}); h.select("A1"); await h.wait(300); h.flash(TAB); } },
+      { say: "… und legt sie als <strong>Druckbereich</strong> fest. Die Notizen sind weg. Aber <strong>Gesamt</strong> steht immer noch allein auf Seite 2.",
+        run: async (h) => { zeige(p2, PREIS, { bereich: true }, { markier: [2] }); h.select("F5"); h.mark(["F1", "F2", "F3", "F4", "F5"]); } },
+      { say: "Die Tabelle ist zu breit für ein stehendes Blatt. Also: Blatt quer legen.", knopf: "✎ Seitenvorlage → Seite → Querformat ▶",
+        run: async (h) => { zeige(p2, PREIS, { bereich: true }); h.select("F5"); } },
+      { say: "Im <strong>Querformat</strong> passt alles auf ein Blatt: Tabelle und Diagramm. Welcher Shop ist am günstigsten? TeeTime!",
+        run: async (h) => { zeige(p2, PREIS, { bereich: true, quer: true }, { markier: [1] }); h.select("F4"); h.mark(["A4", "F4"]); } },
+      { say: "Morgen sammelt die Lehrkraft 24 Blätter ein. Von wem ist welches? Aylin schreibt Name und Datum in die Kopfzeile.", knopf: "✎ Einfügen → Kopf-/Fußzeilen … ▶",
+        run: async (h) => { zeige(p2, PREIS, { bereich: true, quer: true }); h.select("A1"); } },
+      { say: "Links ihr Name, rechts das Datum (Knopf „Datum“). Die Kopfzeile steht oben auf jedem Blatt – nicht in der Tabelle.",
+        run: async (h) => { zeige(p2, PREIS, { bereich: true, quer: true, kopf: true }, { markier: [1] }); } },
+      { say: "Passt es auch quer nicht? Dann Seitenvorlage → Reiter Tabelle → Skalierungsmodus: <strong>auf 1 Seite verkleinern</strong>. Calc macht alles etwas kleiner. Bei Aylin ist das nicht nötig.",
+        run: async (h) => { zeige(p2, PREIS, { bereich: true, quer: true, kopf: true }); } },
+      { say: "Fertig! Aylin speichert es als PDF: <strong>Datei → Als PDF exportieren …</strong> So kann sie es auch per Mail schicken. ✔",
+        run: async (h) => { zeige(p2, PREIS, { bereich: true, quer: true, kopf: true }, { markier: [1] }); h.select("F4"); } },
+    ],
+    onDone: () => Register.done("erklaerung"),
+  });
+  zeige(p2, PREIS, {});
 
-  quiz(document.getElementById("quiz"), [
-    { q: "Wo prüfst du, wie der Ausdruck aussieht?",
-      options: ["Datei → Druckvorschau", "Ansicht → Zoom", "Einfügen → Seite"], right: 0, why: "Die Druckvorschau zeigt jede Seite genau so, wie sie gedruckt wird." },
-    { q: "Die Tabelle ist zu breit. Was hilft am sichersten?",
-      options: ["Spalten löschen", "Auf 1 Seite anpassen (Skalierungsmodus)", "Schrift fett machen"], right: 1, why: "Calc verkleinert dann so weit, dass alles auf ein Blatt passt." },
-    { q: "Wo stellst du die Kopfzeile ein?",
-      options: ["Format → Seitenvorlage … → Kopfzeile", "Einfügen → Kopf", "Daten → Kopfzeile"], right: 0, why: "Kopf- und Fußzeile gehören zur Seitenvorlage." },
-    { q: "Du willst nur A1:D10 drucken. Was tust du?",
-      options: ["Den Rest löschen", "A1:D10 markieren → Format → Druckbereiche → Festlegen", "Klein schreiben"], right: 1, why: "Der Druckbereich legt fest, was gedruckt wird – ohne etwas zu löschen." },
+  /* ---------- 3 · Training: Der Druck-Doktor ---------- */
+  const fb2 = document.getElementById("fb2");
+  const WAHL = [
+    ["bereich", "📐 Druckbereich festlegen"],
+    ["quer", "↔ Querformat"],
+    ["eins", "🔍 Auf 1 Seite verkleinern"],
+    ["wdh", "🔁 Überschrift wiederholen"],
+    ["kopf", "🏷 Kopfzeile mit Name und Datum"],
+  ];
+  const PFAD = {
+    bereich: T("Markieren → Format → Druckbereiche → Festlegen"),
+    quer: T("Format → Seitenvorlage … → Seite → Querformat"),
+    eins: T("Format → Seitenvorlage … → Tabelle → Skalierungsmodus: Druckbereich(e) auf Seitenanzahl verkleinern → 1"),
+    wdh: T("Format → Druckbereiche → Bearbeiten … → Wiederholungszeilen"),
+    kopf: T("Einfügen → Kopf-/Fußzeilen …"),
+  };
+  const FAELLE = [
+    { text: "Aylins Preisvergleich, schon quer. Aber rechts stehen ihre Notizen mit auf dem Blatt.", t: PREIS, st: { quer: true },
+      ok: ["bereich"],
+      falsch: { eins: "Verkleinern nimmt die Notizen mit aufs Blatt. Sie sollen aber gar nicht gedruckt werden.",
+        kopf: "Name und Datum sind gut – aber die Notizen stehen immer noch drauf." } },
+    { text: "Der Druckbereich ist festgelegt. Aber die Spalte Gesamt steht allein auf Seite 2.", t: PREIS, st: { bereich: true },
+      ok: ["quer", "eins"] },
+    { text: "Die Klassenkasse ist schon quer – und trotzdem steht die Summe allein auf Seite 2.", t: KASSE, st: { bereich: true, quer: true },
+      ok: ["eins"], name: "Klassenkasse 8b" },
+    { text: "Das Kassenbuch hat 3 Seiten. Ab Seite 2 weiß niemand mehr, was in den Spalten steht.", t: BUCH, st: { bereich: true },
+      ok: ["wdh"],
+      falsch: { eins: "Alles auf 1 Seite – aber die Schrift ist winzig. Das kann niemand lesen.",
+        quer: "Quer passen weniger Zeilen auf ein Blatt. Jetzt sind es noch mehr Seiten – und die Überschrift fehlt immer noch." } },
+    { text: "Die Lehrkraft sammelt 24 Preisvergleiche ein. Von wem ist welcher?", t: PREIS, st: { bereich: true, quer: true },
+      ok: ["kopf"] },
+  ];
+  const ALLG = {
+    bereich: "Der Druckbereich legt fest, <strong>was</strong> gedruckt wird. Hier ist nichts Überflüssiges auf dem Blatt.",
+    quer: "Querformat macht das Blatt breiter. Das löst dieses Problem nicht.",
+    eins: "Verkleinern hilft nur, wenn etwas nicht auf die Seite passt.",
+    wdh: "Die Überschrift wiederholen hilft nur bei einer langen Liste über mehrere Seiten.",
+    kopf: "Name und Datum sind immer gut – aber das Problem ist ein anderes. Schau genau auf die Vorschau.",
+  };
+  const dok = document.getElementById("doktor");
+  dok.innerHTML = '<p class="doc-fall"></p><div class="papier-wrap blaetter doc-vorschau"></div>' +
+    '<div class="doc-wahl">' + WAHL.map(([k, l]) => `<button type="button" class="choice" data-k="${k}">${T(l)}</button>`).join("") + "</div>" +
+    '<div class="btn-row"><button type="button" class="btn doc-weiter" hidden>' + T("Nächster Ausdruck ▶") + "</button></div>";
+  const fallEl = dok.querySelector(".doc-fall"), vorEl = dok.querySelector(".doc-vorschau"), weiter = dok.querySelector(".doc-weiter");
+  let f = 0, fertig = false;
+  const zeigeFall = () => {
+    const F = FAELLE[f];
+    fallEl.innerHTML = "<strong>" + T(`Ausdruck ${f + 1} von ${FAELLE.length}`) + ":</strong> " + T(F.text);
+    zeige(vorEl, F.t, F.st, { name: F.name });
+    dok.querySelectorAll(".doc-wahl .choice").forEach((b) => { b.disabled = false; b.classList.remove("right", "wrong"); });
+    weiter.hidden = true;
+    fb2.classList.remove("show");
+  };
+  dok.querySelector(".doc-wahl").addEventListener("click", (ev) => {
+    const b = ev.target.closest(".choice");
+    if (!b || b.disabled) return;
+    const F = FAELLE[f], k = b.dataset.k;
+    const st = Object.assign({}, F.st, { [k]: true });
+    if (F.ok.includes(k)) {
+      b.classList.add("right");
+      dok.querySelectorAll(".doc-wahl .choice").forEach((x) => { x.disabled = true; });
+      const L = zeige(vorEl, F.t, st, { name: F.name, markier: [1] });
+      let msg = T("✔ Geheilt!") + " " + PFAD[k];
+      if (k === "eins" && F.ok.includes("quer")) msg += " " + T(`Calc verkleinert auf ${Math.round(L.skala * 100)} %. Querformat wäre auch richtig gewesen.`);
+      if (k === "quer" && F.ok.includes("eins")) msg += " " + T("Auf 1 Seite verkleinern wäre auch gegangen.");
+      if (f < FAELLE.length - 1) { feedback(fb2, msg, "ok"); weiter.hidden = false; weiter.focus(); }
+      else {
+        feedback(fb2, msg + "<br>" + T("🏆 Alle fünf Ausdrucke geheilt! Du weißt, welche Einstellung bei welchem Problem hilft."), "ok");
+        if (!fertig) { fertig = true; Register.done("training"); }
+      }
+    } else {
+      b.classList.add("wrong");
+      b.disabled = true;
+      zeige(vorEl, F.t, F.st[k] ? F.st : st, { name: F.name });
+      const schon = !!F.st[k];
+      feedback(fb2, "✘ " + (schon ? T("Das ist schon eingestellt.") + " " : "") + T((F.falsch || {})[k] || ALLG[k]) + " " +
+        T(schon ? "Probier eine andere Einstellung." : "So sähe es aus. Probier eine andere Einstellung."), "hint");
+    }
+  });
+  weiter.addEventListener("click", () => { f = Math.min(f + 1, FAELLE.length - 1); zeigeFall(); });
+  zeigeFall();
+
+  /* ---------- 4 · Kurz-Check ---------- */
+  const check = [
+    { q: "Wo siehst du, wie der Ausdruck aussieht – bevor du druckst?",
+      options: ["Datei → Druckvorschau", "Ansicht → Zoom", "Format → Seitenvorlage …"], right: 0,
+      why: "Die Druckvorschau zeigt jede Seite genau so, wie sie gedruckt wird.",
+      miss: [null, "Zoom macht nur die Tabelle am Bildschirm größer oder kleiner.", "Dort stellst du ein. Sehen kannst du es in der Druckvorschau."] },
+    { q: "Die letzte Spalte steht allein auf Seite 2. Was probierst du zuerst?",
+      options: ["Querformat", "Die Spalte löschen", "Die Schrift fett machen"], right: 0,
+      why: "Quer ist das Blatt breiter – oft passt dann alles auf eine Seite.",
+      miss: [null, "Dann fehlt sie ganz. Die Spalte ist ja wichtig.", "Fett macht die Schrift sogar breiter."] },
+    { q: "Auch im Querformat passt es nicht. Was jetzt?",
+      options: ["Skalierungsmodus: auf Seitenanzahl 1 verkleinern", "Eine Kopfzeile einfügen", "Wiederholungszeilen einstellen"], right: 0,
+      why: "Calc macht dann alles so viel kleiner, dass es auf ein Blatt passt.",
+      miss: [null, "Die Kopfzeile macht das Blatt nicht breiter.", "Das hilft bei langen Listen, nicht bei breiten."] },
+    { q: "Rechts neben der Tabelle stehen deine Notizen. Sie sollen nicht aufs Papier. Was tust du?",
+      options: ["Tabelle markieren → Format → Druckbereiche → Festlegen", "Die Notizen löschen", "Die Notizen weiß färben"], right: 0,
+      why: "Der Druckbereich legt fest, was gedruckt wird – ohne etwas zu löschen.",
+      miss: [null, "Dann sind sie weg. Mit dem Druckbereich bleiben sie in der Tabelle.", "Dann sind sie unsichtbar – aber das Blatt wird trotzdem breiter."] },
+    { q: "Die Liste ist 3 Seiten lang. Ab Seite 2 fehlt die Überschrift. Was hilft?",
+      options: ["Wiederholungszeilen", "Auf 1 Seite verkleinern", "Querformat"], right: 0,
+      why: "Format → Druckbereiche → Bearbeiten … → Wiederholungszeilen: Die Überschrift steht dann oben auf jeder Seite.",
+      miss: [null, "Dann passt alles auf eine Seite – aber die Schrift ist winzig.", "Quer passen weniger Zeilen aufs Blatt. Es werden noch mehr Seiten."] },
+    { q: "Dein Name soll oben auf jedem Blatt stehen. Wo trägst du ihn ein?",
+      options: ["Einfügen → Kopf-/Fußzeilen …", "In Zelle A1", "Datei → Speichern unter …"], right: 0,
+      why: "Die Kopfzeile steht auf jedem gedruckten Blatt – nicht in der Tabelle.",
+      miss: [null, "Dann steht er nur auf Seite 1 – und in deiner Tabelle.", "Dort gibst du nur der Datei einen Namen."] },
+    { q: "Du willst ohne Papier abgeben, z. B. per Mail. Was tust du?",
+      options: ["Datei → Als PDF exportieren …", "Ein Foto vom Bildschirm machen", "Die Druckvorschau schließen"], right: 0,
+      why: "Ein PDF sieht auf jedem Gerät gleich aus – genau wie der Ausdruck.",
+      miss: [null, "Auf einem Foto ist oft nur ein Teil zu sehen – und es ist unscharf.", "Damit gibst du nichts ab."] },
+    { q: "Der Druckbereich ist A4:F8. Das Diagramm steht darunter, in A10 bis F26. Was passiert?",
+      options: ["Das Diagramm wird nicht gedruckt", "Calc druckt es trotzdem", "Calc druckt nur das Diagramm"], right: 0,
+      why: "Gedruckt wird nur, was im Druckbereich liegt. Markier Tabelle und Diagramm: A4:F26.",
+      miss: [null, "Leider nicht. Nur der Druckbereich kommt aufs Papier.", "Nein – dann fehlt ja die Tabelle."] },
+  ];
+  /* ---------- ★ · Minispiel als Belohnung ---------- */
+  const rettung = check.concat([
+    { q: "Eine Liste mit 110 Zeilen wird „auf 1 Seite verkleinert“. Was ist das Problem?",
+      options: ["Die Schrift ist winzig", "Es fehlen Zeilen", "Calc druckt 110 Seiten"], right: 0,
+      why: "Bei langen Listen lieber die Überschrift wiederholen und mehrere Seiten drucken." },
+    { q: "Gesamt = (Preis + Druck) · Anzahl + Versand. Welche Formel stimmt?",
+      options: ["<code>=(B5+C5)*E5+D5</code>", "<code>=B5+C5*E5+D5</code>", "<code>=B5+C5+E5+D5</code>"], right: 0,
+      why: "Punkt vor Strich: Ohne Klammern rechnet Calc nur den Druck mal 24." },
+    { q: "Eine lange Liste im Querformat – was passiert?",
+      options: ["Es werden mehr Seiten", "Es werden weniger Seiten", "Die Überschrift wiederholt sich"], right: 0,
+      why: "Quer ist das Blatt niedriger. Es passen weniger Zeilen darauf." },
+    { q: "Wo stellst du die Wiederholungszeilen ein?",
+      options: ["Format → Druckbereiche → Bearbeiten …", "Einfügen → Kopf-/Fußzeilen …", "Datei → Druckvorschau"], right: 0,
+      why: "Im Fenster „Druckbereiche bearbeiten“ steht unten: Wiederholungszeilen." },
   ]);
+  // Kurz-Check: zufällige Runden aus allen Fragen (Kurz-Check + Rettungsfragen)
+  kurzCheck(document.getElementById("quiz"), rettung, { onDone: () => Register.done("check") });
+  Spiel(document.getElementById("spiel1"), { key: "w15", minuten: 5, nachfuellen: "check", after: "ueben", fragen: rettung });
+});
+</script>
+<script>
+/* Weißt du noch? – zwei Aufgaben aus Klasse 8 */
+document.addEventListener("DOMContentLoaded", () => {
+  const near = (a, b) => typeof a === "number" && Math.abs(a - b) < 0.005;
+  Wdh(document.getElementById("wdh-box"), [
+    { type: "wahl", from: "aus Klasse 8", href: "../k8/06-diagramme.html",
+      q: "Aus Aylins Tabelle soll ein Säulendiagramm werden. Was markierst du, bevor du auf Einfügen → Diagramm … klickst?",
+      options: ["Die Tabelle mit den Überschriften", "Nur die Zahlen", "Nur die Überschriften"], right: 0,
+      why: "Mit den Überschriften weiß Calc, wie die Säulen und die Achsen heißen.",
+      miss: [null, "Dann fehlen die Namen unter den Säulen.", "Ohne Zahlen gibt es keine Säulen."] },
+    { type: "tippen", from: "aus Klasse 8", href: "../k8/02-erste-formeln.html",
+      q: "Rechne in B6 den Gesamtpreis: (Preis + Druck) · Anzahl + Versand.",
+      table: { cols: 2, rows: 6, cells: { A1: "Shop", B1: "TeeTime", A2: "Preis je Shirt", B2: 5.5, A3: "Druck je Shirt", B3: 2.2, A4: "Anzahl", B4: 24, A5: "Versand", B5: 4.95, A6: "Gesamt" },
+        styles: { A1: "head", B1: "head", A6: "label" }, formats: { B2: "eur", B3: "eur", B5: "eur", B6: "eur" } },
+      cell: "B6", solution: "=(B2+B3)*B4+B5",
+      check: (c, raw, v) => (raw.startsWith("=") && near(v, 5.5 + 2.2 * 24 + 4.95)
+        ? "Punkt vor Strich: Calc rechnet zuerst 2,20 € · 24. Setz Preis + Druck in Klammern."
+        : Wdh.checks.formel({ refs: ["B2", "B3", "B4", "B5"], value: 189.75 })(c, raw, v)),
+      why: "(5,50 € + 2,20 €) · 24 + 4,95 € = 189,75 €. Die Klammer kommt zuerst dran." },
+  ], { onDone: () => Register.done("wdh") });
+});
+</script>
+<script>
+/* Register erst bauen, wenn alle Übungen fertig aufgebaut sind */
+document.addEventListener("DOMContentLoaded", () => {
+  Register(document.getElementById("lernen"), { key: "w15", after: "ueben", nr: "WiK" });
 });
 </script>
 </body>
