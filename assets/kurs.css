@@ -162,8 +162,8 @@ main:focus { outline: none; }
   font: inherit; font-weight: 700; padding: 9px 16px; border-radius: 10px; cursor: pointer;
   border: 0; background: var(--accent); color: #fff; display: inline-flex; gap: 8px; align-items: center; text-decoration: none;
 }
-:root[data-theme="dark"] .btn { color: #0d1520; }
-@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .btn { color: #0d1520; } }
+:root[data-theme="dark"] .btn:not(.secondary) { color: #0d1520; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .btn:not(.secondary) { color: #0d1520; } }
 .btn.secondary { background: var(--surface-2); color: var(--text); border: 1px solid var(--line); }
 .btn:disabled { opacity: .45; cursor: default; }
 .btn-row { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 12px; }
