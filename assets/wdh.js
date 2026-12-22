@@ -255,7 +255,8 @@
         next.addEventListener("click", () => show(i + 1));
         renderItem(items[i], box, false, () => {
           if (i + 1 < n) { next.hidden = false; return; }
-          end.innerHTML = T(opts.done || "Weiter geht es mit Schritt 1.");
+          // Im Register zeigt schon der Knopf „Weiter“ den nächsten Schritt
+          if (opts.done || !box.closest("#lernen")) end.innerHTML = T(opts.done || "Weiter geht es mit Schritt 1.");
           if (!fertig) { fertig = true; mem.set({ evs, i, fertig }); }
           if (opts.onDone) opts.onDone();
         }, { ev: evs[i], save: (ev) => { evs[i] = ev; mem.set({ evs, i, fertig }); } });

@@ -3,16 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>SVERWEIS · Calc-Kurs Zusatzmodul</title>
-<meta name="description" content="Zusatzmodul: SVERWEIS – Calc schlägt in einer Liste nach. Preisliste, Postleitzahlen, Notenschlüssel, WENNFEHLER bei unbekannten Nummern.">
+<title>SVERWEIS – Calc schlägt nach · Calc-Kurs WiK</title>
+<meta name="description" content="WiK, Klasse 10: SVERWEIS – mit einer Nummer Name und Preis in einer Liste nachschlagen, so wie die Kasse im Supermarkt. Liste mit $ festhalten, Fehler #NV reparieren, dazu Rabattliste und WENNFEHLER.">
 <link rel="canonical" href="https://calc.herrseibert.de/wik/18-sverweis.html">
 <!-- vorschau -->
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Calc-Kurs">
 <meta property="og:locale" content="de_DE">
 <meta property="og:url" content="https://calc.herrseibert.de/wik/18-sverweis.html">
-<meta property="og:title" content="SVERWEIS · Calc-Kurs Zusatzmodul">
-<meta property="og:description" content="Zusatzmodul: SVERWEIS – Calc schlägt in einer Liste nach. Preisliste, Postleitzahlen, Notenschlüssel, WENNFEHLER bei unbekannten Nummern.">
+<meta property="og:title" content="SVERWEIS – Calc schlägt nach · Calc-Kurs WiK">
+<meta property="og:description" content="WiK, Klasse 10: SVERWEIS – mit einer Nummer Name und Preis in einer Liste nachschlagen, so wie die Kasse im Supermarkt. Liste mit $ festhalten, Fehler #NV reparieren, dazu Rabattliste und WENNFEHLER.">
 <meta property="og:image" content="https://calc.herrseibert.de/vorschau.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -23,10 +23,19 @@
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="stylesheet" href="../assets/kurs.css?v=86b348fcee">
+<link rel="stylesheet" href="../assets/bausteine.css?v=55753a39aa">
 <script src="../assets/i18n.js?v=10f30850f4" data-page="wik-18-sverweis" data-langs="de,en,uk,ar,ru,tr,fa,ro,sq,pl,vi,fr,es,bs"></script>
 <script src="../assets/kurs.js?v=56af62979d"></script>
-<script src="../assets/minicalc.js?v=27a434f0ee" defer></script>
-<script src="../assets/fragen.js?v=bb7058ce4b" defer></script>
+<script src="../assets/minicalc.js?v=c3370a039a" defer></script>
+<script src="../assets/fragen.js?v=1e4289aa23" defer></script>
+<script src="../assets/wdh.js?v=c878564ac1" defer></script>
+<script src="../assets/bausteine.js?v=313e0c3830" defer></script>
+<script src="../assets/register.js?v=df52965537" defer></script>
+<script src="../assets/anim.js?v=7348d88fa2" defer></script>
+<script src="../assets/spiel.js?v=13bf4e2b48" defer></script>
+<script src="../assets/spiel-schiffe.js?v=fc42d4c791" defer></script>
+<script src="../assets/spiel-sudoku.js?v=914fc420a2" defer></script>
+<script src="../assets/spiel-verschmelzen.js?v=453e41a8ed" defer></script>
 </head>
 <body>
 
@@ -42,84 +51,193 @@
   <section class="hero">
     <h1>SVERWEIS – Calc schlägt nach</h1>
     <div class="meta">
-      <span class="chip">Zusatzmodul · freiwillig</span>
-      <span class="chip">⏱ ca. 35 Minuten</span>
-      <span class="chip">Profi-Niveau (Klasse 10)</span>
+      <span class="chip">WiK · Klasse 10 · ★ zum Vertiefen</span>
+      <span class="chip">⏱ eine Doppelstunde</span>
+      <span class="chip">Vorwissen: Formeln ziehen, $-Anker</span>
     </div>
-    <p class="erklaerung">Am Kiosk oder im Online-Shop hat jeder Artikel eine Nummer. <code>SVERWEIS</code> sucht die Nummer in einer Liste. Dann holt Calc den passenden Namen oder Preis. Du musst nicht mehr selbst suchen.</p>
   </section>
 
-  <section class="card" id="problem">
-    <h2><span class="step-no">1</span> Das Problem <span class="chip">5 Min</span></h2>
-    <div id="calc1"></div>
-    <p class="lead">💡 Am Kiosk wird mit Nummern bestellt. In F2 steht die Nummer <strong>103</strong>. In G2 kommt:<br><code class="long">=SVERWEIS(F2;A2:C7;3;0)</code></p>
-    <p><strong>Überleg:</strong> Was zeigt G2?</p>
+  <!-- Calc-Wörter: kleine Wortliste (DaZ) -->
+  <details class="card woerter" id="woerter">
+    <summary><span class="t">📖 Calc-Wörter für diesen Baustein</span></summary>
+    <p class="note">Die Wörter links bleiben deutsch. So stehen sie in Calc und in den Aufgaben.</p>
+    <table class="plain">
+      <tbody>
+        <tr><th class="wort" lang="de">nachschlagen</th><td>etwas in einer Liste oder in einem Buch suchen</td></tr>
+        <tr><th class="wort" lang="de">SVERWEIS</th><td>die Funktion, die für dich nachschlägt. Das S steht für „senkrecht“: Calc sucht von oben nach unten.</td></tr>
+        <tr><th class="wort" lang="de">der Suchwert</th><td>das, was du suchst, z. B. die Nummer 118</td></tr>
+        <tr><th class="wort" lang="de">die Artikelnummer</th><td>Jede Ware hat eine eigene Nummer. Kurz: Nr.</td></tr>
+        <tr><th class="wort" lang="de">die Spalte</th><td>von oben nach unten. In der Liste zählst du: 1, 2, 3 …</td></tr>
+        <tr><th class="wort" lang="de">#NV</th><td>nicht gefunden (nicht vorhanden)</td></tr>
+        <tr><th class="wort" lang="de">der Strichcode</th><td>die schwarzen Striche auf der Packung. Die Kasse kann sie lesen.</td></tr>
+        <tr><th class="wort" lang="de">der Rabatt</th><td>so viel Prozent wird es billiger</td></tr>
+      </tbody>
+    </table>
+  </details>
+
+  <!-- Lernschritte als Register (register.js) -->
+  <div id="lernen">
+  <!-- 1 · Einstieg mit Vorhersage -->
+  <section class="card" id="problem" data-tab="Start" data-wait>
+    <h2><span class="step-no">1</span> Piep! <span class="chip">3 Min</span></h2>
+    <p class="lead">🛒 Nele macht ein Praktikum im Supermarkt. Sie zieht eine Packung Kakao über den Scanner. Piep! Auf der Kasse steht: <strong>Kakao 2,79 €</strong>.</p>
+    <p><strong>Überleg:</strong> Woher weiß die Kasse den Preis?</p>
     <div class="choices" id="predict">
-      <button type="button" class="choice" data-v="kakao">Kakao</button>
-      <button type="button" class="choice" data-v="preis">1,20 €</button>
-      <button type="button" class="choice" data-v="drei">3</button>
+      <button type="button" class="choice" data-v="code">Der Preis steckt im Strichcode.</button>
+      <button type="button" class="choice" data-v="liste">Die Kasse sucht ihn in einer Liste.</button>
+      <button type="button" class="choice" data-v="chip">In der Packung ist ein Chip mit dem Preis.</button>
     </div>
     <p class="fb" id="fb1" aria-live="polite"></p>
+    <div id="calc1" hidden></div>
+    <p class="note">🏁 Heute baust du so eine Kasse in Calc. Du tippst nur die Nummer, den Rest findet Calc. Am Ende des Lernblocks wartet ein Minispiel auf dich.</p>
   </section>
 
-  <section class="card" id="erklaerung">
-    <h2><span class="step-no">2</span> Die vier Teile <span class="chip">7 Min</span></h2>
+  <!-- 2 · Weißt du noch? -->
+  <section class="card wdh" id="wdh" data-tab="Weißt du noch?" data-wait>
+    <h2><span class="step-no">2</span> 🧠 Weißt du noch? <span class="chip">3 Min</span></h2>
+    <p class="lead">Drei kurze Aufgaben zu dem, was du heute brauchst. Erst selbst überlegen, dann nachsehen.</p>
+    <div id="wdh-box"></div>
+  </section>
+
+  <!-- 3 · Erklärung als Animation -->
+  <section class="card" id="erklaerung" data-tab="So geht's" data-wait>
+    <h2><span class="step-no">3</span> Vier Teile, eine Formel <span class="chip">10 Min</span></h2>
+    <div id="anim1"></div>
     <div class="rule"><code class="long">=SVERWEIS(Suchwert; Liste; Spalte; 0)</code></div>
     <div class="tbl-scroll">
       <table class="plain">
-        <thead><tr><th>Teil</th><th>Frage</th><th>Beispiel</th></tr></thead>
+        <thead><tr><th>Teil</th><th>Die Frage dazu</th><th>Beispiel</th></tr></thead>
         <tbody>
-          <tr><td>Suchwert</td><td>Was suche ich?</td><td><code>F2</code> – die Nummer 103</td></tr>
-          <tr><td>Liste</td><td>Wo suche ich? Gesucht wird in der <strong>ersten</strong> Spalte.</td><td><code>$A$2:$C$7</code> – mit $!</td></tr>
-          <tr><td>Spalte</td><td>Die wievielte Spalte der Liste will ich zurück?</td><td><code>2</code> = Artikel, <code>3</code> = Preis</td></tr>
-          <tr><td>0</td><td>Genau suchen</td><td><code>0</code> – sonst wird es ungefähr</td></tr>
+          <tr><td><strong>Suchwert</strong></td><td>Was suche ich?</td><td><code>E2</code> – die Nummer 240</td></tr>
+          <tr><td><strong>Liste</strong></td><td>Wo suche ich? Calc sucht immer in der <strong>ersten</strong> Spalte der Liste.</td><td><code>$A$2:$C$6</code></td></tr>
+          <tr><td><strong>Spalte</strong></td><td>Was will ich haben? Zähl in der Liste: 1, 2, 3.</td><td><code>2</code> = Teil, <code>3</code> = Preis</td></tr>
+          <tr><td><strong>0</strong></td><td>Genau diese Nummer?</td><td><code>0</code> heißt: ja, genau suchen</td></tr>
         </tbody>
       </table>
     </div>
-    <p class="note"><code>#NV</code> heißt: nicht gefunden. Meist fehlt das <code>$</code> bei der Liste, oder die Nummer gibt es nicht.</p>
-  </section>
-
-  <section class="card" id="ausprobieren">
-    <h2><span class="step-no">3</span> Nachschlag-Labor <span class="chip">8 Min</span></h2>
-    <div id="calc2"></div>
-    <p class="fb" id="fb2" aria-live="polite"></p>
-  </section>
-
-  <section class="card" id="ueben">
-    <h2><span class="step-no">4</span> Jetzt in LibreOffice Calc <span class="chip">12 Min</span></h2>
-    <div class="dl">
-      <a href="../downloads/x07-sverweis.ods" download>
-        <span class="ico" aria-hidden="true">ODS</span>
-        <span><strong>Übungsdatei</strong><small>x07-sverweis.ods</small></span>
-      </a>
-      <a class="sol" href="../downloads/x07-sverweis-LOESUNG.ods" download>
-        <span class="ico" aria-hidden="true">ODS</span>
-        <span><strong>Lösungsdatei</strong><small>Erst selbst probieren, dann vergleichen!</small></span>
-      </a>
+    <h3 class="sub">Fallen</h3>
+    <div class="tbl-scroll">
+      <table class="plain">
+        <thead><tr><th>Wenn du …</th><th>passiert das:</th><th>So ist es richtig</th></tr></thead>
+        <tbody>
+          <tr><td>die <code>$</code> bei der Liste vergisst und ziehst</td><td>✘ Die Liste rutscht nach unten. Oben fehlen Zeilen: <code>#NV</code></td><td><code>$A$2:$C$6</code></td></tr>
+          <tr><td>die Spalte als Buchstabe tippst: <code>C</code></td><td>✘ <code>#NAME?</code> Calc kennt hier kein C.</td><td><code>3</code> – die dritte Spalte der Liste</td></tr>
+          <tr><td>die <code>0</code> am Ende weglässt</td><td>✘ Calc sucht nur ungefähr. Bei einer falschen Nummer kommt ein falscher Preis – <strong>ohne</strong> Fehlermeldung!</td><td><code>…;3;0)</code></td></tr>
+          <tr><td>eine Nummer suchst, die es nicht gibt</td><td><code>#NV</code> Die Formel ist richtig. Die Nummer ist falsch.</td><td>Nummer prüfen</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="wissen" id="reparieren">
+      <h3 class="sub">🔧 Einen Fehler reparieren</h3>
+      <ul>
+        <li>Du musst nicht alles neu tippen. Klick die <strong>erste</strong> Zelle an.</li>
+        <li>Klick oben in die Eingabezeile. Verbessere nur die falsche Stelle. Drück Enter.</li>
+        <li>Zieh die Zelle noch einmal nach unten. Die neuen Formeln ersetzen die alten.</li>
+      </ul>
+    </div>
+    <div class="wissen" id="gut-zu-wissen">
+      <h3 class="sub">💡 Gut zu wissen</h3>
+      <ul>
+        <li>So arbeiten viele Programme: Kundennummer → Adresse, Bestellnummer → Paket, Ausweisnummer in der Bücherei → Name.</li>
+        <li>Wird etwas teurer, ändert der Laden den Preis nur <strong>einmal</strong>: in der Liste. Darum lohnt sich ein Blick auf den Kassenbon. Steht am Regal ein anderer Preis, frag nach.</li>
+        <li>Auf Englisch heißt die Funktion VLOOKUP. In Excel funktioniert SVERWEIS genauso.</li>
+        <li>In neuen Versionen von Excel und LibreOffice gibt es auch XVERWEIS. Er kann mehr, macht aber das Gleiche: nachschlagen.</li>
+      </ul>
     </div>
   </section>
 
-  <section class="card" id="check">
+  <!-- 4 · Training -->
+  <section class="card" id="training" data-tab="Training" data-wait>
+    <h2><span class="step-no">4</span> Training <span class="chip">10 Min</span></h2>
+    <h3 class="sub">Teil 1: In der Schulbücherei</h3>
+    <p class="lead">📚 Zwei Bücher fehlen noch. Auf der Karte steht nur die Ausweisnummer. Wer ist das? Die Liste fängt hier erst bei Spalte E an.</p>
+    <div id="calc2"></div>
+    <p class="fb" id="fb2" aria-live="polite"></p>
+    <div id="teil2" hidden>
+      <h3 class="sub">Teil 2: Was ist hier falsch?</h3>
+      <div id="bau1"></div>
+    </div>
+  </section>
+
+  <!-- 5 · Kurz-Check -->
+  <section class="card" id="check" data-tab="Kurz-Check" data-wait>
     <h2><span class="step-no">5</span> Kurz-Check <span class="chip">3 Min</span></h2>
+    <p class="lead">Vier Fragen. Hast du es verstanden? Dann wartet das Minispiel.</p>
     <div id="quiz"></div>
   </section>
 
+  <!-- ★ · Belohnung -->
+  <section class="card" id="spiel" data-tab="Spiel">
+    <h2><span class="step-no">★</span> Minispiel <span class="chip">5 Min</span></h2>
+    <p class="lead">Geschafft! Du hast <strong>5 Minuten</strong> Spielzeit. Danach geht es in Calc weiter.</p>
+    <div id="spiel1"></div>
+  </section>
+  </div>
+
+  <!-- 6 · In Calc -->
+  <section class="card calc-block" id="ueben">
+    <h2><span class="step-no">6</span> Jetzt in LibreOffice Calc <span class="chip">40 Min</span></h2>
+    <p class="lead">Jede Aufgabe ist eine eigene Datei. Oben in der Datei steht <strong>✔ FERTIG!</strong>, wenn alles stimmt. Zeig es deiner Lehrkraft.</p>
+    <h3 class="sub"><span class="badge basis">Pflicht</span> Das machen alle</h3>
+    <div class="dl">
+      <a href="../downloads/w18-sverweis-1.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Aufgabe 1 · Piep! Der Kassenbon</strong><small>w18-sverweis-1.ods</small></span>
+      </a>
+      <a class="sol" href="../downloads/w18-sverweis-1-LOESUNG.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Lösung</strong><small>Erst selbst probieren, dann vergleichen!</small></span>
+      </a>
+    </div>
+    <div class="dl">
+      <a href="../downloads/w18-sverweis-2.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Aufgabe 2 · Eine Nummer, die ganze Adresse</strong><small>w18-sverweis-2.ods</small></span>
+      </a>
+      <a class="sol" href="../downloads/w18-sverweis-2-LOESUNG.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Lösung</strong><small>Erst selbst probieren, dann vergleichen!</small></span>
+      </a>
+    </div>
+    <h3 class="sub"><span class="badge plus">Plus</span> Nur wenn du mit Pflicht fertig bist</h3>
+    <div class="dl plus">
+      <a href="../downloads/w18-sverweis-3.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Aufgabe 3 · Viele T-Shirts, mehr Rabatt</strong><small>w18-sverweis-3.ods · neu: ohne 0 suchen</small></span>
+      </a>
+      <a class="sol" href="../downloads/w18-sverweis-3-LOESUNG.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Lösung</strong><small>Erst selbst probieren, dann vergleichen!</small></span>
+      </a>
+    </div>
+    <div class="frei-box" id="freiwillig">
+      <h3 class="frei-titel"><span class="badge expedition">Freiwillig</span> Für alle, die mehr wollen</h3>
+    <div class="dl frei">
+      <a href="../downloads/w18-sverweis-expedition.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>★ Expedition · Tippfehler in der Bestellung</strong><small>w18-sverweis-expedition.ods · neu: WENNFEHLER</small></span>
+      </a>
+      <a class="sol" href="../downloads/w18-sverweis-expedition-LOESUNG.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Lösung</strong><small>Erst selbst probieren, dann vergleichen!</small></span>
+      </a>
+    </div>
+    </div>
+  </section>
+
+  <!-- Merke -->
   <section class="card merke print-keep" id="merke">
     <h2>Merke (Hefteintrag)</h2>
     <ul>
       <li><code class="long">=SVERWEIS(Suchwert; Liste; Spalte; 0)</code></li>
-      <li>Der Suchwert muss in der <strong>ersten</strong> Spalte der Liste stehen.</li>
-      <li>Liste mit <code>$</code> festhalten: <code>$A$4:$C$9</code></li>
-      <li>Spalte: die wievielte Spalte der Liste – nicht der Buchstabe!</li>
-      <li><code>0</code> = genau suchen. <code>#NV</code> = nicht gefunden.</li>
+      <li>Calc sucht den Suchwert in der <strong>ersten</strong> Spalte der Liste, von oben nach unten.</li>
+      <li>Die Spalte ist eine Zahl. Zähl ab dem Anfang der Liste: 1, 2, 3 …</li>
+      <li>Vor dem Ziehen: Liste mit <code>$</code> festhalten, z. B. <code>$A$2:$C$6</code>.</li>
+      <li><code>0</code> heißt: genau suchen. <code>#NV</code> heißt: nicht gefunden.</li>
+      <li>Ändert sich ein Preis, änderst du ihn nur einmal: in der Liste.</li>
     </ul>
     <div class="btn-row"><button class="btn secondary" type="button" onclick="window.print()">🖨 Merke drucken</button></div>
   </section>
-
-  <nav class="pager" aria-label="Weiter">
-    <a href="17-handyvertrag.html">← Handyvertrag-Vergleich</a>
-    <a href="../index.html#k10-wik">Übersicht →</a>
-  </nav>
 </main>
 
 <footer>
@@ -130,57 +248,199 @@
 
 <script>
 document.addEventListener("DOMContentLoaded", () => {
-  const { feedback, quiz } = window.Kurs;
+  const { feedback, kurzCheck } = window.Kurs;
   const T = (x) => (window.T ? window.T(x) : x);
-  const PREISE = [[101, "Brezel", 0.8], [102, "Semmel", 1.6], [103, "Kakao", 1.2], [104, "Apfel", 0.5], [105, "Muffin", 1.5], [106, "Wasser", 0.9]];
-  const liste = (c) => { c.A1 = "Nr."; c.B1 = "Artikel"; c.C1 = "Preis"; PREISE.forEach((p, i) => { c["A" + (i + 2)] = p[0]; c["B" + (i + 2)] = p[1]; c["C" + (i + 2)] = p[2]; }); return c; };
 
-  /* 1 · Vorhersage */
-  const fb1 = document.getElementById("fb1");
-  const calc1 = new MiniCalc(document.getElementById("calc1"), {
-    cols: 7, rows: 7, decimal: "comma", cells: liste({ F1: "Nr.", G1: "?", F2: 103 }),
-    styles: { A1: "head", B1: "head", C1: "head", F1: "head", G1: "head", F2: "fix" }, formats: { C: "eur", G: "eur" }, select: "F2",
-  });
+  /* ---------- 1 · Start: Woher weiß die Kasse den Preis? ---------- */
+  const fb1 = document.getElementById("fb1"), calc1 = document.getElementById("calc1");
   const predict = document.getElementById("predict");
   predict.addEventListener("click", (ev) => {
     const b = ev.target.closest(".choice");
     if (!b || b.disabled) return;
     predict.querySelectorAll(".choice").forEach((x) => { x.disabled = true; });
-    predict.querySelector('[data-v="preis"]').classList.add("right");
-    if (b.dataset.v !== "preis") b.classList.add("wrong");
-    calc1.set("G2", "=SVERWEIS(F2;A2:C7;3;0)"); calc1.select("G2");
-    feedback(fb1, (b.dataset.v === "preis" ? T("✔ Genau!") + " " : "") +
-      T("SVERWEIS sucht 103 in der ersten Spalte (A), findet sie in Zeile 4 und gibt Spalte <strong>3</strong> der Liste zurück: den Preis <strong>1,20 €</strong>.") + " " +
-      T("Mit 2 statt 3 käme „Kakao“ heraus."), b.dataset.v === "preis" ? "ok" : "hint");
+    predict.querySelector('[data-v="liste"]').classList.add("right");
+    const ok = b.dataset.v === "liste";
+    if (!ok) b.classList.add("wrong");
+    calc1.hidden = false;
+    new MiniCalc(calc1, { cols: 5, rows: 5, editable: ["D2"], decimal: "comma", select: "D2",
+      cells: { A1: T("Nr."), B1: T("Artikel"), C1: T("Preis"), A2: 101, B2: T("Milch"), C2: 1.19, A3: 118, B3: T("Kakao"), C3: 2.79,
+        A4: 125, B4: T("Joghurt"), C4: 0.65, A5: 131, B5: T("Käse"), C5: 2.49,
+        D1: T("Piep!"), D2: 118, E1: T("Kasse"), E2: "=SVERWEIS(D2;A2:C5;2;0)", E3: "=SVERWEIS(D2;A2:C5;3;0)" },
+      styles: { A1: "head", B1: "head", C1: "head", D1: "head", E1: "head", D2: "fix" }, formats: { C: "eur", E3: "eur" } });
+    Register.done("problem");
+    feedback(fb1, (ok ? T("✔ Genau!") + " " : "") +
+      T("Im Strichcode steckt nur eine <strong>Nummer</strong>. Die Kasse sucht diese Nummer in einer Liste. In derselben Zeile stehen Name und Preis.") + " " +
+      T("Probier es aus: Tipp unten in <code>D2</code> die Nummer 125 und drück Enter."), ok ? "ok" : "hint");
   });
 
-  /* 3 · Labor */
-  const look = (c, nr, col) => { const p = PREISE.find((x) => x[0] === c.get(nr)); return p ? p[col - 1] : null; };
-  Fragen(document.getElementById("calc2"), document.getElementById("fb2"), {
-    cols: 7, rows: 7, cells: liste({ E1: "Nr.", F1: "Artikel", G1: "Preis", E2: 105, E3: 102 }),
-    styles: { A1: "head", B1: "head", C1: "head", E1: "head", F1: "head", G1: "head", E2: "fix", E3: "fix" },
-    formats: { C: "eur", G: "eur" },
-    tasks: [
-      { cell: "F2", q: "Artikel zur Nummer in E2", fn: /(SVERWEIS|VLOOKUP)\(/, fnName: "SVERWEIS", want: (c) => look(c, "E2", 2),
-        hint: (c, v) => T(typeof v === "number" ? "Das ist der Preis. Der Artikel steht in Spalte <strong>2</strong> der Liste." : "<code>=SVERWEIS(E2;$A$2:$C$7;2;0)</code>") },
-      { cell: "G2", q: "Preis zur Nummer in E2", fn: /(SVERWEIS|VLOOKUP)\(/, fnName: "SVERWEIS", want: (c) => look(c, "E2", 3),
-        hint: () => T("Gleiche Formel, aber Spalte 3.") },
-      { cell: "F3", q: "Artikel zur Nummer in E3", fn: /(SVERWEIS|VLOOKUP)\(/, fnName: "SVERWEIS", want: (c) => look(c, "E3", 2),
-        hint: () => T("Such E3 in der Liste, Spalte 2, genau (0).") },
+  /* ---------- 3 · Erklär-Animation: Ersatzteile in der Fahrradwerkstatt ---------- */
+  const TEILE = [[210, "Schlauch", 7.5], [220, "Kette", 18], [230, "Klingel", 6], [240, "Bremsbelag", 9.5], [250, "Licht", 24]];
+  const zellen = { A1: "Nr.", B1: "Teil", C1: "Preis", E1: "Nr.", F1: "Teil", G1: "Preis", E2: 240, E3: 210, E4: 250 };
+  TEILE.forEach((t, i) => { zellen["A" + (i + 2)] = t[0]; zellen["B" + (i + 2)] = t[1]; zellen["C" + (i + 2)] = t[2]; });
+  Anim(document.getElementById("anim1"), {
+    calc: { cols: 7, rows: 6, cells: zellen, decimal: "comma", select: "E2",
+      styles: { A1: "head", B1: "head", C1: "head", E1: "head", F1: "head", G1: "head", E2: "fix", E3: "fix", E4: "fix" },
+      formats: { C: "eur", G: "eur" } },
+    intro: "Elif arbeitet in der Fahrradwerkstatt. Links steht die Preisliste. Rechts stehen drei Nummern von einem Auftrag. Welche Teile sind das? Klick auf Start.",
+    steps: [
+      { say: "So machst du es ohne Calc: Du suchst die <strong>240</strong> in der ersten Spalte. Dann gehst du in dieser Zeile nach rechts: Bremsbelag, 9,50 €. Genau das macht SVERWEIS.",
+        run: async (h) => { h.mark(["E2", "A5"]); await h.wait(700); h.mark(["B5", "C5"]); } },
+      { say: "<strong>Teil 1: Was suche ich?</strong> Die Nummer in E2.",
+        run: async (h) => { await h.zeile("F2", "=SVERWEIS(E2;"); h.zeileMark("E2"); } },
+      { say: "<strong>Teil 2: Wo suche ich?</strong> In der Liste von A2 bis C6. Calc sucht immer in ihrer <strong>ersten</strong> Spalte.",
+        run: async (h) => { await h.zeile("F2", "=SVERWEIS(E2;A2:C6;"); h.zeileMark("A2:C6"); } },
+      { say: "<strong>Teil 3: Was will ich haben?</strong> Zähl die Spalten der Liste: Nr. ist 1, Teil ist 2, Preis ist 3. Elif will das Teil, also <strong>2</strong>.",
+        run: async (h) => { await h.zeile("F2", "=SVERWEIS(E2;A2:C6;2;"); h.zeileMark("2;", 2); h.mark(["B1"]); } },
+      { say: "<strong>Teil 4: Genau suchen?</strong> Ja. Dafür steht die <strong>0</strong>. Klammer zu, Enter: Bremsbelag!",
+        run: async (h) => { await h.zeile("F2", "=SVERWEIS(E2;A2:C6;2;0)"); await h.enter("F2"); h.mark(["F2"]); } },
+      { say: "Jetzt nach unten ziehen. Hoppla: <strong>#NV</strong>, nicht gefunden. Aber die 210 steht doch in der Liste!",
+        run: async (h) => { await h.fill("F2", ["F3", "F4"]); h.select("F3"); h.mark(["F3", "A2"]); } },
+      { say: "Schau in die Formel: Die Liste ist mitgerutscht. Sie geht jetzt von A3 bis C7. Die Zeile mit der 210 fehlt.", knopf: "✎ Reparieren ▶",
+        run: async (h) => { h.select("F3"); h.zeileMark("A3:C7"); h.mark(["A2", "B2", "C2"]); await h.wait(300); } },
+      { say: "Elif klickt F2 an und hält die Liste mit <code>$</code> fest: <code>$A$2:$C$6</code>. Noch einmal ziehen – alle drei Teile sind da.",
+        run: async (h) => { await h.type("F2", "=SVERWEIS(E2;$A$2:$C$6;2;0)"); await h.fill("F2", ["F3", "F4"]); h.flash(["F3"]); } },
+      { say: "Und der Preis? Gleiche Formel, nur eine andere Spalte: <strong>3</strong> statt 2.",
+        run: async (h) => { await h.type("G2", "=SVERWEIS(E2;$A$2:$C$6;3;0)"); await h.fill("G2", ["G3", "G4"]); } },
+      { say: "Der Kunde will doch lieber eine Klingel. Elif ändert nur die Nummer: 230. Teil und Preis wechseln von allein.",
+        run: async (h) => { await h.type("E2", "230"); h.flash(["F2", "G2"]); } },
+      { say: "Die Nummer 290 gibt es nicht. Calc sagt ehrlich <strong>#NV</strong>. Hier ist die Formel richtig, nur die Nummer ist falsch. 🎉",
+        run: async (h) => { await h.type("E2", "290"); h.mark(["E2", "F2", "G2"]); } },
     ],
-    done: "🏆 Nachgeschlagen! 105 ist ein Muffin für 1,50 €, 102 eine Semmel.",
+    onDone: () => Register.done("erklaerung"),
   });
 
-  quiz(document.getElementById("quiz"), [
-    { q: "Wo muss der Suchwert in der Liste stehen?",
-      options: ["In der ersten Spalte der Liste", "Irgendwo", "In der letzten Spalte"], right: 0, why: "SVERWEIS sucht immer nur in der ersten Spalte." },
-    { q: "Die Liste ist B4:E20. Welche Zahl brauchst du für Spalte D?",
-      options: ["4", "3", "D"], right: 1, why: "Gezählt wird ab dem Anfang der Liste: B = 1, C = 2, D = 3." },
-    { q: "Nach dem Ausfüllen zeigt Calc <code>#NV</code>. Was ist oft schuld?",
-      options: ["Das $ bei der Liste fehlt", "Die Schrift ist zu klein", "Das = fehlt"], right: 0, why: "Ohne $ rutscht die Liste beim Ausfüllen nach unten – oben fehlen dann Zeilen." },
-    { q: "Was heißt die 0 am Ende?",
-      options: ["Genau suchen", "Null zurückgeben", "Ab Zeile 0 suchen"], right: 0, why: "Ohne 0 sucht SVERWEIS ungefähr – praktisch für Notenschlüssel." },
-  ]);
+  /* ---------- 4 · Training, Teil 1: Schulbücherei (Liste beginnt bei E) ---------- */
+  const LESER = [[402, "Tarek", "8b"], [409, "Finja", "9a"], [415, "Bilal", "10a"], [423, "Greta", "7c"], [430, "Luan", "9b"]];
+  const buch = { A1: "Nr.", B1: "Name", C1: "Klasse", A2: 415, A3: 402, E1: "Nr.", F1: "Name", G1: "Klasse" };
+  LESER.forEach((l, i) => { buch["E" + (i + 2)] = l[0]; buch["F" + (i + 2)] = l[1]; buch["G" + (i + 2)] = l[2]; });
+  const suche = (cell, sp, q) => {
+    const r = cell.slice(1);
+    return { cell, q, fn: /(SVERWEIS|VLOOKUP)\(/, fnName: "SVERWEIS",
+      want: (c) => { const l = LESER.find((x) => x[0] === c.get("A" + r)); return l ? l[sp - 1] : null; },
+      fehler: (c, code) => {
+        const raw = c.getRaw(cell).replace(/\s/g, "");
+        if (code === "#NV" && !raw.includes("$")) return T("Hier steht #NV. Die Liste ist weggerutscht. Klick die Zelle in Zeile 2 an, halte die Liste mit <code>$</code> fest und zieh noch einmal.");
+        if (code === "#NV") return T("#NV heißt: nicht gefunden. Suchst du die Nummer aus Spalte A? Fängt deine Liste bei E2 an?");
+        if (code === "Err:502") return T("Diese Spalte gibt es in der Liste nicht. Zähl ab dem Anfang der Liste: E ist 1, F ist 2, G ist 3.");
+        if (code === "#NAME?") return T("Stimmt der Name SVERWEIS? Und die Spalte ist eine Zahl, kein Buchstabe.");
+        return null;
+      },
+      hint: (c, v) => {
+        const raw = c.getRaw(cell).replace(/\s/g, "");
+        if (typeof v === "number") return T("Das ist die Nummer selbst, also Spalte 1. Du willst weiter rechts etwas haben.");
+        if (LESER.some((l) => l[sp === 2 ? 2 : 1] === v)) return T("Das steht in einer anderen Spalte. Zähl ab dem Anfang der Liste: Nr. ist 1, Name ist 2, Klasse ist 3.");
+        if (!/;0\)/.test(raw)) return T("Denk an die <strong>0</strong> am Ende: genau suchen.");
+        return T("Falsche Zeile. Such die Nummer, die in Spalte A in derselben Zeile steht.");
+      } };
+  };
+  Fragen(document.getElementById("calc2"), document.getElementById("fb2"), {
+    cols: 7, rows: 6, cells: buch, drag: true,
+    styles: { A1: "head", B1: "head", C1: "head", E1: "head", F1: "head", G1: "head", A2: "fix", A3: "fix" },
+    tasks: [suche("B2", 2, "der Name zur Nummer in A2"), suche("C2", 3, "die Klasse zur Nummer in A2"),
+      suche("B3", 2, "der Name zu A3 – B2 nach unten ziehen"), suche("C3", 3, "die Klasse zu A3 – C2 nach unten ziehen")],
+    done: "🏆 Gefunden! Bilal aus der 10a und Tarek aus der 8b haben die Bücher. Weiter mit Teil 2 ↓",
+    onDone: () => {
+      const t2 = document.getElementById("teil2");
+      if (t2.hidden) { t2.hidden = false; t2.scrollIntoView({ behavior: "smooth", block: "start" }); }
+    },
+  });
+
+  /* ---------- 4 · Training, Teil 2: Fehler erkennen ---------- */
+  Bausteine.paare(document.getElementById("bau1"), {
+    aufgabe: "Die Liste geht von A2 bis C6. Gesucht wird die Nummer in E2. In jeder Formel steckt ein Fehler. Welcher? Zieh die Karte an ihren Platz. Oder klick zuerst die Karte an, dann den Platz.",
+    paare: [
+      ["<code>=SVERWEIS(E2;A2:C6;3;0)</code>", "Beim Ziehen rutscht die Liste weg.", "Schau auf die Liste. Was fehlt dort?"],
+      ["<code>=SVERWEIS(E2;$A$2:$C$6;4;0)</code>", "Die Liste hat nur drei Spalten.", "Zähl die Spalten von A bis C."],
+      ["<code>=SVERWEIS(E2;$A$2:$C$6;3)</code>", "Calc sucht nur ungefähr.", "Eine Formel hat nur drei Teile. Welcher fehlt?"],
+      ["<code>=SVERWEIS($A$2:$C$6;E2;3;0)</code>", "Suchwert und Liste sind vertauscht.", "Zuerst kommt immer: Was suche ich?"],
+      ["<code>=SVERWEIS(E2;$A$2:$C$6;C;0)</code>", "Die Spalte muss eine Zahl sein.", "In einer Formel steht ein Buchstabe allein."],
+    ],
+    ok: "✔ Richtig! Jetzt findest du auch deine eigenen Fehler.",
+    onDone: () => Register.done("training"),
+  });
+
+  /* ---------- 5 · Kurz-Check ---------- */
+  const fragen = [
+    { q: "Was macht SVERWEIS?",
+      options: ["Es sucht etwas in einer Liste und holt einen Wert aus derselben Zeile.", "Es sortiert eine Liste.", "Es zählt, wie oft etwas in einer Liste steht."], right: 0,
+      why: "Nummer suchen, dann in der Zeile nach rechts gehen: So holt Calc den Namen oder den Preis.",
+      miss: [null, "Die Liste bleibt, wie sie ist. Calc liest nur darin.", "Zählen macht ZÄHLENWENN."] },
+    { q: "In welcher Spalte der Liste sucht SVERWEIS die Nummer?",
+      options: ["immer in der ersten", "immer in der letzten", "in allen Spalten"], right: 0,
+      why: "Darum muss die Nummer in der Liste ganz links stehen.",
+      miss: [null, "Aus einer hinteren Spalte holt Calc das Ergebnis. Gesucht wird woanders.", "Calc sucht nur in einer Spalte. In welcher?"] },
+    { q: "Die Liste geht von B4 bis E20. Du willst etwas aus Spalte D. Welche Zahl tippst du?",
+      options: ["3", "4", "D"], right: 0,
+      why: "Du zählst ab dem Anfang der Liste: B ist 1, C ist 2, D ist 3.",
+      miss: [null, "Du hast ab A gezählt. Die Liste fängt aber bei B an.", "Die Spalte ist immer eine Zahl."] },
+    { q: "Nach dem Ziehen zeigt eine Zelle <code>#NV</code>. Die Nummer steht aber in der Liste. Was ist passiert?",
+      options: ["Die Liste ist mitgerutscht, weil die $ fehlen.", "Calc ist kaputt.", "Der Preis ist zu hoch."], right: 0,
+      why: "Ohne $ rutscht die Liste nach unten. Oben fehlen dann Zeilen.",
+      miss: [null, "Calc macht genau, was in der Formel steht. Schau die Liste in der Formel an.", "Wie hoch der Preis ist, ist Calc egal."] },
+    { q: "Was heißt die <code>0</code> am Ende?",
+      options: ["genau suchen", "0 € anzeigen", "bei Zeile 0 anfangen"], right: 0,
+      why: "Mit 0 nimmt Calc nur genau diese Nummer. Gibt es sie nicht, kommt #NV.",
+      miss: [null, "Mit Geld hat die 0 hier nichts zu tun.", "Eine Zeile 0 gibt es nicht."] },
+    { q: "Welche Formel holt den <strong>Preis</strong> und lässt sich richtig nach unten ziehen? Die Liste ist A2:C6: Nr., Teil, Preis.",
+      options: ["<code>=SVERWEIS(E2;$A$2:$C$6;3;0)</code>", "<code>=SVERWEIS(E2;$A$2:$C$6;2;0)</code>", "<code>=SVERWEIS($E$2;A2:C6;3;0)</code>"], right: 0,
+      why: "Der Preis steht in Spalte 3. Die Liste bleibt fest, die Nummer in E2 rutscht mit.",
+      miss: [null, "Spalte 2 ist das Teil, nicht der Preis.", "Umgekehrt: Die Liste muss fest sein, die Nummer soll mitrutschen."] },
+    { q: "Kakao wird teurer. Auf 20 Rechnungen wird der Preis mit SVERWEIS geholt. Was musst du ändern?",
+      options: ["nur den Preis in der Liste", "alle 20 Rechnungen", "die Nummer vom Kakao"], right: 0,
+      why: "Alle Formeln holen den Preis aus der Liste. Du änderst ihn nur einmal.",
+      miss: [null, "Das macht Calc für dich. Woher kommt der Preis?", "Die Nummer bleibt gleich. Nur der Preis ist neu."] },
+    { q: "Du tippst die Nummer 999. Die gibt es nicht. In der Formel steht am Ende <code>0</code>. Was zeigt Calc?",
+      options: ["<code>#NV</code>", "<code>0</code>", "den letzten Artikel"], right: 0,
+      why: "#NV heißt: nicht gefunden. Prüf dann die Nummer.",
+      miss: [null, "Die 0 heißt nur: genau suchen. Sie ist kein Ergebnis.", "Das passiert, wenn die 0 am Ende fehlt."] },
+    { q: "Du vergisst die 0 am Ende und vertippst dich bei der Nummer. Warum ist das gefährlich?",
+      options: ["Calc zeigt einen falschen Preis und keine Fehlermeldung.", "Calc löscht die Liste.", "Calc zeigt immer #NAME?."], right: 0,
+      why: "Ohne 0 nimmt Calc einfach die nächstkleinere Nummer. Niemand merkt den Fehler.",
+      miss: [null, "Eine Formel löscht nie etwas in der Liste.", "Schön wäre es: Dann würdest du den Fehler sehen."] },
+    { q: "Eine Zelle zeigt <code>#NAME?</code>. In der Formel steht <code>=SVERWEIS(E2;$A$2:$C$6;C;0)</code>. Was änderst du?",
+      options: ["C wird zu 3.", "0 wird zu 1.", "E2 bekommt $."], right: 0,
+      why: "Die Spalte ist eine Zahl. C ist die dritte Spalte der Liste.",
+      miss: [null, "Die 0 ist richtig: genau suchen.", "E2 ist richtig. Schau auf den dritten Teil."] },
+    { q: "Was steckt im Strichcode auf einer Packung Nudeln?",
+      options: ["eine Nummer", "der Preis", "der Name vom Laden"], right: 0,
+      why: "Name und Preis holt die Kasse mit der Nummer aus ihrer Liste.",
+      miss: [null, "Dann hätten die Nudeln in jedem Laden den gleichen Preis.", "Die gleichen Nudeln gibt es in vielen Läden – mit dem gleichen Strichcode."] },
+    { q: "Du hast in F2 die <code>$</code> vergessen und schon bis F10 gezogen. Was machst du?",
+      options: ["Ich verbessere F2 und ziehe noch einmal.", "Ich tippe F3 bis F10 einzeln neu.", "Ich lösche die ganze Tabelle."], right: 0,
+      why: "Die neuen Formeln ersetzen die alten. So hast du nur eine Stelle zu reparieren.",
+      miss: [null, "Das geht, dauert aber lange. Es reicht eine Zelle.", "Die Liste und die Nummern sind doch richtig."] },
+  ];
+  kurzCheck(document.getElementById("quiz"), fragen, { onDone: () => Register.done("check") });
+  Spiel(document.getElementById("spiel1"), { key: "w18", minuten: 5, nachfuellen: "check", after: "ueben", fragen });
+});
+</script>
+<script>
+/* 2 · Weißt du noch? – $ als Anker (8.5), Bereich (8.3), was beim Ziehen passiert (8.4) */
+document.addEventListener("DOMContentLoaded", () => {
+  Wdh(document.getElementById("wdh-box"), [
+    { type: "tippen", from: "aus Klasse 8", href: "../k8/05-absolute-bezuege.html",
+      q: "Rechne in B4: Karten · Preis. Der Preis steht in B1. Die Formel soll man nach unten ziehen können.",
+      table: { cols: 2, rows: 5, cells: { A1: "1 Karte", B1: 6, A3: "Karten", B3: "zusammen", A4: 4, A5: 7 },
+        styles: { A1: "label", B1: "fix", A3: "head", B3: "head" }, formats: { B1: "eur", B4: "eur", B5: "eur" } },
+      cell: "B4", solution: "=A4*$B$1", check: Wdh.checks.dollar({ fix: "B1", move: "A4", value: 24 }),
+      why: "<code>=A4*$B$1</code> – A4 wandert beim Ziehen mit, B1 bleibt fest." },
+    { type: "wahl", from: "aus Klasse 8", href: "../k8/03-funktionen.html",
+      q: "Eine Tabelle geht von A2 (oben links) bis C6 (unten rechts). Wie schreibst du diesen Bereich in einer Formel?",
+      options: ["<code>A2:C6</code>", "<code>A2;C6</code>", "<code>A2-C6</code>"], right: 0,
+      why: "Der Doppelpunkt heißt „bis“. So nimmt Calc alle Zellen dazwischen.",
+      miss: [null, "Mit dem Semikolon nimmt Calc nur die zwei Zellen.", "Das Minus rechnet: A2 minus C6."] },
+    { type: "wahl", from: "aus Klasse 8", href: "../k8/04-ausfuellen.html",
+      q: "In einer Formel steht <code>A2:C6</code>. Du ziehst sie eine Zeile nach unten. Was steht dann da?",
+      options: ["<code>A3:C7</code>", "<code>A2:C6</code>", "<code>B2:D6</code>"], right: 0,
+      why: "Ohne $ rutscht der ganze Bereich mit – auch wenn du das gar nicht willst.",
+      miss: [null, "So bleibt es nur mit $: <code>$A$2:$C$6</code>.", "Das passiert, wenn du nach rechts ziehst."] },
+  ], { onDone: () => Register.done("wdh") });
+});
+</script>
+<script>
+/* Register erst bauen, wenn alle Übungen fertig aufgebaut sind */
+document.addEventListener("DOMContentLoaded", () => {
+  Register(document.getElementById("lernen"), { key: "w18", after: "ueben", nr: "WiK" });
 });
 </script>
 </body>

@@ -11,8 +11,9 @@
     : String(a ?? "").trim().toLowerCase() === String(b ?? "").trim().toLowerCase());
 
   /**
-   * opts: { cols, rows, cells, styles, formats, decimal, select,
-   *         tasks: [{ cell, q (HTML), want:(calc)=>Wert, fn: /REGEX/ (Funktion im Rohtext), fnName, hint:(calc, v)=>HTML }],
+   * opts: { cols, rows, cells, styles, formats, decimal, select, drag (true = Ausfüllkästchen zum Ziehen),
+   *         tasks: [{ cell, q (HTML), want:(calc)=>Wert, fn: /REGEX/ (Funktion im Rohtext), fnName, hint:(calc, v)=>HTML,
+   *                fehler:(calc, code)=>HTML oder null (eigener Hinweis bei #NV, #NAME? …) }],
    *         done (HTML), onDone }
    */
   function Fragen(box, fbEl, opts) {
@@ -27,6 +28,7 @@
     const calc = new MiniCalc(el, {
       cols: opts.cols, rows: opts.rows, cells: opts.cells, styles: opts.styles || {}, formats: opts.formats || {},
       decimal: opts.decimal || "comma", editable: tasks.map((t) => t.cell), select: opts.select || tasks[0].cell,
+      drag: !!opts.drag,
       actions: [{ label: T("↺ Zurücksetzen"), secondary: true, onClick: (c) => { solved.clear(); c.reset(); paint(); fbEl.className = "fb"; } }],
     });
     function paint() {
@@ -42,6 +44,8 @@
       if (!raw.startsWith("=")) return T("Eine Formel beginnt <strong>immer</strong> mit <code>=</code>.");
       const v = c.get(t.cell);
       if (v instanceof MiniCalc.CalcError) {
+        const eigen = t.fehler && t.fehler(c, v.code);
+        if (eigen) return eigen;
         if (/;[<>=]/.test(raw)) return T("Ein Vergleich als Kriterium steht in Anführungszeichen, z. B. <code>\"&gt;=20\"</code>.");
         return v.code === "#NAME?"
           ? T(`${t.cell} zeigt #NAME?: Funktionsname richtig? Text und Vergleiche in Anführungszeichen?`)
@@ -56,9 +60,9 @@
       // Ein gemeinsamer Rechendurchgang für alle Prüfungen – wichtig bei Zufallszahlen
       const keep = c._memo;
       c._memo = new Map();
-      try { check(c); } finally { c._memo = keep; }
+      try { check(c, src); } finally { c._memo = keep; }
     });
-    const check = (c) => {
+    const check = (c, src) => {
       tasks.forEach((t, i) => { if (judge(t, c) === true) solved.add(i); else solved.delete(i); });
       paint();
       if (solved.size === tasks.length) {
@@ -69,6 +73,9 @@
       const cur = tasks.find((t) => t.cell === c.sel) || tasks.find((t, i) => !solved.has(i));
       const r = judge(cur, c);
       if (r === true) {
+        // Nach dem Ziehen steht die Auswahl noch auf der richtigen Zelle – der Fehler ist dann in der Zelle darunter
+        const falsch = src === "fill" && tasks.find((t, i) => !solved.has(i) && c.getRaw(t.cell));
+        if (falsch) { feedback(fbEl, `<code>${falsch.cell}</code>: ` + judge(falsch, c), "hint"); return; }
         const next = tasks.find((t, i) => !solved.has(i));
         feedback(fbEl, T(`✔ ${cur.cell} stimmt!`) + (next ? " " + T(`Weiter mit <code>${next.cell}</code>.`) : ""), "ok");
       } else if (r) feedback(fbEl, r, "hint");
