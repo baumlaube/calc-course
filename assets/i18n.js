@@ -39,6 +39,8 @@
     .replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&quot;/g, '"').replace(/\s+/g, " ").trim();
   let dict = null, patterns = [];
 
+  // Arabisch, Persisch: Eine Angabe wie „50 m“ ohne Übersetzung bleibt links nach rechts, sonst steht dort „m 50“
+  const MASS = /^\d[\d.,]* ?[a-z]{1,3}[²³]?$/i;
   /** Übersetzt einen Text oder HTML-Schnipsel. Unbekanntes bleibt deutsch. */
   function T(html) {
     if (!dict || html === null || html === undefined) return html;
@@ -52,7 +54,7 @@
       let i = 0;
       return p.value.replace(/\{(\d*)\}/g, (_, n) => (n !== "" ? vals[+n] : vals[i++]) ?? "");
     }
-    return html;
+    return LANGS[lang].dir === "rtl" && key === String(html).trim() && MASS.test(key) ? `\u2066${key}\u2069` : html;
   }
   window.T = T;
   window.I18N = { lang, T, ready: false };
@@ -62,7 +64,7 @@
   const SKIP = ".bs, .mc-grid, .mc-bar, .calc-dlg, .calc-tipp, .fw-leiste, .kb-stapel, .papier, .ui-grid, .ui-bar, .ui-tabs, script, style, svg, code.raw, .lang-menu, .wort";
   const CONTROLS = "input, select, textarea, [id]";
   const isUnit = (el) => (UNIT.has(el.tagName) || el.classList.contains("t") || el.matches(".chip, .badge, .rule, .calc, .day, .types strong, .types span, .brand span, .builder > span"))
-    && !el.querySelector(CONTROLS) && /\p{L}{2}/u.test(el.textContent);
+    && !el.querySelector(CONTROLS) && (/\p{L}{2}/u.test(el.textContent) || (LANGS[lang].dir === "rtl" && MASS.test(el.textContent.trim())));
 
   function walk(el) {
     if (el.nodeType !== 1 || el.matches(SKIP)) return;
