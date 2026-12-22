@@ -24,6 +24,7 @@
 
   /**
    * render(container, { type: "bar"|"pie"|"line", labels, values, title, yTitle, yMin, unit })
+   * xTitle: Achsentitel unten (nur Säulen und Linien).
    * Mehrere Linien: { type: "line", labels, series: [{ name, values }], … } – mit Legende.
    * Nur Säulen: colors (Farbe je Säule), legend (Text: Legende rechts, wie Calc sie von selbst zeigt),
    * valueLabels: false (keine Zahlen an den Säulen). Leerer title: kein Titel.
@@ -93,6 +94,8 @@
     el("line", { x1: L, x2: L, y1: T, y2: T + ph, class: "mc-axis" }, svg);
     el("line", { x1: L, x2: W - R, y1: T + ph, y2: T + ph, class: "mc-axis" }, svg);
     if (o.yTitle) el("text", { x: 14, y: T + ph / 2, transform: `rotate(-90 14 ${T + ph / 2})`, "text-anchor": "middle", class: "mc-tick" }, svg, o.yTitle);
+
+    if (o.xTitle) el("text", { x: L + pw / 2, y: T + ph + 36, "text-anchor": "middle", class: "mc-tick" }, svg, o.xTitle);
 
     const n = o.labels.length, slot = pw / n;
     const xc = (i) => L + slot * (i + 0.5);

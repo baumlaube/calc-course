@@ -1,0 +1,460 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zusammenhänge – welcher Tarif ist billiger? · Calc-Kurs Mathe</title>
+<meta name="description" content="Mathe mit LibreOffice Calc, Klasse 9: Tarife mit und ohne Grundpreis vergleichen, Wertetabelle und Diagramm mit zwei Linien, Kreuzungspunkt ablesen.">
+<link rel="canonical" href="https://calc.herrseibert.de/mathe/04-zusammenhaenge.html">
+<!-- vorschau -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Calc-Kurs">
+<meta property="og:locale" content="de_DE">
+<meta property="og:url" content="https://calc.herrseibert.de/mathe/04-zusammenhaenge.html">
+<meta property="og:title" content="Zusammenhänge – welcher Tarif ist billiger? · Calc-Kurs Mathe">
+<meta property="og:description" content="Mathe mit LibreOffice Calc, Klasse 9: Tarife mit und ohne Grundpreis vergleichen, Wertetabelle und Diagramm mit zwei Linien, Kreuzungspunkt ablesen.">
+<meta property="og:image" content="https://calc.herrseibert.de/vorschau.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Calc-Kurs – LibreOffice Calc lernen, mit Sprachhilfe in 13 Sprachen">
+<meta name="twitter:card" content="summary_large_image">
+<!-- /vorschau -->
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/kurs.css?v=86b348fcee">
+<link rel="stylesheet" href="../assets/bausteine.css?v=55753a39aa">
+<script src="../assets/i18n.js?v=10f30850f4" data-page="mathe-04-zusammenhaenge" data-langs="de,en,uk,ar,ru,tr,fa,ro,sq,pl,vi,fr,es,bs"></script>
+<script src="../assets/kurs.js?v=9e081f3162"></script>
+<script src="../assets/minicalc.js?v=103505a85d" defer></script>
+<script src="../assets/minichart.js?v=f956c561c2" defer></script>
+<script src="../assets/fragen.js?v=1e4289aa23" defer></script>
+<script src="../assets/wdh.js?v=cf81cfa0bf" defer></script>
+<script src="../assets/bausteine.js?v=313e0c3830" defer></script>
+<script src="../assets/register.js?v=df52965537" defer></script>
+<script src="../assets/anim.js?v=7348d88fa2" defer></script>
+<script src="../assets/spiel.js?v=13bf4e2b48" defer></script>
+<script src="../assets/spiel-schiffe.js?v=fc42d4c791" defer></script>
+<script src="../assets/spiel-sudoku.js?v=914fc420a2" defer></script>
+<script src="../assets/spiel-verschmelzen.js?v=453e41a8ed" defer></script>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../index.html"><img class="logo" src="../favicon.svg" alt="" width="34" height="34"> Calc-Kurs <span>· LibreOffice Calc</span></a>
+    <span class="spacer"></span>
+    <button class="theme-btn" type="button" aria-label="Hell oder dunkel umschalten">◐ Hell/Dunkel</button>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <h1>Zusammenhänge – welcher Tarif ist billiger?</h1>
+    <div class="meta">
+      <span class="chip">Mathe mit Calc · Klasse 9</span>
+      <span class="chip">⏱ eine Doppelstunde</span>
+      <span class="chip">Vorwissen: Formeln ziehen mit $, Diagramme</span>
+    </div>
+  </section>
+
+  <!-- Calc-Wörter: kleine Wortliste (DaZ) -->
+  <details class="card woerter" id="woerter">
+    <summary><span class="t">📖 Calc-Wörter für diesen Baustein</span></summary>
+    <p class="note">Die Wörter links bleiben deutsch. So stehen sie in Calc und in den Aufgaben.</p>
+    <table class="plain">
+      <tbody>
+        <tr><th class="wort" lang="de">der Tarif</th><td>die Regel, nach der sich der Preis berechnet</td></tr>
+        <tr><th class="wort" lang="de">der Grundpreis</th><td>der Betrag, den du auf jeden Fall einmal zahlst, egal wie viel du nutzt</td></tr>
+        <tr><th class="wort" lang="de">die Wertetabelle</th><td>eine Tabelle, die zu jeder Menge den Preis zeigt</td></tr>
+        <tr><th class="wort" lang="de">proportional</th><td>doppelte Menge, doppelter Preis. Das geht nur ohne Grundpreis.</td></tr>
+        <tr><th class="wort" lang="de">sich kreuzen</th><td>Zwei Linien treffen sich in einem Punkt. Dort sind beide Preise gleich.</td></tr>
+        <tr><th class="wort" lang="de">XY (Streudiagramm)</th><td>Diagrammtyp in Calc, bei dem unten echte Zahlen stehen. Er passt gut für Mathe.</td></tr>
+      </tbody>
+    </table>
+  </details>
+
+  <!-- Lernschritte als Register (register.js) -->
+  <div id="lernen">
+  <!-- 1 · Einstieg mit Vorhersage -->
+  <section class="card" id="problem" data-tab="Start" data-wait>
+    <h2><span class="step-no">1</span> Zwei Roller-Apps <span class="chip">3 Min</span></h2>
+    <p class="lead">🛴 Yusuf will einen E-Scooter leihen. Er hat zwei Apps auf dem Handy.</p>
+    <ul>
+      <li><strong>Flitz:</strong> 1 € zum Losfahren, dann 15 Cent pro Minute</li>
+      <li><strong>Roll:</strong> nichts zum Losfahren, dafür 25 Cent pro Minute</li>
+    </ul>
+    <p><strong>Überleg:</strong> Welche App ist billiger?</p>
+    <div class="choices" id="predict">
+      <button type="button" class="choice" data-v="flitz">immer Flitz</button>
+      <button type="button" class="choice" data-v="roll">immer Roll</button>
+      <button type="button" class="choice" data-v="kommt">Das kommt auf die Fahrt an.</button>
+    </div>
+    <p class="fb" id="fb1" aria-live="polite"></p>
+    <div id="nachher" hidden>
+      <div id="calc1"></div>
+    </div>
+    <p class="note">🏁 Heute vergleichst du Preise mit einer Tabelle und einem Diagramm. Am Ende des Lernblocks wartet ein Minispiel auf dich.</p>
+  </section>
+
+  <!-- 2 · Weißt du noch? -->
+  <section class="card wdh" id="wdh" data-tab="Weißt du noch?" data-wait>
+    <h2><span class="step-no">2</span> 🧠 Weißt du noch? <span class="chip">4 Min</span></h2>
+    <p class="lead">Drei kurze Aufgaben zu dem, was du heute brauchst. Erst selbst überlegen, dann nachsehen.</p>
+    <div id="wdh-box"></div>
+  </section>
+
+  <!-- 3 · Erklärung als Animation -->
+  <section class="card" id="erklaerung" data-tab="So geht's" data-wait>
+    <h2><span class="step-no">3</span> Wann lohnt sich die Karte? <span class="chip">10 Min</span></h2>
+    <div id="anim1"></div>
+    <div class="rule">Ohne Grundpreis: <code>=A6*$B$3</code><br>Mit Grundpreis: <code>=$C$2+A6*$C$3</code><br>Wo sich die Linien kreuzen, kosten beide gleich viel.</div>
+    <h3 class="sub">Fallen</h3>
+    <div class="tbl-scroll">
+      <table class="plain">
+        <thead><tr><th>Das siehst du</th><th>Das ist passiert</th><th>So wird es richtig</th></tr></thead>
+        <tbody>
+          <tr><td>✘ Mit Karte kosten 10 Besuche 220 €.</td><td>Du hast die Karte für jeden Besuch neu bezahlt.</td><td>Lass die Klammer weg. Die Karte zählt nur einmal.</td></tr>
+          <tr><td>✘ Ab der 2. Zeile steht 0 €.</td><td>Der Preis ist beim Ziehen weggerutscht.</td><td>Halt ihn fest: <code>$B$3</code></td></tr>
+          <tr><td>✘ Im Diagramm ist eine Linie zu viel.</td><td>Beim Typ Linie zeichnet Calc auch die Spalte Besuche als Linie.</td><td>Nimm den Typ XY.</td></tr>
+          <tr><td>✘ Du schaust nur auf eine Zeile und entscheidest.</td><td>Bei anderen Mengen kann es anders sein.</td><td>Schau, wo sich die Linien kreuzen.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="wissen" id="gut-zu-wissen">
+      <h3 class="sub">💡 Gut zu wissen</h3>
+      <ul>
+        <li>Ohne Grundpreis beginnt die Linie bei 0. Doppelte Menge heißt dann doppelter Preis. In Mathe sagt man: proportional.</li>
+        <li>Mit Grundpreis beginnt die Linie weiter oben. Dafür steigt sie oft langsamer.</li>
+        <li>Je steiler die Linie, desto mehr kostet jedes Stück.</li>
+        <li>Für Profis: Die Kreuzung kannst du ausrechnen. Die Karte kostet 20 € und spart 2 € pro Besuch. 20 geteilt durch 2 sind 10 Besuche.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 4 · Training -->
+  <section class="card" id="training" data-tab="Training" data-wait>
+    <h2><span class="step-no">4</span> Training <span class="chip">10 Min</span></h2>
+    <h3 class="sub">Teil 1: Sticker bestellen</h3>
+    <p class="lead">🎨 Lena lässt Sticker drucken. Bei Klebix kostet jeder Sticker 30 Cent, ohne Versand. Bei Pappo kostet jeder nur 10 Cent, dazu kommen einmal 6 € Versand.</p>
+    <div id="calc2"></div>
+    <p class="fb" id="fb2" aria-live="polite"></p>
+    <div id="teil2" hidden>
+      <div class="chart-box" id="chart2"></div>
+      <h3 class="sub">Teil 2: Doppelt so viel, doppelt so teuer?</h3>
+      <div id="bau1"></div>
+    </div>
+  </section>
+
+  <!-- 5 · Kurz-Check -->
+  <section class="card" id="check" data-tab="Kurz-Check" data-wait>
+    <h2><span class="step-no">5</span> Kurz-Check <span class="chip">3 Min</span></h2>
+    <p class="lead">Vier Fragen. Hast du es verstanden? Dann wartet das Minispiel.</p>
+    <div id="quiz"></div>
+  </section>
+
+  <!-- ★ · Belohnung -->
+  <section class="card" id="spiel" data-tab="Spiel">
+    <h2><span class="step-no">★</span> Minispiel <span class="chip">5 Min</span></h2>
+    <p class="lead">Geschafft! Du hast <strong>5 Minuten</strong> Spielzeit. Danach geht es in Calc weiter.</p>
+    <div id="spiel1"></div>
+  </section>
+  </div>
+
+  <!-- 6 · In Calc -->
+  <section class="card calc-block" id="ueben">
+    <h2><span class="step-no">6</span> Jetzt in LibreOffice Calc <span class="chip">40 Min</span></h2>
+    <p class="lead">Jede Aufgabe ist eine eigene Datei. Oben in der Datei steht <strong>✔ FERTIG!</strong>, wenn alles stimmt. Zeig es deiner Lehrkraft.</p>
+    <h3 class="sub"><span class="badge basis">Pflicht</span> Das machen alle</h3>
+    <div class="dl">
+      <a href="../downloads/m04-zusammenhaenge-1.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Aufgabe 1 · T-Shirts für den Abschluss</strong><small>m04-zusammenhaenge-1.ods</small></span>
+      </a>
+      <a class="sol" href="../downloads/m04-zusammenhaenge-1-LOESUNG.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Lösung</strong><small>Erst selbst probieren, dann vergleichen!</small></span>
+      </a>
+    </div>
+    <div class="dl">
+      <a href="../downloads/m04-zusammenhaenge-2.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Aufgabe 2 · Welcher Tarif passt?</strong><small>m04-zusammenhaenge-2.ods</small></span>
+      </a>
+      <a class="sol" href="../downloads/m04-zusammenhaenge-2-LOESUNG.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Lösung</strong><small>Erst selbst probieren, dann vergleichen!</small></span>
+      </a>
+    </div>
+    <h3 class="sub"><span class="badge plus">Plus</span> Nur wenn du mit Pflicht fertig bist</h3>
+    <div class="dl plus">
+      <a href="../downloads/m04-zusammenhaenge-3.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Aufgabe 3 · Wir teilen den Bus</strong><small>m04-zusammenhaenge-3.ods · neu: eine Kurve statt einer geraden Linie</small></span>
+      </a>
+      <a class="sol" href="../downloads/m04-zusammenhaenge-3-LOESUNG.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Lösung</strong><small>Erst selbst probieren, dann vergleichen!</small></span>
+      </a>
+    </div>
+    <div class="frei-box" id="freiwillig">
+      <h3 class="frei-titel"><span class="badge expedition">Freiwillig</span> Für alle, die mehr wollen</h3>
+    <div class="dl frei">
+      <a href="../downloads/m04-zusammenhaenge-expedition.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>★ Expedition · Die Rechnung rückwärts</strong><small>m04-zusammenhaenge-expedition.ods · aus zwei Rechnungen den Grundpreis finden</small></span>
+      </a>
+      <a class="sol" href="../downloads/m04-zusammenhaenge-expedition-LOESUNG.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Lösung</strong><small>Erst selbst probieren, dann vergleichen!</small></span>
+      </a>
+    </div>
+    </div>
+  </section>
+
+  <!-- Merke -->
+  <section class="card merke print-keep" id="merke">
+    <h2>Merke (Hefteintrag)</h2>
+    <ul>
+      <li>Ohne Grundpreis: Menge mal Preis: <code>=A6*$B$3</code></li>
+      <li>Mit Grundpreis: Grundpreis plus Menge mal Preis: <code>=$C$2+A6*$C$3</code></li>
+      <li>Welcher Tarif billiger ist, kommt auf die Menge an.</li>
+      <li>Diagramm für zwei Tarife: Tabelle mit Überschriften markieren, dann Einfügen → Diagramm … → XY (Streudiagramm) → Punkte und Linien.</li>
+      <li>Wo sich die Linien kreuzen, kosten beide gleich viel. Danach ist der andere Tarif billiger.</li>
+    </ul>
+    <div class="btn-row"><button class="btn secondary" type="button" onclick="window.print()">🖨 Merke drucken</button></div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap t">Lernmaterial von <a href="https://herrseibert.de">herrseibert.de</a> · Lizenz <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.de">CC BY-SA 4.0</a> · ohne Tracking, ohne Cookies<br>Erstellt von der KI Claude von Anthropic.</div>
+  <div class="wrap t gh">Fehler gefunden oder eine Idee? → <a href="https://github.com/baumlaube/calc-course">Kurs auf GitHub</a></div>
+  <div class="wrap legal"><a href="../impressum.html">Impressum</a> · <a href="../datenschutz.html">Datenschutz</a></div>
+</footer>
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const { feedback, kurzCheck } = window.Kurs;
+  const T = (x) => (window.T ? window.T(x) : x);
+
+  /* ---------- 1 · Start: zwei Roller-Apps ---------- */
+  const fb1 = document.getElementById("fb1");
+  const predict = document.getElementById("predict");
+  predict.addEventListener("click", (ev) => {
+    const b = ev.target.closest(".choice");
+    if (!b || b.disabled) return;
+    predict.querySelectorAll(".choice").forEach((x) => { x.disabled = true; });
+    predict.querySelector('[data-v="kommt"]').classList.add("right");
+    const v = b.dataset.v, ok = v === "kommt";
+    if (!ok) b.classList.add("wrong");
+    document.getElementById("nachher").hidden = false;
+    const c = new MiniCalc(document.getElementById("calc1"), { cols: 2, rows: 3, editable: ["B1"], decimal: "comma", select: "B1",
+      cells: { A1: T("Minuten"), B1: 5, A2: "Flitz", B2: "=1+B1*0,15", A3: "Roll", B3: "=B1*0,25" },
+      styles: { A1: "label", A2: "label", A3: "label" }, formats: { B2: "eur", B3: "eur" } });
+    c.on((k, src) => {
+      if (src === "reset") return;
+      const m = c.get("B1");
+      if (typeof m !== "number" || m < 0) { feedback(fb1, T("Tipp in B1 nur eine Zahl, zum Beispiel 20."), "hint"); return; }
+      if (Math.abs(m - 10) < 1e-9) feedback(fb1, T("✔ Super, gefunden! Bei 10 Minuten kosten beide 2,50 €. Kürzere Fahrten sind mit Roll billiger, längere mit Flitz."), "ok");
+      else if (m < 10) feedback(fb1, T("Hier ist Roll billiger. Such weiter: Bei wie vielen Minuten kosten beide gleich viel?"), "info");
+      else feedback(fb1, T("Hier ist Flitz billiger. Such weiter: Bei wie vielen Minuten kosten beide gleich viel?"), "info");
+    });
+    Register.done("problem");
+    feedback(fb1, (ok ? T("✔ Genau!") + " " : v === "flitz" ? T("Schau auf 5 Minuten: Da ist Flitz teurer.") + " " : T("Bei 5 Minuten stimmt das. Aber bei 20 Minuten ist Roll teurer.") + " ") +
+      T("Es kommt darauf an, wie lange Yusuf fährt.") + " " +
+      T("Probier es aus: Tipp in B1 andere Minuten. Bei wie vielen Minuten kosten beide gleich viel?"), ok ? "ok" : "hint");
+  });
+
+  /* ---------- 3 · Erklär-Animation: Schwimmbad mit und ohne Karte ---------- */
+  const animEl = document.getElementById("anim1");
+  const animChart = document.createElement("div");
+  const reihen = [6, 7, 8, 9, 10];
+  const zeichne = (h) => {
+    animChart.innerHTML = "";
+    window.MiniChart.render(animChart, { type: "line", title: T("Kosten im Schwimmbad"), labels: reihen.map((r) => h.c.get("A" + r)),
+      series: [{ name: T("ohne Karte"), values: reihen.map((r) => h.c.get("B" + r)) }, { name: T("mit Karte"), values: reihen.map((r) => h.c.get("C" + r)) }],
+      xTitle: T("Besuche"), yTitle: T("Euro") });
+  };
+  Anim(animEl, {
+    calc: { cols: 3, rows: 10, decimal: "comma", select: "B6",
+      cells: { B1: "ohne", C1: "mit Karte", A2: "Karte", B2: 0, C2: 20, A3: "pro Besuch", B3: 4, C3: 2,
+        A5: "Besuche", B5: "ohne", C5: "mit Karte", A6: 0, A7: 5, A8: 10, A9: 15, A10: 20 },
+      styles: { B1: "head", C1: "head", A2: "label", A3: "label", B2: "fix", C2: "fix", B3: "fix", C3: "fix", A5: "head", B5: "head", C5: "head" },
+      formats: { B: "eur", C: "eur" } },
+    intro: "Im Schwimmbad kostet ein Besuch 4 €. Mit der Karte kostet er nur 2 €, aber die Karte kostet einmal 20 €. Lohnt sie sich? Klick auf Start.",
+    steps: [
+      { say: "Zuerst ohne Karte: Besuche mal Preis. Bei 0 Besuchen sind es 0 €. Das <strong>$</strong> hält den Preis fest.",
+        run: async (h) => { animChart.innerHTML = ""; h.mark(["A6", "B3"]); await h.wait(500); await h.type("B6", "=A6*$B$3"); h.select("B6"); } },
+      { say: "Jetzt mit Karte. Die Karte zahlst du <strong>einmal</strong>. Darum steht sie vorn, mit plus. Dann kommt Besuche mal Preis.",
+        run: async (h) => { h.mark(["C2", "C3"]); await h.wait(500); await h.type("C6", "=$C$2+A6*$C$3"); h.select("C6"); } },
+      { say: "Bei 0 Besuchen steht hier schon 20 €. Das ist die Karte. Jetzt ziehen wir beide Formeln nach unten.",
+        run: async (h) => { h.mark(["C6"]); await h.wait(500); await h.fill("B6", ["B7", "B8", "B9", "B10"]); await h.fill("C6", ["C7", "C8", "C9", "C10"]); } },
+      { say: "So eine Tabelle heißt <strong>Wertetabelle</strong>. Bei 5 Besuchen ist es ohne Karte billiger. Bei 15 Besuchen ist es mit Karte billiger.",
+        run: async (h) => { h.mark(["B7", "C9"]); await h.wait(500); } },
+      { say: "Im Diagramm siehst du alles auf einen Blick: zwei Linien. Eine beginnt bei 0 €, die andere bei 20 €.",
+        run: async (h) => { zeichne(h); h.mark(["B6", "C6"]); await h.wait(500); } },
+      { say: "Bei 10 Besuchen <strong>kreuzen</strong> sich die Linien. Dort kostet beides 40 €. Links davon ist es ohne Karte billiger, rechts davon mit Karte.",
+        run: async (h) => { h.mark(["B8", "C8"]); await h.wait(500); } },
+      { say: "Warum genau 10? Die Karte spart pro Besuch 2 €. Nach 10 Besuchen hast du 20 € gespart. So viel hat die Karte gekostet.",
+        run: async (h) => { h.mark(["C2", "B3", "C3"]); await h.wait(500); } },
+      { say: "Gleich wird die Karte teurer: 30 € statt 20 €. Überleg: Lohnt sie sich dann früher oder später?", knopf: "✎ Ändern ▶",
+        run: async (h) => { h.mark(["C2"]); await h.wait(500); } },
+      { say: "Später! Jetzt kreuzen sich die Linien erst bei 15 Besuchen. Du hast nur eine Zelle geändert, Tabelle und Diagramm ziehen mit. 🎉",
+        run: async (h) => { await h.wait(500); await h.type("C2", "30"); zeichne(h); h.flash(["C9"]); h.mark(["C2", "B9", "C9"]); } },
+    ],
+    onDone: () => Register.done("erklaerung"),
+  });
+  animEl.querySelector(".anim-calc").after(animChart);
+  animChart.className = "chart-box anim-chart";
+
+  /* ---------- 4 · Training, Teil 1: Sticker ---------- */
+  const w = (c, a) => c.get(a);
+  // getippte Zahl statt Zelle?
+  const getippt = (c, cell) => /\d/.test(c.getRaw(cell).toUpperCase().replace(/\$?[A-Z]+\$?\d+/g, ""));
+  const ZELLEN = "Tipp keine Zahlen in die Formel. Klick die Zellen an.";
+  const nah = (a, b) => typeof a === "number" && Math.abs(a - b) < 0.005;
+  const mitZellen = (cell, wert) => (c) => (getippt(c, cell) ? NaN : wert(c));
+  const klebix = (c, r) => w(c, "A" + r) * w(c, "B3"), pappo = (c, r) => w(c, "C2") + w(c, "A" + r) * w(c, "C3");
+  const hintPappo = (r) => (c, x) => (getippt(c, "C" + r) ? T(ZELLEN)
+    : nah(x, w(c, "A" + r) * w(c, "C3")) ? T("Fast! Es fehlt noch der Versand.")
+    : nah(x, (w(c, "C2") + w(c, "C3")) * w(c, "A" + r)) ? T("Den Versand zahlt sie nur einmal. Lass die Klammer weg.")
+    : T(r === 6 ? "Versand plus Menge mal Preis: <code>=C2+A6*C3</code>" : "Versand plus Menge mal Preis: <code>=C2+A7*C3</code>"));
+  Fragen(document.getElementById("calc2"), document.getElementById("fb2"), {
+    cols: 3, rows: 10, select: "B6",
+    cells: { B1: "Klebix", C1: "Pappo", A2: "Versand", B2: 0, C2: 6, A3: "pro Stück", B3: 0.3, C3: 0.1,
+      A5: "Sticker", B5: "Klebix", C5: "Pappo", A6: 20, A7: 50, A9: "gespart", A10: "gleich bei" },
+    styles: { B1: "head", C1: "head", A2: "label", A3: "label", B2: "fix", C2: "fix", B3: "fix", C3: "fix", A5: "head", B5: "head", C5: "head", A9: "label", A10: "label" },
+    formats: { B2: "eur", C2: "eur", B3: "eur", C3: "eur", B6: "eur", C6: "eur", B7: "eur", C7: "eur", B9: "eur" },
+    tasks: [
+      { cell: "B6", q: "Was kosten 20 Sticker bei Klebix?", want: mitZellen("B6", (c) => klebix(c, 6)),
+        hint: (c) => (getippt(c, "B6") ? T(ZELLEN) : T("Menge mal Preis pro Stück: <code>=A6*B3</code>")) },
+      { cell: "C6", q: "Was kosten 20 Sticker bei Pappo? Denk an den Versand.", want: mitZellen("C6", (c) => pappo(c, 6)), hint: hintPappo(6) },
+      { cell: "B7", q: "Und 50 Sticker bei Klebix?", want: mitZellen("B7", (c) => klebix(c, 7)),
+        hint: (c) => (getippt(c, "B7") ? T(ZELLEN) : T("Menge mal Preis pro Stück: <code>=A7*B3</code>")) },
+      { cell: "C7", q: "Und 50 Sticker bei Pappo?", want: mitZellen("C7", (c) => pappo(c, 7)), hint: hintPappo(7) },
+      { cell: "B9", q: "Wie viel Euro spart Lena bei 50 Stickern mit Pappo?", want: mitZellen("B9", (c) => klebix(c, 7) - pappo(c, 7)),
+        hint: (c, x) => (getippt(c, "B9") ? T(ZELLEN)
+          : nah(x, pappo(c, 7) - klebix(c, 7)) ? T("Andersherum! Klebix ist hier teurer und steht vorn.")
+          : T("Klebix minus Pappo in Zeile 7: <code>=B7-C7</code>")) },
+      { cell: "B10", q: "Bei wie vielen Stickern kosten beide gleich viel? Teile den Versand durch das, was Lena pro Sticker spart.",
+        want: mitZellen("B10", (c) => w(c, "C2") / (w(c, "B3") - w(c, "C3"))),
+        hint: (c, x) => (getippt(c, "B10") ? T(ZELLEN)
+          : nah(x, w(c, "C2") / w(c, "B3") - w(c, "C3")) ? T("Der Unterschied braucht eine Klammer: <code>=C2/(B3-C3)</code>")
+          : T("Pro Sticker spart sie B3 minus C3. Also: <code>=C2/(B3-C3)</code>")) },
+    ],
+    done: "🏆 Bei 30 Stickern kosten beide gleich viel. Weniger Sticker: Klebix. Mehr Sticker: Pappo. Schau aufs Diagramm. Danach kommt Teil 2 ↓",
+    onDone: () => {
+      const t2 = document.getElementById("teil2");
+      if (!t2.hidden) return;
+      t2.hidden = false;
+      const x = [0, 10, 20, 30, 40, 50];
+      window.MiniChart.render(document.getElementById("chart2"), { type: "line", title: T("Was kosten die Sticker?"), labels: x,
+        series: [{ name: "Klebix", values: x.map((n) => n * 0.3) }, { name: "Pappo", values: x.map((n) => 6 + n * 0.1) }], xTitle: T("Sticker"), yTitle: T("Euro") });
+      t2.scrollIntoView({ behavior: "smooth", block: "start" });
+    },
+  });
+
+  /* ---------- 4 · Training, Teil 2: proportional oder nicht ---------- */
+  Bausteine.sortieren(document.getElementById("bau1"), {
+    aufgabe: "Du nimmst doppelt so viel. Zahlst du dann auch genau doppelt so viel? <span class='bs-wie'>Zieh jede Karte an ihren Platz. Oder klick zuerst die Karte an, dann den Platz.</span>",
+    koerbe: ["ja, genau doppelt", "nein, nicht doppelt"],
+    karten: [
+      { text: "Äpfel: 1 kg kostet 3 €.", korb: 0, tipp: "Rechne 1 kg und 2 kg aus." },
+      { text: "Taxi: 4 € Grundpreis, dann 2 € pro Kilometer", korb: 1, tipp: "Rechne 5 km und 10 km aus." },
+      { text: "Parkhaus: 1,50 € für jede Stunde", korb: 0, tipp: "Rechne 2 und 4 Stunden aus." },
+      { text: "Pizza: 9 € pro Stück, dazu einmal 3 € für die Lieferung", korb: 1, tipp: "Rechne 1 Pizza und 2 Pizzen aus." },
+      { text: "Handy-Flat: 15 € im Monat, egal wie viel du surfst", korb: 1, tipp: "Du surfst doppelt so viel. Was zahlst du?" },
+      { text: "Kopien: 10 Cent pro Blatt", korb: 0, tipp: "Rechne 10 und 20 Blatt aus." },
+    ],
+    ok: "✔ Richtig! Genau doppelt geht nur, wenn es keinen Grundpreis gibt. Das heißt proportional.",
+    onDone: () => Register.done("training"),
+  });
+
+  /* ---------- 5 · Kurz-Check ---------- */
+  const fragen = [
+    { q: "Zwei Linien im Diagramm kreuzen sich bei 8 Stück. Was heißt das?",
+      options: ["Bei 8 Stück kosten beide gleich viel.", "Mehr als 8 Stück darf man nicht kaufen.", "Beide kosten 8 €."], right: 0,
+      why: "Im Kreuzungspunkt sind Menge und Preis bei beiden gleich.",
+      miss: [null, "Die Linien gehen danach weiter.", "8 ist hier die Menge, nicht der Preis."] },
+    { q: "Ein Taxi kostet 4 € Grundpreis und 2 € pro Kilometer. Was kosten 5 km?",
+      options: ["14 €", "30 €", "10 €"], right: 0,
+      why: "5 mal 2 € sind 10 €. Dazu kommen einmal 4 €.",
+      miss: [null, "Den Grundpreis zahlst du nur einmal, nicht für jeden Kilometer.", "Hier fehlt der Grundpreis."] },
+    { q: "Der Grundpreis steht in C2, der Preis pro Stück in C3, die Menge in A6. Welche Formel kannst du nach unten ziehen?",
+      options: ["<code>=$C$2+A6*$C$3</code>", "<code>=C2+A6*C3</code>", "<code>=($C$2+$C$3)*A6</code>"], right: 0,
+      why: "C2 und C3 bleiben fest. A6 wandert mit.",
+      miss: [null, "Ohne $ rutschen C2 und C3 beim Ziehen weg.", "So zahlst du den Grundpreis für jedes Stück."] },
+    { q: "Eine Linie beginnt im Diagramm bei 15 €, obwohl die Menge 0 ist. Was sind die 15 €?",
+      options: ["der Grundpreis", "der Preis für 1 Stück", "ein Fehler im Diagramm"], right: 0,
+      why: "Den Grundpreis zahlst du auch, wenn du nichts nutzt.",
+      miss: [null, "Bei der Menge 0 hast du noch kein Stück.", "Das ist richtig so: Es gibt Tarife mit Grundpreis."] },
+    { q: "Bei welchem Preis gilt: doppelte Menge, doppelter Preis?",
+      options: ["2 € pro Heft", "2 € pro Heft und 5 € Versand", "10 € im Monat, egal wie viel"], right: 0,
+      why: "Ohne Grundpreis und ohne Versand ist der Preis proportional.",
+      miss: [null, "Den Versand zahlst du nur einmal. Er wird nicht doppelt.", "Hier bleibt der Preis immer gleich."] },
+    { q: "Karte A: 5 € pro Besuch. Karte B: 30 € im Monat, so oft du willst. Du gehst 4-mal im Monat. Was ist billiger?",
+      options: ["Karte A", "Karte B", "beide gleich"], right: 0,
+      why: "4 mal 5 € sind 20 €. Das ist weniger als 30 €.",
+      miss: [null, "Karte B lohnt sich erst, wenn du mehr als 6-mal gehst.", "Gleich viel kosten beide erst bei 6 Besuchen."] },
+    { q: "Eine Karte kostet 24 € und spart dir bei jedem Besuch 3 €. Nach wie vielen Besuchen hast du die 24 € wieder gespart?",
+      options: ["8", "21", "72"], right: 0,
+      why: "24 geteilt durch 3 sind 8.",
+      miss: [null, "Hier wird geteilt, nicht minus gerechnet.", "Hier wird geteilt, nicht mal genommen."] },
+    { q: "Welcher Diagrammtyp passt in Calc gut, wenn in der ersten Spalte die Menge als Zahl steht?",
+      options: ["XY (Streudiagramm)", "Kreis", "Netz"], right: 0,
+      why: "Bei XY steht die Menge unten an der Achse, und jede Preisspalte wird eine Linie.",
+      miss: [null, "Ein Kreis zeigt Teile von einem Ganzen.", "In einem Netz sieht man keine Kreuzung."] },
+    { q: "Linie A ist steiler als Linie B. Was weißt du dann?",
+      options: ["Bei A kostet jedes Stück mehr als bei B.", "A ist immer teurer als B.", "A hat den höheren Grundpreis."], right: 0,
+      why: "Steil heißt: Mit jedem Stück steigt der Preis stark.",
+      miss: [null, "Nicht immer: Hat B einen Grundpreis, kann B am Anfang teurer sein.", "Den Grundpreis siehst du ganz links, wo die Linie beginnt."] },
+    { q: "Eine Linie im Diagramm geht waagerecht, sie steigt nicht und fällt nicht. Welcher Tarif ist das?",
+      options: ["eine Flat", "ein Tarif ohne Grundpreis", "ein Tarif, der immer billiger wird"], right: 0,
+      why: "Bei einer Flat zahlst du immer gleich viel.",
+      miss: [null, "Ohne Grundpreis beginnt die Linie bei 0 und steigt.", "Dann würde die Linie fallen."] },
+    { q: "Firma A und Firma B kosten bei 12 T-Shirts gleich viel. A hat keinen Grundpreis. Du brauchst 30 T-Shirts. Welche Firma ist billiger?",
+      options: ["Firma B", "Firma A", "beide gleich"], right: 0,
+      why: "Nach der Kreuzung ist die Firma mit dem Grundpreis billiger. Bei ihr kostet jedes Stück weniger.",
+      miss: [null, "Firma A ist nur bei weniger als 12 T-Shirts billiger.", "Gleich viel kosten sie nur bei 12 T-Shirts."] },
+    { q: "Der Grundpreis von Firma B wird höher. Was passiert mit der Kreuzung?",
+      options: ["Sie kommt erst bei einer größeren Menge.", "Sie bleibt, wo sie ist.", "Sie kommt schon bei einer kleineren Menge."], right: 0,
+      why: "Du musst mehr kaufen, bis du den höheren Grundpreis wieder gespart hast.",
+      miss: [null, "Die ganze Linie von B rutscht nach oben.", "Ein höherer Grundpreis lohnt sich später, nicht früher."] },
+  ];
+  kurzCheck(document.getElementById("quiz"), fragen, { onDone: () => Register.done("check") });
+  Spiel(document.getElementById("spiel1"), { key: "m04", minuten: 5, nachfuellen: "check", after: "ueben", fragen });
+});
+</script>
+<script>
+/* 2 · Weißt du noch? – Preistabelle (Mathe), $ beim Ziehen (8.5), Diagramm erstellen (8.6) */
+document.addEventListener("DOMContentLoaded", () => {
+  Wdh(document.getElementById("wdh-box"), [
+    { type: "baustein", from: "aus Mathe", q: "Ein Heft kostet 2 €. In der Preisliste sind Fehler. Welche Zeilen stimmen?",
+      bau: (box, onDone) => Bausteine.anklicken(box, {
+        aufgabe: "Klick alle Zeilen an, die <strong>richtig</strong> sind.",
+        kopf: [T("Hefte"), T("Preis")],
+        zeilen: [[1, "2 €"], [3, "6 €"], [5, "12 €"], [6, "12 €"], [8, "10 €"], [10, "20 €"]],
+        richtig: [0, 1, 3, 5],
+        ok: "✔ Richtig! Anzahl mal 2 €. Bei 5 Heften sind es 10 €, bei 8 Heften 16 €.", onDone }) },
+    { type: "tippen", from: "aus Klasse 8", href: "../k8/05-absolute-bezuege.html",
+      q: "Was kosten 2 Karten? Schreib die Formel in B4 so, dass du sie <strong>nach unten ziehen</strong> kannst.",
+      table: { cols: 2, rows: 6, cells: { A1: "Preis", B1: 7, A3: "Karten", B3: "Kosten", A4: 2, A5: 5, A6: 9 },
+        styles: { A1: "label", A3: "head", B3: "head" }, formats: { B1: "eur", B4: "eur", B5: "eur", B6: "eur" } },
+      cell: "B4", solution: "=A4*$B$1", check: Wdh.checks.dollar({ fix: "B1", move: "A4", value: 14 }),
+      why: "A4 wandert beim Ziehen mit. <code>$B$1</code> bleibt fest." },
+    { type: "baustein", from: "aus Klasse 8", href: "../k8/06-diagramme.html", q: "Wie machst du in Calc aus einer Tabelle ein Diagramm?",
+      bau: (box, onDone) => Bausteine.reihenfolge(box, {
+        aufgabe: "Bring die Schritte in die richtige Reihenfolge.",
+        schritte: ["Tabelle mit den Überschriften markieren", "Menü Einfügen → Diagramm … öffnen", "Diagrammtyp wählen und auf Weiter klicken", "Titel eintippen", "Fertigstellen"],
+        ok: "✔ Richtig! Genau so machst du es heute wieder.", onDone }) },
+  ], { onDone: () => Register.done("wdh") });
+});
+</script>
+<script>
+/* Register erst bauen, wenn alle Übungen fertig aufgebaut sind */
+document.addEventListener("DOMContentLoaded", () => {
+  Register(document.getElementById("lernen"), { key: "m04", after: "ueben", nr: "Mathe" });
+});
+</script>
+</body>
+</html>
