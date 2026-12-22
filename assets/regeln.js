@@ -67,6 +67,7 @@
 
   /**
    * Dialog wie in Calc. opts: { calc, cells:[…], range:"B2:B9", max: 3, onOk(rules, result) }
+   * Für „Bearbeiten …“ (verwalten): start: [{ op, a: "3", style }] füllt die Felder vor, nurLesen: true färbt nicht selbst.
    */
   function dialog(box, opts) {
     const rules = [];
@@ -97,6 +98,8 @@
       list.appendChild(row);
       const op = row.querySelector(".dlg-op"), st = row.querySelector(".dlg-st"), prev = row.querySelector(".dlg-prev");
       op.value = pre.op || ">";
+      row.querySelector(".dlg-a").value = pre.rawA ?? pre.a ?? "";
+      row.querySelector(".dlg-b").value = pre.rawB ?? pre.b ?? "";
       st.value = pre.style || "bad";
       const sync = () => {
         const bt = op.value === "between";
@@ -115,23 +118,87 @@
         b: parseVal(row.querySelector(".dlg-b").value),
         style: row.querySelector(".dlg-st").value,
         rawA: row.querySelector(".dlg-a").value,
+        rawB: row.querySelector(".dlg-b").value,
       }));
     }
     box.querySelector(".dlg-add").addEventListener("click", () => addRow());
     box.querySelector(".dlg-del").addEventListener("click", () => { if (list.children.length > 1) list.lastChild.remove(); });
     box.querySelector(".dlg-ok").addEventListener("click", () => {
       applied = read();
+      if (opts.nurLesen) { opts.onOk(applied, null); return; }
       const res = apply(opts.calc, opts.cells, applied);
       if (opts.onOk) opts.onOk(applied, res);
     });
     // Ändert sich eine Zahl, passt sich die Farbe an – wie in Calc
-    opts.calc.on((c, src) => {
+    if (!opts.nurLesen) opts.calc.on((c, src) => {
       if (src === "reset") applied = [];
       const res = apply(c, opts.cells, applied);
       if (opts.onChange && src !== "reset") opts.onChange(applied, res, src);
     });
-    addRow();
+    (opts.start && opts.start.length ? opts.start : [{}]).forEach(addRow);
     return { rules: () => applied, reset: () => { applied = []; apply(opts.calc, opts.cells, []); list.innerHTML = ""; addRow(); } };
+  }
+
+  /**
+   * „Verwalten“ wie in Calc: erst das Menü Format → Bedingt (Bedingung … oder Verwalten …), dann die Liste aller
+   * Bedingungen mit Hinzufügen …, Bearbeiten … und Entfernen. Erst OK in der Liste färbt neu – wie in Calc.
+   * opts: { calc, eintraege: [{ range: "B2:B9", cells: […], rules: [{ op, a: "3", style }] }], onNeu(), onOk(eintraege, result), onSchritt("auf" | "geaendert" | "weg") }
+   * onNeu: Jemand will wieder eine neue Bedingung machen, statt die falsche zu ändern.
+   */
+  function verwalten(box, opts) {
+    const schritt = (art) => { if (opts.onSchritt) opts.onSchritt(art); };
+    const wert = (x) => (typeof x === "string" ? parseVal(x) : x);
+    const fest = (liste) => liste.map((e) => Object.assign({}, e, { rules: e.rules.map((r) => Object.assign({ rawA: r.a, rawB: r.b }, r, { a: wert(r.a), b: wert(r.b) })) }));
+    let gilt = fest(opts.eintraege), arbeit = [], wahl = 0;
+    /** Mehrere Einträge können sich überlappen: Der erste, der passt, färbt die Zelle. */
+    function faerben() {
+      const out = {};
+      gilt.forEach((e) => e.cells.forEach((a) => { out[a] = out[a] || styleFor(opts.calc.get(a), e.rules); }));
+      Object.entries(opts.calc.tds).forEach(([a, td]) => {
+        CLASSES.forEach((c) => td.classList.remove(c));
+        if (out[a]) td.classList.add("cf-" + out[a]);
+      });
+      return out;
+    }
+    const satz = (r) => r ? `${T("Zellwert")} ${r.op === "between" ? T("zwischen") : r.op} ${r.rawA || ""}${r.op === "between" ? " " + T("und") + " " + (r.rawB || "") : ""}`.replace(/</g, "&lt;") : "";
+    const knopf = (cls, text) => `<button type="button" class="btn secondary ${cls}">${T(text)}</button>`;
+    function menue() {
+      box.className = "dlg";
+      box.innerHTML = `<div class="dlg-title">${T("Menü Format → Bedingt")}</div><div class="dlg-btns">${knopf("vw-neu", "Bedingung …")}${knopf("vw-auf", "Verwalten …")}</div>`;
+      box.querySelector(".vw-neu").addEventListener("click", () => opts.onNeu());
+      box.querySelector(".vw-auf").addEventListener("click", () => { arbeit = gilt.slice(); wahl = 0; liste(); schritt("auf"); });
+    }
+    function liste() {
+      box.className = "dlg";
+      box.innerHTML = `<div class="dlg-title">${T("Bedingte Formatierung verwalten")}</div>
+        <div class="vw-liste"><div class="vw-kopf"><span>${T("Bereich")}</span><span>${T("Erste Bedingung")}</span></div></div>
+        <div class="dlg-btns">${knopf("vw-neu", "Hinzufügen …")}${knopf("vw-edit", "Bearbeiten …")}${knopf("vw-weg", "Entfernen")}
+        <button type="button" class="btn vw-ok">OK</button></div>`;
+      const l = box.querySelector(".vw-liste");
+      arbeit.forEach((e, i) => {
+        const b = document.createElement("button");
+        b.type = "button";
+        b.className = "vw-zeile";
+        b.setAttribute("aria-pressed", String(i === wahl));
+        b.innerHTML = `<span dir="ltr">${e.range}</span><span>${satz(e.rules[0])}</span>`;
+        b.addEventListener("click", () => { wahl = i; l.querySelectorAll(".vw-zeile").forEach((x, k) => x.setAttribute("aria-pressed", String(k === i))); });
+        l.appendChild(b);
+      });
+      const edit = box.querySelector(".vw-edit"), weg = box.querySelector(".vw-weg");
+      edit.disabled = weg.disabled = !arbeit.length;
+      box.querySelector(".vw-neu").addEventListener("click", () => opts.onNeu());
+      edit.addEventListener("click", bearbeiten);
+      weg.addEventListener("click", () => { arbeit = arbeit.filter((_, i) => i !== wahl); wahl = 0; liste(); schritt("weg"); });
+      box.querySelector(".vw-ok").addEventListener("click", () => { gilt = arbeit; menue(); opts.onOk(gilt, faerben()); });
+    }
+    function bearbeiten() {
+      const e = arbeit[wahl];
+      dialog(box, { calc: opts.calc, cells: e.cells, range: e.range, start: e.rules, nurLesen: true,
+        onOk: (rules) => { arbeit = arbeit.map((x, i) => (i === wahl ? Object.assign({}, x, { rules }) : x)); liste(); schritt("geaendert"); } });
+    }
+    menue();
+    faerben();
+    return { neu: (eintraege) => { gilt = fest(eintraege); menue(); faerben(); } };
   }
 
   /** Datenbalken und Farbskala für die Expedition */
@@ -158,5 +225,5 @@
     });
   }
 
-  window.Regeln = { apply, dialog, styleFor, parseVal, databar, colorscale };
+  window.Regeln = { apply, dialog, verwalten, styleFor, parseVal, databar, colorscale };
 })();

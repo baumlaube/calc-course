@@ -400,6 +400,18 @@ html:not(.mc-touch) .mc-touch-only { display: none !important; }
 .dlg input { width: 5.5em; }
 .dlg-prev { display: inline-block; padding: 2px 10px; border-radius: 4px; font-weight: 600; }
 .dlg-btns { display: flex; gap: 8px; flex-wrap: wrap; }
+/* Verwalten …: Liste aller Bedingungen, eine Zeile ist gewählt (blau wie in Calc) */
+.vw-liste { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; overflow: hidden; margin: 0 0 10px; }
+.vw-kopf, .vw-zeile { display: grid; grid-template-columns: 5.5em minmax(0, 1fr); gap: 10px; padding: 8px 12px; text-align: start; }
+.vw-kopf { font-weight: 700; font-size: 14px; color: var(--muted); border-bottom: 1px solid var(--line); }
+.vw-zeile { width: 100%; font: inherit; color: var(--text); background: none; border: 0; cursor: pointer; }
+.vw-zeile:hover { background: var(--surface-2); }
+.vw-zeile[aria-pressed="true"] { background: var(--accent); color: #fff; }
+.vw-zeile:focus-visible { outline: 3px solid var(--accent); outline-offset: -3px; }
+.vw-hilfe { border-left: 4px solid var(--accent); background: var(--surface-2); border-radius: 8px; padding: 10px 14px; }
+.calc-dlg .b > .vw-an { background: var(--accent); color: #fff; padding: 2px 8px; border-radius: 4px; }
+.calc-dlg .vw-kn { display: inline-block; border: 1px solid var(--line); border-radius: 6px; padding: 2px 10px; margin: 6px 6px 0 0; background: var(--surface-2); }
+.calc-dlg .vw-kn.an { border-color: var(--accent); font-weight: 700; color: var(--accent); }
 .vorlagen { display: flex; gap: 8px; flex-wrap: wrap; margin: 8px 0; }
 .vorlagen span { padding: 3px 12px; border-radius: 6px; font-weight: 600; }
 .bs-farbe { display: inline-block; padding: 1px 12px; border-radius: 6px; }
