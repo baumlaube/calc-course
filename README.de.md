@@ -14,7 +14,7 @@ Freier Lernpfad für **LibreOffice Calc** an der Mittelschule in Bayern, Jahrgan
 | `k8/` | Klasse 8: erste Schritte, Formeln, Funktionen, Ausfüllen, absolute Bezüge, Diagramme, Projekt Klassenfahrt |
 | `k9/` | Klasse 9: Fehlerdetektiv, Prozentrechnung, WENN (3 Teile), bedingte Formatierung (2 Teile), Fit für die Probe |
 | `wik/` | Module für WiK, Klasse 8 bis 10 (z. B. Kassenbuch, Haushaltsbuch, Drucken, ZÄHLENWENN, SVERWEIS, Datum) |
-| `mathe/` | Mathe mit Calc, Klasse 9: Flächen und Runden, Pythagoras, Zinsen, Tarife vergleichen (weitere folgen) |
+| `mathe/` | Mathe mit Calc, Klasse 9: Flächen und Runden, Pythagoras, Zinsen, Tarife vergleichen, Volumen von Körpern (weitere folgen) |
 | `downloads/` | Übungsdateien (`.ods`) mit passenden Lösungen (`-LOESUNG.ods`) |
 | `assets/` | Stil, Skripte (Mini-Tabelle, Diagramme, Fragen) und Sprachhilfen |
 

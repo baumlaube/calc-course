@@ -1,0 +1,494 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Körper – was passt hinein? · Calc-Kurs Mathe</title>
+<meta name="description" content="Mathe mit LibreOffice Calc, Klasse 9: Volumen von Prisma, Zylinder, Pyramide und Kegel berechnen, mit PI(), Litern und passenden Übungsdateien.">
+<link rel="canonical" href="https://calc.herrseibert.de/mathe/05-koerper.html">
+<!-- vorschau -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Calc-Kurs">
+<meta property="og:locale" content="de_DE">
+<meta property="og:url" content="https://calc.herrseibert.de/mathe/05-koerper.html">
+<meta property="og:title" content="Körper – was passt hinein? · Calc-Kurs Mathe">
+<meta property="og:description" content="Mathe mit LibreOffice Calc, Klasse 9: Volumen von Prisma, Zylinder, Pyramide und Kegel berechnen, mit PI(), Litern und passenden Übungsdateien.">
+<meta property="og:image" content="https://calc.herrseibert.de/vorschau.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Calc-Kurs – LibreOffice Calc lernen, mit Sprachhilfe in 13 Sprachen">
+<meta name="twitter:card" content="summary_large_image">
+<!-- /vorschau -->
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/kurs.css?v=6d50c3fbbf">
+<link rel="stylesheet" href="../assets/bausteine.css?v=55753a39aa">
+<script src="../assets/i18n.js?v=10f30850f4" data-page="mathe-05-koerper" data-langs="de,en,uk,ar,ru,tr,fa,ro,sq,pl,vi,fr,es,bs"></script>
+<script src="../assets/kurs.js?v=9e081f3162"></script>
+<script src="../assets/minicalc.js?v=f83ea4fcf3" defer></script>
+<script src="../assets/fragen.js?v=1e4289aa23" defer></script>
+<script src="../assets/wdh.js?v=cf81cfa0bf" defer></script>
+<script src="../assets/bausteine.js?v=313e0c3830" defer></script>
+<script src="../assets/register.js?v=df52965537" defer></script>
+<script src="../assets/anim.js?v=7348d88fa2" defer></script>
+<script src="../assets/spiel.js?v=13bf4e2b48" defer></script>
+<script src="../assets/spiel-schiffe.js?v=fc42d4c791" defer></script>
+<script src="../assets/spiel-sudoku.js?v=914fc420a2" defer></script>
+<script src="../assets/spiel-verschmelzen.js?v=453e41a8ed" defer></script>
+<style>
+  .figur { display: block; width: 100%; max-width: 380px; margin: 4px 0 8px; }
+  .figur .f1 { fill: color-mix(in srgb, var(--accent) 22%, var(--surface)); stroke: var(--text); stroke-width: 2; }
+  .figur .f2 { fill: color-mix(in srgb, var(--plus) 28%, var(--surface)); stroke: var(--text); stroke-width: 2; }
+  .figur .f0 { fill: var(--surface); stroke: var(--text); stroke-width: 2; }
+  .figur .m { fill: none; stroke: var(--muted); stroke-width: 1.5; }
+  .figur text { fill: var(--text); font-size: 15px; font-weight: 700; direction: ltr; }
+  .koerper .figur { max-width: 250px; }
+  .koerper p { margin: 6px 0 0; }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../index.html"><img class="logo" src="../favicon.svg" alt="" width="34" height="34"> Calc-Kurs <span>· LibreOffice Calc</span></a>
+    <span class="spacer"></span>
+    <button class="theme-btn" type="button" aria-label="Hell oder dunkel umschalten">◐ Hell/Dunkel</button>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <h1>Körper – was passt hinein?</h1>
+    <div class="meta">
+      <span class="chip">Mathe mit Calc · Klasse 9</span>
+      <span class="chip">⏱ eine Doppelstunde</span>
+      <span class="chip">Vorwissen: Formeln mit Zellen, Flächen</span>
+    </div>
+  </section>
+
+  <!-- Calc-Wörter: kleine Wortliste (DaZ) -->
+  <details class="card woerter" id="woerter">
+    <summary><span class="t">📖 Calc-Wörter für diesen Baustein</span></summary>
+    <p class="note">Die Wörter links bleiben deutsch. So stehen sie in Calc und in den Aufgaben.</p>
+    <table class="plain">
+      <tbody>
+        <tr><th class="wort" lang="de">das Volumen</th><td>so viel passt in einen Körper hinein, zum Beispiel in cm³, m³ oder Liter</td></tr>
+        <tr><th class="wort" lang="de">die Grundfläche</th><td>die Fläche, auf der der Körper steht</td></tr>
+        <tr><th class="wort" lang="de">der Radius</th><td>die halbe Breite eines Kreises, von der Mitte bis zum Rand</td></tr>
+        <tr><th class="wort" lang="de">das Prisma, der Zylinder</th><td>Körper, die unten und oben gleich groß sind: Schachtel, Dose</td></tr>
+        <tr><th class="wort" lang="de">die Pyramide, der Kegel</th><td>Körper, die spitz zulaufen: Turmdach, Eistüte</td></tr>
+        <tr><th class="wort" lang="de">PI()</th><td>die Kreiszahl 3,14159… in Calc. Die Klammern bleiben leer.</td></tr>
+      </tbody>
+    </table>
+  </details>
+
+  <!-- Lernschritte als Register (register.js) -->
+  <div id="lernen">
+  <!-- 1 · Einstieg mit Vorhersage -->
+  <section class="card" id="problem" data-tab="Start" data-wait>
+    <h2><span class="step-no">1</span> Popcorn im Kino <span class="chip">3 Min</span></h2>
+    <p class="lead">🍿 Im Kino gibt es Popcorn im Becher oder in der Tüte. Beide sind oben gleich breit und gleich hoch. Beide werden bis zum Rand gefüllt.</p>
+    <svg class="figur" viewBox="0 0 340 215" role="img" aria-label="Links ein Becher, rechts eine Tüte mit der Spitze nach unten. Beide sind 10 cm breit und 20 cm hoch. Der Becher kostet 6 Euro, die Tüte 3 Euro.">
+      <path d="M40 35v130a45 13 0 0 0 90 0V35z" class="f1"/><ellipse cx="85" cy="35" rx="45" ry="13" class="f0"/>
+      <path d="M210 35 255 176 300 35z" class="f2"/><ellipse cx="255" cy="35" rx="45" ry="13" class="f0"/>
+      <path d="M170 35v141M164 35h12M164 176h12M40 12h90M40 7v10M130 7v10M210 12h90M210 7v10M300 7v10" class="m"/>
+      <text x="85" y="110" text-anchor="middle">6 €</text><text x="255" y="88" text-anchor="middle">3 €</text>
+      <text x="170" y="198" text-anchor="middle">20 cm</text><text x="170" y="17" text-anchor="middle">10 cm</text>
+    </svg>
+    <p><strong>Überleg:</strong> Wo bekommst du mehr Popcorn für dein Geld?</p>
+    <div class="choices" id="predict">
+      <button type="button" class="choice" data-v="becher">beim Becher für 6 €</button>
+      <button type="button" class="choice" data-v="tuete">bei der Tüte für 3 €</button>
+      <button type="button" class="choice" data-v="gleich">Das ist gleich.</button>
+    </div>
+    <p class="fb" id="fb1" aria-live="polite"></p>
+    <div id="nachher" hidden>
+      <div id="calc1"></div>
+    </div>
+    <p class="note">🏁 Heute rechnest du aus, wie viel in Körper hineinpasst. Am Ende des Lernblocks wartet ein Minispiel auf dich.</p>
+  </section>
+
+  <!-- 2 · Weißt du noch? -->
+  <section class="card wdh" id="wdh" data-tab="Weißt du noch?" data-wait>
+    <h2><span class="step-no">2</span> 🧠 Weißt du noch? <span class="chip">4 Min</span></h2>
+    <p class="lead">Drei kurze Aufgaben zu dem, was du heute brauchst. Erst selbst überlegen, dann nachsehen.</p>
+    <div id="wdh-box"></div>
+  </section>
+
+  <!-- 3 · Erklärung als Animation -->
+  <section class="card" id="erklaerung" data-tab="So geht's" data-wait>
+    <h2><span class="step-no">3</span> Becher und Tüte ausrechnen <span class="chip">10 Min</span></h2>
+    <div id="anim1"></div>
+    <div class="compare koerper">
+      <div>
+        <h3>Unten und oben gleich</h3>
+        <svg class="figur" viewBox="0 0 250 110" aria-hidden="true">
+          <path d="M20 38h76v62H20z" class="f1"/><path d="M20 38 58 12 96 38z" class="f0"/><path d="M20 100 58 74 96 100M58 74V38" class="m" stroke-dasharray="4 4"/>
+          <path d="M150 25v65a38 11 0 0 0 76 0V25z" class="f1"/><ellipse cx="188" cy="25" rx="38" ry="11" class="f0"/>
+        </svg>
+        <p>Prisma und Zylinder: <strong>Grundfläche mal Höhe</strong></p>
+      </div>
+      <div>
+        <h3>Läuft spitz zu</h3>
+        <svg class="figur" viewBox="0 0 250 110" aria-hidden="true">
+          <path d="M15 88 55 10 62 100z" class="f2"/><path d="M62 100 55 10 95 82z" class="f2"/>
+          <path d="M150 88 188 10 226 88a38 11 0 0 1-76 0z" class="f2"/><path d="M150 88a38 11 0 0 1 76 0" class="m" stroke-dasharray="4 4"/>
+        </svg>
+        <p>Pyramide und Kegel: Grundfläche mal Höhe, <strong>dann durch 3</strong></p>
+      </div>
+    </div>
+    <div class="rule">Kreis als Grundfläche: <code>=PI()*B5^2</code><br>Unten und oben gleich: <code>=B6*B3</code><br>Läuft spitz zu: <code>=C6*C3/3</code></div>
+    <h3 class="sub">Fallen</h3>
+    <div class="tbl-scroll">
+      <table class="plain">
+        <thead><tr><th>Das siehst du</th><th>Das ist passiert</th><th>So wird es richtig</th></tr></thead>
+        <tbody>
+          <tr><td>✘ Das Volumen ist 4-mal zu groß.</td><td>Du hast die ganze Breite genommen, nicht den Radius.</td><td>Teil die Breite zuerst durch 2.</td></tr>
+          <tr><td>✘ In der Tüte ist so viel wie im Becher.</td><td>Du hast das Drittel vergessen.</td><td>Am Ende noch <code>/3</code></td></tr>
+          <tr><td>✘ <code>#NAME?</code></td><td>Nach PI fehlen die Klammern.</td><td>Schreib <code>PI()</code></td></tr>
+          <tr><td>✘ Eine Dose hat angeblich 400 Liter.</td><td>Du hast cm³ und Liter verwechselt.</td><td>Teil cm³ durch 1000.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="wissen" id="gut-zu-wissen">
+      <h3 class="sub">💡 Gut zu wissen</h3>
+      <ul>
+        <li>So tippst du die kleine 2: Taste ^ drücken, dann die Leertaste, dann die 2. Oder nimm <code>B5*B5</code>.</li>
+        <li>1000 cm³ sind 1 Liter. 1 m³ sind 1000 Liter. 1 cm³ ist 1 ml.</li>
+        <li>Nimm immer die gleiche Einheit: alles in cm oder alles in m.</li>
+        <li>Die Grundfläche kann auch oben sein, wie bei der Eistüte. Das ändert nichts.</li>
+        <li>Doppelt so hoch heißt doppelt so viel. Doppelt so breit heißt bei Dosen und Tüten 4-mal so viel.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 4 · Training -->
+  <section class="card" id="training" data-tab="Training" data-wait>
+    <h2><span class="step-no">4</span> Training <span class="chip">10 Min</span></h2>
+    <h3 class="sub">Teil 1: Kerzen gießen</h3>
+    <p class="lead">🕯️ Samira gießt zwei Kerzen aus Wachs: eine Pyramide und einen Kegel. Wie viel Wachs braucht sie?</p>
+    <svg class="figur" viewBox="0 0 340 185" role="img" aria-label="Links eine Pyramide: Die Grundfläche ist ein Quadrat mit 9 cm, die Höhe ist 14 cm. Rechts ein Kegel: Er ist unten 8 cm breit, die Höhe ist 15 cm.">
+      <path d="M25 122 80 18 92 142z" class="f1"/><path d="M92 142 80 18 140 116z" class="f1"/>
+      <path d="M225 122 270 12 315 122a45 13 0 0 1-90 0z" class="f2"/><path d="M225 122a45 13 0 0 1 90 0" class="m" stroke-dasharray="4 4"/>
+      <path d="M80 18v110M270 12v110" class="m" stroke-dasharray="4 4"/><path d="M225 150h90M225 145v10M315 145v10" class="m"/>
+      <text x="48" y="156" text-anchor="middle">9 cm</text><text x="128" y="152" text-anchor="middle">9 cm</text><text x="122" y="66">14 cm</text>
+      <text x="270" y="173" text-anchor="middle">8 cm</text><text x="222" y="60" text-anchor="end">15 cm</text>
+    </svg>
+    <div id="calc2"></div>
+    <p class="fb" id="fb2" aria-live="polite"></p>
+    <div id="teil2" hidden>
+      <h3 class="sub">Teil 2: Durch 3 oder nicht?</h3>
+      <div id="bau1"></div>
+    </div>
+  </section>
+
+  <!-- 5 · Kurz-Check -->
+  <section class="card" id="check" data-tab="Kurz-Check" data-wait>
+    <h2><span class="step-no">5</span> Kurz-Check <span class="chip">3 Min</span></h2>
+    <p class="lead">Vier Fragen. Hast du es verstanden? Dann wartet das Minispiel.</p>
+    <div id="quiz"></div>
+  </section>
+
+  <!-- ★ · Belohnung -->
+  <section class="card" id="spiel" data-tab="Spiel">
+    <h2><span class="step-no">★</span> Minispiel <span class="chip">5 Min</span></h2>
+    <p class="lead">Geschafft! Du hast <strong>5 Minuten</strong> Spielzeit. Danach geht es in Calc weiter.</p>
+    <div id="spiel1"></div>
+  </section>
+  </div>
+
+  <!-- 6 · In Calc -->
+  <section class="card calc-block" id="ueben">
+    <h2><span class="step-no">6</span> Jetzt in LibreOffice Calc <span class="chip">40 Min</span></h2>
+    <p class="lead">Jede Aufgabe ist eine eigene Datei. Oben in der Datei steht <strong>✔ FERTIG!</strong>, wenn alles stimmt. Zeig es deiner Lehrkraft.</p>
+    <h3 class="sub"><span class="badge basis">Pflicht</span> Das machen alle</h3>
+    <div class="dl">
+      <a href="../downloads/m05-koerper-1.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Aufgabe 1 · Erde für die Hochbeete</strong><small>m05-koerper-1.ods</small></span>
+      </a>
+      <a class="sol" href="../downloads/m05-koerper-1-LOESUNG.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Lösung</strong><small>Erst selbst probieren, dann vergleichen!</small></span>
+      </a>
+    </div>
+    <div class="dl">
+      <a href="../downloads/m05-koerper-2.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Aufgabe 2 · Welches Eis lohnt sich?</strong><small>m05-koerper-2.ods</small></span>
+      </a>
+      <a class="sol" href="../downloads/m05-koerper-2-LOESUNG.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Lösung</strong><small>Erst selbst probieren, dann vergleichen!</small></span>
+      </a>
+    </div>
+    <h3 class="sub"><span class="badge plus">Plus</span> Nur wenn du mit Pflicht fertig bist</h3>
+    <div class="dl plus">
+      <a href="../downloads/m05-koerper-3.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Aufgabe 3 · Pyramiden vergleichen</strong><small>m05-koerper-3.ods · wie viele Klassenzimmer passen hinein?</small></span>
+      </a>
+      <a class="sol" href="../downloads/m05-koerper-3-LOESUNG.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Lösung</strong><small>Erst selbst probieren, dann vergleichen!</small></span>
+      </a>
+    </div>
+    <div class="frei-box" id="freiwillig">
+      <h3 class="frei-titel"><span class="badge expedition">Freiwillig</span> Für alle, die mehr wollen</h3>
+    <div class="dl frei">
+      <a href="../downloads/m05-koerper-expedition.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>★ Expedition · Die sparsame Dose</strong><small>m05-koerper-expedition.ods · 850 ml mit möglichst wenig Blech</small></span>
+      </a>
+      <a class="sol" href="../downloads/m05-koerper-expedition-LOESUNG.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Lösung</strong><small>Erst selbst probieren, dann vergleichen!</small></span>
+      </a>
+    </div>
+    </div>
+  </section>
+
+  <!-- Merke -->
+  <section class="card merke print-keep" id="merke">
+    <h2>Merke (Hefteintrag)</h2>
+    <ul>
+      <li>Das Volumen sagt, wie viel in einen Körper hineinpasst.</li>
+      <li>Kreis: Der Radius ist die halbe Breite. Die Fläche ist <code>=PI()*B5^2</code></li>
+      <li>Prisma und Zylinder: Grundfläche mal Höhe: <code>=B6*B3</code></li>
+      <li>Pyramide und Kegel laufen spitz zu: Grundfläche mal Höhe, dann durch 3: <code>=C6*C3/3</code></li>
+      <li>1000 cm³ sind 1 Liter. 1 m³ sind 1000 Liter.</li>
+    </ul>
+    <div class="btn-row"><button class="btn secondary" type="button" onclick="window.print()">🖨 Merke drucken</button></div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap t">Lernmaterial von <a href="https://herrseibert.de">herrseibert.de</a> · Lizenz <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.de">CC BY-SA 4.0</a> · ohne Tracking, ohne Cookies<br>Erstellt von der KI Claude von Anthropic.</div>
+  <div class="wrap t gh">Fehler gefunden oder eine Idee? → <a href="https://github.com/baumlaube/calc-course">Kurs auf GitHub</a></div>
+  <div class="wrap legal"><a href="../impressum.html">Impressum</a> · <a href="../datenschutz.html">Datenschutz</a></div>
+</footer>
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const { feedback, kurzCheck } = window.Kurs;
+  const T = (x) => (window.T ? window.T(x) : x);
+
+  /* ---------- 1 · Start: Popcorn im Becher oder in der Tüte ---------- */
+  const fb1 = document.getElementById("fb1");
+  const predict = document.getElementById("predict");
+  predict.addEventListener("click", (ev) => {
+    const b = ev.target.closest(".choice");
+    if (!b || b.disabled) return;
+    predict.querySelectorAll(".choice").forEach((x) => { x.disabled = true; });
+    predict.querySelector('[data-v="becher"]').classList.add("right");
+    const v = b.dataset.v, ok = v === "becher";
+    if (!ok) b.classList.add("wrong");
+    document.getElementById("nachher").hidden = false;
+    const c = new MiniCalc(document.getElementById("calc1"), { cols: 2, rows: 3, editable: ["B1"], decimal: "comma", select: "B1",
+      cells: { A1: T("volle Tüten"), B1: 2, A2: T("eingefüllt (cm³)"), B2: "=RUNDEN(B1*PI()*5^2*20/3;0)", A3: T("Becher fasst (cm³)"), B3: "=RUNDEN(PI()*5^2*20;0)" },
+      styles: { A1: "label", A2: "label", A3: "label" } });
+    c.on((k, src) => {
+      if (src === "reset") return;
+      const n = c.get("B1");
+      if (typeof n !== "number" || n < 0) { feedback(fb1, T("Tipp in B1 nur eine Zahl, zum Beispiel 4."), "hint"); return; }
+      if (Math.abs(n - 3) < 1e-9) feedback(fb1, T("✔ Super, gefunden! Genau 3 Tüten passen in den Becher. 3 Tüten kosten 9 €, der Becher nur 6 €."), "ok");
+      else if (n < 3) feedback(fb1, T("Der Becher ist noch nicht voll. Nimm mehr Tüten."), "info");
+      else feedback(fb1, T("Jetzt läuft der Becher über. Nimm weniger Tüten."), "info");
+    });
+    Register.done("problem");
+    feedback(fb1, (ok ? T("✔ Genau!") : v === "tuete" ? T("Die Tüte sieht groß aus, aber unten ist sie ganz schmal.") : T("Doppelter Preis heißt hier nicht doppelt so viel Popcorn.")) + " " +
+      T("In den Becher passt viel mehr als doppelt so viel.") + " " +
+      T("Probier es aus: Schütte volle Tüten in den Becher. Tipp in B1: Wie viele passen genau hinein?"), ok ? "ok" : "hint");
+  });
+
+  /* ---------- 3 · Erklär-Animation: Becher und Tüte ---------- */
+  Anim(document.getElementById("anim1"), {
+    calc: { cols: 3, rows: 8, decimal: "comma", select: "B5",
+      cells: { B1: "Becher", C1: "Tüte", A2: "Breite", B2: 10, C2: 10, A3: "Höhe", B3: 20, C3: 20,
+        A5: "Radius", A6: "Grundfläche", A7: "Volumen", A8: "Liter" },
+      styles: { B1: "head", C1: "head", A2: "label", A3: "label", B2: "fix", C2: "fix", B3: "fix", C3: "fix", A5: "label", A6: "label", A7: "label", A8: "label" },
+      formats: { B6: "dec2", C6: "dec2", B7: "dec2", C7: "dec2", B8: "dec2", C8: "dec2" } },
+    intro: "Becher und Tüte sind 10 cm breit und 20 cm hoch. Wie viel passt hinein? Klick auf Start.",
+    steps: [
+      { say: "Zuerst der Becher. Er ist rund. Für einen Kreis brauchst du den <strong>Radius</strong>. Das ist die halbe Breite.",
+        run: async (h) => { h.mark(["B2"]); await h.wait(500); await h.type("B5", "=B2/2"); h.select("B5"); } },
+      { say: "Jetzt die <strong>Grundfläche</strong>, also der Boden: Pi mal Radius hoch 2. In Calc heißt Pi <code>PI()</code>. Die Klammern bleiben leer.",
+        run: async (h) => { h.mark(["B5"]); await h.wait(500); await h.type("B6", "=PI()*B5^2"); h.select("B6"); } },
+      { say: "Stell dir vor, du stapelst den Boden bis nach oben. Darum: <strong>Grundfläche mal Höhe</strong>. Das ist das Volumen in cm³.",
+        run: async (h) => { h.mark(["B6", "B3"]); await h.wait(500); await h.type("B7", "=B6*B3"); h.select("B7"); } },
+      { say: "Unter 1571 cm³ kann man sich wenig vorstellen. 1000 cm³ sind 1 Liter. Also teilen wir durch 1000.",
+        run: async (h) => { h.mark(["B7"]); await h.wait(500); await h.type("B8", "=B7/1000"); h.select("B8"); } },
+      { say: "Jetzt die Tüte. Radius und Grundfläche rechnet man genauso. Wir ziehen beide Formeln nach rechts.",
+        run: async (h) => { h.mark(["B5", "B6"]); await h.wait(500); await h.fill("B5", ["C5"]); await h.fill("B6", ["C6"]); } },
+      { say: "Aber die Tüte läuft unten spitz zu. Überleg: Wie viele Tüten haben in den Becher gepasst?",
+        run: async (h) => { h.mark(["C6", "C3"]); await h.wait(500); } },
+      { say: "Es waren 3. In die Tüte passt also nur ein Drittel. Darum rechnen wir am Ende noch <strong>durch 3</strong>.",
+        run: async (h) => { await h.type("C7", "=C6*C3/3"); await h.wait(500); await h.fill("B8", ["C8"]); h.select("C7"); h.mark(["B8", "C8"]); } },
+      { say: "Gleich wird der Becher doppelt so breit: 20 cm statt 10 cm. Überleg: Passt dann doppelt so viel hinein?", knopf: "✎ Ändern ▶",
+        run: async (h) => { h.mark(["B2", "B8"]); await h.wait(500); } },
+      { say: "Nein, 4-mal so viel! Der Boden wird breiter <strong>und</strong> länger: 2 mal 2 ist 4. Aus 1,57 Litern werden 6,28 Liter. 🎉",
+        run: async (h) => { await h.wait(500); await h.type("B2", "20"); h.flash(["B6", "B7", "B8"]); h.mark(["B2", "B8"]); } },
+    ],
+    onDone: () => Register.done("erklaerung"),
+  });
+
+  /* ---------- 4 · Training, Teil 1: Kerzen ---------- */
+  const w = (c, a) => c.get(a);
+  // getippte Maße statt Zellen? ^2, /2, /3, *1/3 und /1000 sind erlaubt
+  const rest = (c, cell) => c.getRaw(cell).toUpperCase().replace(/\s/g, "").replace(/\$?[A-Z]+\$?\d+/g, "Z");
+  const getippt = (c, cell) => /\d/.test(rest(c, cell).replace(/\^2(?!\d)|\/2(?!\d)|\/3(?!\d)|1\/3(?!\d)|\/1000(?!\d)/g, ""));
+  const pi314 = (c, cell) => /3[.,]1/.test(rest(c, cell));
+  const ZELLEN = "Tipp keine Maße in die Formel. Klick die Zellen an.";
+  const nah = (a, b) => typeof a === "number" && Math.abs(a - b) < 0.005;
+  const mitZellen = (cell, wert) => (c) => (getippt(c, cell) ? NaN : wert(c));
+  const quadrat = (c) => w(c, "B2") * w(c, "B2"), kreis = (c) => Math.PI * w(c, "C2") * w(c, "C2") / 4;
+  const pyramide = (c) => quadrat(c) * w(c, "B3") / 3, kegel = (c) => kreis(c) * w(c, "C3") / 3;
+  const wort = (c, code) => (code === "#NAME?" ? T("#NAME? heißt: Calc kennt ein Wort nicht. Schreib genau PI() mit Klammern.") : null);
+  Fragen(document.getElementById("calc2"), document.getElementById("fb2"), {
+    cols: 3, rows: 9, select: "B6",
+    cells: { B1: "Pyramide", C1: "Kegel", A2: "Breite", B2: 9, C2: 8, A3: "Höhe", B3: 14, C3: 15,
+      A5: "Radius", A6: "Grundfläche", A7: "Volumen", A9: "Liter" },
+    styles: { B1: "head", C1: "head", A2: "label", A3: "label", B2: "fix", C2: "fix", B3: "fix", C3: "fix", A5: "label", A6: "label", A7: "label", A9: "label" },
+    formats: { B6: "dec2", C6: "dec2", B7: "dec2", C7: "dec2", B9: "dec2" },
+    tasks: [
+      { cell: "B6", q: "Die Pyramide steht auf einem Quadrat. Wie groß ist die Grundfläche?", want: mitZellen("B6", quadrat), fehler: wort,
+        hint: (c, x) => (getippt(c, "B6") ? T(ZELLEN)
+          : nah(x, w(c, "B2") * w(c, "B3")) ? T("Die Höhe kommt erst später. Das Quadrat ist unten 9 cm breit und 9 cm lang.")
+          : T("Quadrat: Breite mal Breite: <code>=B2*B2</code>")) },
+      { cell: "B7", q: "Wie viel cm³ Wachs braucht die Pyramide? Sie läuft spitz zu.", want: mitZellen("B7", pyramide), fehler: wort,
+        hint: (c, x) => (getippt(c, "B7") ? T(ZELLEN)
+          : nah(x, quadrat(c) * w(c, "B3")) ? T("Fast! So viel passt in eine Schachtel. Die Pyramide ist spitz, da passt nur ein Drittel hinein.")
+          : T("Grundfläche mal Höhe, dann durch 3: <code>=B6*B3/3</code>")) },
+      { cell: "C5", q: "Der Kegel ist unten rund. Wie groß ist der Radius?", want: mitZellen("C5", (c) => w(c, "C2") / 2), fehler: wort,
+        hint: (c) => (getippt(c, "C5") ? T(ZELLEN) : T("Der Radius ist die halbe Breite: <code>=C2/2</code>")) },
+      { cell: "C6", q: "Wie groß ist die Grundfläche vom Kegel?", want: mitZellen("C6", kreis), fehler: wort,
+        hint: (c, x) => (pi314(c, "C6") ? T("3,14 ist nur gerundet. Nimm <code>PI()</code>, das ist genauer.")
+          : nah(x, Math.PI * w(c, "C2")) ? T("Hoch 2 heißt: C5 mal C5, nicht mal 2.")
+          : getippt(c, "C6") ? T(ZELLEN)
+          : nah(x, kreis(c) * 4) ? T("Das ist 4-mal zu groß. Nimm den Radius aus C5, nicht die Breite.")
+          : T("Pi mal Radius hoch 2: <code>=PI()*C5^2</code>")) },
+      { cell: "C7", q: "Wie viel cm³ Wachs braucht der Kegel?", want: mitZellen("C7", kegel), fehler: wort,
+        hint: (c, x) => (pi314(c, "C7") ? T("3,14 ist nur gerundet. Nimm <code>PI()</code>, das ist genauer.")
+          : getippt(c, "C7") ? T(ZELLEN)
+          : nah(x, kreis(c) * w(c, "C3")) ? T("Fast! So viel passt in eine Dose. Der Kegel ist spitz, da passt nur ein Drittel hinein.")
+          : T("Grundfläche mal Höhe, dann durch 3: <code>=C6*C3/3</code>")) },
+      { cell: "B9", q: "Wie viele Liter Wachs sind das zusammen?", want: mitZellen("B9", (c) => (pyramide(c) + kegel(c)) / 1000), fehler: wort,
+        hint: (c, x) => (getippt(c, "B9") ? T(ZELLEN)
+          : nah(x, pyramide(c) + kegel(c)) ? T("Das sind noch cm³. Teile durch 1000. Denk an die Klammer.")
+          : nah(x, pyramide(c) + kegel(c) / 1000) ? T("Punkt vor Strich! Setz eine Klammer um das Plus: <code>=(B7+C7)/1000</code>")
+          : T("Beide zusammen, dann durch 1000: <code>=(B7+C7)/1000</code>")) },
+    ],
+    done: "🏆 Samira braucht rund 0,63 Liter Wachs. Ein Topf mit 1 Liter reicht also. Weiter mit Teil 2 ↓",
+    onDone: () => {
+      const t2 = document.getElementById("teil2");
+      if (t2.hidden) { t2.hidden = false; t2.scrollIntoView({ behavior: "smooth", block: "start" }); }
+    },
+  });
+
+  /* ---------- 4 · Training, Teil 2: durch 3 oder nicht ---------- */
+  Bausteine.sortieren(document.getElementById("bau1"), {
+    aufgabe: "Wie rechnest du das Volumen aus? <span class='bs-wie'>Zieh jede Karte an ihren Platz. Oder klick zuerst die Karte an, dann den Platz.</span>",
+    koerbe: ["Grundfläche mal Höhe", "Grundfläche mal Höhe, durch 3"],
+    karten: [
+      { text: "eine Konservendose", korb: 0, tipp: "Vergleiche Boden und Deckel." },
+      { text: "eine Eistüte, gerade voll", korb: 1, tipp: "Wie sieht sie ganz unten aus?" },
+      { text: "ein Turmdach mit einer Spitze", korb: 1, tipp: "Wie viel Platz ist ganz oben?" },
+      { text: "ein Schuhkarton", korb: 0, tipp: "Vergleiche Boden und Deckel." },
+      { text: "ein Zelt: vorn und hinten das gleiche Dreieck", korb: 0, tipp: "Stell es im Kopf auf das Dreieck. Ist es dann oben spitz?" },
+      { text: "die Pyramiden in Ägypten", korb: 1, tipp: "Wie viel Platz ist ganz oben?" },
+    ],
+    ok: "✔ Richtig! Achtung beim Zelt: Seine Grundfläche ist das Dreieck vorn. Hinten ist es genauso groß, also ohne „durch 3“.",
+    onDone: () => Register.done("training"),
+  });
+
+  /* ---------- 5 · Kurz-Check ---------- */
+  const fragen = [
+    { q: "Ein Becher und eine Tüte mit Spitze sind gleich breit und gleich hoch. Wie viele volle Tüten passen in den Becher?",
+      options: ["3", "2", "4"], right: 0,
+      why: "In einen spitzen Körper passt nur ein Drittel.",
+      miss: [null, "Es ist mehr: Unten ist die Tüte sehr schmal.", "So viel passt nicht hinein. Denk an „durch 3“."] },
+    { q: "Eine Schachtel ist unten 20 cm² groß und 5 cm hoch. Wie groß ist das Volumen?",
+      options: ["100 cm³", "25 cm³", "rund 33 cm³"], right: 0,
+      why: "Grundfläche mal Höhe: 20 mal 5 ist 100.",
+      miss: [null, "Hier wird mal genommen, nicht plus gerechnet.", "Durch 3 rechnest du nur bei spitzen Körpern."] },
+    { q: "Eine Pyramide hat unten 60 m² und ist 10 m hoch. Wie groß ist das Volumen?",
+      options: ["200 m³", "600 m³", "300 m³"], right: 0,
+      why: "60 mal 10 ist 600. Geteilt durch 3 ist das 200.",
+      miss: [null, "Hier fehlt noch das Drittel.", "Geteilt wird durch 3, nicht durch 2."] },
+    { q: "Eine Dose ist 8 cm breit. Wie groß ist der Radius?",
+      options: ["4 cm", "8 cm", "16 cm"], right: 0,
+      why: "Der Radius geht von der Mitte bis zum Rand. Das ist die halbe Breite.",
+      miss: [null, "Das ist die ganze Breite.", "Der Radius ist kleiner als die Breite, nicht größer."] },
+    { q: "Der Radius steht in B5. Welche Formel rechnet die Fläche vom Kreis aus?",
+      options: ["<code>=PI()*B5^2</code>", "<code>=PI()*B5*2</code>", "<code>=PI*B5^2</code>"], right: 0,
+      why: "Pi mal Radius mal Radius. Nach PI stehen leere Klammern.",
+      miss: [null, "Hoch 2 heißt mal sich selbst, nicht mal 2.", "Ohne Klammern kennt Calc das Wort nicht."] },
+    { q: "Welcher Körper braucht „durch 3“?",
+      options: ["der Kegel", "der Zylinder", "das Prisma"], right: 0,
+      why: "Der Kegel läuft spitz zu.",
+      miss: [null, "Der Zylinder ist unten und oben gleich groß.", "Das Prisma ist unten und oben gleich groß."] },
+    { q: "Calc zeigt für einen Topf 3000 cm³. Wie viele Liter sind das?",
+      options: ["3 Liter", "30 Liter", "300 Liter"], right: 0,
+      why: "1000 cm³ sind 1 Liter.",
+      miss: [null, "Teile durch 1000, nicht durch 100.", "Teile durch 1000, nicht durch 10."] },
+    { q: "Wie viele Liter Wasser passen in 1 m³?",
+      options: ["1000 Liter", "100 Liter", "10 Liter"], right: 0,
+      why: "Ein Würfel, der 1 m lang, breit und hoch ist, fasst 1000 Liter.",
+      miss: [null, "So viel passt schon in eine kleine Badewanne.", "So viel passt in einen Eimer."] },
+    { q: "Eine Dose wird doppelt so hoch, aber nicht breiter. Wie viel passt jetzt hinein?",
+      options: ["2-mal so viel", "4-mal so viel", "gleich viel"], right: 0,
+      why: "Du stellst einfach zwei gleiche Dosen übereinander.",
+      miss: [null, "4-mal so viel wäre es, wenn sie doppelt so breit wird.", "Höher heißt: Es passt mehr hinein."] },
+    { q: "Eine Dose wird doppelt so breit, aber nicht höher. Wie viel passt jetzt hinein?",
+      options: ["4-mal so viel", "2-mal so viel", "3-mal so viel"], right: 0,
+      why: "Der Boden wird breiter und länger. 2 mal 2 ist 4.",
+      miss: [null, "Der Radius steht hoch 2 in der Formel. Darum wächst es schneller.", "Die 3 gehört zu spitzen Körpern."] },
+    { q: "Ein Becken ist 2 m lang, 1 m breit und 50 cm hoch. Was musst du zuerst tun?",
+      options: ["50 cm in 0,5 m umrechnen", "2 mal 1 mal 50 rechnen", "alles durch 3 teilen"], right: 0,
+      why: "Alle Maße brauchen die gleiche Einheit.",
+      miss: [null, "So mischst du m und cm. Das Ergebnis stimmt nicht.", "Das Becken ist nicht spitz."] },
+    { q: "Ein Zelt sieht vorn und hinten wie das gleiche Dreieck aus. Was ist seine Grundfläche?",
+      options: ["das Dreieck vorn", "der Boden, auf dem du liegst", "das ganze Dach"], right: 0,
+      why: "Das Zelt ist ein liegendes Prisma. Das Dreieck ist vorn und hinten gleich groß.",
+      miss: [null, "Nach oben wird das Zelt schmaler. Such die Fläche, die überall gleich bleibt.", "Das Dach ist schräg und liegt außen herum."] },
+  ];
+  kurzCheck(document.getElementById("quiz"), fragen, { onDone: () => Register.done("check") });
+  Spiel(document.getElementById("spiel1"), { key: "m05", minuten: 5, nachfuellen: "check", after: "ueben", fragen });
+});
+</script>
+<script>
+/* 2 · Weißt du noch? – Grundflächen (Mathe), Formel mit Zelle (8.2), Liter schätzen (Mathe) */
+document.addEventListener("DOMContentLoaded", () => {
+  Wdh(document.getElementById("wdh-box"), [
+    { type: "baustein", from: "aus Mathe", q: "Du stellst Dinge auf ein Blatt Papier und malst außen herum. Was siehst du auf dem Papier?",
+      bau: (box, onDone) => Bausteine.paare(box, {
+        aufgabe: "<span class='bs-wie'>Zieh jede Karte an ihren Platz. Oder klick zuerst die Karte an, dann den Platz.</span>",
+        paare: [
+          ["eine Dose", "Kreis", "Sie ist unten rund."],
+          ["ein Schuhkarton", "Rechteck", "Er ist länger als breit."],
+          ["ein Würfel", "Quadrat", "Alle Seiten sind gleich lang."],
+          ["ein halber Toast, schräg geschnitten", "Dreieck", "Er hat nur drei Ecken."],
+        ],
+        ok: "✔ Richtig! Diese Form heißt Grundfläche. Mit ihr beginnt heute jede Rechnung.", onDone }) },
+    { type: "tippen", from: "aus Klasse 8", href: "../k8/02-zellbezug.html",
+      q: "In B1 steht die Breite von einem Kreis. Der Radius ist die Hälfte davon. Schreib die Formel in B2.",
+      table: { cols: 2, rows: 2, cells: { A1: "Breite", B1: 14, A2: "Radius" }, styles: { A1: "label", A2: "label" } },
+      cell: "B2", solution: "=B1/2", check: Wdh.checks.formel({ value: 7, refs: ["B1"] }),
+      why: "14 geteilt durch 2 ist 7. Mit B1 stimmt die Formel auch, wenn sich die Breite ändert." },
+    { type: "baustein", from: "aus Mathe", q: "Wie viel passt hinein? Schätz erst, dann siehst du die Lösung.",
+      bau: (box, onDone) => Bausteine.schaetzen(box, {
+        frage: "Ein Aquarium ist 100 cm lang, 40 cm breit und 50 cm hoch. Wie viele Liter Wasser passen hinein?",
+        richtig: 200, toleranz: 40, min: 0, max: 1000, schritt: 10, einheit: "Liter",
+        warum: "100 mal 40 mal 50 sind 200.000 cm³. 1000 cm³ sind 1 Liter, also sind es 200 Liter.", onDone }) },
+  ], { onDone: () => Register.done("wdh") });
+});
+</script>
+<script>
+/* Register erst bauen, wenn alle Übungen fertig aufgebaut sind */
+document.addEventListener("DOMContentLoaded", () => {
+  Register(document.getElementById("lernen"), { key: "m05", after: "ueben", nr: "Mathe" });
+});
+</script>
+</body>
+</html>

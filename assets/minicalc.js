@@ -1,5 +1,5 @@
 /* MiniCalc – eine winzige Tabellenkalkulation zum Üben im Browser.
-   Kann: Zahlen, Prozente (20 %), Datum, Text mit &, WENN/UND/ODER, ZÄHLENWENN, SUMMEWENN, SVERWEIS, RUNDEN, AUFRUNDEN, ABRUNDEN, PRODUKT, WURZEL, Text- und Datumsfunktionen, Formeln mit + - * / ^ ( ), Zellbezüge mit $, SUMME/MIN/MAX/MITTELWERT,
+   Kann: Zahlen, Prozente (20 %), Datum, Text mit &, WENN/UND/ODER, ZÄHLENWENN, SUMMEWENN, SVERWEIS, RUNDEN, AUFRUNDEN, ABRUNDEN, PRODUKT, WURZEL, PI(), Text- und Datumsfunktionen, Formeln mit + - * / ^ ( ), Zellbezüge mit $, SUMME/MIN/MAX/MITTELWERT,
    Ausfüllen (relative/absolute/gemischte Bezüge) und farbige Bezugsrahmen wie in LibreOffice Calc.
    Lizenz: CC BY-SA 4.0 · herrseibert.de · Erstellt von der KI Claude von Anthropic. */
 (function () {
@@ -23,7 +23,7 @@
     "RANDBETWEEN", "UND", "AND", "ODER", "OR", ...RANGE_FNS, "RUNDEN", "ROUND", "GANZZAHL", "INT", "ABS", "ZUFALLSZAHL",
     "RAND", "HEUTE", "TODAY", "DATUM", "DATE", "JAHR", "YEAR", "MONAT", "MONTH", "TAG", "DAY", "WOCHENTAG", "WEEKDAY",
     "LINKS", "LEFT", "RECHTS", "RIGHT", "LÄNGE", "LEN", "KLEIN", "LOWER", "GROSS", "UPPER", "VERKETTEN", "CONCATENATE",
-    "WECHSELN", "SUBSTITUTE", "GLÄTTEN", "TRIM", "PRODUKT", "PRODUCT", "AUFRUNDEN", "ROUNDUP", "ABRUNDEN", "ROUNDDOWN", "WURZEL", "SQRT"]);
+    "WECHSELN", "SUBSTITUTE", "GLÄTTEN", "TRIM", "PRODUKT", "PRODUCT", "AUFRUNDEN", "ROUNDUP", "ABRUNDEN", "ROUNDDOWN", "WURZEL", "SQRT", "PI"]);
   const fmtNumDe = (x) => String(Math.round(x * 1e9) / 1e9).replace(".", ",");
   // Datum wie in Calc: Tage seit dem 30.12.1899
   const EPOCH = Date.UTC(1899, 11, 30);
@@ -291,6 +291,7 @@
           case "AUFRUNDEN": case "ROUNDUP": { const x = n1(args[0]), f = Math.pow(10, args.length > 1 ? n1(args[1]) : 0); return Math.sign(x) * Math.ceil(Math.abs(x) * f - 1e-9) / f; }
           case "ABRUNDEN": case "ROUNDDOWN": { const x = n1(args[0]), f = Math.pow(10, args.length > 1 ? n1(args[1]) : 0); return Math.sign(x) * Math.floor(Math.abs(x) * f + 1e-9) / f; }
           case "WURZEL": case "SQRT": { const x = n1(args[0]); if (x < 0) throw E.ARG; return Math.sqrt(x); }   // Wurzel aus Minus: Fehler:502
+          case "PI": return Math.PI;
           case "GANZZAHL": case "INT": return Math.floor(n1(args[0]));
           case "ABS": return Math.abs(n1(args[0]));
           case "ZUFALLSZAHL": case "RAND": return Math.random();
