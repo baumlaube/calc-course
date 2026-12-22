@@ -3,16 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Brutto und Netto · Calc-Kurs Zusatzmodul</title>
-<meta name="description" content="Zusatzmodul: Brutto und Netto – was bleibt vom Ausbildungsgehalt? Abzüge mit Prozent und $ berechnen, Berufe vergleichen.">
+<title>Brutto und Netto · Calc-Kurs WiK</title>
+<meta name="description" content="WiK, Klasse 9: Vom Brutto zum Netto mit LibreOffice Calc – Abzüge für Renten-, Kranken-, Pflege- und Arbeitslosenversicherung mit Prozent und $ ausrechnen, den kurzen Weg mit 1 − Satz nutzen und einen Lohnzettel prüfen. Am Beispiel eines Ausbildungsgehalts.">
 <link rel="canonical" href="https://calc.herrseibert.de/wik/16-brutto-netto.html">
 <!-- vorschau -->
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Calc-Kurs">
 <meta property="og:locale" content="de_DE">
 <meta property="og:url" content="https://calc.herrseibert.de/wik/16-brutto-netto.html">
-<meta property="og:title" content="Brutto und Netto · Calc-Kurs Zusatzmodul">
-<meta property="og:description" content="Zusatzmodul: Brutto und Netto – was bleibt vom Ausbildungsgehalt? Abzüge mit Prozent und $ berechnen, Berufe vergleichen.">
+<meta property="og:title" content="Brutto und Netto · Calc-Kurs WiK">
+<meta property="og:description" content="WiK, Klasse 9: Vom Brutto zum Netto mit LibreOffice Calc – Abzüge für Renten-, Kranken-, Pflege- und Arbeitslosenversicherung mit Prozent und $ ausrechnen, den kurzen Weg mit 1 − Satz nutzen und einen Lohnzettel prüfen. Am Beispiel eines Ausbildungsgehalts.">
 <meta property="og:image" content="https://calc.herrseibert.de/vorschau.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -27,6 +27,27 @@
 <script src="../assets/kurs.js?v=56af62979d"></script>
 <script src="../assets/minicalc.js?v=27a434f0ee" defer></script>
 <script src="../assets/fragen.js?v=bb7058ce4b" defer></script>
+<script src="../assets/wdh.js?v=71bde3b920" defer></script>
+<script src="../assets/register.js?v=df52965537" defer></script>
+<script src="../assets/anim.js?v=7348d88fa2" defer></script>
+<script src="../assets/spiel.js?v=981633c4cf" defer></script>
+<script src="../assets/spiel-schiffe.js?v=fc42d4c791" defer></script>
+<script src="../assets/spiel-sudoku.js?v=914fc420a2" defer></script>
+<script src="../assets/spiel-verschmelzen.js?v=453e41a8ed" defer></script>
+<style>
+.lz { width: 100%; max-width: 520px; margin: 0 0 12px; border: 1px solid var(--line); border-radius: 10px; padding: 10px; background: var(--surface-2); }
+.lz-titel { margin: 0 0 6px; }
+.lz-zeile { display: grid; grid-template-columns: minmax(0, 1fr) 74px 104px; gap: 6px; width: 100%; padding: 8px 10px; }
+.lz-zeile span:nth-child(n+2) { text-align: end; font-variant-numeric: tabular-nums; }
+.lz .choice { margin: 0 0 4px; }
+.lz-brutto { font-weight: 700; }
+@media (max-width: 520px) {
+  .lz-zeile { grid-template-columns: minmax(0, 1fr) auto; }
+  .lz-zeile span:nth-child(2) { grid-column: 1; grid-row: 2; text-align: start; font-size: 14px; color: var(--muted); }
+  .lz-zeile span:nth-child(2):empty { display: none; }
+  .lz-zeile span:nth-child(3) { grid-column: 2; grid-row: 1; }
+}
+</style>
 </head>
 <body>
 
@@ -40,77 +61,209 @@
 
 <main class="wrap">
   <section class="hero">
-    <h1>Brutto und Netto – was bleibt vom Ausbildungsgehalt?</h1>
+    <h1>Brutto und Netto – was bleibt vom Gehalt?</h1>
     <div class="meta">
-      <span class="chip">Zusatzmodul · freiwillig</span>
-      <span class="chip">⏱ ca. 35 Minuten</span>
+      <span class="chip">WiK · Klasse 9 · ★ zum Vertiefen</span>
+      <span class="chip">⏱ eine Doppelstunde</span>
       <span class="chip">Vorwissen: Prozentrechnung, $-Anker</span>
     </div>
-    <p class="erklaerung">Im Ausbildungsvertrag steht ein Lohn. Auf dem Konto kommt aber weniger an. Du lernst, was Brutto und Netto heißt und was abgezogen wird. Dann rechnest du aus, wie viel Geld dir wirklich bleibt.</p>
   </section>
 
-  <section class="card" id="problem">
-    <h2><span class="step-no">1</span> Das Problem <span class="chip">5 Min</span></h2>
-    <p class="lead">💡 Im Ausbildungsvertrag steht: <strong>1.050 € im Monat</strong>.</p>
-    <p><strong>Überleg:</strong> Wie viel kommt ungefähr aufs Konto?</p>
+  <!-- Calc-Wörter: kleine Wortliste (DaZ) -->
+  <details class="card woerter" id="woerter">
+    <summary><span class="t">📖 Calc-Wörter für diesen Baustein</span></summary>
+    <p class="note">Die Wörter links bleiben deutsch. So stehen sie auf dem Lohnzettel und in den Aufgaben.</p>
+    <table class="plain">
+      <tbody>
+        <tr><th class="wort" lang="de">das Brutto</th><td>das Gehalt, das im Vertrag steht – vor den Abzügen</td></tr>
+        <tr><th class="wort" lang="de">das Netto</th><td>das Geld, das auf dein Konto kommt – nach den Abzügen</td></tr>
+        <tr><th class="wort" lang="de">der Abzug <small>die Abzüge</small></th><td>Geld, das vom Brutto weggeht, bevor du es bekommst</td></tr>
+        <tr><th class="wort" lang="de">der Satz</th><td>so viel Prozent vom Brutto gehen weg, z. B. 9,3 %</td></tr>
+        <tr><th class="wort" lang="de">die Versicherung</th><td>Viele zahlen jeden Monat ein bisschen. Wer Hilfe braucht, bekommt Geld.</td></tr>
+        <tr><th class="wort" lang="de">die Rentenversicherung</th><td>zahlt die Rente: Geld im Alter, wenn du nicht mehr arbeitest</td></tr>
+        <tr><th class="wort" lang="de">die Krankenversicherung</th><td>zahlt Arzt, Krankenhaus und Medikamente</td></tr>
+        <tr><th class="wort" lang="de">die Pflegeversicherung</th><td>hilft Menschen, die Pflege brauchen, z. B. beim Waschen und Anziehen</td></tr>
+        <tr><th class="wort" lang="de">die Arbeitslosenversicherung</th><td>zahlt eine Zeit lang Geld, wenn du deine Arbeit verlierst</td></tr>
+        <tr><th class="wort" lang="de">der Lohnzettel</th><td>das Blatt vom Betrieb: Brutto, alle Abzüge, Netto. Er heißt auch Gehaltsabrechnung.</td></tr>
+      </tbody>
+    </table>
+  </details>
+
+  <!-- Lernschritte als Register (register.js) -->
+  <div id="lernen">
+  <!-- 1 · Einstieg mit Vorhersage -->
+  <section class="card" id="problem" data-tab="Start" data-wait>
+    <h2><span class="step-no">1</span> 1.100 € im Monat! <span class="chip">3 Min</span></h2>
+    <p class="lead">🔧 Leyla hat eine Zusage: Ausbildung zur Kfz-Mechatronikerin. Im Vertrag steht: <strong>1.100 € brutto im Monat</strong>. Leyla rechnet schon aus, was sie damit alles kauft.</p>
+    <div id="calc1"></div>
+    <p><strong>Überleg:</strong> Wie viel kommt jeden Monat auf ihr Konto?</p>
     <div class="choices" id="predict">
-      <button type="button" class="choice" data-v="1050">1.050 €</button>
-      <button type="button" class="choice" data-v="830">etwa 830 €</button>
-      <button type="button" class="choice" data-v="500">etwa 500 €</button>
+      <button type="button" class="choice" data-v="1100">1.100 € – so steht es im Vertrag.</button>
+      <button type="button" class="choice" data-v="870">ungefähr 870 €</button>
+      <button type="button" class="choice" data-v="550">ungefähr 550 €</button>
     </div>
     <p class="fb" id="fb1" aria-live="polite"></p>
+    <p class="note">🏁 Heute rechnest du aus, was vom Gehalt übrig bleibt – und findest Fehler auf einem Lohnzettel. Am Ende des Lernblocks wartet ein Minispiel auf dich.</p>
   </section>
 
-  <section class="card" id="erklaerung">
-    <h2><span class="step-no">2</span> Der Lohnzettel <span class="chip">7 Min</span></h2>
-    <div class="rule"><strong>Brutto</strong>: was im Vertrag steht. <strong>Netto</strong>: was aufs Konto kommt.<br>Dazwischen liegen die Sozialabgaben – jeweils ein Prozentsatz vom Brutto.</div>
-    <div id="calcBsp"></div>
-    <p><strong>Klick C4, C8 und C9 an.</strong></p>
-    <p class="fb" id="fbBsp" aria-live="polite"></p>
-    <p class="note">Die Sätze sind gerundete Beispielwerte (Arbeitnehmer-Anteil). Lohnsteuer fällt bei einem Ausbildungsgehalt meist nicht an.</p>
+  <!-- 2 · Weißt du noch? -->
+  <section class="card wdh" id="wdh" data-tab="Weißt du noch?" data-wait>
+    <h2><span class="step-no">2</span> 🧠 Weißt du noch? <span class="chip">3 Min</span></h2>
+    <p class="lead">Drei kurze Aufgaben zu dem, was du heute brauchst. Erst selbst überlegen, dann nachsehen.</p>
+    <div id="wdh-box"></div>
   </section>
 
-  <section class="card" id="ausprobieren">
-    <h2><span class="step-no">3</span> Lohnzettel-Labor <span class="chip">8 Min</span></h2>
-    <div id="calc2"></div>
-    <p class="fb" id="fb2" aria-live="polite"></p>
-  </section>
-
-  <section class="card" id="ueben">
-    <h2><span class="step-no">4</span> Jetzt in LibreOffice Calc <span class="chip">12 Min</span></h2>
-    <div class="dl">
-      <a href="../downloads/x05-brutto-netto.ods" download>
-        <span class="ico" aria-hidden="true">ODS</span>
-        <span><strong>Übungsdatei</strong><small>x05-brutto-netto.ods</small></span>
-      </a>
-      <a class="sol" href="../downloads/x05-brutto-netto-LOESUNG.ods" download>
-        <span class="ico" aria-hidden="true">ODS</span>
-        <span><strong>Lösungsdatei</strong><small>Erst selbst probieren, dann vergleichen!</small></span>
-      </a>
+  <!-- 3 · Erklärung als Animation -->
+  <section class="card" id="erklaerung" data-tab="So geht's" data-wait>
+    <h2><span class="step-no">3</span> Leylas Lohnzettel <span class="chip">10 Min</span></h2>
+    <div id="anim1"></div>
+    <div class="rule"><strong>Abzug = Brutto · Satz</strong>, z. B. <code>=$B$2*B5</code><br><strong>Netto = Brutto − Summe der Abzüge</strong></div>
+    <h3 class="sub">Wofür sind die Abzüge?</h3>
+    <div class="tbl-scroll">
+      <table class="plain">
+        <thead><tr><th>Versicherung</th><th>Satz</th><th>Von 1.100 €</th><th>Das hast du davon</th></tr></thead>
+        <tbody>
+          <tr><td>Rentenversicherung</td><td>9,3 %</td><td>102,30 €</td><td>Geld im Alter, wenn du nicht mehr arbeitest</td></tr>
+          <tr><td>Krankenversicherung</td><td>8,75 %</td><td>96,25 €</td><td>Arzt, Krankenhaus und Medikamente</td></tr>
+          <tr><td>Pflegeversicherung</td><td>1,8 %</td><td>19,80 €</td><td>Hilfe, wenn du Pflege brauchst</td></tr>
+          <tr><td>Arbeitslosenversicherung</td><td>1,3 %</td><td>14,30 €</td><td>Geld für eine Zeit, wenn du deine Arbeit verlierst</td></tr>
+          <tr><td><strong>zusammen</strong></td><td><strong>21,15 %</strong></td><td><strong>232,65 €</strong></td><td>Es bleiben 867,35 € netto.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note">Die Sätze gelten 2027. Bei der Krankenversicherung ist es der Durchschnitt: Jede Krankenkasse hat ihren eigenen Satz.</p>
+    <h3 class="sub">So geht es in Calc</h3>
+    <div class="tbl-scroll">
+      <table class="plain">
+        <thead><tr><th>Du willst …</th><th>So geht es in Calc</th></tr></thead>
+        <tbody>
+          <tr><td>einen Abzug ausrechnen</td><td>Brutto · Satz: <code>=$B$2*B5</code> – ohne /100</td></tr>
+          <tr><td>alle Abzüge ausrechnen</td><td>C5 nach unten ziehen. Die <code>$</code> halten das Brutto in B2 fest.</td></tr>
+          <tr><td>das Netto</td><td>erst <code>=SUMME(C5:C8)</code>, dann <code>=B2-C9</code></td></tr>
+          <tr><td>das Netto auf dem kurzen Weg</td><td><code>=B2*(1-B9)</code> – die 1 steht für 100 %</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <h3 class="sub">Fallen</h3>
+    <div class="tbl-scroll">
+      <table class="plain">
+        <thead><tr><th>Wenn du …</th><th>passiert das:</th><th>So ist es richtig</th></tr></thead>
+        <tbody>
+          <tr><td>die <code>$</code> vergisst und nach unten ziehst</td><td>✘ B2 rutscht mit: 0,00 € oder #WERT!</td><td><code>=$B$2*B5</code></td></tr>
+          <tr><td>noch durch 100 teilst</td><td>✘ Nur 1,02 € für die Rente. Calc hat das % schon eingerechnet.</td><td><code>=$B$2*B5</code> – ohne /100</td></tr>
+          <tr><td>beim Satz das % vergisst: 9,3</td><td>✘ 10.230 € Abzug – mehr als das ganze Gehalt!</td><td><code>9,3%</code> tippen</td></tr>
+          <tr><td>den Satz vom Brutto abziehst: <code>=B2-B9</code></td><td>✘ 1.099,79 € – es fehlen nur 21 Cent.</td><td><code>=B2*(1-B9)</code></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="wissen" id="gut-zu-wissen">
+      <h3 class="sub">💡 Gut zu wissen</h3>
+      <ul>
+        <li>Frag im Vorstellungsgespräch ruhig nach dem Gehalt. Gemeint ist immer das <strong>Brutto</strong>.</li>
+        <li>Der Betrieb zahlt für dich noch einmal ungefähr genauso viel an die Versicherungen. Das steht nicht in deinem Netto.</li>
+        <li><strong>Lohnsteuer:</strong> Bei einem Ausbildungsgehalt wie dem von Leyla sind es meistens 0 €. Wer mehr verdient, zahlt auch Lohnsteuer. Dann bleibt weniger als 78,85 % übrig.</li>
+        <li>Im Minijob ist es anders: Da wird wenig oder gar nichts abgezogen.</li>
+        <li>Wer 2027 eine Ausbildung im Betrieb anfängt, bekommt im ersten Jahr mindestens 764 € brutto. Nur ein Tarifvertrag darf etwas anderes festlegen.</li>
+        <li>Schau dir jeden Lohnzettel an und heb ihn auf. Stimmt etwas nicht, frag im Betrieb nach. Das ist dein gutes Recht.</li>
+        <li>Brutto und Netto gibt es auch bei Preisen: brutto mit Mehrwertsteuer, netto ohne. Brutto ist immer mehr. <a href="../k9/02-prozentrechnung.html">Prozentrechnung</a></li>
+      </ul>
     </div>
   </section>
 
-  <section class="card" id="check">
+  <!-- 4 · Training -->
+  <section class="card" id="training" data-tab="Training" data-wait>
+    <h2><span class="step-no">4</span> Training <span class="chip">12 Min</span></h2>
+    <h3 class="sub">Teil 1: Mach den Lohnzettel fertig</h3>
+    <p class="lead">💪 Noah lernt Koch und bekommt 980 € brutto. Rechne sein Netto aus. C5 kannst du nach unten ziehen.</p>
+    <div id="calc2"></div>
+    <p class="fb" id="fb2" aria-live="polite"></p>
+    <div id="teil2" hidden>
+      <h3 class="sub">Teil 2: Stimmt der Lohnzettel?</h3>
+      <p class="lead">🔍 Auch ein Betrieb macht mal Fehler. Klick auf die Zeile, die nicht stimmt – oder auf „Alles stimmt“. Rechne grob im Kopf: 10 % von 1.000 € sind 100 €.</p>
+      <div id="pruefen"></div>
+      <p class="fb" id="fb3" aria-live="polite"></p>
+    </div>
+  </section>
+
+  <!-- 5 · Kurz-Check -->
+  <section class="card" id="check" data-tab="Kurz-Check" data-wait>
     <h2><span class="step-no">5</span> Kurz-Check <span class="chip">3 Min</span></h2>
+    <p class="lead">Vier Fragen. Hast du es verstanden? Dann wartet das Minispiel.</p>
     <div id="quiz"></div>
   </section>
 
+  <!-- ★ · Belohnung -->
+  <section class="card" id="spiel" data-tab="Spiel">
+    <h2><span class="step-no">★</span> Minispiel <span class="chip">5 Min</span></h2>
+    <p class="lead">Geschafft! Du hast <strong>5 Minuten</strong> Spielzeit. Danach geht es in Calc weiter.</p>
+    <div id="spiel1"></div>
+  </section>
+  </div>
+
+  <!-- 6 · In Calc -->
+  <section class="card calc-block" id="ueben">
+    <h2><span class="step-no">6</span> Jetzt in LibreOffice Calc <span class="chip">40 Min</span></h2>
+    <p class="lead">Jede Aufgabe ist eine eigene Datei. Oben in der Datei steht <strong>✔ FERTIG!</strong>, wenn alles stimmt. Zeig es deiner Lehrkraft.</p>
+    <h3 class="sub"><span class="badge basis">Pflicht</span> Das machen alle</h3>
+    <div class="dl">
+      <a href="../downloads/w16-brutto-netto-1.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Aufgabe 1 · Emres erster Lohnzettel</strong><small>w16-brutto-netto-1.ods</small></span>
+      </a>
+      <a class="sol" href="../downloads/w16-brutto-netto-1-LOESUNG.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Lösung</strong><small>Erst selbst probieren, dann vergleichen!</small></span>
+      </a>
+    </div>
+    <div class="dl">
+      <a href="../downloads/w16-brutto-netto-2.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Aufgabe 2 · Jedes Jahr ein bisschen mehr</strong><small>w16-brutto-netto-2.ods</small></span>
+      </a>
+      <a class="sol" href="../downloads/w16-brutto-netto-2-LOESUNG.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Lösung</strong><small>Erst selbst probieren, dann vergleichen!</small></span>
+      </a>
+    </div>
+    <h3 class="sub"><span class="badge plus">Plus</span> Nur wenn du mit Pflicht fertig bist</h3>
+    <div class="dl plus">
+      <a href="../downloads/w16-brutto-netto-3.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Aufgabe 3 · Berufe vergleichen</strong><small>w16-brutto-netto-3.ods · mit WENN</small></span>
+      </a>
+      <a class="sol" href="../downloads/w16-brutto-netto-3-LOESUNG.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Lösung</strong><small>Erst selbst probieren, dann vergleichen!</small></span>
+      </a>
+    </div>
+    <div class="frei-box" id="freiwillig">
+      <h3 class="frei-titel"><span class="badge expedition">Freiwillig</span> Für alle, die mehr wollen</h3>
+    <div class="dl frei">
+      <a href="../downloads/w16-brutto-netto-expedition.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>★ Expedition · Wunsch-Netto</strong><small>w16-brutto-netto-expedition.ods · neu: rückwärts rechnen</small></span>
+      </a>
+      <a class="sol" href="../downloads/w16-brutto-netto-expedition-LOESUNG.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Lösung</strong><small>Erst selbst probieren, dann vergleichen!</small></span>
+      </a>
+    </div>
+    </div>
+  </section>
+
+  <!-- Merke -->
   <section class="card merke print-keep" id="merke">
     <h2>Merke (Hefteintrag)</h2>
     <ul>
-      <li>Brutto: was im Vertrag steht. Netto: was aufs Konto kommt.</li>
-      <li>Jeder Abzug = Brutto · Prozentsatz: <code>=$B$3*B8</code> (Brutto mit <code>$</code>).</li>
+      <li><strong>Brutto</strong> steht im Vertrag. <strong>Netto</strong> kommt aufs Konto.</li>
+      <li>Vom Brutto gehen Beiträge für vier Versicherungen weg: Rente, Krankheit, Pflege, Arbeitslosigkeit. Zusammen sind das etwa 21 %.</li>
+      <li>Abzug = Brutto · Satz: <code>=$B$2*B5</code>, dann nach unten ziehen.</li>
       <li>Netto = Brutto − Summe der Abzüge.</li>
-      <li>Kurzform: <code>=Brutto*(1-Gesamtsatz)</code> – wie beim Rabatt.</li>
-      <li>Die echten Werte stehen auf deinem Lohnzettel vom Betrieb.</li>
+      <li>Kurzer Weg: <code>=B2*(1-B9)</code>. Die 1 steht für 100 %.</li>
+      <li>Wer mehr verdient, zahlt auch Lohnsteuer. Die echten Zahlen stehen auf deinem Lohnzettel.</li>
     </ul>
     <div class="btn-row"><button class="btn secondary" type="button" onclick="window.print()">🖨 Merke drucken</button></div>
   </section>
-
-  <nav class="pager" aria-label="Weiter">
-    <a href="12-zaehlenwenn.html">← ZÄHLENWENN</a>
-    <a href="14-sortieren-filtern.html">Sortieren &amp; Filtern →</a>
-  </nav>
 </main>
 
 <footer>
@@ -121,73 +274,234 @@
 
 <script>
 document.addEventListener("DOMContentLoaded", () => {
-  const { feedback, quiz } = window.Kurs;
+  const { feedback, kurzCheck } = window.Kurs;
   const T = (x) => (window.T ? window.T(x) : x);
+  const eur = (x) => x.toLocaleString("de-DE", { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + " €";
 
+  /* ---------- 1 · Start: Was kommt aufs Konto? ---------- */
+  const c1 = new MiniCalc(document.getElementById("calc1"), { cols: 2, rows: 3, editable: [], decimal: "comma",
+    cells: { A1: "Brutto (im Vertrag)", B1: 1100, A2: "Abzüge", B2: "?", A3: "Netto (aufs Konto)", B3: "?" },
+    styles: { A1: "label", A2: "label", A3: "label" }, formats: { B: "eur" } });
   const fb1 = document.getElementById("fb1"), predict = document.getElementById("predict");
   predict.addEventListener("click", (ev) => {
     const b = ev.target.closest(".choice");
     if (!b || b.disabled) return;
     predict.querySelectorAll(".choice").forEach((x) => { x.disabled = true; });
-    predict.querySelector('[data-v="830"]').classList.add("right");
-    if (b.dataset.v !== "830") b.classList.add("wrong");
-    feedback(fb1, (b.dataset.v === "830" ? T("✔ Genau!") + " " : "") +
-      T("Vom Brutto gehen etwa 21 % für Rente, Kranken-, Pflege- und Arbeitslosenversicherung weg. Es bleiben rund <strong>828 €</strong>. Unten siehst du, wie Calc das ausrechnet."),
-      b.dataset.v === "830" ? "ok" : "hint");
+    predict.querySelector('[data-v="870"]').classList.add("right");
+    const ok = b.dataset.v === "870";
+    if (!ok) b.classList.add("wrong");
+    c1.set("B2", 232.65);
+    c1.set("B3", "=B1-B2");
+    c1.tds.B3.classList.add("achtung");
+    Register.done("problem");
+    feedback(fb1, (ok ? T("✔ Genau!") + " " : "") +
+      T("Auf dem Konto sind es <strong>867,35 €</strong>. 1.100 € ist das <strong>Brutto</strong>. Davon gehen 232,65 € weg, bevor das Geld ankommt. Der Rest ist das <strong>Netto</strong>.") + " " +
+      T("Wohin geht das Geld? Und wie rechnet Calc das aus? Das siehst du gleich."), ok ? "ok" : "hint");
   });
 
-  /* 2 · Beispiel Lohnzettel */
-  const fbBsp = document.getElementById("fbBsp");
-  const texts = {
-    C4: "<code>=$B$1*B4</code> – Brutto · Rentensatz. Das $ hält B1 fest, wenn du nach unten ausfüllst.",
-    C8: "<code>=SUMME(C4:C7)</code> – alle Abzüge zusammen.",
-    C9: "<code>=B1-C8</code> – Brutto minus Abzüge = Netto.",
+  /* ---------- 3 · Erklär-Animation ---------- */
+  const ABZUG = ["Rentenversicherung", "Krankenversicherung", "Pflegeversicherung", "Arbeitslosenversicherung"];
+  const SATZ = ["9,3 %", "8,75 %", "1,8 %", "1,3 %"], S = [0.093, 0.0875, 0.018, 0.013];
+  const zettel = (brutto) => {
+    const c = { A1: "Lohnzettel", A2: "Brutto", B2: brutto, A4: "Abzug", B4: "Satz", C4: "Betrag", A9: "Summe der Abzüge", A10: "Netto" };
+    ABZUG.forEach((a, i) => { c["A" + (5 + i)] = a; c["B" + (5 + i)] = SATZ[i]; });
+    return c;
   };
-  const show = (c, a) => { if (texts[a]) feedback(fbBsp, T(texts[a]) + "<br>" + T(`Ergebnis: <strong>${c.format(a, c.get(a))}</strong>`), "info"); };
-  const cb = new MiniCalc(document.getElementById("calcBsp"), {
-    cols: 3, rows: 9, decimal: "comma",
-    cells: { A1: "Brutto", B1: 1050, A3: "Abzug", B3: "Satz", C3: "Betrag",
-             A4: "Rente", B4: "9,3 %", C4: "=$B$1*B4", A5: "Kranken", B5: "8,75 %", C5: "=$B$1*B5",
-             A6: "Pflege", B6: "1,8 %", C6: "=$B$1*B6", A7: "Arbeitslos", B7: "1,3 %", C7: "=$B$1*B7",
-             A8: "Summe", C8: "=SUMME(C4:C7)", A9: "Netto", C9: "=B1-C8" },
-    styles: { A1: "label", B1: "fix", A3: "head", B3: "head", C3: "head", A8: "label", A9: "label" },
-    formats: { B1: "eur", C: "eur", B4: "pct2", B5: "pct2", B6: "pct2", B7: "pct2" }, editable: ["B1"], select: "C4", onSelect: show,
-  });
-  cb.on((c, src) => { if (src === "edit") show(c, "C9"); });
-  show(cb, "C4");
-
-  /* 3 · Labor */
-  Fragen(document.getElementById("calc2"), document.getElementById("fb2"), {
-    cols: 3, rows: 8,
-    cells: { A1: "Brutto", B1: 980, A3: "Abzug", B3: "Satz", C3: "Betrag", A4: "Rente", B4: "9,3 %", A5: "Kranken", B5: "8,75 %",
-             A6: "Summe", A7: "Netto", A8: "Kurzform" },
-    styles: { A1: "label", B1: "fix", A3: "head", B3: "head", C3: "head", A6: "label", A7: "label", A8: "label" },
-    formats: { B1: "eur", C: "eur", B4: "pct2", B5: "pct2" },
-    tasks: [
-      { cell: "C4", q: "Rente = Brutto · Satz (mit $ vor B1)", want: (c) => c.get("B1") * c.get("B4"),
-        hint: () => T("<code>=$B$1*B4</code>") },
-      { cell: "C5", q: "Kranken – genauso", want: (c) => c.get("B1") * c.get("B5"),
-        hint: (c) => (/\$B\$1/.test(c.getRaw("C5")) ? T("Brutto · Kranken-Satz aus B5.") : T("Hast du das $ vor B1? Ohne $ rutscht der Bezug beim Ausfüllen nach B2.")) },
-      { cell: "C6", q: "Summe der Abzüge", fn: /(SUMME|SUM)\(/, fnName: "SUMME", want: (c) => c.get("B1") * (c.get("B4") + c.get("B5")),
-        hint: () => T("<code>=SUMME(C4:C5)</code>") },
-      { cell: "C7", q: "Netto = Brutto − Summe", want: (c) => c.get("B1") * (1 - c.get("B4") - c.get("B5")),
-        hint: () => T("<code>=B1-C6</code>") },
+  const STIL = { A1: "f-titel", A2: "label", B2: "fix", A4: "head", B4: "head", C4: "head", A9: "label", A10: "label" };
+  const FORMAT = { B2: "eur", B5: "pct2", B6: "pct2", B7: "pct2", B8: "pct2", B9: "pct2", C: "eur" };
+  Anim(document.getElementById("anim1"), {
+    calc: { cols: 3, rows: 12, cells: zettel(1100), styles: STIL, formats: FORMAT, select: "B2", decimal: "comma" },
+    intro: "So sieht Leylas Lohnzettel in Calc aus. Die Beträge fehlen noch. Klick auf Start.",
+    steps: [
+      { say: "Oben steht das <strong>Brutto</strong>: 1.100 €. So steht es in Leylas Vertrag.",
+        run: async (h) => { h.select("B2"); h.mark(["B2"]); await h.wait(300); } },
+      { say: "Davon gehen vier <strong>Abzüge</strong> weg, für vier Versicherungen. Jeder Abzug ist ein Teil vom Brutto. Wie viel, sagt der <strong>Satz</strong>.",
+        run: async (h) => { h.mark(["B5", "B6", "B7", "B8"]); await h.wait(300); } },
+      { say: "Rentenversicherung: Brutto mal Satz, also <code>=B2*B5</code>. Das sind 102,30 €. Ohne /100 – das % hat Calc schon eingerechnet.",
+        run: async (h) => { await h.type("C5", "=B2*B5"); } },
+      { say: "C5 nach unten ziehen. Hoppla: <strong>0,00 €</strong> und <strong>#WERT!</strong> Das Brutto ist mitgerutscht. In C6 steht jetzt <code>=B3*B6</code>, aber B3 ist leer.", knopf: "✎ Reparieren ▶",
+        run: async (h) => { await h.fill("C5", ["C6", "C7", "C8"]); h.select("C6"); h.mark(["C6", "C7", "C8"]); } },
+      { say: "Das Brutto steht immer in B2. Darum bekommt es zwei <code>$</code>: <code>=$B$2*B5</code>. Jetzt noch einmal ziehen – alle vier Beträge stimmen.",
+        run: async (h) => { await h.type("C5", "=$B$2*B5"); await h.fill("C5", ["C6", "C7", "C8"]); } },
+      { say: "Alle Abzüge zusammen: <code>=SUMME(C5:C8)</code>. Das sind <strong>232,65 €</strong>.",
+        run: async (h) => { await h.type("C9", "=SUMME(C5:C8)"); } },
+      { say: "Netto = Brutto − Summe der Abzüge: <code>=B2-C9</code>. Auf Leylas Konto kommen <strong>867,35 €</strong>.",
+        run: async (h) => { await h.type("C10", "=B2-C9"); h.mark(["C10"]); } },
+      { say: "Es gibt auch einen kurzen Weg. Dafür zählt Leyla die Sätze zusammen: <code>=SUMME(B5:B8)</code>. Vom Brutto gehen <strong>21,15 %</strong> weg.",
+        run: async (h) => { await h.type("B9", "=SUMME(B5:B8)"); } },
+      { say: "Das ganze Brutto sind 100 %. Es bleiben 100 % − 21,15 % = 78,85 %. In Calc: <code>=B2*(1-B9)</code>. Die <strong>1</strong> steht für 100 %.",
+        run: async (h) => { h.set("A12", "Netto, kurzer Weg"); await h.zeile("C12", "=B2*(1-B9)"); h.zeileMark("(1-B9)"); await h.wait(900); await h.enter("C12"); } },
+      { say: "Beide Wege geben dasselbe: 867,35 €. ✔ So kannst du dein Ergebnis prüfen.",
+        run: async (h) => { h.flash(["C10", "C12"]); h.mark(["C10", "C12"]); await h.wait(300); } },
+      { say: "Und wenn Leyla später 1.200 € bekommt? Nur B2 ändern, Calc rechnet alles neu: <strong>946,20 €</strong> netto. Von 100 € mehr brutto bleiben 78,85 €.",
+        run: async (h) => { await h.type("B2", "1200"); h.flash(["C5", "C6", "C7", "C8", "C9", "C10", "C12"]); } },
     ],
-    done: "🏆 Lohnzettel fertig! Von 980 € bleiben nach Rente und Krankenversicherung 803,11 €.",
+    onDone: () => Register.done("erklaerung"),
   });
 
-  quiz(document.getElementById("quiz"), [
-    { q: "Was ist Netto?",
-      options: ["Was im Vertrag steht", "Was aufs Konto kommt", "Was der Betrieb insgesamt zahlt"], right: 1, why: "Netto = Brutto minus Abzüge." },
-    { q: "In B3 steht das Brutto, in B8 der Rentensatz 9,3 %. Welche Formel berechnet den Rentenbeitrag?",
-      options: ["<code>=B3*B8/100</code>", "<code>=$B$3*B8</code>", "<code>=B3+B8</code>"], right: 1,
-      why: "9,3 % ist schon 0,093 – kein /100. Das $ hält das Brutto beim Ausfüllen fest." },
-    { q: "Gesamtsatz in B2 = 21 %. Welche Formel ergibt direkt das Netto von B6?",
-      options: ["<code>=B6*(1-$B$2)</code>", "<code>=B6-$B$2</code>", "<code>=B6*$B$2</code>"], right: 0,
-      why: "100 % − 21 % = 79 % bleiben – wie beim Rabatt." },
-    { q: "Brutto 1.000 €, Abzüge 21 %. Wie viel Netto?",
-      options: ["210 €", "790 €", "979 €"], right: 1, why: "1.000 € · 79 % = 790 €." },
-  ]);
+  /* ---------- 4 · Training, Teil 1: Lohnzettel fertig machen ---------- */
+  const abzug = (r, q) => ({ cell: "C" + r, q,
+    want: (c) => c.get("B2") * c.get("B" + r),
+    hint: (c) => {
+      const raw = c.getRaw("C" + r).replace(/\s/g, "");
+      if (raw.includes("/100")) return T("Ohne /100! 9,3 % ist für Calc schon 0,093.");
+      if (/[+-]/.test(raw)) return T("Prozent <strong>von</strong> etwas heißt mal: Brutto · Satz.");
+      if (r > 5 && !/B\$?2(?!\d)/.test(raw)) return T("Das Brutto ist mitgerutscht. Schreib in C5 <code>=$B$2*B5</code> und zieh noch einmal.");
+      return T("Brutto mal Satz. Das Brutto steht in B2, der Satz in derselben Zeile.");
+    } });
+  Fragen(document.getElementById("calc2"), document.getElementById("fb2"), {
+    cols: 3, rows: 10, cells: zettel(980), styles: STIL, formats: FORMAT,
+    tasks: [abzug(5, "Rentenversicherung = Brutto · Satz"), abzug(6, "Krankenversicherung – C5 nach unten ziehen"),
+      abzug(7, "Pflegeversicherung"), abzug(8, "Arbeitslosenversicherung"),
+      { cell: "C9", q: "Summe der Abzüge", fn: /(SUMME|SUM)\(/i, fnName: "SUMME", want: (c) => 980 * 0.2115,
+        hint: () => T("Alle vier Beträge zusammen, von C5 bis C8. Stimmen die Beträge darüber?") },
+      { cell: "C10", q: "Netto = Brutto − Summe der Abzüge", want: (c) => 980 * (1 - 0.2115),
+        hint: (c, v) => (typeof v === "number" && v > 980 ? T("Das Netto ist nie mehr als das Brutto. Du musst abziehen.") : T("Brutto minus Summe der Abzüge: B2 und C9.")) },
+    ],
+    done: "🏆 Lohnzettel fertig! Von 980 € brutto bekommt Noah 772,73 € netto. Weiter mit Teil 2 ↓",
+    onDone: () => {
+      const t2 = document.getElementById("teil2");
+      if (t2.hidden) { t2.hidden = false; t2.scrollIntoView({ behavior: "smooth", block: "start" }); }
+    },
+  });
+
+  /* ---------- 4 · Training, Teil 2: Stimmt der Lohnzettel? ---------- */
+  // falsch: Zeile mit dem Fehler (0–3 Abzüge, 4 Summe, 5 Netto, -1 alles richtig); werte: was auf dem Zettel steht
+  const GERADE = "Diese Zeile stimmt. Rechne weiter und vergleich.";
+  const WEITER = "Hier wurde richtig weitergerechnet. Der Fehler steckt weiter oben.";
+  const FAELLE = [
+    { wer: "Samira", brutto: 1200, falsch: 5, werte: [111.6, 105, 21.6, 15.6, 253.8, 1453.8],
+      gut: "Das Netto ist mehr als das Brutto – das kann nie sein! Hier wurde die Summe dazugezählt statt abgezogen. Richtig: 1.200 € − 253,80 € = 946,20 €." },
+    { wer: "Jamal", brutto: 1000, falsch: 0, werte: [9.3, 87.5, 18, 13, 127.8, 872.2],
+      gut: "10 % von 1.000 € sind 100 €. Also sind 9,3 % ein bisschen weniger: 93,00 €. Hier ist das Komma verrutscht. Auch Summe und Netto werden dadurch falsch." },
+    { wer: "Aylin", brutto: 800, falsch: -1, werte: [74.4, 70, 14.4, 10.4, 169.2, 630.8],
+      gut: "Alles richtig gerechnet. 10 % von 800 € sind 80 €. Dazu passen 74,40 € und 70,00 €. Und 800 € − 169,20 € = 630,80 €." },
+    { wer: "Ben", brutto: 1040, falsch: 4, werte: [96.72, 91, 18.72, 13.52, 206.44, 833.56],
+      gut: "96,72 + 91,00 + 18,72 = 206,44. Die Arbeitslosenversicherung wurde vergessen – der Bereich war zu kurz. Richtig sind 219,96 €." },
+  ];
+  const pr = document.getElementById("pruefen"), fb3 = document.getElementById("fb3");
+  let f = 0, fertig = false;
+  function zeigeZettel() {
+    const F = FAELLE[f];
+    const zeile = (i, name, satz) => `<button type="button" class="choice lz-zeile" data-k="${i}"><span>${T(name)}</span><span>${satz}</span><span>${eur(F.werte[i])}</span></button>`;
+    pr.innerHTML = `<div class="lz"><p class="lz-titel"><strong>${T(`Lohnzettel ${f + 1} von ${FAELLE.length}`)}</strong> · ${F.wer}</p>` +
+      `<div class="lz-zeile lz-brutto"><span>${T("Brutto")}</span><span></span><span>${eur(F.brutto)}</span></div>` +
+      ABZUG.map((a, i) => zeile(i, a, SATZ[i])).join("") + zeile(4, "Summe der Abzüge", "") + zeile(5, "Netto", "") + "</div>" +
+      `<div class="btn-row"><button type="button" class="choice" data-k="-1">${T("✔ Alles stimmt")}</button><button type="button" class="btn" id="lzWeiter" hidden>${T("Nächster Lohnzettel ▶")}</button></div>`;
+    fb3.classList.remove("show");
+    pr.querySelector("#lzWeiter").addEventListener("click", () => { f += 1; zeigeZettel(); });
+  }
+  pr.addEventListener("click", (ev) => {
+    const b = ev.target.closest(".choice");
+    if (!b || b.disabled) return;
+    const F = FAELLE[f], k = Number(b.dataset.k);
+    if (k !== F.falsch) {
+      b.classList.add("wrong");
+      b.disabled = true;
+      const msg = k === -1 ? "Leider nein, ein Fehler ist drin. Prüf erst: Ist das Netto kleiner als das Brutto? Dann die Zeilen von oben nach unten."
+        : F.falsch === -1 ? GERADE : k > F.falsch ? WEITER : GERADE;
+      feedback(fb3, "✘ " + T(msg), "hint");
+      return;
+    }
+    b.classList.add("right");
+    pr.querySelectorAll(".choice").forEach((x) => { x.disabled = true; });
+    const msg = T(k === -1 ? "✔ Genau!" : "✔ Fehler gefunden!") + " " + T(F.gut);
+    if (f < FAELLE.length - 1) {
+      feedback(fb3, msg, "ok");
+      const w = pr.querySelector("#lzWeiter");
+      w.hidden = false;
+      w.focus();
+    } else {
+      feedback(fb3, msg + "<br>" + T("🏆 Vier Lohnzettel geprüft! So schaust du später auch auf deinen eigenen."), "ok");
+      if (!fertig) { fertig = true; Register.done("training"); }
+    }
+  });
+  zeigeZettel();
+
+  /* ---------- 5 · Kurz-Check ---------- */
+  const fragen = [
+    { q: "Was ist das Netto?",
+      options: ["Das Geld, das auf dein Konto kommt", "Das Gehalt, das im Vertrag steht", "Das Geld für die Versicherungen"], right: 0,
+      why: "Netto = Brutto − Abzüge.",
+      miss: [null, "Im Vertrag steht das Brutto.", "Das sind die Abzüge."] },
+    { q: "Im Ausbildungsvertrag steht: 950 € im Monat. Was ist das?",
+      options: ["Brutto", "Netto", "die Abzüge"], right: 0,
+      why: "In Verträgen und Stellenanzeigen steht immer das Brutto. Auf dem Konto ist es weniger.",
+      miss: [null, "Vom Betrag im Vertrag gehen die Abzüge erst noch weg.", "Die Abzüge stehen auf dem Lohnzettel."] },
+    { q: "Brutto 1.000 €, alle Abzüge zusammen 21,15 %. Wie viel Netto ist es?",
+      options: ["788,50 €", "211,50 €", "978,85 €"], right: 0,
+      why: "1.000 € − 211,50 € = 788,50 €.",
+      miss: [null, "Das sind die Abzüge. Was bleibt übrig?", "Du hast 21,15 € abgezogen. Es sind aber 21,15 %."] },
+    { q: "Brutto in B2, Satz 9,3 % in B5. Du willst die Formel nach unten ziehen. Welche passt?",
+      options: ["<code>=$B$2*B5</code>", "<code>=B2*$B$5</code>", "<code>=$B$2*B5/100</code>"], right: 0,
+      why: "Das Brutto bleibt fest, der Satz rutscht mit.",
+      miss: [null, "Umgekehrt: Das Brutto muss fest bleiben, der Satz soll mitrutschen.", "Ohne /100! 9,3 % ist für Calc schon 0,093."] },
+    { q: "In C5 steht <code>=B2*B5</code>. Du ziehst C5 nach unten. Was steht in C6?",
+      options: ["<code>=B3*B6</code>", "<code>=B2*B6</code>", "<code>=B2*B5</code>"], right: 0,
+      why: "Ohne $ rutscht beides eine Zeile nach unten. Das Brutto ist weg.",
+      miss: [null, "Das gibt es nur mit $ vor dem B und vor der 2.", "Beim Ziehen passt Calc die Bezüge an."] },
+    { q: "Alle Abzüge zusammen stehen in B9: 21,15 %. Das Brutto steht in B2. Welche Formel gibt direkt das Netto?",
+      options: ["<code>=B2*(1-B9)</code>", "<code>=B2-B9</code>", "<code>=B2*B9</code>"], right: 0,
+      why: "1 steht für 100 %. 100 % − 21,15 % = 78,85 % bleiben.",
+      miss: [null, "Dann ziehst du nur 0,21 € ab. Der Satz gehört erst mal das Brutto.", "Das sind die Abzüge, nicht das Netto."] },
+    { q: "Wofür steht die 1 in <code>=B2*(1-B9)</code>?",
+      options: ["für 100 %, also das ganze Brutto", "für 1 €", "für den ersten Monat"], right: 0,
+      why: "100 % sind für Calc die Zahl 1.",
+      miss: [null, "Die 1 ist hier kein Geld, sondern ein Anteil: 100 %.", "Mit dem Monat hat die 1 nichts zu tun."] },
+    { q: "Auf dem Lohnzettel steht: Brutto 1.100 €, Netto 1.332,65 €. Was sagst du?",
+      options: ["Da ist ein Fehler: Netto ist nie mehr als Brutto.", "Super, mehr Geld!", "Das ist normal."], right: 0,
+      why: "Die Abzüge wurden dazugezählt statt abgezogen.",
+      miss: [null, "Der Betrieb merkt den Fehler – und du musst das Geld zurückgeben. Frag lieber gleich nach.", "Netto = Brutto − Abzüge. Das ist immer weniger."] },
+    { q: "Leyla bekommt 100 € mehr brutto. Wie viel mehr kommt auf ihr Konto?",
+      options: ["78,85 €", "100 €", "21,15 €"], right: 0,
+      why: "Auch von der Erhöhung gehen 21,15 % weg.",
+      miss: [null, "Die Abzüge sind Prozente. Sie werden mit dem Brutto mehr.", "Das sind die Abzüge von den 100 €."] },
+    { q: "Grob im Kopf: Brutto 1.000 €. Welcher Betrag passt zu 9,3 % Rentenversicherung?",
+      options: ["93,00 €", "9,30 €", "930,00 €"], right: 0,
+      why: "10 % von 1.000 € sind 100 €. 9,3 % sind ein bisschen weniger.",
+      miss: [null, "Das ist nicht einmal 1 %. 1 % von 1.000 € sind 10 €.", "Das wäre fast das ganze Gehalt."] },
+    { q: "Wofür ist die Krankenversicherung da?",
+      options: ["Sie zahlt Arzt, Krankenhaus und Medikamente.", "Sie zahlt die Rente.", "Sie zahlt die Miete."], right: 0,
+      why: "Alle zahlen jeden Monat ein. Wer krank wird, muss die Behandlung nicht allein bezahlen.",
+      miss: [null, "Die Rente kommt von der Rentenversicherung.", "Die Miete zahlst du von deinem Netto."] },
+    { q: "Du möchtest wissen, was du im Monat ausgeben kannst. Womit rechnest du?",
+      options: ["mit dem Netto", "mit dem Brutto", "mit der Summe der Abzüge"], right: 0,
+      why: "Nur das Netto ist wirklich auf deinem Konto.",
+      miss: [null, "Ein Teil vom Brutto kommt nie bei dir an.", "Dieses Geld geht an die Versicherungen."] },
+  ];
+  // Kurz-Check: zufällige Runden aus allen Fragen
+  kurzCheck(document.getElementById("quiz"), fragen, { onDone: () => Register.done("check") });
+  Spiel(document.getElementById("spiel1"), { key: "w16", minuten: 5, nachfuellen: "check", after: "ueben", fragen });
+});
+</script>
+<script>
+/* 2 · Weißt du noch? – Prozent ohne /100, $ beim Ziehen, SUMME mit Bereich */
+document.addEventListener("DOMContentLoaded", () => {
+  Wdh(document.getElementById("wdh-box"), [
+    { type: "tippen", from: "aus Lektion 2", href: "../k9/02-prozentrechnung.html",
+      q: "Eine Jacke kostet 60 €. Es gibt 20 % Rabatt. Schreib in B3 die Formel für den Rabatt in €.",
+      table: { cols: 2, rows: 3, cells: { A1: "Preis", B1: 60, A2: "Rabatt", B2: "20 %", A3: "Rabatt in €" },
+        styles: { A1: "label", A2: "label", A3: "label" } },
+      cell: "B3", solution: "=B1*B2",
+      check: Wdh.checks.formel({ refs: ["B1", "B2"], value: 12, bad: { "/100": "Ohne /100! 20 % ist für Calc schon 0,2." } }),
+      why: "Preis mal Prozentsatz: 60 € · 20 % = 12 €. Ohne /100, denn 20 % ist für Calc die Zahl 0,2." },
+    { type: "wahl", from: "aus Klasse 8", href: "../k8/05-absolute-bezuege.html",
+      q: "In C4 steht <code>=$B$1*B4</code>. Du ziehst C4 nach unten. Was steht in C5?",
+      options: ["<code>=$B$1*B5</code>", "<code>=$B$2*B5</code>", "<code>=$B$1*B4</code>"], right: 0,
+      why: "Die $ halten B1 fest. B4 hat kein $ und rutscht mit.",
+      miss: [null, "Die $ halten B1 fest. Es rutscht nicht mit.", "B4 hat kein $ – es rutscht mit."] },
+    { type: "wahl", from: "aus Klasse 8", href: "../k8/03-funktionen.html",
+      q: "Welche Formel zählt alle Zellen von C5 bis C8 zusammen?",
+      options: ["<code>=SUMME(C5:C8)</code>", "<code>=SUMME(C5;C8)</code>", "<code>=C5-C8</code>"], right: 0,
+      why: "Der Doppelpunkt heißt „bis“: C5, C6, C7 und C8.",
+      miss: [null, "Mit dem Semikolon nimmt Calc nur C5 und C8.", "Das ist minus und nimmt nur zwei Zellen."] },
+  ], { onDone: () => Register.done("wdh") });
+});
+</script>
+<script>
+/* Register erst bauen, wenn alle Übungen fertig aufgebaut sind */
+document.addEventListener("DOMContentLoaded", () => {
+  Register(document.getElementById("lernen"), { key: "w16", after: "ueben", nr: "WiK" });
 });
 </script>
 </body>
