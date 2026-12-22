@@ -3,16 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Projekt Handyvertrag · Calc-Kurs Zusatzmodul</title>
-<meta name="description" content="Zusatzmodul-Projekt: Welcher Handyvertrag passt zu mir? Tarife mit WENN, MIN und $ vergleichen, Diagramm erstellen, Entscheidung begründen.">
+<title>Komplexe Aufgabe: Welcher Handyvertrag passt? · Calc-Kurs WiK</title>
+<meta name="description" content="WiK, Klasse 10: Komplexe Aufgabe zum Angebotsvergleich, allein gelöst – Handytarife mit WENN, $, MIN und Diagramm vergleichen, Kosten in der ganzen Laufzeit rechnen, Empfehlung begründen. Mit Selbstcheck und dem Wichtigsten zu Verträgen.">
 <link rel="canonical" href="https://calc.herrseibert.de/wik/17-handyvertrag.html">
 <!-- vorschau -->
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Calc-Kurs">
 <meta property="og:locale" content="de_DE">
 <meta property="og:url" content="https://calc.herrseibert.de/wik/17-handyvertrag.html">
-<meta property="og:title" content="Projekt Handyvertrag · Calc-Kurs Zusatzmodul">
-<meta property="og:description" content="Zusatzmodul-Projekt: Welcher Handyvertrag passt zu mir? Tarife mit WENN, MIN und $ vergleichen, Diagramm erstellen, Entscheidung begründen.">
+<meta property="og:title" content="Komplexe Aufgabe: Welcher Handyvertrag passt? · Calc-Kurs WiK">
+<meta property="og:description" content="WiK, Klasse 10: Komplexe Aufgabe zum Angebotsvergleich, allein gelöst – Handytarife mit WENN, $, MIN und Diagramm vergleichen, Kosten in der ganzen Laufzeit rechnen, Empfehlung begründen. Mit Selbstcheck und dem Wichtigsten zu Verträgen.">
 <meta property="og:image" content="https://calc.herrseibert.de/vorschau.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -23,9 +23,25 @@
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="stylesheet" href="../assets/kurs.css?v=86b348fcee">
+<link rel="stylesheet" href="../assets/bausteine.css?v=55753a39aa">
 <script src="../assets/i18n.js?v=10f30850f4" data-page="wik-17-handyvertrag" data-langs="de,en,uk,ar,ru,tr,fa,ro,sq,pl,vi,fr,es,bs"></script>
 <script src="../assets/kurs.js?v=56af62979d"></script>
-<script src="../assets/minichart.js?v=2184b58419" defer></script>
+<script src="../assets/minicalc.js?v=27a434f0ee" defer></script>
+<script src="../assets/wdh.js?v=33094dba1a" defer></script>
+<script src="../assets/bausteine.js?v=313e0c3830" defer></script>
+<script src="../assets/register.js?v=df52965537" defer></script>
+<script src="../assets/anim.js?v=7348d88fa2" defer></script>
+<script src="../assets/spiel.js?v=13bf4e2b48" defer></script>
+<script src="../assets/spiel-schiffe.js?v=fc42d4c791" defer></script>
+<script src="../assets/spiel-sudoku.js?v=914fc420a2" defer></script>
+<script src="../assets/spiel-verschmelzen.js?v=453e41a8ed" defer></script>
+<style>
+.anzeige { max-width: 420px; margin: 0 0 14px; padding: 14px 18px; border: 2px solid var(--accent); border-radius: var(--radius); background: var(--surface-2); text-align: center; }
+.anzeige p { margin: 0; }
+.anz-name { font-weight: 700; }
+.anz-preis { font-size: 38px; font-weight: 800; line-height: 1.2; color: var(--accent); }
+.anzeige .anz-klein { margin-top: 10px; font-size: 13px; color: var(--muted); text-align: start; }
+</style>
 </head>
 <body>
 
@@ -39,83 +55,214 @@
 
 <main class="wrap">
   <section class="hero">
-    <h1>Projekt: Welcher Handyvertrag passt zu mir?</h1>
+    <h1>Komplexe Aufgabe: Welcher Handyvertrag passt?</h1>
     <div class="meta">
-      <span class="chip">Zusatzmodul · Projekt</span>
-      <span class="chip">⏱ 2 × 35 Minuten</span>
-      <span class="chip">Vorwissen: WENN, $-Anker, Diagramme</span>
+      <span class="chip">WiK · Klasse 10</span>
+      <span class="chip">⏱ eine Doppelstunde</span>
+      <span class="chip">Vorwissen: Formeln, $ als Anker, WENN, Diagramme</span>
     </div>
-    <p class="erklaerung">Jeder Anbieter sagt: Unser Tarif ist der beste. Welcher passt wirklich zu dir? Du vergleichst Tarife über zwei Jahre mit <code>WENN</code> und <code>MIN</code>. Deine Wahl zeigst du mit Zahlen und einem Diagramm.</p>
+    <p class="note">Komplexe Aufgabe heißt: Du löst sie <strong>allein</strong>. In Calc ist nichts neu. Neu ist: Du liest Verträge genau – auch das Kleingedruckte.</p>
   </section>
 
-  <section class="card" id="auftrag">
-    <h2><span class="step-no">📱</span> Euer Auftrag</h2>
-    <p class="lead">Vier Tarife, ein Ziel: Welcher ist <strong>für euren Datenbedarf</strong> über zwei Jahre am günstigsten? Die Tarife sind ausgedacht – die Rechnung ist echt.</p>
-    <div class="dl">
-      <a href="../downloads/x06-handyvertrag.ods" download>
-        <span class="ico" aria-hidden="true">ODS</span>
-        <span><strong>Projektdatei</strong><small>x06-handyvertrag.ods</small></span>
-      </a>
-      <a class="sol" href="../downloads/x06-handyvertrag-BEISPIEL.ods" download>
-        <span class="ico" aria-hidden="true">ODS</span>
-        <span><strong>Beispiel-Lösung</strong><small>zum Vergleichen nach der Abgabe</small></span>
-      </a>
+  <!-- Calc-Wörter: kleine Wortliste (DaZ) -->
+  <details class="card woerter" id="woerter">
+    <summary><span class="t">📖 Calc-Wörter für diesen Baustein</span></summary>
+    <p class="note">Die Wörter links bleiben deutsch. So stehen sie in Calc, in den Aufgaben und in echten Verträgen.</p>
+    <table class="plain">
+      <tbody>
+        <tr><th class="wort" lang="de">der Tarif</th><td>ein Angebot mit festem Preis, z. B. 15 GB für 9,99 € im Monat</td></tr>
+        <tr><th class="wort" lang="de">der Grundpreis</th><td>das zahlst du jeden Monat auf jeden Fall</td></tr>
+        <tr><th class="wort" lang="de">inklusive</th><td>schon im Preis drin</td></tr>
+        <tr><th class="wort" lang="de">der Bedarf</th><td>so viel brauchst du, z. B. 12 GB im Monat</td></tr>
+        <tr><th class="wort" lang="de">das Zusatzpaket</th><td>mehr Daten für mehr Geld, wenn der Tarif nicht reicht</td></tr>
+        <tr><th class="wort" lang="de">der Anschlusspreis</th><td>eine Gebühr am Anfang. Du zahlst sie nur einmal. Kurz: Anschluss</td></tr>
+        <tr><th class="wort" lang="de">die Laufzeit</th><td>so lange gilt der Vertrag mindestens</td></tr>
+        <tr><th class="wort" lang="de">kündigen</th><td>einen Vertrag beenden</td></tr>
+        <tr><th class="wort" lang="de">das Kleingedruckte</th><td>wichtige Regeln in kleiner Schrift. Oft stehen dort Kosten.</td></tr>
+        <tr><th class="wort" lang="de">die Empfehlung</th><td>dein Rat: Diesen Tarif würde ich nehmen, weil …</td></tr>
+      </tbody>
+    </table>
+  </details>
+
+  <!-- Lernschritte als Register (register.js) -->
+  <div id="lernen">
+  <!-- 1 · Einstieg mit Vorhersage -->
+  <section class="card" id="problem" data-tab="Start" data-wait>
+    <h2><span class="step-no">1</span> Nur 4,99 €? <span class="chip">3 Min</span></h2>
+    <p class="lead">📱 Deniz sieht diese Werbung im Internet:</p>
+    <div class="anzeige">
+      <p class="anz-name">Tarif Blitz · 15 GB</p>
+      <p class="anz-preis">nur 4,99 €*</p>
+      <p class="anz-pro">im Monat</p>
+      <p class="anz-klein">* Preis in den ersten 6 Monaten. Ab dem 7. Monat 19,99 € im Monat. Anschlusspreis einmalig 39,99 €. Laufzeit 24 Monate.</p>
     </div>
+    <p><strong>Überleg:</strong> Was zahlt Deniz in den 2 Jahren (24 Monate) zusammen?</p>
+    <div class="choices" id="predict">
+      <button type="button" class="choice" data-v="120">ungefähr 120 €</button>
+      <button type="button" class="choice" data-v="160">ungefähr 160 €</button>
+      <button type="button" class="choice" data-v="430">ungefähr 430 €</button>
+    </div>
+    <p class="fb" id="fb1" aria-live="polite"></p>
+    <div id="calc1" hidden></div>
+    <p class="note">🏁 Heute vergleichst du vier Tarife für Deniz. Am Ende sagst du mit Zahlen: Dieser Tarif passt.</p>
   </section>
 
-  <section class="card" id="stunden">
-    <h2><span class="step-no">1</span> Stunde 1 · Rechnen <span class="chip">35 Min</span></h2>
-    <ul class="tasks">
-      <li><span class="badge basis">Meilenstein 1</span><span><strong>Kosten pro Monat und in 2 Jahren:</strong> Grundpreis + WENN(Bedarf &gt; inklusive; Zusatzpaket; 0) – dann · 24 + Anschluss.</span></li>
-      <li><span class="badge basis">Meilenstein 2</span><span><strong>Günstigster Tarif:</strong> <code>=MIN(G7:G10)</code> – und welcher Tarif ist das?</span></li>
-    </ul>
-    <h2 style="margin-top:22px"><span class="step-no">2</span> Stunde 2 · Zeigen und entscheiden <span class="chip">35 Min</span></h2>
-    <ul class="tasks">
-      <li><span class="badge plus">Meilenstein 3</span><span><strong>Diagramm und Begründung:</strong> Balkendiagramm der 2-Jahres-Kosten, Empfehlung mit zwei Gründen.</span></li>
-      <li><span class="badge expedition">Expedition</span><span><strong>Was wäre, wenn …</strong> du mehr oder weniger Daten brauchst? Probier es unten aus.</span></li>
-    </ul>
+  <!-- 2 · Weißt du noch? -->
+  <section class="card wdh" id="wdh" data-tab="Weißt du noch?" data-wait>
+    <h2><span class="step-no">2</span> 🧠 Weißt du noch? <span class="chip">4 Min</span></h2>
+    <p class="lead">Drei kurze Aufgaben aus Klasse 8 und 9. Genau das brauchst du gleich.</p>
+    <div id="wdh-box"></div>
   </section>
 
-  <section class="card expedition" id="waswaere">
-    <h2><span class="step-no">★</span> Was wäre, wenn …? <span class="badge expedition">freiwillig</span></h2>
-    <div class="chart-box" id="chart"></div>
-    <div class="slider"><label for="gb">Datenbedarf pro Monat:</label> <input type="range" id="gb" min="1" max="40" value="12"> <strong id="gbv">12 GB</strong></div>
-    <p class="fb show info" id="fb"></p>
-    <p class="note">Probier 4 GB, 12 GB und 40 GB. Gewinnt immer derselbe Tarif?</p>
-  </section>
-
-  <section class="card merke print-keep" id="merke">
-    <h2>Spickzettel</h2>
-    <ul>
-      <li>Monatskosten: <code class="long">=B7+WENN($B$3&gt;C7;D7;0)</code> – Bedarf mit <code>$</code> festhalten.</li>
-      <li>Kosten in 2 Jahren: <code>=F7*$B$4+E7</code> – die Anschlussgebühr nur einmal.</li>
-      <li>Günstigster Preis: <code>=MIN(G7:G10)</code></li>
-      <li>Diagramm: A6:A10 und G6:G10 mit <kbd>Strg</kbd> markieren → Einfügen → Diagramm → Balken.</li>
-      <li>Begründung: eine Zahl und ein weiterer Grund (Anschlussgebühr, Datenmenge, Flexibilität).</li>
-    </ul>
-  </section>
-
-  <section class="card" id="raster">
-    <h2><span class="step-no">✓</span> So wird bewertet</h2>
+  <!-- 3 · Erklärung als Animation -->
+  <section class="card" id="erklaerung" data-tab="Vergleichen" data-wait>
+    <h2><span class="step-no">3</span> So vergleichst du Verträge <span class="chip">8 Min</span></h2>
+    <div id="anim1"></div>
+    <div class="rule">pro Monat = <strong>Grundpreis + Zusatzpaket, wenn du mehr brauchst</strong><br>ganze Laufzeit = <strong>pro Monat · Monate + einmalige Kosten</strong></div>
     <div class="tbl-scroll">
       <table class="plain">
-        <thead><tr><th>Kriterium</th><th>★</th><th>★★</th><th>★★★</th></tr></thead>
+        <thead><tr><th>Du willst wissen …</th><th>So rechnest du</th><th>In Calc</th></tr></thead>
         <tbody>
-          <tr><td><strong>Monatskosten</strong></td><td>einige stimmen</td><td>alle stimmen</td><td>mit WENN und $, ausgefüllt</td></tr>
-          <tr><td><strong>2-Jahres-Kosten</strong></td><td>einige stimmen</td><td>alle stimmen</td><td>Anschluss richtig nur einmal</td></tr>
-          <tr><td><strong>Vergleich</strong></td><td>Tarif genannt</td><td>MIN benutzt</td><td>klappt auch bei anderem Bedarf</td></tr>
-          <tr><td><strong>Diagramm</strong></td><td>vorhanden</td><td>passender Typ, Titel</td><td>übersichtlich, beschriftet</td></tr>
-          <tr><td><strong>Begründung</strong></td><td>Tarif genannt</td><td>mit Zahlen</td><td>Zahlen und weitere Gründe</td></tr>
+          <tr><td>Was kostet es pro Monat?</td><td>Grundpreis, und das Paket nur bei Bedarf</td><td><code>=B5+WENN($B$1&gt;C5;D5;0)</code></td></tr>
+          <tr><td>Was kostet die ganze Laufzeit?</td><td>pro Monat · Monate + Anmeldung</td><td><code>=F5*$B$2+E5</code></td></tr>
+          <tr><td>Was ist der günstigste Preis?</td><td>der kleinste Wert</td><td><code>=MIN(G5:G7)</code></td></tr>
+          <tr><td>Wie viel teurer ist der teuerste?</td><td>größter − kleinster Wert</td><td><code>=MAX(G5:G7)-MIN(G5:G7)</code></td></tr>
         </tbody>
       </table>
     </div>
-    <div class="btn-row"><button class="btn secondary" type="button" onclick="window.print()">🖨 Raster drucken</button></div>
+    <h3 class="sub">Fallen</h3>
+    <div class="tbl-scroll">
+      <table class="plain">
+        <thead><tr><th>Wenn …</th><th>passiert das:</th><th>So ist es richtig</th></tr></thead>
+        <tbody>
+          <tr><td>du nur auf den Grundpreis schaust</td><td>✘ Du siehst das Zusatzpaket und die Anmeldung nicht. Billig kann am Ende teuer sein.</td><td>immer die ganze Laufzeit ausrechnen</td></tr>
+          <tr><td>du <code>=(F6+E6)*$B$2</code> rechnest</td><td>✘ Die Anmeldung zählt 12-mal. Du zahlst sie aber nur einmal.</td><td><code>=F6*$B$2+E6</code></td></tr>
+          <tr><td><code>B1</code> ohne $ nach unten gezogen</td><td>✘ Der Bedarf rutscht weg. WENN vergleicht mit der falschen Zelle.</td><td><code>$B$1</code></td></tr>
+          <tr><td>du <code>&gt;=</code> statt <code>&gt;</code> nimmst</td><td>✘ Wer genau so viel braucht, wie drin ist, zahlt trotzdem extra.</td><td><code>$B$1&gt;C5</code> – nur bei <strong>mehr</strong></td></tr>
+        </tbody>
+      </table>
+    </div>
   </section>
 
-  <nav class="pager" aria-label="Weiter">
-    <a href="../index.html#k10-wik">← Übersicht</a>
-    <a href="18-sverweis.html">SVERWEIS →</a>
-  </nav>
+  <!-- 4 · Training: Vertrag lesen -->
+  <section class="card" id="training" data-tab="Vertrag" data-wait>
+    <h2><span class="step-no">4</span> Einen Vertrag lesen <span class="chip">5 Min</span></h2>
+    <p class="lead">Erst lesen, dann rechnen. Was kostet jeden Monat? Und was steht im Kleingedruckten?</p>
+    <div id="bau1"></div>
+    <div class="wissen" id="gut-zu-wissen">
+      <h3 class="sub">💡 Gut zu wissen: deine Rechte</h3>
+      <ul>
+        <li><strong>Unter 18</strong> brauchst du für einen Handyvertrag die Zustimmung deiner Eltern. Das gilt auch fürs Fitnessstudio.</li>
+        <li>Ein Handyvertrag darf am Anfang höchstens <strong>24 Monate</strong> laufen. Danach kannst du jeden Monat kündigen.</li>
+        <li>Jeder Anbieter muss auch einen Vertrag mit höchstens 12 Monaten anbieten. Frag danach!</li>
+        <li>Im Internet abgeschlossen? Dann kannst du meistens <strong>14 Tage</strong> lang ohne Grund zurücktreten. Im Laden geht das nicht automatisch.</li>
+        <li>Unterschreib nie sofort. Nimm das Angebot mit nach Hause und rechne es aus.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 5 · Kurz-Check -->
+  <section class="card" id="check" data-tab="Kurz-Check" data-wait>
+    <h2><span class="step-no">5</span> Kurz-Check <span class="chip">3 Min</span></h2>
+    <p class="lead">Vier Fragen. Hast du es verstanden? Dann wartet das Minispiel.</p>
+    <div id="quiz"></div>
+  </section>
+
+  <!-- ★ · Belohnung -->
+  <section class="card" id="spiel" data-tab="Spiel">
+    <h2><span class="step-no">★</span> Minispiel <span class="chip">5 Min</span></h2>
+    <p class="lead">Geschafft! Du hast <strong>5 Minuten</strong> Spielzeit. Danach geht es in Calc weiter.</p>
+    <div id="spiel1"></div>
+  </section>
+  </div>
+
+  <!-- 6 · In Calc: die komplexe Aufgabe -->
+  <section class="card calc-block" id="ueben">
+    <h2><span class="step-no">6</span> Deine komplexe Aufgabe in Calc <span class="chip">45 Min</span></h2>
+    <p class="lead">Du löst die Aufgabe <strong>allein</strong>. Oben in der Datei siehst du, wie viel schon stimmt. Bei <strong>✔ FERTIG!</strong> zeigst du es deiner Lehrkraft.</p>
+    <div class="auftrag">
+      <h3 class="sub">📋 Dein Auftrag: ein Tarif für Deniz</h3>
+      <p>Deniz braucht <strong>12 GB</strong> im Monat und will in 2 Jahren so wenig wie möglich zahlen. Die Tarife sind ausgedacht. So rechnen kannst du aber mit jedem echten Tarif.</p>
+      <ol>
+        <li><strong>Teil A · Was kostet jeder Tarif?</strong> Trag den Tarif Flex aus der Anzeige ein. Rechne für alle vier Tarife den Preis pro Monat und in 2 Jahren.</li>
+        <li><strong>Teil B · Welcher ist am günstigsten?</strong> Finde den kleinsten Preis, den Namen und den Unterschied zum teuersten Tarif.</li>
+        <li><strong>Teil C · Anderer Bedarf?</strong> Was ist, wenn Deniz nur 4 GB braucht – oder 22 GB? Ändere eine einzige Zelle und lies ab.</li>
+        <li><strong>Teil D · Das Diagramm:</strong> Zeig die vier Preise in einem Säulendiagramm.</li>
+        <li><strong>Teil E · Deine Empfehlung:</strong> Schreib Deniz, welchen Tarif du nehmen würdest – mit Preis und noch einem Grund.</li>
+      </ol>
+      <p class="note">Du brauchst: <a href="../k8/02-erste-formeln.html">Formeln</a> · <a href="../k8/03-funktionen.html">MIN und MAX</a> · <a href="../k8/05-absolute-bezuege.html">$ als Anker</a> · <a href="../k9/03-wenn.html">WENN</a> · <a href="../k8/06-diagramme.html">Diagramme</a>. Hängst du fest? Rechts in der Datei stehen Schritte und Tipps.</p>
+    </div>
+    <h3 class="sub"><span class="badge basis">Pflicht</span> Das machen alle</h3>
+    <div class="dl">
+      <a href="../downloads/w17-handyvertrag-1.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Komplexe Aufgabe · Der Tarifvergleich</strong><small>w17-handyvertrag-1.ods</small></span>
+      </a>
+      <a class="sol" href="../downloads/w17-handyvertrag-1-LOESUNG.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Lösung</strong><small>Erst selbst probieren, dann vergleichen!</small></span>
+      </a>
+    </div>
+    <h3 class="sub"><span class="badge plus">Plus</span> Nur wenn du mit Pflicht fertig bist</h3>
+    <div class="dl plus">
+      <a href="../downloads/w17-handyvertrag-2.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Plus · Handy für 1 €?</strong><small>w17-handyvertrag-2.ods</small></span>
+      </a>
+      <a class="sol" href="../downloads/w17-handyvertrag-2-LOESUNG.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Lösung</strong><small>Erst selbst probieren, dann vergleichen!</small></span>
+      </a>
+    </div>
+    <div class="frei-box" id="freiwillig">
+      <h3 class="frei-titel"><span class="badge expedition">Freiwillig</span> Für alle, die mehr wollen</h3>
+      <div class="dl frei">
+        <a href="../downloads/w17-handyvertrag-expedition.ods" download>
+          <span class="ico" aria-hidden="true">ODS</span>
+          <span><strong>★ Expedition · Erst billig, dann teuer</strong><small>w17-handyvertrag-expedition.ods</small></span>
+        </a>
+        <a class="sol" href="../downloads/w17-handyvertrag-expedition-LOESUNG.ods" download>
+          <span class="ico" aria-hidden="true">ODS</span>
+          <span><strong>Lösung</strong><small>Erst selbst probieren, dann vergleichen!</small></span>
+        </a>
+      </div>
+      <p class="note">Der Tarif Blitz vom Start und drei andere: Was kosten sie im Durchschnitt pro Monat wirklich?</p>
+    </div>
+  </section>
+
+  <!-- 7 · Selbstcheck -->
+  <section class="card" id="selbst">
+    <h2><span class="step-no">7</span> Selbstcheck: Wie gut ist dein Vergleich? <span class="chip">3 Min</span></h2>
+    <p class="lead">Klick in jeder Zeile an, was zu deiner Datei passt. Sei ehrlich – so siehst du, was noch fehlt.</p>
+    <div class="tbl-scroll">
+      <table class="plain rubrik" id="rubrik">
+        <thead><tr><th>Kriterium</th><th>★ Anfänger</th><th>★★ Könner</th><th>★★★ Profi</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Preis pro Monat</strong></td><td>einige Preise stimmen</td><td>alle vier mit WENN</td><td>eine Formel mit <code>$B$5</code>, einmal geschrieben und gezogen</td></tr>
+          <tr><td><strong>Preis in 2 Jahren</strong></td><td>einige Preise stimmen</td><td>alle vier stimmen</td><td>Ich kann erklären, warum der Anschluss nicht mal 24 genommen wird.</td></tr>
+          <tr><td><strong>Vergleich</strong></td><td>günstigsten Tarif gefunden</td><td>mit MIN und MAX</td><td>Fragen 1 bis 3 richtig, nur B5 geändert</td></tr>
+          <tr><td><strong>Diagramm</strong></td><td>Diagramm vorhanden</td><td>Säulen mit Titel</td><td>Man sieht sofort, welcher Tarif gewinnt.</td></tr>
+          <tr><td><strong>Empfehlung</strong></td><td>Tarif genannt</td><td>Tarif und Preis</td><td>Preis und noch ein guter Grund</td></tr>
+          <tr class="plus-zeile"><td><strong>Handy für 1 €</strong> <span class="badge plus">Plus</span></td><td>Tabelle gerechnet</td><td>Fragen 1 und 2 richtig</td><td>alle drei Fragen richtig</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="fb" id="fb4" aria-live="polite"></p>
+  </section>
+
+  <!-- Merke -->
+  <section class="card merke print-keep" id="merke">
+    <h2>Merke (Hefteintrag)</h2>
+    <ul>
+      <li>Vergleiche nie nur den Grundpreis. Rechne immer aus, was der Vertrag in der <strong>ganzen Laufzeit</strong> kostet.</li>
+      <li>Was jeden Monat kostet, nimmst du mal die Monate. Was einmal kostet (Anschluss, Handy), kommt nur einmal dazu.</li>
+      <li>Das Zusatzpaket kommt nur bei mehr Bedarf dazu: <code>=B11+WENN($B$5&gt;C11;D11;0)</code></li>
+      <li>In 2 Jahren: <code>=F11*$B$6+E11</code>. Der günstigste Preis: <code>=MIN(G11:G14)</code></li>
+      <li>Bedarf und Laufzeit stehen in einer eigenen Zelle. Dann änderst du nur eine Zahl, und Calc vergleicht neu.</li>
+      <li>Lies das Kleingedruckte: Wie lange? Ab wann teurer? Wann kann ich kündigen?</li>
+    </ul>
+    <div class="btn-row"><button class="btn secondary" type="button" onclick="window.print()">🖨 Merke drucken</button></div>
+  </section>
 </main>
 
 <footer>
@@ -126,26 +273,210 @@
 
 <script>
 document.addEventListener("DOMContentLoaded", () => {
+  const { feedback, kurzCheck } = window.Kurs;
   const T = (x) => (window.T ? window.T(x) : x);
-  const TARIFE = [["SparFunk Basic", 7.99, 5, 4.00, 0], ["NetzPlus M", 12.99, 15, 3.00, 19.99], ["Giga Max", 19.99, 50, 0, 29.99], ["Prepaid Flex", 9.99, 10, 5.00, 0]];
-  const eur = (x) => x.toLocaleString("de-DE", { style: "currency", currency: "EUR" });
-  const gb = document.getElementById("gb"), gbv = document.getElementById("gbv"), fb = document.getElementById("fb");
-  const draw = () => {
-    const g = +gb.value;
-    gbv.textContent = `${g} GB`;
-    // Mehr als inklusive + 10 GB Zusatz? Dann reicht der Tarif nicht.
-    const cost = TARIFE.map(([, gp, inkl, zus, ans]) => (g > inkl + 10 ? null : (gp + (g > inkl ? zus : 0)) * 24 + ans));
-    const vals = cost.map((c) => (c === null ? 0 : Math.round(c * 100) / 100));
-    MiniChart.render(document.getElementById("chart"), { type: "bar", labels: TARIFE.map((t) => t[0]), values: vals,
-      title: T(`Kosten in 2 Jahren bei ${g} GB`), yTitle: "€", yMin: 0, valueLabels: true });
-    const ok = cost.map((c, i) => [c, i]).filter(([c]) => c !== null).sort((a, b) => a[0] - b[0]);
-    const best = TARIFE[ok[0][1]][0];
-    const zu = TARIFE.filter((t, i) => cost[i] === null).map((t) => t[0]);
-    fb.innerHTML = T(`Am günstigsten: <strong>${best}</strong> mit ${eur(ok[0][0])}.`) +
-      (zu.length ? " " + T(`Zu wenig Daten (auch mit Zusatzpaket): ${zu.join(", ")}.`) : "");
-  };
-  gb.addEventListener("input", draw);
-  draw();
+
+  /* ---------- 1 · Start: Lockangebot „nur 4,99 €“ ---------- */
+  const fb1 = document.getElementById("fb1"), calc1 = document.getElementById("calc1");
+  const predict = document.getElementById("predict");
+  predict.addEventListener("click", (ev) => {
+    const b = ev.target.closest(".choice");
+    if (!b || b.disabled) return;
+    predict.querySelectorAll(".choice").forEach((x) => { x.disabled = true; });
+    predict.querySelector('[data-v="430"]').classList.add("right");
+    const ok = b.dataset.v === "430";
+    if (!ok) b.classList.add("wrong");
+    calc1.hidden = false;
+    new MiniCalc(calc1, { cols: 4, rows: 5, editable: [], decimal: "comma", select: "D5",
+      cells: { A1: "", B1: "Monate", C1: "Preis", D1: "Kosten",
+        A2: "am Anfang", B2: 6, C2: 4.99, D2: "=B2*C2", A3: "danach", B3: 18, C3: 19.99, D3: "=B3*C3",
+        A4: "Anschluss", D4: 39.99, A5: "zusammen", D5: "=D2+D3+D4" },
+      styles: { A1: "head", B1: "head", C1: "head", D1: "head", A2: "label", A3: "label", A4: "label", A5: "label" },
+      formats: { C: "eur", D: "eur" } });
+    Register.done("problem");
+    feedback(fb1, (ok ? T("✔ Genau!") + " " : "") +
+      T("Zusammen sind es <strong>429,75 €</strong>. Nur 6 Monate kosten 4,99 €. Die anderen 18 Monate kosten 19,99 €. Und einmal kommen 39,99 € für den Anschluss dazu.") + " " +
+      T("Alles stand in der Werbung – aber klein. Darum gilt: erst lesen, dann rechnen, dann entscheiden."), ok ? "ok" : "hint");
+  });
+
+  /* ---------- 3 · Erklär-Animation: Fitnessstudio (gleicher Aufbau, anderer Vertrag) ---------- */
+  const STUDIOS = { A1: "Kurse im Monat", B1: 4, A2: "Laufzeit (Monate)", B2: 12,
+    A4: "Studio", B4: "Grundpreis", C4: "Kurse frei", D4: "Kurspaket", E4: "Anmeldung", F4: "pro Monat", G4: "in 12 Monaten",
+    A5: "Studio A", B5: 15, C5: 0, D5: 12, E5: 0, A6: "Studio B", B6: 20, C6: 6, D6: 5, E6: 30,
+    A7: "Studio C", B7: 24, C7: 10, D7: 0, E7: 0, A9: "günstigster" };
+  const STIL = { A1: "label", A2: "label", B1: "fix", B2: "fix", A9: "label" };
+  ["A", "B", "C", "D", "E", "F", "G"].forEach((s) => { STIL[s + 4] = "head"; });
+  const FORMATE = { D: "eur", E: "eur", F: "eur", G: "eur", B5: "eur", B6: "eur", B7: "eur", B9: "eur" };
+  Anim(document.getElementById("anim1"), {
+    calc: { cols: 7, rows: 9, cells: STUDIOS, styles: STIL, formats: FORMATE, select: "B1", decimal: "comma" },
+    intro: "Emre sucht ein Fitnessstudio und will 4 Kurse im Monat machen. Welcher Vertrag passt? Schau zu – gleich machst du das Gleiche mit Handytarifen. Klick auf Start.",
+    steps: [
+      { say: "Studio A sieht am billigsten aus: nur 15 € im Monat. Aber es sind <strong>0 Kurse</strong> frei. Kurse kosten dort 12 € extra.",
+        run: async (h) => { h.select("B5"); h.mark(["B5", "C5", "D5"]); await h.wait(300); } },
+      { say: "Pro Monat = Grundpreis + Kurspaket. Das Paket braucht Emre aber nur, <strong>wenn</strong> er mehr Kurse will, als frei sind. Das entscheidet WENN.",
+        run: async (h) => { await h.zeile("F5", "=B5+WENN(B1>C5;D5;0)"); h.zeileMark("WENN(B1>C5;D5;0)"); } },
+      { say: "Mehr als frei? Dann 12 €, sonst 0 €. Hier: 4 ist mehr als 0. Studio A kostet also 27 € im Monat.",
+        run: async (h) => { await h.zeile("F5", "=B5+WENN(B1>C5;D5;0)"); await h.enter("F5"); h.mark(["F5"]); } },
+      { say: "Nach unten ziehen. Hoppla: Studio B kostet 25 €? Dort sind doch 6 Kurse frei! B1 ist mitgerutscht. WENN vergleicht jetzt mit B2, der Laufzeit.", knopf: "✎ Reparieren ▶",
+        run: async (h) => { await h.fill("F5", ["F6", "F7"]); h.select("F6"); h.mark(["F6", "B2"]); } },
+      { say: "Der Bedarf steht immer in B1. Darum <code>$B$1</code>. Noch einmal ziehen – jetzt stimmt es: Studio B kostet 20 €.",
+        run: async (h) => { await h.type("F5", "=B5+WENN($B$1>C5;D5;0)"); await h.fill("F5", ["F6", "F7"]); h.flash(["F6"]); } },
+      { say: "Jetzt die ganze Laufzeit: pro Monat · 12. Die Anmeldung zahlt Emre nur <strong>einmal</strong>, also kommt sie am Schluss dazu: <code>=F5*$B$2+E5</code>.",
+        run: async (h) => { await h.type("G5", "=F5*$B$2+E5"); await h.fill("G5", ["G6", "G7"]); } },
+      { say: "Der günstigste Preis: <code>=MIN(G5:G7)</code>. Das sind 270 € – Studio B.",
+        run: async (h) => { await h.type("B9", "=MIN(G5:G7)"); h.mark(["A6", "G6"]); } },
+      { say: "Und Studio A mit dem kleinsten Grundpreis? Es kostet 324 € und ist am <strong>teuersten</strong>. Darum rechnet man immer die ganze Laufzeit aus.",
+        run: async (h) => { h.select("G5"); h.mark(["B5", "G5"]); await h.wait(300); } },
+      { say: "Was ist, wenn Emre gar keine Kurse will? Er ändert nur <strong>B1</strong>.", knopf: "✎ Ändern ▶",
+        run: async (h) => { h.select("B1"); h.mark(["B1"]); } },
+      { say: "Alles rechnet neu. Jetzt gewinnt Studio A mit 180 €. Den einen besten Vertrag gibt es also nicht. Es kommt darauf an, was <strong>du</strong> brauchst. 🎉",
+        run: async (h) => { await h.type("B1", "0"); h.flash(["F5", "F6", "F7", "G5", "G6", "G7", "B9"]); await h.wait(500); } },
+    ],
+    onDone: () => Register.done("erklaerung"),
+  });
+
+  /* ---------- 4 · Training: einmal oder jeden Monat? · Kleingedrucktes ---------- */
+  Bausteine.folge(document.getElementById("bau1"), [
+    (box) => Bausteine.sortieren(box, {
+      aufgabe: "Was zahlst du jeden Monat, was nur einmal? Zieh jede Karte an ihren Platz. Oder klick zuerst die Karte an, dann den Platz.",
+      koerbe: ["jeden Monat", "nur einmal"],
+      karten: [
+        { text: "Grundpreis", korb: 0, tipp: "Der Grundpreis kommt immer wieder." },
+        { text: "Zusatzpaket für mehr Daten", korb: 0, tipp: "Auch im nächsten Monat brauchst du wieder mehr Daten." },
+        { text: "Handy-Versicherung", korb: 0, tipp: "Eine Versicherung läuft weiter, bis du kündigst." },
+        { text: "Anschlusspreis", korb: 1, tipp: "Dein Anschluss wird nur am Anfang eingerichtet." },
+        { text: "29 € für das Handy", korb: 1, tipp: "Du bekommst ein Handy – nicht jeden Monat eins." },
+        { text: "Versand der SIM-Karte", korb: 1, tipp: "Die SIM-Karte kommt mit der Post, am Anfang." },
+      ],
+      ok: "✔ Richtig! Was jeden Monat kostet, nimmst du mal 24. Was einmal kostet, zählst du nur dazu.",
+    }),
+    (box) => Bausteine.paare(box, {
+      aufgabe: "Das steht im Kleingedruckten. Was heißt es für dich?",
+      paare: [
+        ["Mindestlaufzeit 24 Monate", "So lange musst du auf jeden Fall zahlen.", "Mindestens heißt: nicht kürzer."],
+        ["Jeden Monat kündbar", "Du kannst nach jedem Monat aufhören.", "Kündigen heißt: den Vertrag beenden."],
+        ["Ab dem 7. Monat 19,99 €", "Am Anfang ist es billig, später teuer.", "Was ist im 1. bis 6. Monat?"],
+        ["Danach nur noch 64 kbit/s", "Sind die Daten verbraucht, wird das Internet sehr langsam.", "kbit/s sagt, wie schnell das Internet ist."],
+        ["Der Vertrag verlängert sich", "Kündigst du nicht, zahlst du weiter.", "Verlängern heißt: länger machen."],
+      ],
+      ok: "✔ Richtig! Jetzt kannst du Verträge lesen – das hilft dir auch beim Fitnessstudio und bei Abos.",
+      onDone: () => Register.done("training"),
+    }),
+  ]);
+
+  /* ---------- 5 · Kurz-Check ---------- */
+  const fragen = [
+    { q: "Ein Tarif kostet 10 € im Monat und einmal 30 € Anschluss. Was kostet er in 24 Monaten?",
+      options: ["270 €", "240 €", "960 €"], right: 0,
+      why: "10 € · 24 = 240 €. Dazu einmal 30 €: 270 €.",
+      miss: [null, "Der Anschluss fehlt noch.", "Du hast auch den Anschluss mal 24 genommen. Man zahlt ihn nur einmal."] },
+    { q: "Pro Monat steht in F11, die Laufzeit in B6, der Anschluss in E11. Welche Formel rechnet die ganze Laufzeit – auch beim Ziehen?",
+      options: ["<code>=F11*$B$6+E11</code>", "<code>=(F11+E11)*$B$6</code>", "<code>=F11*B6+E11</code>"], right: 0,
+      why: "Erst pro Monat mal Laufzeit, dann einmal den Anschluss dazu. $ hält die Laufzeit fest.",
+      miss: [null, "So zahlst du den Anschluss jeden Monat.", "Ohne $ rutscht B6 beim Ziehen nach unten."] },
+    { q: "Du brauchst 12 GB. Im Tarif sind 15 GB drin. Zahlst du das Zusatzpaket?",
+      options: ["Nein, 15 GB reichen.", "Ja, immer.", "Ja, aber nur 3 GB."], right: 0,
+      why: "12 ist nicht mehr als 15. WENN nimmt also 0 €.",
+      miss: [null, "Das Paket brauchst du nur, wenn die Daten nicht reichen.", "Es bleiben 3 GB übrig. Du brauchst nichts extra."] },
+    { q: "Der Bedarf steht in B5, die GB im Tarif stehen in C11, das Zusatzpaket in D11. Welches WENN passt?",
+      options: ["<code>WENN($B$5&gt;C11;D11;0)</code>", "<code>WENN($B$5&gt;C11;0;D11)</code>", "<code>WENN($B$5&lt;C11;D11;0)</code>"], right: 0,
+      why: "Mehr Bedarf als im Tarif? Dann das Zusatzpaket, sonst 0.",
+      miss: [null, "Dann und Sonst sind vertauscht.", "Das Zeichen ist falsch herum: Wer weniger braucht, zahlt nichts extra."] },
+    { q: "Du brauchst genau 15 GB. Im Tarif sind 15 GB drin. In der Formel steht <code>&gt;=</code>. Was passiert?",
+      options: ["Calc rechnet das Zusatzpaket dazu, obwohl die Daten reichen.", "Calc zeigt einen Fehler.", "Es ist alles richtig."], right: 0,
+      why: "<code>&gt;=</code> heißt: größer oder gleich. Bei genau 15 reicht der Tarif aber. Darum <code>&gt;</code>.",
+      miss: [null, "Die Formel ist gültig. Calc merkt den Denkfehler nicht.", "15 GB reichen für 15 GB. Du sollst nichts extra zahlen."] },
+    { q: "Die Preise in 2 Jahren stehen in G11 bis G14. Welche Formel zeigt den günstigsten?",
+      options: ["<code>=MIN(G11:G14)</code>", "<code>=MAX(G11:G14)</code>", "<code>=SUMME(G11:G14)</code>"], right: 0,
+      why: "Günstig heißt: der kleinste Preis. MIN sucht den kleinsten Wert.",
+      miss: [null, "MAX sucht den größten Preis, also den teuersten Tarif.", "SUMME zählt alle Preise zusammen."] },
+    { q: "In der Werbung steht: „Nur 5 €* im Monat!“ Was machst du zuerst?",
+      options: ["Ich suche das Sternchen und lese das Kleingedruckte.", "Ich unterschreibe schnell, bevor es weg ist.", "Ich rechne 5 € mal 24."], right: 0,
+      why: "Beim Sternchen steht oft: Der Preis gilt nur ein paar Monate.",
+      miss: [null, "Ein gutes Angebot ist auch morgen noch gut. Erst lesen und rechnen.", "Das stimmt nur, wenn der Preis 24 Monate lang gilt. Erst lesen."] },
+    { q: "Ein Tarif hat den kleinsten Grundpreis. Ist er am günstigsten?",
+      options: ["Das weiß ich erst, wenn ich alles zusammenrechne.", "Ja, immer.", "Nein, nie."], right: 0,
+      why: "Zusatzpaket und Anschluss kommen noch dazu. Es kommt auch darauf an, wie viel du brauchst.",
+      miss: [null, "Denk an Studio A: kleinster Grundpreis, aber am Ende am teuersten.", "Wer wenig braucht, kann damit gut fahren."] },
+    { q: "Was zahlst du nur <strong>einmal</strong>?",
+      options: ["den Anschlusspreis", "den Grundpreis", "die Handy-Versicherung"], right: 0,
+      why: "Der Anschluss wird nur am Anfang eingerichtet.",
+      miss: [null, "Den Grundpreis zahlst du jeden Monat.", "Eine Versicherung zahlst du, bis du sie kündigst."] },
+    { q: "Handy für 1 €, aber 20 € mehr im Monat als ohne Handy. Laufzeit 24 Monate. Was kostet das Handy wirklich?",
+      options: ["481 €", "1 €", "21 €"], right: 0,
+      why: "20 € · 24 = 480 €. Dazu 1 €: 481 €.",
+      miss: [null, "Du zahlst das Handy jeden Monat mit.", "Die 20 € zahlst du 24-mal, nicht einmal."] },
+    { q: "Du bist 16 und willst einen Handyvertrag. Was gilt?",
+      options: ["Meine Eltern müssen zustimmen.", "Ich darf allein unterschreiben.", "Ein Freund, der 18 ist, unterschreibt für mich."], right: 0,
+      why: "Bei einem Vertrag mit monatlichen Kosten müssen unter 18 die Eltern zustimmen.",
+      miss: [null, "Das geht erst ab 18.", "Dann hat dein Freund den Vertrag – und muss zahlen."] },
+    { q: "Der Bedarf steht in einer eigenen Zelle (B5). Warum ist das gut?",
+      options: ["Ich ändere eine Zahl, und Calc vergleicht alles neu.", "Es sieht schöner aus.", "Sonst zeigt Calc kein €."], right: 0,
+      why: "Alle Formeln schauen auf B5. So siehst du sofort, welcher Tarif bei anderem Bedarf gewinnt.",
+      miss: [null, "Es geht ums Rechnen: Steht die Zahl in jeder Formel, musst du jede Formel ändern.", "Das € kommt vom Zahlenformat."] },
+  ];
+  kurzCheck(document.getElementById("quiz"), fragen, { onDone: () => Register.done("check") });
+  Spiel(document.getElementById("spiel1"), { key: "w17", minuten: 5, nachfuellen: "check", after: "ueben", fragen });
+
+  /* ---------- 7 · Selbstcheck: Raster zum Anklicken ---------- */
+  const rubrik = document.getElementById("rubrik"), fb4 = document.getElementById("fb4");
+  const wahl = {};
+  const zeilen = [...rubrik.tBodies[0].rows];
+  zeilen.forEach((tr, i) => {
+    [...tr.cells].slice(1).forEach((td, k) => {
+      td.classList.add("waehlbar");
+      td.tabIndex = 0;
+      td.setAttribute("role", "button");
+      const pick = () => {
+        [...tr.cells].forEach((x) => x.classList.remove("on"));
+        td.classList.add("on");
+        wahl[i] = k + 1;
+        auswerten();
+      };
+      td.addEventListener("click", pick);
+      td.addEventListener("keydown", (ev) => { if (ev.key === "Enter" || ev.key === " ") { ev.preventDefault(); pick(); } });
+    });
+  });
+  function auswerten() {
+    const pflicht = zeilen.slice(0, 5).every((_, i) => wahl[i]);
+    if (!pflicht) { feedback(fb4, T("<strong>Noch nicht fertig:</strong> Wähl in jeder Zeile ohne Plus ein Feld."), "info"); return; }
+    const punkte = Object.values(wahl).reduce((a, b) => a + b, 0);
+    const max = wahl[5] ? 18 : 15;
+    const schwach = zeilen.slice(0, 5).map((tr, i) => (wahl[i] === 1 ? tr.cells[0].textContent.trim() : null)).filter(Boolean);
+    feedback(fb4, T(`Du kommst auf <strong>${punkte} von ${max}</strong> Sternen.`) + " " +
+      (schwach.length ? T("Hier lohnt sich noch ein Blick:") + " " + schwach.map(T).join(", ") + "." : T("Stark! Zeig dein Ergebnis deiner Lehrkraft.")), "ok");
+  }
+});
+</script>
+<script>
+/* 2 · Weißt du noch? – WENN mit Zahlen (9.3), $ als Anker (8.5), MIN (8.3) */
+document.addEventListener("DOMContentLoaded", () => {
+  Wdh(document.getElementById("wdh-box"), [
+    { type: "tippen", from: "aus Klasse 9", href: "../k9/03-wenn.html",
+      q: "Im Fernbus sind 20 kg Gepäck frei. Wer mehr hat, zahlt 9 €. Schreib in B2 mit WENN: Ist A2 größer als 20, dann 9, sonst 0.",
+      table: { cols: 2, rows: 2, cells: { A1: "Gepäck (kg)", B1: "Zuschlag", A2: 23 }, styles: { A1: "head", B1: "head" }, formats: { B2: "eur" } },
+      cell: "B2", solution: "=WENN(A2>20;9;0)",
+      check: Wdh.checks.wenn({ cell: "A2", at: "B2", number: true, cases: [[23, 9], [20, 0], [8, 0]],
+        edge: [20, "Bei genau 20 kg rechnet deine Formel 9 €. 20 kg sind aber noch frei: „mehr als 20“ heißt <code>&gt;</code>."] }),
+      why: "<code>=WENN(A2&gt;20;9;0)</code> – Zahlen stehen ohne Anführungszeichen." },
+    { type: "tippen", from: "aus Klasse 8", href: "../k8/05-absolute-bezuege.html",
+      q: "Rechne in C4: Preis pro Monat · Monate. Die Formel soll man nach unten ziehen können.",
+      table: { cols: 3, rows: 5, cells: { A1: "Monate", B1: 24, A3: "Abo", B3: "pro Monat", C3: "zusammen", A4: "Musik", B4: 5, A5: "Filme", B5: 8 },
+        styles: { A1: "label", B1: "fix", A3: "head", B3: "head", C3: "head" }, formats: { B4: "eur", B5: "eur", C4: "eur", C5: "eur" } },
+      cell: "C4", solution: "=B4*$B$1", check: Wdh.checks.dollar({ fix: "B1", move: "B4", value: 120 }),
+      why: "<code>=B4*$B$1</code> – B4 wandert beim Ziehen mit, B1 bleibt fest." },
+    { type: "wahl", from: "aus Klasse 8", href: "../k8/03-funktionen.html",
+      q: "In C4 bis C7 stehen vier Preise. Welche Formel zeigt den kleinsten?",
+      options: ["<code>=MIN(C4:C7)</code>", "<code>=MAX(C4:C7)</code>", "<code>=MIN(C4;C7)</code>"], right: 0,
+      why: "MIN sucht den kleinsten Wert. Der Doppelpunkt heißt „bis“: C4, C5, C6 und C7.",
+      miss: [null, "MAX sucht den größten Wert.", "Mit dem Semikolon schaut Calc nur auf C4 und C7."] },
+  ], { onDone: () => Register.done("wdh") });
+});
+</script>
+<script>
+/* Register erst bauen, wenn alle Übungen fertig aufgebaut sind */
+document.addEventListener("DOMContentLoaded", () => {
+  Register(document.getElementById("lernen"), { key: "w17", after: "ueben", nr: "WiK" });
 });
 </script>
 </body>
