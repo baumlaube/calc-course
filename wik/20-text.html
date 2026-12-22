@@ -3,16 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Text-Tricks · Calc-Kurs Zusatzmodul</title>
-<meta name="description" content="Zusatzmodul: Text-Tricks – Texte mit &amp; zusammenkleben, LINKS, KLEIN, LÄNGE, WECHSELN. Benutzernamen und E-Mail-Adressen automatisch bauen.">
+<title>Text – Calc schreibt für dich · Calc-Kurs WiK</title>
+<meta name="description" content="WiK, Klasse 9: Texte zusammenkleben mit &amp; in LibreOffice Calc – Namensschilder, Listen und E-Mail-Adressen mit KLEIN, LINKS und WECHSELN automatisch bauen, Fehler wie #NAME? reparieren.">
 <link rel="canonical" href="https://calc.herrseibert.de/wik/20-text.html">
 <!-- vorschau -->
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Calc-Kurs">
 <meta property="og:locale" content="de_DE">
 <meta property="og:url" content="https://calc.herrseibert.de/wik/20-text.html">
-<meta property="og:title" content="Text-Tricks · Calc-Kurs Zusatzmodul">
-<meta property="og:description" content="Zusatzmodul: Text-Tricks – Texte mit &amp; zusammenkleben, LINKS, KLEIN, LÄNGE, WECHSELN. Benutzernamen und E-Mail-Adressen automatisch bauen.">
+<meta property="og:title" content="Text – Calc schreibt für dich · Calc-Kurs WiK">
+<meta property="og:description" content="WiK, Klasse 9: Texte zusammenkleben mit &amp; in LibreOffice Calc – Namensschilder, Listen und E-Mail-Adressen mit KLEIN, LINKS und WECHSELN automatisch bauen, Fehler wie #NAME? reparieren.">
 <meta property="og:image" content="https://calc.herrseibert.de/vorschau.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -23,10 +23,19 @@
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="stylesheet" href="../assets/kurs.css?v=86b348fcee">
+<link rel="stylesheet" href="../assets/bausteine.css?v=55753a39aa">
 <script src="../assets/i18n.js?v=10f30850f4" data-page="wik-20-text" data-langs="de,en,uk,ar,ru,tr,fa,ro,sq,pl,vi,fr,es,bs"></script>
 <script src="../assets/kurs.js?v=56af62979d"></script>
 <script src="../assets/minicalc.js?v=c3370a039a" defer></script>
 <script src="../assets/fragen.js?v=1e4289aa23" defer></script>
+<script src="../assets/wdh.js?v=c878564ac1" defer></script>
+<script src="../assets/bausteine.js?v=313e0c3830" defer></script>
+<script src="../assets/register.js?v=df52965537" defer></script>
+<script src="../assets/anim.js?v=7348d88fa2" defer></script>
+<script src="../assets/spiel.js?v=13bf4e2b48" defer></script>
+<script src="../assets/spiel-schiffe.js?v=fc42d4c791" defer></script>
+<script src="../assets/spiel-sudoku.js?v=914fc420a2" defer></script>
+<script src="../assets/spiel-verschmelzen.js?v=453e41a8ed" defer></script>
 </head>
 <body>
 
@@ -40,77 +49,197 @@
 
 <main class="wrap">
   <section class="hero">
-    <h1>Text-Tricks – Namen und E-Mail-Adressen bauen</h1>
+    <h1>Text – Calc schreibt für dich</h1>
     <div class="meta">
-      <span class="chip">Zusatzmodul · freiwillig</span>
-      <span class="chip">⏱ ca. 35 Minuten</span>
-      <span class="chip">Vorwissen: Formeln, WENN</span>
+      <span class="chip">WiK · Klasse 9 · ★ zum Vertiefen</span>
+      <span class="chip">⏱ eine Doppelstunde</span>
+      <span class="chip">Vorwissen: Formeln ziehen, WENN</span>
     </div>
-    <p class="erklaerung">Benutzernamen für 25 Schüler von Hand tippen? Das dauert lange, und man vertippt sich leicht. Calc baut solche Namen selbst aus Vorname und Nachname, mit <code>&amp;</code>, <code>LINKS</code> und <code>KLEIN</code>. So machen es auch Schulen und Firmen.</p>
   </section>
 
-  <section class="card" id="problem">
-    <h2><span class="step-no">1</span> Das Problem <span class="chip">5 Min</span></h2>
-    <div id="calc1"></div>
-    <p class="lead">💡 In C2 kommt: <code>=A2&amp;B2</code></p>
-    <p><strong>Überleg:</strong> Was zeigt C2?</p>
+  <!-- Calc-Wörter: kleine Wortliste (DaZ) -->
+  <details class="card woerter" id="woerter">
+    <summary><span class="t">📖 Calc-Wörter für diesen Baustein</span></summary>
+    <p class="note">Die Wörter links bleiben deutsch. So stehen sie in Calc und in den Aufgaben.</p>
+    <table class="plain">
+      <tbody>
+        <tr><th class="wort" lang="de">&amp;</th><td>das Und-Zeichen: Umschalt + 6. Es klebt Texte zusammen.</td></tr>
+        <tr><th class="wort" lang="de">die Anführungszeichen</th><td>" " – Umschalt + 2. Dazwischen steht dein eigener Text.</td></tr>
+        <tr><th class="wort" lang="de">das Leerzeichen</th><td>der leere Platz zwischen zwei Wörtern</td></tr>
+        <tr><th class="wort" lang="de">KLEIN</th><td>macht alle Buchstaben klein: ABC wird abc</td></tr>
+        <tr><th class="wort" lang="de">LINKS</th><td>nimmt Zeichen vom Anfang, z. B. den ersten Buchstaben</td></tr>
+        <tr><th class="wort" lang="de">das Kürzel</th><td>ein kurzer Name aus wenigen Buchstaben: Lea Maier → LM</td></tr>
+        <tr><th class="wort" lang="de">die Endung</th><td>der Teil am Schluss. Bei E-Mail-Adressen: ab dem @</td></tr>
+      </tbody>
+    </table>
+  </details>
+
+  <!-- Lernschritte als Register (register.js) -->
+  <div id="lernen">
+  <!-- 1 · Einstieg mit Vorhersage -->
+  <section class="card" id="problem" data-tab="Start" data-wait>
+    <h2><span class="step-no">1</span> 60 Namensschilder <span class="chip">3 Min</span></h2>
+    <p class="lead">🏨 Luca macht ein Praktikum im Hotel. Heute Abend kommen 60 Gäste. Alle brauchen ein Namensschild. Vorname und Nachname stehen schon in einer Liste. Luca tippt nichts ab, sondern probiert <code>=A2&amp;B2</code>.</p>
+    <p><strong>Überleg:</strong> In A2 steht Lea, in B2 steht Müller. Was zeigt Calc?</p>
     <div class="choices" id="predict">
       <button type="button" class="choice" data-v="mit">Lea Müller</button>
       <button type="button" class="choice" data-v="ohne">LeaMüller</button>
-      <button type="button" class="choice" data-v="err">#WERT!</button>
+      <button type="button" class="choice" data-v="und">Lea&amp;Müller</button>
     </div>
     <p class="fb" id="fb1" aria-live="polite"></p>
+    <div id="calc1" hidden></div>
+    <p class="note">🏁 Heute baust du Texte mit Formeln: Namensschilder, Listen und E-Mail-Adressen. Am Ende des Lernblocks wartet ein Minispiel auf dich.</p>
   </section>
 
-  <section class="card" id="erklaerung">
-    <h2><span class="step-no">2</span> Text-Werkzeuge <span class="chip">7 Min</span></h2>
-    <div class="rule"><code>&amp;</code> ist der Klebstoff für Texte. Eigener Text steht in Anführungszeichen: <code>" "</code>, <code>"@schule.de"</code></div>
-    <div id="calcBsp"></div>
-    <p><strong>Klick die Zellen in Spalte B an.</strong></p>
-    <p class="fb" id="fbBsp" aria-live="polite"></p>
+  <!-- 2 · Weißt du noch? -->
+  <section class="card wdh" id="wdh" data-tab="Weißt du noch?" data-wait>
+    <h2><span class="step-no">2</span> 🧠 Weißt du noch? <span class="chip">3 Min</span></h2>
+    <p class="lead">Drei kurze Aufgaben zu dem, was du heute brauchst. Erst selbst überlegen, dann nachsehen.</p>
+    <div id="wdh-box"></div>
   </section>
 
-  <section class="card" id="ausprobieren">
-    <h2><span class="step-no">3</span> Adress-Labor <span class="chip">8 Min</span></h2>
-    <div id="calc2"></div>
-    <p class="fb" id="fb2" aria-live="polite"></p>
-  </section>
-
-  <section class="card" id="ueben">
-    <h2><span class="step-no">4</span> Jetzt in LibreOffice Calc <span class="chip">12 Min</span></h2>
-    <div class="dl">
-      <a href="../downloads/x09-text.ods" download>
-        <span class="ico" aria-hidden="true">ODS</span>
-        <span><strong>Übungsdatei</strong><small>x09-text.ods</small></span>
-      </a>
-      <a class="sol" href="../downloads/x09-text-LOESUNG.ods" download>
-        <span class="ico" aria-hidden="true">ODS</span>
-        <span><strong>Lösungsdatei</strong><small>Erst selbst probieren, dann vergleichen!</small></span>
-      </a>
+  <!-- 3 · Erklärung als Animation -->
+  <section class="card" id="erklaerung" data-tab="So geht's" data-wait>
+    <h2><span class="step-no">3</span> Kleben, kürzen, klein machen <span class="chip">10 Min</span></h2>
+    <div id="anim1"></div>
+    <div class="rule"><code>&amp;</code> klebt Texte zusammen.<br>Eigener Text steht in Anführungszeichen: <code>" "</code></div>
+    <div class="tbl-scroll">
+      <table class="plain">
+        <thead><tr><th>Du willst …</th><th>Formel</th><th>Ergebnis</th></tr></thead>
+        <tbody>
+          <tr><td>zwei Texte mit Leerzeichen kleben</td><td><code class="long">=A2&amp;" "&amp;B2</code></td><td>Lea Maier</td></tr>
+          <tr><td>eigenen Text dazukleben</td><td><code>="Tisch "&amp;C2</code></td><td>Tisch 3</td></tr>
+          <tr><td>nur den ersten Buchstaben</td><td><code>=LINKS(A2;1)</code></td><td>L</td></tr>
+          <tr><td>alles klein</td><td><code>=KLEIN(B2)</code></td><td>maier</td></tr>
+          <tr><td>alles zusammen</td><td><code class="long">=KLEIN(LINKS(A2;1)&amp;B2)</code></td><td>lmaier</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p><strong>Lange Formeln liest du von innen nach außen:</strong> zuerst LINKS, dann kleben, zum Schluss KLEIN.</p>
+    <h3 class="sub">Fallen</h3>
+    <div class="tbl-scroll">
+      <table class="plain">
+        <thead><tr><th>Das siehst du</th><th>Das ist passiert</th><th>So wird es richtig</th></tr></thead>
+        <tbody>
+          <tr><td>✘ LeaMaier</td><td>Das Leerzeichen fehlt. Calc klebt nur, was in der Formel steht.</td><td><code class="long">=A2&amp;" "&amp;B2</code></td></tr>
+          <tr><td>✘ <code>#NAME?</code></td><td>Dein Text steht ohne Anführungszeichen da: <code>=Tisch&amp;C2</code></td><td><code>="Tisch "&amp;C2</code></td></tr>
+          <tr><td>✘ <code>#WERT!</code></td><td>Du hast <code>+</code> genommen. Plus kann nur rechnen.</td><td>Texte klebst du mit <code>&amp;</code>.</td></tr>
+          <tr><td>✘ Termin: 46465</td><td>In der Zelle steht ein Datum. Beim Kleben bleibt nur die Zahl übrig.</td><td><code class="long">="Termin: "&amp;TEXT(D2;"TT.MM.JJJJ")</code></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="wissen" id="reparieren">
+      <h3 class="sub">🔧 Eine lange Formel reparieren</h3>
+      <ul>
+        <li>Lösch nicht alles. Klick die Zelle an und dann oben in die Eingabezeile.</li>
+        <li>Geh die Formel Teil für Teil durch: Steht zwischen zwei Teilen ein <code>&amp;</code>? Hat jeder eigene Text zwei Anführungszeichen? Ist jede Klammer wieder zu?</li>
+        <li>Verbessere nur die falsche Stelle und drück Enter. Dann zieh die Zelle noch einmal nach unten.</li>
+      </ul>
+    </div>
+    <div class="wissen" id="gut-zu-wissen">
+      <h3 class="sub">💡 Gut zu wissen</h3>
+      <ul>
+        <li><strong>Deine Adresse für Bewerbungen:</strong> Nimm deinen Namen, z. B. <code>vorname.nachname</code>. Adressen wie „partyqueen“ oder „zocker2011“ machen keinen guten Eindruck.</li>
+        <li>Groß oder klein ist bei E-Mail-Adressen praktisch egal. Üblich ist: alles klein, ohne ä, ö, ü und ß.</li>
+        <li>So arbeiten auch Schulen und Firmen: Aus einer Namensliste entstehen Hunderte Adressen mit einer einzigen Formel.</li>
+        <li>In Excel funktionieren <code>&amp;</code>, LINKS, KLEIN und WECHSELN genauso.</li>
+      </ul>
     </div>
   </section>
 
-  <section class="card" id="check">
+  <!-- 4 · Training -->
+  <section class="card" id="training" data-tab="Training" data-wait>
+    <h2><span class="step-no">4</span> Training <span class="chip">10 Min</span></h2>
+    <h3 class="sub">Teil 1: Samuel kommt neu ins Team</h3>
+    <p class="lead">👋 Samuel fängt im Hotel an. Er braucht ein Namensschild, einen Platz in der Liste, ein Kürzel und eine Adresse. Hol alles aus den Zellen B1 bis B3.</p>
+    <div id="calc2"></div>
+    <p class="fb" id="fb2" aria-live="polite"></p>
+    <div id="teil2" hidden>
+      <h3 class="sub">Teil 2: Von innen nach außen</h3>
+      <div id="bau1"></div>
+    </div>
+  </section>
+
+  <!-- 5 · Kurz-Check -->
+  <section class="card" id="check" data-tab="Kurz-Check" data-wait>
     <h2><span class="step-no">5</span> Kurz-Check <span class="chip">3 Min</span></h2>
+    <p class="lead">Vier Fragen. Hast du es verstanden? Dann wartet das Minispiel.</p>
     <div id="quiz"></div>
   </section>
 
+  <!-- ★ · Belohnung -->
+  <section class="card" id="spiel" data-tab="Spiel">
+    <h2><span class="step-no">★</span> Minispiel <span class="chip">5 Min</span></h2>
+    <p class="lead">Geschafft! Du hast <strong>5 Minuten</strong> Spielzeit. Danach geht es in Calc weiter.</p>
+    <div id="spiel1"></div>
+  </section>
+  </div>
+
+  <!-- 6 · In Calc -->
+  <section class="card calc-block" id="ueben">
+    <h2><span class="step-no">6</span> Jetzt in LibreOffice Calc <span class="chip">40 Min</span></h2>
+    <p class="lead">Jede Aufgabe ist eine eigene Datei. Oben in der Datei steht <strong>✔ FERTIG!</strong>, wenn alles stimmt. Zeig es deiner Lehrkraft.</p>
+    <h3 class="sub"><span class="badge basis">Pflicht</span> Das machen alle</h3>
+    <div class="dl">
+      <a href="../downloads/w20-text-1.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Aufgabe 1 · Namensschilder fürs Hotel</strong><small>w20-text-1.ods</small></span>
+      </a>
+      <a class="sol" href="../downloads/w20-text-1-LOESUNG.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Lösung</strong><small>Erst selbst probieren, dann vergleichen!</small></span>
+      </a>
+    </div>
+    <div class="dl">
+      <a href="../downloads/w20-text-2.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Aufgabe 2 · E-Mail-Adressen für das Team</strong><small>w20-text-2.ods</small></span>
+      </a>
+      <a class="sol" href="../downloads/w20-text-2-LOESUNG.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Lösung</strong><small>Erst selbst probieren, dann vergleichen!</small></span>
+      </a>
+    </div>
+    <h3 class="sub"><span class="badge plus">Plus</span> Nur wenn du mit Pflicht fertig bist</h3>
+    <div class="dl plus">
+      <a href="../downloads/w20-text-3.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Aufgabe 3 · Weg mit ä, ö, ü und ß</strong><small>w20-text-3.ods · neu: WECHSELN</small></span>
+      </a>
+      <a class="sol" href="../downloads/w20-text-3-LOESUNG.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Lösung</strong><small>Erst selbst probieren, dann vergleichen!</small></span>
+      </a>
+    </div>
+    <div class="frei-box" id="freiwillig">
+      <h3 class="frei-titel"><span class="badge expedition">Freiwillig</span> Für alle, die mehr wollen</h3>
+    <div class="dl frei">
+      <a href="../downloads/w20-text-expedition.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>★ Expedition · Nur die letzten vier Ziffern</strong><small>w20-text-expedition.ods · neu: LÄNGE, RECHTS, WIEDERHOLEN</small></span>
+      </a>
+      <a class="sol" href="../downloads/w20-text-expedition-LOESUNG.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Lösung</strong><small>Erst selbst probieren, dann vergleichen!</small></span>
+      </a>
+    </div>
+    </div>
+    <p class="note">✉️ Du willst mit so einer Liste Briefe an viele Leute schreiben? Wie die Liste dafür aussehen muss, zeigt das Modul <a href="05-datenliste.html">Saubere Datenliste</a>.</p>
+  </section>
+
+  <!-- Merke -->
   <section class="card merke print-keep" id="merke">
     <h2>Merke (Hefteintrag)</h2>
     <ul>
-      <li><code>&amp;</code> klebt Texte zusammen: <code>=A5&amp;" "&amp;B5</code> → Lea Müller</li>
-      <li><code>=LINKS(A5;1)</code> erster Buchstabe · <code>=RECHTS(A5;3)</code> die letzten 3 · <code>=LÄNGE(A5)</code> Anzahl Zeichen</li>
-      <li><code>=KLEIN(…)</code> alles klein · <code>=GROSS(…)</code> alles groß</li>
-      <li><code>=WECHSELN(Text;"ü";"ue")</code> ersetzt Zeichen.</li>
-      <li>Funktionen ineinander: <code class="long">=KLEIN(LINKS(A5;1)&amp;B5)</code> – von innen nach außen lesen.</li>
+      <li><code>&amp;</code> klebt Texte zusammen, ohne Leerzeichen.</li>
+      <li>Eigener Text steht in Anführungszeichen, auch das Leerzeichen: <code class="long">=A2&amp;" "&amp;B2</code></li>
+      <li><code>=LINKS(A2;1)</code> nimmt den ersten Buchstaben.</li>
+      <li><code>=KLEIN(A2)</code> macht alles klein.</li>
+      <li>Lange Formeln liest du von innen nach außen.</li>
+      <li><code>#NAME?</code> heißt oft: Anführungszeichen vergessen.</li>
     </ul>
     <div class="btn-row"><button class="btn secondary" type="button" onclick="window.print()">🖨 Merke drucken</button></div>
   </section>
-
-  <nav class="pager" aria-label="Weiter">
-    <a href="14-sortieren-filtern.html">← Sortieren &amp; Filtern</a>
-    <a href="../index.html#k9-wik">Übersicht →</a>
-  </nav>
 </main>
 
 <footer>
@@ -121,64 +250,202 @@
 
 <script>
 document.addEventListener("DOMContentLoaded", () => {
-  const { feedback, quiz } = window.Kurs;
+  const { feedback, kurzCheck } = window.Kurs;
   const T = (x) => (window.T ? window.T(x) : x);
 
-  const fb1 = document.getElementById("fb1");
-  const calc1 = new MiniCalc(document.getElementById("calc1"), {
-    cols: 3, rows: 2, cells: { A1: "Vorname", B1: "Nachname", C1: "?", A2: "Lea", B2: "Müller" },
-    styles: { A1: "head", B1: "head", C1: "head" }, select: "A2",
-  });
+  /* ---------- 1 · Start: Was klebt & zusammen? ---------- */
+  const fb1 = document.getElementById("fb1"), calc1 = document.getElementById("calc1");
   const predict = document.getElementById("predict");
   predict.addEventListener("click", (ev) => {
     const b = ev.target.closest(".choice");
     if (!b || b.disabled) return;
     predict.querySelectorAll(".choice").forEach((x) => { x.disabled = true; });
     predict.querySelector('[data-v="ohne"]').classList.add("right");
-    if (b.dataset.v !== "ohne") b.classList.add("wrong");
-    calc1.set("C2", "=A2&B2"); calc1.select("C2");
-    feedback(fb1, (b.dataset.v === "ohne" ? T("✔ Genau!") + " " : "") +
-      T("&amp; klebt genau das zusammen, was da steht – ohne Leerzeichen. Das Leerzeichen musst du selbst dazukleben: <code>=A2&amp;\" \"&amp;B2</code>"),
-      b.dataset.v === "ohne" ? "ok" : "hint");
+    const ok = b.dataset.v === "ohne";
+    if (!ok) b.classList.add("wrong");
+    calc1.hidden = false;
+    const c = new MiniCalc(calc1, { cols: 3, rows: 2, editable: ["C2"], decimal: "comma", select: "C2",
+      cells: { A1: "Vorname", B1: "Nachname", C1: T("Schild"), A2: "Lea", B2: "Müller", C2: "=A2&B2" },
+      styles: { A1: "head", B1: "head", C1: "head" } });
+    c.on(() => { if (c.get("C2") === "Lea Müller") feedback(fb1, T("✔ Super, das Schild passt! Diese eine Formel kann Luca jetzt für alle 60 Gäste nach unten ziehen."), "ok"); });
+    Register.done("problem");
+    feedback(fb1, (ok ? T("✔ Genau!") + " " : "") +
+      T("<code>&amp;</code> klebt genau das zusammen, was da steht. Ein Leerzeichen gibt es nur, wenn du es dazuklebst.") + " " +
+      T("Probier es aus: Ändere unten die Formel in <code>=A2&amp;\" \"&amp;B2</code> und drück Enter."), ok ? "ok" : "hint");
   });
 
-  const fbBsp = document.getElementById("fbBsp");
-  const texts = {
-    B2: "<code>=A2&amp;\" \"&amp;A3</code> – Vorname, Leerzeichen, Nachname.",
-    B3: "<code>=LINKS(A2;1)</code> – der erste Buchstabe.",
-    B4: "<code>=KLEIN(A3)</code> – alles klein.",
-    B5: "<code>=LÄNGE(A3)</code> – so viele Zeichen hat der Text.",
-    B6: "<code>=WECHSELN(A3;\"ü\";\"ue\")</code> – ü wird ue.",
-  };
-  new MiniCalc(document.getElementById("calcBsp"), {
-    cols: 2, rows: 6,
-    cells: { A1: "Text", B1: "Ergebnis", A2: "Lea", A3: "Müller", B2: '=A2&" "&A3', B3: "=LINKS(A2;1)", B4: "=KLEIN(A3)", B5: "=LÄNGE(A3)", B6: '=WECHSELN(A3;"ü";"ue")' },
-    styles: { A1: "head", B1: "head" }, select: "B2", onSelect: (c, a) => { if (texts[a]) feedback(fbBsp, T(texts[a]), "info"); },
-  });
-  feedback(fbBsp, T(texts.B2), "info");
-
-  Fragen(document.getElementById("calc2"), document.getElementById("fb2"), {
-    cols: 2, rows: 6,
-    cells: { A1: "Vorname", B1: "Tom", A2: "Nachname", B2: "Schäfer", A3: "ganzer Name", A4: "Benutzername", A5: "E-Mail", A6: "ohne ä" },
-    styles: { A1: "label", A2: "label", A3: "label", A4: "label", A5: "label", A6: "label", B1: "fix", B2: "fix" },
-    tasks: [
-      { cell: "B3", q: "Tom Schäfer (mit Leerzeichen)", want: (c) => `${c.get("B1")} ${c.get("B2")}`, hint: () => T("<code>=B1&amp;\" \"&amp;B2</code>") },
-      { cell: "B4", q: "Benutzername: tschäfer (klein!)", fn: /(KLEIN|LOWER)\(/, fnName: "KLEIN",
-        want: (c) => (String(c.get("B1"))[0] + c.get("B2")).toLowerCase(), hint: () => T("<code>=KLEIN(LINKS(B1;1)&amp;B2)</code>") },
-      { cell: "B5", q: "E-Mail: Benutzername@schule.de", want: (c) => (String(c.get("B1"))[0] + c.get("B2")).toLowerCase() + "@schule.de",
-        hint: () => T("<code>=B4&amp;\"@schule.de\"</code>") },
-      { cell: "B6", q: "E-Mail ohne ä (ä → ae)", fn: /(WECHSELN|SUBSTITUTE)\(/, fnName: "WECHSELN",
-        want: (c) => ((String(c.get("B1"))[0] + c.get("B2")).toLowerCase() + "@schule.de").replace(/ä/g, "ae"), hint: () => T("<code>=WECHSELN(B5;\"ä\";\"ae\")</code>") },
+  /* ---------- 3 · Erklär-Animation: Benutzernamen und Begrüßung ---------- */
+  Anim(document.getElementById("anim1"), {
+    calc: { cols: 4, rows: 4, decimal: "comma", select: "C2",
+      cells: { A1: "Vorname", B1: "Nachname", C1: "Benutzername", D1: "Begrüßung", A2: "Lea", B2: "Maier", A3: "Ali", B3: "Kaya", A4: "Eva", B4: "Roth" },
+      styles: { A1: "head", B1: "head", C1: "head", D1: "head" } },
+    intro: "Drei neue Leute im Hotel brauchen einen Benutzernamen für den Computer. Die Regel: erster Buchstabe vom Vornamen, dann der Nachname, alles klein. Klick auf Start.",
+    steps: [
+      { say: "So soll es aussehen: Aus <strong>Lea Maier</strong> wird <strong>lmaier</strong>. Luca baut die Formel in kleinen Schritten.",
+        run: async (h) => { h.mark(["A2", "B2"]); await h.wait(500); } },
+      { say: "<strong>Schritt 1: kleben.</strong> Das Zeichen <code>&amp;</code> klebt A2 und B2 zusammen.",
+        run: async (h) => { await h.type("C2", "=A2&B2"); h.mark(["A2", "B2"]); } },
+      { say: "<strong>Schritt 2: nur der erste Buchstabe.</strong> <code>LINKS(A2;1)</code> nimmt von links 1 Zeichen: das L.",
+        run: async (h) => { await h.type("C2", "=LINKS(A2;1)&B2"); h.select("C2"); h.zeileMark("LINKS(A2;1)"); } },
+      { say: "<strong>Schritt 3: alles klein.</strong> <code>KLEIN( … )</code> kommt außen herum. Fertig: lmaier.",
+        run: async (h) => { await h.type("C2", "=KLEIN(LINKS(A2;1)&B2)"); h.select("C2"); h.zeileMark("KLEIN("); } },
+      { say: "Calc rechnet von <strong>innen nach außen</strong>: Zuerst holt LINKS das L, dann klebt &amp; den Namen an, zum Schluss macht KLEIN alles klein.",
+        run: async (h) => { h.select("C2"); h.zeileMark("LINKS(A2;1)"); await h.wait(900); h.zeileMark("LINKS(A2;1)&B2"); await h.wait(900); h.zeileMark("KLEIN(LINKS(A2;1)&B2)"); await h.wait(500); } },
+      { say: "Nach unten ziehen. Eine Formel – alle Benutzernamen.",
+        run: async (h) => { await h.fill("C2", ["C3", "C4"]); } },
+      { say: "Jetzt eine Begrüßung für den Bildschirm. Luca tippt <code>=Hallo&amp;A2</code>. Hoppla: <strong>#NAME?</strong> Calc sucht etwas mit dem Namen Hallo und findet nichts.", knopf: "✎ Reparieren ▶",
+        run: async (h) => { await h.type("D2", "=Hallo&A2"); h.mark(["D2"]); } },
+      { say: "Eigener Text braucht <strong>Anführungszeichen</strong>. Luca verbessert nur diese Stelle: <code>=\"Hallo\"&amp;A2</code>",
+        run: async (h) => { await h.type("D2", "=\"Hallo\"&A2"); h.select("D2"); h.zeileMark("\"Hallo\""); } },
+      { say: "Fast! Das Leerzeichen fehlt noch. Es kommt mit in die Anführungszeichen, direkt nach Hallo.",
+        run: async (h) => { await h.type("D2", "=\"Hallo \"&A2"); h.select("D2"); h.zeileMark("\"Hallo \""); } },
+      { say: "Am Ende noch ein Ausrufezeichen. Auch das ist eigener Text. Dann nach unten ziehen.",
+        run: async (h) => { await h.type("D2", "=\"Hallo \"&A2&\"!\""); await h.fill("D2", ["D3", "D4"]); } },
+      { say: "Eva Roth hat geheiratet und heißt jetzt Eva Blum. Luca ändert nur den Nachnamen. Der Benutzername ändert sich von allein. 🎉",
+        run: async (h) => { await h.type("B4", "Blum"); h.flash(["C4"]); h.mark(["B4", "C4"]); } },
     ],
-    done: "🏆 tschaefer@schule.de – und das für jeden Namen mit einer einzigen Formel!",
+    onDone: () => Register.done("erklaerung"),
   });
 
-  quiz(document.getElementById("quiz"), [
-    { q: "Was zeigt <code>=A2&amp;\" \"&amp;B2</code> mit Lea und Müller?", options: ["LeaMüller", "Lea Müller", "Lea & Müller"], right: 1, why: "Das Leerzeichen in Anführungszeichen wird mit dazugeklebt." },
-    { q: "Welche Funktion liefert den ersten Buchstaben?", options: ["<code>=LINKS(A2;1)</code>", "<code>=RECHTS(A2;1)</code>", "<code>=LÄNGE(A2)</code>"], right: 0, why: "LINKS nimmt Zeichen von links." },
-    { q: "Was zeigt <code>=LÄNGE(\"Calc\")</code>?", options: ["4", "Calc", "1"], right: 0, why: "LÄNGE zählt die Zeichen." },
-    { q: "Wie liest man <code>=KLEIN(LINKS(A5;1)&amp;B5)</code>?", options: ["Von innen nach außen", "Von rechts nach links", "Gar nicht"], right: 0, why: "Erst LINKS, dann &amp;, zum Schluss KLEIN." },
-  ]);
+  /* ---------- 4 · Training, Teil 1: alles für Samuel ---------- */
+  const v = (c) => String(c.get("B1")), n = (c) => String(c.get("B2")), e = (c) => String(c.get("B3"));
+  const getippt = (c, cell) => /"[^"]*(SAMUEL|OKAFOR)/i.test(c.getRaw(cell));
+  const fehler = (c, code) => (code === "#NAME?" ? T("#NAME? heißt: Calc kennt ein Wort nicht. Steht dein eigener Text in Anführungszeichen? Stimmt der Name der Funktion?")
+    : code === "#WERT!" ? T("Texte kann man nicht mit + rechnen. Kleb sie mit <code>&amp;</code> zusammen.") : null);
+  const NAMEN = "Tipp den Namen nicht in die Formel. Nimm die Zellen B1 und B2.";
+  Fragen(document.getElementById("calc2"), document.getElementById("fb2"), {
+    cols: 2, rows: 8, select: "B5",
+    cells: { A1: "Vorname", B1: "Samuel", A2: "Nachname", B2: "Okafor", A3: "Endung", B3: "@hotel.example", A5: "Schild", A6: "Liste", A7: "Kürzel", A8: "E-Mail" },
+    styles: { A1: "label", A2: "label", A3: "label", A5: "label", A6: "label", A7: "label", A8: "label", B1: "fix", B2: "fix", B3: "fix" },
+    tasks: [
+      { cell: "B5", q: "das Namensschild: Samuel Okafor", want: (c) => (getippt(c, "B5") ? NaN : `${v(c)} ${n(c)}`), fehler,
+        hint: (c, x) => (getippt(c, "B5") ? T(NAMEN)
+          : x === v(c) + n(c) ? T("Das Leerzeichen fehlt. Kleb es dazwischen: <code>&amp;\" \"&amp;</code>")
+          : T("Kleb drei Teile zusammen: Vorname, Leerzeichen, Nachname.")) },
+      { cell: "B6", q: "für die Liste: Okafor, Samuel", want: (c) => (getippt(c, "B6") ? NaN : `${n(c)}, ${v(c)}`), fehler,
+        hint: (c, x) => (getippt(c, "B6") ? T(NAMEN)
+          : x === `${v(c)}, ${n(c)}` ? T("Andersherum: In der Liste steht der Nachname vorn.")
+          : x === `${n(c)},${v(c)}` ? T("Nach dem Komma fehlt das Leerzeichen: <code>\", \"</code>")
+          : x === `${n(c)} ${v(c)}` ? T("Das Komma fehlt: <code>\", \"</code>")
+          : T("Kleb drei Teile zusammen: Nachname, Komma mit Leerzeichen, Vorname.")) },
+      { cell: "B7", q: "das Kürzel: SO", fn: /(LINKS|LEFT)\(/, fnName: "LINKS", want: (c) => v(c)[0] + n(c)[0], fehler,
+        hint: (c, x) => (String(x).length === 1 ? T("Das ist erst ein Buchstabe. Kleb den ersten Buchstaben vom Nachnamen dazu.")
+          : x === n(c)[0] + v(c)[0] ? T("Andersherum: zuerst der Buchstabe vom Vornamen.")
+          : T("Nimm zweimal LINKS und kleb die Buchstaben zusammen: <code>=LINKS(B1;1)&amp;LINKS(…;1)</code>")) },
+      { cell: "B8", q: "die Adresse: samuel.okafor@hotel.example – alles klein", fn: /(KLEIN|LOWER)\(/, fnName: "KLEIN",
+        want: (c) => (getippt(c, "B8") || c.get("B8") !== String(c.get("B8")).toLowerCase() ? NaN : `${v(c)}.${n(c)}${e(c)}`.toLowerCase()), fehler,
+        hint: (c, x) => {
+          const y = String(x), k = y.toLowerCase(), soll = `${v(c)}.${n(c)}`.toLowerCase();
+          if (getippt(c, "B8")) return T(NAMEN);
+          if (y !== k) return T("Ein Teil ist noch groß geschrieben. Pack beide Namen in die Klammer von KLEIN.");
+          if (k === soll) return T("Sehr gut! Jetzt noch die Endung ankleben: <code>&amp;B3</code>");
+          if (k.startsWith((v(c) + n(c)).toLowerCase())) return T("Der Punkt zwischen den Namen fehlt: <code>&amp;\".\"&amp;</code>");
+          return T("Bau es in Schritten: erst <code>=KLEIN(B1&amp;\".\"&amp;B2)</code>, dann die Endung aus B3.");
+        } },
+    ],
+    done: "🏆 Samuel kann anfangen! Vier Texte, und kein Name ist abgetippt. Weiter mit Teil 2 ↓",
+    onDone: () => {
+      const t2 = document.getElementById("teil2");
+      if (t2.hidden) { t2.hidden = false; t2.scrollIntoView({ behavior: "smooth", block: "start" }); }
+    },
+  });
+
+  /* ---------- 4 · Training, Teil 2: Reihenfolge ---------- */
+  Bausteine.reihenfolge(document.getElementById("bau1"), {
+    aufgabe: "In A2 steht Mia, in B2 steht Berger. Die Formel heißt <code class=\"long\">=KLEIN(LINKS(A2;1)&amp;B2)&amp;\"27\"</code>. Was macht Calc zuerst, was danach? Bring die Schritte in die richtige Reihenfolge.",
+    schritte: [
+      "LINKS nimmt den ersten Buchstaben: <code>M</code>",
+      "&amp; klebt den Nachnamen an: <code>MBerger</code>",
+      "KLEIN macht alles klein: <code>mberger</code>",
+      "&amp; klebt die 27 an: <code>mberger27</code>",
+    ],
+    ok: "✔ Richtig! Von innen nach außen. So kannst du jede lange Formel lesen.",
+    onDone: () => Register.done("training"),
+  });
+
+  /* ---------- 5 · Kurz-Check ---------- */
+  const fragen = [
+    { q: "Was macht das Zeichen <code>&amp;</code> in einer Formel?",
+      options: ["Es klebt Texte zusammen.", "Es zählt Zahlen zusammen.", "Es vergleicht zwei Texte."], right: 0,
+      why: "Aus zwei Texten wird ein Text.",
+      miss: [null, "Zahlen zählst du mit + zusammen.", "Vergleichen kannst du mit =."] },
+    { q: "In A2 steht Ali, in B2 steht Kaya. Welche Formel zeigt <strong>Ali Kaya</strong>?",
+      options: ["<code>=A2&amp;\" \"&amp;B2</code>", "<code>=A2&amp;B2</code>", "<code>=A2 B2</code>"], right: 0,
+      why: "Das Leerzeichen ist eigener Text. Es steht in Anführungszeichen.",
+      miss: [null, "Dann steht da AliKaya, ohne Leerzeichen.", "Zwischen zwei Teilen muss immer ein &amp; stehen."] },
+    { q: "Eine Zelle zeigt <code>#NAME?</code>. Die Formel ist <code>=Raum&amp;B2</code>. Was fehlt?",
+      options: ["die Anführungszeichen um Raum", "eine Klammer", "ein Pluszeichen"], right: 0,
+      why: "Ohne Anführungszeichen hält Calc das Wort Raum für einen Namen, den es nicht kennt.",
+      miss: [null, "Ohne Funktion brauchst du hier keine Klammer.", "Texte klebst du mit &amp;, nicht mit +."] },
+    { q: "In A2 steht Samira. Was zeigt <code>=LINKS(A2;1)</code>?",
+      options: ["<code>S</code>", "<code>a</code>", "<code>1</code>"], right: 0,
+      why: "LINKS nimmt Zeichen vom Anfang, hier genau eines.",
+      miss: [null, "Das ist der letzte Buchstabe. LINKS fängt vorn an.", "Die 1 sagt nur, wie viele Zeichen du willst."] },
+    { q: "In A2 steht Samira. Was zeigt <code>=LINKS(A2;3)</code>?",
+      options: ["<code>Sam</code>", "<code>m</code>", "<code>ira</code>"], right: 0,
+      why: "Die 3 heißt: drei Zeichen von links.",
+      miss: [null, "Das ist nur der dritte Buchstabe. LINKS nimmt alle drei.", "Das sind die letzten drei."] },
+    { q: "In B2 steht ROTH. Was zeigt <code>=KLEIN(B2)</code>?",
+      options: ["<code>roth</code>", "<code>Roth</code>", "<code>R</code>"], right: 0,
+      why: "KLEIN macht jeden Buchstaben klein, auch den ersten.",
+      miss: [null, "Auch das R wird klein.", "Den ersten Buchstaben holt LINKS."] },
+    { q: "Was macht Calc bei <code>=KLEIN(LINKS(A2;1)&amp;B2)</code> zuerst?",
+      options: ["<code>LINKS(A2;1)</code>", "<code>KLEIN</code>", "Alles gleichzeitig."], right: 0,
+      why: "Calc fängt innen an und arbeitet nach außen.",
+      miss: [null, "KLEIN steht ganz außen. Es kommt zum Schluss.", "Calc geht Schritt für Schritt vor."] },
+    { q: "In C2 steht die Zahl 7. Welche Formel zeigt <strong>Zimmer 7</strong>?",
+      options: ["<code>=\"Zimmer \"&amp;C2</code>", "<code>=\"Zimmer\"&amp;C2</code>", "<code>=Zimmer&amp;C2</code>"], right: 0,
+      why: "Das Leerzeichen steht noch in den Anführungszeichen, direkt nach dem Wort.",
+      miss: [null, "Dann steht da Zimmer7.", "Ohne Anführungszeichen kommt #NAME?."] },
+    { q: "Du rechnest <code>=A2+B2</code>. In beiden Zellen stehen Namen. Was zeigt Calc?",
+      options: ["<code>#WERT!</code>", "beide Namen zusammen", "<code>0</code>"], right: 0,
+      why: "Mit + kann man nur Zahlen rechnen. Texte klebst du mit &amp;.",
+      miss: [null, "Dafür brauchst du &amp; statt +.", "Calc meldet einen Fehler. Namen sind keine Zahlen."] },
+    { q: "40 Adressen sind mit einer Formel gebaut. Eine Frau heißt nach der Hochzeit anders. Was änderst du?",
+      options: ["nur ihren Nachnamen in der Liste", "alle 40 Adressen", "die Formel"], right: 0,
+      why: "Die Formel holt den Namen aus der Zelle. Die Adresse ändert sich von allein.",
+      miss: [null, "Die anderen 39 haben sich nicht geändert.", "Die Formel ist richtig. Nur der Name ist neu."] },
+    { q: "Welche Adresse passt am besten in eine Bewerbung?",
+      options: ["<code>emre.aydin@…</code>", "<code>zocker2011@…</code>", "<code>emre_ist_der_beste@…</code>"], right: 0,
+      why: "Vorname und Nachname wirken ernst, und die Firma findet deine E-Mail leicht wieder.",
+      miss: [null, "Das ist lustig für Freunde. Die Firma sieht deinen Namen nicht.", "Selbstbewusst – aber für eine Bewerbung unpassend."] },
+    { q: "In der Liste soll <strong>Kaya, Ali</strong> stehen. A2 ist der Vorname, B2 der Nachname. Welche Formel passt?",
+      options: ["<code>=B2&amp;\", \"&amp;A2</code>", "<code>=A2&amp;\", \"&amp;B2</code>", "<code>=B2, A2</code>"], right: 0,
+      why: "Zuerst der Nachname, dann Komma und Leerzeichen, dann der Vorname.",
+      miss: [null, "Dann steht da Ali, Kaya.", "Das Komma ist eigener Text. Es braucht Anführungszeichen und &amp;."] },
+  ];
+  kurzCheck(document.getElementById("quiz"), fragen, { onDone: () => Register.done("check") });
+  Spiel(document.getElementById("spiel1"), { key: "w20", minuten: 5, nachfuellen: "check", after: "ueben", fragen });
+});
+</script>
+<script>
+/* 2 · Weißt du noch? – Text in WENN (9.3), Ausfüllen (8.4), Funktion mit Klammer (8.3) */
+document.addEventListener("DOMContentLoaded", () => {
+  Wdh(document.getElementById("wdh-box"), [
+    { type: "tippen", from: "aus Klasse 9", href: "../k9/03-wenn.html",
+      q: "Wer 16 oder älter ist, darf abends im Hotel helfen. Das Alter steht in A2. In B2 soll <strong>ja</strong> oder <strong>nein</strong> stehen.",
+      table: { cols: 2, rows: 2, cells: { A1: "Alter", B1: "abends?", A2: 16 }, styles: { A1: "head", B1: "head", A2: "fix" } },
+      cell: "B2", solution: "=WENN(A2>=16;\"ja\";\"nein\")",
+      check: Wdh.checks.wenn({ cell: "A2", at: "B2", cases: [[15, "nein"], [18, "ja"], [16, "ja"]], edge: [16, "Mit genau 16 darf man auch helfen. Nimm <code>&gt;=</code>."] }),
+      why: "<code>=WENN(A2&gt;=16;\"ja\";\"nein\")</code> – Text steht in Anführungszeichen." },
+    { type: "wahl", from: "aus Klasse 8", href: "../k8/04-ausfuellen.html",
+      q: "In C2 steht <code>=A2*B2</code>. Du ziehst die Zelle eine Zeile nach unten. Was steht in C3?",
+      options: ["<code>=A3*B3</code>", "<code>=A2*B2</code>", "<code>=B2*C2</code>"], right: 0,
+      why: "Beim Ziehen nach unten nimmt jede Zeile ihre eigenen Zellen.",
+      miss: [null, "So bliebe es nur mit <code>$</code>.", "Das passiert, wenn du nach rechts ziehst."] },
+    { type: "tippen", from: "aus Klasse 8", href: "../k8/03-funktionen.html",
+      q: "Rechne in B5 die Summe von B2 bis B4 mit einer Funktion.",
+      table: { cols: 2, rows: 5, cells: { A1: "Tag", B1: "Gäste", A2: "Fr", B2: 20, A3: "Sa", B3: 25, A4: "So", B4: 15, A5: "zusammen" },
+        styles: { A1: "head", B1: "head", A5: "label" } },
+      cell: "B5", solution: "=SUMME(B2:B4)", check: Wdh.checks.funktion({ fn: "SUMME", en: "SUM", range: "B2:B4", value: 60 }),
+      why: "<code>=SUMME(B2:B4)</code> – Name der Funktion, dann die Klammer. So schreibst du heute auch LINKS und KLEIN." },
+  ], { onDone: () => Register.done("wdh") });
+});
+</script>
+<script>
+/* Register erst bauen, wenn alle Übungen fertig aufgebaut sind */
+document.addEventListener("DOMContentLoaded", () => {
+  Register(document.getElementById("lernen"), { key: "w20", after: "ueben", nr: "WiK" });
 });
 </script>
 </body>
