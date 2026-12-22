@@ -16,7 +16,8 @@ A free learning path for **LibreOffice Calc**, made for lower secondary school (
 | `index.html` | Course overview |
 | `k8/` | Grade 8: first steps, formulas, functions, fill handle, absolute references, charts, project "class trip" |
 | `k9/` | Grade 9: error detective, percentages, IF (3 parts), conditional formatting (2 parts), exam preparation |
-| `extra/` | Add-on modules, now assigned to the WiK block of a grade (e.g. household budget, printing, COUNTIF, VLOOKUP, dates); random numbers & games stays optional |
+| `wik/` | Modules for WiK, grades 8 to 10 (e.g. cash book, household budget, printing, COUNTIF, VLOOKUP, dates) |
+| `mathe/` | Maths with Calc, grade 9: areas and rounding (more to come) |
 | `downloads/` | Exercise files (`.ods`) with matching solutions (`-LOESUNG.ods`) |
 | `assets/` | Styles, scripts (mini spreadsheet, charts, quizzes) and language support |
 
