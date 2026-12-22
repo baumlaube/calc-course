@@ -267,6 +267,9 @@ document.addEventListener("DOMContentLoaded", () => {
         A4: 125, B4: T("Joghurt"), C4: 0.65, A5: 131, B5: T("Käse"), C5: 2.49,
         D1: T("Piep!"), D2: 118, E1: T("Kasse"), E2: "=SVERWEIS(D2;A2:C5;2;0)", E3: "=SVERWEIS(D2;A2:C5;3;0)" },
       styles: { A1: "head", B1: "head", C1: "head", D1: "head", E1: "head", D2: "fix" }, formats: { C: "eur", E3: "eur" } });
+    // Mit Übersetzungen ist die Tabelle am Handy breiter als der Bildschirm: gleich die Kasse zeigen
+    const roll = calc1.querySelector(".mc-scroll");
+    if (roll) roll.scrollLeft = roll.scrollWidth;
     Register.done("problem");
     feedback(fb1, (ok ? T("✔ Genau!") + " " : "") +
       T("Im Strichcode steckt nur eine <strong>Nummer</strong>. Die Kasse sucht diese Nummer in einer Liste. In derselben Zeile stehen Name und Preis.") + " " +
