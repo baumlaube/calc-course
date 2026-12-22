@@ -611,7 +611,8 @@ details.woerter td { text-align: start; }
 .spiel-kachel { position: relative; }
 .spiel-kachel.neu { border-color: var(--plus); }
 .spiel-neu-schild { position: absolute; top: 8px; right: 8px; background: var(--plus); color: var(--surface); font-size: .75rem !important; font-weight: 800; letter-spacing: .05em; padding: 2px 8px; border-radius: 999px; }
-.spiel-ende .spiel-over, .sv-over .spiel-over { position: relative; inset: auto; min-height: 220px; background: rgba(22, 50, 79, .94); }
+/* Anzeige ohne Spielfeld dahinter: muss im Textfluss stehen, sonst ist das Feld 0 px hoch und der Startknopf unsichtbar */
+.spiel-ende .spiel-over, .sv-over .spiel-over, .sd-over .spiel-over, .vs-over .spiel-over { position: relative; inset: auto; min-height: 220px; background: rgba(22, 50, 79, .94); }
 .spiel-buehne[hidden], .spiel-wahl[hidden], .spiel-ende[hidden] { display: none; }
 /* Schiffe versenken (spiel-schiffe.js) */
 .sv-over { margin-bottom: 10px; }
@@ -659,7 +660,7 @@ details.woerter td { text-align: start; }
 .sd-brett td.doppelt { color: #c62828; background: #fde2e1; font-size: 1.05rem; }
 .sd-brett td.ziel { outline: 3px solid #1f5fa8; outline-offset: -3px; background: #fff8d6; }
 .sd-tasten { display: flex; flex-wrap: wrap; gap: 6px; }
-.sd-tasten .btn { min-width: 44px; padding: 6px 10px; font-size: 1.05rem; }
+.sd-tasten .btn { min-width: 44px; justify-content: center; padding: 6px 10px; font-size: 1.05rem; }
 .sd-meldung { min-height: 1.6em; margin: 0; max-width: 26em; }
 
 /* Zahlen verschmelzen (spiel-verschmelzen.js) */
@@ -679,7 +680,7 @@ details.woerter td { text-align: start; }
 .vs-brett td.verschmolzen { box-shadow: inset 0 0 0 3px #2e7d32; }
 .vs-brett td.neu { box-shadow: inset 0 0 0 2px #e06000; }
 .vs-pfeile { display: grid; grid-template-columns: repeat(4, 48px); gap: 6px; }
-.vs-pfeile .btn { padding: 6px 0; font-size: 1.2rem; }
+.vs-pfeile .btn { justify-content: center; padding: 6px 0; font-size: 1.2rem; }
 @media (max-width: 420px) { .vs-brett td { width: 54px; height: 50px; } .sd-brett.n6 td { width: 38px; height: 38px; } }
 
 /* 9.8 Trainingstag: die sieben Level */
