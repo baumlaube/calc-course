@@ -56,7 +56,6 @@
  "ODS Aufgabe 3 · Terminplan mit Wochentagw04-zahlenformate-3.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Görev 3 · Haftanın günüyle randevu planı</strong><small>w04-zahlenformate-3.ods</small></span>",
  "ODS Üben · Flohmarktw04-zahlenformate-mehr-flohmarkt.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Alıştırma · Bit pazarı</strong><small>w04-zahlenformate-mehr-flohmarkt.ods</small></span>",
  "ODS ★ Expedition · Konto im Minus wird rotw04-zahlenformate-expedition.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>★ Keşif · Ekside olan hesap kırmızı olur</strong><small>w04-zahlenformate-expedition.ods</small></span>",
- "📅 Mit einem Datum rechnen, z. B. Tage bis zu den Ferien? Das zeigt das Modul Datum & Zeit.": "📅 Bir tarihle hesaplamak, ör. tatile kaç gün kaldı? Bunu <a href=\"19-datum.html\">Datum &amp; Zeit</a> (tarih ve saat) modülü gösterir.",
  "Das Format ändert nur das Aussehen. Der Wert bleibt gleich, und Calc rechnet mit dem Wert.": "Biçim sadece görünüşü değiştirir. Değer aynı kalır ve Calc değerle hesaplar.",
  "Eigenes Format: Rechtsklick → Zellen formatieren … → Zahlen → Benutzerdefiniert → Format-Code.": "Kendi biçimin: sağ tık → Zellen formatieren … → Zahlen → Benutzerdefiniert → Format-Code.",
  "Datum: TT.MM.JJJJ · Wochentag: NN (Mo) oder NNN (Montag) · Uhrzeit: HH:MM": "Tarih: <code>TT.MM.JJJJ</code> · haftanın günü: <code>NN</code> (Mo) veya <code>NNN</code> (Montag) · saat: <code>HH:MM</code>",
@@ -159,5 +158,6 @@
  "Datum": "Datum (tarih)",
  "Dauer": "Dauer (süre)",
  "Betrag": "Betrag (tutar)",
- "Summe": "Summe (toplam)"
+ "Summe": "Summe (toplam)",
+ "📅 Mit einem Datum rechnen, z. B. Tage bis zu den Ferien? Das zeigt das Modul Datum.": "📅 Bir tarihle hesaplamak, ör. tatile kaç gün kaldı? Bunu <a href=\"19-datum.html\">Datum</a> (tarih) modülü gösterir."
 }

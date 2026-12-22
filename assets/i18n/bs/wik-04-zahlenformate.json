@@ -56,7 +56,6 @@
  "ODS Aufgabe 3 · Terminplan mit Wochentagw04-zahlenformate-3.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Zadatak 3 · Raspored s danom u sedmici</strong><small>w04-zahlenformate-3.ods</small></span>",
  "ODS Üben · Flohmarktw04-zahlenformate-mehr-flohmarkt.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Vježba · Buvljak</strong><small>w04-zahlenformate-mehr-flohmarkt.ods</small></span>",
  "ODS ★ Expedition · Konto im Minus wird rotw04-zahlenformate-expedition.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>★ Ekspedicija · Račun u minusu postaje crven</strong><small>w04-zahlenformate-expedition.ods</small></span>",
- "📅 Mit einem Datum rechnen, z. B. Tage bis zu den Ferien? Das zeigt das Modul Datum & Zeit.": "📅 Računati s datumom, npr. dane do raspusta? To pokazuje modul <a href=\"19-datum.html\">Datum &amp; Zeit</a> (datum i vrijeme).",
  "Das Format ändert nur das Aussehen. Der Wert bleibt gleich, und Calc rechnet mit dem Wert.": "Format mijenja samo izgled. Vrijednost ostaje ista, a Calc računa s vrijednošću.",
  "Eigenes Format: Rechtsklick → Zellen formatieren … → Zahlen → Benutzerdefiniert → Format-Code.": "Vlastiti format: desni klik → Zellen formatieren … → Zahlen → Benutzerdefiniert → Format-Code.",
  "Datum: TT.MM.JJJJ · Wochentag: NN (Mo) oder NNN (Montag) · Uhrzeit: HH:MM": "Datum: <code>TT.MM.JJJJ</code> · dan u sedmici: <code>NN</code> (Mo) ili <code>NNN</code> (Montag) · vrijeme: <code>HH:MM</code>",
@@ -159,5 +158,6 @@
  "Datum": "Datum (datum)",
  "Dauer": "Dauer (trajanje)",
  "Betrag": "Betrag (iznos)",
- "Summe": "Summe (zbir)"
+ "Summe": "Summe (zbir)",
+ "📅 Mit einem Datum rechnen, z. B. Tage bis zu den Ferien? Das zeigt das Modul Datum.": "📅 Računati s datumom, npr. dane do raspusta? To pokazuje modul <a href=\"19-datum.html\">Datum</a> (datum)."
 }

@@ -56,7 +56,6 @@
  "ODS Aufgabe 3 · Terminplan mit Wochentagw04-zahlenformate-3.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Bài 3 · Lịch hẹn có thứ trong tuần</strong><small>w04-zahlenformate-3.ods</small></span>",
  "ODS Üben · Flohmarktw04-zahlenformate-mehr-flohmarkt.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Luyện thêm · Chợ đồ cũ</strong><small>w04-zahlenformate-mehr-flohmarkt.ods</small></span>",
  "ODS ★ Expedition · Konto im Minus wird rotw04-zahlenformate-expedition.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>★ Thám hiểm · Tài khoản âm chuyển màu đỏ</strong><small>w04-zahlenformate-expedition.ods</small></span>",
- "📅 Mit einem Datum rechnen, z. B. Tage bis zu den Ferien? Das zeigt das Modul Datum & Zeit.": "📅 Tính với ngày tháng, ví dụ còn bao nhiêu ngày đến kỳ nghỉ? Mô-đun <a href=\"19-datum.html\">Datum &amp; Zeit</a> (ngày và giờ) chỉ cho bạn.",
  "Das Format ändert nur das Aussehen. Der Wert bleibt gleich, und Calc rechnet mit dem Wert.": "Định dạng chỉ đổi hình thức. Giá trị vẫn giữ nguyên, và Calc tính với giá trị.",
  "Eigenes Format: Rechtsklick → Zellen formatieren … → Zahlen → Benutzerdefiniert → Format-Code.": "Định dạng riêng: nhấp phải → Zellen formatieren … → Zahlen → Benutzerdefiniert → Format-Code.",
  "Datum: TT.MM.JJJJ · Wochentag: NN (Mo) oder NNN (Montag) · Uhrzeit: HH:MM": "Ngày: <code>TT.MM.JJJJ</code> · thứ: <code>NN</code> (Mo) hoặc <code>NNN</code> (Montag) · giờ: <code>HH:MM</code>",
@@ -159,5 +158,6 @@
  "Datum": "Datum (ngày)",
  "Dauer": "Dauer (thời lượng)",
  "Betrag": "Betrag (số tiền)",
- "Summe": "Summe (tổng)"
+ "Summe": "Summe (tổng)",
+ "📅 Mit einem Datum rechnen, z. B. Tage bis zu den Ferien? Das zeigt das Modul Datum.": "📅 Tính với ngày tháng, ví dụ còn bao nhiêu ngày đến kỳ nghỉ? Mô-đun <a href=\"19-datum.html\">Datum</a> (ngày tháng) chỉ cho bạn."
 }

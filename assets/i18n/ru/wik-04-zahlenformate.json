@@ -56,7 +56,6 @@
  "ODS Aufgabe 3 · Terminplan mit Wochentagw04-zahlenformate-3.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Задание 3 · Расписание с днём недели</strong><small>w04-zahlenformate-3.ods</small></span>",
  "ODS Üben · Flohmarktw04-zahlenformate-mehr-flohmarkt.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Упражнение · Блошиный рынок</strong><small>w04-zahlenformate-mehr-flohmarkt.ods</small></span>",
  "ODS ★ Expedition · Konto im Minus wird rotw04-zahlenformate-expedition.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>★ Экспедиция · Счёт в минусе становится красным</strong><small>w04-zahlenformate-expedition.ods</small></span>",
- "📅 Mit einem Datum rechnen, z. B. Tage bis zu den Ferien? Das zeigt das Modul Datum & Zeit.": "📅 Считать с датой, напр. дни до каникул? Это показывает модуль <a href=\"19-datum.html\">Datum &amp; Zeit</a> (дата и время).",
  "Das Format ändert nur das Aussehen. Der Wert bleibt gleich, und Calc rechnet mit dem Wert.": "Формат меняет только вид. Значение остаётся тем же, и Calc считает со значением.",
  "Eigenes Format: Rechtsklick → Zellen formatieren … → Zahlen → Benutzerdefiniert → Format-Code.": "Свой формат: правая кнопка → Zellen formatieren … → Zahlen → Benutzerdefiniert → Format-Code.",
  "Datum: TT.MM.JJJJ · Wochentag: NN (Mo) oder NNN (Montag) · Uhrzeit: HH:MM": "Дата: <code>TT.MM.JJJJ</code> · день недели: <code>NN</code> (Mo) или <code>NNN</code> (Montag) · время: <code>HH:MM</code>",
@@ -159,5 +158,6 @@
  "Datum": "Datum (дата)",
  "Dauer": "Dauer (длительность)",
  "Betrag": "Betrag (сумма)",
- "Summe": "Summe (итого)"
+ "Summe": "Summe (итого)",
+ "📅 Mit einem Datum rechnen, z. B. Tage bis zu den Ferien? Das zeigt das Modul Datum.": "📅 Считать с датой, напр. дни до каникул? Это показывает модуль <a href=\"19-datum.html\">Datum</a> (дата)."
 }
