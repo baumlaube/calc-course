@@ -157,7 +157,6 @@
  "{} ist ein fester Wert. Den bestimmt nicht, wer das Formular ausfüllt. Lass ihn gesperrt.": "{} là giá trị cố định. Người điền biểu mẫu không quyết định nó. Cứ để nó bị khóa.",
  "{} ist eine Beschriftung. Die muss niemand ändern. Lass sie gesperrt.": "{} là nhãn. Không ai cần sửa nó. Cứ để nó bị khóa.",
  "{} ist leer und gehört nicht zum Formular. Lass sie gesperrt.": "{} trống và không thuộc biểu mẫu. Cứ để nó bị khóa.",
- "aus Klasse 9": "từ lớp 9",
  "Welcher Bus ist günstiger? Schreib in B4 mit WENN: Ist B1 kleiner als B2, dann „Huber“, sonst „Kaya“.": "Xe buýt nào rẻ hơn? Viết vào B4 bằng WENN: nếu B1 nhỏ hơn B2 thì „Huber“, nếu không thì „Kaya“.",
  "=WENN(B1<B2;\"Huber\";\"Kaya\") – Text steht in Anführungszeichen.": "<code>=WENN(B1&lt;B2;\"Huber\";\"Kaya\")</code> – chữ phải để trong dấu ngoặc kép.",
  "Die Kilometer stehen in B1. In D5 steht =B5+C5*B1. Du ziehst D5 nach unten. Was steht in D6?": "Số km nằm ở B1. Trong D5 có <code>=B5+C5*B1</code>. Em kéo D5 xuống. Trong D6 có gì?",

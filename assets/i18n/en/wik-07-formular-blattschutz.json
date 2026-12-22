@@ -157,7 +157,6 @@
  "{} ist ein fester Wert. Den bestimmt nicht, wer das Formular ausfüllt. Lass ihn gesperrt.": "{} is a fixed value. The person filling in the form does not decide it. Leave it locked.",
  "{} ist eine Beschriftung. Die muss niemand ändern. Lass sie gesperrt.": "{} is a label. Nobody needs to change it. Leave it locked.",
  "{} ist leer und gehört nicht zum Formular. Lass sie gesperrt.": "{} is empty and does not belong to the form. Leave it locked.",
- "aus Klasse 9": "from class 9",
  "Welcher Bus ist günstiger? Schreib in B4 mit WENN: Ist B1 kleiner als B2, dann „Huber“, sonst „Kaya“.": "Which bus is cheaper? Write in B4 with WENN: if B1 is smaller than B2, then „Huber“, otherwise „Kaya“.",
  "=WENN(B1<B2;\"Huber\";\"Kaya\") – Text steht in Anführungszeichen.": "<code>=WENN(B1&lt;B2;\"Huber\";\"Kaya\")</code> – text goes in quotation marks.",
  "Die Kilometer stehen in B1. In D5 steht =B5+C5*B1. Du ziehst D5 nach unten. Was steht in D6?": "The kilometres are in B1. D5 contains <code>=B5+C5*B1</code>. You drag D5 down. What is in D6?",

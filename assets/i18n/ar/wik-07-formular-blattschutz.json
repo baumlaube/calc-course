@@ -157,7 +157,6 @@
  "{} ist ein fester Wert. Den bestimmt nicht, wer das Formular ausfüllt. Lass ihn gesperrt.": "{} قيمة ثابتة. لا يحدّدها من يعبّئ النموذج. اتركها مقفلة.",
  "{} ist eine Beschriftung. Die muss niemand ändern. Lass sie gesperrt.": "{} عنوان. لا أحد يحتاج إلى تغييره. اتركه مقفلًا.",
  "{} ist leer und gehört nicht zum Formular. Lass sie gesperrt.": "{} فارغة ولا تنتمي إلى النموذج. اتركها مقفلة.",
- "aus Klasse 9": "من الصف التاسع",
  "Welcher Bus ist günstiger? Schreib in B4 mit WENN: Ist B1 kleiner als B2, dann „Huber“, sonst „Kaya“.": "أي حافلة أرخص؟ اكتب في B4 باستعمال WENN: إذا كان B1 أصغر من B2، فـ„Huber“، وإلا „Kaya“.",
  "=WENN(B1<B2;\"Huber\";\"Kaya\") – Text steht in Anführungszeichen.": "<code>=WENN(B1&lt;B2;\"Huber\";\"Kaya\")</code> – النص يُكتب بين علامتي تنصيص.",
  "Die Kilometer stehen in B1. In D5 steht =B5+C5*B1. Du ziehst D5 nach unten. Was steht in D6?": "الكيلومترات موجودة في B1. في D5 توجد ‏<code>=B5+C5*B1</code>. تسحب D5 إلى الأسفل. ماذا يوجد في D6؟",

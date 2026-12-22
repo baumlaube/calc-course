@@ -157,7 +157,6 @@
  "{} ist ein fester Wert. Den bestimmt nicht, wer das Formular ausfüllt. Lass ihn gesperrt.": "{} – это постоянное значение. Его определяет не тот, кто заполняет форму. Оставь его заблокированным.",
  "{} ist eine Beschriftung. Die muss niemand ändern. Lass sie gesperrt.": "{} – это подпись. Её никому не нужно менять. Оставь её заблокированной.",
  "{} ist leer und gehört nicht zum Formular. Lass sie gesperrt.": "{} пустая и не относится к форме. Оставь её заблокированной.",
- "aus Klasse 9": "из 9 класса",
  "Welcher Bus ist günstiger? Schreib in B4 mit WENN: Ist B1 kleiner als B2, dann „Huber“, sonst „Kaya“.": "Какой автобус дешевле? Напиши в B4 с WENN: если B1 меньше B2, то „Huber“, иначе „Kaya“.",
  "=WENN(B1<B2;\"Huber\";\"Kaya\") – Text steht in Anführungszeichen.": "<code>=WENN(B1&lt;B2;\"Huber\";\"Kaya\")</code> – текст пишут в кавычках.",
  "Die Kilometer stehen in B1. In D5 steht =B5+C5*B1. Du ziehst D5 nach unten. Was steht in D6?": "Километры стоят в B1. В D5 стоит <code>=B5+C5*B1</code>. Ты тянешь D5 вниз. Что стоит в D6?",

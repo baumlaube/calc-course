@@ -157,7 +157,6 @@
  "{} ist ein fester Wert. Den bestimmt nicht, wer das Formular ausfüllt. Lass ihn gesperrt.": "{} e o valoare fixă. Nu o hotărăște cine completează formularul. Las-o blocată.",
  "{} ist eine Beschriftung. Die muss niemand ändern. Lass sie gesperrt.": "{} e o etichetă. Nimeni nu trebuie s-o schimbe. Las-o blocată.",
  "{} ist leer und gehört nicht zum Formular. Lass sie gesperrt.": "{} e goală și nu ține de formular. Las-o blocată.",
- "aus Klasse 9": "din clasa a 9-a",
  "Welcher Bus ist günstiger? Schreib in B4 mit WENN: Ist B1 kleiner als B2, dann „Huber“, sonst „Kaya“.": "Care autobuz e mai ieftin? Scrie în B4 cu WENN: dacă B1 e mai mic decât B2, atunci „Huber“, altfel „Kaya“.",
  "=WENN(B1<B2;\"Huber\";\"Kaya\") – Text steht in Anführungszeichen.": "<code>=WENN(B1&lt;B2;\"Huber\";\"Kaya\")</code> – textul stă între ghilimele.",
  "Die Kilometer stehen in B1. In D5 steht =B5+C5*B1. Du ziehst D5 nach unten. Was steht in D6?": "Kilometrii sunt în B1. În D5 scrie <code>=B5+C5*B1</code>. Tragi D5 în jos. Ce scrie în D6?",

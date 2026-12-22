@@ -157,7 +157,6 @@
  "{} ist ein fester Wert. Den bestimmt nicht, wer das Formular ausfüllt. Lass ihn gesperrt.": "{} është vlerë fikse. Nuk e vendos ai që plotëson formularin. Lëre të kyçur.",
  "{} ist eine Beschriftung. Die muss niemand ändern. Lass sie gesperrt.": "{} është titull. Askush nuk ka nevojë ta ndryshojë. Lëre të kyçur.",
  "{} ist leer und gehört nicht zum Formular. Lass sie gesperrt.": "{} është bosh dhe nuk i përket formularit. Lëre të kyçur.",
- "aus Klasse 9": "nga klasa 9",
  "Welcher Bus ist günstiger? Schreib in B4 mit WENN: Ist B1 kleiner als B2, dann „Huber“, sonst „Kaya“.": "Cili autobus është më i lirë? Shkruaj në B4 me WENN: nëse B1 është më i vogël se B2, atëherë „Huber“, përndryshe „Kaya“.",
  "=WENN(B1<B2;\"Huber\";\"Kaya\") – Text steht in Anführungszeichen.": "<code>=WENN(B1&lt;B2;\"Huber\";\"Kaya\")</code> – teksti shkruhet në thonjëza.",
  "Die Kilometer stehen in B1. In D5 steht =B5+C5*B1. Du ziehst D5 nach unten. Was steht in D6?": "Kilometrat janë në B1. Në D5 është <code>=B5+C5*B1</code>. E tërheq D5 poshtë. Çfarë është në D6?",

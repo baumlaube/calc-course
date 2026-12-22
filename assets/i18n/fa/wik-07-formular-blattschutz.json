@@ -157,7 +157,6 @@
  "{} ist ein fester Wert. Den bestimmt nicht, wer das Formular ausfüllt. Lass ihn gesperrt.": "{} یک مقدار ثابت است. کسی که فرم را پر می‌کند آن را تعیین نمی‌کند. قفل بگذار بماند.",
  "{} ist eine Beschriftung. Die muss niemand ändern. Lass sie gesperrt.": "{} یک عنوان است. لازم نیست کسی آن را تغییر دهد. قفل بگذار بماند.",
  "{} ist leer und gehört nicht zum Formular. Lass sie gesperrt.": "{} خالی است و جزو فرم نیست. قفل بگذار بماند.",
- "aus Klasse 9": "از کلاس 9",
  "Welcher Bus ist günstiger? Schreib in B4 mit WENN: Ist B1 kleiner als B2, dann „Huber“, sonst „Kaya“.": "کدام اتوبوس ارزان‌تر است؟ در B4 با WENN بنویس: اگر B1 کوچک‌تر از B2 است، „Huber“، وگرنه „Kaya“.",
  "=WENN(B1<B2;\"Huber\";\"Kaya\") – Text steht in Anführungszeichen.": "<code>=WENN(B1&lt;B2;\"Huber\";\"Kaya\")</code> – متن داخل گیومه می‌آید.",
  "Die Kilometer stehen in B1. In D5 steht =B5+C5*B1. Du ziehst D5 nach unten. Was steht in D6?": "کیلومترها در B1 هستند. در D5 نوشته ‏<code>=B5+C5*B1</code>. D5 را به پایین می‌کشی. در D6 چه نوشته است؟",

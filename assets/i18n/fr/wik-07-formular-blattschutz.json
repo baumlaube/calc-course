@@ -157,7 +157,6 @@
  "{} ist ein fester Wert. Den bestimmt nicht, wer das Formular ausfüllt. Lass ihn gesperrt.": "{} est une valeur fixe. Ce n'est pas la personne qui remplit le formulaire qui la décide. Laisse-la verrouillée.",
  "{} ist eine Beschriftung. Die muss niemand ändern. Lass sie gesperrt.": "{} est un titre. Personne n'a besoin de le changer. Laisse-le verrouillé.",
  "{} ist leer und gehört nicht zum Formular. Lass sie gesperrt.": "{} est vide et ne fait pas partie du formulaire. Laisse-la verrouillée.",
- "aus Klasse 9": "de la classe de 9e",
  "Welcher Bus ist günstiger? Schreib in B4 mit WENN: Ist B1 kleiner als B2, dann „Huber“, sonst „Kaya“.": "Quel bus est le moins cher ? Écris dans B4 avec WENN : si B1 est plus petit que B2, alors « Huber », sinon « Kaya ».",
  "=WENN(B1<B2;\"Huber\";\"Kaya\") – Text steht in Anführungszeichen.": "<code>=WENN(B1&lt;B2;\"Huber\";\"Kaya\")</code> – le texte se met entre guillemets.",
  "Die Kilometer stehen in B1. In D5 steht =B5+C5*B1. Du ziehst D5 nach unten. Was steht in D6?": "Les kilomètres sont dans B1. Dans D5, il y a <code>=B5+C5*B1</code>. Tu tires D5 vers le bas. Qu'y a-t-il dans D6 ?",

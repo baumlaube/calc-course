@@ -157,7 +157,6 @@
  "{} ist ein fester Wert. Den bestimmt nicht, wer das Formular ausfüllt. Lass ihn gesperrt.": "{} es un valor fijo. No lo decide quien rellena el formulario. Déjalo bloqueado.",
  "{} ist eine Beschriftung. Die muss niemand ändern. Lass sie gesperrt.": "{} es un rótulo. Nadie tiene que cambiarlo. Déjalo bloqueado.",
  "{} ist leer und gehört nicht zum Formular. Lass sie gesperrt.": "{} está vacía y no forma parte del formulario. Déjala bloqueada.",
- "aus Klasse 9": "de la clase 9",
  "Welcher Bus ist günstiger? Schreib in B4 mit WENN: Ist B1 kleiner als B2, dann „Huber“, sonst „Kaya“.": "¿Qué autobús es más barato? Escribe en B4 con WENN: si B1 es menor que B2, entonces „Huber“, si no, „Kaya“.",
  "=WENN(B1<B2;\"Huber\";\"Kaya\") – Text steht in Anführungszeichen.": "<code>=WENN(B1&lt;B2;\"Huber\";\"Kaya\")</code> – el texto va entre comillas.",
  "Die Kilometer stehen in B1. In D5 steht =B5+C5*B1. Du ziehst D5 nach unten. Was steht in D6?": "Los kilómetros están en B1. En D5 pone <code>=B5+C5*B1</code>. Arrastras D5 hacia abajo. ¿Qué pone en D6?",

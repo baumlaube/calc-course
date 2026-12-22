@@ -157,7 +157,6 @@
  "{} ist ein fester Wert. Den bestimmt nicht, wer das Formular ausfüllt. Lass ihn gesperrt.": "{} to stała wartość. Nie decyduje o niej ten, kto wypełnia formularz. Zostaw ją zablokowaną.",
  "{} ist eine Beschriftung. Die muss niemand ändern. Lass sie gesperrt.": "{} to opis. Nikt nie musi go zmieniać. Zostaw go zablokowanym.",
  "{} ist leer und gehört nicht zum Formular. Lass sie gesperrt.": "{} jest pusta i nie należy do formularza. Zostaw ją zablokowaną.",
- "aus Klasse 9": "z klasy 9",
  "Welcher Bus ist günstiger? Schreib in B4 mit WENN: Ist B1 kleiner als B2, dann „Huber“, sonst „Kaya“.": "Który autobus jest tańszy? Napisz w B4 z WENN: jeśli B1 jest mniejsze niż B2, to „Huber“, w przeciwnym razie „Kaya“.",
  "=WENN(B1<B2;\"Huber\";\"Kaya\") – Text steht in Anführungszeichen.": "<code>=WENN(B1&lt;B2;\"Huber\";\"Kaya\")</code> – tekst pisze się w cudzysłowie.",
  "Die Kilometer stehen in B1. In D5 steht =B5+C5*B1. Du ziehst D5 nach unten. Was steht in D6?": "Kilometry są w B1. W D5 jest <code>=B5+C5*B1</code>. Przeciągasz D5 w dół. Co jest w D6?",

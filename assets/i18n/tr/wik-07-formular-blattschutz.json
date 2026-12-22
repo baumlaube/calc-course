@@ -157,7 +157,6 @@
  "{} ist ein fester Wert. Den bestimmt nicht, wer das Formular ausfüllt. Lass ihn gesperrt.": "{} sabit bir değer. Onu formu dolduran belirlemez. Kilitli bırak.",
  "{} ist eine Beschriftung. Die muss niemand ändern. Lass sie gesperrt.": "{} bir başlık. Kimsenin onu değiştirmesi gerekmez. Kilitli bırak.",
  "{} ist leer und gehört nicht zum Formular. Lass sie gesperrt.": "{} boş ve forma ait değil. Kilitli bırak.",
- "aus Klasse 9": "9. sınıftan",
  "Welcher Bus ist günstiger? Schreib in B4 mit WENN: Ist B1 kleiner als B2, dann „Huber“, sonst „Kaya“.": "Hangi otobüs daha ucuz? B4'e WENN ile yaz: B1, B2'den küçükse „Huber“, değilse „Kaya“.",
  "=WENN(B1<B2;\"Huber\";\"Kaya\") – Text steht in Anführungszeichen.": "<code>=WENN(B1&lt;B2;\"Huber\";\"Kaya\")</code> – metin tırnak içinde yazılır.",
  "Die Kilometer stehen in B1. In D5 steht =B5+C5*B1. Du ziehst D5 nach unten. Was steht in D6?": "Kilometreler B1'de. D5'te <code>=B5+C5*B1</code> var. D5'i aşağı sürüklüyorsun. D6'da ne var?",

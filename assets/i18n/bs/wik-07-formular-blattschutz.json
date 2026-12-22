@@ -157,7 +157,6 @@
  "{} ist ein fester Wert. Den bestimmt nicht, wer das Formular ausfüllt. Lass ihn gesperrt.": "{} je fiksna vrijednost. Ne određuje je onaj ko popunjava obrazac. Ostavi je zaključanu.",
  "{} ist eine Beschriftung. Die muss niemand ändern. Lass sie gesperrt.": "{} je natpis. Niko ga ne treba mijenjati. Ostavi ga zaključanog.",
  "{} ist leer und gehört nicht zum Formular. Lass sie gesperrt.": "{} je prazna i ne pripada obrascu. Ostavi je zaključanu.",
- "aus Klasse 9": "iz 9. razreda",
  "Welcher Bus ist günstiger? Schreib in B4 mit WENN: Ist B1 kleiner als B2, dann „Huber“, sonst „Kaya“.": "Koji autobus je jeftiniji? Napiši u B4 sa WENN: ako je B1 manje od B2, onda „Huber“, inače „Kaya“.",
  "=WENN(B1<B2;\"Huber\";\"Kaya\") – Text steht in Anführungszeichen.": "<code>=WENN(B1&lt;B2;\"Huber\";\"Kaya\")</code> – tekst stoji u navodnicima.",
  "Die Kilometer stehen in B1. In D5 steht =B5+C5*B1. Du ziehst D5 nach unten. Was steht in D6?": "Kilometri su u B1. U D5 stoji <code>=B5+C5*B1</code>. Povučeš D5 prema dolje. Šta stoji u D6?",
