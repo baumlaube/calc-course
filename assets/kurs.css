@@ -415,6 +415,7 @@ html[lang="de"] details.woerter .note { display: none; }
 details.woerter th.wort { width: 38%; color: var(--text); font-weight: 700; text-align: start; }
 details.woerter th.wort small { display: block; font-weight: 400; color: var(--muted); }
 details.woerter td { text-align: start; }
+@media (max-width: 520px) { details.woerter th.wort { hyphens: auto; -webkit-hyphens: auto; overflow-wrap: anywhere; } }   /* lange Wörter wie Arbeitslosenversicherung */
 
 /* Weißt du noch? (wdh.js) – Abruf-Aufgaben zu früheren Bausteinen */
 .card.wdh { border: 2px dashed var(--accent); }
