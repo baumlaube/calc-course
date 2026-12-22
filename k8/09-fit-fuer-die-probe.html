@@ -1,0 +1,435 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fit für die Probe · Calc-Kurs Klasse 8</title>
+<meta name="description" content="Klasse 8, Baustein 9: Fit für die Probe – eigener Lernstand, Aufgaben-Würfel mit Zufallszahlen, Punkte-Fallen, große Wiederholung und Übungsprobe mit Punkten.">
+<link rel="canonical" href="https://calc.herrseibert.de/k8/09-fit-fuer-die-probe.html">
+<!-- vorschau -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Calc-Kurs">
+<meta property="og:locale" content="de_DE">
+<meta property="og:url" content="https://calc.herrseibert.de/k8/09-fit-fuer-die-probe.html">
+<meta property="og:title" content="Fit für die Probe · Calc-Kurs Klasse 8">
+<meta property="og:description" content="Klasse 8, Baustein 9: Fit für die Probe – eigener Lernstand, Aufgaben-Würfel mit Zufallszahlen, Punkte-Fallen, große Wiederholung und Übungsprobe mit Punkten.">
+<meta property="og:image" content="https://calc.herrseibert.de/vorschau.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Calc-Kurs – LibreOffice Calc lernen, mit Sprachhilfe in 13 Sprachen">
+<meta name="twitter:card" content="summary_large_image">
+<!-- /vorschau -->
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/kurs.css?v=86b348fcee">
+<link rel="stylesheet" href="../assets/bausteine.css?v=55753a39aa">
+<script src="../assets/i18n.js?v=10f30850f4" data-page="k8-09-fit-fuer-die-probe" data-langs="de,en,uk,ar,ru,tr,fa,ro,sq,pl,vi,fr,es,bs"></script>
+<script src="../assets/kurs.js?v=56af62979d"></script>
+<script src="../assets/minicalc.js?v=2114e6a898" defer></script>
+<script src="../assets/wdh.js?v=cf81cfa0bf" defer></script>
+<script src="../assets/register.js?v=df52965537" defer></script>
+<script src="../assets/fragen.js?v=1e4289aa23" defer></script>
+<script src="../assets/bausteine.js?v=313e0c3830" defer></script>
+<script src="../assets/spiel.js?v=13bf4e2b48" defer></script>
+<script src="../assets/spiel-schiffe.js?v=fc42d4c791" defer></script>
+<script src="../assets/spiel-sudoku.js?v=914fc420a2" defer></script>
+<script src="../assets/spiel-verschmelzen.js?v=453e41a8ed" defer></script>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../index.html"><img class="logo" src="../favicon.svg" alt="" width="34" height="34"> Calc-Kurs <span>· LibreOffice Calc</span></a>
+    <span class="spacer"></span>
+    <button class="theme-btn" type="button" aria-label="Hell oder dunkel umschalten">◐ Hell/Dunkel</button>
+  </div>
+</header>
+
+<main class="wrap">
+  <nav class="path" aria-label="Lernpfad Klasse 8">
+    <strong class="t">Klasse 8:</strong>
+    <ol>
+      <li class="done"><a href="01-erste-schritte.html" title="1 · Erste Schritte">1</a></li>
+      <li class="done"><a href="02-erste-formeln.html" title="2 · Erste Formeln">2</a></li>
+      <li class="done"><a href="03-funktionen.html" title="3 · Funktionen">3</a></li>
+      <li class="done"><a href="04-ausfuellen.html" title="4 · Ausfüllen">4</a></li>
+      <li class="done"><a href="05-absolute-bezuege.html" title="5 · Absolute Bezüge">5</a></li>
+      <li class="done"><a href="06-diagramme.html" title="6 · Diagramme">6</a></li>
+      <li class="done"><a href="07-projekt-klassenfahrt.html" title="7 · Projekt">7</a></li>
+      <li class="done"><a href="07-projekt-klassenfahrt.html" title="8 · Projekt">8</a></li>
+      <li class="now"><span title="9 · Fit für die Probe" aria-current="step">9</span></li>
+    </ol>
+  </nav>
+
+  <section class="hero">
+    <h1>Fit für die Probe</h1>
+    <div class="meta">
+      <span class="chip">Klasse 8 · Baustein 9</span>
+      <span class="chip">⏱ ca. 45 Minuten</span>
+      <span class="chip">Wiederholung: Baustein 1 bis 5</span>
+    </div>
+  </section>
+
+  <!-- Calc-Wörter: kleine Wortliste (DaZ) -->
+  <details class="card woerter" id="woerter">
+    <summary><span class="t">📖 Calc-Wörter für diesen Baustein</span></summary>
+    <p class="note">Die Wörter links bleiben deutsch. So stehen sie in Calc und in den Aufgaben.</p>
+    <table class="plain">
+      <tbody>
+        <tr><th class="wort" lang="de">die Probe <small>die Proben</small></th><td>ein Test in der Schule mit Note</td></tr>
+        <tr><th class="wort" lang="de">die Übungsprobe</th><td>ein Test nur zum Üben, ohne Note</td></tr>
+        <tr><th class="wort" lang="de">der Punkt <small>die Punkte</small></th><td>Für jede richtige Antwort gibt es einen Punkt.</td></tr>
+        <tr><th class="wort" lang="de">der Spickzettel</th><td>ein Zettel mit dem Wichtigsten zum Lernen</td></tr>
+        <tr><th class="wort" lang="de">berechnen</th><td>mit einer Formel ausrechnen, nicht im Kopf</td></tr>
+        <tr><th class="wort" lang="de">ergänzen</th><td>etwas dazuschreiben, das noch fehlt</td></tr>
+        <tr><th class="wort" lang="de">der Durchschnitt</th><td>alles zusammenzählen und gerecht verteilen. In Calc: <code>MITTELWERT</code></td></tr>
+        <tr><th class="wort" lang="de">die Kopfzeile</th><td>die oberste Zeile einer Tabelle mit den Überschriften</td></tr>
+      </tbody>
+    </table>
+  </details>
+
+  <!-- Lernschritte als Register (register.js) -->
+  <div id="lernen">
+  <!-- 1 · Einstieg mit Schätzung -->
+  <section class="card" id="problem" data-tab="Start" data-wait>
+    <h2><span class="step-no">1</span> Trainingstag <span class="chip">2 Min</span></h2>
+    <p class="lead">🎮 Heute ist Trainingstag für die Probe. Was kannst du sicher? Was übst du noch? Hier gibt es keine Note.</p>
+    <ol class="level-liste">
+      <li>Erste Schritte</li><li>Erste Formeln</li><li>Funktionen</li><li>Ausfüllen</li><li>Absolute Bezüge</li>
+    </ol>
+    <p><strong>Überleg:</strong> Wie viele von diesen fünf Themen sitzen bei dir noch sicher?</p>
+    <div class="choices" id="predict">
+      <button type="button" class="choice" data-v="0-1">0 oder 1</button>
+      <button type="button" class="choice" data-v="2-3">2 oder 3</button>
+      <button type="button" class="choice" data-v="4-5">4 oder 5</button>
+    </div>
+    <p class="fb" id="fb1" aria-live="polite"></p>
+    <p class="note">🏁 Du kannst auch an zwei Tagen üben: heute den Lernblock, morgen die Übungsprobe. So merkst du dir mehr.</p>
+  </section>
+
+  <!-- 2 · Lernstand -->
+  <section class="card" id="stand" data-tab="Wo stehst du?" data-wait>
+    <h2><span class="step-no">2</span> Wo stehst du? <span class="chip">4 Min</span></h2>
+    <p class="lead">Fünf Aufgaben, eine zu jedem Thema. Es zählt dein <strong>erster</strong> Versuch. Am Ende siehst du, was du noch wiederholen sollst.</p>
+    <div id="dash"></div>
+    <p class="fb" id="fbSchaetz" aria-live="polite"></p>
+  </section>
+
+  <!-- 3 · Aufgaben-Würfel -->
+  <section class="card" id="wuerfel" data-tab="Würfel" data-wait>
+    <h2><span class="step-no">3</span> Aufgaben-Würfel <span class="chip">6 Min</span></h2>
+    <p class="lead">Die Schülerfirma verkauft Buttons. Rechne die Tabelle fertig. Mit Ziehen bist du schneller.</p>
+    <div id="calc2"></div>
+    <p class="fb" id="fb2" aria-live="polite"></p>
+    <div id="teil2" hidden>
+      <h3 class="sub">Tabelle 2: Bildschirmzeit in Minuten</h3>
+      <p>Berechne die Summen: rechts für jede App, unten für jeden Tag.</p>
+      <div id="calc3"></div>
+      <p class="fb" id="fb3" aria-live="polite"></p>
+    </div>
+    <div class="btn-row"><button class="btn secondary" type="button" id="neu2">🎲 Neue Zahlen würfeln</button></div>
+    <p class="note">Jedes Mal andere Zahlen – du kannst so lange üben, wie du willst.</p>
+  </section>
+
+  <!-- 4 · Punkte-Fallen -->
+  <section class="card" id="fallen" data-tab="Punkte-Fallen" data-wait>
+    <h2><span class="step-no">4</span> Punkte-Fallen <span class="chip">3 Min</span></h2>
+    <p class="lead">In Proben gehen oft Punkte verloren, obwohl man es eigentlich kann. Finde die Fallen, bevor sie dich erwischen!</p>
+    <div id="bau1"></div>
+  </section>
+
+  <!-- 5 · Große Wiederholung -->
+  <section class="card" id="check" data-tab="Wiederholung" data-wait>
+    <h2><span class="step-no">5</span> Große Wiederholung <span class="chip">4 Min</span></h2>
+    <p class="lead">Sechs Fragen quer durch Baustein 1 bis 5. Hast du es geschafft? Dann wartet das Minispiel.</p>
+    <div id="quiz"></div>
+  </section>
+
+  <!-- 6 · Belohnung -->
+  <section class="card" id="spiel" data-tab="Spiel">
+    <h2><span class="step-no">★</span> Minispiel <span class="chip">5 Min</span></h2>
+    <p class="lead">Geschafft! Du hast <strong>5 Minuten</strong> Spielzeit. Danach geht es in Calc weiter.</p>
+    <div id="spiel1"></div>
+  </section>
+  </div>
+
+  <!-- Übungsprobe in Calc -->
+  <section class="card calc-block" id="ueben">
+    <h2><span class="step-no">6</span> Übungsprobe in Calc <span class="chip">25 Min</span></h2>
+    <p class="lead">Arbeite wie in einer echten Probe: allein und ohne Merkzettel. Jedes ✔ ist ein Punkt. Auf dem Startblatt siehst du deine Punkte und was du noch üben kannst.</p>
+    <h3 class="sub"><span class="badge basis">Pflicht</span> Das machen alle</h3>
+    <div class="dl">
+      <a href="../downloads/k8-09-uebungsprobe.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Übungsprobe · Jugendtreff</strong><small>k8-09-uebungsprobe.ods</small></span>
+      </a>
+      <a class="sol" href="../downloads/k8-09-uebungsprobe-LOESUNG.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Lösung</strong><small>Erst nach der Übungsprobe öffnen!</small></span>
+      </a>
+    </div>
+
+    <div class="frei-box" id="freiwillig">
+      <h3 class="frei-titel"><span class="badge expedition">Freiwillig</span> Für alle, die mehr wollen</h3>
+      <div class="dl frei">
+        <a href="../downloads/k8-09-uebungsprobe-mehr-tierheim.ods" download>
+          <span class="ico" aria-hidden="true">ODS</span>
+          <span><strong>Üben · Zweite Übungsprobe: Tierheim</strong><small>k8-09-uebungsprobe-mehr-tierheim.ods</small></span>
+        </a>
+        <a class="sol" href="../downloads/k8-09-uebungsprobe-mehr-tierheim-LOESUNG.ods" download>
+          <span class="ico" aria-hidden="true">ODS</span>
+          <span><strong>Lösung</strong><small>Erst nach der Übungsprobe öffnen!</small></span>
+        </a>
+      </div>
+      <p class="note">Gleich schwer, aber mit anderen Zahlen. Mach sie am besten ein paar Tage später.</p>
+    </div>
+  </section>
+
+  <!-- Spickzettel -->
+  <section class="card merke print-keep" id="merke">
+    <h2>Spickzettel zum Lernen</h2>
+    <ul>
+      <li><strong>Eingeben:</strong> erst der Buchstabe, dann die Zahl: <code>B5</code> · Zahlen ohne „Euro“ oder „Stück“ tippen, sonst wird es Text</li>
+      <li><strong>Formatieren:</strong> markieren → Rechtsklick → Zellen formatieren … → Zahlen (Währung), Schrift (fett), Umrandung (Rahmen)</li>
+      <li><strong>Formeln:</strong> beginnen mit <code>=</code> · mal ist <code>*</code>, geteilt ist <code>/</code> · Zellen anklicken, keine Zahlen abtippen: <code>=B5*C5</code></li>
+      <li><strong>Funktionen:</strong> <code>=SUMME(B5:B9)</code> · genauso <code>MITTELWERT</code>, <code>MIN</code> und <code>MAX</code> · Doppelpunkt heißt „bis“</li>
+      <li><strong>Ausfüllen:</strong> am kleinen Quadrat unten rechts ziehen, nach unten oder nach rechts · <code>Montag</code> wird zu Dienstag, Mittwoch …</li>
+      <li><strong>Anker:</strong> Eine Zelle gilt für alle Zeilen? Dann mit <code>$</code> festhalten: <code>=B7*$B$3</code> (<kbd>Umschalt</kbd> + <kbd>F4</kbd>)</li>
+      <li><strong>In der Probe:</strong> zuerst speichern · mit den leichten Aufgaben anfangen · am Ende jede Formel noch einmal anklicken und prüfen</li>
+    </ul>
+    <div class="btn-row"><button class="btn secondary" type="button" onclick="window.print()">🖨 Spickzettel drucken</button></div>
+  </section>
+
+  <section class="card merkblatt-block" id="merkblatt">
+    <a class="mb-vorschau" href="formeln-ratgeber.pdf"><img src="formeln-ratgeber.webp" width="496" height="702" loading="lazy"
+       alt="Vorschau des Ratgebers Zellen, Formeln, Funktionen: Adresse, Formel und Funktion im Überblick, Abschnitte Zellen und Eingeben, Formeln und Funktionen, je mit Tabellenausschnitt und Ergebnissen, Vorsicht beim Σ-Knopf, typische Fallen, Merke."></a>
+    <div>
+      <h2>📄 Deine zwei Ratgeber für die Probe</h2>
+      <p class="lead">Darin steht alles aus Baustein 1 bis 5.</p>
+      <p class="mb-heute"><strong>Vor der Probe:</strong> Geh die Abschnitte durch. Wo noch kein Haken ist, scann den QR-Code und üb die Lektion noch einmal.</p>
+      <ul>
+        <li><a href="formeln-ratgeber.pdf">Ratgeber Zellen, Formeln, Funktionen</a> (Baustein 1 bis 3)</li>
+        <li><a href="bezuege-ratgeber.pdf">Ratgeber Ausfüllen und $</a> (Baustein 4 und 5)</li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap t">Lernmaterial von <a href="https://herrseibert.de">herrseibert.de</a> · Lizenz <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.de">CC BY-SA 4.0</a> · ohne Tracking, ohne Cookies<br>Erstellt von der KI Claude von Anthropic.</div>
+  <div class="wrap t gh">Fehler gefunden oder eine Idee? → <a href="https://github.com/baumlaube/calc-course">Kurs auf GitHub</a></div>
+  <div class="wrap legal"><a href="../impressum.html">Impressum</a> · <a href="../datenschutz.html">Datenschutz</a></div>
+</footer>
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const { feedback, store, kurzCheck } = window.Kurs;
+  const T = (x) => (window.T ? window.T(x) : x);
+  const $ = (id) => document.getElementById(id);
+
+  /* ---------- 1 · Einstieg: Schätzung (wird nach „Wo stehst du?“ verglichen) ---------- */
+  const predict = $("predict");
+  const SKEY = "calc-k8-fit-schaetzung";
+  const zeigeWahl = (v) => {
+    predict.querySelectorAll(".choice").forEach((x) => { x.disabled = true; x.classList.toggle("right", x.dataset.v === v); });
+  };
+  predict.addEventListener("click", (ev) => {
+    const b = ev.target.closest(".choice");
+    if (!b || b.disabled) return;
+    store.set(SKEY, b.dataset.v);
+    zeigeWahl(b.dataset.v);
+    Register.done("problem");
+    feedback($("fb1"), T("Gemerkt! Im nächsten Reiter prüfst du es: eine Aufgabe zu jedem Thema. Dann siehst du, ob deine Schätzung stimmt."), "ok");
+  });
+  if (store.get(SKEY)) zeigeWahl(store.get(SKEY));
+  const vergleicheSchaetzung = () => {
+    const v = store.get(SKEY), fb = $("fbSchaetz");
+    let wrong = [];
+    try { wrong = JSON.parse(store.get("calc-k8-fit") || "[]"); } catch (e) { wrong = []; }
+    if (!v || !Array.isArray(wrong)) return;
+    const good = 5 - wrong.length;
+    const [lo, hi] = v.split("-").map(Number);
+    if (good > hi) feedback(fb, T(`Du hast ${lo}–${hi} geschätzt und ${good} von 5 geschafft. Du kannst mehr, als du denkst! 💪`), "ok");
+    else if (good < lo) feedback(fb, T(`Du hast ${lo}–${hi} geschätzt und ${good} von 5 geschafft. Gut, dass du es jetzt weißt – bis zur Probe kannst du noch üben.`), "info");
+    else feedback(fb, T(`Du hast ${lo}–${hi} geschätzt und ${good} von 5 geschafft. Gut eingeschätzt! 🎯`), "ok");
+  };
+
+  /* ---------- 2 · Wo stehst du? – eine Aufgabe pro Baustein ---------- */
+  Wdh($("dash"), [
+    { type: "wahl", href: "01-erste-schritte.html", title: "1 · Erste Schritte",
+      q: "In C4 steht <code>3,20 Euro</code>. Calc kann damit nicht rechnen. Was machst du?",
+      options: ["Ich mache die Spalte breiter.", "Ich tippe nur 3,20 und stelle das Format auf Währung.", "Ich mache die Zelle fett."], right: 1,
+      why: "Mit dem Wort „Euro“ ist der Inhalt Text. Tippe nur die Zahl. Das € kommt vom Format.",
+      miss: ["Die Breite ändert nichts. In C4 steht Text, keine Zahl.", null, "Fett ändert nur das Aussehen. In C4 steht immer noch Text."] },
+    { type: "tippen", href: "02-erste-formeln.html", title: "2 · Erste Formeln",
+      q: "Was kosten alle Hefte zusammen? Schreib die Formel in <strong>D2</strong>.",
+      table: { cols: 4, rows: 2, cells: { A1: "Was?", B1: "Stück", C1: "Preis", D1: "Gesamt", A2: "Heft", B2: 6, C2: 1.5 },
+        styles: { A1: "head", B1: "head", C1: "head", D1: "head" }, formats: { C: "eur", D: "eur" } },
+      cell: "D2", solution: "=B2*C2", check: Wdh.checks.formel({ refs: ["B2", "C2"], value: 9 }),
+      why: "Stück mal Preis: 6 · 1,50 € = 9,00 €." },
+    { type: "tippen", href: "03-funktionen.html", title: "3 · Funktionen",
+      q: "Wie viele Tore hat das Team <strong>im Durchschnitt</strong> geschossen? Schreib die Formel in <strong>B6</strong>.",
+      table: { cols: 2, rows: 6, cells: { A1: "Spiel", B1: "Tore", A2: "Spiel 1", B2: 2, A3: "Spiel 2", B3: 5, A4: "Spiel 3", B4: 0, A5: "Spiel 4", B5: 1, A6: "Durchschnitt" },
+        styles: { A1: "head", B1: "head", A6: "label" } },
+      cell: "B6", solution: "=MITTELWERT(B2:B5)",
+      check: Wdh.checks.funktion({ fn: "MITTELWERT", en: "AVERAGE", range: "B2:B5", value: 2, wrong: { SUMME: "SUMME zählt nur zusammen. Gesucht ist der Durchschnitt." } }),
+      why: "MITTELWERT rechnet: 8 Tore geteilt durch 4 Spiele = 2." },
+    { type: "wahl", href: "04-ausfuellen.html", title: "4 · Ausfüllen",
+      q: "In F2 steht <code>=SUMME(B2:E2)</code>. Du ziehst F2 nach unten bis F4. Was steht in F4?",
+      options: ["<code>=SUMME(B4:E4)</code>", "<code>=SUMME(B2:E2)</code>", "<code>=SUMME(D2:G2)</code>"], right: 0,
+      why: "Beim Ziehen nach unten zählt Calc die Zeilen mit: 2, 3, 4.",
+      miss: [null, "So wäre es nur mit <code>$</code>. Ohne <code>$</code> zählt die Zeile mit.", "Die Buchstaben ändern sich nur, wenn du nach rechts ziehst."] },
+    { type: "tippen", href: "05-absolute-bezuege.html", title: "5 · Absolute Bezüge",
+      q: "Ein Los kostet immer 2 €. Schreib in <strong>C4</strong> eine Formel, die du nach unten ziehen kannst.",
+      table: { cols: 3, rows: 6, cells: { A1: "Preis pro Los", B1: 2, A3: "Name", B3: "Lose", C3: "Kosten", A4: "Ayla", B4: 5, A5: "Tim", B5: 3, A6: "Mo", B6: 8 },
+        styles: { A1: "label", B1: "fix", A3: "head", B3: "head", C3: "head" }, formats: { B1: "eur", C: "eur" } },
+      cell: "C4", solution: "=B4*$B$1", check: Wdh.checks.dollar({ fix: "B1", move: "B4", value: 10 }),
+      why: "B4 wandert beim Ziehen mit. <code>$B$1</code> bleibt fest." },
+  ], { mode: "diagnose", key: "k8-fit", allGood: "🏆 Alles sitzt. Weiter mit dem Aufgaben-Würfel!",
+       tip: "Lies dort den Spicker und mach das Training noch einmal. Dann komm hierher zurück.",
+       onDone: () => setTimeout(() => { vergleicheSchaetzung(); Register.done("stand"); }, 0) });
+
+  /* ---------- 3 · Aufgaben-Würfel ---------- */
+  const rnd = (a, b) => a + Math.floor(Math.random() * (b - a + 1));
+  const pick = (arr) => arr[rnd(0, arr.length - 1)];
+  const summe = (a) => a.reduce((s, x) => s + x, 0);
+  const NUR_REST = "Der Bereich stimmt noch nicht. Nimm nur B4 bis B7.";
+  // Die Formel zählt ihre eigene Zelle mit (Fehler:522)
+  const selbst = (c, code) => (code === "Fehler:522" ? T("Calc zeigt Fehler:522: Deine Formel zählt ihre eigene Zelle mit. Nimm nur die Zellen darüber.") : null);
+  const FN = [
+    { label: "Durchschnitt", fn: /(MITTELWERT|AVERAGE)\(/, fnName: "MITTELWERT", q: "Wie viele waren es im Durchschnitt pro Tag?", wert: (n) => summe(n) / n.length },
+    { label: "Größter Wert", fn: /MAX\(/, fnName: "MAX", q: "Wie viele waren es am besten Tag?", wert: (n) => Math.max(...n) },
+    { label: "Kleinster Wert", fn: /MIN\(/, fnName: "MIN", q: "Wie viele waren es am schwächsten Tag?", wert: (n) => Math.min(...n) },
+  ];
+  function tabelle1() {
+    $("calc2").innerHTML = ""; $("fb2").className = "fb";
+    const p = pick([0.8, 1.2, 1.5, 2.5]), n = [rnd(5, 9), rnd(10, 14), rnd(15, 19), rnd(20, 24)].sort(() => Math.random() - 0.5), F = pick(FN);
+    const zeile = (r, q) => ({ cell: "C" + r, q, want: (c) => c.get("B" + r) * p,
+      hint: (c) => {
+        const raw = c.getRaw("C" + r).replace(/[\s$]/g, "").toUpperCase();
+        if (r > 4 && !/B1(?!\d)/.test(raw)) return T("B1 ist mitgerutscht. Schreib in C4 <code>=B4*$B$1</code> und zieh noch einmal.");
+        return T("Stück mal Preis. Die Stück stehen in derselben Zeile, der Preis steht in B1.");
+      } });
+    Fragen($("calc2"), $("fb2"), {
+      cols: 3, rows: 9, drag: true,
+      cells: { A1: T("Preis pro Stück"), B1: p, A3: T("Tag"), B3: T("Stück"), C3: T("Geld"), A4: T("Montag"), B4: n[0], A5: T("Dienstag"), B5: n[1],
+        A6: T("Mittwoch"), B6: n[2], A7: T("Donnerstag"), B7: n[3], A8: T("Summe"), A9: T(F.label) },
+      styles: { A1: "label", B1: "fix", A3: "head", B3: "head", C3: "head", A8: "label", A9: "label" }, formats: { B1: "eur", C: "eur" },
+      tasks: [zeile(4, "Geld am Montag. Die Formel soll sich gut ziehen lassen."), zeile(5, "C4 nach unten ziehen"), zeile(6, "weiter ziehen"), zeile(7, "bis hierher ziehen"),
+        { cell: "B8", q: "alle Stück zusammen", fn: /(SUMME|SUM)\(/, fnName: "SUMME", want: () => summe(n), fehler: selbst, hint: () => T(NUR_REST) },
+        { cell: "B9", q: F.q, fn: F.fn, fnName: F.fnName, want: () => F.wert(n), hint: () => T("Der Bereich stimmt noch nicht. Die Summe in B8 gehört nicht dazu.") }],
+      done: "✔ Tabelle 1 ist fertig! Weiter mit Tabelle 2 ↓",
+      onDone: () => { const t = $("teil2"); if (t.hidden) { t.hidden = false; t.scrollIntoView({ behavior: "smooth", block: "start" }); } },
+    });
+  }
+  function tabelle2() {
+    $("calc3").innerHTML = ""; $("fb3").className = "fb"; $("teil2").hidden = true;
+    const w = [0, 1, 2].map(() => [0, 1, 2].map(() => rnd(2, 18) * 5));
+    const SUM = { fn: /(SUMME|SUM)\(/, fnName: "SUMME" };
+    const cells = { A1: T("App"), B1: T("Mo"), C1: T("Di"), D1: T("Mi"), E1: T("Gesamt"), A2: T("Spiele"), A3: T("Videos"), A4: T("Chat"), A5: T("Summe") };
+    w.forEach((z, i) => z.forEach((x, j) => { cells["BCD"[j] + (i + 2)] = x; }));
+    const rechts = (r, q) => Object.assign({ cell: "E" + r, q,
+      fehler: (c, code) => (code === "Fehler:522" ? T(`Nimm die drei Tage in Zeile ${r}: von B${r} bis D${r}.`) : null), want: () => summe(w[r - 2]), hint: () => T(`Nimm die drei Tage in Zeile ${r}: von B${r} bis D${r}.`) }, SUM);
+    const unten = (s, q) => Object.assign({ cell: s + "5", q, fehler: selbst, want: (c) => (s === "E" ? summe(w.flat()) : summe(w.map((z) => z["BCD".indexOf(s)]))),
+      hint: () => T(`Nimm nur die Zellen darüber: von ${s}2 bis ${s}4.`) }, SUM);
+    Fragen($("calc3"), $("fb3"), {
+      cols: 5, rows: 5, drag: true, cells, styles: { A1: "head", B1: "head", C1: "head", D1: "head", E1: "head", A5: "label" },
+      tasks: [rechts(2, "Spiele an allen drei Tagen"), rechts(3, "E2 nach unten ziehen"), rechts(4, "bis hierher ziehen"),
+        unten("B", "alle Apps am Montag"), unten("C", "B5 nach rechts ziehen"), unten("D", "weiter ziehen"), unten("E", "bis hierher ziehen")],
+      done: "🏆 Beide Tabellen geschafft! Würfel neue Zahlen oder mach mit den Punkte-Fallen weiter.",
+      onDone: () => Register.done("wuerfel"),
+    });
+  }
+  const roll = () => { tabelle1(); tabelle2(); };
+  $("neu2").addEventListener("click", roll);
+  roll();
+
+  /* ---------- 4 · Punkte-Fallen ---------- */
+  Bausteine.sortieren($("bau1"), {
+    aufgabe: "So haben Schüler Aufgaben gelöst. Gibt das den vollen Punkt? Zieh die Karten an ihren Platz. Oder klick zuerst die Karte an, dann den Platz.",
+    koerbe: ["✔ Voller Punkt", "⚠ Punkte-Falle"],
+    karten: [
+      { text: "Stück (B2) mal Preis (C2):<br><code>=B2*C2</code>", korb: 0, tipp: "Rechnet die Formel mit den Zellen?" },
+      { text: "Stück mal Preis, im Kopf gerechnet:<br><code>12</code>", korb: 1, tipp: "Was passiert, wenn sich der Preis ändert?" },
+      { text: "Stück mal Preis, Zahlen abgetippt:<br><code>=3*4</code>", korb: 1, tipp: "Was passiert, wenn sich der Preis ändert?" },
+      { text: "Summe von B2 bis B6, steht in B7:<br><code>=SUMME(B2:B6)</code>", korb: 0, tipp: "Sind alle Zahlen dabei und keine zu viel?" },
+      { text: "Summe von B2 bis B6, steht in B7:<br><code>=SUMME(B2:B7)</code>", korb: 1, tipp: "In welcher Zelle steht die Formel selbst?" },
+      { text: "Größter Wert von B2 bis B6:<br><code>=MAX(B6)</code>", korb: 1, tipp: "Wie viele Zellen vergleicht Calc hier?" },
+      { text: "Preis steht in B1, Formel zum Ziehen:<br><code>=B4*$B$1</code>", korb: 0, tipp: "Welche Zelle bleibt fest?" },
+      { text: "Preis eintragen:<br><code>2,50 Euro</code>", korb: 1, tipp: "Ist das für Calc eine Zahl oder Text?" },
+    ],
+    ok: "✔ Alle Fallen gefunden! Merk dir: immer eine Formel, immer mit Zellen, immer den ganzen Bereich.",
+    onDone: () => Register.done("fallen"),
+  });
+
+  /* ---------- 5 · Große Wiederholung und Rettungsfragen fürs Minispiel ---------- */
+  const fragen = [
+    { q: "Du klickst eine Zelle in Spalte D und Zeile 7 an. Wie heißt sie?",
+      options: ["<code>D7</code>", "<code>7D</code>", "<code>D:7</code>"], right: 0,
+      why: "Erst der Buchstabe der Spalte, dann die Zahl der Zeile.",
+      miss: [null, "Verdreht! Der Buchstabe kommt immer zuerst.", "Der Doppelpunkt heißt „bis“ und steht zwischen zwei Zellen."] },
+    { q: "Ein Preis steht <strong>links</strong> in der Zelle, alle anderen stehen rechts. Was heißt das?",
+      options: ["Calc hat ihn als Text erkannt.", "Er ist der kleinste Preis.", "Die Spalte ist zu schmal."], right: 0,
+      why: "Text steht links, Zahlen stehen rechts. Mit Text kann Calc nicht rechnen.",
+      miss: [null, "Die Größe der Zahl ändert den Platz nicht.", "Bei einer zu schmalen Spalte zeigt Calc <code>###</code>."] },
+    { q: "Du willst bei den Preisen ein € sehen. Was ist richtig?",
+      options: ["Zellen formatieren → Währung", "Hinter jede Zahl „Euro“ tippen", "Die Zahl in Anführungszeichen setzen"], right: 0,
+      why: "Das Format zeigt das €. Die Zahl bleibt eine Zahl.",
+      miss: [null, "Dann wird aus der Zahl ein Text.", "Auch dann ist es Text und keine Zahl."] },
+    { q: "Die Tabelle soll überall Linien haben. Wo stellst du das ein?",
+      options: ["Zellen formatieren → Umrandung", "Zellen formatieren → Zahlen", "Einfügen → Diagramm …"], right: 0,
+      why: "Zuerst die ganze Tabelle markieren, dann Rechtsklick → Zellen formatieren … → Umrandung.",
+      miss: [null, "Dort stellst du zum Beispiel Währung ein.", "Damit machst du ein Diagramm."] },
+    { q: "In B3 stehen 20 €, in B4 stehen 6 €. Wie viel bleibt übrig?",
+      options: ["<code>=B3-B4</code>", "<code>=B4-B3</code>", "<code>=20-6</code>"], right: 0,
+      why: "Was du hast, minus was du ausgibst. Mit den Zellen rechnet Calc bei Änderungen neu.",
+      miss: [null, "Verkehrt herum: Da kommt −14 heraus.", "Das Ergebnis stimmt, aber Calc rechnet nicht neu, wenn sich etwas ändert."] },
+    { q: "5 Kinder teilen sich den Preis in B2 gerecht. Die Zahl 5 steht in B3. Welche Formel passt?",
+      options: ["<code>=B2/B3</code>", "<code>=B2*B3</code>", "<code>=B2:B3</code>"], right: 0,
+      why: "Teilen heißt geteilt. In Calc ist das der Schrägstrich /.",
+      miss: [null, "Mal macht den Preis größer.", "Der Doppelpunkt heißt „bis“. Geteilt ist der Schrägstrich /."] },
+    { q: "Welche Formel zählt C4 bis C8 zusammen?",
+      options: ["<code>=SUMME(C4:C8)</code>", "<code>=SUMME(C4;C8)</code>", "<code>=SUMME C4 bis C8</code>"], right: 0,
+      why: "Der Doppelpunkt heißt „bis“: C4 bis C8.",
+      miss: [null, "Mit ; nimmt Calc nur die zwei Zellen C4 und C8.", "Es fehlen die Klammern und der Doppelpunkt."] },
+    { q: "Vier Läufer, ihre Zeiten stehen in B2 bis B5. Wie findest du die <strong>schnellste</strong> Zeit?",
+      options: ["<code>=MIN(B2:B5)</code>", "<code>=MAX(B2:B5)</code>", "<code>=SUMME(B2:B5)</code>"], right: 0,
+      why: "Beim Laufen ist die kleinste Zeit die beste.",
+      miss: [null, "MAX findet die größte Zahl. Das ist hier der langsamste Lauf.", "SUMME zählt alle Zeiten zusammen."] },
+    { q: "In B2 bis B4 stehen 10, 20 und 60. Was zeigt <code>=MITTELWERT(B2:B4)</code>?",
+      options: ["30", "20", "90"], right: 0,
+      why: "10 + 20 + 60 = 90. Geteilt durch 3 sind das 30.",
+      miss: [null, "20 steht nur in der Mitte. Der Durchschnitt ist etwas anderes.", "90 ist die Summe. Du musst noch durch 3 teilen."] },
+    { q: "In B4 steht <code>Januar</code>. Du ziehst die Zelle bis D4. Was steht in D4?",
+      options: ["März", "Januar", "Februar"], right: 0,
+      why: "Calc kennt die Monate: Januar, Februar, März.",
+      miss: [null, "Calc zählt Monate weiter.", "Februar steht schon in C4."] },
+    { q: "In B8 steht <code>=SUMME(B3:B7)</code>. Du ziehst B8 zwei Spalten nach rechts. Was steht in D8?",
+      options: ["<code>=SUMME(D3:D7)</code>", "<code>=SUMME(B5:B9)</code>", "<code>=SUMME(B3:B7)</code>"], right: 0,
+      why: "Nach rechts zählen die Buchstaben weiter: B, C, D.",
+      miss: [null, "Die Zahlen ändern sich nur, wenn du nach unten ziehst.", "Ohne <code>$</code> wandert der Bereich mit."] },
+    { q: "Die Leihgebühr für alle Fahrräder steht in E1. In B5 stehen die Tage. Welche Formel kannst du nach unten ziehen?",
+      options: ["<code>=B5*$E$1</code>", "<code>=B5*E1</code>", "<code>=$B$5*E1</code>"], right: 0,
+      why: "E1 gilt für alle Zeilen, also mit $. B5 soll mitwandern.",
+      miss: [null, "Beim Ziehen rutscht E1 zu E2, E3 …", "Genau verkehrt: B5 soll wandern und E1 soll fest bleiben."] },
+    { q: "Du hast die Formel gezogen. Ab der zweiten Zeile steht überall 0,00 €. Woran liegt das meistens?",
+      options: ["Das <code>$</code> fehlt.", "Calc ist kaputt.", "Die Spalte ist zu schmal."], right: 0,
+      why: "Ohne $ rutscht die feste Zelle mit nach unten. Dort ist oft nichts drin.",
+      miss: [null, "Calc rechnet genau das, was in der Formel steht. Klick die Zelle an und lies sie.", "Bei einer zu schmalen Spalte zeigt Calc <code>###</code>."] },
+    { q: "Du kommst in der Probe bei einer Aufgabe nicht weiter. Was ist klug?",
+      options: ["Erst die nächste Aufgabe machen und später zurückkommen.", "So lange probieren, bis es klappt.", "Sofort abgeben."], right: 0,
+      why: "So holst du zuerst die sicheren Punkte.",
+      miss: [null, "Dann fehlt dir vielleicht die Zeit für leichte Aufgaben.", "Schade um die Punkte, die du noch holen kannst!"] },
+  ];
+  kurzCheck($("quiz"), fragen, { ziehen: 6, mindestens: 5, onDone: () => Register.done("check") });
+  Spiel($("spiel1"), { key: "k8-09", minuten: 5, nachfuellen: "check", after: "ueben", fragen });
+});
+</script>
+<script>
+/* Register erst bauen, wenn alle Übungen fertig aufgebaut sind */
+document.addEventListener("DOMContentLoaded", () => {
+  Register(document.getElementById("lernen"), { key: "k8-09", after: "ueben", nr: "8.9" });
+});
+</script>
+</body>
+</html>

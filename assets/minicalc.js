@@ -14,7 +14,7 @@
   class CalcError { constructor(code) { this.code = code; } toString() { return this.code; } }
   const E = {
     VAL: new CalcError("#WERT!"), REF: new CalcError("#BEZUG!"), DIV: new CalcError("#DIV/0!"),
-    NAME: new CalcError("#NAME?"), NA: new CalcError("#NV"), SYN: new CalcError("Err:509"), ARG: new CalcError("Err:502"), CIRC: new CalcError("Err:522"),
+    NAME: new CalcError("#NAME?"), NA: new CalcError("#NV"), SYN: new CalcError("Fehler:509"), ARG: new CalcError("Fehler:502"), CIRC: new CalcError("Fehler:522"),
   };
 
   // Funktionen, deren Bereichs-Argumente als Tabelle (nicht flach) übergeben werden
@@ -278,7 +278,7 @@
             if (args.length < 3 || !args[1] || !args[1].grid) throw E.VAL;
             const key = args[0], rows = args[1].grid, col = n1(args[2]);
             const exact = args.length > 3 && (args[3] === 0 || args[3] === false);
-            if (col < 1 || col > rows[0].length) throw E.ARG;   // wie Calc: Err:502, ungültiges Argument
+            if (col < 1 || col > rows[0].length) throw E.ARG;   // wie Calc: Fehler:502, ungültiges Argument
             let hit = -1;
             if (exact) hit = rows.findIndex((r) => crit(r[0], key, true));
             else rows.forEach((r, i) => { if (typeof r[0] === typeof key && r[0] !== null && r[0] <= key) hit = i; });

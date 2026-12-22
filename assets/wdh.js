@@ -29,9 +29,9 @@
   }
 
   /* ---------- fertige Prüfungen für typische Aufgaben ---------- */
-  /** Fehlerwert erklären. Err:522 heißt: Die Formel zählt ihre eigene Zelle mit. */
-  const errMsg = (v, rest) => v.code === "Err:522"
-    ? "Calc zeigt Err:522: Deine Formel zählt ihre eigene Zelle mit. Nimm nur die Zellen darüber."
+  /** Fehlerwert erklären. Fehler:522 heißt: Die Formel zählt ihre eigene Zelle mit. */
+  const errMsg = (v, rest) => v.code === "Fehler:522"
+    ? "Calc zeigt Fehler:522: Deine Formel zählt ihre eigene Zelle mit. Nimm nur die Zellen darüber."
     : `Calc zeigt ${v.code}. ` + rest;
   const NEED_EQ = "Eine Formel beginnt <strong>immer</strong> mit <code>=</code>.";
   const NO_REF = "Tippe keine Zahlen in die Formel. Nimm die Zellen, dann rechnet Calc neu.";
