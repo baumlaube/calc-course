@@ -1,7 +1,6 @@
 {
  "Flächen – wie viel Farbe brauchst du? · Calc-Kurs Mathe": "Diện tích – bạn cần bao nhiêu sơn? · Khóa học Calc Toán",
  "Flächen – wie viel Farbe brauchst du?": "Diện tích – bạn cần bao nhiêu sơn?",
- "Mathe mit Calc · Klasse 9": "Toán với Calc · Lớp 9",
  "Vorwissen: Formeln ziehen, $, Prozent": "Kiến thức đã học: kéo công thức, $, phần trăm",
  "nimmt alle Zahlen in einem Bereich mal": "<strong>PRODUKT (tích)</strong> – nhân tất cả các số trong một vùng",
  "rundet wie in Mathe: 2,3 wird 2 und 2,7 wird 3": "<strong>RUNDEN (làm tròn)</strong> – làm tròn như trong Toán: 2,3 thành 2 và 2,7 thành 3",
@@ -148,7 +147,6 @@
  "✔ Super! Mit 3 Eimern reicht die Farbe. Ein Rest bleibt übrig, aber die ganze Wand ist bunt.": "✔ Tuyệt vời! Với 3 thùng thì đủ sơn. Còn dư một ít, nhưng cả bức tường đều có màu.",
  "RUNDEN macht es wie in Mathe: Bei 2,3 geht es nach unten auf 2. Aber 2 Eimer reichen nicht!": "RUNDEN làm tròn như trong Toán: Với 2,3 thì làm tròn xuống thành 2. Nhưng 2 thùng không đủ!",
  "Probier es aus: Ändere unten die Formel in =AUFRUNDEN(B1;0) und drück Enter.": "Hãy thử xem: Ở dưới, đổi công thức thành <code>=AUFRUNDEN(B1;0)</code> và nhấn Enter.",
- "Tipp keine Maße in die Formel. Klick die Zellen in Spalte B an.": "Đừng gõ số đo vào công thức. Hãy bấm vào các ô ở cột B.",
  "Du hast plus gerechnet. Für die Fläche brauchst du mal: *": "Bạn đã tính cộng. Để tính diện tích bạn cần nhân: <code>*</code>",
  "Breite mal Höhe vom Rechteck: B1 und B2.": "Chiều rộng nhân chiều cao của hình chữ nhật: B1 và B2.",
  "So groß wäre ein Rechteck. Das Dreieck ist nur halb so groß: am Ende /2": "Đó là diện tích của một hình chữ nhật. Hình tam giác chỉ bằng một nửa: ở cuối thêm <code>/2</code>",
@@ -158,7 +156,6 @@
  "Rechteck plus Dreieck minus Tor.": "Hình chữ nhật cộng hình tam giác trừ cổng.",
  "Andersherum teilen: zuerst die Fläche, dann der Eimer.": "Chia theo chiều ngược lại: trước là diện tích, sau là thùng sơn.",
  "Teile die Fläche durch das, was ein Eimer schafft: =AUFRUNDEN(B9/B5;0)": "Chia diện tích cho phần mà một thùng sơn được: <code>=AUFRUNDEN(B9/B5;0)</code>",
- "aus Mathe": "từ môn Toán",
  "Welche Rechnung gehört wozu?": "Phép tính nào thuộc về cái nào?",
  "✔ Richtig! Heute brauchst du vor allem Rechteck und Dreieck.": "✔ Đúng rồi! Hôm nay bạn cần nhất là hình chữ nhật và hình tam giác.",
  "Ein Teppich ist 3 m lang und 2 m breit. Rechne in B3 die Fläche. Nimm die Zellen.": "Một tấm thảm dài 3 m và rộng 2 m. Hãy tính diện tích ở ô B3. Dùng các ô.",

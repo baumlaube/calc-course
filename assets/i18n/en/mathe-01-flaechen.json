@@ -1,7 +1,6 @@
 {
  "Flächen – wie viel Farbe brauchst du? · Calc-Kurs Mathe": "Area – how much paint do you need? · Calc course Maths",
  "Flächen – wie viel Farbe brauchst du?": "Area – how much paint do you need?",
- "Mathe mit Calc · Klasse 9": "Maths with Calc · Year 9",
  "Vorwissen: Formeln ziehen, $, Prozent": "Prior knowledge: dragging formulas, $, percent",
  "nimmt alle Zahlen in einem Bereich mal": "<strong>PRODUKT (product)</strong> – multiplies all numbers in a range",
  "rundet wie in Mathe: 2,3 wird 2 und 2,7 wird 3": "<strong>RUNDEN (round)</strong> – rounds like in maths: 2,3 becomes 2 and 2,7 becomes 3",
@@ -148,7 +147,6 @@
  "✔ Super! Mit 3 Eimern reicht die Farbe. Ein Rest bleibt übrig, aber die ganze Wand ist bunt.": "✔ Great! With 3 buckets there is enough paint. Some is left over, but the whole wall is colourful.",
  "RUNDEN macht es wie in Mathe: Bei 2,3 geht es nach unten auf 2. Aber 2 Eimer reichen nicht!": "RUNDEN does it like in maths: with 2,3 it goes down to 2. But 2 buckets are not enough!",
  "Probier es aus: Ändere unten die Formel in =AUFRUNDEN(B1;0) und drück Enter.": "Try it: change the formula below to <code>=AUFRUNDEN(B1;0)</code> and press Enter.",
- "Tipp keine Maße in die Formel. Klick die Zellen in Spalte B an.": "Don't type measurements into the formula. Click the cells in column B.",
  "Du hast plus gerechnet. Für die Fläche brauchst du mal: *": "You added. For the area you need times: <code>*</code>",
  "Breite mal Höhe vom Rechteck: B1 und B2.": "Width times height of the rectangle: B1 and B2.",
  "So groß wäre ein Rechteck. Das Dreieck ist nur halb so groß: am Ende /2": "That would be the size of a rectangle. The triangle is only half as big: at the end <code>/2</code>",
@@ -158,7 +156,6 @@
  "Rechteck plus Dreieck minus Tor.": "Rectangle plus triangle minus gate.",
  "Andersherum teilen: zuerst die Fläche, dann der Eimer.": "Divide the other way round: first the area, then the bucket.",
  "Teile die Fläche durch das, was ein Eimer schafft: =AUFRUNDEN(B9/B5;0)": "Divide the area by what one bucket covers: <code>=AUFRUNDEN(B9/B5;0)</code>",
- "aus Mathe": "from maths",
  "Welche Rechnung gehört wozu?": "Which calculation goes with which?",
  "✔ Richtig! Heute brauchst du vor allem Rechteck und Dreieck.": "✔ Correct! Today you mainly need the rectangle and the triangle.",
  "Ein Teppich ist 3 m lang und 2 m breit. Rechne in B3 die Fläche. Nimm die Zellen.": "A carpet is 3 m long and 2 m wide. Calculate the area in B3. Use the cells.",

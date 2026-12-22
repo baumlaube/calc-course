@@ -1,7 +1,6 @@
 {
  "Flächen – wie viel Farbe brauchst du? · Calc-Kurs Mathe": "Aires – de combien de peinture as-tu besoin ? · Cours Calc Maths",
  "Flächen – wie viel Farbe brauchst du?": "Aires – de combien de peinture as-tu besoin ?",
- "Mathe mit Calc · Klasse 9": "Maths avec Calc · 9e année",
  "Vorwissen: Formeln ziehen, $, Prozent": "Prérequis : tirer des formules, $, pourcentage",
  "nimmt alle Zahlen in einem Bereich mal": "<strong>PRODUKT (produit)</strong> – multiplie tous les nombres d’une plage",
  "rundet wie in Mathe: 2,3 wird 2 und 2,7 wird 3": "<strong>RUNDEN (arrondir)</strong> – arrondit comme en maths : 2,3 devient 2 et 2,7 devient 3",
@@ -148,7 +147,6 @@
  "✔ Super! Mit 3 Eimern reicht die Farbe. Ein Rest bleibt übrig, aber die ganze Wand ist bunt.": "✔ Super ! Avec 3 pots, la peinture suffit. Il reste un peu, mais tout le mur est coloré.",
  "RUNDEN macht es wie in Mathe: Bei 2,3 geht es nach unten auf 2. Aber 2 Eimer reichen nicht!": "RUNDEN fait comme en maths : pour 2,3, on arrondit vers le bas à 2. Mais 2 pots ne suffisent pas !",
  "Probier es aus: Ändere unten die Formel in =AUFRUNDEN(B1;0) und drück Enter.": "Essaie : en bas, change la formule en <code>=AUFRUNDEN(B1;0)</code> et appuie sur Entrée.",
- "Tipp keine Maße in die Formel. Klick die Zellen in Spalte B an.": "N’écris pas de mesures dans la formule. Clique sur les cellules de la colonne B.",
  "Du hast plus gerechnet. Für die Fläche brauchst du mal: *": "Tu as additionné. Pour l’aire, il faut multiplier : <code>*</code>",
  "Breite mal Höhe vom Rechteck: B1 und B2.": "Largeur fois hauteur du rectangle : B1 et B2.",
  "So groß wäre ein Rechteck. Das Dreieck ist nur halb so groß: am Ende /2": "C’est la taille d’un rectangle. Le triangle est deux fois plus petit : à la fin <code>/2</code>",
@@ -158,7 +156,6 @@
  "Rechteck plus Dreieck minus Tor.": "Rectangle plus triangle moins portail.",
  "Andersherum teilen: zuerst die Fläche, dann der Eimer.": "Divise dans l’autre sens : d’abord l’aire, puis le pot.",
  "Teile die Fläche durch das, was ein Eimer schafft: =AUFRUNDEN(B9/B5;0)": "Divise l’aire par ce qu’un pot peut couvrir : <code>=AUFRUNDEN(B9/B5;0)</code>",
- "aus Mathe": "des maths",
  "Welche Rechnung gehört wozu?": "Quel calcul va avec quoi ?",
  "✔ Richtig! Heute brauchst du vor allem Rechteck und Dreieck.": "✔ Juste ! Aujourd’hui, tu as surtout besoin du rectangle et du triangle.",
  "Ein Teppich ist 3 m lang und 2 m breit. Rechne in B3 die Fläche. Nimm die Zellen.": "Un tapis mesure 3 m de long et 2 m de large. Calcule l’aire en B3. Utilise les cellules.",
