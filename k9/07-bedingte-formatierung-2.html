@@ -22,11 +22,13 @@
 <link rel="icon" href="../favicon.ico" sizes="any">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-<link rel="stylesheet" href="../assets/kurs.css?v=33d7719154">
-<script src="../assets/i18n.js?v=070fe8f71f" data-page="k9-07-bedingte-formatierung-2" data-langs="de,en,uk,ar,ru,tr,fa,ro,sq,pl,vi,fr,es,bs"></script>
+<link rel="stylesheet" href="../assets/kurs.css?v=eebc53cf62">
+<link rel="stylesheet" href="../assets/bausteine.css?v=e0f193152e">
+<script src="../assets/i18n.js?v=10f30850f4" data-page="k9-07-bedingte-formatierung-2" data-langs="de,en,uk,ar,ru,tr,fa,ro,sq,pl,vi,fr,es,bs"></script>
 <script src="../assets/kurs.js?v=56af62979d"></script>
 <script src="../assets/minicalc.js?v=27a434f0ee" defer></script>
-<script src="../assets/wdh.js?v=71bde3b920" defer></script>
+<script src="../assets/bausteine.js?v=9898dbfc2b" defer></script>
+<script src="../assets/wdh.js?v=33094dba1a" defer></script>
 <script src="../assets/regeln.js?v=3fdc897ab9" defer></script>
 <script src="../assets/register.js?v=df52965537" defer></script>
 <script src="../assets/anim.js?v=7348d88fa2" defer></script>
@@ -120,10 +122,13 @@
   <section class="card" id="erklaerung" data-tab="Tricks" data-wait>
     <h2><span class="step-no">2</span> Drei neue Tricks <span class="chip">6 Min</span></h2>
     <div id="anim1"></div>
+    <div id="uebung" hidden></div>
+    <div id="merken" hidden>
     <div class="rule"><strong>①</strong> Calc nimmt die <strong>erste</strong> Bedingung, die passt. Darum: die strengste zuerst.</div>
     <div class="rule"><strong>②</strong> Text im Dialog in Anführungszeichen: <code>"fehlt"</code> – wie bei WENN.</div>
     <div class="rule"><strong>③</strong> Grenze aus einer Zelle: als Wert <code>$B$1</code> eintragen – mit <code>$</code>, wie bei WENN 3.</div>
     <p class="note">Falsche Reihenfolge? <strong>Format → Bedingt → Verwalten … → Bearbeiten</strong>. Dort kannst du Bedingungen nach oben und unten schieben.</p>
+    </div>
   </section>
 
   <!-- 3 · Ausprobieren -->
@@ -135,6 +140,7 @@
     <p class="lead" id="task2"></p>
     <div class="btn-row"><button class="btn" type="button" id="next2">Nächste Stufe →</button></div>
     <p class="fb" id="fb2" aria-live="polite"></p>
+    <div id="schaetz2" hidden></div>
     <details class="spicker">
       <summary><span class="t">📋 Spicker: Ampel, Text und Grenzen</span></summary>
       <ul>
@@ -289,7 +295,14 @@ document.addEventListener("DOMContentLoaded", () => {
       T("Klick auf <strong>⇅ Reihenfolge tauschen</strong>."), b.dataset.v === "gelb" ? "ok" : "hint");
   });
 
-  /* ---------- 2 · Erklär-Animation: drei Tricks an einer Tabelle ---------- */
+  /* ---------- 2 · Erklär-Animation: drei Tricks an einer Tabelle, dann zwei kurze Übungen ---------- */
+  // Erst nach der Animation kommen die Übungen, erst nach den Übungen die Zusammenfassung zum Nachlesen.
+  // Wer den Schritt schon geschafft hat, sieht beides sofort.
+  const schonFertig = (() => {
+    try { return (JSON.parse(window.Kurs.store.get("register:k9-07") || "{}").done || []).includes("erklaerung"); } catch (e) { return false; }
+  })();
+  const uebung = document.getElementById("uebung"), merken = document.getElementById("merken");
+  uebung.hidden = merken.hidden = !schonFertig;
   const akku2 = ["B3", "B4", "B5"], kabel = ["C3", "C4", "C5"];
   const gelb = { op: "<", a: 0.5, style: "neutral" };
   const rotZahl = { op: "<", a: 0.2, style: "bad" }, rotZelle = { op: "<", a: { ref: "$B$1" }, style: "bad" };
@@ -315,8 +328,34 @@ document.addEventListener("DOMContentLoaded", () => {
       { say: "B1 ist geändert – die Hexe wird auch rot. Ändert sich die Grenze, färbt Calc alles neu. 🎉",
         run: async (h) => { await h.wait(500); await h.type("B1", "40 %"); Regeln.apply(h.c, akku2, [rotZelle, gelb]); h.flash(["B4"]); await h.wait(600); } },
     ],
-    onDone: () => Register.done("erklaerung"),
+    onDone: () => { uebung.hidden = false; },
   });
+  Bausteine.folge(uebung, [
+    (box) => Bausteine.sortieren(box, {
+      aufgabe: "Die Ampel hat drei Bedingungen:<br>1. kleiner als 20 % → rot<br>2. kleiner als 50 % → gelb<br>3. größer oder gleich 50 % → grün<br>Welche Farbe bekommt die Energie? <span class='bs-wie'>Zieh jede Karte an ihren Platz. Oder klick zuerst die Karte an, dann den Platz.</span>",
+      koerbe: ["<span class='bs-farbe cf-bad'>rot</span>", "<span class='bs-farbe cf-neutral'>gelb</span>", "<span class='bs-farbe cf-good'>grün</span>"],
+      karten: [
+        { text: "8 %", korb: 0, tipp: "8 % ist kleiner als 20 %. Bedingung 1 passt." },
+        { text: "19 %", korb: 0, tipp: "19 % ist kleiner als 20 %. Bedingung 1 passt." },
+        { text: "20 %", korb: 1, tipp: "20 % ist nicht kleiner als 20 %. Schau auf Bedingung 2." },
+        { text: "35 %", korb: 1, tipp: "35 % ist nicht kleiner als 20 %. Schau auf Bedingung 2." },
+        { text: "50 %", korb: 2, tipp: "50 % ist nicht kleiner als 50 %. Schau auf Bedingung 3." },
+        { text: "64 %", korb: 2, tipp: "64 % ist größer als 50 %. Schau auf Bedingung 3." },
+      ],
+      ok: "✔ Richtig! Calc prüft von oben nach unten. Die erste Bedingung, die passt, färbt die Zelle.",
+    }),
+    (box) => Bausteine.paare(box, {
+      aufgabe: "Was tippst du im Dialog als Wert ein? <span class='bs-wie'>Zieh jede Karte an ihren Platz. Oder klick zuerst die Karte an, dann den Platz.</span>",
+      paare: [
+        ["die Zahl 20", "<code>20</code>", "Eine Zahl tippst du ohne Zeichen davor oder dahinter."],
+        ["20 Prozent", "<code>20%</code>", "Bei Prozent brauchst du das Zeichen <code>%</code>."],
+        ["den Text „fehlt“", "<code>\"fehlt\"</code>", "Text braucht Anführungszeichen."],
+        ["die Grenze aus der Zelle B1", "<code>$B$1</code>", "Eine Zelle, die fest bleibt, erkennst du am <code>$</code>."],
+      ],
+      ok: "✔ Richtig! Genau diese Werte brauchst du gleich im Regel-Labor.",
+      onDone: () => { merken.hidden = false; Register.done("erklaerung"); },
+    }),
+  ]);
 
   /* ---------- 3 · Regel-Labor in 3 Stufen ---------- */
   const fb2 = document.getElementById("fb2"), task2 = document.getElementById("task2"), chips = document.getElementById("chips2");
@@ -346,8 +385,8 @@ document.addEventListener("DOMContentLoaded", () => {
       done: "✔ Alle 4 fehlenden Hausaufgaben leuchten rot." },
     { title: "Stufe 3 · Grenze aus Zelle", range: "B3:B7",
       cells: { A1: "ab Punkten:", B1: 15, A2: "Name", B2: "Punkte", A3: "Ali", B3: 17, A4: "Ben", B4: 15, A5: "Clara", B5: 12, A6: "Emil", B6: 14, A7: "Ida", B7: 18 },
-      list: ["B3", "B4", "B5", "B6", "B7"], formats: {}, editable: ["B1"],
-      text: "Wer unter der Grenze aus B1 liegt, wird rot. Trag als Wert <code>$B$1</code> ein – nicht 15! Danach: Ändere B1 auf 18.",
+      list: ["B3", "B4", "B5", "B6", "B7"], formats: {},
+      text: "Wer unter der Grenze aus B1 liegt, wird rot. Trag als Wert <code>$B$1</code> ein – nicht 15!",
       target: (v, c) => (typeof c.get("B1") === "number" && v < c.get("B1") ? "bad" : null),
       check: (rules) => rules.some((r) => r.a && r.a.ref && /^\$B\$1$/.test(r.a.ref)),
       hint: (res, c, rules) => {
@@ -355,12 +394,14 @@ document.addEventListener("DOMContentLoaded", () => {
         if (rules.some((r) => typeof r.a === "number")) return T("Mit der Zahl 15 klappt es nur, solange die Grenze 15 bleibt. Trag <code>$B$1</code> ein.");
         return T("Bedingung: kleiner als · <code>$B$1</code> → Schlecht.");
       },
-      done: "✔ Die Regel schaut auf B1. Ändere B1 auf 18 – alles färbt sich neu!" },
+      done: "✔ Die Regel schaut auf B1. Gleich änderst du die Grenze – vorher schätzt du." },
   ];
   let k = 0, solved = false;
+  const schaetz = document.getElementById("schaetz2");
   const box2 = document.getElementById("calc2"), dlgBox = document.getElementById("dlg2");
   const load = (i) => {
-    k = i; solved = false;
+    k = i; solved = false; schaetz.hidden = true;
+    document.getElementById("next2").hidden = k === stages.length - 1;   // nach der letzten Stufe gibt es keine nächste
     const S = stages[k];
     chips.innerHTML = stages.map((s, j) => `<span class="stufe${j < k ? " done" : ""}${j === k ? " now" : ""}">${j < k ? "✔" : j + 1}</span>`).join("") +
       `<span class="stufen-t">${T(S.title)}</span>`;
@@ -378,6 +419,18 @@ document.addEventListener("DOMContentLoaded", () => {
         feedback(fb2, T(`🏆 Grenze ${calc.get("B1")} – und alles hat sich von selbst umgefärbt. Alle 3 Stufen geschafft!`), "ok"); return;
       }
       solved = true;
+      if (k === 2) {
+        // Erst schätzen, dann ausprobieren: B1 wird erst danach zum Eingabefeld
+        if (schaetz.hidden) {
+          schaetz.hidden = false;
+          Bausteine.schaetzen(schaetz, {
+            frage: "Schätze zuerst: Du änderst die Grenze in B1 auf <strong>18</strong>. Wie viele Zellen sind dann rot?",
+            richtig: 4, min: 0, max: 5, einheit: "rote Zellen",
+            warum: "Nur Ida bleibt weiß: 18 ist nicht kleiner als 18. Probier es aus: Tippe in B1 die 18 ein.",
+            onDone: () => { calc.editable.add("B1"); calc.tds.B1.classList.add("input"); calc.select("B1"); },
+          });
+        } else if (calc.editable.has("B1")) { feedback(fb2, T("✔ Die Regel stimmt. Tippe jetzt in B1 die 18 ein."), "ok"); return; }
+      }
       feedback(fb2, T(S.done) + (k < stages.length - 1 ? " " + T("Weiter mit <strong>Nächste Stufe →</strong>.") : ""), "ok");
     };
     Regeln.dialog(dlgBox, { calc, cells: S.list, range: S.range, max: 3, onOk: judge,
@@ -435,11 +488,16 @@ document.addEventListener("DOMContentLoaded", () => {
 /* Weißt du noch? – Aufgaben zu früheren Bausteinen */
 document.addEventListener("DOMContentLoaded", () => {
   Wdh(document.getElementById("wdh-box"), [
-    { type: "wahl", from: "aus Baustein 6", href: "06-bedingte-formatierung.html",
-      q: "Eine Regel färbt Noten rot bei <strong>„größer als 4“</strong>. Welche Noten werden rot?",
-      options: ["4, 5 und 6", "5 und 6", "1, 2 und 3"], right: 1,
-      why: "Größer als 4 sind nur 5 und 6.",
-      miss: ["Bei „größer als“ zählt die 4 nicht mit.", null, "Das wäre „kleiner als 4“."] },
+    { type: "baustein", from: "aus Baustein 6",
+      rot: true,   // gelöst: die Zellen werden rot wie in Calc, nicht grün
+      q: "Die Bedingung heißt: <strong>größer als 4</strong> → Schlecht. Klick alle Noten an, die rot werden.",
+      bau: (box, onDone) => Bausteine.anklicken(box, {
+        art: "zellen", zeilennummern: true, kopf: ["A", "B"],
+        zeilen: [["Name", "Note"], ["Ali", 3], ["Bea", 5], ["Can", 4], ["Dila", 2], ["Emre", 6], ["Fiona", 4], ["Gabi", 5]],
+        richtig: ["2,1", "5,1", "7,1"],
+        ok: "✔ Richtig! Die 4 wird nicht rot. Bei „größer als“ zählt die Grenze nicht mit.",
+        onDone,
+      }) },
     { type: "tippen", from: "aus Baustein 4", href: "04-wenn-rechnen.html",
       q: "Kinder <strong>unter 14</strong> zahlen 5 €. Alle anderen zahlen 8 €. Schreib die Formel in B2.",
       table: { cols: 2, rows: 2, cells: { A1: "Alter", B1: "Eintritt", A2: 12 }, styles: { A1: "head", B1: "head" }, formats: { B2: "eur" } },

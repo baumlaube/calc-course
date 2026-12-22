@@ -1,5 +1,6 @@
 /* „Weißt du noch?“ – kurze Abruf-Aufgaben zu früheren Bausteinen (ohne Punkte, ohne Nachschauen).
-   Drei Sorten: "tippen" (Formel/Zahl in die Mini-Tabelle), "zelle" (richtige Zelle anklicken), "wahl" (eine Antwort anklicken).
+   Vier Sorten: "tippen" (Formel/Zahl in die Mini-Tabelle), "zelle" (richtige Zelle anklicken), "wahl" (eine Antwort anklicken),
+   "baustein" (Sortieren, Paare, Anklicken … aus bausteine.js, nur im Modus „ueben“).
    mode "ueben": eine Aufgabe nach der anderen („Weiter“ erst nach Lösung, „Zurück“ möglich), mehrere Versuche, „Lösung zeigen“.
    mode "diagnose": eine Aufgabe nach der anderen, ein Versuch – am Ende steht, welche Bausteine man wiederholen soll.
    Benutzt MiniCalc (minicalc.js) und Kurs.feedback (kurs.js).
@@ -106,6 +107,15 @@
     let finished = false;
     const more = () => (item.href ? ` <a class="wdh-link" href="${item.href}">${T("↪ Dort nachlesen")}</a>` : "");
     const finish = (ok) => { if (!finished) { finished = true; onResult(ok); } };
+
+    if (item.type === "baustein") {   // item.bau(box, onDone) baut den Lernbaustein; die Rückmeldung bringt er selbst mit
+      const b = el("div", item.rot ? "bs-rot" : "");   // rot: gelöste Zellen rot färben statt grün
+      wrap.appendChild(b);
+      host.appendChild(wrap);
+      item.bau(b, () => { rec({ k: "baustein" }); finish(true); });
+      if (mem && mem.ev && mem.ev.k === "baustein") finish(true);   // schon gelöst (F5, Sprachwechsel, „Zurück“): „Weiter“ bleibt frei
+      return;
+    }
 
     if (item.type === "wahl") {
       if (item.table) {   // Kontext zum Anschauen: feste Tabelle, die Zelle aus table.select ist markiert (Eingabezeile zeigt ihren Inhalt)
@@ -215,6 +225,7 @@
    *   tippen: { table:{cols,rows,cells,styles,formats}, cell, check:(calc, ROH, wert)=>true|Hinweis, solution }
    *   zelle:  { table, cell, miss:(adresse)=>Hinweis }
    *   wahl:   { options:[…], right, miss:[…], table?:{cols,rows,cells,styles,formats,select} }
+   *   baustein: { q, bau:(box, onDone)=>Bausteine.sortieren(box, { …, onDone }) }
    *   diagnose zusätzlich je Aufgabe: { title } (Name des Bausteins) und href (Link dorthin)
    */
   function Wdh(box, items, opts = {}) {

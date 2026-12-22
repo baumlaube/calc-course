@@ -402,6 +402,10 @@ html:not(.mc-touch) .mc-touch-only { display: none !important; }
 .dlg-btns { display: flex; gap: 8px; flex-wrap: wrap; }
 .vorlagen { display: flex; gap: 8px; flex-wrap: wrap; margin: 8px 0; }
 .vorlagen span { padding: 3px 12px; border-radius: 6px; font-weight: 600; }
+.bs-farbe { display: inline-block; padding: 1px 12px; border-radius: 6px; }
+.wdh .bs-aufgabe { font-weight: 400; }
+.bs-wie { display: block; font-weight: 400; margin-top: 4px; }
+.bs.bs-rot.fertig .bs-tabelle td.an { background: #ffcccc !important; color: #cc0000; }
 
 /* Lernstand (Fit für die Probe) */
 

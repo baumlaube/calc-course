@@ -1,0 +1,95 @@
+/* Lernbausteine für alle herrseibert.de-Kurse – Aussehen. Nutzt nur die gemeinsamen Kurs-Variablen
+   (--accent, --surface, --surface-2, --line, --text, --muted, --ok-bg, --ok-fg, --hint-bg, --hint-fg, --radius).
+   Diese Datei NICHT im Kurs ändern: Vorlage im Skill (~/.claude/skills/lernbausteine/) ändern, dann abgleichen.
+   Lizenz: CC BY-SA 4.0 · herrseibert.de · Erstellt von der KI Claude von Anthropic. */
+.bs { margin: 12px 0; }
+.bs-aufgabe { font-weight: 600; margin: 0 0 10px; }
+.bs-leiste { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 10px; }
+.bs-fb { display: none; border-radius: 10px; padding: 10px 14px; margin: 10px 0 0; }
+.bs-fb.zeig { display: block; animation: bs-auf .35s ease-out; }
+.bs-fb.ok { background: var(--ok-bg); color: var(--ok-fg); }
+.bs-fb.fix { background: var(--hint-bg); color: var(--hint-fg); }
+.bs-fb.info { background: var(--surface-2); color: var(--text); border-left: 4px solid var(--accent); }
+@keyframes bs-auf { from { opacity: .3; transform: translateY(-3px); } to { opacity: 1; transform: none; } }
+
+/* Karten */
+.bs-karte {
+  font: inherit; color: var(--text); background: var(--surface); cursor: grab;
+  border: 2px solid var(--line); border-radius: 10px; padding: 7px 12px; margin: 3px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, .08); touch-action: manipulation; text-align: start;
+}
+.bs-karte:hover { border-color: var(--accent); }
+.bs-karte.gewaehlt { border-color: var(--accent); outline: 3px solid var(--accent); outline-offset: 1px; transform: translateY(-2px); }
+.bs-karte.richtig { border-color: var(--basis); background: var(--ok-bg); color: var(--ok-fg); }
+.bs-karte.falsch { border-color: var(--plus); background: var(--hint-bg); color: var(--hint-fg); animation: bs-wackel .4s; }
+.bs.fertig .bs-karte { cursor: default; }
+@keyframes bs-wackel { 25% { transform: translateX(-4px); } 75% { transform: translateX(4px); } }
+.bs-karte { max-width: 100%; overflow-wrap: anywhere; }
+.bs-karte code { white-space: normal; overflow-wrap: anywhere; }
+
+.bs-ablage {
+  min-height: 52px; padding: 8px; margin-top: 10px; border-radius: var(--radius, 12px);
+  border: 2px dashed var(--line); background: var(--surface-2); display: flex; flex-wrap: wrap; align-items: flex-start;
+}
+
+/* Ziele */
+.bs-ziel { border: 2px solid var(--line); border-radius: var(--radius, 12px); background: var(--surface); }
+.bs-waehlt .bs-ziel, .bs-ziel.ueber { border-color: var(--accent); border-style: dashed; cursor: pointer; }
+.bs-ziel:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+.bs-ziel-kopf { font-weight: 700; padding: 8px 12px; border-bottom: 1px solid var(--line); background: var(--surface-2); border-radius: var(--radius, 12px) var(--radius, 12px) 0 0; }
+.bs-fach { min-height: 48px; padding: 6px; display: flex; flex-wrap: wrap; align-items: flex-start; }
+.bs.fertig .bs-ziel { border-style: solid; cursor: default; }
+
+.bs-koerbe { display: grid; gap: 10px; grid-template-columns: repeat(var(--n, 3), minmax(0, 1fr)); }
+@media (max-width: 640px) { .bs-koerbe { grid-template-columns: 1fr; } }
+
+.bs-paare { display: grid; gap: 8px; }
+.bs-paare .bs-ziel { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: stretch; }
+.bs-paare .bs-ziel-kopf { border-bottom: 0; border-inline-end: 1px solid var(--line); border-radius: var(--radius, 12px) 0 0 var(--radius, 12px); display: flex; align-items: center; }
+.bs-paare .bs-fach { min-height: 44px; }
+@media (max-width: 640px) { .bs-paare .bs-ziel { grid-template-columns: 1fr; } }
+
+/* Bild beschriften */
+.bs-bildrahmen { position: relative; display: inline-block; max-width: 100%; }
+.bs-bildrahmen img { display: block; max-width: 100%; height: auto; border-radius: 8px; border: 1px solid var(--line); }
+.bs-stelle { position: absolute; transform: translate(-50%, -50%); min-width: 34px; background: var(--surface); box-shadow: 0 2px 6px rgba(0, 0, 0, .25); }
+.bs-stelle .bs-ziel-kopf { border: 0; padding: 2px 8px; border-radius: 10px; text-align: center; }
+.bs-stelle .bs-fach { min-height: 0; padding: 0 2px 2px; }
+.bs-stelle .bs-fach:empty { display: none; }
+.bs-stelle .bs-karte { margin: 0; padding: 3px 8px; font-size: .9em; }
+
+/* Reihenfolge */
+.bs-reihe { list-style: none; counter-reset: bs; padding: 0; margin: 0; display: grid; gap: 6px; }
+.bs-schritt {
+  counter-increment: bs; display: flex; align-items: center; gap: 6px; padding: 6px 8px;
+  border: 2px solid var(--line); border-radius: 10px; background: var(--surface); cursor: grab;
+}
+.bs-schritt::before { content: counter(bs) "."; font-weight: 700; color: var(--muted); min-width: 1.6em; }
+.bs-schritt.ueber { border-color: var(--accent); border-style: dashed; }
+.bs-schritt-text { flex: 1; }
+.bs-pfeil { font: inherit; border: 1px solid var(--line); background: var(--surface-2); color: var(--text); border-radius: 8px; width: 34px; height: 30px; cursor: pointer; }
+.bs-pfeil:disabled { opacity: .35; cursor: default; }
+.bs.fertig .bs-schritt { border-color: var(--basis); background: var(--ok-bg); color: var(--ok-fg); cursor: default; }
+
+/* Schätzen */
+.bs-schaetz-reihe { display: flex; align-items: center; gap: 8px; }
+.bs-zahl { font: inherit; font-size: 1.15em; width: 7em; padding: 6px 10px; border: 2px solid var(--input-line, var(--line)); border-radius: 10px; background: var(--input-bg, var(--surface)); color: var(--text); }
+.bs-einheit { color: var(--muted); }
+.bs-strahl { width: 100%; margin-top: 10px; accent-color: var(--accent); }
+.bs-strahl.wahr { accent-color: var(--basis); }
+
+/* Anklicken */
+.bs-tbl-scroll { overflow-x: auto; }
+.bs-tabelle { border-collapse: collapse; font-size: .95em; }
+.bs-tabelle th, .bs-tabelle td { border: 1px solid var(--line); padding: 5px 10px; text-align: start; }
+.bs-tabelle thead th { background: var(--surface-2); }
+.bs-tabelle tbody tr[role="button"], .bs-tabelle td[role="button"] { cursor: pointer; }
+.bs-tabelle tbody tr[role="button"]:hover td, .bs-tabelle td[role="button"]:hover { background: var(--surface-2); }
+.bs-tabelle tr.an td, .bs-tabelle td.an { background: var(--accent) !important; color: #fff; }
+.bs-tabelle tr:focus-visible, .bs-tabelle td:focus-visible { outline: 3px solid var(--accent); outline-offset: -3px; }
+.bs.fertig .bs-tabelle tr.an td, .bs.fertig .bs-tabelle td.an { background: var(--basis) !important; }
+.bs.fertig .bs-tabelle [role="button"] { cursor: default; }
+.bs-znr { color: var(--muted); font-weight: 400; }
+
+/* Folge */
+.bs-folge-teil + .bs-folge-teil { margin-top: 18px; padding-top: 14px; border-top: 1px dashed var(--line); }

@@ -22,11 +22,13 @@
 <link rel="icon" href="../favicon.ico" sizes="any">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-<link rel="stylesheet" href="../assets/kurs.css?v=33d7719154">
-<script src="../assets/i18n.js?v=070fe8f71f" data-page="k9-06-bedingte-formatierung" data-langs="de,en,uk,ar,ru,tr,fa,ro,sq,pl,vi,fr,es,bs"></script>
+<link rel="stylesheet" href="../assets/kurs.css?v=eebc53cf62">
+<link rel="stylesheet" href="../assets/bausteine.css?v=e0f193152e">
+<script src="../assets/i18n.js?v=10f30850f4" data-page="k9-06-bedingte-formatierung" data-langs="de,en,uk,ar,ru,tr,fa,ro,sq,pl,vi,fr,es,bs"></script>
 <script src="../assets/kurs.js?v=56af62979d"></script>
 <script src="../assets/minicalc.js?v=27a434f0ee" defer></script>
-<script src="../assets/wdh.js?v=71bde3b920" defer></script>
+<script src="../assets/bausteine.js?v=9898dbfc2b" defer></script>
+<script src="../assets/wdh.js?v=33094dba1a" defer></script>
 <script src="../assets/regeln.js?v=3fdc897ab9" defer></script>
 <script src="../assets/register.js?v=df52965537" defer></script>
 <script src="../assets/anim.js?v=7348d88fa2" defer></script>
@@ -116,6 +118,8 @@
   <section class="card" id="erklaerung" data-tab="Färben" data-wait>
     <h2><span class="step-no">2</span> WENN für Farben <span class="chip">7 Min</span></h2>
     <div id="anim1"></div>
+    <div id="uebung" hidden></div>
+    <div id="merken" hidden>
     <div class="rule"><strong>Bedingte Formatierung</strong> ist WENN für Farben:<br>Wenn der Zellwert größer als 100 ist, dann färbe die Zelle rot.</div>
     <ol class="howto">
       <li>Zellen markieren.</li>
@@ -127,6 +131,7 @@
     <div class="vorlagen"><span class="cf-good">Gut</span><span class="cf-neutral">Neutral</span><span class="cf-bad">Schlecht</span></div>
     <p class="note"><strong>zwischen</strong> braucht zwei Zahlen, z. B. zwischen 120 und 160. Beide Grenzen zählen mit: 120 und 160 werden auch gefärbt.</p>
     <p class="note">Weitere Bedingungen für dieselben Zellen: im Dialog auf <strong>Hinzufügen</strong>. Ändern oder löschen: <strong>Format → Bedingt → Verwalten …</strong></p>
+    </div>
   </section>
 
   <!-- 3 · Ausprobieren -->
@@ -308,7 +313,14 @@ document.addEventListener("DOMContentLoaded", () => {
       T("Klick jetzt auf <strong>✨ Bedingte Formatierung</strong>."), b.dataset.v === "bleibt" ? "ok" : "hint");
   });
 
-  /* ---------- 2 · Erklär-Animation ---------- */
+  /* ---------- 2 · Erklär-Animation, dann zwei kurze Übungen ---------- */
+  // Erst nach der Animation kommen die Übungen, erst nach den Übungen die Zusammenfassung zum Nachlesen.
+  // Wer den Schritt schon geschafft hat, sieht beides sofort.
+  const schonFertig = (() => {
+    try { return (JSON.parse(window.Kurs.store.get("register:k9-06") || "{}").done || []).includes("erklaerung"); } catch (e) { return false; }
+  })();
+  const uebung = document.getElementById("uebung"), merken = document.getElementById("merken");
+  uebung.hidden = merken.hidden = !schonFertig;
   Anim(document.getElementById("anim1"), {
     calc: { cols: 2, rows: 6, cells: cells1, styles: styles1, select: "B2" },
     intro: "Schau zu: So färbt Calc die Zellen selbst. Klick auf Start.",
@@ -341,8 +353,30 @@ document.addEventListener("DOMContentLoaded", () => {
       { say: "Bedingte Formatierung ist <strong>WENN für Farben</strong>: Wenn der Zellwert größer als 100 ist, dann färbe die Zelle rot. 🎉",
         run: async (h) => { await h.wait(400); } },
     ],
-    onDone: () => Register.done("erklaerung"),
+    onDone: () => { uebung.hidden = false; },
   });
+  const puls = [95, 120, 138, 161, 160, 119, 145, 172];
+  Bausteine.folge(uebung, [
+    (box) => Bausteine.reihenfolge(box, {
+      aufgabe: "Jetzt du: Pings über 100 sollen rot werden. Was machst du zuerst, was danach?",
+      schritte: [
+        "Die Zellen B2 bis B6 markieren",
+        "Menü <strong>Format → Bedingt → Bedingung …</strong> öffnen",
+        "Im Dialog einstellen: größer als · 100 · Vorlage <strong>Schlecht</strong>",
+        "Auf <strong>OK</strong> klicken",
+        "Calc färbt alle Zellen über 100 rot.",
+      ],
+      ok: "✔ Richtig! Genau so machst du es gleich in Calc.",
+    }),
+    (box) => Bausteine.anklicken(box, {
+      aufgabe: "Neue Bedingung: zwischen 120 und 160 → Gut. Beide Zahlen zählen mit. Klick alle Pulswerte an, die grün werden.",
+      art: "zellen", zeilennummern: true, kopf: ["A", "B"],
+      zeilen: [["Minute", "Puls"], ...puls.map((p, i) => [i + 1, p])],
+      richtig: puls.map((p, i) => (p >= 120 && p <= 160 ? (i + 1) + ",1" : "")).filter(Boolean),
+      ok: "✔ Richtig! 120 und 160 werden auch grün. 119 und 161 nicht.",
+      onDone: () => { merken.hidden = false; Register.done("erklaerung"); },
+    }),
+  ]);
 
   /* ---------- 3 · Regel-Labor ---------- */
   const fb2 = document.getElementById("fb2"), task2 = document.getElementById("task2");
@@ -433,6 +467,22 @@ document.addEventListener("DOMContentLoaded", () => {
 /* Weißt du noch? – Aufgaben zu früheren Bausteinen */
 document.addEventListener("DOMContentLoaded", () => {
   Wdh(document.getElementById("wdh-box"), [
+    { type: "baustein", from: "aus Baustein 5",
+      q: "Es geht um die Grenze 18. Zählt die 18 selbst mit?",
+      bau: (box, onDone) => Bausteine.sortieren(box, {
+        aufgabe: "Zieh jede Karte an ihren Platz. Oder klick zuerst die Karte an, dann den Platz.",
+        koerbe: ["18 zählt mit", "18 zählt nicht mit"],
+        karten: [
+          { text: "ab 18", korb: 0, tipp: "„ab 18“: Mit 18 darfst du schon." },
+          { text: "mindestens 18", korb: 0, tipp: "„mindestens 18“ heißt: 18 oder mehr." },
+          { text: "höchstens 18", korb: 0, tipp: "„höchstens 18“ heißt: 18 oder weniger." },
+          { text: "über 18", korb: 1, tipp: "„über 18“ heißt: mehr als 18." },
+          { text: "unter 18", korb: 1, tipp: "„unter 18“ heißt: weniger als 18." },
+          { text: "weniger als 18", korb: 1, tipp: "„weniger als 18“ fängt erst bei 17 an." },
+        ],
+        ok: "✔ Richtig! Zählt die Grenze mit, brauchst du <code>&gt;=</code> oder <code>&lt;=</code>. Zählt sie nicht mit: <code>&gt;</code> oder <code>&lt;</code>.",
+        onDone,
+      }) },
     { type: "tippen", from: "aus Baustein 5", href: "05-wenn-grenzen.html",
       q: "Ab dem Alter in B1 darf man rein. Schreib in C4 eine WENN-Formel mit Ja und Nein – so, dass du sie <strong>nach unten ziehen</strong> kannst.",
       table: { cols: 3, rows: 6, cells: { A1: "Grenze", B1: 18, A3: "Name", B3: "Alter", C3: "Darf rein?", A4: "Ali", B4: 18, A5: "Mia", B5: 16, A6: "Tom", B6: 21 },
@@ -440,12 +490,7 @@ document.addEventListener("DOMContentLoaded", () => {
       cell: "C4", solution: `=WENN(B4>=$B$1;"Ja";"Nein")`,
       check: Wdh.checks.wenn({ cell: "B4", at: "C4", fix: "B1", cases: [[30, "Ja"], [17, "Nein"], [18, "Ja"]],
         edge: [18, "Ali ist genau 18. Mit <code>&gt;</code> zählt die Grenze nicht mit. Nimm <code>&gt;=</code>."] }),
-      why: "B4 wandert beim Ziehen mit. Die Grenze <code>$B$1</code> bleibt fest." },
-    { type: "wahl", from: "aus Baustein 2", href: "02-prozentrechnung.html",
-      q: "12 von 48 Schülern kommen mit dem Bus (B5 = 12, B6 = 48). Welche Formel rechnet den <strong>Anteil</strong>?",
-      options: ["<code>=B6/B5</code>", "<code>=B5/B6*100</code>", "<code>=B5/B6</code>"], right: 2,
-      why: "Teil durch Ganzes: 12 : 48 = 0,25. Der %-Knopf zeigt dann 25 %.",
-      miss: ["Das ist verkehrt herum: Ganzes durch Teil ergibt 4.", "Mal 100 macht schon der %-Knopf. Sonst zeigt Calc 2500 %.", null] }
+      why: "B4 wandert beim Ziehen mit. Die Grenze <code>$B$1</code> bleibt fest." }
   ], { onDone: () => Register.done("wdh") });
 });
 </script>
