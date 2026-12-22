@@ -3,16 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Datum &amp; Zeit · Calc-Kurs Zusatzmodul</title>
-<meta name="description" content="Zusatzmodul: Datum und Zeit – mit Daten rechnen, HEUTE(), Tage bis zu den Ferien, Alter in Tagen, Projektplan, Rückgabe in der Bücherei.">
+<title>Datum – wie lange noch? · Calc-Kurs WiK</title>
+<meta name="description" content="WiK, Klasse 9: Mit Datum rechnen in LibreOffice Calc – HEUTE(), letzter Tag einer Frist, Tage bis zu den Ferien und WENN: zu spät oder geht es noch? Dazu das Widerrufsrecht beim Online-Kauf und Kündigungsfristen mit EDATUM.">
 <link rel="canonical" href="https://calc.herrseibert.de/wik/19-datum.html">
 <!-- vorschau -->
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Calc-Kurs">
 <meta property="og:locale" content="de_DE">
 <meta property="og:url" content="https://calc.herrseibert.de/wik/19-datum.html">
-<meta property="og:title" content="Datum &amp; Zeit · Calc-Kurs Zusatzmodul">
-<meta property="og:description" content="Zusatzmodul: Datum und Zeit – mit Daten rechnen, HEUTE(), Tage bis zu den Ferien, Alter in Tagen, Projektplan, Rückgabe in der Bücherei.">
+<meta property="og:title" content="Datum – wie lange noch? · Calc-Kurs WiK">
+<meta property="og:description" content="WiK, Klasse 9: Mit Datum rechnen in LibreOffice Calc – HEUTE(), letzter Tag einer Frist, Tage bis zu den Ferien und WENN: zu spät oder geht es noch? Dazu das Widerrufsrecht beim Online-Kauf und Kündigungsfristen mit EDATUM.">
 <meta property="og:image" content="https://calc.herrseibert.de/vorschau.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -23,10 +23,19 @@
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="stylesheet" href="../assets/kurs.css?v=86b348fcee">
+<link rel="stylesheet" href="../assets/bausteine.css?v=55753a39aa">
 <script src="../assets/i18n.js?v=10f30850f4" data-page="wik-19-datum" data-langs="de,en,uk,ar,ru,tr,fa,ro,sq,pl,vi,fr,es,bs"></script>
 <script src="../assets/kurs.js?v=56af62979d"></script>
 <script src="../assets/minicalc.js?v=c3370a039a" defer></script>
 <script src="../assets/fragen.js?v=1e4289aa23" defer></script>
+<script src="../assets/wdh.js?v=c878564ac1" defer></script>
+<script src="../assets/bausteine.js?v=313e0c3830" defer></script>
+<script src="../assets/register.js?v=df52965537" defer></script>
+<script src="../assets/anim.js?v=7348d88fa2" defer></script>
+<script src="../assets/spiel.js?v=13bf4e2b48" defer></script>
+<script src="../assets/spiel-schiffe.js?v=fc42d4c791" defer></script>
+<script src="../assets/spiel-sudoku.js?v=914fc420a2" defer></script>
+<script src="../assets/spiel-verschmelzen.js?v=453e41a8ed" defer></script>
 </head>
 <body>
 
@@ -40,78 +49,196 @@
 
 <main class="wrap">
   <section class="hero">
-    <h1>Datum &amp; Zeit – wie viele Tage noch?</h1>
+    <h1>Datum – wie lange noch?</h1>
     <div class="meta">
-      <span class="chip">Zusatzmodul · freiwillig</span>
-      <span class="chip">⏱ ca. 35 Minuten</span>
-      <span class="chip">Vorwissen: Formeln, $-Anker</span>
+      <span class="chip">WiK · Klasse 9</span>
+      <span class="chip">⏱ eine Doppelstunde</span>
+      <span class="chip">Vorwissen: WENN, $-Anker</span>
     </div>
-    <p class="erklaerung">Wie viele Tage sind es noch bis zu den Ferien? Für Calc ist ein Datum eine Zahl. Darum kann Calc mit einem Datum rechnen. Mit <code>HEUTE()</code> rechnet Calc immer vom heutigen Tag aus.</p>
   </section>
 
-  <section class="card" id="problem">
-    <h2><span class="step-no">1</span> Das Problem <span class="chip">5 Min</span></h2>
-    <div id="calc1"></div>
-    <p class="lead">💡 In A2 steht der 10.11.2026, in B2 der Ferienbeginn 24.12.2026. In C2 kommt <code>=B2-A2</code>.</p>
-    <p><strong>Überleg:</strong> Was zeigt C2?</p>
+  <!-- Calc-Wörter: kleine Wortliste (DaZ) -->
+  <details class="card woerter" id="woerter">
+    <summary><span class="t">📖 Calc-Wörter für diesen Baustein</span></summary>
+    <p class="note">Die Wörter links bleiben deutsch. So stehen sie in Calc und in den Aufgaben.</p>
+    <table class="plain">
+      <tbody>
+        <tr><th class="wort" lang="de">das Datum</th><td>ein bestimmter Tag, z. B. 24.12.2026: Tag, Monat, Jahr</td></tr>
+        <tr><th class="wort" lang="de">HEUTE()</th><td>die Funktion für den heutigen Tag. Die Klammern bleiben leer.</td></tr>
+        <tr><th class="wort" lang="de">die Frist</th><td>so viel Zeit hast du, z. B. 14 Tage</td></tr>
+        <tr><th class="wort" lang="de">der letzte Tag</th><td>An diesem Tag geht es noch. Danach ist es zu spät.</td></tr>
+        <tr><th class="wort" lang="de">widerrufen</th><td>einen Kauf rückgängig machen: Ware zurück, Geld zurück</td></tr>
+        <tr><th class="wort" lang="de">kündigen</th><td>einen Vertrag beenden</td></tr>
+        <tr><th class="wort" lang="de">das Format</th><td>wie eine Zahl aussieht: als Datum, mit €, mit Komma</td></tr>
+      </tbody>
+    </table>
+  </details>
+
+  <!-- Lernschritte als Register (register.js) -->
+  <div id="lernen">
+  <!-- 1 · Einstieg mit Vorhersage -->
+  <section class="card" id="problem" data-tab="Start" data-wait>
+    <h2><span class="step-no">1</span> Bis wann geht das zurück? <span class="chip">3 Min</span></h2>
+    <p class="lead">📦 Emre hat im Internet einen Rucksack bestellt. Am <strong>19. Januar</strong> kommt das Paket. Der Rucksack ist viel zu klein. Emre hat <strong>14 Tage</strong> Zeit, den Kauf zu widerrufen. Der Tag, an dem das Paket kommt, zählt nicht mit.</p>
+    <p><strong>Überleg:</strong> Welcher Tag ist der letzte? Der Januar hat 31 Tage.</p>
     <div class="choices" id="predict">
-      <button type="button" class="choice" data-v="44">44</button>
-      <button type="button" class="choice" data-v="datum">14.01.</button>
-      <button type="button" class="choice" data-v="err">#WERT!</button>
+      <button type="button" class="choice" data-v="1">1. Februar</button>
+      <button type="button" class="choice" data-v="2">2. Februar</button>
+      <button type="button" class="choice" data-v="3">3. Februar</button>
     </div>
     <p class="fb" id="fb1" aria-live="polite"></p>
+    <div id="calc1" hidden></div>
+    <p class="note">🏁 Heute rechnest du mit dem Datum: Bis wann? Wie lange noch? Ist es schon zu spät? Am Ende des Lernblocks wartet ein Minispiel auf dich.</p>
   </section>
 
-  <section class="card" id="erklaerung">
-    <h2><span class="step-no">2</span> Ein Datum ist eine Zahl <span class="chip">7 Min</span></h2>
-    <div class="rule">Für Calc ist ein Datum die Zahl der Tage seit dem <strong>30.12.1899</strong>.<br>Darum kann man mit Daten rechnen.</div>
-    <div id="calcBsp"></div>
-    <p><strong>Klick B2, B3, B4 und B5 an.</strong></p>
-    <p class="fb" id="fbBsp" aria-live="polite"></p>
-    <p class="note">Steht plötzlich eine Zahl wie 46380 da? Dann fehlt nur das Datumsformat: Rechtsklick → Zellen formatieren … → Datum.</p>
+  <!-- 2 · Weißt du noch? -->
+  <section class="card wdh" id="wdh" data-tab="Weißt du noch?" data-wait>
+    <h2><span class="step-no">2</span> 🧠 Weißt du noch? <span class="chip">3 Min</span></h2>
+    <p class="lead">Drei kurze Aufgaben zu dem, was du heute brauchst. Erst selbst überlegen, dann nachsehen.</p>
+    <div id="wdh-box"></div>
   </section>
 
-  <section class="card" id="ausprobieren">
-    <h2><span class="step-no">3</span> Kalender-Labor <span class="chip">8 Min</span></h2>
-    <div id="calc2"></div>
-    <p class="fb" id="fb2" aria-live="polite"></p>
-  </section>
-
-  <section class="card" id="ueben">
-    <h2><span class="step-no">4</span> Jetzt in LibreOffice Calc <span class="chip">12 Min</span></h2>
-    <div class="dl">
-      <a href="../downloads/x08-datum.ods" download>
-        <span class="ico" aria-hidden="true">ODS</span>
-        <span><strong>Übungsdatei</strong><small>x08-datum.ods</small></span>
-      </a>
-      <a class="sol" href="../downloads/x08-datum-LOESUNG.ods" download>
-        <span class="ico" aria-hidden="true">ODS</span>
-        <span><strong>Lösungsdatei</strong><small>Erst selbst probieren, dann vergleichen!</small></span>
-      </a>
+  <!-- 3 · Erklärung als Animation -->
+  <section class="card" id="erklaerung" data-tab="So geht's" data-wait>
+    <h2><span class="step-no">3</span> Ein Datum ist eine Zahl <span class="chip">10 Min</span></h2>
+    <div id="anim1"></div>
+    <div class="rule">Für Calc ist jeder Tag eine Zahl. Morgen ist um <strong>1</strong> größer als heute.<br>Darum kann Calc mit einem Datum rechnen.</div>
+    <div class="tbl-scroll">
+      <table class="plain">
+        <thead><tr><th>Die Frage</th><th>So rechnest du</th><th>Das kommt heraus</th></tr></thead>
+        <tbody>
+          <tr><td>Welcher Tag ist heute?</td><td><code>=HEUTE()</code></td><td>ein Datum</td></tr>
+          <tr><td>Bis wann?</td><td>Datum <strong>plus</strong> Tage: <code>=B4+28</code></td><td>ein Datum</td></tr>
+          <tr><td>Wie lange noch?</td><td>späteres Datum <strong>minus</strong> früheres Datum: <code>=C4-$B$1</code></td><td>eine Anzahl Tage</td></tr>
+          <tr><td>Ist es zu spät?</td><td>Später heißt größer: <code class="long">=WENN($B$1&gt;C4;"zu spät";"ok")</code></td><td>zu spät oder ok</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <h3 class="sub">Fallen</h3>
+    <div class="tbl-scroll">
+      <table class="plain">
+        <thead><tr><th>Das siehst du</th><th>Das ist passiert</th><th>So wird es richtig</th></tr></thead>
+        <tbody>
+          <tr><td>✘ <code>46380</code> statt 24.12.2026</td><td>Die Rechnung stimmt. Nur das Format fehlt.</td><td>Format <strong>Datum</strong> einstellen</td></tr>
+          <tr><td>✘ <code>17.01.1900</code> statt 18</td><td>Die Rechnung stimmt. Calc zeigt die 18 als Datum.</td><td>Format <strong>Zahl</strong> einstellen</td></tr>
+          <tr><td><code>-7</code></td><td>Der Tag ist seit 7 Tagen vorbei. Oder du hast die zwei Zellen vertauscht.</td><td>Das spätere Datum steht vorn.</td></tr>
+          <tr><td>✘ Das Datum steht links in der Zelle.</td><td>Du hast zum Beispiel <code>2.3</code> getippt. Für Calc ist das Text.</td><td>Tag, Monat und Jahr tippen: <code>02.03.2027</code></td></tr>
+          <tr><td>✘ Gestern stimmte es, heute nicht mehr.</td><td>Das heutige Datum ist getippt. Es bleibt stehen.</td><td><code>=HEUTE()</code></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="wissen" id="reparieren">
+      <h3 class="sub">🔧 Das falsche Format reparieren</h3>
+      <ul>
+        <li>Du musst nichts neu rechnen. Klick die Zelle mit der <strong>rechten</strong> Maustaste an.</li>
+        <li>Wähl <strong>Zellen formatieren …</strong> und dort links <strong>Datum</strong> oder <strong>Zahl</strong>. Dann OK.</li>
+        <li>Willst du mehrere Zellen reparieren? Markiere sie vorher alle zusammen.</li>
+      </ul>
+    </div>
+    <div class="wissen" id="gut-zu-wissen">
+      <h3 class="sub">💡 Gut zu wissen</h3>
+      <ul>
+        <li><strong>Im Internet gekauft?</strong> Dann hast du meistens 14 Tage Zeit für den Widerruf. Du brauchst keinen Grund. Nur zurückschicken reicht aber nicht: Schreib dem Shop, dass du den Kauf widerrufst.</li>
+        <li>Ist der letzte Tag ein Samstag, Sonntag oder Feiertag, gilt der nächste Werktag.</li>
+        <li><strong>Im Laden gekauft?</strong> Dann gibt es dieses Recht nicht. Viele Läden tauschen trotzdem um. Frag vorher und heb den Kassenbon auf.</li>
+        <li><code>=HEUTE()</code> ändert sich jeden Tag. Auf einer Rechnung soll das Datum aber gleich bleiben. Dort tippst du es ein.</li>
+      </ul>
     </div>
   </section>
 
-  <section class="card" id="check">
+  <!-- 4 · Training -->
+  <section class="card" id="training" data-tab="Training" data-wait>
+    <h2><span class="step-no">4</span> Training <span class="chip">10 Min</span></h2>
+    <h3 class="sub">Teil 1: Die Klassenfahrt</h3>
+    <p class="lead">🚌 Die 9a fährt nach Hamburg. Vorher gibt es zwei Termine. Wie viele Tage sind es noch?</p>
+    <div id="calc2"></div>
+    <p class="fb" id="fb2" aria-live="polite"></p>
+    <div id="teil2" hidden>
+      <h3 class="sub">Teil 2: Datum oder Tage?</h3>
+      <div id="bau1"></div>
+    </div>
+  </section>
+
+  <!-- 5 · Kurz-Check -->
+  <section class="card" id="check" data-tab="Kurz-Check" data-wait>
     <h2><span class="step-no">5</span> Kurz-Check <span class="chip">3 Min</span></h2>
+    <p class="lead">Vier Fragen. Hast du es verstanden? Dann wartet das Minispiel.</p>
     <div id="quiz"></div>
   </section>
 
+  <!-- ★ · Belohnung -->
+  <section class="card" id="spiel" data-tab="Spiel">
+    <h2><span class="step-no">★</span> Minispiel <span class="chip">5 Min</span></h2>
+    <p class="lead">Geschafft! Du hast <strong>5 Minuten</strong> Spielzeit. Danach geht es in Calc weiter.</p>
+    <div id="spiel1"></div>
+  </section>
+  </div>
+
+  <!-- 6 · In Calc -->
+  <section class="card calc-block" id="ueben">
+    <h2><span class="step-no">6</span> Jetzt in LibreOffice Calc <span class="chip">40 Min</span></h2>
+    <p class="lead">Jede Aufgabe ist eine eigene Datei. Oben in der Datei steht <strong>✔ FERTIG!</strong>, wenn alles stimmt. Zeig es deiner Lehrkraft.</p>
+    <h3 class="sub"><span class="badge basis">Pflicht</span> Das machen alle</h3>
+    <div class="dl">
+      <a href="../downloads/w19-datum-1.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Aufgabe 1 · Wie lange noch bis zu den Ferien?</strong><small>w19-datum-1.ods</small></span>
+      </a>
+      <a class="sol" href="../downloads/w19-datum-1-LOESUNG.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Lösung</strong><small>Erst selbst probieren, dann vergleichen!</small></span>
+      </a>
+    </div>
+    <div class="dl">
+      <a href="../downloads/w19-datum-2.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Aufgabe 2 · Darf ich das noch zurückgeben?</strong><small>w19-datum-2.ods</small></span>
+      </a>
+      <a class="sol" href="../downloads/w19-datum-2-LOESUNG.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Lösung</strong><small>Erst selbst probieren, dann vergleichen!</small></span>
+      </a>
+    </div>
+    <h3 class="sub"><span class="badge plus">Plus</span> Nur wenn du mit Pflicht fertig bist</h3>
+    <div class="dl plus">
+      <a href="../downloads/w19-datum-3.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Aufgabe 3 · Rechtzeitig kündigen</strong><small>w19-datum-3.ods · neu: EDATUM</small></span>
+      </a>
+      <a class="sol" href="../downloads/w19-datum-3-LOESUNG.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Lösung</strong><small>Erst selbst probieren, dann vergleichen!</small></span>
+      </a>
+    </div>
+    <div class="frei-box" id="freiwillig">
+      <h3 class="frei-titel"><span class="badge expedition">Freiwillig</span> Für alle, die mehr wollen</h3>
+    <div class="dl frei">
+      <a href="../downloads/w19-datum-expedition.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>★ Expedition · Dein 10.000. Tag</strong><small>w19-datum-expedition.ods · neu: Wochentag und Alter</small></span>
+      </a>
+      <a class="sol" href="../downloads/w19-datum-expedition-LOESUNG.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Lösung</strong><small>Erst selbst probieren, dann vergleichen!</small></span>
+      </a>
+    </div>
+    </div>
+    <p class="note">🗓 Soll neben dem Datum auch der Wochentag stehen, z. B. „Mo, 01.03.“? Das zeigt das Modul <a href="04-zahlenformate.html">Eigene Zahlenformate</a>.</p>
+  </section>
+
+  <!-- Merke -->
   <section class="card merke print-keep" id="merke">
     <h2>Merke (Hefteintrag)</h2>
     <ul>
-      <li>Ein Datum ist für Calc eine Zahl – Tage seit dem 30.12.1899.</li>
-      <li>Datum eintippen: <code>24.12.2026</code> – Calc erkennt es selbst.</li>
-      <li><code>=HEUTE()</code> ist das heutige Datum. Tage bis zu einem Termin: <code>=B5-HEUTE()</code></li>
-      <li>Datum + Zahl = neues Datum: <code>=B5+14</code></li>
-      <li>Zahl statt Datum? Rechtsklick → Zellen formatieren … → Datum.</li>
+      <li>Ein Datum ist für Calc eine Zahl. Darum kann man damit rechnen.</li>
+      <li><code>=HEUTE()</code> zeigt immer den heutigen Tag.</li>
+      <li>Datum + Tage = neues Datum: <code>=B4+28</code></li>
+      <li>späteres Datum − früheres Datum = Anzahl der Tage: <code>=C4-$B$1</code></li>
+      <li>Später heißt größer: <code class="long">=WENN($B$1&gt;C4;"zu spät";"ok")</code></li>
+      <li>Falsche Anzeige? Rechtsklick → Zellen formatieren … → Datum oder Zahl.</li>
     </ul>
     <div class="btn-row"><button class="btn secondary" type="button" onclick="window.print()">🖨 Merke drucken</button></div>
   </section>
-
-  <nav class="pager" aria-label="Weiter">
-    <a href="../index.html#k9-wik">← Übersicht</a>
-    <a href="12-zaehlenwenn.html">ZÄHLENWENN →</a>
-  </nav>
 </main>
 
 <footer>
@@ -122,64 +249,206 @@
 
 <script>
 document.addEventListener("DOMContentLoaded", () => {
-  const { feedback, quiz } = window.Kurs;
+  const { feedback, kurzCheck } = window.Kurs;
   const T = (x) => (window.T ? window.T(x) : x);
+  /* Der heutige Tag als Calc-Zahl (Tage seit dem 30.12.1899). Animation und Training rechnen damit, so stimmen sie an jedem Tag. */
+  const jetzt = new Date();
+  const HEUTE = Math.round((Date.UTC(jetzt.getFullYear(), jetzt.getMonth(), jetzt.getDate()) - Date.UTC(1899, 11, 30)) / 86400000);
 
-  /* 1 · Vorhersage */
-  const fb1 = document.getElementById("fb1");
-  const calc1 = new MiniCalc(document.getElementById("calc1"), {
-    cols: 3, rows: 2, decimal: "comma", cells: { A1: "heute", B1: "Ferien", C1: "?", A2: "10.11.2026", B2: "24.12.2026" },
-    styles: { A1: "head", B1: "head", C1: "head" }, select: "B2",
-  });
+  /* ---------- 1 · Start: Wann ist der letzte Tag? ---------- */
+  const fb1 = document.getElementById("fb1"), calc1 = document.getElementById("calc1");
   const predict = document.getElementById("predict");
   predict.addEventListener("click", (ev) => {
     const b = ev.target.closest(".choice");
     if (!b || b.disabled) return;
     predict.querySelectorAll(".choice").forEach((x) => { x.disabled = true; });
-    predict.querySelector('[data-v="44"]').classList.add("right");
-    if (b.dataset.v !== "44") b.classList.add("wrong");
-    calc1.set("C2", "=B2-A2"); calc1.select("C2");
-    feedback(fb1, (b.dataset.v === "44" ? T("✔ Genau!") + " " : "") +
-      T("Datum minus Datum ergibt die <strong>Anzahl der Tage</strong> dazwischen: 44 Tage bis zu den Ferien."), b.dataset.v === "44" ? "ok" : "hint");
+    predict.querySelector('[data-v="2"]').classList.add("right");
+    const ok = b.dataset.v === "2";
+    if (!ok) b.classList.add("wrong");
+    calc1.hidden = false;
+    new MiniCalc(calc1, { cols: 2, rows: 3, editable: ["B1"], decimal: "comma", select: "B1",
+      cells: { A1: T("Paket ist da"), B1: "19.01.2027", A2: T("Frist in Tagen"), B2: 14, A3: T("letzter Tag"), B3: "=B1+B2" },
+      styles: { A1: "label", A2: "label", A3: "label", B1: "fix" }, formats: { B1: "date", B3: "date" } });
+    Register.done("problem");
+    feedback(fb1, (ok ? T("✔ Genau!") + " " : "") +
+      T("Mit den Fingern zählt man sich da leicht zum falschen Tag. Calc rechnet einfach <strong>Datum plus 14</strong> und weiß, wie lang jeder Monat ist.") + " " +
+      T("Probier es aus: Tipp unten in <code>B1</code> einen Monat später, <code>19.02.2027</code>, und drück Enter."), ok ? "ok" : "hint");
   });
 
-  /* 2 · Beispiel */
-  const fbBsp = document.getElementById("fbBsp");
-  const texts = {
-    B2: "<code>=HEUTE()</code> – das Datum von heute. Morgen steht hier automatisch ein anderes.",
-    B3: "<code>24.12.2026</code> – eingetippt. Hinter den Kulissen ist das die Zahl 46380.",
-    B4: "<code>=B3-B2</code> – so viele Tage noch bis Weihnachten.",
-    B5: "<code>=B3+14</code> – zwei Wochen nach Ferienbeginn.",
-  };
-  new MiniCalc(document.getElementById("calcBsp"), {
-    cols: 2, rows: 5, decimal: "comma",
-    cells: { A1: "", B1: "Wert", A2: "heute", B2: "=HEUTE()", A3: "Ferien", B3: "24.12.2026", A4: "Tage noch", B4: "=B3-B2", A5: "+ 2 Wochen", B5: "=B3+14" },
-    styles: { B1: "head", A2: "label", A3: "label", A4: "label", A5: "label" }, formats: { B2: "date", B3: "date", B5: "date" },
-    select: "B2", onSelect: (c, a) => { if (texts[a]) feedback(fbBsp, T(texts[a]), "info"); },
-  });
-  feedback(fbBsp, T(texts.B2), "info");
-
-  /* 3 · Labor */
-  const d = (c, a) => c.get(a);
-  Fragen(document.getElementById("calc2"), document.getElementById("fb2"), {
-    cols: 2, rows: 6, formats: { B4: "date" },
-    cells: { A1: "ausgeliehen", B1: "02.11.2026", A2: "zurück am", B2: "27.11.2026", A3: "Tage geliehen", A4: "Rückgabe (+28)", A5: "Tage bis Sommerferien", A6: "Sommerferien", B6: "02.08.2027" },
-    styles: { A1: "label", A2: "label", A3: "label", A4: "label", A5: "label", A6: "label", B1: "fix", B2: "fix", B6: "fix" },
-    tasks: [
-      { cell: "B3", q: "Wie viele Tage war das Buch ausgeliehen?", want: (c) => d(c, "B2") - d(c, "B1"), hint: () => T("Späteres Datum minus früheres: <code>=B2-B1</code>") },
-      { cell: "B4", q: "Wann muss es spätestens zurück sein? (28 Tage)", want: (c) => d(c, "B1") + 28, hint: () => T("<code>=B1+28</code>") },
-      { cell: "B5", q: "Wie viele Tage noch bis zu den Sommerferien (ab heute)?", fn: /(HEUTE|TODAY)\(\)/, fnName: "HEUTE()",
-        want: (c) => d(c, "B6") - Math.floor((Date.now() - Date.UTC(1899, 11, 30)) / 86400000), hint: () => T("<code>=B6-HEUTE()</code>") },
+  /* ---------- 3 · Erklär-Animation: Rückgabe in der Stadtbücherei ---------- */
+  Anim(document.getElementById("anim1"), {
+    calc: { cols: 5, rows: 6, decimal: "comma", select: "B1",
+      cells: { A1: "Heute:", A3: "Was?", B3: "ausgeliehen", C3: "zurück bis", D3: "Tage noch", E3: "Status",
+        A4: "Krimi", B4: HEUTE - 10, A5: "Comic", B5: HEUTE - 35, A6: "Spiel", B6: HEUTE - 28 },
+      styles: { A1: "label", A3: "head", B3: "head", C3: "head", D3: "head", E3: "head" },
+      formats: { B1: "code:TT.MM.JJJJ", B4: "code:TT.MM.JJJJ", B5: "code:TT.MM.JJJJ", B6: "code:TT.MM.JJJJ",
+        C4: "code:TT.MM.JJJJ", C5: "code:TT.MM.JJJJ", C6: "code:TT.MM.JJJJ" } },
+    intro: "Samira hilft in der Stadtbücherei. Alles darf man 28 Tage ausleihen. Wer muss etwas zurückbringen? Klick auf Start.",
+    steps: [
+      { say: "Zuerst der heutige Tag: <code>=HEUTE()</code>. Die Klammern bleiben leer. Morgen steht hier von allein der nächste Tag.",
+        run: async (h) => { await h.type("B1", "=HEUTE()"); h.mark(["B1"]); } },
+      { say: "Schau hinter die Kulissen: Samira stellt das Format auf Zahl. Für Calc ist heute nur eine <strong>Zahl</strong>. Calc zählt alle Tage seit dem 30.12.1899.",
+        run: async (h) => { h.select("B1"); await h.wait(300); await h.format(["B1"], "0"); h.mark(["B1"]); } },
+      { say: "Mit dem Format Datum sieht die Zahl wieder aus wie ein Tag. Der Wert ist gleich geblieben.",
+        run: async (h) => { await h.format(["B1"], "TT.MM.JJJJ"); } },
+      { say: "<strong>Bis wann?</strong> Der Krimi darf 28 Tage weg sein. Datum plus 28 – fertig ist der letzte Tag.",
+        run: async (h) => { await h.type("C4", "=B4+28"); h.mark(["B4", "C4"]); } },
+      { say: "Nach unten ziehen. Jede Zeile nimmt ihr eigenes Datum.",
+        run: async (h) => { await h.fill("C4", ["C5", "C6"]); } },
+      { say: "<strong>Wie lange noch?</strong> Letzter Tag minus heute. Heute steht nur in B1, darum <code>$B$1</code>.",
+        run: async (h) => { await h.type("D4", "=C4-$B$1"); h.mark(["C4", "B1"]); } },
+      { say: "Hoppla: So sieht es aus, wenn die Zelle das falsche Format hat. Ein Tag im Jahr 1900? Das ist die 18, nur als Datum gezeigt.", knopf: "✎ Reparieren ▶",
+        run: async (h) => { await h.format(["D4"], "TT.MM.JJJJ"); h.mark(["D4"]); } },
+      { say: "Rechtsklick → Zellen formatieren … → Zahl. Schon steht die 18 wieder da. Die Formel war die ganze Zeit richtig.",
+        run: async (h) => { await h.format(["D4"], "0"); } },
+      { say: "Nach unten ziehen. <strong>-7</strong> heißt: Der Comic ist seit 7 Tagen zu spät. <strong>0</strong> heißt: Heute ist der letzte Tag.",
+        run: async (h) => { await h.fill("D4", ["D5", "D6"]); h.mark(["D5", "D6"]); } },
+      { say: "<strong>Zu spät?</strong> Später heißt für Calc: größer. Ist heute größer als der letzte Tag? Dann ist es zu spät.",
+        run: async (h) => { await h.type("E4", "=WENN($B$1>C4;\"zu spät\";\"ok\")"); await h.fill("E4", ["E5", "E6"]); } },
+      { say: "Das Spiel ist noch ok: Am letzten Tag darf man es noch zurückbringen. Darum steht in der Formel <code>&gt;</code> und nicht <code>&gt;=</code>.",
+        run: async (h) => { h.select("E6"); h.zeileMark(">"); h.mark(["D6", "E6"]); await h.wait(300); } },
+      { say: "Und wie sieht das Blatt in 20 Tagen aus? Samira probiert <code>=HEUTE()+20</code>. Alles rechnet neu: Jetzt sind alle drei zu spät. 🎉",
+        run: async (h) => { await h.type("B1", "=HEUTE()+20"); h.flash(["D4", "D5", "D6", "E4", "E5", "E6"]); } },
     ],
-    done: "🏆 Du rechnest mit Daten! 25 Tage geliehen, Rückgabe am 30.11.2026.",
+    onDone: () => Register.done("erklaerung"),
   });
 
-  quiz(document.getElementById("quiz"), [
-    { q: "Was ist ein Datum für Calc?", options: ["Ein Text", "Eine Zahl (Tage seit 1899)", "Eine Formel"], right: 1, why: "Darum kann man Daten addieren und abziehen." },
-    { q: "In B5 steht der Ferienbeginn. Wie viele Tage noch?", options: ["<code>=B5-HEUTE()</code>", "<code>=HEUTE()-B5</code>", "<code>=B5+HEUTE()</code>"], right: 0, why: "Späteres Datum minus heute = Tage, die noch fehlen." },
-    { q: "Was zeigt <code>=A2+7</code>, wenn in A2 Montag, der 11.01.2027 steht?", options: ["18.01.2027", "11.01.2034", "#WERT!"], right: 0, why: "Plus 7 Tage – eine Woche später, wieder ein Montag." },
-    { q: "Calc zeigt 46380 statt eines Datums. Was tun?", options: ["Neu tippen", "Als Datum formatieren", "Löschen"], right: 1, why: "Die Zahl stimmt – nur das Format fehlt." },
-  ]);
+  /* ---------- 4 · Training, Teil 1: Klassenfahrt (Abfahrt immer an einem Montag in der Zukunft) ---------- */
+  let abfahrt = HEUTE + 45;
+  while (abfahrt % 7 !== 2) abfahrt += 1;            // Calc-Zahl mod 7: 2 = Montag
+  const weg = "Hier fehlt das <code>$</code>: Beim Ziehen ist B1 nach unten gerutscht. Klick C4 an, schreib <code>$B$1</code> und zieh noch einmal.";
+  const tage = (r, q) => ({ cell: "C" + r, q, want: (c) => c.get("B" + r) - HEUTE,
+    fehler: (c, code) => (code === "#WERT!" ? T(weg) : null),
+    hint: (c, v) => {
+      if (typeof c.get("B1") !== "number") return T("Zuerst braucht B1 das Datum von heute: <code>=HEUTE()</code>");
+      if (v === HEUTE - c.get("B" + r)) return T("Andersherum: Das spätere Datum steht vorn, dann kommt minus heute.");
+      if (r > 4 && v === c.get("B" + r)) return T(weg);
+      return T("Rechne: Termin minus heute. Der Termin steht in Spalte B in derselben Zeile.");
+    } });
+  Fragen(document.getElementById("calc2"), document.getElementById("fb2"), {
+    cols: 3, rows: 7, drag: true, select: "B1",
+    cells: { A1: "Heute:", A3: "Was?", B3: "Termin", C3: "Tage noch", A4: "Zettel abgeben", B4: abfahrt - 35, A5: "Geld überweisen", B5: abfahrt - 14,
+      A6: "Abfahrt", B6: abfahrt, A7: "Rückfahrt" },
+    styles: { A1: "label", A3: "head", B3: "head", C3: "head", B4: "fix", B5: "fix", B6: "fix" },
+    formats: { B1: "date", B4: "date", B5: "date", B6: "date", B7: "date" },
+    tasks: [
+      { cell: "B1", q: "der heutige Tag – mit einer Funktion", fn: /^=(HEUTE|TODAY)\(\)$/, fnName: "HEUTE()", want: () => HEUTE,
+        fehler: (c, code) => (code === "#NAME?" ? T("Fast! Die Klammern gehören dazu, auch wenn sie leer sind: <code>=HEUTE()</code>") : null) },
+      tage(4, "Tage noch, bis der Zettel abgegeben sein muss"),
+      tage(5, "Tage noch bis zum Überweisen – C4 nach unten ziehen"),
+      tage(6, "Tage noch bis zur Abfahrt – weiter nach unten ziehen"),
+      { cell: "B7", q: "der Tag der Rückfahrt: Die Fahrt dauert 5 Tage, von Montag bis Freitag", want: (c) => c.get("B6") + 4,
+        hint: (c, v) => (v === c.get("B6") + 5
+          ? T("Das wäre ein Samstag. Der Tag der Abfahrt zählt schon mit. Wie viele Tage kommen danach noch dazu?")
+          : T("Rechne: Abfahrt plus Tage. Von Montag bis Freitag – wie viele Tage kommen dazu?")) },
+    ],
+    done: "🏆 Alles geplant! Morgen zeigt die Tabelle von allein einen Tag weniger. Weiter mit Teil 2 ↓",
+    onDone: () => {
+      const t2 = document.getElementById("teil2");
+      if (t2.hidden) { t2.hidden = false; t2.scrollIntoView({ behavior: "smooth", block: "start" }); }
+    },
+  });
+
+  /* ---------- 4 · Training, Teil 2: Was kommt heraus? ---------- */
+  Bausteine.sortieren(document.getElementById("bau1"), {
+    aufgabe: "In A1 steht der Beginn vom Praktikum, in A2 das Ende. Was kommt bei jeder Formel heraus? Zieh die Karten an ihren Platz. Oder klick zuerst die Karte an, dann den Platz.",
+    koerbe: ["ein Datum", "eine Anzahl Tage", "ergibt keinen Sinn"],
+    karten: [
+      { text: "<code>=A1+7</code>", korb: 0, tipp: "Eine Woche nach dem Beginn: Ist das ein Tag oder eine Anzahl?" },
+      { text: "<code>=A2-A1</code>", korb: 1, tipp: "Datum minus Datum: Was liegt dazwischen?" },
+      { text: "<code>=HEUTE()</code>", korb: 0, tipp: "Welcher Tag ist heute?" },
+      { text: "<code>=A1-HEUTE()</code>", korb: 1, tipp: "Wie lange dauert es noch?" },
+      { text: "<code>=A1+A2</code>", korb: 2, tipp: "Kann man den 1. März und den 5. März zusammenzählen?" },
+      { text: "<code>=A1-14</code>", korb: 0, tipp: "Zwei Wochen vor dem Beginn: Ist das ein Tag oder eine Anzahl?" },
+      { text: "<code>=HEUTE()*2</code>", korb: 2, tipp: "Zweimal heute – was soll das sein?" },
+    ],
+    ok: "✔ Richtig! Datum plus oder minus Tage ergibt ein Datum. Datum minus Datum ergibt Tage.",
+    onDone: () => Register.done("training"),
+  });
+
+  /* ---------- 5 · Kurz-Check ---------- */
+  const fragen = [
+    { q: "Was ist ein Datum für Calc?",
+      options: ["eine Zahl", "ein Text", "eine Formel"], right: 0,
+      why: "Calc zählt die Tage. Darum kann man mit einem Datum rechnen.",
+      miss: [null, "Mit Text könnte Calc nicht rechnen.", "Eine Formel fängt immer mit = an."] },
+    { q: "In B1 steht <code>=HEUTE()</code>. Du öffnest die Datei morgen wieder. Was zeigt B1?",
+      options: ["das Datum von morgen", "das Datum von heute", "nichts"], right: 0,
+      why: "HEUTE() nimmt immer den Tag, an dem die Datei offen ist.",
+      miss: [null, "So wäre es, wenn du das Datum tippst.", "Eine Formel verschwindet nicht."] },
+    { q: "In B2 steht der Tag, an dem ein Paket kam. Welche Formel zeigt den letzten Tag der Frist von 14 Tagen?",
+      options: ["<code>=B2+14</code>", "<code>=B2-14</code>", "<code>=B2*14</code>"], right: 0,
+      why: "Datum plus Tage ergibt ein neues Datum, hier zwei Wochen später.",
+      miss: [null, "Mit Minus landest du zwei Wochen vorher.", "14-mal ein Datum ergibt keinen Sinn."] },
+    { q: "In B5 steht der erste Ferientag. Wie viele Tage sind es noch?",
+      options: ["<code>=B5-HEUTE()</code>", "<code>=HEUTE()-B5</code>", "<code>=B5+HEUTE()</code>"], right: 0,
+      why: "Das spätere Datum steht vorn, dann kommt minus heute.",
+      miss: [null, "Dann bekommst du eine Zahl mit Minus davor.", "Datum plus Datum ergibt keinen Sinn."] },
+    { q: "Du rechnest mit einem Datum und Calc zeigt <code>46380</code>. Was machst du?",
+      options: ["Ich stelle das Format auf Datum.", "Ich lösche die Formel.", "Ich tippe das Datum von Hand."], right: 0,
+      why: "Die Rechnung stimmt. Calc zeigt nur die Zahl statt des Datums.",
+      miss: [null, "Die Formel ist richtig. Schau auf das Format.", "Dann rechnet Calc nicht mehr mit."] },
+    { q: "Du willst wissen, wie viele Tage es noch sind. Calc zeigt <code>17.01.1900</code>. Was ist los?",
+      options: ["Die Zelle hat das Format Datum. Ich brauche Zahl.", "Calc rechnet falsch.", "Der Termin war im Jahr 1900."], right: 0,
+      why: "Dahinter steckt die 18. Mit dem Format Zahl siehst du sie.",
+      miss: [null, "Die Rechnung stimmt. Nur die Anzeige passt nicht.", "1900 steht da, weil Calc ab dem 30.12.1899 zählt."] },
+    { q: "In D4 stehen die Tage bis zur Rückgabe. Dort steht <code>-3</code>. Was heißt das?",
+      options: ["Es ist seit 3 Tagen zu spät.", "Es sind noch 3 Tage Zeit.", "Die Formel ist kaputt."], right: 0,
+      why: "Der letzte Tag liegt 3 Tage vor heute.",
+      miss: [null, "Achte auf das Minus vor der 3.", "Die Formel rechnet richtig. Das Minus sagt dir etwas."] },
+    { q: "In B1 steht heute, in C4 der letzte Tag. Am letzten Tag geht es noch. Welche Frage gehört ins WENN für „zu spät“?",
+      options: ["<code>$B$1&gt;C4</code>", "<code>$B$1&gt;=C4</code>", "<code>$B$1&lt;C4</code>"], right: 0,
+      why: "Zu spät ist es erst, wenn heute größer ist als der letzte Tag.",
+      miss: [null, "Mit = wäre es schon am letzten Tag zu spät.", "Das fragt: Ist heute vor dem letzten Tag? Dann ist es noch nicht zu spät."] },
+    { q: "Ein Praktikum geht von Montag bis Freitag. In A1 steht der Montag, in A2 der Freitag. Wie viele Tage dauert es?",
+      options: ["<code>=A2-A1+1</code>", "<code>=A2-A1</code>", "<code>=A2+A1</code>"], right: 0,
+      why: "Freitag minus Montag ist 4. Der erste Tag zählt aber mit, also plus 1.",
+      miss: [null, "Das ergibt 4. Zähl nach: Mo, Di, Mi, Do, Fr.", "Datum plus Datum ergibt keinen Sinn."] },
+    { q: "Emre hat Schuhe im Internet gekauft. Er will sie nicht behalten. Was muss er in den 14 Tagen tun?",
+      options: ["dem Shop schreiben, dass er den Kauf widerruft", "nur warten, bis der Shop fragt", "beweisen, dass die Schuhe kaputt sind"], right: 0,
+      why: "Er braucht keinen Grund. Aber der Shop muss es rechtzeitig erfahren.",
+      miss: [null, "Der Shop fragt nicht. Dann ist die Frist vorbei.", "Einen Grund braucht er beim Widerruf nicht."] },
+    { q: "Auf einer Rechnung soll immer das gleiche Datum stehen. Was nimmst du?",
+      options: ["Ich tippe das Datum.", "<code>=HEUTE()</code>", "<code>=HEUTE()+1</code>"], right: 0,
+      why: "Ein getipptes Datum bleibt stehen. HEUTE() würde sich jeden Tag ändern.",
+      miss: [null, "Dann steht morgen ein anderes Datum auf der Rechnung.", "Auch das ändert sich jeden Tag."] },
+    { q: "In A2 steht Montag, der 11.01.2027. Was zeigt <code>=A2+7</code>?",
+      options: ["Montag, den 18.01.2027", "Sonntag, den 17.01.2027", "den 11.08.2027"], right: 0,
+      why: "Plus 7 ist genau eine Woche später, also wieder ein Montag.",
+      miss: [null, "Zähl nach: 11 plus 7.", "Calc zählt Tage dazu, keine Monate."] },
+  ];
+  kurzCheck(document.getElementById("quiz"), fragen, { onDone: () => Register.done("check") });
+  Spiel(document.getElementById("spiel1"), { key: "w19", minuten: 5, nachfuellen: "check", after: "ueben", fragen });
+});
+</script>
+<script>
+/* 2 · Weißt du noch? – $ als Anker (8.5), WENN (9.3), Grenze mit oder ohne = (9.5) */
+document.addEventListener("DOMContentLoaded", () => {
+  Wdh(document.getElementById("wdh-box"), [
+    { type: "tippen", from: "aus Klasse 8", href: "../k8/05-absolute-bezuege.html",
+      q: "Alle sparen auf das gleiche Ziel in B1. Wie viel fehlt noch? Rechne in B4: Ziel minus gespart. Die Formel soll man nach unten ziehen können.",
+      table: { cols: 2, rows: 5, cells: { A1: "Ziel", B1: 300, A3: "gespart", B3: "fehlt noch", A4: 120, A5: 210 },
+        styles: { A1: "label", B1: "fix", A3: "head", B3: "head" }, formats: { A4: "eur", A5: "eur", B1: "eur", B4: "eur", B5: "eur" } },
+      cell: "B4", solution: "=$B$1-A4", check: Wdh.checks.dollar({ fix: "B1", move: "A4", value: 180 }),
+      why: "<code>=$B$1-A4</code> – das Ziel in B1 bleibt fest, A4 wandert beim Ziehen mit." },
+    { type: "tippen", from: "aus Klasse 9", href: "../k9/03-wenn.html",
+      q: "In A2 steht der Kontostand. Ist er kleiner als 0, soll in B2 <strong>Minus</strong> stehen, sonst <strong>ok</strong>.",
+      table: { cols: 2, rows: 2, cells: { A1: "Konto", B1: "Status", A2: -5 }, styles: { A1: "head", B1: "head", A2: "fix" }, formats: { A2: "eur" } },
+      cell: "B2", solution: "=WENN(A2<0;\"Minus\";\"ok\")",
+      check: Wdh.checks.wenn({ cell: "A2", at: "B2", cases: [[-5, "Minus"], [20, "ok"], [0, "ok"]], edge: [0, "Bei genau 0 € ist das Konto noch nicht im Minus. Nimm <code>&lt;</code> ohne =."] }),
+      why: "<code>=WENN(A2&lt;0;\"Minus\";\"ok\")</code> – Frage; Dann; Sonst." },
+    { type: "wahl", from: "aus Klasse 9", href: "../k9/05-wenn-grenzen.html",
+      q: "Ein Film ist ab 12 Jahren. Das Alter steht in A2. Deniz ist genau 12. Mit welcher Frage darf er rein?",
+      options: ["<code>A2&gt;=12</code>", "<code>A2&gt;12</code>", "<code>A2&lt;12</code>"], right: 0,
+      why: "Mit = gehört die 12 selbst dazu. Ohne = beginnt es erst bei 13.",
+      miss: [null, "12 ist nicht größer als 12. Deniz müsste draußen bleiben.", "Das fragt nach allen, die jünger als 12 sind."] },
+  ], { onDone: () => Register.done("wdh") });
+});
+</script>
+<script>
+/* Register erst bauen, wenn alle Übungen fertig aufgebaut sind */
+document.addEventListener("DOMContentLoaded", () => {
+  Register(document.getElementById("lernen"), { key: "w19", after: "ueben", nr: "WiK" });
 });
 </script>
 </body>
