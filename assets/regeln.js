@@ -171,7 +171,7 @@
     function liste() {
       box.className = "dlg";
       box.innerHTML = `<div class="dlg-title">${T("Bedingte Formatierung verwalten")}</div>
-        <div class="vw-liste"><div class="vw-kopf"><span>${T("Bereich")}</span><span>${T("Erste Bedingung")}</span></div></div>
+        <div class="vw-liste" dir="ltr"><div class="vw-kopf"><span>${T("Bereich")}</span><span>${T("Erste Bedingung")}</span></div></div>
         <div class="dlg-btns">${knopf("vw-neu", "Hinzufügen …")}${knopf("vw-edit", "Bearbeiten …")}${knopf("vw-weg", "Entfernen")}
         <button type="button" class="btn vw-ok">OK</button></div>`;
       const l = box.querySelector(".vw-liste");
@@ -180,7 +180,7 @@
         b.type = "button";
         b.className = "vw-zeile";
         b.setAttribute("aria-pressed", String(i === wahl));
-        b.innerHTML = `<span dir="ltr">${e.range}</span><span>${satz(e.rules[0])}</span>`;
+        b.innerHTML = `<span>${e.range}</span><span>${satz(e.rules[0])}</span>`;
         b.addEventListener("click", () => { wahl = i; l.querySelectorAll(".vw-zeile").forEach((x, k) => x.setAttribute("aria-pressed", String(k === i))); });
         l.appendChild(b);
       });
