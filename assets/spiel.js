@@ -7,7 +7,9 @@
    Eingebaut: „Zellen-Sprint“ (hier), „Schiffe versenken“ (spiel-schiffe.js), „Sudoku“ (spiel-sudoku.js),
    „Zahlen verschmelzen“ (spiel-verschmelzen.js).
    Zellen-Sprint: Die gelbe Zelle rennt über das Tabellenblatt, springt über Fehlermeldungen und sammelt ✔.
-   Ohne Ton. Das Tempo steigt nur bis zu einer Obergrenze (schnelles Gitter flimmert auf Schulbildschirmen).
+   Zwei Stufen (Schülerwunsch, 22.12.2026): „Normal“ mit Tempo-Obergrenze, „Turbo“ wird wie in der ersten Fassung immer schneller.
+   Ohne Ton. Schnell laufende Gitterlinien flimmern auf Schulbildschirmen (tat Schülern in den Augen weh): Darum hat Normal
+   eine Obergrenze, und in Turbo verschwinden die senkrechten Linien und Spaltenbuchstaben bei hohem Tempo.
    Ist die Zeit um, gibt es neue Zeit nur, wenn man den Lernblock noch einmal durcharbeitet:
    „Lernblock neu starten“ setzt das Register zurück; ist der Kurz-Check wieder geschafft, ist die Zeit wieder voll.
    Rettung: Sind alle Leben weg, darf man sich bis zu zweimal pro Runde mit einer Frage aus api.fragen
@@ -24,7 +26,10 @@
     const store = window.Kurs.store;
     const ab = [];   // Aufräumen beim Wechsel zu einem anderen Spiel
     const on = (t, e, f, o) => { t.addEventListener(e, f, o); ab.push(() => t.removeEventListener(e, f, o)); };
-    let best = +(store.get("spiel:rekord") || 0);
+    const REKORD = { normal: "spiel:rekord", turbo: "spiel:rekord:sprint-turbo" };
+    const NAME = { normal: "Normal", turbo: "Turbo" };
+    const rekordVon = (s) => +(store.get(REKORD[s]) || 0);
+    let stufe = "normal", best = rekordVon(stufe);
 
     el.innerHTML =
       '<div class="spiel-top"><span class="spiel-leben"></span><span class="spiel-punkte"></span><span class="spiel-rekord"></span></div>' +
@@ -49,6 +54,8 @@
     // Tempo: in 20 s auf 330, danach langsam weiter bis 400 (nach gut einer Minute).
     // Obergrenze, weil das Gitter sonst flimmert; Schüler fanden 330 als Ende zu langweilig (12/2026).
     const TEMPO = 210, TEMPO_MITTE = 330, TEMPO_MAX = 400;
+    // Turbo: alle Sekunden 6 schneller, ohne Ende. Zwischen 330 und 420 blenden die laufenden Linien aus.
+    const linien = () => (stufe === "turbo" ? Math.max(0, Math.min(1, (420 - speed) / 90)) : 1);
     let stapel = [];   // gemischte Fragen; erst wenn alle dran waren, kommt eine Frage wieder
     const mische = (a) => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 
@@ -75,13 +82,13 @@
       lebenEl.textContent = "❤".repeat(leben) + "♡".repeat(LEBEN - leben);
       lebenEl.title = T("Leben");
       punkteEl.textContent = T("Punkte") + ": " + Math.floor(score);
-      rekordEl.textContent = "🏆 " + T("Rekord") + ": " + best;
+      rekordEl.textContent = "🏆 " + T("Rekord") + " " + T(NAME[stufe]) + ": " + best;
     }
 
     // Bestwert merken (seitenweit, über alle Lektionen)
     function merke() {
       const s = Math.floor(score);
-      if (s > best) { best = s; store.set("spiel:rekord", String(best)); return true; }
+      if (s > best) { best = s; store.set(REKORD[stufe], String(best)); return true; }
       return false;
     }
     const bestwert = () => `<p>🏆 ${T("Dein Bestwert")}: <strong>${best}</strong></p>`;
@@ -92,15 +99,23 @@
     const SPERRE = 1200;
     function zeige(html) { over.innerHTML = html; over.hidden = !html; feld.classList.remove("frage"); gezeigt = performance.now(); }
 
+    // Am Handy ist das Spielfeld zu flach für die Stufen-Knöpfe: dann wächst das Feld mit (wie bei der Rettungsfrage)
+    function passt() { if (over.scrollHeight > feld.clientHeight + 1) feld.classList.add("frage"); }
+
     function startScreen() {
       mode = "start";
       reset();
       zeige(`<p class="spiel-titel">${T("Zellen-Sprint")}</p><p>${T("Spring über die Fehler, sammle die ✔!")}</p>` +
-        `<button type="button" class="btn spiel-go">▶ ${T("Los!")}</button>`);
+        `<p>${T("Welche Stufe?")}</p>` +
+        `<div class="spiel-stufen"><button type="button" class="btn spiel-go" data-s="normal">▶ ${T("Normal")}</button>` +
+        `<button type="button" class="btn spiel-go" data-s="turbo">🔥 ${T("Turbo")} · ${T("wird immer schneller")}</button></div>` +
+        `<p class="spiel-klein">🏆 ${T("Rekord")} ${T("Normal")}: ${rekordVon("normal") || "–"} · ${T("Turbo")}: ${rekordVon("turbo") || "–"}</p>`);
+      passt();
     }
 
-    function run() {
+    function run(s = stufe) {
       if (api.uhr.rest() <= 0) return;
+      stufe = s; best = rekordVon(s);
       reset();
       mode = "run";
       zeige("");
@@ -115,7 +130,10 @@
       hud();
       zeige(vorher + `<p class="spiel-titel">${rekord ? "🏆 " + T("Neuer Rekord!") : T("Alle Leben weg!")}</p>` +
         `<p>${T("Punkte")}: <strong>${s}</strong></p>` + (rekord ? "" : bestwert()) +
-        `<button type="button" class="btn spiel-go">↺ ${T("Nochmal")}</button>`);
+        `<div class="spiel-stufen"><button type="button" class="btn spiel-go" data-s="${stufe}">↺ ${T("Nochmal")} · ${T(NAME[stufe])}</button>` +
+        (stufe === "normal" ? `<button type="button" class="btn secondary spiel-go" data-s="turbo">🔥 ${T("Turbo")}</button>`
+          : `<button type="button" class="btn secondary spiel-go" data-s="normal">${T("Normal")}</button>`) + "</div>");
+      passt();
     }
 
     // Rettungsfrage: Timer steht still (die Schleife läuft nicht), Antworten in neuer Reihenfolge
@@ -184,7 +202,7 @@
 
       if (!api.uhr.verbrauche(dt)) { draw(); return; }   // Zeit um: die Auswahl übernimmt
 
-      speed = Math.min(TEMPO_MAX, speed + dt * (speed < TEMPO_MITTE ? 6 : 1.5));
+      speed = stufe === "turbo" ? speed + dt * 6 : Math.min(TEMPO_MAX, speed + dt * (speed < TEMPO_MITTE ? 6 : 1.5));
       dist += speed * dt;
       score += speed * dt / 20;
       scroll = (scroll + speed * dt) % COL;
@@ -229,18 +247,25 @@
       // Tabellenblatt
       ctx.fillStyle = "#ffffff"; ctx.fillRect(0, 0, W, H);
       ctx.strokeStyle = "#dfe5ec"; ctx.lineWidth = 1;
-      for (let x = -scroll; x < W; x += COL) { ctx.beginPath(); ctx.moveTo(x, 0); ctx.lineTo(x, GROUND); ctx.stroke(); }
+      const sicht = linien();
+      ctx.globalAlpha = sicht;
+      if (sicht) for (let x = -scroll; x < W; x += COL) { ctx.beginPath(); ctx.moveTo(x, 0); ctx.lineTo(x, GROUND); ctx.stroke(); }
+      ctx.globalAlpha = 1;
       for (let y = ROW; y < GROUND; y += ROW) { ctx.beginPath(); ctx.moveTo(0, y); ctx.lineTo(W, y); ctx.stroke(); }
       // Spaltenköpfe A, B, C … laufen mit
       ctx.fillStyle = "#e8eef6"; ctx.fillRect(0, 0, W, ROW);
       ctx.fillStyle = "#5a6573"; ctx.font = "bold 12px system-ui, sans-serif"; ctx.textAlign = "center"; ctx.textBaseline = "middle";
       const first = Math.floor((dist - scroll + 0.0001) / COL);
-      for (let k = 0, x = -scroll; x < W; k++, x += COL) {
+      ctx.globalAlpha = sicht;
+      if (sicht) for (let k = 0, x = -scroll; x < W; k++, x += COL) {
         const n = first + k;
         let s = "", m = n;
         do { s = String.fromCharCode(65 + (m % 26)) + s; m = Math.floor(m / 26) - 1; } while (m >= 0);
         ctx.fillText(s, x + COL / 2, ROW / 2);
       }
+      ctx.globalAlpha = 1 - sicht;   // statt der Buchstaben: eine ruhige Tempo-Anzeige
+      if (sicht < 1) ctx.fillText(T("Tempo") + " " + (Math.floor(speed / TEMPO * 10) / 10).toFixed(1).replace(".", ",") + "×", W / 2, ROW / 2);
+      ctx.globalAlpha = 1;
       // Boden
       ctx.fillStyle = "#16324f"; ctx.fillRect(0, GROUND, W, H - GROUND);
       ctx.fillStyle = "#9cc3ef"; ctx.font = "12px system-ui, sans-serif"; ctx.textAlign = "left";
@@ -296,12 +321,13 @@
       if (ev.repeat) return;
       {
         if (mode === "run") { holding = true; jump(); ev.preventDefault(); }
-        else if (mode === "start" || mode === "dead") { const b = over.querySelector(".spiel-go"); if (b && document.activeElement !== b) { ev.preventDefault(); run(); } }
+        else if (mode === "start" || mode === "dead") { const b = over.querySelector(".spiel-go"); if (b) { ev.preventDefault(); run(); } }
       }
     });
     on(document, "keyup", (ev) => { if (ev.key === " " || ev.key === "ArrowUp") holding = false; });
     on(over, "click", (ev) => {
-      if (ev.target.closest(".spiel-go")) run();
+      const go = ev.target.closest(".spiel-go");
+      if (go) { if (mode === "start" || performance.now() - gezeigt > 500) run(go.dataset.s); }   // nach einem Treffer nicht aus Versehen die Stufe wechseln
       else if (ev.target.closest(".spiel-antwort") && mode === "frage") antwort(+ev.target.closest(".spiel-antwort").dataset.k);
       else if (ev.target.closest(".spiel-nein") && mode === "frage") crash();
       else if (ev.target.closest(".spiel-weiter") && mode === "weiter") weiter();

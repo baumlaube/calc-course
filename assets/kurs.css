@@ -647,7 +647,7 @@ details.woerter td { text-align: start; }
 .sd { display: flex; flex-direction: column; align-items: flex-start; gap: 8px; }
 .sd-namen label { display: inline-flex; align-items: center; gap: 6px; font-weight: 700; }
 .sd-name { width: 4.5em; font: inherit; font-weight: 700; text-transform: uppercase; padding: 4px 8px; border: 2px solid var(--input-line); background: var(--input-bg); color: var(--text); border-radius: 6px; }
-.sd-wahl { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin-top: 4px; }
+.sd-wahl, .spiel-stufen { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin-top: 4px; }
 .sd-brett { border-collapse: collapse; font-variant-numeric: tabular-nums; user-select: none; -webkit-user-select: none; outline: none; }
 .sd-brett:focus-visible { box-shadow: 0 0 0 3px var(--plus); }
 .sd-brett th, .vs-brett th { background: #e8eef6; color: #5a6573; font-size: .8rem; font-weight: 700; height: 26px; min-width: 26px; border: 1px solid #c9d2dd; }
