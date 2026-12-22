@@ -330,10 +330,11 @@ document.addEventListener("DOMContentLoaded", () => {
     ],
     onDone: () => { uebung.hidden = false; },
   });
+  const farben = [{ v: "bad", label: "rot" }, { v: "neutral", label: "gelb" }, { v: "good", label: "grün" }];
   Bausteine.folge(uebung, [
     (box) => Bausteine.sortieren(box, {
       aufgabe: "Die Ampel hat drei Bedingungen:<br>1. kleiner als 20 % → rot<br>2. kleiner als 50 % → gelb<br>3. größer oder gleich 50 % → grün<br>Welche Farbe bekommt die Energie? <span class='bs-wie'>Zieh jede Karte an ihren Platz. Oder klick zuerst die Karte an, dann den Platz.</span>",
-      koerbe: [["bad", "rot"], ["neutral", "gelb"], ["good", "grün"]].map(([v, farbe]) => `<span class="bs-farbe cf-${v}">${T(farbe)}</span>`),
+      koerbe: farben.map((k) => `<span class="bs-farbe cf-${k.v}">${T(k.label)}</span>`),
       karten: [
         { text: "8 %", korb: 0, tipp: "8 % ist kleiner als 20 %. Bedingung 1 passt." },
         { text: "19 %", korb: 0, tipp: "19 % ist kleiner als 20 %. Bedingung 1 passt." },
