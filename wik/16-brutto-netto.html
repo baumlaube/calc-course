@@ -443,7 +443,7 @@ document.addEventListener("DOMContentLoaded", () => {
     { q: "Alle Abzüge zusammen stehen in B9: 21,15 %. Das Brutto steht in B2. Welche Formel gibt direkt das Netto?",
       options: ["<code>=B2*(1-B9)</code>", "<code>=B2-B9</code>", "<code>=B2*B9</code>"], right: 0,
       why: "1 steht für 100 %. 100 % − 21,15 % = 78,85 % bleiben.",
-      miss: [null, "Dann ziehst du nur 0,21 € ab. Der Satz gehört erst mal das Brutto.", "Das sind die Abzüge, nicht das Netto."] },
+      miss: [null, "Dann ziehst du nur 0,21 € ab. Rechne erst 1 − Satz, dann mal Brutto.", "Das sind die Abzüge, nicht das Netto."] },
     { q: "Wofür steht die 1 in <code>=B2*(1-B9)</code>?",
       options: ["für 100 %, also das ganze Brutto", "für 1 €", "für den ersten Monat"], right: 0,
       why: "100 % sind für Calc die Zahl 1.",
