@@ -288,9 +288,9 @@ document.addEventListener("DOMContentLoaded", () => {
     if (!ok) b.classList.add("wrong");
     calc1.hidden = false;
     new MiniCalc(calc1, { cols: 4, rows: 5, editable: [], decimal: "comma", select: "D5",
-      cells: { A1: "", B1: "Monate", C1: "Preis", D1: "Kosten",
-        A2: "am Anfang", B2: 6, C2: 4.99, D2: "=B2*C2", A3: "danach", B3: 18, C3: 19.99, D3: "=B3*C3",
-        A4: "Anschluss", D4: 39.99, A5: "zusammen", D5: "=D2+D3+D4" },
+      cells: { A1: "", B1: T("Monate"), C1: T("Preis"), D1: T("Kosten"),
+        A2: T("am Anfang"), B2: 6, C2: 4.99, D2: "=B2*C2", A3: T("danach"), B3: 18, C3: 19.99, D3: "=B3*C3",
+        A4: T("Anschluss"), D4: 39.99, A5: T("zusammen"), D5: "=D2+D3+D4" },
       styles: { A1: "head", B1: "head", C1: "head", D1: "head", A2: "label", A3: "label", A4: "label", A5: "label" },
       formats: { C: "eur", D: "eur" } });
     Register.done("problem");
