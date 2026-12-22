@@ -82,7 +82,7 @@
  "Erst eine Formel in C3 eintippen!": "اول یک فرمول در C3 بنویس!",
  "B1 zeigt jetzt {}. Tipp die Grenze mit %-Zeichen ein, z. B. 30%.": "B1 حالا {} را نشان می‌دهد. مرز را با علامت % بنویس، مثلاً <code>30%</code>.",
  "Tippe in C3 eine WENN-Formel. Tipp: =WENN(B3<$B$1;…;…)": "در C3 یک فرمول WENN بنویس. نکته: <code>=WENN(B3&lt;$B$1;…;…)</code>",
- "C3 zeigt #NAME?: Text steht in Anführungszeichen: \"laden!\" und \"ok\". Und die Funktion heißt WENN.": "C3 مقدار #NAME? را نشان می‌دهد: متن داخل گیومه نوشته می‌شود: <code>\"laden!\"</code> و <code>\"ok\"</code>. و نام تابع WENN است.",
+ "C3 zeigt #NAME?: Text steht in Anführungszeichen: \"laden!\" und \"ok\". Und die Funktion heißt WENN.": "C3 مقدار ⁦#NAME?⁩ را نشان می‌دهد: متن داخل گیومه نوشته می‌شود: <code>\"laden!\"</code> و <code>\"ok\"</code>. و نام تابع WENN است.",
  "C3 zeigt {}. Prüfe: Text in Anführungszeichen (\"laden!\"), Klammern und Semikolons: =WENN(Prüfung;Dann;Sonst).": "C3 مقدار {} را نشان می‌دهد. بررسی کن: متن داخل گیومه (<code>\"laden!\"</code>)، پرانتزها و نقطه‌ویرگول‌ها: <code>=WENN(Prüfung;Dann;Sonst)</code>.",
  "In der Formel steht eine Zahl. Nimm die Grenze aus $B$1 – dann kannst du sie später ändern.": "در فرمول یک عدد هست. مرز را از <code>$B$1</code> بگیر – آن‌وقت بعداً می‌توانی آن را تغییر بدهی.",
  "Noch nicht fertig: C3 stimmt. Jetzt zieh am Ausfüllkästchen von C3 nach unten bis C6.": "<strong>هنوز تمام نشده:</strong> C3 درست است. حالا <strong>Ausfüllkästchen</strong> (دستگیرهٔ پر کردن) را از C3 به پایین تا C6 بکش.",

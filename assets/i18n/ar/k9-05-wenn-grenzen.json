@@ -82,7 +82,7 @@
  "Erst eine Formel in C3 eintippen!": "اكتب أولًا صيغة في C3!",
  "B1 zeigt jetzt {}. Tipp die Grenze mit %-Zeichen ein, z. B. 30%.": "B1 تُظهر الآن {}. اكتب الحدّ مع علامة %، مثلًا <code>30%</code>.",
  "Tippe in C3 eine WENN-Formel. Tipp: =WENN(B3<$B$1;…;…)": "اكتب في C3 صيغة WENN. تلميح: <code>=WENN(B3&lt;$B$1;…;…)</code>",
- "C3 zeigt #NAME?: Text steht in Anführungszeichen: \"laden!\" und \"ok\". Und die Funktion heißt WENN.": "C3 تُظهر #NAME?: النص يُكتب بين علامتي تنصيص: <code>\"laden!\"</code> و<code>\"ok\"</code>. واسم الدالة WENN.",
+ "C3 zeigt #NAME?: Text steht in Anführungszeichen: \"laden!\" und \"ok\". Und die Funktion heißt WENN.": "C3 تُظهر ⁦#NAME?⁩: النص يُكتب بين علامتي تنصيص: <code>\"laden!\"</code> و<code>\"ok\"</code>. واسم الدالة WENN.",
  "C3 zeigt {}. Prüfe: Text in Anführungszeichen (\"laden!\"), Klammern und Semikolons: =WENN(Prüfung;Dann;Sonst).": "C3 تُظهر {}. تحقّق: النص بين علامتي تنصيص (<code>\"laden!\"</code>)، الأقواس والفواصل المنقوطة: <code>=WENN(Prüfung;Dann;Sonst)</code>.",
  "In der Formel steht eine Zahl. Nimm die Grenze aus $B$1 – dann kannst du sie später ändern.": "في الصيغة رقم. خذ الحدّ من <code>$B$1</code> – عندها يمكنك تغييره لاحقًا.",
  "Noch nicht fertig: C3 stimmt. Jetzt zieh am Ausfüllkästchen von C3 nach unten bis C6.": "<strong>لم تنتهِ بعد:</strong> C3 صحيحة. الآن اسحب <strong>Ausfüllkästchen</strong> (مقبض التعبئة) من C3 إلى الأسفل حتى C6.",
