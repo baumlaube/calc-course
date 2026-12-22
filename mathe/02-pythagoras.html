@@ -1,0 +1,474 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pythagoras – reicht die Leiter? · Calc-Kurs Mathe</title>
+<meta name="description" content="Mathe mit LibreOffice Calc, Klasse 9: Satz des Pythagoras mit WURZEL und ^2 – Abkürzungen, Leitern an der Wand und Bildschirme in Zoll.">
+<link rel="canonical" href="https://calc.herrseibert.de/mathe/02-pythagoras.html">
+<!-- vorschau -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Calc-Kurs">
+<meta property="og:locale" content="de_DE">
+<meta property="og:url" content="https://calc.herrseibert.de/mathe/02-pythagoras.html">
+<meta property="og:title" content="Pythagoras – reicht die Leiter? · Calc-Kurs Mathe">
+<meta property="og:description" content="Mathe mit LibreOffice Calc, Klasse 9: Satz des Pythagoras mit WURZEL und ^2 – Abkürzungen, Leitern an der Wand und Bildschirme in Zoll.">
+<meta property="og:image" content="https://calc.herrseibert.de/vorschau.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Calc-Kurs – LibreOffice Calc lernen, mit Sprachhilfe in 13 Sprachen">
+<meta name="twitter:card" content="summary_large_image">
+<!-- /vorschau -->
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/kurs.css?v=86b348fcee">
+<link rel="stylesheet" href="../assets/bausteine.css?v=55753a39aa">
+<script src="../assets/i18n.js?v=10f30850f4" data-page="mathe-02-pythagoras" data-langs="de,en,uk,ar,ru,tr,fa,ro,sq,pl,vi,fr,es,bs"></script>
+<script src="../assets/kurs.js?v=9e081f3162"></script>
+<script src="../assets/minicalc.js?v=103505a85d" defer></script>
+<script src="../assets/fragen.js?v=1e4289aa23" defer></script>
+<script src="../assets/wdh.js?v=cf81cfa0bf" defer></script>
+<script src="../assets/bausteine.js?v=313e0c3830" defer></script>
+<script src="../assets/register.js?v=df52965537" defer></script>
+<script src="../assets/anim.js?v=7348d88fa2" defer></script>
+<script src="../assets/spiel.js?v=13bf4e2b48" defer></script>
+<script src="../assets/spiel-schiffe.js?v=fc42d4c791" defer></script>
+<script src="../assets/spiel-sudoku.js?v=914fc420a2" defer></script>
+<script src="../assets/spiel-verschmelzen.js?v=453e41a8ed" defer></script>
+<style>
+  .figur { display: block; width: 100%; max-width: 380px; margin: 4px 0 8px; }
+  .figur .f1 { fill: color-mix(in srgb, var(--accent) 22%, var(--surface)); stroke: var(--text); stroke-width: 2; }
+  .figur .f2 { fill: color-mix(in srgb, var(--plus) 28%, var(--surface)); stroke: var(--text); stroke-width: 2; }
+  .figur .f0 { fill: var(--surface); stroke: var(--text); stroke-width: 2; }
+  .figur.klein { max-width: 260px; }
+  .figur .weg { fill: none; stroke: var(--muted); stroke-width: 4; }
+  .figur .schraeg { fill: none; stroke: var(--accent); stroke-width: 4; stroke-linecap: round; }
+  .figuren { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; max-width: 520px; }
+  .figur .m { fill: none; stroke: var(--muted); stroke-width: 1.5; }
+  .figur text { fill: var(--text); font-size: 15px; font-weight: 700; direction: ltr; }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../index.html"><img class="logo" src="../favicon.svg" alt="" width="34" height="34"> Calc-Kurs <span>· LibreOffice Calc</span></a>
+    <span class="spacer"></span>
+    <button class="theme-btn" type="button" aria-label="Hell oder dunkel umschalten">◐ Hell/Dunkel</button>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <h1>Pythagoras – reicht die Leiter?</h1>
+    <div class="meta">
+      <span class="chip">Mathe mit Calc · Klasse 9</span>
+      <span class="chip">⏱ eine Doppelstunde</span>
+      <span class="chip">Vorwissen: Pythagoras aus Mathe, WENN</span>
+    </div>
+  </section>
+
+  <!-- Calc-Wörter: kleine Wortliste (DaZ) -->
+  <details class="card woerter" id="woerter">
+    <summary><span class="t">📖 Calc-Wörter für diesen Baustein</span></summary>
+    <p class="note">Die Wörter links bleiben deutsch. So stehen sie in Calc und in den Aufgaben.</p>
+    <table class="plain">
+      <tbody>
+        <tr><th class="wort" lang="de">WURZEL</th><td>sucht die Zahl, die mal sich selbst das ergibt: Die Wurzel aus 25 ist 5.</td></tr>
+        <tr><th class="wort" lang="de">zum Quadrat</th><td>mal sich selbst: 5 zum Quadrat ist 5 mal 5, also 25. In Calc schreibt man <code>5^2</code>.</td></tr>
+        <tr><th class="wort" lang="de">der rechte Winkel</th><td>eine Ecke mit genau 90°, wie die Ecke von einem Blatt Papier</td></tr>
+        <tr><th class="wort" lang="de">die längste Seite</th><td>Sie liegt gegenüber vom rechten Winkel. In Mathe heißt sie Hypotenuse.</td></tr>
+        <tr><th class="wort" lang="de">die kürzeren Seiten</th><td>Die zwei Seiten am rechten Winkel. In Mathe heißen sie Katheten.</td></tr>
+        <tr><th class="wort" lang="de">die Diagonale</th><td>die schräge Linie von einer Ecke zur Ecke gegenüber</td></tr>
+      </tbody>
+    </table>
+  </details>
+
+  <!-- Lernschritte als Register (register.js) -->
+  <div id="lernen">
+  <!-- 1 · Einstieg mit Vorhersage -->
+  <section class="card" id="problem" data-tab="Start" data-wait>
+    <h2><span class="step-no">1</span> Schräg über die Wiese <span class="chip">3 Min</span></h2>
+    <p class="lead">🌳 Eine Wiese ist rechteckig. Alex geht außen herum: erst 40 m, dann um die Ecke noch 30 m. Das sind 70 m. Kim geht schräg über die Wiese.</p>
+    <svg class="figur" viewBox="0 0 330 190" role="img" aria-label="Rechteckige Wiese, 40 m lang und 30 m breit. Ein Weg führt außen an zwei Seiten entlang, der andere schräg von Ecke zu Ecke.">
+      <rect x="60" y="20" width="200" height="140" class="f1"/><path d="M60 160h200V20" class="weg"/><path d="M60 160 260 20" class="schraeg"/>
+      <text x="160" y="181" text-anchor="middle">40 m</text><text x="272" y="95">30 m</text><text x="140" y="80" text-anchor="end">?</text>
+    </svg>
+    <p><strong>Überleg:</strong> Wie lang ist der schräge Weg von Kim?</p>
+    <div class="choices" id="predict">
+      <button type="button" class="choice" data-v="35">35 m</button>
+      <button type="button" class="choice" data-v="50">50 m</button>
+      <button type="button" class="choice" data-v="70">70 m</button>
+    </div>
+    <p class="fb" id="fb1" aria-live="polite"></p>
+    <div id="calc1" hidden></div>
+    <p class="note">🏁 Heute rechnest du schräge Strecken aus: Abkürzungen, Leitern und Bildschirme. Am Ende des Lernblocks wartet ein Minispiel auf dich.</p>
+  </section>
+
+  <!-- 2 · Weißt du noch? -->
+  <section class="card wdh" id="wdh" data-tab="Weißt du noch?" data-wait>
+    <h2><span class="step-no">2</span> 🧠 Weißt du noch? <span class="chip">4 Min</span></h2>
+    <p class="lead">Drei kurze Aufgaben zu dem, was du heute brauchst. Erst selbst überlegen, dann nachsehen.</p>
+    <div id="wdh-box"></div>
+  </section>
+
+  <!-- 3 · Erklärung als Animation -->
+  <section class="card" id="erklaerung" data-tab="So geht's" data-wait>
+    <h2><span class="step-no">3</span> Wie lang muss die Leiter sein? <span class="chip">10 Min</span></h2>
+    <svg class="figur klein" viewBox="0 0 250 210" role="img" aria-label="Eine Leiter lehnt an der Wand. Sie reicht 4,8 m hoch und steht unten 1,4 m von der Wand weg.">
+      <rect x="60" y="10" width="22" height="170" class="f2"/><path d="M82 180V25L132 180z" class="f1"/><path d="M82 166h14v14" class="m"/><path d="M82 25 132 180" class="schraeg"/><path d="M20 180h210" class="weg"/>
+      <text x="50" y="105" text-anchor="end">4,8 m</text><text x="107" y="201" text-anchor="middle">1,4 m</text><text x="122" y="95">?</text>
+    </svg>
+    <div id="anim1"></div>
+    <div class="rule">Längste Seite gesucht: <code>=WURZEL(B1^2+B2^2)</code><br>Kürzere Seite gesucht: <code>=WURZEL(B5^2-B6^2)</code></div>
+    <h3 class="sub">So tippst du ^2</h3>
+    <ol>
+      <li>Drück die Taste <code>^</code>. Sie ist ganz links, neben der 1. Noch siehst du nichts.</li>
+      <li>Drück die <strong>Leertaste</strong>. Jetzt steht das Zeichen da.</li>
+      <li>Tipp die 2.</li>
+    </ol>
+    <p class="note">Klappt es nicht? <code>B1*B1</code> ist genau das Gleiche wie <code>B1^2</code>.</p>
+    <h3 class="sub">Fallen</h3>
+    <div class="tbl-scroll">
+      <table class="plain">
+        <thead><tr><th>Das siehst du</th><th>Das ist passiert</th><th>So wird es richtig</th></tr></thead>
+        <tbody>
+          <tr><td>✘ Die Leiter ist 25 m lang.</td><td>Die Wurzel fehlt. 25 ist erst das Quadrat.</td><td>Setz WURZEL davor und den Rest in Klammern.</td></tr>
+          <tr><td>✘ Die Leiter reicht höher, als sie lang ist.</td><td>Du hast plus gerechnet. Du suchst aber eine kürzere Seite.</td><td>Nimm minus. Die längste Seite steht vorn.</td></tr>
+          <tr><td><code>Fehler:502</code></td><td>Unter der Wurzel steht eine Zahl mit Minus. Die kurze Seite steht vorn.</td><td>Die längste Seite kommt zuerst.</td></tr>
+          <tr><td><code>#NAME?</code></td><td>Calc kennt das Wort nicht, zum Beispiel WURZL.</td><td>Schreib genau WURZEL.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="wissen" id="gut-zu-wissen">
+      <h3 class="sub">💡 Gut zu wissen</h3>
+      <ul>
+        <li>Pythagoras gilt nur, wenn das Dreieck einen rechten Winkel hat.</li>
+        <li>Mach immer eine Probe: Die längste Seite ist länger als jede andere. Aber sie ist kürzer als beide anderen zusammen.</li>
+        <li>Bildschirme misst man schräg von Ecke zu Ecke, in Zoll. Ein Zoll ist 2,54 cm lang.</li>
+        <li>In Excel heißt WURZEL genauso.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 4 · Training -->
+  <section class="card" id="training" data-tab="Training" data-wait>
+    <h2><span class="step-no">4</span> Training <span class="chip">10 Min</span></h2>
+    <h3 class="sub">Teil 1: Rampe und Drachen</h3>
+    <p class="lead">🛹 Du baust eine Rampe. Sie ist am Boden 2,4 m lang und 1 m hoch. Wie lang muss das Brett sein?<br>🪁 Danach steigt ein Drachen. Die Schnur ist 65 m lang und straff. Am Boden bist du 25 m von ihm entfernt. Wie hoch fliegt er?</p>
+    <div class="figuren">
+    <svg class="figur" viewBox="0 0 220 170" role="img" aria-label="Rampe: am Boden 2,4 m lang, hinten 1 m hoch. Das schräge Brett ist gesucht.">
+      <path d="M20 125h144V65z" class="f1"/><path d="M20 125 164 65" class="schraeg"/><path d="M152 125v-12h12" class="m"/>
+      <text x="92" y="148" text-anchor="middle">2,4 m</text><text x="172" y="100">1 m</text><text x="84" y="84" text-anchor="middle">?</text>
+    </svg>
+    <svg class="figur" viewBox="0 0 220 170" role="img" aria-label="Drachen: Die schräge Schnur ist 65 m lang, am Boden sind es 25 m. Die Höhe ist gesucht.">
+      <path d="M60 145h50V25z" class="f1"/><path d="M60 145 110 25" class="schraeg"/><path d="M98 145v-12h12" class="m"/><path d="M110 7l11 14-11 20-11-20z" class="f2"/>
+      <text x="85" y="165" text-anchor="middle">25 m</text><text x="72" y="82" text-anchor="end">65 m</text><text x="120" y="95">?</text>
+    </svg>
+    </div>
+    <div id="calc2"></div>
+    <p class="fb" id="fb2" aria-live="polite"></p>
+    <div id="teil2" hidden>
+      <h3 class="sub">Teil 2: Plus oder minus?</h3>
+      <div id="bau1"></div>
+    </div>
+  </section>
+
+  <!-- 5 · Kurz-Check -->
+  <section class="card" id="check" data-tab="Kurz-Check" data-wait>
+    <h2><span class="step-no">5</span> Kurz-Check <span class="chip">3 Min</span></h2>
+    <p class="lead">Vier Fragen. Hast du es verstanden? Dann wartet das Minispiel.</p>
+    <div id="quiz"></div>
+  </section>
+
+  <!-- ★ · Belohnung -->
+  <section class="card" id="spiel" data-tab="Spiel">
+    <h2><span class="step-no">★</span> Minispiel <span class="chip">5 Min</span></h2>
+    <p class="lead">Geschafft! Du hast <strong>5 Minuten</strong> Spielzeit. Danach geht es in Calc weiter.</p>
+    <div id="spiel1"></div>
+  </section>
+  </div>
+
+  <!-- 6 · In Calc -->
+  <section class="card calc-block" id="ueben">
+    <h2><span class="step-no">6</span> Jetzt in LibreOffice Calc <span class="chip">40 Min</span></h2>
+    <p class="lead">Jede Aufgabe ist eine eigene Datei. Oben in der Datei steht <strong>✔ FERTIG!</strong>, wenn alles stimmt. Zeig es deiner Lehrkraft.</p>
+    <h3 class="sub"><span class="badge basis">Pflicht</span> Das machen alle</h3>
+    <div class="dl">
+      <a href="../downloads/m02-pythagoras-1.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Aufgabe 1 · Abkürzungen</strong><small>m02-pythagoras-1.ods</small></span>
+      </a>
+      <a class="sol" href="../downloads/m02-pythagoras-1-LOESUNG.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Lösung</strong><small>Erst selbst probieren, dann vergleichen!</small></span>
+      </a>
+    </div>
+    <div class="dl">
+      <a href="../downloads/m02-pythagoras-2.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Aufgabe 2 · Reicht die Leiter?</strong><small>m02-pythagoras-2.ods</small></span>
+      </a>
+      <a class="sol" href="../downloads/m02-pythagoras-2-LOESUNG.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Lösung</strong><small>Erst selbst probieren, dann vergleichen!</small></span>
+      </a>
+    </div>
+    <h3 class="sub"><span class="badge plus">Plus</span> Nur wenn du mit Pflicht fertig bist</h3>
+    <div class="dl plus">
+      <a href="../downloads/m02-pythagoras-3.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Aufgabe 3 · Wie groß ist ein Bildschirm?</strong><small>m02-pythagoras-3.ods · neu: Zoll</small></span>
+      </a>
+      <a class="sol" href="../downloads/m02-pythagoras-3-LOESUNG.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Lösung</strong><small>Erst selbst probieren, dann vergleichen!</small></span>
+      </a>
+    </div>
+    <div class="frei-box" id="freiwillig">
+      <h3 class="frei-titel"><span class="badge expedition">Freiwillig</span> Für alle, die mehr wollen</h3>
+    <div class="dl frei">
+      <a href="../downloads/m02-pythagoras-expedition.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>★ Expedition · Glatte Zahlen gesucht</strong><small>m02-pythagoras-expedition.ods · Calc findet besondere Dreiecke</small></span>
+      </a>
+      <a class="sol" href="../downloads/m02-pythagoras-expedition-LOESUNG.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Lösung</strong><small>Erst selbst probieren, dann vergleichen!</small></span>
+      </a>
+    </div>
+    </div>
+  </section>
+
+  <!-- Merke -->
+  <section class="card merke print-keep" id="merke">
+    <h2>Merke (Hefteintrag)</h2>
+    <ul>
+      <li>Pythagoras gilt im Dreieck mit rechtem Winkel. Die längste Seite liegt gegenüber vom rechten Winkel.</li>
+      <li><code>B1^2</code> heißt B1 zum Quadrat, also mal sich selbst.</li>
+      <li><code>WURZEL</code> ist die Umkehrung: Die Wurzel aus 25 ist 5.</li>
+      <li>Längste Seite gesucht, dann plus: <code>=WURZEL(B1^2+B2^2)</code></li>
+      <li>Kürzere Seite gesucht, dann minus: <code>=WURZEL(B5^2-B6^2)</code>. Die längste Seite steht vorn.</li>
+      <li>Probe: Die längste Seite ist länger als jede andere, aber kürzer als beide zusammen.</li>
+    </ul>
+    <div class="btn-row"><button class="btn secondary" type="button" onclick="window.print()">🖨 Merke drucken</button></div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap t">Lernmaterial von <a href="https://herrseibert.de">herrseibert.de</a> · Lizenz <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.de">CC BY-SA 4.0</a> · ohne Tracking, ohne Cookies<br>Erstellt von der KI Claude von Anthropic.</div>
+  <div class="wrap t gh">Fehler gefunden oder eine Idee? → <a href="https://github.com/baumlaube/calc-course">Kurs auf GitHub</a></div>
+  <div class="wrap legal"><a href="../impressum.html">Impressum</a> · <a href="../datenschutz.html">Datenschutz</a></div>
+</footer>
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const { feedback, kurzCheck } = window.Kurs;
+  const T = (x) => (window.T ? window.T(x) : x);
+
+  /* ---------- 1 · Start: schräg ist kürzer ---------- */
+  const fb1 = document.getElementById("fb1"), calc1 = document.getElementById("calc1");
+  const predict = document.getElementById("predict");
+  predict.addEventListener("click", (ev) => {
+    const b = ev.target.closest(".choice");
+    if (!b || b.disabled) return;
+    predict.querySelectorAll(".choice").forEach((x) => { x.disabled = true; });
+    predict.querySelector('[data-v="50"]').classList.add("right");
+    const v = b.dataset.v, ok = v === "50";
+    if (!ok) b.classList.add("wrong");
+    calc1.hidden = false;
+    const c = new MiniCalc(calc1, { cols: 2, rows: 3, editable: ["B1", "B2"], decimal: "comma", select: "B2",
+      cells: { A1: T("Seite a"), B1: 40, A2: T("Seite b"), B2: 30, A3: T("schräg"), B3: "=WURZEL(B1^2+B2^2)" },
+      styles: { A1: "label", A2: "label", A3: "label" } });
+    c.on(() => { if (c.get("B2") === 9 && c.get("B1") === 40) feedback(fb1, T("✔ Super! Calc zeigt 41. Bei einer schmalen Wiese spart Kim nur noch wenig."), "ok"); });
+    Register.done("problem");
+    feedback(fb1, (ok ? T("✔ Genau!") + " " : v === "70" ? T("70 m geht Alex außen herum. Schräg ist es kürzer.") + " " : T("35 m sind zu wenig. Schon die lange Seite hat 40 m.") + " ") +
+      T("Kim geht nur 50 m. Calc rechnet das mit dem Satz des Pythagoras aus.") + " " +
+      T("Probier es aus: Die Wiese ist jetzt nur 9 m breit. Tipp in B2 eine 9 und drück Enter."), ok ? "ok" : "hint");
+  });
+
+  /* ---------- 3 · Erklär-Animation: Leiter ---------- */
+  Anim(document.getElementById("anim1"), {
+    calc: { cols: 2, rows: 7, decimal: "comma", select: "B3",
+      cells: { A1: "Höhe", B1: 4.8, A2: "Abstand", B2: 1.4, A3: "Leiter", A5: "Leiter", B5: 5, A6: "Abstand", B6: 3, A7: "Höhe" },
+      styles: { A1: "label", A2: "label", A3: "label", A5: "label", A6: "label", A7: "label", B1: "fix", B2: "fix", B5: "fix", B6: "fix" } },
+    intro: "Die Leiter soll 4,8 m hoch reichen. Unten steht sie 1,4 m von der Wand weg. Wand und Boden bilden einen rechten Winkel. Wie lang muss die Leiter sein? Klick auf Start.",
+    steps: [
+      { say: "Zwei Seiten kennst du: die Höhe und den Abstand. Gesucht ist die Leiter. Sie ist die <strong>längste Seite</strong>.",
+        run: async (h) => { h.mark(["B1", "B2"]); await h.wait(500); } },
+      { say: "Nur zusammenzählen? Das ergibt 6,2 m. So lang ist der Weg an der Wand herunter und dann am Boden entlang. Die Leiter ist aber die Abkürzung!", knopf: "✎ Reparieren ▶",
+        run: async (h) => { await h.type("B3", "=B1+B2"); h.mark(["B3"]); } },
+      { say: "Pythagoras sagt: Nimm jede Seite <strong>zum Quadrat</strong>, dann plus. Zum Quadrat heißt mal sich selbst. In Calc schreibt man <code>^2</code>.",
+        run: async (h) => { await h.type("B3", "=B1^2+B2^2"); h.select("B3"); h.zeileMark("^2"); } },
+      { say: "Calc zeigt 25. Eine Leiter mit 25 m? Nein! 25 ist die Leiter <strong>zum Quadrat</strong>. Welche Zahl mal sich selbst ergibt 25?", knopf: "✎ Reparieren ▶",
+        run: async (h) => { h.mark(["B3"]); await h.wait(500); } },
+      { say: "Das macht <strong>WURZEL</strong>: 5 mal 5 ist 25. Die Leiter muss 5 m lang sein.",
+        run: async (h) => { await h.type("B3", "=WURZEL(B1^2+B2^2)"); h.select("B3"); h.zeileMark("WURZEL("); } },
+      { say: "Jetzt andersherum. Die Leiter ist 5 m lang und steht 3 m von der Wand weg. Wie hoch reicht sie? Welche Seite ist die längste?",
+        run: async (h) => { h.mark(["B5", "B6"]); await h.wait(500); } },
+      { say: "Wieder plus? Dann kommen rund 5,83 m heraus. Die Leiter reicht höher, als sie lang ist? Das kann nicht stimmen!", knopf: "✎ Reparieren ▶",
+        run: async (h) => { await h.type("B7", "=WURZEL(B5^2+B6^2)"); h.mark(["B5", "B7"]); } },
+      { say: "Gesucht ist eine <strong>kürzere Seite</strong>. Darum minus. Die längste Seite steht vorn. Die Leiter reicht 4 m hoch.",
+        run: async (h) => { await h.type("B7", "=WURZEL(B5^2-B6^2)"); h.select("B7"); h.zeileMark("-"); } },
+      { say: "Gleich steht die Leiter näher an der Wand: 1,4 m statt 3 m. Überleg: Reicht sie dann höher oder weniger hoch?", knopf: "✎ Ändern ▶",
+        run: async (h) => { h.mark(["B6", "B7"]); await h.wait(500); } },
+      { say: "Sie reicht höher: 4,8 m. Das sind die Zahlen von oben. Es passt alles zusammen. 🎉",
+        run: async (h) => { await h.wait(500); await h.type("B6", "1,4"); h.flash(["B7"]); h.mark(["B1", "B7"]); } },
+    ],
+    onDone: () => Register.done("erklaerung"),
+  });
+
+  /* ---------- 4 · Training, Teil 1: Rampe und Drachen ---------- */
+  const w = (c, a) => c.get(a);
+  // getippte Zahl statt Zelle? Erlaubt ist nur die 2 bei ^2
+  const getippt = (c, cell) => /\d/.test(c.getRaw(cell).toUpperCase().replace(/\$?[A-Z]+\$?\d+/g, "").replace(/\^2/g, ""));
+  const ZELLEN = "Tipp keine Maße in die Formel. Klick die Zellen in Spalte B an.";
+  const nah = (a, b) => typeof a === "number" && Math.abs(a - b) < 0.005;
+  const q = (c, a) => w(c, a) * w(c, a);
+  const mitZellen = (cell, wert) => (c) => (getippt(c, cell) ? NaN : wert(c));
+  const brett = (c) => Math.sqrt(q(c, "B1") + q(c, "B2")), hoehe = (c) => Math.sqrt(q(c, "B7") - q(c, "B8"));
+  const wort = (c, code) => (code === "#NAME?" ? T("#NAME? heißt: Calc kennt ein Wort nicht. Schreib genau WURZEL.") : null);
+  Fragen(document.getElementById("calc2"), document.getElementById("fb2"), {
+    cols: 2, rows: 9, select: "B3",
+    cells: { A1: "Boden", B1: 2.4, A2: "Höhe", B2: 1, A3: "Brett", A4: "im Laden", B4: 2.5, A5: "Reicht es?", A7: "Schnur", B7: 65, A8: "Boden", B8: 25, A9: "Höhe" },
+    styles: { A1: "label", A2: "label", A3: "label", A4: "label", A5: "label", A7: "label", A8: "label", A9: "label",
+      B1: "fix", B2: "fix", B4: "fix", B7: "fix", B8: "fix" },
+    tasks: [
+      { cell: "B3", q: "Wie lang muss das Brett sein?", want: mitZellen("B3", brett), fehler: wort,
+        hint: (c, x) => (getippt(c, "B3") ? T(ZELLEN)
+          : nah(x, w(c, "B1") + w(c, "B2")) ? T("Das ist der Weg außen herum. Nimm jede Seite erst zum Quadrat: <code>^2</code>")
+          : nah(x, brett(c) * brett(c)) ? T("Fast! Das ist das Brett zum Quadrat. Jetzt fehlt noch WURZEL.")
+          : nah(x, Math.sqrt(q(c, "B1") - q(c, "B2"))) ? T("Das Brett ist die längste Seite. Du brauchst plus.")
+          : T("Das Brett ist die längste Seite: <code>=WURZEL(B1^2+B2^2)</code>")) },
+      { cell: "B5", q: "Im Laden gibt es ein Brett mit 2,5 m. Reicht es? Lass WENN antworten: ja oder nein.", fn: /(WENN|IF)\(/, fnName: "WENN",
+        want: (c) => (getippt(c, "B5") ? "?" : w(c, "B4") >= brett(c) - 1e-9 ? "ja" : "nein"),
+        hint: (c, x) => (getippt(c, "B5") ? T(ZELLEN)
+          : T("Vergleiche das Brett im Laden mit dem Brett, das du brauchst: <code>=WENN(B4&gt;=B3;\"ja\";\"nein\")</code>")) },
+      { cell: "B9", q: "Wie hoch fliegt der Drachen?", want: mitZellen("B9", hoehe),
+        fehler: (c, code) => (code === "Fehler:502" ? T("Unter der Wurzel steht eine Zahl mit Minus. Die längste Seite kommt zuerst: die Schnur.") : wort(c, code)),
+        hint: (c, x) => (getippt(c, "B9") ? T(ZELLEN)
+          : nah(x, Math.sqrt(q(c, "B7") + q(c, "B8"))) ? T("Höher, als die Schnur lang ist? Das geht nicht. Die Schnur ist die längste Seite.")
+          : nah(x, hoehe(c) * hoehe(c)) ? T("Fast! Das ist die Höhe zum Quadrat. Jetzt fehlt noch WURZEL.")
+          : nah(x, w(c, "B7") - w(c, "B8")) ? T("Nur minus reicht nicht. Nimm jede Seite erst zum Quadrat: <code>^2</code>")
+          : T("Gesucht ist eine kürzere Seite: <code>=WURZEL(B7^2-B8^2)</code>")) },
+    ],
+    done: "🏆 Das Brett muss 2,6 m lang sein, das aus dem Laden ist zu kurz. Der Drachen fliegt 60 m hoch. Weiter mit Teil 2 ↓",
+    onDone: () => {
+      const t2 = document.getElementById("teil2");
+      if (t2.hidden) { t2.hidden = false; t2.scrollIntoView({ behavior: "smooth", block: "start" }); }
+    },
+  });
+
+  /* ---------- 4 · Training, Teil 2: längste oder kürzere Seite ---------- */
+  Bausteine.sortieren(document.getElementById("bau1"), {
+    aufgabe: "Welche Seite ist gesucht? Stell dir das Dreieck vor oder zeichne es schnell auf. <span class='bs-wie'>Zieh jede Karte an ihren Platz. Oder klick zuerst die Karte an, dann den Platz.</span>",
+    koerbe: ["längste Seite: plus", "kürzere Seite: minus"],
+    karten: [
+      { text: "Ein Handy ist 15 cm hoch und 7 cm breit. Wie lang ist es schräg von Ecke zu Ecke?", korb: 0, tipp: "Welche zwei Seiten kennst du? Sie treffen sich in einer Ecke mit 90°." },
+      { text: "Ein Fußballfeld ist 105 m lang und 68 m breit. Du läufst schräg von Ecke zu Ecke. Wie weit?", korb: 0, tipp: "Du kennst Länge und Breite. Was fehlt?" },
+      { text: "Eine Rutsche ist oben 2 m hoch. Am Boden reicht sie 3 m weit. Wie lang rutschst du?", korb: 0, tipp: "Du rutschst schräg nach unten." },
+      { text: "Eine Leiter ist 4 m lang und steht 1 m von der Wand weg. Wie hoch reicht sie?", korb: 1, tipp: "Die Leiter lehnt schräg. Welche Seite ist sie?" },
+      { text: "Ein Bildschirm misst schräg 60 cm. Er ist 52 cm breit. Wie hoch ist er?", korb: 1, tipp: "Die schräge Seite kennst du schon." },
+      { text: "Ein Seil ist 3 m lang. Es geht straff von der Spitze einer 2 m hohen Stange zum Boden. Wie weit von der Stange kommt es an?", korb: 1, tipp: "Das Seil ist schräg. Welche Seite ist das?" },
+    ],
+    ok: "✔ Richtig! Schräg gesucht? Plus. Schräg schon bekannt? Minus.",
+    onDone: () => Register.done("training"),
+  });
+
+  /* ---------- 5 · Kurz-Check ---------- */
+  const fragen = [
+    { q: "Was zeigt <code>=WURZEL(49)</code>?",
+      options: ["<code>7</code>", "<code>24,5</code>", "<code>2401</code>"], right: 0,
+      why: "7 mal 7 ist 49.",
+      miss: [null, "Das ist die Hälfte. Die Wurzel sucht eine Zahl, die mal sich selbst 49 ergibt.", "Das ist 49 mal 49. Die Wurzel geht andersherum."] },
+    { q: "In B1 steht 6. Was zeigt <code>=B1^2</code>?",
+      options: ["<code>36</code>", "<code>12</code>", "<code>62</code>"], right: 0,
+      why: "^2 heißt: mal sich selbst. 6 mal 6 ist 36.",
+      miss: [null, "Das ist 6 mal 2. ^2 heißt mal sich selbst.", "Calc hängt die 2 nicht an, es rechnet."] },
+    { q: "Ein Dreieck hat einen rechten Winkel. Wo liegt die längste Seite?",
+      options: ["gegenüber vom rechten Winkel", "am rechten Winkel", "immer unten"], right: 0,
+      why: "So findest du sie in jedem rechtwinkligen Dreieck, auch wenn es gedreht ist.",
+      miss: [null, "Am rechten Winkel treffen sich die zwei kürzeren Seiten.", "Das Dreieck kann gedreht sein. Such den rechten Winkel."] },
+    { q: "Die kürzeren Seiten stehen in B1 und B2. Welche Formel gibt die längste Seite?",
+      options: ["<code>=WURZEL(B1^2+B2^2)</code>", "<code>=WURZEL(B1+B2)</code>", "<code>=B1^2+B2^2</code>"], right: 0,
+      why: "Jede Seite zum Quadrat, dann plus, dann die Wurzel.",
+      miss: [null, "Hier fehlt zweimal ^2.", "Hier fehlt am Ende die Wurzel."] },
+    { q: "Eine Leiter ist 5 m lang (B5) und steht 1 m von der Wand weg (B6). Welche Formel sagt, wie hoch sie reicht?",
+      options: ["<code>=WURZEL(B5^2-B6^2)</code>", "<code>=WURZEL(B5^2+B6^2)</code>", "<code>=WURZEL(B6^2-B5^2)</code>"], right: 0,
+      why: "Gesucht ist eine kürzere Seite. Darum minus, und die Leiter steht vorn.",
+      miss: [null, "Dann würde die Leiter höher reichen, als sie lang ist.", "Dann steht eine Zahl mit Minus unter der Wurzel. Calc zeigt Fehler:502."] },
+    { q: "Die kürzeren Seiten sind 3 m und 4 m. Wie lang ist die längste Seite?",
+      options: ["5 m", "7 m", "25 m"], right: 0,
+      why: "9 plus 16 ist 25. Die Wurzel aus 25 ist 5.",
+      miss: [null, "Das ist der Weg außen herum.", "Das ist erst das Quadrat. Es fehlt die Wurzel."] },
+    { q: "Die kürzeren Seiten sind 80 m und 60 m. Welches Ergebnis kann stimmen?",
+      options: ["100 m", "140 m", "70 m"], right: 0,
+      why: "Die längste Seite ist länger als 80 m, aber kürzer als 140 m.",
+      miss: [null, "So lang ist der Weg außen herum. Schräg ist kürzer.", "Die längste Seite muss länger als 80 m sein."] },
+    { q: "Calc zeigt bei <code>=WURZEL(B1^2-B2^2)</code> den Fehler:502. Was ist passiert?",
+      options: ["B2 ist größer als B1. Die längste Seite muss vorn stehen.", "Die Spalte ist zu schmal.", "WURZEL ist falsch geschrieben."], right: 0,
+      why: "Unter der Wurzel steht dann eine Zahl mit Minus. Das geht nicht.",
+      miss: [null, "Dann würdest du ### sehen.", "Dann würdest du #NAME? sehen."] },
+    { q: "Ein Bildschirm hat 24 Zoll. Was ist damit gemeint?",
+      options: ["die Diagonale, von Ecke zu Ecke", "die Breite", "die Höhe"], right: 0,
+      why: "Bildschirme misst man immer schräg.",
+      miss: [null, "Die Breite ist kleiner als die Diagonale.", "Die Höhe ist kleiner als die Diagonale."] },
+    { q: "Welche Formel rechnet das Gleiche wie <code>=B1^2</code>?",
+      options: ["<code>=B1*B1</code>", "<code>=B1*2</code>", "<code>=B1+2</code>"], right: 0,
+      why: "Zum Quadrat heißt: mal sich selbst.",
+      miss: [null, "Das ist das Doppelte.", "Hier kommt nur 2 dazu."] },
+    { q: "Ein Balkon ist 3,9 m hoch. Deine Leiter ist 4 m lang und steht 1,3 m von der Wand weg. Reicht sie bis zum Balkon?",
+      options: ["Nein, denn schräg reicht sie nicht ganz 4 m hoch.", "Ja, denn 4 ist mehr als 3,9.", "Ja, denn 4 plus 1,3 ist 5,3."], right: 0,
+      why: "Sie reicht nur rund 3,78 m hoch.",
+      miss: [null, "4 m hoch wäre sie nur, wenn sie ganz gerade steht.", "Der Abstand macht die Leiter nicht länger."] },
+    { q: "Wann darfst du mit Pythagoras rechnen?",
+      options: ["wenn das Dreieck einen rechten Winkel hat", "bei jedem Dreieck", "nur wenn alle Seiten gleich lang sind"], right: 0,
+      why: "Ohne rechten Winkel stimmt die Rechnung nicht.",
+      miss: [null, "Such zuerst den rechten Winkel. Ohne ihn stimmt es nicht.", "Dann gibt es gar keinen rechten Winkel."] },
+  ];
+  kurzCheck(document.getElementById("quiz"), fragen, { onDone: () => Register.done("check") });
+  Spiel(document.getElementById("spiel1"), { key: "m02", minuten: 5, nachfuellen: "check", after: "ueben", fragen });
+});
+</script>
+<script>
+/* 2 · Weißt du noch? – Dreieck an der Wand, Quadrat und Wurzel (Mathe), WENN (9.3) */
+document.addEventListener("DOMContentLoaded", () => {
+  const WIE = "<span class='bs-wie'>Zieh jede Karte an ihren Platz. Oder klick zuerst die Karte an, dann den Platz.</span>";
+  Wdh(document.getElementById("wdh-box"), [
+    { type: "baustein", from: "aus Mathe", q: "Die Leiter, die Wand und der Boden bilden ein Dreieck. Was ist was?",
+      bau: (box, onDone) => Bausteine.bild(box, {
+        aufgabe: WIE, bild: "../assets/bilder/leiter.svg", alt: "Eine Leiter lehnt schräg an einer Wand. Wand und Boden treffen sich in einem rechten Winkel.",
+        stellen: [
+          { x: 13, y: 48, text: "Höhe", tipp: "Miss an der Wand nach oben." },
+          { x: 60, y: 93, text: "Abstand", tipp: "Miss am Boden." },
+          { x: 66, y: 42, text: "längste Seite", tipp: "Sie liegt gegenüber vom rechten Winkel." },
+          { x: 34, y: 74, text: "rechter Winkel", tipp: "Hier sind es genau 90°." },
+        ],
+        ok: "✔ Richtig! Die Leiter ist die längste Seite. Sie liegt gegenüber vom rechten Winkel.", onDone }) },
+    { type: "baustein", from: "aus Mathe", q: "Was gehört zusammen?",
+      bau: (box, onDone) => Bausteine.paare(box, {
+        aufgabe: WIE,
+        paare: [
+          ["5²", "5 mal 5", "Die kleine 2 heißt: mal sich selbst."],
+          ["5 · 2", "5 plus 5", "Das ist das Doppelte."],
+          ["√49", "7, denn 7 mal 7 ist 49", "Welche Zahl mal sich selbst ergibt 49?"],
+          ["3² + 4²", "9 plus 16", "Rechne zuerst jedes Quadrat einzeln."],
+        ],
+        ok: "✔ Richtig! Quadrat heißt mal sich selbst. Die Wurzel geht den Weg zurück.", onDone }) },
+    { type: "wahl", from: "aus Klasse 9", href: "../k9/03-wenn.html",
+      q: "In B1 steht 3,78 und in B2 steht 3,9. Was zeigt <code>=WENN(B1&gt;=B2;\"ja\";\"nein\")</code>?",
+      options: ["<code>nein</code>", "<code>ja</code>", "<code>3,9</code>"], right: 0,
+      why: "3,78 ist kleiner als 3,9. Die Bedingung stimmt nicht.",
+      miss: [null, "Vergleiche genau: 3,78 ist kleiner als 3,90.", "WENN zeigt hier nur ja oder nein."] },
+  ], { onDone: () => Register.done("wdh") });
+});
+</script>
+<script>
+/* Register erst bauen, wenn alle Übungen fertig aufgebaut sind */
+document.addEventListener("DOMContentLoaded", () => {
+  Register(document.getElementById("lernen"), { key: "m02", after: "ueben", nr: "Mathe" });
+});
+</script>
+</body>
+</html>
