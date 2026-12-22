@@ -161,13 +161,14 @@
     });
   }
 
-  /** Paare: links fest, rechts Karten anlegen. opts: { aufgabe, paare: [[links, rechts], …], ok, onDone } */
+  /** Paare: links fest, rechts Karten anlegen. opts: { aufgabe, paare: [[links, rechts, tipp?], …], geordnet?, ok, onDone }
+   *  geordnet: true = links in der angegebenen Reihenfolge lassen (z. B. die Zeilen einer Abfrage), sonst gemischt. */
   function paare(el, opts) {
     const ziele = opts.paare.map((p, i) => ({ id: i, html: p[0], platz: 1 }));
     const karten = opts.paare.map((p, i) => ({ html: p[1], ziel: i, tipp: p[2] }));
     return zuordnen(el, "paare", opts, ziele, karten, (inhalt, ablage, zielEls) => {
       const liste = h("div", "bs-paare");
-      mische(Object.values(zielEls)).forEach((z) => liste.appendChild(z));
+      (opts.geordnet ? Object.values(zielEls) : mische(Object.values(zielEls))).forEach((z) => liste.appendChild(z));
       inhalt.append(liste, ablage);
     });
   }

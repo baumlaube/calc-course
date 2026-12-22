@@ -47,6 +47,9 @@
 .bs-paare .bs-ziel { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: stretch; }
 .bs-paare .bs-ziel-kopf { border-bottom: 0; border-inline-end: 1px solid var(--line); border-radius: var(--radius, 12px) 0 0 var(--radius, 12px); display: flex; align-items: center; }
 .bs-paare .bs-fach { min-height: 44px; }
+/* Lange Code-Zeilen links (z. B. JOIN … ON …) umbrechen statt abschneiden */
+.bs-paare .bs-ziel-kopf { min-width: 0; }
+.bs-paare .bs-ziel-kopf code { white-space: normal; overflow-wrap: anywhere; }
 @media (max-width: 640px) { .bs-paare .bs-ziel { grid-template-columns: 1fr; } }
 
 /* Bild beschriften */
