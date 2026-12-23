@@ -62,7 +62,7 @@
  "Bestand = alter Bestand + Einnahme − Ausgabe: =F4+D5-E5, dann nach unten ziehen.": "Số dư = số dư cũ + thu − chi: <code>=F4+D5-E5</code>, rồi kéo xuống.",
  "Der Bestand ist nie negativ. Kassensturz: Das gezählte Geld muss gleich dem Bestand sein.": "Số dư không bao giờ âm. Kiểm quỹ: số tiền đếm được phải bằng số dư.",
  "Wie im Büro: Datum 08.03.2027, Beträge mit Tausenderpunkt und zwei Nachkommastellen: 1.234,56 €.": "Như ở văn phòng: ngày 08.03.2027, số tiền có dấu chấm hàng nghìn và hai chữ số thập phân: 1.234,56 €.",
- "So sieht das Kassenbuch vom Kiosk am 1. März aus. Klick auf Start.": "Đây là sổ quỹ của quầy bán hàng ngày 1 tháng Ba. Bấm Start.",
+ "So sieht das Kassenbuch vom Kiosk am 1. März aus. Klick auf Start.": "Đây là sổ quỹ của quầy bán hàng ngày 1 tháng Ba. Bấm Bắt đầu.",
  "Jede Zeile ist ein Beleg: Nummer, Datum, Text, Einnahme oder Ausgabe. Ganz rechts der Bestand – so viel Geld muss in der Kasse sein. Am Anfang: 50,00 € Wechselgeld.": "Mỗi hàng là một chứng từ: số, ngày, nội dung, thu hoặc chi. Ngoài cùng bên phải là <strong>Bestand</strong> (số dư) – trong quỹ phải có ngần ấy tiền. Lúc đầu: <strong>50,00 €</strong> tiền lẻ để thối.",
  "Beleg 1: Kassenbon der Bäckerei, 27,00 € für Brezeln. Das Geld geht aus der Kasse → Spalte Ausgabe.": "Chứng từ 1: hóa đơn của tiệm bánh, 27,00 € tiền bánh Brezel. Tiền ra khỏi quỹ → cột <strong>Ausgabe</strong>.",
  "Der neue Bestand: alter Bestand + Einnahme − Ausgabe. In F5: =F4+D5-E5. Die leere Einnahme zählt als 0.": "Số dư mới: <strong>số dư cũ + thu − chi</strong>. Ở F5: <code>=F4+D5-E5</code>. Ô thu trống được tính là 0.",

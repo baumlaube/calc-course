@@ -47,7 +47,7 @@
  "=AUFRUNDEN(2,43;0) ergibt 3. So rundest du, wenn es reichen muss, z. B. bei Eimern oder Paketen.": "<code>=AUFRUNDEN(2,43;0)</code> даёт 3. Так ты округляешь, когда должно хватить, например для вёдер или упаковок.",
  "=ABRUNDEN(2,43;0) ergibt 2. So rundest du, wenn nur ganze Stücke zählen.": "<code>=ABRUNDEN(2,43;0)</code> даёт 2. Так ты округляешь, когда считаются только целые штуки.",
  "Die Zahl nach dem Semikolon sagt, wie viele Stellen nach dem Komma bleiben.": "Число после точки с запятой говорит, сколько знаков после запятой останется.",
- "Ein Zimmer hat vier Wände. Immer zwei sind gleich groß. Dazu kommen ein Fenster und eine Tür. Alle Maße sind in Metern. Wie viele Eimer Farbe braucht man? Klick auf Start.": "В комнате четыре стены. Каждые две стены одинаковые. Ещё есть окно и дверь. Все размеры в метрах. Сколько вёдер краски нужно? Нажми «Start».",
+ "Ein Zimmer hat vier Wände. Immer zwei sind gleich groß. Dazu kommen ein Fenster und eine Tür. Alle Maße sind in Metern. Wie viele Eimer Farbe braucht man? Klick auf Start.": "В комнате четыре стены. Каждые две стены одинаковые. Ещё есть окно и дверь. Все размеры в метрах. Сколько вёдер краски нужно? Нажми «Начать».",
  "Zuerst Wand 1: Länge mal Höhe mal Stück. Es gibt zwei solche Wände.": "Сначала стена 1: <strong>длина умножить на высоту умножить на количество</strong>. Таких стен две.",
  "Das geht mit Sternchen: =B2*C2*D2. Zusammen sind es 22,5 m².": "Это можно сделать со звёздочками: <code>=B2*C2*D2</code>. Вместе это 22,5 m².",
  "Kürzer geht es mit PRODUKT. Das ist wie SUMME, nur mit mal statt plus. Das Ergebnis bleibt gleich.": "Короче можно с <strong>PRODUKT</strong>. Это как SUMME, только умножение вместо сложения. Результат тот же.",

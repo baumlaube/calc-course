@@ -77,7 +77,7 @@
  "Probe: Alle Stimmen zusammen = Zahl der Zettel.": "Preuve : toutes les voix ensemble = nombre de papiers.",
  "Diagramm für andere: Titel, Legende nur wenn nötig, Zahlen an den Säulen, das Wichtigste in einer eigenen Farbe.": "Un graphique pour les autres : un titre, une légende seulement si nécessaire, les nombres sur les colonnes, le plus important dans sa propre couleur.",
  "Säule vergleicht. Kreis zeigt Anteile von einem Ganzen.": "Säule (colonnes) compare. Kreis (secteurs) montre les parts d'un tout.",
- "Mira lässt Calc zählen – und macht ein Diagramm daraus. Klick auf Start.": "Mira laisse Calc compter – et en fait un graphique. Clique sur Start.",
+ "Mira lässt Calc zählen – und macht ein Diagramm daraus. Klick auf Start.": "Mira laisse Calc compter – et en fait un graphique. Clique sur Démarrer.",
  "Links die 12 Zettel, rechts die vier Wünsche. In E2 soll stehen, wie oft Wrap vorkommt.": "À gauche les 12 papiers, à droite les quatre souhaits. En E2, il faut le nombre de fois où <strong>Wrap</strong> apparaît.",
  "=ZÄHLENWENN(B2:B13;D2) – Bereich: alle Zettel, B2 bis B13. Kriterium: das Wort in D2. Calc zählt: 4.": "<code>=ZÄHLENWENN(B2:B13;D2)</code> – <strong>Bereich</strong> (plage) : tous les papiers, de B2 à B13. <strong>Kriterium</strong> (critère) : le mot dans D2. Calc compte : <strong>4</strong>.",
  "Mira zieht E2 nach unten. Stopp! Pizzaschnecke hat doch 5 – Calc zeigt 4. Und Obstbecher 0?": "Mira tire E2 vers le bas. Stop ! Pizzaschnecke a pourtant <strong>5</strong> – Calc affiche 4. Et Obstbecher (salade de fruits) 0 ?",

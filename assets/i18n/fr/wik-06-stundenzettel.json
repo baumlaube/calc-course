@@ -63,7 +63,7 @@
  "Lohn = Stunden · Stundenlohn, z. B. =F4*$B$1. Ohne · 24 ist der Lohn viel zu klein.": "Salaire = heures · salaire horaire, p. ex. <code>=F4*$B$1</code>. Sans · 24, le salaire est beaucoup trop petit.",
  "Eine Summe über 24 Stunden braucht den Format-Code [HH]:MM.": "Une somme de plus de 24 heures a besoin du Format-Code <code>[HH]:MM</code>.",
  "45 Minuten sind 0,75 Stunden, nicht 0,45. Schreib deine Zeiten auf und prüf deinen Lohn nach.": "45 minutes font 0,75 heure, pas 0,45. Note tes heures et vérifie ton salaire.",
- "Deniz schreibt die ganze Woche in einen Stundenzettel. Dienstag bis Freitag stehen schon drin. Klick auf Start.": "Deniz écrit toute la semaine dans une feuille d'heures. Du mardi au vendredi, c'est déjà rempli. Clique sur Start.",
+ "Deniz schreibt die ganze Woche in einen Stundenzettel. Dienstag bis Freitag stehen schon drin. Klick auf Start.": "Deniz écrit toute la semaine dans une feuille d'heures. Du mardi au vendredi, c'est déjà rempli. Clique sur Démarrer.",
  "Montag: Beginn 9:30, Ende 15:30, Pause 0:30. Deniz tippt immer mit Doppelpunkt – daran erkennt Calc eine Uhrzeit.": "Lundi : début 9:30, fin 15:30, pause 0:30. Deniz tape toujours avec <strong>deux-points</strong> – c'est comme ça que Calc reconnaît une heure.",
  "Arbeitszeit = Ende − Beginn − Pause.": "Temps de travail = fin − début − pause.",
  "Calc zeigt 0,229…?! Calc speichert Zeit als Teil vom Tag: 24 Stunden sind 1. 5½ Stunden sind 0,229 vom Tag.": "Calc affiche <strong>0,229…</strong> ?! Calc enregistre le temps comme une <strong>partie de la journée</strong> : 24 heures font 1. 5 h 30 font 0,229 de la journée.",

@@ -63,7 +63,7 @@
  "Datum + Tage = neues Datum: =B4+28": "Date + jours = nouvelle date : <code>=B4+28</code>",
  "späteres Datum − früheres Datum = Anzahl der Tage: =C4-$B$1": "date la plus tardive − date la plus tôt = nombre de jours : <code>=C4-$B$1</code>",
  "Falsche Anzeige? Rechtsklick → Zellen formatieren … → Datum oder Zahl.": "Mauvais affichage ? Clic droit → Zellen formatieren … (formater les cellules) → Datum (date) ou Zahl (nombre).",
- "Samira hilft in der Stadtbücherei. Alles darf man 28 Tage ausleihen. Wer muss etwas zurückbringen? Klick auf Start.": "Samira aide à la bibliothèque municipale. On peut tout emprunter pendant 28 jours. Qui doit rendre quelque chose ? Clique sur Start.",
+ "Samira hilft in der Stadtbücherei. Alles darf man 28 Tage ausleihen. Wer muss etwas zurückbringen? Klick auf Start.": "Samira aide à la bibliothèque municipale. On peut tout emprunter pendant 28 jours. Qui doit rendre quelque chose ? Clique sur Démarrer.",
  "Zuerst der heutige Tag: =HEUTE(). Die Klammern bleiben leer. Morgen steht hier von allein der nächste Tag.": "D'abord le jour d'aujourd'hui : <code>=HEUTE()</code>. Les parenthèses restent vides. Demain, le jour suivant s'affiche ici tout seul.",
  "Schau hinter die Kulissen: Samira stellt das Format auf Zahl. Für Calc ist heute nur eine Zahl. Calc zählt alle Tage seit dem 30.12.1899.": "Regarde dans les coulisses : Samira met le format sur Zahl (nombre). Pour Calc, aujourd'hui est juste un <strong>nombre</strong>. Calc compte tous les jours depuis le 30.12.1899.",
  "Mit dem Format Datum sieht die Zahl wieder aus wie ein Tag. Der Wert ist gleich geblieben.": "Avec le format Datum (date), le nombre ressemble de nouveau à un jour. La valeur est restée la même.",

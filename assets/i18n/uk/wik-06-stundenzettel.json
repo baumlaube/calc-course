@@ -63,7 +63,7 @@
  "Lohn = Stunden · Stundenlohn, z. B. =F4*$B$1. Ohne · 24 ist der Lohn viel zu klein.": "Зарплата = години · погодинна оплата, напр. <code>=F4*$B$1</code>. Без · 24 зарплата набагато замала.",
  "Eine Summe über 24 Stunden braucht den Format-Code [HH]:MM.": "Сумі понад 24 години потрібен Format-Code <code>[HH]:MM</code>.",
  "45 Minuten sind 0,75 Stunden, nicht 0,45. Schreib deine Zeiten auf und prüf deinen Lohn nach.": "45 хвилин – це 0,75 години, а не 0,45. Записуй свій час і перевіряй зарплату.",
- "Deniz schreibt die ganze Woche in einen Stundenzettel. Dienstag bis Freitag stehen schon drin. Klick auf Start.": "Деніз записує весь тиждень у табель. Вівторок – п'ятниця вже є. Натисни Start.",
+ "Deniz schreibt die ganze Woche in einen Stundenzettel. Dienstag bis Freitag stehen schon drin. Klick auf Start.": "Деніз записує весь тиждень у табель. Вівторок – п'ятниця вже є. Натисни «Почати».",
  "Montag: Beginn 9:30, Ende 15:30, Pause 0:30. Deniz tippt immer mit Doppelpunkt – daran erkennt Calc eine Uhrzeit.": "Понеділок: початок 9:30, кінець 15:30, перерва 0:30. Деніз завжди вводить з <strong>двокрапкою</strong> – так Calc розпізнає час.",
  "Arbeitszeit = Ende − Beginn − Pause.": "Робочий час = кінець − початок − перерва.",
  "Calc zeigt 0,229…?! Calc speichert Zeit als Teil vom Tag: 24 Stunden sind 1. 5½ Stunden sind 0,229 vom Tag.": "Calc показує <strong>0,229…</strong>?! Calc зберігає час як <strong>частину дня</strong>: 24 години – це 1. 5½ години – це 0,229 дня.",

@@ -77,7 +77,7 @@
  "Probe: Alle Stimmen zusammen = Zahl der Zettel.": "Comprobación: todos los votos juntos = número de papeletas.",
  "Diagramm für andere: Titel, Legende nur wenn nötig, Zahlen an den Säulen, das Wichtigste in einer eigenen Farbe.": "Gráfico para otros: título, leyenda solo si hace falta, números en las columnas, lo más importante en un color propio.",
  "Säule vergleicht. Kreis zeigt Anteile von einem Ganzen.": "Säule (columnas) compara. Kreis (circular) muestra partes de un todo.",
- "Mira lässt Calc zählen – und macht ein Diagramm daraus. Klick auf Start.": "Mira deja que Calc cuente y hace un gráfico con el resultado. Haz clic en Start.",
+ "Mira lässt Calc zählen – und macht ein Diagramm daraus. Klick auf Start.": "Mira deja que Calc cuente y hace un gráfico con el resultado. Haz clic en Empezar.",
  "Links die 12 Zettel, rechts die vier Wünsche. In E2 soll stehen, wie oft Wrap vorkommt.": "A la izquierda las 12 papeletas, a la derecha los cuatro deseos. En E2 debe aparecer cuántas veces sale <strong>Wrap</strong>.",
  "=ZÄHLENWENN(B2:B13;D2) – Bereich: alle Zettel, B2 bis B13. Kriterium: das Wort in D2. Calc zählt: 4.": "<code>=ZÄHLENWENN(B2:B13;D2)</code> – <strong>rango</strong>: todas las papeletas, de B2 a B13. <strong>Criterio</strong>: la palabra de D2. Calc cuenta: <strong>4</strong>.",
  "Mira zieht E2 nach unten. Stopp! Pizzaschnecke hat doch 5 – Calc zeigt 4. Und Obstbecher 0?": "Mira arrastra E2 hacia abajo. ¡Alto! Pizzaschnecke tiene <strong>5</strong>, pero Calc muestra 4. ¿Y Obstbecher 0?",

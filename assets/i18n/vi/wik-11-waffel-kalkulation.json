@@ -74,7 +74,7 @@
  "Ein Minus beim Gewinn heißt Verlust: Es fehlt Geld.": "Lợi nhuận có dấu trừ nghĩa là <strong>lỗ</strong>: thiếu tiền.",
  "Wird weniger verkauft, kostet jedes Stück mehr – der Einkauf ist ja schon bezahlt.": "Nếu bán được ít hơn, mỗi chiếc tốn nhiều hơn – vì tiền mua hàng đã trả rồi.",
  "Stückzahl und Kosten pro Stück stehen in einer eigenen Zelle und kommen mit $ in die Formel. Dann rechnet alles neu, wenn sich etwas ändert.": "Số chiếc và chi phí mỗi chiếc nằm trong ô riêng và vào công thức cùng với <code>$</code>. Khi đó mọi thứ tự tính lại khi có gì thay đổi.",
- "Die 8a verkauft beim Elternabend Muffins. Mia macht die Kalkulation. Schau zu – gleich machst du das Gleiche mit Waffeln. Klick auf Start.": "Lớp 8a bán bánh muffin trong buổi họp phụ huynh. Mia làm bảng tính giá thành. Hãy xem – ngay sau đó em làm y như vậy với bánh waffle. Nhấp vào Start.",
+ "Die 8a verkauft beim Elternabend Muffins. Mia macht die Kalkulation. Schau zu – gleich machst du das Gleiche mit Waffeln. Klick auf Start.": "Lớp 8a bán bánh muffin trong buổi họp phụ huynh. Mia làm bảng tính giá thành. Hãy xem – ngay sau đó em làm y như vậy với bánh waffle. Bấm Bắt đầu.",
  "Erst der Einkauf: Kosten = Anzahl · Preis. Mia schreibt die Formel einmal und zieht sie nach unten.": "Trước tiên là mua hàng: chi phí = số lượng · giá. Mia viết công thức một lần rồi kéo xuống.",
  "Der ganze Einkauf: =SUMME(D4:D8) – 12,00 €.": "Cả đợt mua hàng: <code>=SUMME(D4:D8)</code> – 12,00 €.",
  "Was kostet ein Muffin? Einkauf geteilt durch die Muffins: =D9/B1. Teilen ist der Schrägstrich /.": "<strong>Một</strong> chiếc muffin tốn bao nhiêu? Tiền mua hàng chia cho số muffin: <code>=D9/B1</code>. Phép chia là dấu gạch chéo <code>/</code>.",

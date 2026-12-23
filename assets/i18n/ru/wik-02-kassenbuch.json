@@ -62,7 +62,7 @@
  "Bestand = alter Bestand + Einnahme − Ausgabe: =F4+D5-E5, dann nach unten ziehen.": "Остаток = старый остаток + поступление − расход: <code>=F4+D5-E5</code>, потом протяни вниз.",
  "Der Bestand ist nie negativ. Kassensturz: Das gezählte Geld muss gleich dem Bestand sein.": "Остаток никогда не бывает отрицательным. Пересчёт кассы: пересчитанные деньги должны равняться остатку.",
  "Wie im Büro: Datum 08.03.2027, Beträge mit Tausenderpunkt und zwei Nachkommastellen: 1.234,56 €.": "Как в офисе: дата 08.03.2027, суммы с точкой тысяч и двумя знаками после запятой: 1.234,56 €.",
- "So sieht das Kassenbuch vom Kiosk am 1. März aus. Klick auf Start.": "Вот так выглядит кассовая книга киоска 1 марта. Нажми Start.",
+ "So sieht das Kassenbuch vom Kiosk am 1. März aus. Klick auf Start.": "Вот так выглядит кассовая книга киоска 1 марта. Нажми «Начать».",
  "Jede Zeile ist ein Beleg: Nummer, Datum, Text, Einnahme oder Ausgabe. Ganz rechts der Bestand – so viel Geld muss in der Kasse sein. Am Anfang: 50,00 € Wechselgeld.": "Каждая строка – это документ: номер, дата, текст, поступление или расход. Справа – <strong>Bestand</strong> (остаток): столько денег должно быть в кассе. В начале: <strong>50,00 €</strong> мелочи для сдачи.",
  "Beleg 1: Kassenbon der Bäckerei, 27,00 € für Brezeln. Das Geld geht aus der Kasse → Spalte Ausgabe.": "Документ 1: кассовый чек пекарни, 27,00 € за брецели. Деньги уходят из кассы → столбец <strong>Ausgabe</strong>.",
  "Der neue Bestand: alter Bestand + Einnahme − Ausgabe. In F5: =F4+D5-E5. Die leere Einnahme zählt als 0.": "Новый остаток: <strong>старый остаток + поступление − расход</strong>. В F5: <code>=F4+D5-E5</code>. Пустое поступление считается как 0.",

@@ -74,7 +74,7 @@
  "Ein Minus beim Gewinn heißt Verlust: Es fehlt Geld.": "علامة ناقص في الربح تعني <strong>خسارة</strong>: هناك مال ناقص.",
  "Wird weniger verkauft, kostet jedes Stück mehr – der Einkauf ist ja schon bezahlt.": "إذا بيع أقل، تكلّف كل قطعة أكثر – فالمشتريات مدفوعة من قبل.",
  "Stückzahl und Kosten pro Stück stehen in einer eigenen Zelle und kommen mit $ in die Formel. Dann rechnet alles neu, wenn sich etwas ändert.": "عدد القطع والتكلفة للقطعة في خلية خاصة بكل منهما، ويدخلان الصيغة مع ‏<code>$</code>. عندها يُعاد حساب كل شيء عندما يتغيّر شيء.",
- "Die 8a verkauft beim Elternabend Muffins. Mia macht die Kalkulation. Schau zu – gleich machst du das Gleiche mit Waffeln. Klick auf Start.": "يبيع صف 8a كعك المافن في أمسية أولياء الأمور. تقوم ميا بالحساب المسبق. شاهد – بعد قليل تفعل الشيء نفسه مع الوافل. اضغط على Start.",
+ "Die 8a verkauft beim Elternabend Muffins. Mia macht die Kalkulation. Schau zu – gleich machst du das Gleiche mit Waffeln. Klick auf Start.": "يبيع صف 8a كعك المافن في أمسية أولياء الأمور. تقوم ميا بالحساب المسبق. شاهد – بعد قليل تفعل الشيء نفسه مع الوافل. اضغط على «ابدأ».",
  "Erst der Einkauf: Kosten = Anzahl · Preis. Mia schreibt die Formel einmal und zieht sie nach unten.": "أولًا المشتريات: التكلفة = العدد · السعر. تكتب ميا الصيغة مرة واحدة وتسحبها إلى الأسفل.",
  "Der ganze Einkauf: =SUMME(D4:D8) – 12,00 €.": "المشتريات كلها: ‏<code>=SUMME(D4:D8)</code> – ‏12,00 €.",
  "Was kostet ein Muffin? Einkauf geteilt durch die Muffins: =D9/B1. Teilen ist der Schrägstrich /.": "كم تكلّف كعكة مافن <strong>واحدة</strong>؟ المشتريات مقسومة على عدد الكعكات: ‏<code>=D9/B1</code>. القسمة هي الشرطة المائلة ‏<code>/</code>.",

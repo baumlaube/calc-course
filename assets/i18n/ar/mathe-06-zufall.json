@@ -56,7 +56,7 @@
  "Der Würfel hat kein Gedächtnis. Jeder Wurf fängt neu an.": "النرد ليس له ذاكرة. كل رمية تبدأ من جديد.",
  "Würfeln: =ZUFALLSBEREICH(1;6) · Zählen: =ZÄHLENWENN($A$2:$A$11;B2)": "رمي النرد: ‏<code>=ZUFALLSBEREICH(1;6)</code> · العدّ: ‏<code>=ZÄHLENWENN($A$2:$A$11;B2)</code>",
  "Verschieden große Gruppen vergleicht man mit Anteilen, zum Beispiel im Streifendiagramm.": "المجموعات المختلفة في الحجم نقارنها بالنسب، مثلًا في المخطط الشريطي.",
- "Calc soll 10-mal würfeln und dann selbst zählen. Klick auf Start.": "يجب أن يرمي ‏Calc النرد ‏10 مرات ثم يعدّ بنفسه. اضغط على ‏Start.",
+ "Calc soll 10-mal würfeln und dann selbst zählen. Klick auf Start.": "يجب أن يرمي ‏Calc النرد ‏10 مرات ثم يعدّ بنفسه. اضغط على «ابدأ».",
  "ZUFALLSBEREICH(1;6) würfelt: Calc sucht zufällig eine ganze Zahl von 1 bis 6 aus.": "‏<code>ZUFALLSBEREICH(1;6)</code> يرمي النرد: ‏Calc يختار بالصدفة عددًا صحيحًا من ‏1 إلى ‏6.",
  "Für 10 Würfe ziehen wir die Formel nach unten. Schau genau: Auch der erste Wurf ändert sich. Calc würfelt bei jeder Eingabe neu.": "من أجل ‏10 رميات نسحب الصيغة إلى الأسفل. انظر جيدًا: الرمية الأولى تتغيّر أيضًا. ‏Calc يرمي النرد من جديد عند كل إدخال.",
  "Wie oft kam die 1? ZÄHLENWENN zählt für dich. Zuerst kommt der Bereich mit den Würfen, dann die Zahl, die du suchst.": "كم مرة جاء الـ‏1؟ <strong>⁦ZÄHLENWENN⁩</strong> تعدّ من أجلك. أولًا يأتي النطاق مع الرميات، ثم العدد الذي تبحث عنه.",

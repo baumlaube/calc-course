@@ -63,7 +63,7 @@
  "Lohn = Stunden · Stundenlohn, z. B. =F4*$B$1. Ohne · 24 ist der Lohn viel zu klein.": "دستمزد = ساعت‌ها · دستمزد ساعتی، مثلاً <code>=F4*$B$1</code>. بدون · 24 دستمزد خیلی کم می‌شود.",
  "Eine Summe über 24 Stunden braucht den Format-Code [HH]:MM.": "جمعی که بیشتر از 24 ساعت است، Format-Code ‏<code>[HH]:MM</code> لازم دارد.",
  "45 Minuten sind 0,75 Stunden, nicht 0,45. Schreib deine Zeiten auf und prüf deinen Lohn nach.": "45 دقیقه 0,75 ساعت است، نه 0,45. زمان‌هایت را بنویس و دستمزدت را بررسی کن.",
- "Deniz schreibt die ganze Woche in einen Stundenzettel. Dienstag bis Freitag stehen schon drin. Klick auf Start.": "دنیز تمام هفته را در یک برگه ساعت کار می‌نویسد. سه‌شنبه تا جمعه از قبل نوشته شده‌اند. روی Start کلیک کن.",
+ "Deniz schreibt die ganze Woche in einen Stundenzettel. Dienstag bis Freitag stehen schon drin. Klick auf Start.": "دنیز تمام هفته را در یک برگه ساعت کار می‌نویسد. سه‌شنبه تا جمعه از قبل نوشته شده‌اند. روی «شروع» کلیک کن.",
  "Montag: Beginn 9:30, Ende 15:30, Pause 0:30. Deniz tippt immer mit Doppelpunkt – daran erkennt Calc eine Uhrzeit.": "دوشنبه: شروع 9:30، پایان 15:30، استراحت 0:30. دنیز همیشه با <strong>دونقطه</strong> می‌نویسد – Calc از همین می‌فهمد که ساعت است.",
  "Arbeitszeit = Ende − Beginn − Pause.": "زمان کار = پایان − شروع − استراحت.",
  "Calc zeigt 0,229…?! Calc speichert Zeit als Teil vom Tag: 24 Stunden sind 1. 5½ Stunden sind 0,229 vom Tag.": "Calc ‏<strong>0,229…</strong> نشان می‌دهد؟! Calc زمان را به صورت <strong>بخشی از روز</strong> ذخیره می‌کند: 24 ساعت برابر 1 است. 5½ ساعت برابر 0,229 از روز است.",

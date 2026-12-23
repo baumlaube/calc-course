@@ -47,7 +47,7 @@
  "=AUFRUNDEN(2,43;0) ergibt 3. So rundest du, wenn es reichen muss, z. B. bei Eimern oder Paketen.": "<code>=AUFRUNDEN(2,43;0)</code> daje 3. Tako zaokružuješ kad mora biti dovoljno, npr. kod kanti ili paketa.",
  "=ABRUNDEN(2,43;0) ergibt 2. So rundest du, wenn nur ganze Stücke zählen.": "<code>=ABRUNDEN(2,43;0)</code> daje 2. Tako zaokružuješ kad se računaju samo cijeli komadi.",
  "Die Zahl nach dem Semikolon sagt, wie viele Stellen nach dem Komma bleiben.": "Broj iza tačke-zareza kaže koliko mjesta iza zareza ostaje.",
- "Ein Zimmer hat vier Wände. Immer zwei sind gleich groß. Dazu kommen ein Fenster und eine Tür. Alle Maße sind in Metern. Wie viele Eimer Farbe braucht man? Klick auf Start.": "Soba ima četiri zida. Po dva su uvijek jednako velika. Uz to idu jedan prozor i jedna vrata. Sve mjere su u metrima. Koliko kanti boje treba? Klikni na „Start“.",
+ "Ein Zimmer hat vier Wände. Immer zwei sind gleich groß. Dazu kommen ein Fenster und eine Tür. Alle Maße sind in Metern. Wie viele Eimer Farbe braucht man? Klick auf Start.": "Soba ima četiri zida. Po dva su uvijek jednako velika. Uz to idu jedan prozor i jedna vrata. Sve mjere su u metrima. Koliko kanti boje treba? Klikni na Počni.",
  "Zuerst Wand 1: Länge mal Höhe mal Stück. Es gibt zwei solche Wände.": "Prvo zid 1: <strong>dužina puta visina puta komada</strong>. Ima dva takva zida.",
  "Das geht mit Sternchen: =B2*C2*D2. Zusammen sind es 22,5 m².": "To ide sa zvjezdicom: <code>=B2*C2*D2</code>. Zajedno je to 22,5 m².",
  "Kürzer geht es mit PRODUKT. Das ist wie SUMME, nur mit mal statt plus. Das Ergebnis bleibt gleich.": "Kraće ide s <strong>PRODUKT</strong>. To je kao SUMME, samo s puta umjesto plus. Rezultat ostaje isti.",

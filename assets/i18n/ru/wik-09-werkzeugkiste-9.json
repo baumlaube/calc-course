@@ -54,7 +54,7 @@
  "„ab 20“ heißt >=. Die Grenze gehört in eine eigene Zelle und bekommt in der Formel ein $.": "„от 20“ значит <code>&gt;=</code>. Граница должна быть в отдельной ячейке и получает в формуле <code>$</code>.",
  "Auffallen lassen: Format → Bedingt → Bedingung … Text steht auch dort in Anführungszeichen.": "Чтобы бросалось в глаза: Format → Bedingt → Bedingung … Текст и там пишется в кавычках.",
  "Fehlerwert wie #WERT!: Zelle anklicken, Formel lesen, Ursache suchen.": "Ошибка вроде <code>#WERT!</code>: щёлкнуть ячейку, прочитать формулу, искать причину.",
- "Paula baut die Bestell-Liste neu – diesmal richtig. Schau zu, welches Werkzeug sie wann nimmt. Klick auf Start.": "Паула заново строит список заказов – на этот раз правильно. Посмотри, какой инструмент она берёт и когда. Щёлкни Start.",
+ "Paula baut die Bestell-Liste neu – diesmal richtig. Schau zu, welches Werkzeug sie wann nimmt. Klick auf Start.": "Паула заново строит список заказов – на этот раз правильно. Посмотри, какой инструмент она берёт и когда. Нажми «Начать».",
  "Oben stehen die festen Werte in eigenen Zellen: Rabatt ab 20 Stück, 10 % Rabatt, 25 € pro Hoodie.": "Вверху стоят постоянные значения в отдельных ячейках: скидка от 20 штук, скидка 10 %, 25 € за худи.",
  "Betrag = Stück · Preis. Der Preis bekommt ein $, damit er beim Ziehen bleibt. (Klasse 8)": "Сумма = штуки · цена. Цена получает <code>$</code>, чтобы при протягивании оставаться на месте. (8 класс)",
  "Rabatt nur ab 20 Stück: Calc muss entscheiden – WENN. Die Grenze steht in B1, also $B$1.": "Скидка только от 20 штук: Calc должен решить – <strong>WENN</strong>. Граница стоит в B1, значит <code>$B$1</code>.",

@@ -60,7 +60,7 @@
  "Bestand = alter Bestand + Einnahme − Ausgaben: =H4+C5-SUMME(D5:G5), dann nach unten ziehen.": "Số dư = số dư cũ + thu − chi: <code>=H4+C5-SUMME(D5:G5)</code>, rồi kéo xuống.",
  "Monatsabschluss: SUMME unter jede Spalte. Probe: Anfangsbestand + Einnahmen − Ausgaben = letzter Bestand.": "Khóa sổ cuối tháng: SUMME dưới mỗi cột. Kiểm tra: số dư đầu kỳ + thu − chi = số dư cuối cùng.",
  "Viele kleine Beträge machen zusammen viel aus.": "Nhiều khoản nhỏ cộng lại thành nhiều.",
- "So sieht Selins Haushaltsbuch am 1. April aus. Klick auf Start.": "Đây là sổ chi tiêu của Selin ngày 1 tháng Tư. Nhấp vào Start.",
+ "So sieht Selins Haushaltsbuch am 1. April aus. Klick auf Start.": "Đây là sổ chi tiêu của Selin ngày 1 tháng Tư. Bấm Bắt đầu.",
  "Neu: Jede Ausgabenart hat ihre eigene Spalte – Essen, Handy, Freizeit, Sonstiges. Ganz rechts der Bestand: so viel Geld hat Selin noch. Am Anfang 12,00 € vom März.": "Mới: mỗi <strong>loại chi</strong> có cột riêng – Essen, Handy, Freizeit, Sonstiges (ăn uống, điện thoại, giải trí, khác). Ngoài cùng bên phải là <strong>Bestand</strong> (số dư): Selin còn ngần ấy tiền. Lúc đầu có <strong>12,00 €</strong> từ tháng Ba.",
  "1. April: Taschengeld, 40,00 €. Selin bekommt Geld → Spalte Einnahme.": "1 tháng Tư: tiền tiêu vặt, 40,00 €. Selin nhận tiền → cột <strong>Einnahme</strong> (thu).",
  "Der neue Bestand: alter Bestand + Einnahme − Ausgaben. Die Ausgaben stehen in D bis G – darum SUMME(D5:G5). Leere Zellen zählen als 0.": "Số dư mới: <strong>số dư cũ + thu − chi</strong>. Các khoản chi nằm ở D đến G – vì vậy <code>SUMME(D5:G5)</code>. Ô trống được tính là 0.",

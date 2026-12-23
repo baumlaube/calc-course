@@ -56,7 +56,7 @@
  "Der Würfel hat kein Gedächtnis. Jeder Wurf fängt neu an.": "Zarın hafızası yoktur. Her atış yeniden başlar.",
  "Würfeln: =ZUFALLSBEREICH(1;6) · Zählen: =ZÄHLENWENN($A$2:$A$11;B2)": "Zar atmak: <code>=ZUFALLSBEREICH(1;6)</code> · Saymak: <code>=ZÄHLENWENN($A$2:$A$11;B2)</code>",
  "Verschieden große Gruppen vergleicht man mit Anteilen, zum Beispiel im Streifendiagramm.": "Farklı büyüklükteki grupları oranlarla karşılaştırırsın, örneğin şerit grafiğinde.",
- "Calc soll 10-mal würfeln und dann selbst zählen. Klick auf Start.": "Calc 10 kez zar atsın ve sonra kendisi saysın. Start'a tıkla.",
+ "Calc soll 10-mal würfeln und dann selbst zählen. Klick auf Start.": "Calc 10 kez zar atsın ve sonra kendisi saysın. Başla'ya tıkla.",
  "ZUFALLSBEREICH(1;6) würfelt: Calc sucht zufällig eine ganze Zahl von 1 bis 6 aus.": "<code>ZUFALLSBEREICH(1;6)</code> zar atar: Calc rastgele 1'den 6'ya bir tam sayı seçer.",
  "Für 10 Würfe ziehen wir die Formel nach unten. Schau genau: Auch der erste Wurf ändert sich. Calc würfelt bei jeder Eingabe neu.": "10 atış için formülü aşağı sürüklüyoruz. Dikkatli bak: İlk atış da değişiyor. Calc her girişte zarları yeniden atar.",
  "Wie oft kam die 1? ZÄHLENWENN zählt für dich. Zuerst kommt der Bereich mit den Würfen, dann die Zahl, die du suchst.": "1 kaç kez geldi? <strong>ZÄHLENWENN</strong> senin için sayar. Önce atışların olduğu alan gelir, sonra aradığın sayı.",

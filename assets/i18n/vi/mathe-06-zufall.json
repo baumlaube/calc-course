@@ -56,7 +56,7 @@
  "Der Würfel hat kein Gedächtnis. Jeder Wurf fängt neu an.": "Xúc xắc không có trí nhớ. Mỗi lần gieo đều bắt đầu lại từ đầu.",
  "Würfeln: =ZUFALLSBEREICH(1;6) · Zählen: =ZÄHLENWENN($A$2:$A$11;B2)": "Gieo: <code>=ZUFALLSBEREICH(1;6)</code> · Đếm: <code>=ZÄHLENWENN($A$2:$A$11;B2)</code>",
  "Verschieden große Gruppen vergleicht man mit Anteilen, zum Beispiel im Streifendiagramm.": "Muốn so sánh các nhóm có độ lớn khác nhau thì dùng tỉ lệ, ví dụ trong biểu đồ dải.",
- "Calc soll 10-mal würfeln und dann selbst zählen. Klick auf Start.": "Calc sẽ gieo xúc xắc 10 lần rồi tự đếm. Bấm vào Start.",
+ "Calc soll 10-mal würfeln und dann selbst zählen. Klick auf Start.": "Calc sẽ gieo xúc xắc 10 lần rồi tự đếm. Bấm Bắt đầu.",
  "ZUFALLSBEREICH(1;6) würfelt: Calc sucht zufällig eine ganze Zahl von 1 bis 6 aus.": "<code>ZUFALLSBEREICH(1;6)</code> gieo xúc xắc: Calc chọn ngẫu nhiên một số nguyên từ 1 đến 6.",
  "Für 10 Würfe ziehen wir die Formel nach unten. Schau genau: Auch der erste Wurf ändert sich. Calc würfelt bei jeder Eingabe neu.": "Để có 10 lần gieo, chúng ta kéo công thức xuống dưới. Nhìn kỹ nhé: Cả lần gieo đầu tiên cũng thay đổi. Calc gieo lại mỗi khi bạn nhập gì đó.",
  "Wie oft kam die 1? ZÄHLENWENN zählt für dich. Zuerst kommt der Bereich mit den Würfen, dann die Zahl, die du suchst.": "Số 1 ra mấy lần? <strong>ZÄHLENWENN</strong> đếm giúp bạn. Đầu tiên là vùng chứa các lần gieo, sau đó là số bạn đang tìm.",

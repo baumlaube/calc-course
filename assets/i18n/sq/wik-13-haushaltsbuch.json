@@ -60,7 +60,7 @@
  "Bestand = alter Bestand + Einnahme − Ausgaben: =H4+C5-SUMME(D5:G5), dann nach unten ziehen.": "Gjendja = gjendja e vjetër + hyrja − shpenzimet: <code>=H4+C5-SUMME(D5:G5)</code>, pastaj tërhiqe poshtë.",
  "Monatsabschluss: SUMME unter jede Spalte. Probe: Anfangsbestand + Einnahmen − Ausgaben = letzter Bestand.": "Mbyllja e muajit: SUMME nën çdo kolonë. Prova: gjendja fillestare + hyrjet − shpenzimet = gjendja e fundit.",
  "Viele kleine Beträge machen zusammen viel aus.": "Shumë shuma të vogla bashkë bëjnë shumë.",
- "So sieht Selins Haushaltsbuch am 1. April aus. Klick auf Start.": "Kështu duket libri i buxhetit i Selinës më 1 prill. Kliko Start.",
+ "So sieht Selins Haushaltsbuch am 1. April aus. Klick auf Start.": "Kështu duket libri i buxhetit i Selinës më 1 prill. Kliko te Fillo.",
  "Neu: Jede Ausgabenart hat ihre eigene Spalte – Essen, Handy, Freizeit, Sonstiges. Ganz rechts der Bestand: so viel Geld hat Selin noch. Am Anfang 12,00 € vom März.": "E re: çdo <strong>lloj shpenzimi</strong> ka kolonën e vet – Essen, Handy, Freizeit, Sonstiges (ushqim, telefon, kohë e lirë, të tjera). Krejt djathtas <strong>Bestand</strong> (gjendja): kaq para ka Selina ende. Në fillim <strong>12,00 €</strong> nga marsi.",
  "1. April: Taschengeld, 40,00 €. Selin bekommt Geld → Spalte Einnahme.": "1 prill: para xhepi, 40,00 €. Selina merr para → kolona <strong>Einnahme</strong> (hyrje).",
  "Der neue Bestand: alter Bestand + Einnahme − Ausgaben. Die Ausgaben stehen in D bis G – darum SUMME(D5:G5). Leere Zellen zählen als 0.": "Gjendja e re: <strong>gjendja e vjetër + hyrja − shpenzimet</strong>. Shpenzimet janë në D deri G – prandaj <code>SUMME(D5:G5)</code>. Qelizat bosh llogariten si 0.",

@@ -60,7 +60,7 @@
  "Bestand = alter Bestand + Einnahme − Ausgaben: =H4+C5-SUMME(D5:G5), dann nach unten ziehen.": "Stanje = staro stanje + primanje − izdaci: <code>=H4+C5-SUMME(D5:G5)</code>, onda povući prema dolje.",
  "Monatsabschluss: SUMME unter jede Spalte. Probe: Anfangsbestand + Einnahmen − Ausgaben = letzter Bestand.": "Zaključak mjeseca: SUMME ispod svake kolone. Provjera: početno stanje + primanja − izdaci = posljednje stanje.",
  "Viele kleine Beträge machen zusammen viel aus.": "Mnogo malih iznosa zajedno čini mnogo.",
- "So sieht Selins Haushaltsbuch am 1. April aus. Klick auf Start.": "Ovako izgleda Selinin kućni budžet 1. aprila. Klikni na Start.",
+ "So sieht Selins Haushaltsbuch am 1. April aus. Klick auf Start.": "Ovako izgleda Selinin kućni budžet 1. aprila. Klikni na Počni.",
  "Neu: Jede Ausgabenart hat ihre eigene Spalte – Essen, Handy, Freizeit, Sonstiges. Ganz rechts der Bestand: so viel Geld hat Selin noch. Am Anfang 12,00 € vom März.": "Novo: svaka <strong>vrsta izdatka</strong> ima svoju kolonu – Essen, Handy, Freizeit, Sonstiges (hrana, mobitel, slobodno vrijeme, ostalo). Skroz desno <strong>Bestand</strong> (stanje): toliko novca Selin još ima. Na početku <strong>12,00 €</strong> iz marta.",
  "1. April: Taschengeld, 40,00 €. Selin bekommt Geld → Spalte Einnahme.": "1. april: džeparac, 40,00 €. Selin dobija novac → kolona <strong>Einnahme</strong> (primanje).",
  "Der neue Bestand: alter Bestand + Einnahme − Ausgaben. Die Ausgaben stehen in D bis G – darum SUMME(D5:G5). Leere Zellen zählen als 0.": "Novo stanje: <strong>staro stanje + primanje − izdaci</strong>. Izdaci stoje u D do G – zato <code>SUMME(D5:G5)</code>. Prazne ćelije se računaju kao 0.",

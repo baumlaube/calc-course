@@ -60,7 +60,7 @@
  "Bestand = alter Bestand + Einnahme − Ausgaben: =H4+C5-SUMME(D5:G5), dann nach unten ziehen.": "Saldo = saldo anterior + ingreso − gastos: <code>=H4+C5-SUMME(D5:G5)</code>, luego arrastrar hacia abajo.",
  "Monatsabschluss: SUMME unter jede Spalte. Probe: Anfangsbestand + Einnahmen − Ausgaben = letzter Bestand.": "Cierre del mes: SUMME debajo de cada columna. Prueba: saldo inicial + ingresos − gastos = último saldo.",
  "Viele kleine Beträge machen zusammen viel aus.": "Muchos importes pequeños juntos suman mucho.",
- "So sieht Selins Haushaltsbuch am 1. April aus. Klick auf Start.": "Así es el libro de cuentas de Selin el 1 de abril. Haz clic en Start.",
+ "So sieht Selins Haushaltsbuch am 1. April aus. Klick auf Start.": "Así es el libro de cuentas de Selin el 1 de abril. Haz clic en Empezar.",
  "Neu: Jede Ausgabenart hat ihre eigene Spalte – Essen, Handy, Freizeit, Sonstiges. Ganz rechts der Bestand: so viel Geld hat Selin noch. Am Anfang 12,00 € vom März.": "Nuevo: cada <strong>tipo de gasto</strong> tiene su propia columna – Essen, Handy, Freizeit, Sonstiges (comida, móvil, tiempo libre, otros). A la derecha del todo el <strong>Bestand</strong> (saldo): esto es lo que le queda a Selin. Al principio <strong>12,00 €</strong> de marzo.",
  "1. April: Taschengeld, 40,00 €. Selin bekommt Geld → Spalte Einnahme.": "1 de abril: paga, 40,00 €. Selin recibe dinero → columna <strong>Einnahme</strong> (ingreso).",
  "Der neue Bestand: alter Bestand + Einnahme − Ausgaben. Die Ausgaben stehen in D bis G – darum SUMME(D5:G5). Leere Zellen zählen als 0.": "El nuevo saldo: <strong>saldo anterior + ingreso − gastos</strong>. Los gastos están de D a G – por eso <code>SUMME(D5:G5)</code>. Las celdas vacías cuentan como 0.",

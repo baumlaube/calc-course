@@ -60,7 +60,7 @@
  "Bestand = alter Bestand + Einnahme − Ausgaben: =H4+C5-SUMME(D5:G5), dann nach unten ziehen.": "Solde = ancien solde + recette − dépenses : <code>=H4+C5-SUMME(D5:G5)</code>, puis tirer vers le bas.",
  "Monatsabschluss: SUMME unter jede Spalte. Probe: Anfangsbestand + Einnahmen − Ausgaben = letzter Bestand.": "Clôture du mois : SUMME sous chaque colonne. Preuve : solde de départ + recettes − dépenses = dernier solde.",
  "Viele kleine Beträge machen zusammen viel aus.": "Beaucoup de petits montants, ensemble, ça fait beaucoup.",
- "So sieht Selins Haushaltsbuch am 1. April aus. Klick auf Start.": "Voilà le carnet de budget de Selin le 1er avril. Clique sur Start.",
+ "So sieht Selins Haushaltsbuch am 1. April aus. Klick auf Start.": "Voilà le carnet de budget de Selin le 1er avril. Clique sur Démarrer.",
  "Neu: Jede Ausgabenart hat ihre eigene Spalte – Essen, Handy, Freizeit, Sonstiges. Ganz rechts der Bestand: so viel Geld hat Selin noch. Am Anfang 12,00 € vom März.": "Nouveau : chaque <strong>type de dépense</strong> a sa propre colonne – Essen, Handy, Freizeit, Sonstiges (nourriture, téléphone, loisirs, autre). Tout à droite, le <strong>Bestand</strong> (solde) : c'est ce qu'il reste à Selin. Au début <strong>12,00 €</strong> de mars.",
  "1. April: Taschengeld, 40,00 €. Selin bekommt Geld → Spalte Einnahme.": "1er avril : argent de poche, 40,00 €. Selin reçoit de l'argent → colonne <strong>Einnahme</strong> (recette).",
  "Der neue Bestand: alter Bestand + Einnahme − Ausgaben. Die Ausgaben stehen in D bis G – darum SUMME(D5:G5). Leere Zellen zählen als 0.": "Le nouveau solde : <strong>ancien solde + recette − dépenses</strong>. Les dépenses sont de D à G – c'est pourquoi <code>SUMME(D5:G5)</code>. Les cellules vides comptent comme 0.",

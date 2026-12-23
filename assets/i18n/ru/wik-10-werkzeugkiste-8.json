@@ -52,7 +52,7 @@
  "Ein ganzer Bereich: Funktion mit Doppelpunkt, z. B. =SUMME(E4:E7) oder =MAX(E4:E7).": "Целый диапазон: функция с двоеточием, напр. <code>=SUMME(E4:E7)</code> или <code>=MAX(E4:E7)</code>.",
  "Eine Zelle für alle Zeilen (z. B. die Schultage): in der Formel mit $, dann nach unten ziehen.": "Одна ячейка для всех строк (напр. учебные дни): в формуле с <code>$</code>, потом потяни вниз.",
  "Diagramm: Säule vergleicht · Kreis zeigt Anteile vom Ganzen · Linie zeigt einen Verlauf über die Zeit.": "Диаграмма: Säule (гистограмма) сравнивает · Kreis (круговая) показывает доли целого · Linie (график) показывает изменение во времени.",
- "Jonas baut die Einkaufsliste für die erste Woche. Schau zu, welches Werkzeug er wann nimmt. Klick auf Start.": "Йонас составляет список покупок на первую неделю. Посмотри, какой инструмент он берёт и когда. Нажми Start.",
+ "Jonas baut die Einkaufsliste für die erste Woche. Schau zu, welches Werkzeug er wann nimmt. Klick auf Start.": "Йонас составляет список покупок на первую неделю. Посмотри, какой инструмент он берёт и когда. Нажми «Начать».",
  "Die Schultage stehen in einer eigenen Zelle: B1. Dann muss Jonas sie nur an einer Stelle ändern.": "Учебные дни стоят в отдельной ячейке: B1. Тогда Йонасу нужно менять их только в одном месте.",
  "Der Apfelsaft kostet 0,89 €. Jonas tippt nur die Zahl, mit Komma. Das € kommt über das Format. (Lektion 1)": "Яблочный сок стоит 0,89 €. Йонас вводит только число, с запятой. € появляется через формат. (урок 1)",
  "pro Woche = pro Tag · Schultage. B1 bekommt ein $: So bleibt es beim Ziehen fest. (Lektion 2 und 5)": "в неделю = в день · учебные дни. B1 получает <code>$</code>: так он не сдвигается при перетаскивании. (уроки 2 и 5)",

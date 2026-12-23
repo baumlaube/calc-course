@@ -47,7 +47,7 @@
  "=AUFRUNDEN(2,43;0) ergibt 3. So rundest du, wenn es reichen muss, z. B. bei Eimern oder Paketen.": "<code>=AUFRUNDEN(2,43;0)</code> дає 3. Так ти округлюєш, коли має вистачити, наприклад для відер або пакетів.",
  "=ABRUNDEN(2,43;0) ergibt 2. So rundest du, wenn nur ganze Stücke zählen.": "<code>=ABRUNDEN(2,43;0)</code> дає 2. Так ти округлюєш, коли рахуються тільки цілі штуки.",
  "Die Zahl nach dem Semikolon sagt, wie viele Stellen nach dem Komma bleiben.": "Число після крапки з комою показує, скільки знаків після коми залишиться.",
- "Ein Zimmer hat vier Wände. Immer zwei sind gleich groß. Dazu kommen ein Fenster und eine Tür. Alle Maße sind in Metern. Wie viele Eimer Farbe braucht man? Klick auf Start.": "Кімната має чотири стіни. Кожні дві однакові. Ще є вікно і двері. Усі розміри в метрах. Скільки відер фарби потрібно? Клікни на «Start».",
+ "Ein Zimmer hat vier Wände. Immer zwei sind gleich groß. Dazu kommen ein Fenster und eine Tür. Alle Maße sind in Metern. Wie viele Eimer Farbe braucht man? Klick auf Start.": "Кімната має чотири стіни. Кожні дві однакові. Ще є вікно і двері. Усі розміри в метрах. Скільки відер фарби потрібно? Натисни «Почати».",
  "Zuerst Wand 1: Länge mal Höhe mal Stück. Es gibt zwei solche Wände.": "Спочатку стіна 1: <strong>довжина помножити на висоту помножити на кількість</strong>. Таких стін дві.",
  "Das geht mit Sternchen: =B2*C2*D2. Zusammen sind es 22,5 m².": "Це можна зробити із зірочками: <code>=B2*C2*D2</code>. Разом це 22,5 m².",
  "Kürzer geht es mit PRODUKT. Das ist wie SUMME, nur mit mal statt plus. Das Ergebnis bleibt gleich.": "Коротше можна з <strong>PRODUKT</strong>. Це як SUMME, тільки множення замість додавання. Результат той самий.",

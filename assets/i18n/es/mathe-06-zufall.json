@@ -56,7 +56,7 @@
  "Der Würfel hat kein Gedächtnis. Jeder Wurf fängt neu an.": "El dado no tiene memoria. Cada tirada empieza de nuevo.",
  "Würfeln: =ZUFALLSBEREICH(1;6) · Zählen: =ZÄHLENWENN($A$2:$A$11;B2)": "Tirar el dado: <code>=ZUFALLSBEREICH(1;6)</code> · Contar: <code>=ZÄHLENWENN($A$2:$A$11;B2)</code>",
  "Verschieden große Gruppen vergleicht man mit Anteilen, zum Beispiel im Streifendiagramm.": "Los grupos de distinto tamaño se comparan con proporciones, por ejemplo en el diagrama de barras al 100 %.",
- "Calc soll 10-mal würfeln und dann selbst zählen. Klick auf Start.": "Calc debe tirar el dado 10 veces y luego contar solo. Haz clic en Start.",
+ "Calc soll 10-mal würfeln und dann selbst zählen. Klick auf Start.": "Calc debe tirar el dado 10 veces y luego contar solo. Haz clic en Empezar.",
  "ZUFALLSBEREICH(1;6) würfelt: Calc sucht zufällig eine ganze Zahl von 1 bis 6 aus.": "<code>ZUFALLSBEREICH(1;6)</code> tira el dado: Calc elige al azar un número entero del 1 al 6.",
  "Für 10 Würfe ziehen wir die Formel nach unten. Schau genau: Auch der erste Wurf ändert sich. Calc würfelt bei jeder Eingabe neu.": "Para 10 tiradas arrastramos la fórmula hacia abajo. Mira bien: también cambia la primera tirada. Calc vuelve a tirar el dado cada vez que escribes algo.",
  "Wie oft kam die 1? ZÄHLENWENN zählt für dich. Zuerst kommt der Bereich mit den Würfen, dann die Zahl, die du suchst.": "¿Cuántas veces salió el 1? <strong>ZÄHLENWENN</strong> cuenta por ti. Primero va el rango con las tiradas, luego el número que buscas.",

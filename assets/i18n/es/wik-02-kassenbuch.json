@@ -62,7 +62,7 @@
  "Bestand = alter Bestand + Einnahme − Ausgabe: =F4+D5-E5, dann nach unten ziehen.": "Saldo = saldo anterior + ingreso − gasto: <code>=F4+D5-E5</code>, luego arrastra hacia abajo.",
  "Der Bestand ist nie negativ. Kassensturz: Das gezählte Geld muss gleich dem Bestand sein.": "El saldo nunca es negativo. Arqueo de caja: el dinero contado tiene que ser igual al saldo.",
  "Wie im Büro: Datum 08.03.2027, Beträge mit Tausenderpunkt und zwei Nachkommastellen: 1.234,56 €.": "Como en la oficina: fecha 08.03.2027, importes con punto de miles y dos decimales: 1.234,56 €.",
- "So sieht das Kassenbuch vom Kiosk am 1. März aus. Klick auf Start.": "Así es el libro de caja del quiosco el 1 de marzo. Haz clic en Start.",
+ "So sieht das Kassenbuch vom Kiosk am 1. März aus. Klick auf Start.": "Así es el libro de caja del quiosco el 1 de marzo. Haz clic en Empezar.",
  "Jede Zeile ist ein Beleg: Nummer, Datum, Text, Einnahme oder Ausgabe. Ganz rechts der Bestand – so viel Geld muss in der Kasse sein. Am Anfang: 50,00 € Wechselgeld.": "Cada fila es un comprobante: número, fecha, texto, ingreso o gasto. Del todo a la derecha, el <strong>Bestand</strong> (saldo) – tiene que haber este dinero en la caja. Al principio: <strong>50,00 €</strong> de cambio.",
  "Beleg 1: Kassenbon der Bäckerei, 27,00 € für Brezeln. Das Geld geht aus der Kasse → Spalte Ausgabe.": "Comprobante 1: tique de caja de la panadería, 27,00 € por pretzels. El dinero sale de la caja → columna <strong>Ausgabe</strong>.",
  "Der neue Bestand: alter Bestand + Einnahme − Ausgabe. In F5: =F4+D5-E5. Die leere Einnahme zählt als 0.": "El nuevo saldo: <strong>saldo anterior + ingreso − gasto</strong>. En F5: <code>=F4+D5-E5</code>. El ingreso vacío cuenta como 0.",

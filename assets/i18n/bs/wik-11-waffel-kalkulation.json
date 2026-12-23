@@ -74,7 +74,7 @@
  "Ein Minus beim Gewinn heißt Verlust: Es fehlt Geld.": "Minus kod dobiti znači <strong>gubitak</strong>: nedostaje novca.",
  "Wird weniger verkauft, kostet jedes Stück mehr – der Einkauf ist ja schon bezahlt.": "Ako se proda manje, svaki komad košta više – nabavka je već plaćena.",
  "Stückzahl und Kosten pro Stück stehen in einer eigenen Zelle und kommen mit $ in die Formel. Dann rechnet alles neu, wenn sich etwas ändert.": "Broj komada i trošak po komadu stoje u svojoj ćeliji i ulaze u formulu s <code>$</code>. Onda se sve ponovo računa kad se nešto promijeni.",
- "Die 8a verkauft beim Elternabend Muffins. Mia macht die Kalkulation. Schau zu – gleich machst du das Gleiche mit Waffeln. Klick auf Start.": "8a prodaje mafine na roditeljskom sastanku. Mia pravi kalkulaciju. Gledaj – odmah ćeš ti isto uraditi s vaflama. Klikni na Start.",
+ "Die 8a verkauft beim Elternabend Muffins. Mia macht die Kalkulation. Schau zu – gleich machst du das Gleiche mit Waffeln. Klick auf Start.": "8a prodaje mafine na roditeljskom sastanku. Mia pravi kalkulaciju. Gledaj – odmah ćeš ti isto uraditi s vaflama. Klikni na Počni.",
  "Erst der Einkauf: Kosten = Anzahl · Preis. Mia schreibt die Formel einmal und zieht sie nach unten.": "Prvo nabavka: troškovi = količina · cijena. Mia napiše formulu jednom i povuče je prema dolje.",
  "Der ganze Einkauf: =SUMME(D4:D8) – 12,00 €.": "Cijela nabavka: <code>=SUMME(D4:D8)</code> – 12,00 €.",
  "Was kostet ein Muffin? Einkauf geteilt durch die Muffins: =D9/B1. Teilen ist der Schrägstrich /.": "Koliko košta <strong>jedan</strong> mafin? Nabavka podijeljena s mafinima: <code>=D9/B1</code>. Dijeljenje je kosa crta <code>/</code>.",

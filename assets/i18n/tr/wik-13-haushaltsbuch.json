@@ -60,7 +60,7 @@
  "Bestand = alter Bestand + Einnahme − Ausgaben: =H4+C5-SUMME(D5:G5), dann nach unten ziehen.": "Bakiye = eski bakiye + gelir − giderler: <code>=H4+C5-SUMME(D5:G5)</code>, sonra aşağı sürükle.",
  "Monatsabschluss: SUMME unter jede Spalte. Probe: Anfangsbestand + Einnahmen − Ausgaben = letzter Bestand.": "Ay sonu: Her sütunun altına SUMME. Sağlama: açılış bakiyesi + gelirler − giderler = son bakiye.",
  "Viele kleine Beträge machen zusammen viel aus.": "Birçok küçük tutar bir araya gelince çok eder.",
- "So sieht Selins Haushaltsbuch am 1. April aus. Klick auf Start.": "Selin'in ev bütçesi 1 nisanda böyle görünüyor. Start'a tıkla.",
+ "So sieht Selins Haushaltsbuch am 1. April aus. Klick auf Start.": "Selin'in ev bütçesi 1 nisanda böyle görünüyor. Başla'ya tıkla.",
  "Neu: Jede Ausgabenart hat ihre eigene Spalte – Essen, Handy, Freizeit, Sonstiges. Ganz rechts der Bestand: so viel Geld hat Selin noch. Am Anfang 12,00 € vom März.": "Yeni: Her <strong>gider türünün</strong> kendi sütunu var – Essen, Handy, Freizeit, Sonstiges (yemek, telefon, boş zaman, diğer). En sağda <strong>Bestand</strong> (bakiye): Selin'in hâlâ bu kadar parası var. Başta mart ayından <strong>12,00 €</strong>.",
  "1. April: Taschengeld, 40,00 €. Selin bekommt Geld → Spalte Einnahme.": "1 nisan: harçlık, 40,00 €. Selin para alıyor → <strong>Einnahme</strong> (gelir) sütunu.",
  "Der neue Bestand: alter Bestand + Einnahme − Ausgaben. Die Ausgaben stehen in D bis G – darum SUMME(D5:G5). Leere Zellen zählen als 0.": "Yeni bakiye: <strong>eski bakiye + gelir − giderler</strong>. Giderler D ile G arasında – bu yüzden <code>SUMME(D5:G5)</code>. Boş hücreler 0 sayılır.",

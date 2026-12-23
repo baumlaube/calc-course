@@ -47,7 +47,7 @@
  "=AUFRUNDEN(2,43;0) ergibt 3. So rundest du, wenn es reichen muss, z. B. bei Eimern oder Paketen.": "<code>=AUFRUNDEN(2,43;0)</code> 3 verir. Yetmesi gerektiğinde böyle yuvarlarsın, örneğin kovalarda veya paketlerde.",
  "=ABRUNDEN(2,43;0) ergibt 2. So rundest du, wenn nur ganze Stücke zählen.": "<code>=ABRUNDEN(2,43;0)</code> 2 verir. Sadece tam parçalar sayıldığında böyle yuvarlarsın.",
  "Die Zahl nach dem Semikolon sagt, wie viele Stellen nach dem Komma bleiben.": "Noktalı virgülden sonraki sayı, virgülden sonra kaç basamak kalacağını söyler.",
- "Ein Zimmer hat vier Wände. Immer zwei sind gleich groß. Dazu kommen ein Fenster und eine Tür. Alle Maße sind in Metern. Wie viele Eimer Farbe braucht man? Klick auf Start.": "Bir odanın dört duvarı var. İkişer duvar aynı büyüklükte. Bir de bir pencere ve bir kapı var. Tüm ölçüler metre cinsinden. Kaç kova boya gerekir? „Start“a tıkla.",
+ "Ein Zimmer hat vier Wände. Immer zwei sind gleich groß. Dazu kommen ein Fenster und eine Tür. Alle Maße sind in Metern. Wie viele Eimer Farbe braucht man? Klick auf Start.": "Bir odanın dört duvarı var. İkişer duvar aynı büyüklükte. Bir de bir pencere ve bir kapı var. Tüm ölçüler metre cinsinden. Kaç kova boya gerekir? Başla'ya tıkla.",
  "Zuerst Wand 1: Länge mal Höhe mal Stück. Es gibt zwei solche Wände.": "Önce 1. duvar: <strong>uzunluk çarpı yükseklik çarpı adet</strong>. Böyle iki duvar var.",
  "Das geht mit Sternchen: =B2*C2*D2. Zusammen sind es 22,5 m².": "Bu yıldızla olur: <code>=B2*C2*D2</code>. Toplam 22,5 m².",
  "Kürzer geht es mit PRODUKT. Das ist wie SUMME, nur mit mal statt plus. Das Ergebnis bleibt gleich.": "<strong>PRODUKT</strong> ile daha kısa olur. Bu SUMME gibidir, sadece artı yerine çarpı. Sonuç aynı kalır.",

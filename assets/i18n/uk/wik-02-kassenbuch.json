@@ -62,7 +62,7 @@
  "Bestand = alter Bestand + Einnahme − Ausgabe: =F4+D5-E5, dann nach unten ziehen.": "Залишок = старий залишок + надходження − витрата: <code>=F4+D5-E5</code>, потім потягни вниз.",
  "Der Bestand ist nie negativ. Kassensturz: Das gezählte Geld muss gleich dem Bestand sein.": "Залишок ніколи не від’ємний. Перерахунок каси: пораховані гроші мають дорівнювати залишку.",
  "Wie im Büro: Datum 08.03.2027, Beträge mit Tausenderpunkt und zwei Nachkommastellen: 1.234,56 €.": "Як в офісі: дата 08.03.2027, суми з крапкою тисяч і двома знаками після коми: 1.234,56 €.",
- "So sieht das Kassenbuch vom Kiosk am 1. März aus. Klick auf Start.": "Ось так виглядає касова книга кіоску 1 березня. Натисни Start.",
+ "So sieht das Kassenbuch vom Kiosk am 1. März aus. Klick auf Start.": "Ось так виглядає касова книга кіоску 1 березня. Натисни «Почати».",
  "Jede Zeile ist ein Beleg: Nummer, Datum, Text, Einnahme oder Ausgabe. Ganz rechts der Bestand – so viel Geld muss in der Kasse sein. Am Anfang: 50,00 € Wechselgeld.": "Кожен рядок – це документ: номер, дата, текст, надходження або витрата. Справа – <strong>Bestand</strong> (залишок): стільки грошей має бути в касі. На початку: <strong>50,00 €</strong> розмінних грошей.",
  "Beleg 1: Kassenbon der Bäckerei, 27,00 € für Brezeln. Das Geld geht aus der Kasse → Spalte Ausgabe.": "Документ 1: касовий чек пекарні, 27,00 € за брецелі. Гроші виходять з каси → стовпець <strong>Ausgabe</strong>.",
  "Der neue Bestand: alter Bestand + Einnahme − Ausgabe. In F5: =F4+D5-E5. Die leere Einnahme zählt als 0.": "Новий залишок: <strong>старий залишок + надходження − витрата</strong>. У F5: <code>=F4+D5-E5</code>. Порожнє надходження рахується як 0.",

@@ -60,7 +60,7 @@
  "Bestand = alter Bestand + Einnahme − Ausgaben: =H4+C5-SUMME(D5:G5), dann nach unten ziehen.": "Sold = sold vechi + încasare − cheltuieli: <code>=H4+C5-SUMME(D5:G5)</code>, apoi trage în jos.",
  "Monatsabschluss: SUMME unter jede Spalte. Probe: Anfangsbestand + Einnahmen − Ausgaben = letzter Bestand.": "Închiderea lunii: SUMME sub fiecare coloană. Proba: sold inițial + încasări − cheltuieli = ultimul sold.",
  "Viele kleine Beträge machen zusammen viel aus.": "Multe sume mici adunate fac mult.",
- "So sieht Selins Haushaltsbuch am 1. April aus. Klick auf Start.": "Așa arată caietul de buget al lui Selin pe 1 aprilie. Dă clic pe Start.",
+ "So sieht Selins Haushaltsbuch am 1. April aus. Klick auf Start.": "Așa arată caietul de buget al lui Selin pe 1 aprilie. Dă clic pe Pornește.",
  "Neu: Jede Ausgabenart hat ihre eigene Spalte – Essen, Handy, Freizeit, Sonstiges. Ganz rechts der Bestand: so viel Geld hat Selin noch. Am Anfang 12,00 € vom März.": "Nou: fiecare <strong>tip de cheltuială</strong> are coloana lui – Essen, Handy, Freizeit, Sonstiges (mâncare, telefon, timp liber, altele). Cel mai la dreapta <strong>Bestand</strong> (sold): atâția bani mai are Selin. La început <strong>12,00 €</strong> din martie.",
  "1. April: Taschengeld, 40,00 €. Selin bekommt Geld → Spalte Einnahme.": "1 aprilie: bani de buzunar, 40,00 €. Selin primește bani → coloana <strong>Einnahme</strong> (încasare).",
  "Der neue Bestand: alter Bestand + Einnahme − Ausgaben. Die Ausgaben stehen in D bis G – darum SUMME(D5:G5). Leere Zellen zählen als 0.": "Noul sold: <strong>sold vechi + încasare − cheltuieli</strong>. Cheltuielile stau în D până la G – de aceea <code>SUMME(D5:G5)</code>. Celulele goale contează ca 0.",

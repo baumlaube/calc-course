@@ -78,7 +78,7 @@
  "Netto = Brutto − Summe der Abzüge.": "Netto = Brutto − сумма вычетов.",
  "Kurzer Weg: =B2*(1-B9). Die 1 steht für 100 %.": "Короткий путь: <code>=B2*(1-B9)</code>. 1 означает 100 %.",
  "Wer mehr verdient, zahlt auch Lohnsteuer. Die echten Zahlen stehen auf deinem Lohnzettel.": "Кто зарабатывает больше, платит и Lohnsteuer (подоходный налог). Настоящие числа написаны в твоём расчётном листке.",
- "So sieht Leylas Lohnzettel in Calc aus. Die Beträge fehlen noch. Klick auf Start.": "Так выглядит расчётный листок Leyla в Calc. Сумм пока нет. Нажми «Старт».",
+ "So sieht Leylas Lohnzettel in Calc aus. Die Beträge fehlen noch. Klick auf Start.": "Так выглядит расчётный листок Leyla в Calc. Сумм пока нет. Нажми «Начать».",
  "Oben steht das Brutto: 1.100 €. So steht es in Leylas Vertrag.": "Вверху стоит <strong>Brutto</strong>: 1.100 €. Так написано в договоре Leyla.",
  "Davon gehen vier Abzüge weg, für vier Versicherungen. Jeder Abzug ist ein Teil vom Brutto. Wie viel, sagt der Satz.": "Из него уходят четыре <strong>вычета</strong>, на четыре страховки. Каждый вычет – это часть от Brutto. Какая часть, говорит <strong>ставка</strong>.",
  "Rentenversicherung: Brutto mal Satz, also =B2*B5. Das sind 102,30 €. Ohne /100 – das % hat Calc schon eingerechnet.": "Rentenversicherung: Brutto умножить на ставку, то есть <code>=B2*B5</code>. Это 102,30 €. Без /100 – Calc уже учёл %.",

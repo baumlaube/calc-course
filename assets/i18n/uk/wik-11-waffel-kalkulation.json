@@ -74,7 +74,7 @@
  "Ein Minus beim Gewinn heißt Verlust: Es fehlt Geld.": "Мінус у прибутку означає <strong>збиток</strong>: бракує грошей.",
  "Wird weniger verkauft, kostet jedes Stück mehr – der Einkauf ist ja schon bezahlt.": "Якщо продано менше, кожна штука коштує більше – адже закупівлю вже оплачено.",
  "Stückzahl und Kosten pro Stück stehen in einer eigenen Zelle und kommen mit $ in die Formel. Dann rechnet alles neu, wenn sich etwas ändert.": "Кількість штук і витрати на штуку стоять в окремій клітинці й потрапляють у формулу з <code>$</code>. Тоді все перераховується, коли щось змінюється.",
- "Die 8a verkauft beim Elternabend Muffins. Mia macht die Kalkulation. Schau zu – gleich machst du das Gleiche mit Waffeln. Klick auf Start.": "8a продає мафіни на батьківських зборах. Мія робить калькуляцію. Подивися – зараз ти зробиш те саме з вафлями. Клацни Start.",
+ "Die 8a verkauft beim Elternabend Muffins. Mia macht die Kalkulation. Schau zu – gleich machst du das Gleiche mit Waffeln. Klick auf Start.": "8a продає мафіни на батьківських зборах. Мія робить калькуляцію. Подивися – зараз ти зробиш те саме з вафлями. Натисни «Почати».",
  "Erst der Einkauf: Kosten = Anzahl · Preis. Mia schreibt die Formel einmal und zieht sie nach unten.": "Спочатку закупівля: витрати = кількість · ціна. Мія пише формулу один раз і тягне її вниз.",
  "Der ganze Einkauf: =SUMME(D4:D8) – 12,00 €.": "Уся закупівля: <code>=SUMME(D4:D8)</code> – 12,00 €.",
  "Was kostet ein Muffin? Einkauf geteilt durch die Muffins: =D9/B1. Teilen ist der Schrägstrich /.": "Скільки коштує <strong>один</strong> мафін? Закупівлю поділити на мафіни: <code>=D9/B1</code>. Ділення – це скісна риска <code>/</code>.",

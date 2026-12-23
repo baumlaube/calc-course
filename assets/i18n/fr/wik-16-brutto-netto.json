@@ -78,7 +78,7 @@
  "Netto = Brutto − Summe der Abzüge.": "Netto = Brutto − total des retenues.",
  "Kurzer Weg: =B2*(1-B9). Die 1 steht für 100 %.": "Chemin court : <code>=B2*(1-B9)</code>. Le 1 veut dire 100 %.",
  "Wer mehr verdient, zahlt auch Lohnsteuer. Die echten Zahlen stehen auf deinem Lohnzettel.": "Celui qui gagne plus paie aussi la Lohnsteuer (impôt sur le salaire). Les vrais chiffres sont sur ta fiche de paie.",
- "So sieht Leylas Lohnzettel in Calc aus. Die Beträge fehlen noch. Klick auf Start.": "Voici la fiche de paie de Leyla dans Calc. Les montants manquent encore. Clique sur Start.",
+ "So sieht Leylas Lohnzettel in Calc aus. Die Beträge fehlen noch. Klick auf Start.": "Voici la fiche de paie de Leyla dans Calc. Les montants manquent encore. Clique sur Démarrer.",
  "Oben steht das Brutto: 1.100 €. So steht es in Leylas Vertrag.": "En haut, il y a le <strong>Brutto</strong> (brut) : 1.100 €. C'est écrit comme ça dans le contrat de Leyla.",
  "Davon gehen vier Abzüge weg, für vier Versicherungen. Jeder Abzug ist ein Teil vom Brutto. Wie viel, sagt der Satz.": "On en enlève quatre <strong>retenues</strong>, pour quatre assurances. Chaque retenue est une partie du Brutto. Combien ? C'est le <strong>taux</strong> qui le dit.",
  "Rentenversicherung: Brutto mal Satz, also =B2*B5. Das sind 102,30 €. Ohne /100 – das % hat Calc schon eingerechnet.": "Rentenversicherung (assurance retraite) : Brutto fois taux, donc <code>=B2*B5</code>. Cela fait 102,30 €. Sans /100 – Calc a déjà compté le %.",

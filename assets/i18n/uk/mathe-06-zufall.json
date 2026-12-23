@@ -56,7 +56,7 @@
  "Der Würfel hat kein Gedächtnis. Jeder Wurf fängt neu an.": "Кубик не має пам'яті. Кожен кидок починається заново.",
  "Würfeln: =ZUFALLSBEREICH(1;6) · Zählen: =ZÄHLENWENN($A$2:$A$11;B2)": "Кидати кубик: <code>=ZUFALLSBEREICH(1;6)</code> · Рахувати: <code>=ZÄHLENWENN($A$2:$A$11;B2)</code>",
  "Verschieden große Gruppen vergleicht man mit Anteilen, zum Beispiel im Streifendiagramm.": "Групи різного розміру порівнюють за частками, наприклад на смуговій діаграмі.",
- "Calc soll 10-mal würfeln und dann selbst zählen. Klick auf Start.": "Calc має кинути кубик 10 разів і потім сам порахувати. Клікни на Start.",
+ "Calc soll 10-mal würfeln und dann selbst zählen. Klick auf Start.": "Calc має кинути кубик 10 разів і потім сам порахувати. Натисни «Почати».",
  "ZUFALLSBEREICH(1;6) würfelt: Calc sucht zufällig eine ganze Zahl von 1 bis 6 aus.": "<code>ZUFALLSBEREICH(1;6)</code> кидає кубик: Calc випадково вибирає ціле число від 1 до 6.",
  "Für 10 Würfe ziehen wir die Formel nach unten. Schau genau: Auch der erste Wurf ändert sich. Calc würfelt bei jeder Eingabe neu.": "Для 10 кидків тягнемо формулу вниз. Дивись уважно: перший кидок теж змінюється. Calc кидає кубик заново після кожного введення.",
  "Wie oft kam die 1? ZÄHLENWENN zählt für dich. Zuerst kommt der Bereich mit den Würfen, dann die Zahl, die du suchst.": "Скільки разів випала 1? <strong>ZÄHLENWENN</strong> рахує за тебе. Спочатку йде діапазон із кидками, потім число, яке ти шукаєш.",

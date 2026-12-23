@@ -60,7 +60,7 @@
  "Bestand = alter Bestand + Einnahme − Ausgaben: =H4+C5-SUMME(D5:G5), dann nach unten ziehen.": "الرصيد = الرصيد القديم + الدخل − المصاريف: ‏<code>=H4+C5-SUMME(D5:G5)</code>، ثم اسحب إلى الأسفل.",
  "Monatsabschluss: SUMME unter jede Spalte. Probe: Anfangsbestand + Einnahmen − Ausgaben = letzter Bestand.": "إغلاق الشهر: SUMME تحت كل عمود. التحقق: الرصيد الافتتاحي + الدخل − المصاريف = آخر رصيد.",
  "Viele kleine Beträge machen zusammen viel aus.": "مبالغ صغيرة كثيرة تصبح معًا مبلغًا كبيرًا.",
- "So sieht Selins Haushaltsbuch am 1. April aus. Klick auf Start.": "هكذا يبدو دفتر ميزانية سيلين في 1 نيسان. اضغط على Start.",
+ "So sieht Selins Haushaltsbuch am 1. April aus. Klick auf Start.": "هكذا يبدو دفتر ميزانية سيلين في 1 نيسان. اضغط على «ابدأ».",
  "Neu: Jede Ausgabenart hat ihre eigene Spalte – Essen, Handy, Freizeit, Sonstiges. Ganz rechts der Bestand: so viel Geld hat Selin noch. Am Anfang 12,00 € vom März.": "جديد: لكل <strong>نوع مصروف</strong> عموده الخاص – Essen وHandy وFreizeit وSonstiges (الطعام، الهاتف، وقت الفراغ، أخرى). في أقصى اليمين <strong>Bestand</strong> (الرصيد): هذا ما بقي مع سيلين من المال. في البداية <strong>12,00 €</strong> من آذار.",
  "1. April: Taschengeld, 40,00 €. Selin bekommt Geld → Spalte Einnahme.": "1 نيسان: مصروف الجيب، ‏40,00 €. سيلين تحصل على مال → عمود <strong>Einnahme</strong> (الدخل).",
  "Der neue Bestand: alter Bestand + Einnahme − Ausgaben. Die Ausgaben stehen in D bis G – darum SUMME(D5:G5). Leere Zellen zählen als 0.": "الرصيد الجديد: <strong>الرصيد القديم + الدخل − المصاريف</strong>. المصاريف في D إلى G – لذلك ‏<code>SUMME(D5:G5)</code>. الخلايا الفارغة تُحسب 0.",

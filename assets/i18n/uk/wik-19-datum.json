@@ -63,7 +63,7 @@
  "Datum + Tage = neues Datum: =B4+28": "Дата + дні = нова дата: <code>=B4+28</code>",
  "späteres Datum − früheres Datum = Anzahl der Tage: =C4-$B$1": "пізніша дата − раніша дата = кількість днів: <code>=C4-$B$1</code>",
  "Falsche Anzeige? Rechtsklick → Zellen formatieren … → Datum oder Zahl.": "Неправильно показує? Права кнопка → Zellen formatieren … (формат клітинок) → Datum (дата) або Zahl (число).",
- "Samira hilft in der Stadtbücherei. Alles darf man 28 Tage ausleihen. Wer muss etwas zurückbringen? Klick auf Start.": "Samira допомагає в міській бібліотеці. Усе можна позичати на 28 днів. Хто має щось повернути? Клацни «Start».",
+ "Samira hilft in der Stadtbücherei. Alles darf man 28 Tage ausleihen. Wer muss etwas zurückbringen? Klick auf Start.": "Samira допомагає в міській бібліотеці. Усе можна позичати на 28 днів. Хто має щось повернути? Натисни «Почати».",
  "Zuerst der heutige Tag: =HEUTE(). Die Klammern bleiben leer. Morgen steht hier von allein der nächste Tag.": "Спочатку сьогоднішній день: <code>=HEUTE()</code>. Дужки залишаються порожніми. Завтра тут сам з'явиться наступний день.",
  "Schau hinter die Kulissen: Samira stellt das Format auf Zahl. Für Calc ist heute nur eine Zahl. Calc zählt alle Tage seit dem 30.12.1899.": "Зазирни за лаштунки: Samira ставить формат Zahl (число). Для Calc сьогодні – це просто <strong>число</strong>. Calc рахує всі дні від 30.12.1899.",
  "Mit dem Format Datum sieht die Zahl wieder aus wie ein Tag. Der Wert ist gleich geblieben.": "З форматом Datum (дата) число знову виглядає як день. Значення залишилося те саме.",

@@ -56,7 +56,7 @@
  "Der Würfel hat kein Gedächtnis. Jeder Wurf fängt neu an.": "تاس حافظه ندارد. هر پرتاب از نو شروع می‌شود.",
  "Würfeln: =ZUFALLSBEREICH(1;6) · Zählen: =ZÄHLENWENN($A$2:$A$11;B2)": "تاس انداختن: ‏<code>=ZUFALLSBEREICH(1;6)</code> · شمردن: ‏<code>=ZÄHLENWENN($A$2:$A$11;B2)</code>",
  "Verschieden große Gruppen vergleicht man mit Anteilen, zum Beispiel im Streifendiagramm.": "گروه‌هایی را که اندازه‌شان فرق دارد با سهم‌ها مقایسه می‌کنند، مثلاً در نمودار نواری.",
- "Calc soll 10-mal würfeln und dann selbst zählen. Klick auf Start.": "‏Calc باید ‏10 بار تاس بیندازد و بعد خودش بشمارد. روی ‏Start کلیک کن.",
+ "Calc soll 10-mal würfeln und dann selbst zählen. Klick auf Start.": "‏Calc باید ‏10 بار تاس بیندازد و بعد خودش بشمارد. روی «شروع» کلیک کن.",
  "ZUFALLSBEREICH(1;6) würfelt: Calc sucht zufällig eine ganze Zahl von 1 bis 6 aus.": "<code>ZUFALLSBEREICH(1;6)</code> تاس می‌اندازد: ‏Calc به‌طور تصادفی یک عدد صحیح از ‏1 تا ‏6 انتخاب می‌کند.",
  "Für 10 Würfe ziehen wir die Formel nach unten. Schau genau: Auch der erste Wurf ändert sich. Calc würfelt bei jeder Eingabe neu.": "برای ‏10 پرتاب، فرمول را به پایین می‌کشیم. دقیق نگاه کن: پرتاب اول هم عوض می‌شود. ‏Calc با هر ورودی دوباره تاس می‌اندازد.",
  "Wie oft kam die 1? ZÄHLENWENN zählt für dich. Zuerst kommt der Bereich mit den Würfen, dann die Zahl, die du suchst.": "عدد ‏1 چند بار آمد؟ <strong>⁦ZÄHLENWENN⁩</strong> برایت می‌شمارد. اول محدوده‌ی پرتاب‌ها می‌آید، بعد عددی که دنبالش هستی.",

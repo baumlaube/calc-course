@@ -47,7 +47,7 @@
  "=AUFRUNDEN(2,43;0) ergibt 3. So rundest du, wenn es reichen muss, z. B. bei Eimern oder Paketen.": "‏<code>=AUFRUNDEN(2,43;0)</code> يعطي ‏3. هكذا تقرّب عندما يجب أن يكفي، مثلًا في الدلاء أو العلب.",
  "=ABRUNDEN(2,43;0) ergibt 2. So rundest du, wenn nur ganze Stücke zählen.": "‏<code>=ABRUNDEN(2,43;0)</code> يعطي ‏2. هكذا تقرّب عندما تُحسب القطع الكاملة فقط.",
  "Die Zahl nach dem Semikolon sagt, wie viele Stellen nach dem Komma bleiben.": "العدد بعد الفاصلة المنقوطة يحدد كم خانة تبقى بعد الفاصلة.",
- "Ein Zimmer hat vier Wände. Immer zwei sind gleich groß. Dazu kommen ein Fenster und eine Tür. Alle Maße sind in Metern. Wie viele Eimer Farbe braucht man? Klick auf Start.": "للغرفة أربعة جدران. كل جدارين متساويان. ويوجد أيضًا نافذة وباب. كل القياسات بالأمتار. كم دلو طلاء نحتاج؟ اضغط على «‏Start».",
+ "Ein Zimmer hat vier Wände. Immer zwei sind gleich groß. Dazu kommen ein Fenster und eine Tür. Alle Maße sind in Metern. Wie viele Eimer Farbe braucht man? Klick auf Start.": "للغرفة أربعة جدران. كل جدارين متساويان. ويوجد أيضًا نافذة وباب. كل القياسات بالأمتار. كم دلو طلاء نحتاج؟ اضغط على «ابدأ».",
  "Zuerst Wand 1: Länge mal Höhe mal Stück. Es gibt zwei solche Wände.": "أولًا الجدار ‏1: <strong>الطول ضرب الارتفاع ضرب العدد</strong>. يوجد جداران مثل هذا.",
  "Das geht mit Sternchen: =B2*C2*D2. Zusammen sind es 22,5 m².": "يمكن ذلك بالنجمة: ‏<code>=B2*C2*D2</code>. المجموع ⁦22,5 m²⁩.",
  "Kürzer geht es mit PRODUKT. Das ist wie SUMME, nur mit mal statt plus. Das Ergebnis bleibt gleich.": "بشكل أقصر مع <strong>PRODUKT</strong>. إنها مثل ‏SUMME، لكن بالضرب بدل الجمع. النتيجة تبقى نفسها.",

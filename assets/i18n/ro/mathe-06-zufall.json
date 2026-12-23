@@ -56,7 +56,7 @@
  "Der Würfel hat kein Gedächtnis. Jeder Wurf fängt neu an.": "Zarul nu are memorie. Fiecare aruncare începe din nou.",
  "Würfeln: =ZUFALLSBEREICH(1;6) · Zählen: =ZÄHLENWENN($A$2:$A$11;B2)": "Dai cu zarul: <code>=ZUFALLSBEREICH(1;6)</code> · Numeri: <code>=ZÄHLENWENN($A$2:$A$11;B2)</code>",
  "Verschieden große Gruppen vergleicht man mit Anteilen, zum Beispiel im Streifendiagramm.": "Grupuri de mărimi diferite le compari cu proporții, de exemplu în diagrama cu benzi.",
- "Calc soll 10-mal würfeln und dann selbst zählen. Klick auf Start.": "Calc trebuie să dea de 10 ori cu zarul și apoi să numere singur. Dă clic pe Start.",
+ "Calc soll 10-mal würfeln und dann selbst zählen. Klick auf Start.": "Calc trebuie să dea de 10 ori cu zarul și apoi să numere singur. Dă clic pe Pornește.",
  "ZUFALLSBEREICH(1;6) würfelt: Calc sucht zufällig eine ganze Zahl von 1 bis 6 aus.": "<code>ZUFALLSBEREICH(1;6)</code> dă cu zarul: Calc alege la întâmplare un număr întreg de la 1 la 6.",
  "Für 10 Würfe ziehen wir die Formel nach unten. Schau genau: Auch der erste Wurf ändert sich. Calc würfelt bei jeder Eingabe neu.": "Pentru 10 aruncări tragem formula în jos. Uită-te atent: și prima aruncare se schimbă. Calc dă din nou cu zarul la fiecare introducere.",
  "Wie oft kam die 1? ZÄHLENWENN zählt für dich. Zuerst kommt der Bereich mit den Würfen, dann die Zahl, die du suchst.": "De câte ori a venit 1? <strong>ZÄHLENWENN</strong> numără pentru tine. Întâi vine domeniul cu aruncările, apoi numărul pe care îl cauți.",

@@ -60,7 +60,7 @@
  "Bestand = alter Bestand + Einnahme − Ausgaben: =H4+C5-SUMME(D5:G5), dann nach unten ziehen.": "موجودی = موجودی قبلی + درآمد − هزینه‌ها: ‏<code>=H4+C5-SUMME(D5:G5)</code>، بعد به پایین بکش.",
  "Monatsabschluss: SUMME unter jede Spalte. Probe: Anfangsbestand + Einnahmen − Ausgaben = letzter Bestand.": "بستن ماه: SUMME زیر هر ستون. وارسی: موجودی اول دوره + درآمدها − هزینه‌ها = آخرین موجودی.",
  "Viele kleine Beträge machen zusammen viel aus.": "مبلغ‌های کوچک زیاد روی هم زیاد می‌شوند.",
- "So sieht Selins Haushaltsbuch am 1. April aus. Klick auf Start.": "دفتر خرج سلین در 1 آوریل این‌طور است. روی Start کلیک کن.",
+ "So sieht Selins Haushaltsbuch am 1. April aus. Klick auf Start.": "دفتر خرج سلین در 1 آوریل این‌طور است. روی «شروع» کلیک کن.",
  "Neu: Jede Ausgabenart hat ihre eigene Spalte – Essen, Handy, Freizeit, Sonstiges. Ganz rechts der Bestand: so viel Geld hat Selin noch. Am Anfang 12,00 € vom März.": "تازه: هر <strong>نوع هزینه</strong> ستون خودش را دارد – Essen، Handy، Freizeit، Sonstiges (خوراک، موبایل، اوقات فراغت، سایر). سمت راست <strong>Bestand</strong> (موجودی): این‌قدر پول سلین هنوز دارد. در شروع <strong>12,00 €</strong> از مارس.",
  "1. April: Taschengeld, 40,00 €. Selin bekommt Geld → Spalte Einnahme.": "1 آوریل: پول توجیبی، ‏40,00 €. سلین پول می‌گیرد → ستون <strong>Einnahme</strong> (درآمد).",
  "Der neue Bestand: alter Bestand + Einnahme − Ausgaben. Die Ausgaben stehen in D bis G – darum SUMME(D5:G5). Leere Zellen zählen als 0.": "موجودی تازه: <strong>موجودی قبلی + درآمد − هزینه‌ها</strong>. هزینه‌ها در D تا G هستند – برای همین ‏<code>SUMME(D5:G5)</code>. خانه‌های خالی 0 حساب می‌شوند.",

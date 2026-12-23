@@ -74,7 +74,7 @@
  "Ein Minus beim Gewinn heißt Verlust: Es fehlt Geld.": "Një minus te fitimi do të thotë <strong>humbje</strong>: mungojnë para.",
  "Wird weniger verkauft, kostet jedes Stück mehr – der Einkauf ist ja schon bezahlt.": "Nëse shitet më pak, çdo copë kushton më shumë – blerja është paguar tashmë.",
  "Stückzahl und Kosten pro Stück stehen in einer eigenen Zelle und kommen mit $ in die Formel. Dann rechnet alles neu, wenn sich etwas ändert.": "Numri i copëve dhe kosto për copë qëndrojnë në një qelizë më vete dhe hyjnë në formulë me <code>$</code>. Atëherë gjithçka rillogaritet kur ndryshon diçka.",
- "Die 8a verkauft beim Elternabend Muffins. Mia macht die Kalkulation. Schau zu – gleich machst du das Gleiche mit Waffeln. Klick auf Start.": "Klasa 8a shet mafina në mbrëmjen e prindërve. Mia bën llogaritjen e kostos. Shiko – pas pak bën të njëjtën gjë me vafla. Kliko Start.",
+ "Die 8a verkauft beim Elternabend Muffins. Mia macht die Kalkulation. Schau zu – gleich machst du das Gleiche mit Waffeln. Klick auf Start.": "Klasa 8a shet mafina në mbrëmjen e prindërve. Mia bën llogaritjen e kostos. Shiko – pas pak bën të njëjtën gjë me vafla. Kliko te Fillo.",
  "Erst der Einkauf: Kosten = Anzahl · Preis. Mia schreibt die Formel einmal und zieht sie nach unten.": "Fillimisht blerja: kostot = sasia · çmimi. Mia e shkruan formulën një herë dhe e tërheq poshtë.",
  "Der ganze Einkauf: =SUMME(D4:D8) – 12,00 €.": "E gjithë blerja: <code>=SUMME(D4:D8)</code> – 12,00 €.",
  "Was kostet ein Muffin? Einkauf geteilt durch die Muffins: =D9/B1. Teilen ist der Schrägstrich /.": "Sa kushton <strong>një</strong> mafin? Blerja pjesëtuar me mafinat: <code>=D9/B1</code>. Pjesëtimi është vija e pjerrët <code>/</code>.",

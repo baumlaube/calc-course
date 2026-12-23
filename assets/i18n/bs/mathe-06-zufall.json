@@ -56,7 +56,7 @@
  "Der Würfel hat kein Gedächtnis. Jeder Wurf fängt neu an.": "Kocka nema pamćenje. Svako bacanje počinje iznova.",
  "Würfeln: =ZUFALLSBEREICH(1;6) · Zählen: =ZÄHLENWENN($A$2:$A$11;B2)": "Bacanje: <code>=ZUFALLSBEREICH(1;6)</code> · Brojanje: <code>=ZÄHLENWENN($A$2:$A$11;B2)</code>",
  "Verschieden große Gruppen vergleicht man mit Anteilen, zum Beispiel im Streifendiagramm.": "Grupe različite veličine porede se pomoću udjela, na primjer u trakastom dijagramu.",
- "Calc soll 10-mal würfeln und dann selbst zählen. Klick auf Start.": "Calc treba baciti kocku 10 puta i onda sam prebrojati. Klikni na Start.",
+ "Calc soll 10-mal würfeln und dann selbst zählen. Klick auf Start.": "Calc treba baciti kocku 10 puta i onda sam prebrojati. Klikni na Počni.",
  "ZUFALLSBEREICH(1;6) würfelt: Calc sucht zufällig eine ganze Zahl von 1 bis 6 aus.": "<code>ZUFALLSBEREICH(1;6)</code> baca kocku: Calc slučajno bira cijeli broj od 1 do 6.",
  "Für 10 Würfe ziehen wir die Formel nach unten. Schau genau: Auch der erste Wurf ändert sich. Calc würfelt bei jeder Eingabe neu.": "Za 10 bacanja povlačimo formulu prema dolje. Pogledaj pažljivo: i prvo bacanje se mijenja. Calc ponovo baca kocku pri svakom unosu.",
  "Wie oft kam die 1? ZÄHLENWENN zählt für dich. Zuerst kommt der Bereich mit den Würfen, dann die Zahl, die du suchst.": "Koliko puta je pala 1? <strong>ZÄHLENWENN</strong> broji za tebe. Prvo dolazi područje s bacanjima, onda broj koji tražiš.",

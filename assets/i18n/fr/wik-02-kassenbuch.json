@@ -62,7 +62,7 @@
  "Bestand = alter Bestand + Einnahme − Ausgabe: =F4+D5-E5, dann nach unten ziehen.": "Solde = ancien solde + recette − dépense : <code>=F4+D5-E5</code>, puis tire vers le bas.",
  "Der Bestand ist nie negativ. Kassensturz: Das gezählte Geld muss gleich dem Bestand sein.": "Le solde n'est jamais négatif. Comptage de caisse : l'argent compté doit être égal au solde.",
  "Wie im Büro: Datum 08.03.2027, Beträge mit Tausenderpunkt und zwei Nachkommastellen: 1.234,56 €.": "Comme au bureau : date 08.03.2027, montants avec point des milliers et deux décimales : 1.234,56 €.",
- "So sieht das Kassenbuch vom Kiosk am 1. März aus. Klick auf Start.": "Voici le livre de caisse du kiosque le 1er mars. Clique sur Start.",
+ "So sieht das Kassenbuch vom Kiosk am 1. März aus. Klick auf Start.": "Voici le livre de caisse du kiosque le 1er mars. Clique sur Démarrer.",
  "Jede Zeile ist ein Beleg: Nummer, Datum, Text, Einnahme oder Ausgabe. Ganz rechts der Bestand – so viel Geld muss in der Kasse sein. Am Anfang: 50,00 € Wechselgeld.": "Chaque ligne est une pièce : numéro, date, texte, recette ou dépense. Tout à droite, le <strong>Bestand</strong> (solde) – il doit y avoir autant d'argent dans la caisse. Au début : <strong>50,00 €</strong> de monnaie.",
  "Beleg 1: Kassenbon der Bäckerei, 27,00 € für Brezeln. Das Geld geht aus der Kasse → Spalte Ausgabe.": "Pièce 1 : ticket de caisse de la boulangerie, 27,00 € pour des bretzels. L'argent sort de la caisse → colonne <strong>Ausgabe</strong>.",
  "Der neue Bestand: alter Bestand + Einnahme − Ausgabe. In F5: =F4+D5-E5. Die leere Einnahme zählt als 0.": "Le nouveau solde : <strong>ancien solde + recette − dépense</strong>. En F5 : <code>=F4+D5-E5</code>. La recette vide compte comme 0.",

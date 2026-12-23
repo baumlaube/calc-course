@@ -60,7 +60,7 @@
  "Bestand = alter Bestand + Einnahme − Ausgaben: =H4+C5-SUMME(D5:G5), dann nach unten ziehen.": "Остаток = старый остаток + поступление − расходы: <code>=H4+C5-SUMME(D5:G5)</code>, потом протяни вниз.",
  "Monatsabschluss: SUMME unter jede Spalte. Probe: Anfangsbestand + Einnahmen − Ausgaben = letzter Bestand.": "Итоги месяца: SUMME под каждым столбцом. Проверка: начальный остаток + поступления − расходы = последний остаток.",
  "Viele kleine Beträge machen zusammen viel aus.": "Много мелких сумм вместе дают много.",
- "So sieht Selins Haushaltsbuch am 1. April aus. Klick auf Start.": "Так выглядит домашний бюджет Селин 1 апреля. Нажми Start.",
+ "So sieht Selins Haushaltsbuch am 1. April aus. Klick auf Start.": "Так выглядит домашний бюджет Селин 1 апреля. Нажми «Начать».",
  "Neu: Jede Ausgabenart hat ihre eigene Spalte – Essen, Handy, Freizeit, Sonstiges. Ganz rechts der Bestand: so viel Geld hat Selin noch. Am Anfang 12,00 € vom März.": "Новое: у каждого <strong>вида расходов</strong> свой столбец – Essen, Handy, Freizeit, Sonstiges (еда, телефон, досуг, прочее). Справа <strong>Bestand</strong> (остаток): столько денег у Селин ещё есть. В начале <strong>12,00 €</strong> с марта.",
  "1. April: Taschengeld, 40,00 €. Selin bekommt Geld → Spalte Einnahme.": "1 апреля: карманные деньги, 40,00 €. Селин получает деньги → столбец <strong>Einnahme</strong> (поступление).",
  "Der neue Bestand: alter Bestand + Einnahme − Ausgaben. Die Ausgaben stehen in D bis G – darum SUMME(D5:G5). Leere Zellen zählen als 0.": "Новый остаток: <strong>старый остаток + поступление − расходы</strong>. Расходы стоят в D–G – поэтому <code>SUMME(D5:G5)</code>. Пустые ячейки считаются как 0.",

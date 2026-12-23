@@ -63,7 +63,7 @@
  "Lohn = Stunden · Stundenlohn, z. B. =F4*$B$1. Ohne · 24 ist der Lohn viel zu klein.": "Tiền lương = số giờ · lương theo giờ, ví dụ <code>=F4*$B$1</code>. Không có · 24 thì tiền lương quá ít.",
  "Eine Summe über 24 Stunden braucht den Format-Code [HH]:MM.": "Một tổng trên 24 giờ cần Format-Code <code>[HH]:MM</code>.",
  "45 Minuten sind 0,75 Stunden, nicht 0,45. Schreib deine Zeiten auf und prüf deinen Lohn nach.": "45 phút là 0,75 giờ, không phải 0,45. Hãy ghi lại giờ làm và kiểm tra tiền lương.",
- "Deniz schreibt die ganze Woche in einen Stundenzettel. Dienstag bis Freitag stehen schon drin. Klick auf Start.": "Deniz ghi cả tuần vào một bảng chấm công. Thứ Ba đến thứ Sáu đã có sẵn. Bấm Start.",
+ "Deniz schreibt die ganze Woche in einen Stundenzettel. Dienstag bis Freitag stehen schon drin. Klick auf Start.": "Deniz ghi cả tuần vào một bảng chấm công. Thứ Ba đến thứ Sáu đã có sẵn. Bấm Bắt đầu.",
  "Montag: Beginn 9:30, Ende 15:30, Pause 0:30. Deniz tippt immer mit Doppelpunkt – daran erkennt Calc eine Uhrzeit.": "Thứ Hai: bắt đầu 9:30, kết thúc 15:30, nghỉ 0:30. Deniz luôn gõ bằng <strong>dấu hai chấm</strong> – nhờ đó Calc nhận ra đây là giờ.",
  "Arbeitszeit = Ende − Beginn − Pause.": "Giờ làm = kết thúc − bắt đầu − nghỉ.",
  "Calc zeigt 0,229…?! Calc speichert Zeit als Teil vom Tag: 24 Stunden sind 1. 5½ Stunden sind 0,229 vom Tag.": "Calc hiện <strong>0,229…</strong>?! Calc lưu thời gian như <strong>một phần của ngày</strong>: 24 giờ là 1. 5½ giờ là 0,229 của ngày.",

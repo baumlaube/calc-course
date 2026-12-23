@@ -74,7 +74,7 @@
  "Ein Minus beim Gewinn heißt Verlust: Es fehlt Geld.": "Un minus la profit înseamnă <strong>pierdere</strong>: lipsesc bani.",
  "Wird weniger verkauft, kostet jedes Stück mehr – der Einkauf ist ja schon bezahlt.": "Dacă se vinde mai puțin, fiecare bucată costă mai mult – cumpărăturile sunt deja plătite.",
  "Stückzahl und Kosten pro Stück stehen in einer eigenen Zelle und kommen mit $ in die Formel. Dann rechnet alles neu, wenn sich etwas ändert.": "Numărul de bucăți și costul pe bucată stau într-o celulă proprie și intră în formulă cu <code>$</code>. Atunci totul se recalculează când se schimbă ceva.",
- "Die 8a verkauft beim Elternabend Muffins. Mia macht die Kalkulation. Schau zu – gleich machst du das Gleiche mit Waffeln. Klick auf Start.": "Clasa 8a vinde brioșe la ședința cu părinții. Mia face calculul de cost. Uită-te – imediat faci același lucru cu vafe. Dă clic pe Start.",
+ "Die 8a verkauft beim Elternabend Muffins. Mia macht die Kalkulation. Schau zu – gleich machst du das Gleiche mit Waffeln. Klick auf Start.": "Clasa 8a vinde brioșe la ședința cu părinții. Mia face calculul de cost. Uită-te – imediat faci același lucru cu vafe. Dă clic pe Pornește.",
  "Erst der Einkauf: Kosten = Anzahl · Preis. Mia schreibt die Formel einmal und zieht sie nach unten.": "Întâi cumpărăturile: cost = cantitate · preț. Mia scrie formula o dată și o trage în jos.",
  "Der ganze Einkauf: =SUMME(D4:D8) – 12,00 €.": "Toate cumpărăturile: <code>=SUMME(D4:D8)</code> – 12,00 €.",
  "Was kostet ein Muffin? Einkauf geteilt durch die Muffins: =D9/B1. Teilen ist der Schrägstrich /.": "Cât costă <strong>o</strong> brioșă? Cumpărăturile împărțite la brioșe: <code>=D9/B1</code>. Împărțirea este bara oblică <code>/</code>.",

@@ -74,7 +74,7 @@
  "Ein Minus beim Gewinn heißt Verlust: Es fehlt Geld.": "Минус у прибыли значит <strong>убыток</strong>: не хватает денег.",
  "Wird weniger verkauft, kostet jedes Stück mehr – der Einkauf ist ja schon bezahlt.": "Если продано меньше, каждая штука стоит больше – ведь закупка уже оплачена.",
  "Stückzahl und Kosten pro Stück stehen in einer eigenen Zelle und kommen mit $ in die Formel. Dann rechnet alles neu, wenn sich etwas ändert.": "Количество штук и затраты на штуку стоят в отдельной ячейке и попадают в формулу с <code>$</code>. Тогда всё пересчитывается, когда что-то меняется.",
- "Die 8a verkauft beim Elternabend Muffins. Mia macht die Kalkulation. Schau zu – gleich machst du das Gleiche mit Waffeln. Klick auf Start.": "8a продаёт маффины на родительском собрании. Мия делает калькуляцию. Посмотри – сейчас ты сделаешь то же самое с вафлями. Нажми Start.",
+ "Die 8a verkauft beim Elternabend Muffins. Mia macht die Kalkulation. Schau zu – gleich machst du das Gleiche mit Waffeln. Klick auf Start.": "8a продаёт маффины на родительском собрании. Мия делает калькуляцию. Посмотри – сейчас ты сделаешь то же самое с вафлями. Нажми «Начать».",
  "Erst der Einkauf: Kosten = Anzahl · Preis. Mia schreibt die Formel einmal und zieht sie nach unten.": "Сначала закупка: затраты = количество · цена. Мия пишет формулу один раз и тянет её вниз.",
  "Der ganze Einkauf: =SUMME(D4:D8) – 12,00 €.": "Вся закупка: <code>=SUMME(D4:D8)</code> – 12,00 €.",
  "Was kostet ein Muffin? Einkauf geteilt durch die Muffins: =D9/B1. Teilen ist der Schrägstrich /.": "Сколько стоит <strong>один</strong> маффин? Закупку разделить на маффины: <code>=D9/B1</code>. Деление – это косая черта <code>/</code>.",

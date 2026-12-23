@@ -74,7 +74,7 @@
  "Ein Minus beim Gewinn heißt Verlust: Es fehlt Geld.": "Un menos en la ganancia significa <strong>pérdida</strong>: falta dinero.",
  "Wird weniger verkauft, kostet jedes Stück mehr – der Einkauf ist ja schon bezahlt.": "Si se vende menos, cada pieza cuesta más – la compra ya está pagada.",
  "Stückzahl und Kosten pro Stück stehen in einer eigenen Zelle und kommen mit $ in die Formel. Dann rechnet alles neu, wenn sich etwas ändert.": "El número de piezas y el coste por pieza están en su propia celda y entran en la fórmula con <code>$</code>. Así todo se recalcula cuando algo cambia.",
- "Die 8a verkauft beim Elternabend Muffins. Mia macht die Kalkulation. Schau zu – gleich machst du das Gleiche mit Waffeln. Klick auf Start.": "La 8a vende muffins en la reunión de padres. Mia hace el cálculo de costes. Mira – enseguida tú haces lo mismo con gofres. Haz clic en Start.",
+ "Die 8a verkauft beim Elternabend Muffins. Mia macht die Kalkulation. Schau zu – gleich machst du das Gleiche mit Waffeln. Klick auf Start.": "La 8a vende muffins en la reunión de padres. Mia hace el cálculo de costes. Mira – enseguida tú haces lo mismo con gofres. Haz clic en Empezar.",
  "Erst der Einkauf: Kosten = Anzahl · Preis. Mia schreibt die Formel einmal und zieht sie nach unten.": "Primero la compra: costes = cantidad · precio. Mia escribe la fórmula una vez y la arrastra hacia abajo.",
  "Der ganze Einkauf: =SUMME(D4:D8) – 12,00 €.": "Toda la compra: <code>=SUMME(D4:D8)</code> – 12,00 €.",
  "Was kostet ein Muffin? Einkauf geteilt durch die Muffins: =D9/B1. Teilen ist der Schrägstrich /.": "¿Cuánto cuesta <strong>un</strong> muffin? La compra dividida entre los muffins: <code>=D9/B1</code>. Dividir es la barra <code>/</code>.",

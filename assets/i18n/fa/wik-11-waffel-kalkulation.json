@@ -74,7 +74,7 @@
  "Ein Minus beim Gewinn heißt Verlust: Es fehlt Geld.": "منفی در سود یعنی <strong>ضرر</strong>: پول کم است.",
  "Wird weniger verkauft, kostet jedes Stück mehr – der Einkauf ist ja schon bezahlt.": "اگر کمتر فروخته شود، هر عدد بیشتر خرج دارد – چون خرید از قبل پرداخت شده.",
  "Stückzahl und Kosten pro Stück stehen in einer eigenen Zelle und kommen mit $ in die Formel. Dann rechnet alles neu, wenn sich etwas ändert.": "تعداد و هزینهٔ هر عدد در خانهٔ جداگانه‌ای هستند و با ‏<code>$</code> وارد فرمول می‌شوند. آن وقت وقتی چیزی عوض شود، همه‌چیز دوباره حساب می‌شود.",
- "Die 8a verkauft beim Elternabend Muffins. Mia macht die Kalkulation. Schau zu – gleich machst du das Gleiche mit Waffeln. Klick auf Start.": "کلاس 8a در جلسهٔ اولیا مافین می‌فروشد. میا محاسبهٔ هزینه را انجام می‌دهد. نگاه کن – الان تو همین کار را با وافل می‌کنی. روی Start کلیک کن.",
+ "Die 8a verkauft beim Elternabend Muffins. Mia macht die Kalkulation. Schau zu – gleich machst du das Gleiche mit Waffeln. Klick auf Start.": "کلاس 8a در جلسهٔ اولیا مافین می‌فروشد. میا محاسبهٔ هزینه را انجام می‌دهد. نگاه کن – الان تو همین کار را با وافل می‌کنی. روی «شروع» کلیک کن.",
  "Erst der Einkauf: Kosten = Anzahl · Preis. Mia schreibt die Formel einmal und zieht sie nach unten.": "اول خرید: هزینه = تعداد · قیمت. میا فرمول را یک بار می‌نویسد و به پایین می‌کشد.",
  "Der ganze Einkauf: =SUMME(D4:D8) – 12,00 €.": "کل خرید: ‏<code>=SUMME(D4:D8)</code> – ‏12,00 €.",
  "Was kostet ein Muffin? Einkauf geteilt durch die Muffins: =D9/B1. Teilen ist der Schrägstrich /.": "<strong>یک</strong> مافین چقدر خرج دارد؟ خرید تقسیم بر تعداد مافین‌ها: ‏<code>=D9/B1</code>. تقسیم خط مورب است ‏<code>/</code>.",

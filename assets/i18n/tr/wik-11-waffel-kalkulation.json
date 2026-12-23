@@ -74,7 +74,7 @@
  "Ein Minus beim Gewinn heißt Verlust: Es fehlt Geld.": "Kârda eksi <strong>zarar</strong> demektir: Para eksik.",
  "Wird weniger verkauft, kostet jedes Stück mehr – der Einkauf ist ja schon bezahlt.": "Daha az satılırsa her parça daha pahalıya gelir – alışverişin parası zaten ödendi.",
  "Stückzahl und Kosten pro Stück stehen in einer eigenen Zelle und kommen mit $ in die Formel. Dann rechnet alles neu, wenn sich etwas ändert.": "Parça sayısı ve parça başı maliyet ayrı bir hücrede durur ve formüle <code>$</code> ile girer. Böylece bir şey değişince her şey yeniden hesaplanır.",
- "Die 8a verkauft beim Elternabend Muffins. Mia macht die Kalkulation. Schau zu – gleich machst du das Gleiche mit Waffeln. Klick auf Start.": "8a veli toplantısında muffin satıyor. Mia maliyet hesabını yapıyor. İzle – az sonra sen aynısını waffle'larla yapacaksın. Start'a tıkla.",
+ "Die 8a verkauft beim Elternabend Muffins. Mia macht die Kalkulation. Schau zu – gleich machst du das Gleiche mit Waffeln. Klick auf Start.": "8a veli toplantısında muffin satıyor. Mia maliyet hesabını yapıyor. İzle – az sonra sen aynısını waffle'larla yapacaksın. Başla'ya tıkla.",
  "Erst der Einkauf: Kosten = Anzahl · Preis. Mia schreibt die Formel einmal und zieht sie nach unten.": "Önce alışveriş: maliyet = adet · fiyat. Mia formülü bir kez yazar ve aşağı sürükler.",
  "Der ganze Einkauf: =SUMME(D4:D8) – 12,00 €.": "Bütün alışveriş: <code>=SUMME(D4:D8)</code> – 12,00 €.",
  "Was kostet ein Muffin? Einkauf geteilt durch die Muffins: =D9/B1. Teilen ist der Schrägstrich /.": "<strong>Bir</strong> muffin kaça mal olur? Alışveriş bölü muffinler: <code>=D9/B1</code>. Bölmek eğik çizgidir <code>/</code>.",

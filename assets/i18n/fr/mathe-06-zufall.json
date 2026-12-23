@@ -56,7 +56,7 @@
  "Der Würfel hat kein Gedächtnis. Jeder Wurf fängt neu an.": "Le dé n’a pas de mémoire. Chaque lancer recommence à zéro.",
  "Würfeln: =ZUFALLSBEREICH(1;6) · Zählen: =ZÄHLENWENN($A$2:$A$11;B2)": "Lancer le dé : <code>=ZUFALLSBEREICH(1;6)</code> · Compter : <code>=ZÄHLENWENN($A$2:$A$11;B2)</code>",
  "Verschieden große Gruppen vergleicht man mit Anteilen, zum Beispiel im Streifendiagramm.": "Pour comparer des groupes de tailles différentes, on utilise des proportions, par exemple dans le diagramme en bandes.",
- "Calc soll 10-mal würfeln und dann selbst zählen. Klick auf Start.": "Calc doit lancer le dé 10 fois et compter lui-même. Clique sur Start.",
+ "Calc soll 10-mal würfeln und dann selbst zählen. Klick auf Start.": "Calc doit lancer le dé 10 fois et compter lui-même. Clique sur Démarrer.",
  "ZUFALLSBEREICH(1;6) würfelt: Calc sucht zufällig eine ganze Zahl von 1 bis 6 aus.": "<code>ZUFALLSBEREICH(1;6)</code> lance le dé : Calc choisit au hasard un nombre entier de 1 à 6.",
  "Für 10 Würfe ziehen wir die Formel nach unten. Schau genau: Auch der erste Wurf ändert sich. Calc würfelt bei jeder Eingabe neu.": "Pour 10 lancers, nous tirons la formule vers le bas. Regarde bien : le premier lancer change aussi. Calc relance les dés à chaque saisie.",
  "Wie oft kam die 1? ZÄHLENWENN zählt für dich. Zuerst kommt der Bereich mit den Würfen, dann die Zahl, die du suchst.": "Combien de fois le 1 est-il sorti ? <strong>ZÄHLENWENN</strong> compte pour toi. D’abord la plage avec les lancers, puis le nombre que tu cherches.",

@@ -63,7 +63,7 @@
  "Lohn = Stunden · Stundenlohn, z. B. =F4*$B$1. Ohne · 24 ist der Lohn viel zu klein.": "Ücret = saat · saatlik ücret, ör. <code>=F4*$B$1</code>. · 24 olmadan ücret çok küçük olur.",
  "Eine Summe über 24 Stunden braucht den Format-Code [HH]:MM.": "24 saati aşan bir toplam için Format-Code <code>[HH]:MM</code> gerekir.",
  "45 Minuten sind 0,75 Stunden, nicht 0,45. Schreib deine Zeiten auf und prüf deinen Lohn nach.": "45 dakika 0,75 saattir, 0,45 değil. Saatlerini yaz ve ücretini kontrol et.",
- "Deniz schreibt die ganze Woche in einen Stundenzettel. Dienstag bis Freitag stehen schon drin. Klick auf Start.": "Deniz bütün haftayı bir çalışma çizelgesine yazıyor. Salıdan cumaya kadar zaten yazılı. Start'a tıkla.",
+ "Deniz schreibt die ganze Woche in einen Stundenzettel. Dienstag bis Freitag stehen schon drin. Klick auf Start.": "Deniz bütün haftayı bir çalışma çizelgesine yazıyor. Salıdan cumaya kadar zaten yazılı. Başla'ya tıkla.",
  "Montag: Beginn 9:30, Ende 15:30, Pause 0:30. Deniz tippt immer mit Doppelpunkt – daran erkennt Calc eine Uhrzeit.": "Pazartesi: başlangıç 9:30, bitiş 15:30, mola 0:30. Deniz her zaman <strong>iki noktayla</strong> yazıyor – Calc bir saati buradan tanır.",
  "Arbeitszeit = Ende − Beginn − Pause.": "Çalışma süresi = bitiş − başlangıç − mola.",
  "Calc zeigt 0,229…?! Calc speichert Zeit als Teil vom Tag: 24 Stunden sind 1. 5½ Stunden sind 0,229 vom Tag.": "Calc <strong>0,229…</strong> gösteriyor?! Calc zamanı <strong>günün bir parçası</strong> olarak kaydeder: 24 saat 1'dir. 5½ saat günün 0,229'udur.",

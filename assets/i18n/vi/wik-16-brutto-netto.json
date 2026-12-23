@@ -78,7 +78,7 @@
  "Netto = Brutto − Summe der Abzüge.": "Netto = Brutto − tổng các khoản trừ.",
  "Kurzer Weg: =B2*(1-B9). Die 1 steht für 100 %.": "Cách ngắn: <code>=B2*(1-B9)</code>. Số 1 là 100 %.",
  "Wer mehr verdient, zahlt auch Lohnsteuer. Die echten Zahlen stehen auf deinem Lohnzettel.": "Ai kiếm nhiều hơn thì cũng phải đóng Lohnsteuer (thuế thu nhập). Số thật được ghi trên phiếu lương của bạn.",
- "So sieht Leylas Lohnzettel in Calc aus. Die Beträge fehlen noch. Klick auf Start.": "Đây là phiếu lương của Leyla trong Calc. Các số tiền còn thiếu. Bấm Start.",
+ "So sieht Leylas Lohnzettel in Calc aus. Die Beträge fehlen noch. Klick auf Start.": "Đây là phiếu lương của Leyla trong Calc. Các số tiền còn thiếu. Bấm Bắt đầu.",
  "Oben steht das Brutto: 1.100 €. So steht es in Leylas Vertrag.": "Ở trên cùng là <strong>Brutto</strong> (lương gộp): 1.100 €. Hợp đồng của Leyla ghi như vậy.",
  "Davon gehen vier Abzüge weg, für vier Versicherungen. Jeder Abzug ist ein Teil vom Brutto. Wie viel, sagt der Satz.": "Từ đó bị trừ bốn <strong>khoản trừ</strong>, cho bốn loại bảo hiểm. Mỗi khoản trừ là một phần của Brutto. Bao nhiêu thì do <strong>tỉ lệ</strong> cho biết.",
  "Rentenversicherung: Brutto mal Satz, also =B2*B5. Das sind 102,30 €. Ohne /100 – das % hat Calc schon eingerechnet.": "Rentenversicherung (bảo hiểm hưu trí): Brutto nhân tỉ lệ, tức là <code>=B2*B5</code>. Được 102,30 €. Không cần /100 – Calc đã tính % vào rồi.",
