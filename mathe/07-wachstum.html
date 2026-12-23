@@ -1,0 +1,461 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wachstum – immer mal die gleiche Zahl · Calc-Kurs Mathe</title>
+<meta name="description" content="Mathe mit LibreOffice Calc, Klasse 10: exponentielles Wachstum, Wachstumsfaktor, Zunahme und Abnahme, Halbwertszeit, Vergleich mit linearem Wachstum im Diagramm.">
+<link rel="canonical" href="https://calc.herrseibert.de/mathe/07-wachstum.html">
+<!-- vorschau -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Calc-Kurs">
+<meta property="og:locale" content="de_DE">
+<meta property="og:url" content="https://calc.herrseibert.de/mathe/07-wachstum.html">
+<meta property="og:title" content="Wachstum – immer mal die gleiche Zahl · Calc-Kurs Mathe">
+<meta property="og:description" content="Mathe mit LibreOffice Calc, Klasse 10: exponentielles Wachstum, Wachstumsfaktor, Zunahme und Abnahme, Halbwertszeit, Vergleich mit linearem Wachstum im Diagramm.">
+<meta property="og:image" content="https://calc.herrseibert.de/vorschau.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Calc-Kurs – LibreOffice Calc lernen, mit Sprachhilfe in 13 Sprachen">
+<meta name="twitter:card" content="summary_large_image">
+<!-- /vorschau -->
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/kurs.css?v=6d50c3fbbf">
+<link rel="stylesheet" href="../assets/bausteine.css?v=55753a39aa">
+<script src="../assets/i18n.js?v=86a573a20b" data-page="mathe-07-wachstum" data-langs="de,en,uk,ar,ru,tr,fa,ro,sq,pl,vi,fr,es,bs"></script>
+<script src="../assets/kurs.js?v=a069fee970"></script>
+<script src="../assets/minicalc.js?v=f83ea4fcf3" defer></script>
+<script src="../assets/minichart.js?v=28363586ed" defer></script>
+<script src="../assets/fragen.js?v=1e4289aa23" defer></script>
+<script src="../assets/wdh.js?v=cf81cfa0bf" defer></script>
+<script src="../assets/bausteine.js?v=313e0c3830" defer></script>
+<script src="../assets/register.js?v=df52965537" defer></script>
+<script src="../assets/anim.js?v=7348d88fa2" defer></script>
+<script src="../assets/spiel.js?v=13bf4e2b48" defer></script>
+<script src="../assets/spiel-schiffe.js?v=fc42d4c791" defer></script>
+<script src="../assets/spiel-sudoku.js?v=914fc420a2" defer></script>
+<script src="../assets/spiel-verschmelzen.js?v=453e41a8ed" defer></script>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../index.html"><img class="logo" src="../favicon.svg" alt="" width="34" height="34"> Calc-Kurs <span>· LibreOffice Calc</span></a>
+    <span class="spacer"></span>
+    <button class="theme-btn" type="button" aria-label="Hell oder dunkel umschalten">◐ Hell/Dunkel</button>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <h1>Wachstum – immer mal die gleiche Zahl</h1>
+    <div class="meta">
+      <span class="chip">Mathe mit Calc · Klasse 10</span>
+      <span class="chip">⏱ eine Doppelstunde</span>
+      <span class="chip">Vorwissen: Prozent, Formeln ziehen mit $, Diagramme</span>
+    </div>
+  </section>
+
+  <!-- Calc-Wörter: kleine Wortliste (DaZ) -->
+  <details class="card woerter" id="woerter">
+    <summary><span class="t">📖 Calc-Wörter für diesen Baustein</span></summary>
+    <p class="note">Die Wörter links bleiben deutsch. So stehen sie in Calc und in den Aufgaben.</p>
+    <table class="plain">
+      <tbody>
+        <tr><th class="wort" lang="de">das Wachstum</th><td>Etwas wird mehr. In Mathe sagt man auch Wachstum, wenn es weniger wird.</td></tr>
+        <tr><th class="wort" lang="de">der Wachstumsfaktor</th><td>die Zahl, mit der du in jedem Schritt malnimmst. 20 % mehr heißt mal 1,2.</td></tr>
+        <tr><th class="wort" lang="de">linear</th><td>In jedem Schritt kommt gleich viel dazu. Im Diagramm ist das eine gerade Linie.</td></tr>
+        <tr><th class="wort" lang="de">exponentiell</th><td>In jedem Schritt wird mit der gleichen Zahl malgenommen. Im Diagramm ist das eine Kurve.</td></tr>
+        <tr><th class="wort" lang="de">hoch</th><td>2 hoch 5 heißt: 5-mal die 2 malnehmen, also 2 · 2 · 2 · 2 · 2. In Calc schreibst du <code>2^5</code>.</td></tr>
+        <tr><th class="wort" lang="de">die Halbwertszeit</th><td>die Zeit, bis nur noch die Hälfte da ist</td></tr>
+      </tbody>
+    </table>
+  </details>
+
+  <!-- Lernschritte als Register (register.js) -->
+  <div id="lernen">
+  <!-- 1 · Einstieg mit Vorhersage -->
+  <section class="card" id="problem" data-tab="Start" data-wait>
+    <h2><span class="step-no">1</span> Welchen Lohn nimmst du? <span class="chip">3 Min</span></h2>
+    <p class="lead">💶 Tarik bekommt einen Ferienjob für 20 Tage. Er darf sich aussuchen, wie er bezahlt wird.</p>
+    <ul>
+      <li><strong>Angebot A:</strong> jeden Tag 100 €</li>
+      <li><strong>Angebot B:</strong> am 1. Tag nur 1 Cent, dann jeden Tag doppelt so viel wie am Tag davor</li>
+    </ul>
+    <p><strong>Überleg:</strong> Womit verdient Tarik in 20 Tagen mehr?</p>
+    <div class="choices" id="predict">
+      <button type="button" class="choice" data-v="a">mit Angebot A</button>
+      <button type="button" class="choice" data-v="b">mit Angebot B</button>
+      <button type="button" class="choice" data-v="gleich">Beides ist ungefähr gleich.</button>
+    </div>
+    <p class="fb" id="fb1" aria-live="polite"></p>
+    <div id="nachher" hidden>
+      <div id="calc1"></div>
+    </div>
+    <p class="note">🏁 Heute rechnest du aus, wie schnell etwas wächst oder weniger wird. Am Ende des Lernblocks wartet ein Minispiel auf dich.</p>
+  </section>
+
+  <!-- 2 · Weißt du noch? -->
+  <section class="card wdh" id="wdh" data-tab="Weißt du noch?" data-wait>
+    <h2><span class="step-no">2</span> 🧠 Weißt du noch? <span class="chip">4 Min</span></h2>
+    <p class="lead">Drei kurze Aufgaben zu dem, was du heute brauchst. Erst selbst überlegen, dann nachsehen.</p>
+    <div id="wdh-box"></div>
+  </section>
+
+  <!-- 3 · Erklärung als Animation -->
+  <section class="card" id="erklaerung" data-tab="So geht's" data-wait>
+    <h2><span class="step-no">3</span> Algen im Badesee <span class="chip">10 Min</span></h2>
+    <div id="anim1"></div>
+    <div class="rule">Wachstumsfaktor bei 20 % mehr: <code>=1+B2</code><br>Schritt für Schritt: <code>=B6*$B$3</code><br>In einem Schritt: <code>=$B$1*$B$3^A6</code></div>
+    <h3 class="sub">Fallen</h3>
+    <div class="tbl-scroll">
+      <table class="plain">
+        <thead><tr><th>Das siehst du</th><th>Das ist passiert</th><th>So wird es richtig</th></tr></thead>
+        <tbody>
+          <tr><td>✘ Ab der 2. Woche steht 0.</td><td>Der Faktor ist beim Ziehen weggerutscht.</td><td>Halt ihn fest: <code>$B$3</code></td></tr>
+          <tr><td>✘ Es kommen jede Woche genau 20 m² dazu.</td><td>Du nimmst immer 20 % vom Start.</td><td>Nimm die Woche davor mal den Faktor.</td></tr>
+          <tr><td>✘ Nach 1 Woche sind es nur 20 m².</td><td>Du hast mal 0,2 gerechnet. Das sind nur die neuen Algen.</td><td>Es fehlt die 1: <code>=1+B2</code></td></tr>
+          <tr><td>✘ Nach 4 Wochen steht 480.</td><td>Du hast mal 4 gerechnet statt hoch 4.</td><td>Nimm das Zeichen <code>^</code></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="wissen" id="gut-zu-wissen">
+      <h3 class="sub">💡 Gut zu wissen</h3>
+      <ul>
+        <li>Ist der Faktor größer als 1, wird es mehr. Ist er kleiner als 1, wird es weniger.</li>
+        <li>10-mal 3 % mehr sind zusammen nicht 30 %, sondern rund 34 %. Denn auch das Neue wächst mit.</li>
+        <li>In echt wächst nichts für immer so weiter. Irgendwann ist der See voll.</li>
+        <li><code>^</code> tippst du mit der Taste links neben der 1. Drück danach die Leertaste, dann erscheint das Zeichen.</li>
+        <li>Für Profis: Wann sind es doppelt so viele Algen? Das rechnet Calc mit <code>=LOG(2;B3)</code>. Es sind knapp 4 Wochen.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 4 · Training -->
+  <section class="card" id="training" data-tab="Training" data-wait>
+    <h2><span class="step-no">4</span> Training <span class="chip">10 Min</span></h2>
+    <h3 class="sub">Teil 1: Zwei Dörfer</h3>
+    <p class="lead">🏘️ Nach Neudorf ziehen viele junge Familien, dort werden es jedes Jahr 3 % mehr Einwohner. Aus Altdorf ziehen viele weg, dort werden es jedes Jahr 4 % weniger.</p>
+    <div id="calc2"></div>
+    <p class="fb" id="fb2" aria-live="polite"></p>
+    <div id="teil2" hidden>
+      <div class="chart-box" id="chart2"></div>
+      <h3 class="sub">Teil 2: Plus oder mal?</h3>
+      <div id="bau1"></div>
+    </div>
+  </section>
+
+  <!-- 5 · Kurz-Check -->
+  <section class="card" id="check" data-tab="Kurz-Check" data-wait>
+    <h2><span class="step-no">5</span> Kurz-Check <span class="chip">3 Min</span></h2>
+    <p class="lead">Vier Fragen. Hast du es verstanden? Dann wartet das Minispiel.</p>
+    <div id="quiz"></div>
+  </section>
+
+  <!-- ★ · Belohnung -->
+  <section class="card" id="spiel" data-tab="Spiel">
+    <h2><span class="step-no">★</span> Minispiel <span class="chip">5 Min</span></h2>
+    <p class="lead">Geschafft! Du hast <strong>5 Minuten</strong> Spielzeit. Danach geht es in Calc weiter.</p>
+    <div id="spiel1"></div>
+  </section>
+  </div>
+
+  <!-- 6 · In Calc -->
+  <section class="card calc-block" id="ueben">
+    <h2><span class="step-no">6</span> Jetzt in LibreOffice Calc <span class="chip">40 Min</span></h2>
+    <p class="lead">Jede Aufgabe ist eine eigene Datei. Oben in der Datei steht <strong>✔ FERTIG!</strong>, wenn alles stimmt. Zeig es deiner Lehrkraft.</p>
+    <h3 class="sub"><span class="badge basis">Pflicht</span> Das machen alle</h3>
+    <div class="dl">
+      <a href="../downloads/m07-wachstum-1.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Aufgabe 1 · Zwei Kanäle</strong><small>m07-wachstum-1.ods</small></span>
+      </a>
+      <a class="sol" href="../downloads/m07-wachstum-1-LOESUNG.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Lösung</strong><small>Erst selbst probieren, dann vergleichen!</small></span>
+      </a>
+    </div>
+    <div class="dl">
+      <a href="../downloads/m07-wachstum-2.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Aufgabe 2 · Was ist es noch wert?</strong><small>m07-wachstum-2.ods</small></span>
+      </a>
+      <a class="sol" href="../downloads/m07-wachstum-2-LOESUNG.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Lösung</strong><small>Erst selbst probieren, dann vergleichen!</small></span>
+      </a>
+    </div>
+    <h3 class="sub"><span class="badge plus">Plus</span> Nur wenn du mit Pflicht fertig bist</h3>
+    <div class="dl plus">
+      <a href="../downloads/m07-wachstum-3.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Aufgabe 3 · Die Hälfte und davon die Hälfte</strong><small>m07-wachstum-3.ods · Koffein, Waldpilze und Ötzi</small></span>
+      </a>
+      <a class="sol" href="../downloads/m07-wachstum-3-LOESUNG.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Lösung</strong><small>Erst selbst probieren, dann vergleichen!</small></span>
+      </a>
+    </div>
+    <div class="frei-box" id="freiwillig">
+      <h3 class="frei-titel"><span class="badge expedition">Freiwillig</span> Für alle, die mehr wollen</h3>
+    <div class="dl frei">
+      <a href="../downloads/m07-wachstum-expedition.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>★ Expedition · Falten bis zum Mond</strong><small>m07-wachstum-expedition.ods · Wie oft musst du Papier falten, bis es so hoch ist wie die Zugspitze?</small></span>
+      </a>
+      <a class="sol" href="../downloads/m07-wachstum-expedition-LOESUNG.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Lösung</strong><small>Erst selbst probieren, dann vergleichen!</small></span>
+      </a>
+    </div>
+    </div>
+  </section>
+
+  <!-- Merke -->
+  <section class="card merke print-keep" id="merke">
+    <h2>Merke (Hefteintrag)</h2>
+    <ul>
+      <li>Linear: In jedem Schritt kommt gleich viel dazu. Du rechnest plus. Im Diagramm ist es eine gerade Linie.</li>
+      <li>Exponentiell: In jedem Schritt nimmst du mal die gleiche Zahl. Im Diagramm ist es eine Kurve.</li>
+      <li>20 % mehr: Faktor <code>=1+20%</code>, das ist 1,2. Und 20 % weniger: Faktor <code>=1-20%</code>, das ist 0,8.</li>
+      <li>Schritt für Schritt: <code>=B6*$B$3</code></li>
+      <li>In einem Schritt: Start mal Faktor hoch Anzahl der Schritte: <code>=$B$1*$B$3^A6</code></li>
+    </ul>
+    <div class="btn-row"><button class="btn secondary" type="button" onclick="window.print()">🖨 Merke drucken</button></div>
+  </section>
+  <p class="note mathekurs">🧮 Die Mathe dahinter verstehen, im Mathekurs: <a href="https://mathe.herrseibert.de/wachstum/">Exponentielles Wachstum</a> · <a href="https://mathe.herrseibert.de/logarithmus/">Logarithmus</a></p>
+</main>
+
+<footer>
+  <div class="wrap t">Lernmaterial von <a href="https://herrseibert.de">herrseibert.de</a> · Lizenz <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.de">CC BY-SA 4.0</a> · ohne Tracking, ohne Cookies<br>Erstellt von der KI Claude von Anthropic.</div>
+  <div class="wrap t gh">Fehler gefunden oder eine Idee? → <a href="https://github.com/baumlaube/calc-course">Kurs auf GitHub</a></div>
+  <div class="wrap legal"><a href="../impressum.html">Impressum</a> · <a href="../datenschutz.html">Datenschutz</a></div>
+</footer>
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const { feedback, kurzCheck } = window.Kurs;
+  const T = (x) => (window.T ? window.T(x) : x);
+
+  /* ---------- 1 · Start: Ferienjob mit 1 Cent, der sich verdoppelt ---------- */
+  const fb1 = document.getElementById("fb1");
+  const predict = document.getElementById("predict");
+  predict.addEventListener("click", (ev) => {
+    const b = ev.target.closest(".choice");
+    if (!b || b.disabled) return;
+    predict.querySelectorAll(".choice").forEach((x) => { x.disabled = true; });
+    predict.querySelector('[data-v="b"]').classList.add("right");
+    const ok = b.dataset.v === "b";
+    if (!ok) b.classList.add("wrong");
+    document.getElementById("nachher").hidden = false;
+    const c = new MiniCalc(document.getElementById("calc1"), { cols: 2, rows: 3, editable: ["B1"], decimal: "comma", select: "B1",
+      cells: { A1: T("Tage"), B1: 20, A2: T("Angebot A"), B2: "=B1*100", A3: T("Angebot B"), B3: "=(2^B1-1)*0,01" },
+      styles: { A1: "label", A2: "label", A3: "label" }, formats: { B2: "eur", B3: "eur" } });
+    c.on((k, src) => {
+      if (src === "reset") return;
+      const n = c.get("B1");
+      if (typeof n !== "number" || n < 1 || n > 31 || n % 1) { feedback(fb1, T("Tipp in B1 eine ganze Zahl von 1 bis 31."), "hint"); return; }
+      if (n === 18) feedback(fb1, T("✔ Super, gefunden! Bis zum 17. Tag liegt Angebot A vorn. Am 18. Tag überholt Angebot B, und dann geht es rasend schnell."), "ok");
+      else if (n < 18) feedback(fb1, T("Hier liegt noch Angebot A vorn. Probier mehr Tage."), "info");
+      else feedback(fb1, T("Hier liegt Angebot B vorn. War es auch schon einen Tag früher so?"), "info");
+    });
+    Register.done("problem");
+    feedback(fb1, (ok ? T("✔ Genau!") : T("Das überrascht viele.")) + " " +
+      T("Mit Angebot A sind es 2.000 €. Mit Angebot B sind es mehr als 10.000 €, obwohl es mit 1 Cent anfängt.") + " " +
+      T("Probier es aus: Tipp in B1 weniger Tage. Ab welchem Tag liegt Angebot B vorn?"), ok ? "ok" : "hint");
+  });
+
+  /* ---------- 3 · Erklär-Animation: Algen im See ---------- */
+  const animEl = document.getElementById("anim1");
+  const animChart = document.createElement("div");
+  const zeichne = () => {
+    const x = [0, 2, 4, 6, 8, 10, 12];
+    window.MiniChart.render(animChart, { type: "line", title: T("Algen im See (m²)"), labels: x,
+      series: [{ name: T("plus 20 m²"), values: x.map((n) => 100 + 20 * n) }, { name: T("plus 20 %"), values: x.map((n) => 100 * Math.pow(1.2, n)) }],
+      xTitle: T("Wochen"), yTitle: T("m²") });
+  };
+  Anim(animEl, {
+    calc: { cols: 3, rows: 11, decimal: "comma", select: "B3",
+      cells: { A1: "Start (m²)", B1: 100, A2: "pro Woche", B2: "20%", A3: "Faktor",
+        A5: "Woche", B5: "Schritt", C5: "direkt", A6: 0, A7: 1, A8: 2, A9: 3, A10: 4 },
+      styles: { A1: "label", A2: "label", A3: "label", B1: "fix", B2: "fix", A5: "head", B5: "head", C5: "head" },
+      formats: { B2: "pct", B3: "dec2", B6: "dec1", B7: "dec1", B8: "dec1", B9: "dec1", B10: "dec1", C6: "dec1", C7: "dec1", C8: "dec1", C9: "dec1", C10: "dec1", C11: "dec1" } },
+    intro: "Im Badesee sind 100 m² mit Algen bedeckt. Jede Woche werden es 20 % mehr. Wie viel ist es nach 4 Wochen? Und nach 20? Klick auf Start.",
+    steps: [
+      { say: "100 % sind schon da, 20 % kommen dazu. Das sind zusammen 120 %, also 1,2. Diese Zahl heißt <strong>Wachstumsfaktor</strong>.",
+        run: async (h) => { animChart.innerHTML = ""; h.mark(["B2"]); await h.wait(500); await h.type("B3", "=1+B2"); h.select("B3"); } },
+      { say: "In Woche 0 steht der Start. Danach immer: die Woche davor <strong>mal</strong> Faktor. Das <strong>$</strong> hält den Faktor fest.",
+        run: async (h) => { h.mark(["B3"]); await h.type("B6", "=B1"); await h.wait(400); await h.type("B7", "=B6*$B$3"); h.select("B7"); } },
+      { say: "Jetzt ziehen wir nach unten. Schau: Erst kommen 20 m² dazu, dann 24, dann fast 29. Es wird jede Woche mehr.",
+        run: async (h) => { await h.fill("B7", ["B8", "B9", "B10"]); h.mark(["B7", "B8", "B9"]); } },
+      { say: "Es geht auch in einem Schritt: Start mal Faktor <strong>hoch</strong> Wochen. Hoch schreibst du in Calc mit <strong>^</strong>.",
+        run: async (h) => { h.mark(["B1", "B3", "A6"]); await h.wait(500); await h.type("C6", "=$B$1*$B$3^A6"); h.select("C6"); } },
+      { say: "Hoch 0 ergibt immer 1, darum steht in Woche 0 der Start. Nach unten gezogen kommt überall das Gleiche heraus wie links.",
+        run: async (h) => { await h.fill("C6", ["C7", "C8", "C9", "C10"]); h.mark(["B10", "C10"]); } },
+      { say: "Der Vorteil: Du kannst springen. Wir wollen gleich zu Woche 20. Überleg: Sind es dann 500, 1.000 oder mehr als 3.000 m²?", knopf: "✎ Woche 20 ▶",
+        run: async (h) => { h.mark(["C10"]); await h.wait(400); } },
+      { say: "Fast 4.000 m²! Aus einem kleinen Fleck ist mehr als ein halbes Fußballfeld geworden.",
+        run: async (h) => { await h.type("A11", "20"); await h.fill("C10", ["C11"]); h.flash(["C11"]); h.mark(["C11"]); } },
+      { say: "Im Diagramm siehst du den Unterschied. Kommen jede Woche nur 20 m² dazu, ist es eine <strong>gerade Linie</strong>. Bei 20 % ist es eine <strong>Kurve</strong>, die immer steiler wird.",
+        run: async (h) => { zeichne(); await h.wait(400); } },
+      { say: "Dann kommt der Herbst: Jede Woche werden es 20 % <strong>weniger</strong>. Überleg: Wie heißt dann der Faktor?", knopf: "✎ Ändern ▶",
+        run: async (h) => { h.mark(["B3"]); await h.wait(400); } },
+      { say: "100 % minus 20 % sind 80 %, also 0,8. Alles andere bleibt gleich. Ist der Faktor <strong>kleiner als 1</strong>, wird es weniger. 🎉",
+        run: async (h) => { animChart.innerHTML = ""; await h.wait(400); await h.type("B3", "=1-B2"); h.flash(["B10", "C10"]); h.mark(["B3", "B10", "C10"]); } },
+    ],
+    onDone: () => Register.done("erklaerung"),
+  });
+  animEl.querySelector(".anim-calc").after(animChart);
+  animChart.className = "chart-box anim-chart";
+
+  /* ---------- 4 · Training, Teil 1: Zwei Dörfer ---------- */
+  const w = (c, a) => c.get(a);
+  // getippte Zahl statt Zelle? 1 und 100 % sind erlaubt
+  const getippt = (c, cell) => /\d/.test(c.getRaw(cell).toUpperCase().replace(/\$?[A-Z]+\$?\d+/g, "").replace(/(^|[^\d,.])(100%|1)(?![\d,.])/g, "$1"));
+  const ZELLEN = "Tipp keine Zahlen in die Formel. Klick die Zellen an.";
+  const nah = (a, b) => typeof a === "number" && Math.abs(a - b) < 0.0005;
+  const mitZellen = (cell, wert) => (c) => (getippt(c, cell) ? NaN : wert(c));
+  const nf = (c) => 1 + w(c, "B3"), af = (c) => 1 - w(c, "C4");
+  const zehn = (sp, f, rest) => (c, x) => (getippt(c, sp + "9") ? T(ZELLEN)
+    : nah(x, w(c, sp + "2") * f(c) * w(c, "A9")) ? T("Mal 10 reicht nicht. Der Faktor kommt 10-mal dran: Nimm hoch.")
+    : nah(x, Math.pow(w(c, sp + "2") * f(c), w(c, "A9"))) ? T("Hoch gilt nur für den Faktor. Lass die Klammer weg.")
+    : T(rest));
+  Fragen(document.getElementById("calc2"), document.getElementById("fb2"), {
+    cols: 3, rows: 11, select: "B5",
+    cells: { B1: "Neudorf", C1: "Altdorf", A2: "Einwohner", B2: 2000, C2: 3000, A3: "mehr", B3: "3%", A4: "weniger", C4: "4%", A5: "Faktor",
+      A7: "Jahre", B7: "Neudorf", C7: "Altdorf", A8: 1, A9: 10, A11: "Zuwachs" },
+    styles: { B1: "head", C1: "head", A2: "label", A3: "label", A4: "label", A5: "label", B2: "fix", C2: "fix", B3: "fix", C4: "fix", A7: "head", B7: "head", C7: "head", A11: "label" },
+    formats: { B2: "dec0", C2: "dec0", B3: "pct", C4: "pct", B5: "dec2", C5: "dec2", B8: "dec0", B9: "dec0", C9: "dec0", B11: "pct1" },
+    tasks: [
+      { cell: "B5", q: "In Neudorf werden es jedes Jahr 3 % mehr. Wie heißt der Wachstumsfaktor?", want: mitZellen("B5", nf),
+        hint: (c, x) => (getippt(c, "B5") ? T(ZELLEN) : nah(x, w(c, "B3")) ? T("Das sind nur die Neuen. Es fehlt die 1 für alle, die schon da sind.")
+          : T("100 % sind da, das ist 1. Dazu kommen 3 %: <code>=1+B3</code>")) },
+      { cell: "C5", q: "In Altdorf werden es jedes Jahr 4 % weniger. Wie heißt der Faktor?", want: mitZellen("C5", af),
+        hint: (c, x) => (getippt(c, "C5") ? T(ZELLEN) : nah(x, 1 + w(c, "C4")) ? T("So werden es mehr. In Altdorf werden es aber weniger.")
+          : T("Von 100 % gehen 4 % weg: <code>=1-C4</code>")) },
+      { cell: "B8", q: "Wie viele Einwohner hat Neudorf nach 1 Jahr?", want: mitZellen("B8", (c) => w(c, "B2") * nf(c)),
+        hint: (c) => (getippt(c, "B8") ? T(ZELLEN) : T("Einwohner mal Faktor: <code>=B2*B5</code>")) },
+      { cell: "B9", q: "Und nach 10 Jahren? Rechne in einem Schritt, mit hoch.", want: mitZellen("B9", (c) => w(c, "B2") * Math.pow(nf(c), w(c, "A9"))),
+        hint: zehn("B", nf, "Einwohner mal Faktor hoch Jahre: <code>=B2*B5^A9</code>") },
+      { cell: "C9", q: "Wie viele Einwohner hat Altdorf nach 10 Jahren?", want: mitZellen("C9", (c) => w(c, "C2") * Math.pow(af(c), w(c, "A9"))),
+        hint: zehn("C", af, "Einwohner mal Faktor hoch Jahre: <code>=C2*C5^A9</code>") },
+      { cell: "B11", q: "Um wie viel Prozent ist Neudorf in den 10 Jahren gewachsen? Teile neu durch alt und zieh 1 ab.",
+        want: mitZellen("B11", (c) => Math.pow(nf(c), w(c, "A9")) - 1),
+        hint: (c, x) => (getippt(c, "B11") ? T(ZELLEN) : nah(x, Math.pow(nf(c), w(c, "A9"))) ? T("Fast! Hier stecken die 100 % vom Anfang noch drin. Zieh 1 ab.")
+          : T("Neu geteilt durch alt, minus 1: <code>=B9/B2-1</code>")) },
+    ],
+    done: "🏆 10-mal 3 % sind also nicht 30 %, sondern 34,4 %. Schau aufs Diagramm: Nach 6 Jahren hat Neudorf mehr Einwohner als Altdorf. Danach kommt Teil 2 ↓",
+    onDone: () => {
+      const t2 = document.getElementById("teil2");
+      if (!t2.hidden) return;
+      t2.hidden = false;
+      const x = [0, 2, 4, 6, 8, 10, 12];
+      window.MiniChart.render(document.getElementById("chart2"), { type: "line", title: T("Einwohner in zwei Dörfern"), labels: x,
+        series: [{ name: "Neudorf", values: x.map((n) => 2000 * Math.pow(1.03, n)) }, { name: "Altdorf", values: x.map((n) => 3000 * Math.pow(0.96, n)) }], xTitle: T("Jahre") });
+      t2.scrollIntoView({ behavior: "smooth", block: "start" });
+    },
+  });
+
+  /* ---------- 4 · Training, Teil 2: linear oder exponentiell ---------- */
+  Bausteine.sortieren(document.getElementById("bau1"), {
+    aufgabe: "Was passiert in jedem Schritt? <span class='bs-wie'>Zieh jede Karte an ihren Platz. Oder klick zuerst die Karte an, dann den Platz.</span>",
+    koerbe: ["immer gleich viel (plus oder minus)", "immer mal die gleiche Zahl"],
+    karten: [
+      { text: "Mia spart jede Woche 10 €.", korb: 0, tipp: "Wie viel kommt in der 1. Woche dazu, wie viel in der 5. Woche?" },
+      { text: "Ein Auto verliert jedes Jahr 15 % von seinem Wert.", korb: 1, tipp: "15 % vom neuen Auto sind mehr als 15 % vom alten Auto." },
+      { text: "Eine Kerze wird jede Stunde 2 cm kürzer.", korb: 0, tipp: "Ist die Kerze am Anfang schneller als am Ende?" },
+      { text: "Geld auf dem Konto: 3 % Zinsen im Jahr, alles bleibt liegen.", korb: 1, tipp: "Bekommst du im 2. Jahr genau so viel Zinsen wie im 1. Jahr?" },
+      { text: "Jeder schickt eine Nachricht an 3 Freunde weiter.", korb: 1, tipp: "Rechne: 3, dann 9 … Was kommt danach?" },
+      { text: "Der Wasserhahn füllt jede Minute 8 Liter in die Wanne.", korb: 0, tipp: "Wie viel kommt in der 1. Minute dazu, wie viel in der 10. Minute?" },
+    ],
+    ok: "✔ Richtig! Gleich viel heißt linear, eine gerade Linie. Mal die gleiche Zahl heißt exponentiell, eine Kurve.",
+    onDone: () => Register.done("training"),
+  });
+
+  /* ---------- 5 · Kurz-Check ---------- */
+  const fragen = [
+    { q: "Etwas wird jedes Jahr 5 % mehr. Wie heißt der Wachstumsfaktor?",
+      options: ["1,05", "0,05", "1,5"], right: 0,
+      why: "100 % plus 5 % sind 105 %, also 1,05.",
+      miss: [null, "Das ist nur der Teil, der dazukommt.", "Das wären 50 % mehr."] },
+    { q: "Etwas wird jedes Jahr 30 % weniger. Wie heißt der Faktor?",
+      options: ["0,7", "0,3", "1,3"], right: 0,
+      why: "100 % minus 30 % sind 70 %, also 0,7.",
+      miss: [null, "Das ist der Teil, der weggeht. Gefragt ist, was bleibt.", "So würde es mehr werden."] },
+    { q: "Der Start steht in B1, der Faktor in B3, die Zahl der Wochen in A6. Welche Formel rechnet in einem Schritt?",
+      options: ["<code>=$B$1*$B$3^A6</code>", "<code>=$B$1*$B$3*A6</code>", "<code>=($B$1*$B$3)^A6</code>"], right: 0,
+      why: "Start mal Faktor hoch Anzahl der Schritte.",
+      miss: [null, "Der Faktor kommt mehrmals dran. Dafür brauchst du hoch.", "Mit Klammer nimmst du auch den Start mehrmals mal."] },
+    { q: "Ein Video hat 100 Aufrufe. Jeden Tag werden es doppelt so viele. Wie viele sind es nach 3 Tagen?",
+      options: ["800", "600", "300"], right: 0,
+      why: "100, 200, 400, 800. Oder: 100 mal 2 hoch 3.",
+      miss: [null, "Hier hast du mal 2 und mal 3 gerechnet. Es ist aber 2 hoch 3.", "Das wäre mal 3. Es wird aber 3-mal verdoppelt."] },
+    { q: "Welche Linie gehört im Diagramm zu „jede Woche 10 € mehr“?",
+      options: ["eine gerade Linie", "eine Kurve, die immer steiler wird", "eine Kurve, die immer flacher wird"], right: 0,
+      why: "Es kommt immer gleich viel dazu. Das ist linear.",
+      miss: [null, "Steiler wird sie nur, wenn jede Woche mehr dazukommt als davor.", "Flacher wird sie nur, wenn jede Woche weniger dazukommt als davor."] },
+    { q: "Ein Handy kostet neu 400 €. Jedes Jahr verliert es die Hälfte von seinem Wert. Was ist es nach 2 Jahren noch wert?",
+      options: ["100 €", "0 €", "200 €"], right: 0,
+      why: "Nach 1 Jahr sind es 200 €, nach 2 Jahren die Hälfte davon: 100 €.",
+      miss: [null, "Im 2. Jahr geht nur die Hälfte vom Rest weg.", "Das ist der Wert nach 1 Jahr."] },
+    { q: "In B3 steht der Faktor. Du ziehst <code>=B6*B3</code> nach unten und siehst eine 0. Was hilft?",
+      options: ["Schreib <code>$B$3</code>, dann bleibt der Faktor fest.", "Schreib <code>$B$6</code>, dann bleibt die Menge fest.", "Mach die Spalte breiter."], right: 0,
+      why: "Der Faktor soll fest bleiben, die Menge soll mitwandern.",
+      miss: [null, "Dann rechnest du immer mit der gleichen Woche.", "Die Breite ändert das Ergebnis nicht."] },
+    { q: "Amir bekommt jeden Monat 100 Follower dazu, Nele jeden Monat 10 %. Beide starten mit 500. Wer hat nach sehr vielen Monaten mehr?",
+      options: ["Nele", "Amir", "beide gleich viele"], right: 0,
+      why: "Die Kurve wird immer steiler. Irgendwann überholt sie jede gerade Linie.",
+      miss: [null, "Am Anfang ja. Aber bei Nele kommen jeden Monat mehr dazu.", "Am Start ja, danach nicht mehr."] },
+    { q: "Was ergibt in Calc <code>=1,2^0</code>?",
+      options: ["1", "0", "1,2"], right: 0,
+      why: "Hoch 0 ergibt immer 1. Darum steht bei 0 Schritten genau der Start.",
+      miss: [null, "Das wäre mal 0.", "Das wäre hoch 1."] },
+    { q: "Der Wachstumsfaktor ist 0,9. Was passiert?",
+      options: ["Es wird jedes Mal 10 % weniger.", "Es wird jedes Mal 90 % weniger.", "Es wird jedes Mal 9 % mehr."], right: 0,
+      why: "90 % bleiben, 10 % gehen weg.",
+      miss: [null, "0,9 heißt: 90 % bleiben da.", "Der Faktor ist kleiner als 1. Dann wird es weniger."] },
+    { q: "Ein Preis steigt zweimal um 10 %. Um wie viel Prozent ist er zusammen gestiegen?",
+      options: ["21 %", "20 %", "100 %"], right: 0,
+      why: "1,1 mal 1,1 sind 1,21. Beim zweiten Mal steigt auch das Neue mit.",
+      miss: [null, "Fast. Beim zweiten Mal sind es 10 % vom höheren Preis.", "Dann wäre der Preis doppelt so hoch."] },
+    { q: "Koffein hat eine Halbwertszeit von ungefähr 5 Stunden. Wie viel ist nach 10 Stunden noch im Körper?",
+      options: ["ein Viertel", "nichts mehr", "die Hälfte"], right: 0,
+      why: "Nach 5 Stunden ist noch die Hälfte da, nach 10 Stunden die Hälfte davon.",
+      miss: [null, "In den zweiten 5 Stunden geht nur die Hälfte vom Rest weg.", "Das gilt nach 5 Stunden."] },
+  ];
+  kurzCheck(document.getElementById("quiz"), fragen, { onDone: () => Register.done("check") });
+  Spiel(document.getElementById("spiel1"), { key: "m07", minuten: 5, nachfuellen: "check", after: "ueben", fragen });
+});
+</script>
+<script>
+/* 2 · Weißt du noch? – Prozent als Zahl (9.2), hoch (Mathe), $ beim Ziehen (8.5) */
+document.addEventListener("DOMContentLoaded", () => {
+  Wdh(document.getElementById("wdh-box"), [
+    { type: "baustein", from: "aus Klasse 9", href: "../k9/02-prozentrechnung.html", q: "Calc rechnet mit Prozent wie mit Kommazahlen. Was gehört zusammen?",
+      bau: (box, onDone) => Bausteine.paare(box, {
+        aufgabe: "Finde die Paare.",
+        paare: [["20 %", "0,2", "20 geteilt durch 100"], ["2 %", "0,02", "2 geteilt durch 100"], ["100 %", "1", "Das ist alles, also ein Ganzes."], ["120 %", "1,2", "Das ist mehr als ein Ganzes."]],
+        ok: "✔ Richtig! Merk dir vor allem: 100 % ist 1. Das brauchst du gleich.", onDone }) },
+    { type: "tippen", from: "aus Mathe",
+      q: "3 hoch 4 heißt 3 · 3 · 3 · 3. Rechne das in B3 mit dem Zeichen <code>^</code>. Nimm die Zellen B1 und B2.",
+      table: { cols: 2, rows: 3, cells: { A1: "Zahl", B1: 3, A2: "hoch", B2: 4, A3: "Ergebnis" }, styles: { A1: "label", A2: "label", A3: "label" } },
+      cell: "B3", solution: "=B1^B2", check: Wdh.checks.formel({ refs: ["B1", "B2"], value: 81, bad: { "*": "Mal rechnet nur 3 mal 4. Hoch schreibst du mit <code>^</code>." } }),
+      why: "3 · 3 · 3 · 3 sind 81." },
+    { type: "wahl", from: "aus Klasse 8", href: "../k8/05-absolute-bezuege.html",
+      q: "In B7 steht <code>=B6*$B$3</code>. Du ziehst die Formel eine Zeile nach unten. Was steht dann in B8?",
+      options: ["<code>=B6*$B$3</code>", "<code>=B7*$B$3</code>", "<code>=B7*$B$4</code>"], right: 1,
+      why: "B6 wandert mit und wird zu B7. <code>$B$3</code> bleibt fest.",
+      miss: ["Das wäre die alte Formel.", null, "Das $ hält B3 fest. Da ändert sich nichts."] },
+  ], { onDone: () => Register.done("wdh") });
+});
+</script>
+<script>
+/* Register erst bauen, wenn alle Übungen fertig aufgebaut sind */
+document.addEventListener("DOMContentLoaded", () => {
+  Register(document.getElementById("lernen"), { key: "m07", after: "ueben", nr: "Mathe" });
+});
+</script>
+</body>
+</html>
