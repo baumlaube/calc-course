@@ -1,0 +1,511 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zufall – 1000-mal würfeln · Calc-Kurs Mathe</title>
+<meta name="description" content="Mathe mit LibreOffice Calc, Klasse 9: 1000-mal würfeln mit ZUFALLSBEREICH, auszählen mit ZÄHLENWENN, relative Häufigkeit und Wahrscheinlichkeit, Streifendiagramm und passende Übungsdateien.">
+<link rel="canonical" href="https://calc.herrseibert.de/mathe/06-zufall.html">
+<!-- vorschau -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Calc-Kurs">
+<meta property="og:locale" content="de_DE">
+<meta property="og:url" content="https://calc.herrseibert.de/mathe/06-zufall.html">
+<meta property="og:title" content="Zufall – 1000-mal würfeln · Calc-Kurs Mathe">
+<meta property="og:description" content="Mathe mit LibreOffice Calc, Klasse 9: 1000-mal würfeln mit ZUFALLSBEREICH, auszählen mit ZÄHLENWENN, relative Häufigkeit und Wahrscheinlichkeit, Streifendiagramm und passende Übungsdateien.">
+<meta property="og:image" content="https://calc.herrseibert.de/vorschau.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Calc-Kurs – LibreOffice Calc lernen, mit Sprachhilfe in 13 Sprachen">
+<meta name="twitter:card" content="summary_large_image">
+<!-- /vorschau -->
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/kurs.css?v=6d50c3fbbf">
+<link rel="stylesheet" href="../assets/bausteine.css?v=55753a39aa">
+<script src="../assets/i18n.js?v=86a573a20b" data-page="mathe-06-zufall" data-langs="de,en,uk,ar,ru,tr,fa,ro,sq,pl,vi,fr,es,bs"></script>
+<script src="../assets/kurs.js?v=9e081f3162"></script>
+<script src="../assets/minicalc.js?v=f83ea4fcf3" defer></script>
+<script src="../assets/minichart.js?v=28363586ed" defer></script>
+<script src="../assets/fragen.js?v=1e4289aa23" defer></script>
+<script src="../assets/wdh.js?v=cf81cfa0bf" defer></script>
+<script src="../assets/bausteine.js?v=313e0c3830" defer></script>
+<script src="../assets/register.js?v=df52965537" defer></script>
+<script src="../assets/anim.js?v=7348d88fa2" defer></script>
+<script src="../assets/spiel.js?v=13bf4e2b48" defer></script>
+<script src="../assets/spiel-schiffe.js?v=fc42d4c791" defer></script>
+<script src="../assets/spiel-sudoku.js?v=914fc420a2" defer></script>
+<script src="../assets/spiel-verschmelzen.js?v=453e41a8ed" defer></script>
+<style>
+  .streifen { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 8px 10px; align-items: center; max-width: 560px; margin: 10px 0 14px; }
+  .streifen p { grid-column: 1 / -1; margin: 0; }
+  .st-titel { font-weight: 700; }
+  .st-name { font-size: 15px; max-width: 92px; }
+  .st-balken { display: flex; direction: ltr; height: 38px; border: 2px solid var(--text); border-radius: 6px; overflow: hidden; }
+  .st-balken span { display: grid; place-items: center; min-width: 0; font-size: 13px; font-weight: 700; white-space: nowrap; }
+  .st-balken span + span { border-left: 2px solid var(--text); }
+  .st-legende { display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: 15px; }
+  .st-legende span { display: inline-flex; align-items: center; gap: 6px; }
+  .st-legende i { width: 16px; height: 16px; border: 1.5px solid var(--text); border-radius: 3px; }
+  .st-legende b { font-weight: 400; }
+  .streifen .s1 { background: color-mix(in srgb, var(--ch1) 40%, var(--surface)); }
+  .streifen .s2 { background: color-mix(in srgb, var(--ch2) 40%, var(--surface)); }
+  .streifen .s3 { background: color-mix(in srgb, var(--ch3) 40%, var(--surface)); }
+  .streifen .s4 { background: color-mix(in srgb, var(--ch4) 40%, var(--surface)); }
+  .streifen .s5 { background: color-mix(in srgb, var(--ch5) 40%, var(--surface)); }
+  .streifen .s6 { background: color-mix(in srgb, var(--ch6) 40%, var(--surface)); }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../index.html"><img class="logo" src="../favicon.svg" alt="" width="34" height="34"> Calc-Kurs <span>· LibreOffice Calc</span></a>
+    <span class="spacer"></span>
+    <button class="theme-btn" type="button" aria-label="Hell oder dunkel umschalten">◐ Hell/Dunkel</button>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <h1>Zufall – 1000-mal würfeln</h1>
+    <div class="meta">
+      <span class="chip">Mathe mit Calc · Klasse 9</span>
+      <span class="chip">⏱ eine Doppelstunde</span>
+      <span class="chip">Vorwissen: Prozent, $ in Formeln</span>
+    </div>
+  </section>
+
+  <!-- Calc-Wörter: kleine Wortliste (DaZ) -->
+  <details class="card woerter" id="woerter">
+    <summary><span class="t">📖 Calc-Wörter für diesen Baustein</span></summary>
+    <p class="note">Die Wörter links bleiben deutsch. So stehen sie in Calc und in den Aufgaben.</p>
+    <table class="plain">
+      <tbody>
+        <tr><th class="wort" lang="de">ZUFALLSBEREICH</th><td>sucht zufällig eine ganze Zahl aus, zum Beispiel von 1 bis 6</td></tr>
+        <tr><th class="wort" lang="de">ZÄHLENWENN</th><td>zählt, wie oft etwas in einem Bereich steht</td></tr>
+        <tr><th class="wort" lang="de">die relative Häufigkeit</th><td>der Anteil: So oft ist es wirklich passiert, geteilt durch alle Versuche</td></tr>
+        <tr><th class="wort" lang="de">die Wahrscheinlichkeit</th><td>der Anteil, den du vorher erwartest</td></tr>
+        <tr><th class="wort" lang="de">das Streifendiagramm</th><td>ein Balken, der immer 100 % lang ist und in Anteile geteilt wird</td></tr>
+        <tr><th class="wort" lang="de">F9</th><td>eine Taste oben auf der Tastatur: Calc rechnet neu und würfelt dabei neu</td></tr>
+      </tbody>
+    </table>
+  </details>
+
+  <!-- Lernschritte als Register (register.js) -->
+  <div id="lernen">
+  <!-- 1 · Einstieg mit Vorhersage -->
+  <section class="card" id="problem" data-tab="Start" data-wait>
+    <h2><span class="step-no">1</span> Wann kommt endlich die 6? <span class="chip">3 Min</span></h2>
+    <p class="lead">🎲 Tarik spielt ein Würfelspiel. Er braucht eine 6. Er hat schon 10-mal gewürfelt, und es kam keine einzige 6. Jetzt würfelt er noch einmal.</p>
+    <p><strong>Überleg:</strong> Wie gut stehen seine Chancen beim nächsten Wurf?</p>
+    <div class="choices" id="predict">
+      <button type="button" class="choice" data-v="besser">Besser als vorher. Die 6 muss jetzt bald kommen.</button>
+      <button type="button" class="choice" data-v="gleich">Genauso gut wie bei jedem Wurf.</button>
+      <button type="button" class="choice" data-v="schlechter">Schlechter als vorher. Er hat heute Pech.</button>
+    </div>
+    <p class="fb" id="fb1" aria-live="polite"></p>
+    <div id="nachher" hidden>
+      <div class="btn-row" id="wurf">
+        <button type="button" class="btn" data-n="10">🎲 10-mal würfeln</button>
+        <button type="button" class="btn" data-n="1000">🎲 1000-mal würfeln</button>
+      </div>
+      <div class="chart-box anim-chart" id="chart1"></div>
+      <p class="fb" id="fb1b" aria-live="polite"></p>
+    </div>
+    <p class="note">🏁 Heute lässt du Calc 1000-mal würfeln und findest einen gezinkten Würfel. Am Ende des Lernblocks wartet ein Minispiel auf dich.</p>
+  </section>
+
+  <!-- 2 · Weißt du noch? -->
+  <section class="card wdh" id="wdh" data-tab="Weißt du noch?" data-wait>
+    <h2><span class="step-no">2</span> 🧠 Weißt du noch? <span class="chip">4 Min</span></h2>
+    <p class="lead">Drei kurze Aufgaben zu dem, was du heute brauchst. Erst selbst überlegen, dann nachsehen.</p>
+    <div id="wdh-box"></div>
+  </section>
+
+  <!-- 3 · Erklärung als Animation -->
+  <section class="card" id="erklaerung" data-tab="So geht's" data-wait>
+    <h2><span class="step-no">3</span> Calc würfelt und zählt <span class="chip">10 Min</span></h2>
+    <div id="anim1"></div>
+    <div class="compare">
+      <div>
+        <h3>Wahrscheinlichkeit</h3>
+        <p><strong>Das erwartest du.</strong> Du kannst es vorher ausrechnen, ohne zu würfeln.</p>
+        <p>Passende Fälle geteilt durch alle Fälle: <code>=1/6</code></p>
+      </div>
+      <div>
+        <h3>Relative Häufigkeit</h3>
+        <p><strong>Das ist passiert.</strong> Du musst würfeln und zählen.</p>
+        <p>Anzahl geteilt durch alle Würfe: <code>=C2/$C$8</code></p>
+      </div>
+    </div>
+    <div class="rule">Würfeln: <code>=ZUFALLSBEREICH(1;6)</code><br>Zählen: <code>=ZÄHLENWENN($A$2:$A$11;B2)</code><br>Anteil: <code>=C2/$C$8</code></div>
+    <h3 class="sub">Anteile vergleichen im Streifendiagramm</h3>
+    <p>Jeder Streifen ist gleich lang: 100 %. So siehst du sofort, wenn ein Stück zu groß ist.</p>
+    <div id="streifen1"></div>
+    <p>Der zweite Würfel ist <strong>gezinkt</strong>: Jemand hat ihn heimlich verändert. Die 6 kommt viel zu oft.</p>
+    <h3 class="sub">Fallen</h3>
+    <div class="tbl-scroll">
+      <table class="plain">
+        <thead><tr><th>Das siehst du</th><th>Das ist passiert</th><th>So wird es richtig</th></tr></thead>
+        <tbody>
+          <tr><td>Die Zahlen ändern sich dauernd.</td><td>Calc würfelt bei jeder Eingabe neu.</td><td>Das ist kein Fehler.</td></tr>
+          <tr><td>✘ Weiter unten zählt Calc zu wenig.</td><td>Der Bereich ist beim Ziehen weggerutscht.</td><td>Halt ihn fest: <code>$A$2:$A$11</code></td></tr>
+          <tr><td>✘ <code>#NAME?</code></td><td>Das Wort ist falsch geschrieben.</td><td>Vergleich genau. Fehlt das S in der Mitte?</td></tr>
+          <tr><td>✘ Ein Anteil ist größer als 100 %.</td><td>Du hast falsch herum geteilt.</td><td>Die Anzahl steht vorn.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="wissen" id="gut-zu-wissen">
+      <h3 class="sub">💡 Gut zu wissen</h3>
+      <ul>
+        <li>Ein Würfel hat kein Gedächtnis. Er weiß nicht, was vorher kam.</li>
+        <li>0 % heißt unmöglich, 100 % heißt sicher.</li>
+        <li>Bei wenigen Würfen ist fast alles möglich. Erst viele Würfe zeigen, ob ein Würfel in Ordnung ist.</li>
+        <li>Viele Zeilen auf einmal ausfüllen: Doppelklick auf das kleine Quadrat unten rechts an der Zelle. Das geht, wenn links daneben schon Zahlen stehen.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 4 · Training -->
+  <section class="card" id="training" data-tab="Training" data-wait>
+    <h2><span class="step-no">4</span> Training <span class="chip">10 Min</span></h2>
+    <h3 class="sub">Teil 1: Elfmeter und Lose</h3>
+    <p class="lead">⚽ Emre und Lina haben Elfmeter geübt. Wer soll im Finale schießen? Beim Fest danach gibt es eine Kiste mit Losen.</p>
+    <div id="calc2"></div>
+    <p class="fb" id="fb2" aria-live="polite"></p>
+    <div id="teil2" hidden>
+      <div id="streifen2"></div>
+      <h3 class="sub">Teil 2: Erwartet oder passiert?</h3>
+      <div id="bau1"></div>
+    </div>
+  </section>
+
+  <!-- 5 · Kurz-Check -->
+  <section class="card" id="check" data-tab="Kurz-Check" data-wait>
+    <h2><span class="step-no">5</span> Kurz-Check <span class="chip">3 Min</span></h2>
+    <p class="lead">Vier Fragen. Hast du es verstanden? Dann wartet das Minispiel.</p>
+    <div id="quiz"></div>
+  </section>
+
+  <!-- ★ · Belohnung -->
+  <section class="card" id="spiel" data-tab="Spiel">
+    <h2><span class="step-no">★</span> Minispiel <span class="chip">5 Min</span></h2>
+    <p class="lead">Geschafft! Du hast <strong>5 Minuten</strong> Spielzeit. Danach geht es in Calc weiter.</p>
+    <div id="spiel1"></div>
+  </section>
+  </div>
+
+  <!-- 6 · In Calc -->
+  <section class="card calc-block" id="ueben">
+    <h2><span class="step-no">6</span> Jetzt in LibreOffice Calc <span class="chip">40 Min</span></h2>
+    <p class="lead">Jede Aufgabe ist eine eigene Datei. Oben in der Datei steht <strong>✔ FERTIG!</strong>, wenn alles stimmt. Zeig es deiner Lehrkraft.</p>
+    <h3 class="sub"><span class="badge basis">Pflicht</span> Das machen alle</h3>
+    <div class="dl">
+      <a href="../downloads/m06-zufall-1.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Aufgabe 1 · 1000-mal würfeln</strong><small>m06-zufall-1.ods</small></span>
+      </a>
+      <a class="sol" href="../downloads/m06-zufall-1-LOESUNG.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Lösung</strong><small>Erst selbst probieren, dann vergleichen!</small></span>
+      </a>
+    </div>
+    <div class="dl">
+      <a href="../downloads/m06-zufall-2.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Aufgabe 2 · Welcher Würfel ist gezinkt?</strong><small>m06-zufall-2.ods</small></span>
+      </a>
+      <a class="sol" href="../downloads/m06-zufall-2-LOESUNG.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Lösung</strong><small>Erst selbst probieren, dann vergleichen!</small></span>
+      </a>
+    </div>
+    <h3 class="sub"><span class="badge plus">Plus</span> Nur wenn du mit Pflicht fertig bist</h3>
+    <div class="dl plus">
+      <a href="../downloads/m06-zufall-3.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Aufgabe 3 · Das Glücksrad</strong><small>m06-zufall-3.ods · verdient die Klasse damit Geld?</small></span>
+      </a>
+      <a class="sol" href="../downloads/m06-zufall-3-LOESUNG.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Lösung</strong><small>Erst selbst probieren, dann vergleichen!</small></span>
+      </a>
+    </div>
+    <div class="frei-box" id="freiwillig">
+      <h3 class="frei-titel"><span class="badge expedition">Freiwillig</span> Für alle, die mehr wollen</h3>
+    <div class="dl frei">
+      <a href="../downloads/m06-zufall-expedition.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>★ Expedition · Gleicher Geburtstag</strong><small>m06-zufall-expedition.ods · wie viele Personen braucht es dafür?</small></span>
+      </a>
+      <a class="sol" href="../downloads/m06-zufall-expedition-LOESUNG.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Lösung</strong><small>Erst selbst probieren, dann vergleichen!</small></span>
+      </a>
+    </div>
+    </div>
+  </section>
+
+  <!-- Merke -->
+  <section class="card merke print-keep" id="merke">
+    <h2>Merke (Hefteintrag)</h2>
+    <ul>
+      <li>Wahrscheinlichkeit heißt: Das erwarte ich. Passende Fälle geteilt durch alle Fälle, beim Würfel <code>=1/6</code></li>
+      <li>Relative Häufigkeit heißt: Das ist passiert. Anzahl geteilt durch alle Versuche: <code>=C2/$C$8</code></li>
+      <li>Je mehr Versuche, desto näher liegen beide zusammen.</li>
+      <li>Der Würfel hat kein Gedächtnis. Jeder Wurf fängt neu an.</li>
+      <li>Würfeln: <code>=ZUFALLSBEREICH(1;6)</code> · Zählen: <code>=ZÄHLENWENN($A$2:$A$11;B2)</code></li>
+      <li>Verschieden große Gruppen vergleicht man mit Anteilen, zum Beispiel im Streifendiagramm.</li>
+    </ul>
+    <div class="btn-row"><button class="btn secondary" type="button" onclick="window.print()">🖨 Merke drucken</button></div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap t">Lernmaterial von <a href="https://herrseibert.de">herrseibert.de</a> · Lizenz <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.de">CC BY-SA 4.0</a> · ohne Tracking, ohne Cookies<br>Erstellt von der KI Claude von Anthropic.</div>
+  <div class="wrap t gh">Fehler gefunden oder eine Idee? → <a href="https://github.com/baumlaube/calc-course">Kurs auf GitHub</a></div>
+  <div class="wrap legal"><a href="../impressum.html">Impressum</a> · <a href="../datenschutz.html">Datenschutz</a></div>
+</footer>
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const { feedback, kurzCheck } = window.Kurs;
+  const T = (x) => (window.T ? window.T(x) : x);
+  const ZAHLEN = ["1", "2", "3", "4", "5", "6"];
+
+  /** n-mal würfeln, Anteile in Prozent */
+  const wuerfle = (n) => {
+    const z = [0, 0, 0, 0, 0, 0];
+    for (let i = 0; i < n; i++) z[Math.floor(Math.random() * 6)]++;
+    return z.map((x) => (x / n) * 100);
+  };
+  const saeulen = (el, werte, titel) => window.MiniChart.render(el, { type: "bar", labels: ZAHLEN, values: werte, title: titel, yTitle: T("Anteil in %"), xTitle: T("gewürfelte Zahl"), yMin: 0, yMax: 40 });
+
+  /** Streifendiagramm: zeilen [[Name, [Prozent…]]], teile = Namen der Stücke */
+  const streifen = (el, titel, teile, zeilen) => {
+    el.className = "streifen";
+    el.innerHTML = `<p class="st-titel"></p>` + zeilen.map((z) => `<div class="st-name"></div><div class="st-balken" role="img">${z[1].map((p, i) => `<span class="s${i + 1}" style="flex:${p}">${Math.round(p)}${teile.length > 3 ? "" : " %"}</span>`).join("")}</div>`).join("") +
+      `<p class="st-legende">${teile.map((t, i) => `<span><i class="s${i + 1}"></i><b></b></span>`).join("")}</p>`;
+    el.querySelector(".st-titel").textContent = titel;
+    el.querySelectorAll(".st-name").forEach((n, i) => { n.textContent = zeilen[i][0]; });
+    el.querySelectorAll(".st-legende b").forEach((n, i) => { n.textContent = teile[i]; });
+    el.querySelectorAll(".st-balken").forEach((n, i) => n.setAttribute("aria-label", `${zeilen[i][0]}: ` + teile.map((t, k) => `${t} ${Math.round(zeilen[i][1][k])} %`).join(", ")));
+  };
+
+  /* ---------- 1 · Start: Wann kommt endlich die 6? ---------- */
+  const fb1 = document.getElementById("fb1"), fb1b = document.getElementById("fb1b");
+  const predict = document.getElementById("predict");
+  predict.addEventListener("click", (ev) => {
+    const b = ev.target.closest(".choice");
+    if (!b || b.disabled) return;
+    predict.querySelectorAll(".choice").forEach((x) => { x.disabled = true; });
+    predict.querySelector('[data-v="gleich"]').classList.add("right");
+    const ok = b.dataset.v === "gleich";
+    if (!ok) b.classList.add("wrong");
+    document.getElementById("nachher").hidden = false;
+    Register.done("problem");
+    feedback(fb1, (ok ? T("✔ Genau!") : b.dataset.v === "besser" ? T("Das denken viele. Aber der Würfel zählt nicht mit.") : T("Pech bleibt nicht am Würfel kleben.")) + " " +
+      T("Der Würfel merkt sich nichts. Die Chance ist immer 1 von 6.") + " " +
+      T("Probier es aus: Würfle ein paarmal 10-mal, dann 1000-mal. Was ist anders?"), ok ? "ok" : "hint");
+  });
+  document.getElementById("wurf").addEventListener("click", (ev) => {
+    const b = ev.target.closest("[data-n]");
+    if (!b) return;
+    const n = +b.dataset.n, w = wuerfle(n);
+    saeulen(document.getElementById("chart1"), w, n === 10 ? T("10 Würfe") : T("1000 Würfe"));
+    if (n === 10) feedback(fb1b, T("Bei nur 10 Würfen sind die Säulen ganz verschieden hoch. Würfle noch einmal: Es sieht jedes Mal anders aus."), "info");
+    else feedback(fb1b, T("Jetzt sind alle Säulen fast gleich hoch, rund 17 %. Einen Wurf kann niemand vorhersagen. Aber 1000 Würfe zusammen schon!"), "ok");
+  });
+
+  /* ---------- 3 · Erklär-Animation: 10 Würfe auszählen ---------- */
+  const animEl = document.getElementById("anim1");
+  const animChart = document.createElement("div");
+  // Die angezeigten Werte lesen: Ein neuer Rechendurchgang würde neu würfeln
+  const zeichne = (h) => saeulen(animChart, ZAHLEN.map((_, i) => parseFloat(h.c.tds["D" + (i + 2)].textContent.replace(",", ".")) || 0), T("10 Würfe"));
+  const leere = () => { animChart.innerHTML = ""; };
+  const UNTEN = [3, 4, 5, 6, 7];
+  Anim(animEl, {
+    calc: { cols: 4, rows: 11, decimal: "comma", select: "A2",
+      cells: { A1: "Würfe", B1: "Zahl", C1: "Anzahl", D1: "Anteil", B2: 1, B3: 2, B4: 3, B5: 4, B6: 5, B7: 6, B8: "Summe", B10: "erwartet" },
+      styles: { A1: "head", B1: "head", C1: "head", D1: "head", B2: "fix", B3: "fix", B4: "fix", B5: "fix", B6: "fix", B7: "fix", B8: "label", B10: "label" },
+      formats: { D2: "pct1", D3: "pct1", D4: "pct1", D5: "pct1", D6: "pct1", D7: "pct1", D10: "pct1" } },
+    intro: "Calc soll 10-mal würfeln und dann selbst zählen. Klick auf Start.",
+    steps: [
+      { say: "<code>ZUFALLSBEREICH(1;6)</code> würfelt: Calc sucht zufällig eine ganze Zahl von 1 bis 6 aus.",
+        run: async (h) => { leere(); await h.type("A2", "=ZUFALLSBEREICH(1;6)"); h.select("A2"); } },
+      { say: "Für 10 Würfe ziehen wir die Formel nach unten. Schau genau: Auch der erste Wurf ändert sich. Calc würfelt bei jeder Eingabe neu.",
+        run: async (h) => { await h.wait(400); await h.fill("A2", [3, 4, 5, 6, 7, 8, 9, 10, 11].map((r) => "A" + r)); } },
+      { say: "Wie oft kam die 1? <strong>ZÄHLENWENN</strong> zählt für dich. Zuerst kommt der Bereich mit den Würfen, dann die Zahl, die du suchst.",
+        run: async (h) => { h.mark(["B2"]); await h.wait(500); await h.type("C2", "=ZÄHLENWENN($A$2:$A$11;B2)"); h.select("C2"); } },
+      { say: "Das <code>$</code> hält den Bereich fest. Darum dürfen wir ziehen. Unten steht die Summe: Es sind 10 Würfe.",
+        run: async (h) => { await h.wait(400); await h.fill("C2", UNTEN.map((r) => "C" + r)); await h.type("C8", "=SUMME(C2:C7)"); h.select("C8"); } },
+      { say: "Jetzt der Anteil: <strong>Anzahl geteilt durch alle Würfe</strong>. In Mathe heißt das relative Häufigkeit.",
+        run: async (h) => { h.mark(["C2", "C8"]); await h.wait(500); await h.type("D2", "=C2/$C$8"); await h.fill("D2", UNTEN.map((r) => "D" + r)); h.select("D2"); zeichne(h); } },
+      { say: "Und was hast du erwartet? Der Würfel hat 6 Zahlen, und alle sind gleich wahrscheinlich. Für jede ist die <strong>Wahrscheinlichkeit</strong> 1 von 6.",
+        run: async (h) => { await h.type("D10", "=1/6"); h.select("D10"); zeichne(h); } },
+      { say: "Vergleich die Säulen mit 16,7 %. Das passt schlecht! Gleich drücken wir die Taste F9. Dann würfelt Calc alles neu.", knopf: "🎲 F9 ▶",
+        run: async (h) => { h.mark(["D2", "D3", "D4", "D5", "D6", "D7", "D10"]); await h.wait(500); } },
+      { say: "Alles ist anders. Bei nur 10 Würfen springen die Anteile stark. Überleg: Wie sehen die Säulen bei 1000 Würfen aus?", knopf: "🎲 1000 ▶",
+        run: async (h) => { await h.wait(300); h.c.render(); h.flash(["D2", "D3", "D4", "D5", "D6", "D7"]); zeichne(h); } },
+      { say: "Alle Säulen sind fast gleich hoch, ganz nah bei 16,7 %. <strong>Je mehr Würfe, desto besser passt es zu dem, was du erwartest.</strong> 🎉",
+        run: async (h) => { await h.wait(500); h.mark(["D10"]); saeulen(animChart, wuerfle(1000), T("1000 Würfe")); } },
+    ],
+    onDone: () => Register.done("erklaerung"),
+  });
+  animEl.querySelector(".anim-calc").after(animChart);
+  animChart.className = "chart-box anim-chart";
+
+  streifen(document.getElementById("streifen1"), T("Wie oft kommt jede Zahl? (in %)"), ZAHLEN,
+    [[T("normaler Würfel"), [17, 16, 17, 17, 16, 17]], [T("gezinkter Würfel"), [10, 12, 13, 12, 13, 40]]]);
+
+  /* ---------- 4 · Training, Teil 1: Elfmeter und Lose ---------- */
+  const w = (c, a) => c.get(a);
+  // getippte Zahl statt Zelle? Nur die 1 in 1-B8 ist erlaubt
+  const getippt = (c, cell) => /\d/.test(c.getRaw(cell).toUpperCase().replace(/\s/g, "").replace(/\$?[A-Z]+\$?\d+/g, "Z").replace(/(^=|\()(1|100%)-/g, "$1"));
+  const ZELLEN = "Tipp keine Zahlen in die Formel. Klick die Zellen an.";
+  const nah = (a, b) => typeof a === "number" && Math.abs(a - b) < 0.005;
+  const mitZellen = (cell, wert) => (c) => (getippt(c, cell) ? NaN : wert(c));
+  const MAL100 = "Ohne mal 100! Calc macht aus 0,75 selbst 75 %.";
+  const anteilHint = (cell, oben, unten, text) => (c, x) => (nah(x, (w(c, oben) / w(c, unten)) * 100) ? T(MAL100)
+    : getippt(c, cell) ? T(ZELLEN)
+    : nah(x, w(c, unten) / w(c, oben)) ? T("Andersherum! Die kleinere Zahl steht vorn, sonst sind es mehr als 100 %.")
+    : T(text));
+  Fragen(document.getElementById("calc2"), document.getElementById("fb2"), {
+    cols: 3, rows: 11, select: "B4",
+    cells: { B1: "Emre", C1: "Lina", A2: "Schüsse", B2: 24, C2: 40, A3: "Tore", B3: 18, C3: 28, A4: "Anteil",
+      A6: "Lose", B6: 40, A7: "Gewinne", B7: 5, A8: "Gewinn", A9: "Niete", A10: "Ida kauft", B10: 16, A11: "erwartet" },
+    styles: { B1: "head", C1: "head", A2: "label", A3: "label", A4: "label", B2: "fix", C2: "fix", B3: "fix", C3: "fix",
+      A6: "label", A7: "label", A8: "label", A9: "label", A10: "label", A11: "label", B6: "fix", B7: "fix", B10: "fix" },
+    formats: { B4: "pct", C4: "pct", B8: "pct1", B9: "pct1" },
+    tasks: [
+      { cell: "B4", q: "Wie groß ist der Anteil der Tore bei Emre?", want: mitZellen("B4", (c) => w(c, "B3") / w(c, "B2")),
+        hint: anteilHint("B4", "B3", "B2", "Tore geteilt durch Schüsse: <code>=B3/B2</code>") },
+      { cell: "C4", q: "Und bei Lina?", want: mitZellen("C4", (c) => w(c, "C3") / w(c, "C2")),
+        hint: anteilHint("C4", "C3", "C2", "Tore geteilt durch Schüsse: <code>=C3/C2</code>") },
+      { cell: "B8", q: "In der Kiste sind 40 Lose, 5 davon gewinnen. Wie groß ist die Wahrscheinlichkeit für einen Gewinn?", want: mitZellen("B8", (c) => w(c, "B7") / w(c, "B6")),
+        hint: anteilHint("B8", "B7", "B6", "Gewinne geteilt durch alle Lose: <code>=B7/B6</code>") },
+      { cell: "B9", q: "Wie groß ist die Wahrscheinlichkeit für eine Niete? Gewinn und Niete sind zusammen 100 %.", want: mitZellen("B9", (c) => 1 - w(c, "B7") / w(c, "B6")),
+        hint: (c, x) => (nah(x, 100 - w(c, "B7") / w(c, "B6")) ? T("100 % ist für Calc die Zahl 1. Nimm <code>=1-B8</code>")
+          : getippt(c, "B9") ? T(ZELLEN) : T("Der Rest bis 100 %: <code>=1-B8</code>")) },
+      { cell: "B11", q: "Ida kauft 16 Lose. Mit wie vielen Gewinnen kann sie rechnen?", want: mitZellen("B11", (c) => (w(c, "B10") * w(c, "B7")) / w(c, "B6")),
+        hint: (c) => (getippt(c, "B11") ? T(ZELLEN) : T("Anzahl der Lose mal Wahrscheinlichkeit: <code>=B10*B8</code>")) },
+    ],
+    done: "🏆 Lina hat mehr Tore, aber sie hat auch öfter geschossen. Emre trifft besser: 75 % gegen 70 %. Ida kann mit 2 Gewinnen rechnen. Sicher ist das nicht. Weiter mit Teil 2 ↓",
+    onDone: () => {
+      const t2 = document.getElementById("teil2");
+      if (!t2.hidden) return;
+      t2.hidden = false;
+      streifen(document.getElementById("streifen2"), T("Wer trifft besser?"), [T("Tor"), T("daneben")], [["Emre", [75, 25]], ["Lina", [70, 30]]]);
+      t2.scrollIntoView({ behavior: "smooth", block: "start" });
+    },
+  });
+
+  /* ---------- 4 · Training, Teil 2: Wahrscheinlichkeit oder relative Häufigkeit ---------- */
+  Bausteine.sortieren(document.getElementById("bau1"), {
+    aufgabe: "Kannst du es vorher ausrechnen? Oder hat jemand gezählt, was passiert ist? <span class='bs-wie'>Zieh jede Karte an ihren Platz. Oder klick zuerst die Karte an, dann den Platz.</span>",
+    koerbe: ["Wahrscheinlichkeit: Das erwartest du", "Relative Häufigkeit: Das ist passiert"],
+    karten: [
+      { text: "Auf dem Glücksrad sind 2 von 8 Feldern grün: 25 %.", korb: 0, tipp: "Hat schon jemand gedreht?" },
+      { text: "Mia hat 10-mal auf den Korb geworfen und 7-mal getroffen: 70 %.", korb: 1, tipp: "Hat Mia schon geworfen?" },
+      { text: "Eine Münze hat zwei Seiten. Kopf: 50 %.", korb: 0, tipp: "Hat schon jemand geworfen?" },
+      { text: "Von 20 Würfen mit der Münze waren 9 Kopf: 45 %.", korb: 1, tipp: "Hat schon jemand geworfen?" },
+      { text: "Im April hat es an 12 von 30 Tagen geregnet: 40 %.", korb: 1, tipp: "Ist der April schon vorbei?" },
+      { text: "In der Tüte sind 10 Bonbons, 3 davon rot. Du ziehst eins, ohne hinzusehen: 30 %.", korb: 0, tipp: "Hast du schon gezogen?" },
+    ],
+    ok: "✔ Richtig! Die Münze zeigt den Unterschied: Erwartet sind 50 %, passiert sind 45 %. Das ist ganz normal.",
+    onDone: () => Register.done("training"),
+  });
+
+  /* ---------- 5 · Kurz-Check ---------- */
+  const fragen = [
+    { q: "Fünfmal hintereinander kam eine 6. Wie groß ist die Chance auf eine 6 beim nächsten Wurf?",
+      options: ["1 von 6, wie immer", "kleiner als vorher", "größer als vorher"], right: 0,
+      why: "Der Würfel merkt sich nichts.",
+      miss: [null, "Der Würfel weiß nicht, was vorher kam.", "Eine Glückssträhne gibt es beim Würfel nicht."] },
+    { q: "Welche Formel würfelt wie ein normaler Würfel?",
+      options: ["<code>=ZUFALLSBEREICH(1;6)</code>", "<code>=ZUFALLSBEREICH(0;6)</code>", "<code>=ZÄHLENWENN(1;6)</code>"], right: 0,
+      why: "Ein Würfel hat die Zahlen von 1 bis 6.",
+      miss: [null, "Hier kann auch eine 0 kommen.", "Diese Funktion zählt, sie würfelt nicht."] },
+    { q: "Du tippst irgendwo etwas ein, und alle Würfe ändern sich. Was ist los?",
+      options: ["Calc hat neu gewürfelt.", "Die Datei ist kaputt.", "Du hast die Formel gelöscht."], right: 0,
+      why: "Zufallszahlen werden bei jeder Eingabe neu ausgesucht. Mit F9 geht es auch.",
+      miss: [null, "Keine Sorge, das ist normal.", "Dann wäre die Zelle leer."] },
+    { q: "Was macht <code>=ZÄHLENWENN($A$2:$A$11;6)</code>?",
+      options: ["Es zählt, wie oft die 6 vorkommt.", "Es zählt die ersten 6 Zellen.", "Es rechnet alle Zahlen zusammen."], right: 0,
+      why: "Zuerst steht der Bereich, dann die gesuchte Zahl.",
+      miss: [null, "Die 6 ist die Zahl, die gesucht wird.", "Das macht SUMME."] },
+    { q: "Du hast 20-mal gewürfelt. Die 6 kam 5-mal. Wie groß ist die relative Häufigkeit?",
+      options: ["25 %", "5 %", "20 %"], right: 0,
+      why: "5 geteilt durch 20 ist 0,25. Das sind 25 %.",
+      miss: [null, "5 ist die Anzahl. Teile noch durch 20.", "20 ist die Zahl der Würfe."] },
+    { q: "In einer Tüte sind 4 rote und 6 blaue Kugeln. Wie groß ist die Wahrscheinlichkeit für rot?",
+      options: ["40 %", "4 %", "rund 67 %"], right: 0,
+      why: "Es sind 10 Kugeln, 4 davon rot. 4 geteilt durch 10 ist 40 %.",
+      miss: [null, "4 ist nur die Anzahl. Teile durch alle Kugeln.", "Du hast 4 durch 6 geteilt. Es sind aber 10 Kugeln."] },
+    { q: "Du würfelst 600-mal. Wie oft kommt die 6?",
+      options: ["ungefähr 100-mal", "genau 100-mal", "ungefähr 60-mal"], right: 0,
+      why: "600 geteilt durch 6 ist 100. Ganz genau trifft man es fast nie.",
+      miss: [null, "100 ist die richtige Größe, aber der Zufall schwankt.", "Eine von 6 Zahlen, nicht eine von 10."] },
+    { q: "Wo liegen die Anteile näher bei 16,7 %?",
+      options: ["bei 1000 Würfen", "bei 10 Würfen", "Das ist immer gleich."], right: 0,
+      why: "Je mehr Würfe, desto besser passt es.",
+      miss: [null, "Bei 10 Würfen springen die Anteile stark.", "Denk an die Säulen: Bei 10 Würfen waren sie ganz verschieden."] },
+    { q: "Ein Würfel zeigt bei 10 Würfen dreimal die 6. Ist er gezinkt?",
+      options: ["Das kann man noch nicht sagen.", "Ja, ganz sicher.", "Nein, ganz sicher nicht."], right: 0,
+      why: "10 Würfe sind zu wenig. Man muss viel öfter würfeln.",
+      miss: [null, "Dreimal in 10 Würfen kommt auch bei normalen Würfeln oft vor.", "Auch das weiß man nach 10 Würfen nicht."] },
+    { q: "Jonas trifft 12 von 20 Würfen, Aylin 15 von 30. Wer trifft besser?",
+      options: ["Jonas", "Aylin", "Beide gleich gut"], right: 0,
+      why: "Jonas trifft 60 %, Aylin 50 %.",
+      miss: [null, "Aylin hat mehr Treffer, aber auch mehr Würfe. Rechne die Anteile aus.", "Teile die Treffer durch die Würfe."] },
+    { q: "Ein Los gewinnt mit 20 %. Wie groß ist die Wahrscheinlichkeit für eine Niete?",
+      options: ["80 %", "20 %", "120 %"], right: 0,
+      why: "Gewinn und Niete sind zusammen 100 %.",
+      miss: [null, "Das ist der Gewinn. Gesucht ist der Rest bis 100 %.", "Mehr als 100 % gibt es hier nicht."] },
+    { q: "Was ist bei einem Streifendiagramm immer gleich?",
+      options: ["Jeder Streifen ist 100 % lang.", "Alle Stücke sind gleich groß.", "Es gibt immer 6 Stücke."], right: 0,
+      why: "Darum kann man Gruppen vergleichen, die verschieden groß sind.",
+      miss: [null, "Die Stücke zeigen die Anteile. Die sind meist verschieden.", "Es gibt so viele Stücke, wie es Antworten gibt."] },
+  ];
+  kurzCheck(document.getElementById("quiz"), fragen, { onDone: () => Register.done("check") });
+  Spiel(document.getElementById("spiel1"), { key: "m06", minuten: 5, nachfuellen: "check", after: "ueben", fragen });
+});
+</script>
+<script>
+/* 2 · Weißt du noch? – Bruch und Prozent (Mathe), Anteil ausrechnen (9.2), $ beim Ziehen (8.5) */
+document.addEventListener("DOMContentLoaded", () => {
+  Wdh(document.getElementById("wdh-box"), [
+    { type: "baustein", from: "aus Mathe", q: "Was gehört zusammen?",
+      bau: (box, onDone) => Bausteine.paare(box, {
+        aufgabe: "<span class='bs-wie'>Zieh jede Karte an ihren Platz. Oder klick zuerst die Karte an, dann den Platz.</span>",
+        paare: [
+          ["1 von 2", "50 %", "Das ist die Hälfte."],
+          ["1 von 4", "25 %", "Das ist die Hälfte von der Hälfte."],
+          ["3 von 10", "30 %", "1 von 10 sind 10 %."],
+          ["1 von 6", "rund 17 %", "Es ist etwas weniger als 1 von 5."],
+        ],
+        ok: "✔ Richtig! 1 von 6 brauchst du heute oft: So groß ist die Chance auf eine 6.", onDone }) },
+    { type: "tippen", from: "aus Klasse 9", href: "../k9/02-prozentrechnung.html",
+      q: "In der Klasse sind 25 Jugendliche. 8 kommen mit dem Rad. Wie groß ist der Anteil? Schreib die Formel in B3.",
+      table: { cols: 2, rows: 3, cells: { A1: "Klasse", B1: 25, A2: "mit dem Rad", B2: 8, A3: "Anteil" }, styles: { A1: "label", A2: "label", A3: "label" }, formats: { B3: "pct" } },
+      cell: "B3", solution: "=B2/B1", check: Wdh.checks.formel({ value: 0.32, refs: ["B1", "B2"] }),
+      why: "8 geteilt durch 25 ist 0,32. Das sind 32 %. Der Teil steht vorn, das Ganze hinten." },
+    { type: "tippen", from: "aus Klasse 8", href: "../k8/05-absolute-bezuege.html",
+      q: "Welchen Anteil hat Rot? Schreib die Formel in C2 so, dass du sie <strong>nach unten ziehen</strong> kannst.",
+      table: { cols: 3, rows: 5, cells: { A1: "Farbe", B1: "Anzahl", C1: "Anteil", A2: "Rot", B2: 6, A3: "Blau", B3: 9, A4: "Gelb", B4: 5, A5: "Summe", B5: 20 },
+        styles: { A1: "head", B1: "head", C1: "head", A5: "label" }, formats: { C2: "pct", C3: "pct", C4: "pct" } },
+      cell: "C2", solution: "=B2/$B$5", check: Wdh.checks.dollar({ fix: "B5", move: "B2", value: 0.3 }),
+      why: "B2 wandert beim Ziehen mit. Die Summe in <code>$B$5</code> bleibt fest." },
+  ], { onDone: () => Register.done("wdh") });
+});
+</script>
+<script>
+/* Register erst bauen, wenn alle Übungen fertig aufgebaut sind */
+document.addEventListener("DOMContentLoaded", () => {
+  Register(document.getElementById("lernen"), { key: "m06", after: "ueben", nr: "Mathe" });
+});
+</script>
+</body>
+</html>

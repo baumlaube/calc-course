@@ -73,7 +73,7 @@
     }
     const pw = W - L - R, ph = H - T - B;
     const all = series.flatMap((s) => s.values.filter((v) => typeof v === "number"));
-    const max = Math.max(...all, 0);
+    const max = Math.max(...all, 0, o.yMax || 0);   // yMax: Achse mindestens so hoch, damit man zwei Diagramme vergleichen kann
     const yMin = o.yMin !== undefined ? o.yMin : Math.min(0, ...all);
     if (o.series) {   // Legende unter dem Titel
       let x = L;
