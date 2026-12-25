@@ -12,7 +12,7 @@
  "1 Reicht die Farbe? 3 Min": "<span class=\"step-no\">1</span> هل يكفي الطلاء؟ <span class=\"chip\">3 دقائق</span>",
  "🎨 Mia streicht ihr Zimmer. Sie hat gerechnet: Sie braucht genau 2,3 Eimer Farbe. Im Laden gibt es nur ganze Eimer. Mia lässt Calc runden: =RUNDEN(B1;0). Die 0 heißt: keine Stelle nach dem Komma.": "🎨 ميا تطلي غرفتها. حسبت أنها تحتاج بالضبط ‏2,3 دلو طلاء. في المتجر توجد دلاء كاملة فقط. تجعل ميا ‏Calc يقرّب: ‏<code>=RUNDEN(B1;0)</code>. الـ ‏0 تعني: لا خانة بعد الفاصلة.",
  "Überleg: In B1 steht 2,3. Was zeigt Calc?": "<strong>فكّر:</strong> في ‏B1 يوجد ‏2,3. ماذا يعرض ‏Calc؟",
- "🏁 Heute rechnest du mit Flächen: Wände, Böden und Figuren aus mehreren Teilen. Am Ende des Lernblocks wartet ein Minispiel auf dich.": "🏁 اليوم تحسب المساحات: جدران وأرضيات وأشكال من عدة أجزاء. في نهاية وحدة التعلّم تنتظرك لعبة صغيرة.",
+ "🏁 Heute rechnest du mit Flächen: Wände, Böden und Figuren aus mehreren Teilen. Nach den Aufgaben in Calc wartet ein Minispiel auf dich.": "🏁 اليوم تحسب المساحات: جدران وأرضيات وأشكال من عدة أجزاء. بعد المهام في Calc تنتظرك لعبة صغيرة.",
  "3 Ein Zimmer streichen 10 Min": "<span class=\"step-no\">3</span> طلاء غرفة <span class=\"chip\">10 دقائق</span>",
  "=PRODUKT(B2:D2) nimmt alle Zahlen von B2 bis D2 mal.Muss es reichen? Dann =AUFRUNDEN(E8;0)": "‏<code>=PRODUKT(B2:D2)</code> يضرب كل الأعداد من ‏B2 إلى ‏D2.<br/>هل يجب أن يكفي؟ إذن ‏<code>=AUFRUNDEN(E8;0)</code>",
  "Dreimal runden": "ثلاث طرق للتقريب",

@@ -12,7 +12,7 @@
  "1 Reicht die Farbe? 3 Min": "<span class=\"step-no\">1</span> Хватит ли краски? <span class=\"chip\">3 мин</span>",
  "🎨 Mia streicht ihr Zimmer. Sie hat gerechnet: Sie braucht genau 2,3 Eimer Farbe. Im Laden gibt es nur ganze Eimer. Mia lässt Calc runden: =RUNDEN(B1;0). Die 0 heißt: keine Stelle nach dem Komma.": "🎨 Миа красит свою комнату. Она посчитала: ей нужно ровно 2,3 ведра краски. В магазине продаются только целые вёдра. Миа просит Calc округлить: <code>=RUNDEN(B1;0)</code>. 0 означает: ни одного знака после запятой.",
  "Überleg: In B1 steht 2,3. Was zeigt Calc?": "<strong>Подумай:</strong> В B1 стоит 2,3. Что покажет Calc?",
- "🏁 Heute rechnest du mit Flächen: Wände, Böden und Figuren aus mehreren Teilen. Am Ende des Lernblocks wartet ein Minispiel auf dich.": "🏁 Сегодня ты считаешь площади: стены, полы и фигуры из нескольких частей. В конце учебного блока тебя ждёт мини-игра.",
+ "🏁 Heute rechnest du mit Flächen: Wände, Böden und Figuren aus mehreren Teilen. Nach den Aufgaben in Calc wartet ein Minispiel auf dich.": "🏁 Сегодня ты считаешь площади: стены, полы и фигуры из нескольких частей. После заданий в Calc тебя ждёт мини-игра.",
  "3 Ein Zimmer streichen 10 Min": "<span class=\"step-no\">3</span> Покрасить комнату <span class=\"chip\">10 мин</span>",
  "=PRODUKT(B2:D2) nimmt alle Zahlen von B2 bis D2 mal.Muss es reichen? Dann =AUFRUNDEN(E8;0)": "<code>=PRODUKT(B2:D2)</code> перемножает все числа от B2 до D2.<br/>Должно хватить? Тогда <code>=AUFRUNDEN(E8;0)</code>",
  "Dreimal runden": "Три способа округлить",

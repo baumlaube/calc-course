@@ -12,7 +12,7 @@
  "1 Reicht die Farbe? 3 Min": "<span class=\"step-no\">1</span> La peinture suffit-elle ? <span class=\"chip\">3 min</span>",
  "🎨 Mia streicht ihr Zimmer. Sie hat gerechnet: Sie braucht genau 2,3 Eimer Farbe. Im Laden gibt es nur ganze Eimer. Mia lässt Calc runden: =RUNDEN(B1;0). Die 0 heißt: keine Stelle nach dem Komma.": "🎨 Mia peint sa chambre. Elle a calculé : elle a besoin d’exactement 2,3 pots de peinture. Au magasin, il n’y a que des pots entiers. Mia laisse Calc arrondir : <code>=RUNDEN(B1;0)</code>. Le 0 veut dire : aucun chiffre après la virgule.",
  "Überleg: In B1 steht 2,3. Was zeigt Calc?": "<strong>Réfléchis :</strong> En B1, il y a 2,3. Qu’est-ce que Calc affiche ?",
- "🏁 Heute rechnest du mit Flächen: Wände, Böden und Figuren aus mehreren Teilen. Am Ende des Lernblocks wartet ein Minispiel auf dich.": "🏁 Aujourd’hui, tu calcules des aires : des murs, des sols et des figures en plusieurs parties. À la fin du bloc d’apprentissage, un mini-jeu t’attend.",
+ "🏁 Heute rechnest du mit Flächen: Wände, Böden und Figuren aus mehreren Teilen. Nach den Aufgaben in Calc wartet ein Minispiel auf dich.": "🏁 Aujourd’hui, tu calcules des aires : des murs, des sols et des figures en plusieurs parties. Après les exercices dans Calc, un mini-jeu t'attend.",
  "3 Ein Zimmer streichen 10 Min": "<span class=\"step-no\">3</span> Peindre une chambre <span class=\"chip\">10 min</span>",
  "=PRODUKT(B2:D2) nimmt alle Zahlen von B2 bis D2 mal.Muss es reichen? Dann =AUFRUNDEN(E8;0)": "<code>=PRODUKT(B2:D2)</code> multiplie tous les nombres de B2 à D2.<br/>Il faut que ça suffise ? Alors <code>=AUFRUNDEN(E8;0)</code>",
  "Dreimal runden": "Arrondir de trois façons",

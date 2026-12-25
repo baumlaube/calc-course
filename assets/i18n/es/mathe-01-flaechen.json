@@ -12,7 +12,7 @@
  "1 Reicht die Farbe? 3 Min": "<span class=\"step-no\">1</span> ¿Alcanza la pintura? <span class=\"chip\">3 min</span>",
  "🎨 Mia streicht ihr Zimmer. Sie hat gerechnet: Sie braucht genau 2,3 Eimer Farbe. Im Laden gibt es nur ganze Eimer. Mia lässt Calc runden: =RUNDEN(B1;0). Die 0 heißt: keine Stelle nach dem Komma.": "🎨 Mia pinta su habitación. Ha calculado: necesita exactamente 2,3 cubos de pintura. En la tienda solo hay cubos enteros. Mia deja que Calc redondee: <code>=RUNDEN(B1;0)</code>. El 0 significa: ninguna cifra después de la coma.",
  "Überleg: In B1 steht 2,3. Was zeigt Calc?": "<strong>Piensa:</strong> En B1 pone 2,3. ¿Qué muestra Calc?",
- "🏁 Heute rechnest du mit Flächen: Wände, Böden und Figuren aus mehreren Teilen. Am Ende des Lernblocks wartet ein Minispiel auf dich.": "🏁 Hoy calculas con áreas: paredes, suelos y figuras de varias partes. Al final del bloque de aprendizaje te espera un minijuego.",
+ "🏁 Heute rechnest du mit Flächen: Wände, Böden und Figuren aus mehreren Teilen. Nach den Aufgaben in Calc wartet ein Minispiel auf dich.": "🏁 Hoy calculas con áreas: paredes, suelos y figuras de varias partes. Después de las tareas en Calc te espera un minijuego.",
  "3 Ein Zimmer streichen 10 Min": "<span class=\"step-no\">3</span> Pintar una habitación <span class=\"chip\">10 min</span>",
  "=PRODUKT(B2:D2) nimmt alle Zahlen von B2 bis D2 mal.Muss es reichen? Dann =AUFRUNDEN(E8;0)": "<code>=PRODUKT(B2:D2)</code> multiplica todos los números de B2 a D2.<br/>¿Tiene que alcanzar? Entonces <code>=AUFRUNDEN(E8;0)</code>",
  "Dreimal runden": "Redondear de tres maneras",

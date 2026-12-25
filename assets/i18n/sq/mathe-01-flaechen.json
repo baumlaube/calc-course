@@ -12,7 +12,7 @@
  "1 Reicht die Farbe? 3 Min": "<span class=\"step-no\">1</span> A mjafton boja? <span class=\"chip\">3 min</span>",
  "🎨 Mia streicht ihr Zimmer. Sie hat gerechnet: Sie braucht genau 2,3 Eimer Farbe. Im Laden gibt es nur ganze Eimer. Mia lässt Calc runden: =RUNDEN(B1;0). Die 0 heißt: keine Stelle nach dem Komma.": "🎨 Mia lyen dhomën e saj. Ajo ka llogaritur: i duhen saktësisht 2,3 kova bojë. Në dyqan ka vetëm kova të plota. Mia e lë Calc të rrumbullakojë: <code>=RUNDEN(B1;0)</code>. 0 do të thotë: asnjë shifër pas presjes.",
  "Überleg: In B1 steht 2,3. Was zeigt Calc?": "<strong>Mendo:</strong> Në B1 është 2,3. Çfarë tregon Calc?",
- "🏁 Heute rechnest du mit Flächen: Wände, Böden und Figuren aus mehreren Teilen. Am Ende des Lernblocks wartet ein Minispiel auf dich.": "🏁 Sot llogarit me syprina: mure, dysheme dhe figura prej disa pjesësh. Në fund të bllokut të mësimit të pret një lojë e vogël.",
+ "🏁 Heute rechnest du mit Flächen: Wände, Böden und Figuren aus mehreren Teilen. Nach den Aufgaben in Calc wartet ein Minispiel auf dich.": "🏁 Sot llogarit me syprina: mure, dysheme dhe figura prej disa pjesësh. Pas detyrave në Calc të pret një minilojë.",
  "3 Ein Zimmer streichen 10 Min": "<span class=\"step-no\">3</span> Lyej një dhomë <span class=\"chip\">10 min</span>",
  "=PRODUKT(B2:D2) nimmt alle Zahlen von B2 bis D2 mal.Muss es reichen? Dann =AUFRUNDEN(E8;0)": "<code>=PRODUKT(B2:D2)</code> shumëzon të gjithë numrat nga B2 deri në D2.<br/>Duhet të mjaftojë? Atëherë <code>=AUFRUNDEN(E8;0)</code>",
  "Dreimal runden": "Tri herë rrumbullakim",
