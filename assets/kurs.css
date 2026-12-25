@@ -507,6 +507,33 @@ details.woerter td { text-align: start; }
   background: repeating-linear-gradient(135deg, #4a1f14 0 26px, #5c271a 26px 52px); border-color: #ff7043; }
   :root:not([data-theme="light"]) .calc-block.ue-warn .ue-warnung { background: #19202a; color: #ffab91; } }
 
+/* Haken an den Pflichtaufgaben und Spielblock darunter (register.js, 26.12.2026) */
+.dl.mit-haken { grid-template-columns: 1fr 1fr; }
+@media (max-width: 600px) { .dl.mit-haken { grid-template-columns: 1fr; } .erledigt .er-text { flex: 1 1 180px !important; } }
+.erledigt { grid-column: 1 / -1; display: flex; align-items: center; gap: 10px; flex-wrap: wrap; padding: 10px 14px; border-radius: 12px; border: 2px solid var(--basis);
+  background: var(--surface); cursor: pointer; font-size: 17px; }
+.erledigt input { width: 26px; height: 26px; flex: none; margin: 0; accent-color: var(--basis); cursor: inherit; }
+.erledigt .er-text { flex: 0 1 auto; }
+.erledigt .er-zu { display: none; color: var(--muted); font-size: 15px; }
+.erledigt.zu { border: 2px dashed var(--line); cursor: not-allowed; }
+.erledigt.zu .er-text { color: var(--muted); }
+.erledigt.zu .er-zu { display: inline; }
+.erledigt.ok { background: var(--ok-bg); color: var(--ok-fg); }
+.pflicht-stand { display: flex; align-items: center; justify-content: space-between; gap: 8px 12px; flex-wrap: wrap; padding: 10px 14px; border-radius: 12px; background: var(--surface-2); margin: 14px 0; }
+.pflicht-stand.ok { background: var(--ok-bg); color: var(--ok-fg); font-weight: 700; }
+.sp-sperre { display: none; }
+.spiel-block.sp-zu > :not(h2):not(.sp-sperre) { display: none; }
+.spiel-block.sp-zu .sp-sperre { display: block; }
+.spiel-block.sp-zu > h2 { opacity: .65; }
+.sp-sperre ul { list-style: none; margin: 8px 0 12px; padding: 0; }
+.sp-sperre li { margin: 4px 0; }
+.sp-sperre li.ok { color: var(--ok-fg); font-weight: 700; }
+.sp-sperre .ue-sperre-titel { font-weight: 700; font-size: 18px; margin: 4px 0; }
+.reg-geschafft { align-items: center; justify-content: space-between; gap: 10px 16px; flex-wrap: wrap; background: var(--ok-bg); color: var(--ok-fg); border-radius: 12px; padding: 12px 14px; }
+.reg-geschafft[hidden] { display: none; }
+.reg-geschafft p { margin: 0; }
+@media print { .spiel-block, .erledigt, .pflicht-stand { display: none; } }
+
 /* Register: Lernschritte als Reiter (register.js) */
 .register { margin: 22px 0; }
 .reg-tabs { display: flex; gap: 4px; overflow-x: auto; padding: 0 2px; scrollbar-width: none; }

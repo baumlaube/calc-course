@@ -3,6 +3,8 @@
    „Weiter“ erscheint sofort – außer bei Schritten mit data-wait: dort erst, wenn die Seite
    Register.done("id") meldet (Vorhersage gewählt, alle Stufen geschafft, Kurz-Check richtig …).
    Erreichte Reiter kann man jederzeit wieder anklicken. Der Stand bleibt im Browser gespeichert.
+   Hat die Seite unter dem Calc-Block einen Spielblock (section#spiel), kümmert sich das Register auch um die Haken
+   an den Pflichtaufgaben: Das Minispiel geht erst auf, wenn Kurz-Check und alle Pflichtaufgaben erledigt sind.
    Lizenz: CC BY-SA 4.0 · herrseibert.de · Erstellt von der KI Claude von Anthropic. */
 (function () {
   "use strict";
@@ -27,11 +29,22 @@
     const alt = memTab.get();
     let cur = Number.isInteger(alt) && alt >= 0 && alt <= reached ? alt : reached;   // nach Sprachwechsel/F5: derselbe Reiter
 
+    // Minispiel unter dem Calc-Block (26.12.2026): Schüler hielten das Spiel am Ende des Lernblocks für das Ende der Stunde.
+    // Darum kommt es erst nach den Pflichtaufgaben. Ein Haken lässt sich erst setzen, wenn die Datei angeklickt wurde.
+    // Der Stand liegt zusätzlich im Speicher der Seite: Schulbrowser merken sich nichts.
+    const spielBlock = opts.after ? document.getElementById("spiel") : null;
+    const pflichtKey = "pflicht:" + (opts.key || location.pathname);
+    let pflicht = {};   // Dateiname → "offen" (angeklickt) oder "fertig" (Haken)
+    try { pflicht = JSON.parse(store.get(pflichtKey) || "{}") || {}; } catch (e) { pflicht = {}; }
+    const aufgaben = [];   // { name, box, label }
+    const erledigt = () => aufgaben.filter((a) => pflicht[a.name] === "fertig").length;
+    const pflichtFertig = () => !spielBlock || erledigt() === aufgaben.length;
+
     // n und fertig liest die Startseite (Fortschritt auf den Karten, „Weiter, wo du warst“).
     // Gespeichert wird erst, wenn man wirklich weiterkommt – ein Browser ohne Gedächtnis zeigt dort nichts.
     const save = () => {
       const last = panels[panels.length - 1].id;
-      const fertig = reached === panels.length - 1 && done.has(last);
+      const fertig = reached === panels.length - 1 && done.has(last) && pflichtFertig();
       store.set(key, JSON.stringify({ reached, done: [...done].filter((id) => wait.has(id)), n: panels.length, fertig }));
       if (opts.key) store.set("calc-zuletzt", opts.key);
     };
@@ -78,6 +91,10 @@
         save();
         show(i + 1, true);
       });
+      if (last && spielBlock) {   // deutlicher Übergang: Der Lernblock ist fertig, die Stunde noch nicht
+        nav.classList.add("reg-geschafft");
+        nav.innerHTML = `<p><strong>🎉 ${T("Lernblock geschafft!")}</strong> ${T("Jetzt kommen deine Aufgaben in Calc.")}</p>`;
+      }
       nav.appendChild(nb);
       p.appendChild(nav);
       return { b, nav, p };
@@ -129,6 +146,67 @@
       sperre.querySelector(".ue-trotzdem").addEventListener("click", () => { store.set(trotzKey, "1"); uebenZeigen(); });
     }
 
+    // Haken an den Pflichtaufgaben und Sperre am Spielblock
+    let spielZeigen = () => {};
+    const uebenEl = opts.after && document.getElementById(opts.after);
+    if (spielBlock && uebenEl) {
+      const merken = () => store.set(pflichtKey, JSON.stringify(pflicht));
+      const kopf = uebenEl.querySelector(".badge.basis").closest("h3");
+      let letzte = kopf;
+      for (let e = kopf.nextElementSibling; e && !e.matches("h3, .frei-box"); e = e.nextElementSibling) {
+        const link = e.matches(".dl") && e.querySelector('a[href$=".ods"]:not(.sol)');
+        if (!link) continue;
+        letzte = e;
+        const name = link.getAttribute("href").split("/").pop();
+        const label = document.createElement("label");
+        label.className = "erledigt";
+        label.innerHTML = `<input type="checkbox"><span class="er-text">${T("In meiner Datei steht <strong>✔ FERTIG!</strong>")}</span>` +
+          `<span class="er-zu">${T("Öffne zuerst die Aufgabe.")}</span>`;
+        const box = label.querySelector("input");
+        const a = { name, box, label };
+        aufgaben.push(a);
+        e.appendChild(label);
+        e.classList.add("mit-haken");
+        const auf = () => { if (!pflicht[name]) { pflicht[name] = "offen"; merken(); spielZeigen(); } };
+        ["click", "auxclick", "contextmenu"].forEach((t) => link.addEventListener(t, auf));   // auch „Ziel speichern unter …“
+        box.addEventListener("change", () => { pflicht[name] = box.checked ? "fertig" : "offen"; merken(); save(); spielZeigen(); });
+      }
+      const info = document.createElement("p");
+      info.className = "note";
+      info.textContent = T("Setz bei jeder Aufgabe den Haken, wenn du fertig bist. Dann geht unten das Minispiel auf.");
+      kopf.after(info);
+      const stand = document.createElement("div");
+      stand.className = "pflicht-stand";
+      stand.setAttribute("aria-live", "polite");
+      letzte.after(stand);
+      const zu = document.createElement("div");
+      zu.className = "sp-sperre";
+      const h2 = spielBlock.querySelector("h2");
+      h2.after(zu);
+      const hin = (el) => el.scrollIntoView({ behavior: "smooth", block: "start" });
+      stand.addEventListener("click", (ev) => { if (ev.target.closest("button")) hin(spielBlock); });
+      zu.addEventListener("click", (ev) => { if (ev.target.closest("button")) hin(done.has("check") ? uebenEl : box); });
+      spielZeigen = () => {
+        const n = erledigt(), alle = aufgaben.length, lern = done.has("check"), offen = lern && n === alle;
+        aufgaben.forEach((a) => {
+          a.box.disabled = !pflicht[a.name];
+          a.box.checked = pflicht[a.name] === "fertig";
+          a.label.classList.toggle("zu", !pflicht[a.name]);
+          a.label.classList.toggle("ok", a.box.checked);
+        });
+        const zahl = `${T("Pflichtaufgaben erledigt:")} <strong>${n} / ${alle}</strong>`;
+        stand.classList.toggle("ok", offen);
+        stand.innerHTML = offen
+          ? `<span>🎉 ${T("Alle Pflichtaufgaben erledigt! Das Minispiel ist offen.")}</span><button type="button" class="btn">${T("Zum Minispiel ↓")}</button>`
+          : `<span>${zahl}</span>`;
+        zu.innerHTML = `<p class="ue-sperre-titel">🔒 ${T("Das Minispiel ist noch zu. Das fehlt noch:")}</p>` +
+          `<ul><li class="${lern ? "ok" : ""}">${lern ? "✔" : "○"} ${T("Lernblock bis zum Kurz-Check")}</li>` +
+          `<li class="${n === alle ? "ok" : ""}">${n === alle ? "✔" : "○"} ${zahl}</li></ul>` +
+          `<button type="button" class="btn secondary">${lern ? T("Zu den Pflichtaufgaben ↑") : T("Zum Lernblock ↑")}</button>`;
+        spielBlock.classList.toggle("sp-zu", !offen);
+      };
+    }
+
     // Nach „Weiter zu den Übungen in Calc“ klappt der Lernblock zu und räumt den Bildschirm auf.
     // Eine Leiste bleibt stehen, damit man beim Üben noch einmal nachschauen kann.
     const memZu = window.Kurs.sitzung("lernblock-zu");
@@ -147,7 +225,6 @@
       show(cur, false);
       bar.scrollIntoView({ behavior: "smooth", block: "start" });
     });
-    document.addEventListener("lernblock-zu", () => zuklappen(true));
 
     function refresh() {
       tabs.forEach((t, i) => {
@@ -186,6 +263,7 @@
       save();
       refresh();
       uebenZeigen();
+      spielZeigen();
     });
 
     // Vorhersage (#predict): die gewählte Antwort merken und nach dem Neuladen noch einmal „anklicken“ –
@@ -205,15 +283,13 @@
 
     show(cur, false);
     uebenZeigen();
+    spielZeigen();
     if (memZu.get()) zuklappen(true);   // nach F5/Sprachwechsel bleibt er zu
     if (hadState) save();   // ältere Stände um n/fertig ergänzen, diese Lektion als zuletzt besucht merken
   }
 
   /** Meldet: Schritt mit dieser id ist bearbeitet – „Weiter“ erscheint. */
   Register.done = (id) => document.dispatchEvent(new CustomEvent("register-done", { detail: id }));
-
-  /** Klappt den Lernblock zu (Spiel: „Weiter zu den Übungen in Calc“). */
-  Register.zu = () => document.dispatchEvent(new CustomEvent("lernblock-zu"));
 
   window.Register = Register;
 })();

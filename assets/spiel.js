@@ -1,4 +1,4 @@
-/* Calc-Kurs · Belohnungs-Minispiele am Ende des Lernblocks: Spieleauswahl mit gemeinsamer Spielzeit.
+/* Calc-Kurs · Belohnungs-Minispiele nach den Pflichtaufgaben in Calc (Block #spiel, Sperre in register.js): Spieleauswahl mit gemeinsamer Spielzeit.
    Spiel(el, opts) zeigt die Auswahl aller Spiele aus window.SpielKatalog. Die Schüler wählen selbst.
    Pro Lektion höchstens opts.minuten Spielzeit – zusammen für alle Spiele (gezählt wird nur, während eine Runde läuft).
    Ein Spiel meldet sich so an: SpielKatalog.push({ id, icon, name, info, neuBis?, start(buehne, api) → { stop() } }).
@@ -357,7 +357,7 @@
 
   /* ---------------- Auswahl mit gemeinsamer Spielzeit ---------------- */
   /**
-   * el: leeres div im letzten Reiter
+   * el: leeres div im Spielblock unter den Calc-Aufgaben
    * opts: { key: "k9-05" (wie beim Register), minuten: 5, nachfuellen: "check" (Register-Schritt, der die Zeit wieder auffüllt), after: "ueben",
    *         fragen: [{q, options, right, why}] (Rettungsfragen zur Lektion, optional) }
    */
@@ -445,8 +445,8 @@
         return;
       }
       zeigeEnde(`<p class="spiel-titel">⏱ ${T("Spielzeit vorbei!")}</p>` +
-        `<p>${T("Super gemacht. Jetzt geht es in Calc weiter.")}</p>` +
-        `<button type="button" class="btn spiel-calc">${T("Weiter zu den Übungen in Calc ↓")}</button>` +
+        `<p>${T("Super gemacht. Noch Zeit? Oben warten weitere Aufgaben in Calc.")}</p>` +
+        `<button type="button" class="btn spiel-calc">${T("Zu den weiteren Aufgaben ↑")}</button>` +
         `<p class="spiel-klein">${T("Noch eine Runde? Dann arbeite den Lernblock noch einmal durch. Danach hast du wieder 5 Minuten.")}</p>` +
         `<button type="button" class="btn secondary spiel-neu">↺ ${T("Lernblock neu starten")}</button>`);
     }
@@ -456,8 +456,9 @@
     ende.addEventListener("click", (ev) => {
       if (performance.now() - gezeigt < SPERRE && ev.target.closest(".spiel-calc, .spiel-neu, .spiel-neu-ja")) return;
       if (ev.target.closest(".spiel-calc")) {
-        if (window.Register && window.Register.zu) window.Register.zu();   // Lernblock zuklappen, Bildschirm aufräumen
-        const after = opts.after && document.getElementById(opts.after);
+        const block = opts.after && document.getElementById(opts.after);
+        const plus = block && block.querySelector(".badge.plus, .badge.expedition");
+        const after = plus ? plus.closest("h3") : block;
         if (after) after.scrollIntoView({ behavior: "smooth", block: "start" });
       } else if (ev.target.closest(".spiel-neu")) {   // erst nachfragen – es löscht den ganzen Lernblock
         zeigeEnde(`<p class="spiel-titel">↺ ${T("Lernblock neu starten?")}</p>` +
