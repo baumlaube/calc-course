@@ -23,18 +23,18 @@
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="stylesheet" href="../assets/kurs.css?v=6194ecf799">
-<link rel="stylesheet" href="../assets/bausteine.css?v=55753a39aa">
+<link rel="stylesheet" href="../assets/bausteine.css?v=1f42610f18">
 <script src="../assets/i18n.js?v=86a573a20b" data-page="k8-09-fit-fuer-die-probe" data-langs="de,en,uk,ar,ru,tr,fa,ro,sq,pl,vi,fr,es,bs"></script>
-<script src="../assets/kurs.js?v=a069fee970"></script>
-<script src="../assets/minicalc.js?v=f83ea4fcf3" defer></script>
-<script src="../assets/wdh.js?v=cf81cfa0bf" defer></script>
-<script src="../assets/register.js?v=851ec0bb51" defer></script>
-<script src="../assets/fragen.js?v=1e4289aa23" defer></script>
-<script src="../assets/bausteine.js?v=313e0c3830" defer></script>
-<script src="../assets/spiel.js?v=346af569e8" defer></script>
-<script src="../assets/spiel-schiffe.js?v=fc42d4c791" defer></script>
-<script src="../assets/spiel-sudoku.js?v=914fc420a2" defer></script>
-<script src="../assets/spiel-verschmelzen.js?v=453e41a8ed" defer></script>
+<script src="../assets/kurs.js?v=a328b4052c"></script>
+<script src="../assets/minicalc.js?v=4098fea751" defer></script>
+<script src="../assets/wdh.js?v=c00317caf8" defer></script>
+<script src="../assets/register.js?v=85cdad4db0" defer></script>
+<script src="../assets/fragen.js?v=f8c6ba8d3f" defer></script>
+<script src="../assets/bausteine.js?v=0591025c46" defer></script>
+<script src="../assets/spiel.js?v=fe2328845f" defer></script>
+<script src="../assets/spiel-schiffe.js?v=49bdb45bca" defer></script>
+<script src="../assets/spiel-sudoku.js?v=67fb0d6351" defer></script>
+<script src="../assets/spiel-verschmelzen.js?v=6cbed176fa" defer></script>
 </head>
 <body>
 
@@ -183,7 +183,7 @@
   <!-- ★ · Minispiel: geht erst auf, wenn Kurz-Check und alle Pflichtaufgaben erledigt sind (register.js) -->
   <section class="card spiel-block sp-zu" id="spiel">
     <h2><span class="step-no">★</span> Minispiel <span class="chip">5 Min</span></h2>
-    <p class="lead">Geschafft! Du hast <strong>5 Minuten</strong> Spielzeit.</p>
+    <p class="lead">Geschafft! Für jede Lektion gibt es <strong>5 Minuten</strong> Spielzeit.</p>
     <div id="spiel1"></div>
   </section>
 
@@ -196,7 +196,7 @@
       <li><strong>Formeln:</strong> beginnen mit <code>=</code> · mal ist <code>*</code>, geteilt ist <code>/</code> · Zellen anklicken, keine Zahlen abtippen: <code>=B5*C5</code></li>
       <li><strong>Funktionen:</strong> <code>=SUMME(B5:B9)</code> · genauso <code>MITTELWERT</code>, <code>MIN</code> und <code>MAX</code> · Doppelpunkt heißt „bis“</li>
       <li><strong>Ausfüllen:</strong> am kleinen Quadrat unten rechts ziehen, nach unten oder nach rechts · <code>Montag</code> wird zu Dienstag, Mittwoch …</li>
-      <li><strong>Anker:</strong> Eine Zelle gilt für alle Zeilen? Dann mit <code>$</code> festhalten: <code>=B7*$B$3</code> (<kbd>Umschalt</kbd> + <kbd>F4</kbd>)</li>
+      <li><strong>Anker:</strong> Eine Zelle gilt für alle Zeilen? Dann mit <code>$</code> festhalten: <code>=B7*$B$3</code> (<kbd>F4</kbd>)</li>
       <li><strong>In der Probe:</strong> zuerst speichern · mit den leichten Aufgaben anfangen · am Ende jede Formel noch einmal anklicken und prüfen</li>
     </ul>
     <div class="btn-row"><button class="btn secondary" type="button" onclick="window.print()">🖨 Spickzettel drucken</button></div>
@@ -269,12 +269,12 @@ document.addEventListener("DOMContentLoaded", () => {
       cell: "D2", solution: "=B2*C2", check: Wdh.checks.formel({ refs: ["B2", "C2"], value: 9 }),
       why: "Stück mal Preis: 6 · 1,50 € = 9,00 €." },
     { type: "tippen", href: "03-funktionen.html", title: "3 · Funktionen",
-      q: "Wie viele Tore hat das Team <strong>im Durchschnitt</strong> geschossen? Schreib die Formel in <strong>B6</strong>.",
-      table: { cols: 2, rows: 6, cells: { A1: "Spiel", B1: "Tore", A2: "Spiel 1", B2: 2, A3: "Spiel 2", B3: 5, A4: "Spiel 3", B4: 0, A5: "Spiel 4", B5: 1, A6: "Durchschnitt" },
+      q: "Wie viele Tore hat das Team <strong>im Durchschnitt</strong> geschossen? Nimm in <strong>B6</strong> die Funktion für den Durchschnitt.",
+      table: { cols: 2, rows: 6, cells: { A1: "Spiel", B1: "Tore", A2: "Spiel 1", B2: 6, A3: "Spiel 2", B3: 5, A4: "Spiel 3", B4: 0, A5: "Spiel 4", B5: 1, A6: "Durchschnitt" },
         styles: { A1: "head", B1: "head", A6: "label" } },
       cell: "B6", solution: "=MITTELWERT(B2:B5)",
-      check: Wdh.checks.funktion({ fn: "MITTELWERT", en: "AVERAGE", range: "B2:B5", value: 2, wrong: { SUMME: "SUMME zählt nur zusammen. Gesucht ist der Durchschnitt." } }),
-      why: "MITTELWERT rechnet: 8 Tore geteilt durch 4 Spiele = 2." },
+      check: Wdh.checks.funktion({ fn: "MITTELWERT", en: "AVERAGE", range: "B2:B5", value: 3, wrong: { SUMME: "Es gibt eine Funktion, die den Durchschnitt allein ausrechnet. Welche?" } }),
+      why: "MITTELWERT rechnet: 12 Tore geteilt durch 4 Spiele = 3." },
     { type: "wahl", href: "04-ausfuellen.html", title: "4 · Ausfüllen",
       q: "In F2 steht <code>=SUMME(B2:E2)</code>. Du ziehst F2 nach unten bis F4. Was steht in F4?",
       options: ["<code>=SUMME(B4:E4)</code>", "<code>=SUMME(B2:E2)</code>", "<code>=SUMME(D2:G2)</code>"], right: 0,
@@ -305,7 +305,7 @@ document.addEventListener("DOMContentLoaded", () => {
   function tabelle1() {
     $("calc2").innerHTML = ""; $("fb2").className = "fb";
     const p = pick([0.8, 1.2, 1.5, 2.5]), n = [rnd(5, 9), rnd(10, 14), rnd(15, 19), rnd(20, 24)].sort(() => Math.random() - 0.5), F = pick(FN);
-    const zeile = (r, q) => ({ cell: "C" + r, q, want: (c) => c.get("B" + r) * p,
+    const zeile = (r, q) => ({ cell: "C" + r, q, nurZellen: true, want: (c) => c.get("B" + r) * p,
       hint: (c) => {
         const raw = c.getRaw("C" + r).replace(/[\s$]/g, "").toUpperCase();
         if (r > 4 && !/B1(?!\d)/.test(raw)) return T("B1 ist mitgerutscht. Schreib in C4 <code>=B4*$B$1</code> und zieh noch einmal.");
@@ -317,8 +317,8 @@ document.addEventListener("DOMContentLoaded", () => {
         A6: T("Mittwoch"), B6: n[2], A7: T("Donnerstag"), B7: n[3], A8: T("Summe"), A9: T(F.label) },
       styles: { A1: "label", B1: "fix", A3: "head", B3: "head", C3: "head", A8: "label", A9: "label" }, formats: { B1: "eur", C: "eur" },
       tasks: [zeile(4, "Geld am Montag. Die Formel soll sich gut ziehen lassen."), zeile(5, "C4 nach unten ziehen"), zeile(6, "weiter ziehen"), zeile(7, "bis hierher ziehen"),
-        { cell: "B8", q: "alle Stück zusammen", fn: /(SUMME|SUM)\(/, fnName: "SUMME", want: () => summe(n), fehler: selbst, hint: () => T(NUR_REST) },
-        { cell: "B9", q: F.q, fn: F.fn, fnName: F.fnName, want: () => F.wert(n), hint: () => T("Der Bereich stimmt noch nicht. Die Summe in B8 gehört nicht dazu.") }],
+        { cell: "B8", q: "alle Stück zusammen", fn: /(SUMME|SUM)\(/, fnName: "SUMME", bereich: "B4:B7", want: () => summe(n), fehler: selbst, hint: () => T(NUR_REST) },
+        { cell: "B9", q: F.q, fn: F.fn, fnName: F.fnName, bereich: "B4:B7", want: () => F.wert(n), hint: () => T("Der Bereich stimmt noch nicht. Die Summe in B8 gehört nicht dazu.") }],
       done: "✔ Tabelle 1 ist fertig! Weiter mit Tabelle 2 ↓",
       onDone: () => { const t = $("teil2"); if (t.hidden) { t.hidden = false; t.scrollIntoView({ behavior: "smooth", block: "start" }); } },
     });
@@ -381,7 +381,7 @@ document.addEventListener("DOMContentLoaded", () => {
       options: ["Zellen formatieren → Umrandung", "Zellen formatieren → Zahlen", "Einfügen → Diagramm …"], right: 0,
       why: "Zuerst die ganze Tabelle markieren, dann Rechtsklick → Zellen formatieren … → Umrandung.",
       miss: [null, "Dort stellst du zum Beispiel Währung ein.", "Damit machst du ein Diagramm."] },
-    { q: "In B3 stehen 20 €, in B4 stehen 6 €. Wie viel bleibt übrig?",
+    { q: "In B3 stehen 20 €, in B4 stehen 6 €. Welche Formel zeigt immer, was übrig bleibt, auch wenn sich eine Zahl ändert?",
       options: ["<code>=B3-B4</code>", "<code>=B4-B3</code>", "<code>=20-6</code>"], right: 0,
       why: "Was du hast, minus was du ausgibst. Mit den Zellen rechnet Calc bei Änderungen neu.",
       miss: [null, "Verkehrt herum: Da kommt −14 heraus.", "Das Ergebnis stimmt, aber Calc rechnet nicht neu, wenn sich etwas ändert."] },
@@ -409,7 +409,7 @@ document.addEventListener("DOMContentLoaded", () => {
       options: ["<code>=SUMME(D3:D7)</code>", "<code>=SUMME(B5:B9)</code>", "<code>=SUMME(B3:B7)</code>"], right: 0,
       why: "Nach rechts zählen die Buchstaben weiter: B, C, D.",
       miss: [null, "Die Zahlen ändern sich nur, wenn du nach unten ziehst.", "Ohne <code>$</code> wandert der Bereich mit."] },
-    { q: "Die Leihgebühr für alle Fahrräder steht in E1. In B5 stehen die Tage. Welche Formel kannst du nach unten ziehen?",
+    { q: "Die Leihgebühr für alle Fahrräder steht in E1. In B5 stehen die Tage. Welche Formel rechnet nach dem Ziehen in jeder Zeile richtig?",
       options: ["<code>=B5*$E$1</code>", "<code>=B5*E1</code>", "<code>=$B$5*E1</code>"], right: 0,
       why: "E1 gilt für alle Zeilen, also mit $. B5 soll mitwandern.",
       miss: [null, "Beim Ziehen rutscht E1 zu E2, E3 …", "Genau verkehrt: B5 soll wandern und E1 soll fest bleiben."] },

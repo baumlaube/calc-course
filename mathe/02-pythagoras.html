@@ -23,19 +23,19 @@
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="stylesheet" href="../assets/kurs.css?v=6194ecf799">
-<link rel="stylesheet" href="../assets/bausteine.css?v=55753a39aa">
+<link rel="stylesheet" href="../assets/bausteine.css?v=1f42610f18">
 <script src="../assets/i18n.js?v=86a573a20b" data-page="mathe-02-pythagoras" data-langs="de,en,uk,ar,ru,tr,fa,ro,sq,pl,vi,fr,es,bs"></script>
-<script src="../assets/kurs.js?v=a069fee970"></script>
-<script src="../assets/minicalc.js?v=f83ea4fcf3" defer></script>
-<script src="../assets/fragen.js?v=1e4289aa23" defer></script>
-<script src="../assets/wdh.js?v=cf81cfa0bf" defer></script>
-<script src="../assets/bausteine.js?v=313e0c3830" defer></script>
-<script src="../assets/register.js?v=851ec0bb51" defer></script>
+<script src="../assets/kurs.js?v=a328b4052c"></script>
+<script src="../assets/minicalc.js?v=4098fea751" defer></script>
+<script src="../assets/fragen.js?v=f8c6ba8d3f" defer></script>
+<script src="../assets/wdh.js?v=c00317caf8" defer></script>
+<script src="../assets/bausteine.js?v=0591025c46" defer></script>
+<script src="../assets/register.js?v=85cdad4db0" defer></script>
 <script src="../assets/anim.js?v=7348d88fa2" defer></script>
-<script src="../assets/spiel.js?v=346af569e8" defer></script>
-<script src="../assets/spiel-schiffe.js?v=fc42d4c791" defer></script>
-<script src="../assets/spiel-sudoku.js?v=914fc420a2" defer></script>
-<script src="../assets/spiel-verschmelzen.js?v=453e41a8ed" defer></script>
+<script src="../assets/spiel.js?v=fe2328845f" defer></script>
+<script src="../assets/spiel-schiffe.js?v=49bdb45bca" defer></script>
+<script src="../assets/spiel-sudoku.js?v=67fb0d6351" defer></script>
+<script src="../assets/spiel-verschmelzen.js?v=6cbed176fa" defer></script>
 <style>
   .figur { display: block; width: 100%; max-width: 380px; margin: 4px 0 8px; }
   .figur .f1 { fill: color-mix(in srgb, var(--accent) 22%, var(--surface)); stroke: var(--text); stroke-width: 2; }
@@ -238,7 +238,7 @@
   <!-- ★ · Minispiel: geht erst auf, wenn Kurz-Check und alle Pflichtaufgaben erledigt sind (register.js) -->
   <section class="card spiel-block sp-zu" id="spiel">
     <h2><span class="step-no">★</span> Minispiel <span class="chip">5 Min</span></h2>
-    <p class="lead">Geschafft! Du hast <strong>5 Minuten</strong> Spielzeit.</p>
+    <p class="lead">Geschafft! Für jede Lektion gibt es <strong>5 Minuten</strong> Spielzeit.</p>
     <div id="spiel1"></div>
   </section>
 
@@ -324,7 +324,7 @@ document.addEventListener("DOMContentLoaded", () => {
   /* ---------- 4 · Training, Teil 1: Rampe und Drachen ---------- */
   const w = (c, a) => c.get(a);
   // getippte Zahl statt Zelle? Erlaubt ist nur die 2 bei ^2
-  const getippt = (c, cell) => /\d/.test(c.getRaw(cell).toUpperCase().replace(/\$?[A-Z]+\$?\d+/g, "").replace(/\^2/g, ""));
+  const getippt = (c, cell) => /\d/.test(c.getRaw(cell).replace(/\s/g, "").toUpperCase().replace(/\$?[A-Z]+\$?\d+/g, "").replace(/\^2/g, ""));
   const ZELLEN = "Tipp keine Maße in die Formel. Klick die Zellen in Spalte B an.";
   const nah = (a, b) => typeof a === "number" && Math.abs(a - b) < 0.005;
   const q = (c, a) => w(c, a) * w(c, a);
@@ -344,7 +344,8 @@ document.addEventListener("DOMContentLoaded", () => {
           : nah(x, Math.sqrt(q(c, "B1") - q(c, "B2"))) ? T("Das Brett ist die längste Seite. Du brauchst plus.")
           : T("Das Brett ist die längste Seite: <code>=WURZEL(B1^2+B2^2)</code>")) },
       { cell: "B5", q: "Im Laden gibt es ein Brett mit 2,5 m. Reicht es? Lass WENN antworten: ja oder nein.", fn: /(WENN|IF)\(/, fnName: "WENN",
-        want: (c) => (getippt(c, "B5") ? "?" : w(c, "B4") >= brett(c) - 1e-9 ? "ja" : "nein"),
+        // auch mit einem längeren Brett und genau an der Grenze testen, sonst passt „nein“ zufällig
+        want: (c) => (getippt(c, "B5") || ![2.7, brett(c)].every((x) => String(Wdh.probe(c, { B4: x }, "B5")).trim().toLowerCase() === "ja") ? "?" : w(c, "B4") >= brett(c) - 1e-9 ? "ja" : "nein"),
         hint: (c, x) => (getippt(c, "B5") ? T(ZELLEN)
           : T("Vergleiche das Brett im Laden mit dem Brett, das du brauchst: <code>=WENN(B4&gt;=B3;\"ja\";\"nein\")</code>")) },
       { cell: "B9", q: "Wie hoch fliegt der Drachen?", want: mitZellen("B9", hoehe),

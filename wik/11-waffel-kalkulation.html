@@ -24,15 +24,15 @@
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="stylesheet" href="../assets/kurs.css?v=6194ecf799">
 <script src="../assets/i18n.js?v=86a573a20b" data-page="wik-11-waffel-kalkulation" data-langs="de,en,uk,ar,ru,tr,fa,ro,sq,pl,vi,fr,es,bs"></script>
-<script src="../assets/kurs.js?v=a069fee970"></script>
-<script src="../assets/minicalc.js?v=f83ea4fcf3" defer></script>
-<script src="../assets/wdh.js?v=cf81cfa0bf" defer></script>
-<script src="../assets/register.js?v=851ec0bb51" defer></script>
+<script src="../assets/kurs.js?v=a328b4052c"></script>
+<script src="../assets/minicalc.js?v=4098fea751" defer></script>
+<script src="../assets/wdh.js?v=c00317caf8" defer></script>
+<script src="../assets/register.js?v=85cdad4db0" defer></script>
 <script src="../assets/anim.js?v=7348d88fa2" defer></script>
-<script src="../assets/spiel.js?v=346af569e8" defer></script>
-<script src="../assets/spiel-schiffe.js?v=fc42d4c791" defer></script>
-<script src="../assets/spiel-sudoku.js?v=914fc420a2" defer></script>
-<script src="../assets/spiel-verschmelzen.js?v=453e41a8ed" defer></script>
+<script src="../assets/spiel.js?v=fe2328845f" defer></script>
+<script src="../assets/spiel-schiffe.js?v=49bdb45bca" defer></script>
+<script src="../assets/spiel-sudoku.js?v=67fb0d6351" defer></script>
+<script src="../assets/spiel-verschmelzen.js?v=6cbed176fa" defer></script>
 </head>
 <body>
 
@@ -216,7 +216,7 @@
   <!-- ★ · Minispiel: geht erst auf, wenn Kurz-Check und alle Pflichtaufgaben erledigt sind (register.js) -->
   <section class="card spiel-block sp-zu" id="spiel">
     <h2><span class="step-no">★</span> Minispiel <span class="chip">5 Min</span></h2>
-    <p class="lead">Geschafft! Du hast <strong>5 Minuten</strong> Spielzeit.</p>
+    <p class="lead">Geschafft! Für jede Lektion gibt es <strong>5 Minuten</strong> Spielzeit.</p>
     <div id="spiel1"></div>
   </section>
 
@@ -358,10 +358,10 @@ document.addEventListener("DOMContentLoaded", () => {
       options: ["Kreis", "Linie", "gar keins"], right: 0,
       why: "Jeder Posten ist ein Teil vom ganzen Einkauf. Anteile vom Ganzen zeigt der Kreis.",
       miss: [null, "Eine Linie zeigt einen Verlauf über die Zeit.", "Ein Diagramm zeigt es auf einen Blick."] },
-    { q: "Die Klasse will mindestens 60 € Gewinn. Bei 0,80 € sind es 42 €, bei 1,00 € 66 €, bei 1,20 € 90 €. Welchen Preis nimmst du?",
-      options: ["1,00 € – der niedrigste, der reicht", "1,20 € – je teurer, desto besser", "0,80 € – billig verkauft sich gut"], right: 0,
+    { q: "Die Klasse will mindestens 60 € Gewinn. Bei 0,80 € sind es 42 €, bei 1,00 € 66 €, bei 1,20 € 90 €. Welcher ist der niedrigste Preis, der reicht?",
+      options: ["1,00 €", "1,20 €", "0,80 €"], right: 0,
       why: "1,00 € schafft die 60 €. Ist die Waffel zu teuer, kaufen vielleicht weniger.",
-      miss: [null, "Das reicht auch – aber bei einem hohen Preis kaufen vielleicht weniger Leute.", "Bei 0,80 € bleiben nur 42 €. Das reicht nicht."] },
+      miss: [null, "Das reicht. Es geht aber auch billiger.", "Bei 0,80 € bleiben nur 42 €. Das reicht nicht."] },
   ];
   kurzCheck(document.getElementById("quiz"), fragen, { onDone: () => Register.done("check") });
   Spiel(document.getElementById("spiel1"), { key: "w11", minuten: 5, nachfuellen: "check", after: "ueben", fragen });

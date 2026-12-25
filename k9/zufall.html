@@ -24,10 +24,10 @@
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="stylesheet" href="../assets/kurs.css?v=6194ecf799">
 <script src="../assets/i18n.js?v=86a573a20b" data-page="k9-zufall" data-langs="de,en,uk,ar,ru,tr,fa,ro,sq,pl,vi,fr,es,bs"></script>
-<script src="../assets/kurs.js?v=a069fee970"></script>
-<script src="../assets/minicalc.js?v=f83ea4fcf3" defer></script>
+<script src="../assets/kurs.js?v=a328b4052c"></script>
+<script src="../assets/minicalc.js?v=4098fea751" defer></script>
 <script src="../assets/minichart.js?v=28363586ed" defer></script>
-<script src="../assets/fragen.js?v=1e4289aa23" defer></script>
+<script src="../assets/fragen.js?v=f8c6ba8d3f" defer></script>
 </head>
 <body>
 
@@ -135,7 +135,7 @@ document.addEventListener("DOMContentLoaded", () => {
     for (let i = 0; i < 60; i++) c[Math.floor(Math.random() * 6)]++;
     rolls++;
     chart(c, T(`60 Würfe – Versuch ${rolls}`));
-    feedback(fb1, T(`Diesmal kam die 6 <strong>${c[5]}-mal</strong>. Würfle nochmal – es ist fast nie genau 10!`), c[5] === 10 ? "ok" : "info");
+    feedback(fb1, T(`Diesmal kam die 6 <strong>${c[5]}-mal</strong>. Würfle nochmal: Mal sind es mehr als 10, mal weniger, manchmal genau 10.`), c[5] === 10 ? "ok" : "info");
   };
   const predict = document.getElementById("predict");
   predict.addEventListener("click", (ev) => {
@@ -174,13 +174,14 @@ document.addEventListener("DOMContentLoaded", () => {
     tasks: [
       { cell: "B1", q: "Würfle eine Zahl von 1 bis 6.", fn: /(ZUFALLSBEREICH|RANDBETWEEN)\(1;6\)/, fnName: "ZUFALLSBEREICH(1;6)",
         want: (c) => c.get("B1"), hint: () => T("<code>=ZUFALLSBEREICH(1;6)</code>") },
-      { cell: "B2", q: "Wirf eine Münze: Kopf oder Zahl.", fn: /(ZUFALLSZAHL|RAND)\(\)/, fnName: "ZUFALLSZAHL()",
-        want: (c) => (["Kopf", "Zahl"].includes(c.get("B2")) && /^=(WENN|IF)\(/.test(String(c.getRaw("B2")).replace(/\s/g, "").toUpperCase()) ? c.get("B2") : "?"),
+      { cell: "B2", q: "Wirf eine Münze: Kopf oder Zahl.", fn: /(ZUFALLSZAHL|RAND)\(\)|(ZUFALLSBEREICH|RANDBETWEEN)\((0;1|1;2)\)/, fnName: "ZUFALLSZAHL()",
+        want: (c) => (["kopf", "zahl"].includes(String(c.get("B2")).trim().toLowerCase()) && /^=(WENN|IF)\(/.test(String(c.getRaw("B2")).replace(/\s/g, "").toUpperCase()) ? c.get("B2") : "?"),
         hint: () => T("<code>=WENN(ZUFALLSZAHL()&lt;0,5;\"Kopf\";\"Zahl\")</code>") },
       { cell: "B3", q: "Dreh das Glücksrad: 1 bis 10.", fn: /(ZUFALLSBEREICH|RANDBETWEEN)\(1;10\)/, fnName: "ZUFALLSBEREICH(1;10)",
         want: (c) => c.get("B3"), hint: () => T("<code>=ZUFALLSBEREICH(1;10)</code>") },
-      { cell: "B4", q: "Feld 1 ist der Hauptgewinn, sonst „Niete“.", fn: /(WENN|IF)\(/, fnName: "WENN",
-        want: (c) => (c.get("B3") === 1 ? "Hauptgewinn" : "Niete"), hint: () => T("<code>=WENN(B3=1;\"Hauptgewinn\";\"Niete\")</code>") },
+      { cell: "B4", q: "Schau auf B3. Bei 1 soll <strong>Hauptgewinn</strong> dastehen, sonst <strong>Niete</strong>.", fn: /(WENN|IF)\(/, fnName: "WENN",
+        // beide Fälle testen, nicht nur die Zahl, die gerade gewürfelt ist
+        want: (c) => ([[1, "hauptgewinn"], [2, "niete"], [10, "niete"]].every(([x, w]) => String(MiniCalc.probe(c, { B3: x }, "B4")).trim().toLowerCase() === w) ? c.get("B4") : "?"), hint: () => T("<code>=WENN(B3=1;\"Hauptgewinn\";\"Niete\")</code>") },
     ],
     done: "🏆 Alle Spiele laufen! Klick auf eine Zelle und drück Enter – dann wird neu gewürfelt.",
   });
@@ -188,7 +189,7 @@ document.addEventListener("DOMContentLoaded", () => {
   quiz(document.getElementById("quiz"), [
     { q: "Welche Formel würfelt wie ein normaler Würfel?", options: ["<code>=ZUFALLSBEREICH(1;6)</code>", "<code>=ZUFALLSZAHL()*6</code>", "<code>=ZUFALLSBEREICH(0;6)</code>"], right: 0, why: "Ganze Zahlen von 1 bis 6." },
     { q: "Was macht <kbd>F9</kbd>?", options: ["Speichern", "Alle Zufallszahlen neu würfeln", "Drucken"], right: 1, why: "F9 rechnet neu – Zufallszahlen ändern sich dabei." },
-    { q: "Was zeigt <code>=WENN(ZUFALLSZAHL()&lt;0,5;\"Kopf\";\"Zahl\")</code>?", options: ["Immer Kopf", "Etwa in der Hälfte der Fälle Kopf", "Eine Zahl"], right: 1, why: "Die Zufallszahl ist in etwa der Hälfte der Fälle unter 0,5." },
+    { q: "Was zeigt <code>=WENN(ZUFALLSZAHL()&lt;0,5;\"Kopf\";\"Zahl\")</code>?", options: ["Immer Kopf", "Etwa in der Hälfte der Fälle Kopf", "Immer eine Kommazahl"], right: 1, why: "Die Zufallszahl ist in etwa der Hälfte der Fälle unter 0,5." },
     { q: "Du würfelst 600-mal. Wie oft kommt etwa die 6?", options: ["Genau 100-mal", "Ungefähr 100-mal", "60-mal"], right: 1, why: "1/6 von 600 ist 100 – aber Zufall schwankt immer etwas." },
   ]);
 });

@@ -23,19 +23,19 @@
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="stylesheet" href="../assets/kurs.css?v=6194ecf799">
-<link rel="stylesheet" href="../assets/bausteine.css?v=55753a39aa">
+<link rel="stylesheet" href="../assets/bausteine.css?v=1f42610f18">
 <script src="../assets/i18n.js?v=86a573a20b" data-page="mathe-01-flaechen" data-langs="de,en,uk,ar,ru,tr,fa,ro,sq,pl,vi,fr,es,bs"></script>
-<script src="../assets/kurs.js?v=a069fee970"></script>
-<script src="../assets/minicalc.js?v=f83ea4fcf3" defer></script>
-<script src="../assets/fragen.js?v=1e4289aa23" defer></script>
-<script src="../assets/wdh.js?v=cf81cfa0bf" defer></script>
-<script src="../assets/bausteine.js?v=313e0c3830" defer></script>
-<script src="../assets/register.js?v=851ec0bb51" defer></script>
+<script src="../assets/kurs.js?v=a328b4052c"></script>
+<script src="../assets/minicalc.js?v=4098fea751" defer></script>
+<script src="../assets/fragen.js?v=f8c6ba8d3f" defer></script>
+<script src="../assets/wdh.js?v=c00317caf8" defer></script>
+<script src="../assets/bausteine.js?v=0591025c46" defer></script>
+<script src="../assets/register.js?v=85cdad4db0" defer></script>
 <script src="../assets/anim.js?v=7348d88fa2" defer></script>
-<script src="../assets/spiel.js?v=346af569e8" defer></script>
-<script src="../assets/spiel-schiffe.js?v=fc42d4c791" defer></script>
-<script src="../assets/spiel-sudoku.js?v=914fc420a2" defer></script>
-<script src="../assets/spiel-verschmelzen.js?v=453e41a8ed" defer></script>
+<script src="../assets/spiel.js?v=fe2328845f" defer></script>
+<script src="../assets/spiel-schiffe.js?v=49bdb45bca" defer></script>
+<script src="../assets/spiel-sudoku.js?v=67fb0d6351" defer></script>
+<script src="../assets/spiel-verschmelzen.js?v=6cbed176fa" defer></script>
 <style>
   .figur { display: block; width: 100%; max-width: 380px; margin: 4px 0 8px; }
   .figur .f1 { fill: color-mix(in srgb, var(--accent) 22%, var(--surface)); stroke: var(--text); stroke-width: 2; }
@@ -226,7 +226,7 @@
   <!-- ★ · Minispiel: geht erst auf, wenn Kurz-Check und alle Pflichtaufgaben erledigt sind (register.js) -->
   <section class="card spiel-block sp-zu" id="spiel">
     <h2><span class="step-no">★</span> Minispiel <span class="chip">5 Min</span></h2>
-    <p class="lead">Geschafft! Du hast <strong>5 Minuten</strong> Spielzeit.</p>
+    <p class="lead">Geschafft! Für jede Lektion gibt es <strong>5 Minuten</strong> Spielzeit.</p>
     <div id="spiel1"></div>
   </section>
 
@@ -314,7 +314,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
   /* ---------- 4 · Training, Teil 1: Hauswand ---------- */
   const w = (c, a) => c.get(a);
-  const ohneBezug = (c, cell) => c.getRaw(cell).toUpperCase().replace(/\$?[A-Z]+\$?\d+/g, "");
+  const ohneBezug = (c, cell) => c.getRaw(cell).replace(/\s/g, "").toUpperCase().replace(/\$?[A-Z]+\$?\d+/g, "");
   // getippte Zahl statt Zelle? Erlaubt sind die 2 beim Dreieck und die 0 beim Runden
   const getippt = (c, cell, erlaubt) => ohneBezug(c, cell).replace(erlaubt || /$^/, "").match(/\d/);
   const ZELLEN = "Tipp keine Maße in die Formel. Klick die Zellen in Spalte B an.";
@@ -333,9 +333,9 @@ document.addEventListener("DOMContentLoaded", () => {
         hint: (c, x) => (getippt(c, "B7") ? T(ZELLEN)
           : nah(x, w(c, "B1") + w(c, "B2")) ? T("Du hast plus gerechnet. Für die Fläche brauchst du mal: <code>*</code>")
           : T("Breite mal Höhe vom Rechteck: B1 und B2.")) },
-      { cell: "B8", q: "die Fläche vom Dreieck", want: mitZellen("B8", /\/2|\*0,5|0,5\*/, dreieck),
+      { cell: "B8", q: "die Fläche vom Dreieck", want: mitZellen("B8", /1\/2|\/2|\*0,5|0,5\*/, dreieck),
         hint: (c, x) => (nah(x, dreieck(c) * 2) ? T("So groß wäre ein Rechteck. Das Dreieck ist nur halb so groß: am Ende <code>/2</code>")
-          : getippt(c, "B8", /\/2|\*0,5|0,5\*/) ? T(ZELLEN)
+          : getippt(c, "B8", /1\/2|\/2|\*0,5|0,5\*/) ? T(ZELLEN)
           : T("Breite mal Höhe vom Dreieck, dann durch 2. Du brauchst B1 und B3.")) },
       { cell: "B9", q: "Wie viel wird gestrichen? Das Tor nicht.", want: mitZellen("B9", null, farbe),
         hint: (c, x) => (getippt(c, "B9") ? T(ZELLEN)
@@ -343,9 +343,11 @@ document.addEventListener("DOMContentLoaded", () => {
           : nah(x, farbe(c) + 2 * w(c, "B4")) ? T("Das Tor bekommt keine Farbe. Du brauchst minus statt plus.")
           : T("Rechteck plus Dreieck minus Tor.")) },
       { cell: "B10", q: "Wie viele Eimer muss man kaufen?", fn: /(AUFRUNDEN|ROUNDUP)\(/, fnName: "AUFRUNDEN",
-        want: mitZellen("B10", /;0\)|\)$/, (c) => Math.ceil(farbe(c) / w(c, "B5") - 1e-9)),
+        // auch mit einem größeren Eimer testen: Falsche Zellen ergeben sonst zufällig auch 3
+        want: mitZellen("B10", /;0\)|\)$/, (c) => (Wdh.probe(c, { B5: 20 }, "B10") === Math.ceil(farbe(c) / 20 - 1e-9) ? Math.ceil(farbe(c) / w(c, "B5") - 1e-9) : NaN)),
         fehler: (c, code) => (code === "#NAME?" ? T("#NAME? heißt: Calc kennt ein Wort nicht. Schreib genau AUFRUNDEN.") : null),
-        hint: (c, x) => (nah(x, Math.ceil(w(c, "B5") / farbe(c))) ? T("Andersherum teilen: zuerst die Fläche, dann der Eimer.")
+        hint: (c, x) => (/;[1-9]\d*\)$/.test(c.getRaw("B10").replace(/\s/g, "")) ? T("Du brauchst ganze Eimer. Am Ende steht <code>;0</code>")
+          : nah(x, Math.ceil(w(c, "B5") / farbe(c))) ? T("Andersherum teilen: zuerst die Fläche, dann der Eimer.")
           : getippt(c, "B10", /;0\)|\)$/) ? T(ZELLEN)
           : T("Teile die Fläche durch das, was ein Eimer schafft: <code>=AUFRUNDEN(B9/B5;0)</code>")) },
     ],

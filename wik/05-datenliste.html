@@ -24,15 +24,15 @@
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="stylesheet" href="../assets/kurs.css?v=6194ecf799">
 <script src="../assets/i18n.js?v=86a573a20b" data-page="wik-05-datenliste" data-langs="de,en,uk,ar,ru,tr,fa,ro,sq,pl,vi,fr,es,bs"></script>
-<script src="../assets/kurs.js?v=a069fee970"></script>
-<script src="../assets/minicalc.js?v=f83ea4fcf3" defer></script>
-<script src="../assets/wdh.js?v=cf81cfa0bf" defer></script>
-<script src="../assets/register.js?v=851ec0bb51" defer></script>
+<script src="../assets/kurs.js?v=a328b4052c"></script>
+<script src="../assets/minicalc.js?v=4098fea751" defer></script>
+<script src="../assets/wdh.js?v=c00317caf8" defer></script>
+<script src="../assets/register.js?v=85cdad4db0" defer></script>
 <script src="../assets/anim.js?v=7348d88fa2" defer></script>
-<script src="../assets/spiel.js?v=346af569e8" defer></script>
-<script src="../assets/spiel-schiffe.js?v=fc42d4c791" defer></script>
-<script src="../assets/spiel-sudoku.js?v=914fc420a2" defer></script>
-<script src="../assets/spiel-verschmelzen.js?v=453e41a8ed" defer></script>
+<script src="../assets/spiel.js?v=fe2328845f" defer></script>
+<script src="../assets/spiel-schiffe.js?v=49bdb45bca" defer></script>
+<script src="../assets/spiel-sudoku.js?v=67fb0d6351" defer></script>
+<script src="../assets/spiel-verschmelzen.js?v=6cbed176fa" defer></script>
 </head>
 <body>
 
@@ -119,7 +119,7 @@
   <!-- 3 · Training: Fehler finden -->
   <section class="card" id="ausprobieren" data-tab="Fehlerjagd" data-wait>
     <h2><span class="step-no">3</span> Fehlerjagd <span class="chip">4 Min</span></h2>
-    <p class="lead">🔍 In dieser Liste stecken <strong>7 Fehler</strong>. Klick die Zellen an, in denen ein Fehler steckt. Schau auch in die Eingabezeile!</p>
+    <p class="lead">🔍 In dieser Liste stecken <strong>7 Fehler</strong>. Klick die Zellen an, in denen ein Fehler steckt. Schau auch in die Eingabezeile! Ein Punkt <code>·</code> am Ende heißt dort: Da steht ein Leerzeichen.</p>
     <div id="calc2"></div>
     <p class="fb" id="fb2" aria-live="polite"></p>
   </section>
@@ -154,7 +154,7 @@
   <!-- ★ · Minispiel: geht erst auf, wenn Kurz-Check und alle Pflichtaufgaben erledigt sind (register.js) -->
   <section class="card spiel-block sp-zu" id="spiel">
     <h2><span class="step-no">★</span> Minispiel <span class="chip">5 Min</span></h2>
-    <p class="lead">Geschafft! Du hast <strong>5 Minuten</strong> Spielzeit.</p>
+    <p class="lead">Geschafft! Für jede Lektion gibt es <strong>5 Minuten</strong> Spielzeit.</p>
     <div id="spiel1"></div>
   </section>
 
@@ -307,11 +307,14 @@ document.addEventListener("DOMContentLoaded", () => {
     { cells: ["E7"], text: "Die 0 fehlt: Leipzig hat die PLZ 04109. Als Text tippen: <code>'04109</code>." },
   ];
   const gefunden = new Set();
+  let los = false;   // beim Öffnen noch nichts bewerten
   const calc2 = new MiniCalc(document.getElementById("calc2"), {
     cols: 6, rows: 8, cells: zellen(JAGD), styles: Object.assign({ A1: "label" }, kopfStil(2)), formats: { E: "plain" }, editable: [], select: "A2",
     onSelect: (c, a) => {
+      if (/ $/.test(c.getRaw(a))) setTimeout(() => { if (c.sel === a) c.input.value = c.getRaw(a).replace(/ $/, "·"); }, 0);
+      if (!los) { feedback(fb2, T(`Gefunden: ${gefunden.size} von ${FEHLER.length}`), "info"); return; }
       const i = FEHLER.findIndex((f) => f.cells.includes(a));
-      if (i < 0) { feedback(fb2, T("Hier ist alles in Ordnung.") + " " + T(`Gefunden: ${gefunden.size} von ${FEHLER.length}`), "info"); return; }
+      if (i < 0) { feedback(fb2, a + ": " + T("Hier ist alles in Ordnung.") + " " + T(`Gefunden: ${gefunden.size} von ${FEHLER.length}`), "info"); return; }
       const neu = !gefunden.has(i);
       gefunden.add(i);
       FEHLER[i].cells.forEach((x) => { if (c.tds[x]) c.tds[x].classList.add("gefunden"); });
@@ -321,6 +324,8 @@ document.addEventListener("DOMContentLoaded", () => {
       } else feedback(fb2, (neu ? "✔ " : "") + T(FEHLER[i].text) + " " + T(`Gefunden: ${gefunden.size} von ${FEHLER.length}`), neu ? "ok" : "info");
     },
   });
+
+  los = true;
 
   /* ---------- 4 · Kurz-Check ---------- */
   const check = [
@@ -350,8 +355,8 @@ document.addEventListener("DOMContentLoaded", () => {
     { q: "Mitten in der Liste ist eine leere Zeile. Was macht Writer daraus?",
       options: ["Nichts, Writer überspringt sie", "Einen leeren Brief", "Eine Fehlermeldung"], right: 1,
       why: "Jede Zeile wird ein Brief – auch eine leere." },
-    { q: "In E1 steht „PLZ “ mit Leerzeichen am Ende. Wo siehst du das?",
-      options: ["In der Zelle", "In der Eingabezeile", "Gar nicht"], right: 1,
+    { q: "In E1 steht „PLZ “ mit Leerzeichen am Ende. Wie findest du es?",
+      options: ["Die Zelle genau ansehen", "In die Eingabezeile klicken: Der Cursor steht nicht direkt hinter dem Z", "Calc zeigt eine Fehlermeldung"], right: 1,
       why: "In der Zelle sieht man es nicht. In der Eingabezeile steht der Cursor hinter dem Leerzeichen." },
     { q: "Die Liste ist schon mit Writer verbunden. Darfst du „Vorname“ in „Name“ ändern?",
       options: ["Ja, kein Problem", "Lieber nicht – das Feld im Brief findet sonst nichts", "Nur in Großbuchstaben"], right: 1,
@@ -373,7 +378,7 @@ document.addEventListener("DOMContentLoaded", () => {
       cell: "B3", miss: (a) => `Das ist ${a}. Emre steht in Zeile 3, der Nachname in Spalte B.`,
       why: "Spalte B, Zeile 3: B3." },
     { type: "wahl", from: "aus Klasse 8", href: "../k8/01-erste-schritte.html",
-      q: "Calc richtet Zahlen rechts aus und Text links. Was ist in dieser Tabelle Text?",
+      q: "Calc richtet Zahlen rechts aus und Text links. Schau auf Zeile 2. Was ist dort Text?",
       table: { cols: 2, rows: 2, cells: { A1: "Ort", B1: "PLZ", A2: "Augsburg", B2: 86150 }, styles: { A1: "head", B1: "head" }, formats: { B: "plain" }, select: "B2" },
       options: ["nur Augsburg", "nur 86150", "beides"], right: 0,
       why: "Augsburg steht links: Text. 86150 steht rechts: eine Zahl.",

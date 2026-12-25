@@ -272,7 +272,7 @@
       const reihe = mische(frage.options.map((_, k) => k));
       hud();
       zeigeOver(`<p class="spiel-titel">💡 ${T("Tipp-Frage")} ${tipps}/${TIPPS}</p>` +
-        `<p class="spiel-klein">${T("Richtig: Eine leere Zelle wird richtig ausgefüllt.")}</p>` +
+        `<p class="spiel-klein">${T("Richtig: Du bekommst eine richtige Zahl geschenkt.")}</p>` +
         `<p class="spiel-frage">${T(frage.q)}</p>` +
         `<div class="spiel-antworten">${reihe.map((k) => `<button type="button" class="btn secondary spiel-antwort" data-k="${k}">${T(frage.options[k])}</button>`).join("")}</div>`);
       overBox.classList.add("frage");
@@ -286,9 +286,10 @@
         const kand = [];
         for (let r = 0; r < g.n; r++) for (let c = 0; c < g.n; c++) if (werte[r][c] !== rz.loesung[r][c]) kand.push([r, c]);
         const z = (sel && kand.find(([r, c]) => r === sel[0] && c === sel[1])) || kand[Math.floor(Math.random() * kand.length)];
+        const ersetzt = z && werte[z[0]][z[1]];
         if (z) { werte[z[0]][z[1]] = rz.loesung[z[0]][z[1]]; geholfen.add(z[0] + "," + z[1]); sel = z; }
         text = `<p class="spiel-titel">✔ ${T("Richtig!")}</p>` + (f.why ? `<p class="spiel-klein">${T(f.why)}</p>` : "") +
-          (z ? `<p>🎁 <strong>${name(z[0], z[1])}</strong> = ${rz.loesung[z[0]][z[1]]}</p>` : "");
+          (z ? `<p>🎁 <strong>${name(z[0], z[1])}</strong> = ${rz.loesung[z[0]][z[1]]}</p>` : "") + (ersetzt ? `<p class="spiel-klein">${T("Deine Zahl in dieser Zelle war falsch.")}</p>` : "");
       } else {
         text = `<p class="spiel-titel">✘ ${T("Leider falsch.")}</p><p>${T("Richtig ist")}: ${T(f.options[f.right])}</p>` +
           (f.why ? `<p class="spiel-klein">${T(f.why)}</p>` : "");
@@ -333,6 +334,7 @@
       if (b.classList.contains("sd-zahl")) setze(+b.dataset.v);
       else if (b.classList.contains("sd-loeschen")) setze(0);
       else if (b.classList.contains("sd-tipp")) tippFrage();
+      if (mode === "spiel") brett.focus({ preventScroll: true });   // danach gehen auch Pfeiltasten und Zahlen
     });
     on(over, "click", (ev) => {
       const s = ev.target.closest(".sd-start");

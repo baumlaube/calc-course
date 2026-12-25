@@ -24,10 +24,10 @@
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="stylesheet" href="../assets/kurs.css?v=6194ecf799">
 <script src="../assets/i18n.js?v=86a573a20b" data-page="k8-07-projekt-klassenfahrt" data-langs="de,en,uk,ar,ru,tr,fa,ro,sq,pl,vi,fr,es,bs"></script>
-<script src="../assets/kurs.js?v=a069fee970"></script>
-<script src="../assets/minicalc.js?v=f83ea4fcf3" defer></script>
-<script src="../assets/register.js?v=851ec0bb51" defer></script>
-<script src="../assets/wdh.js?v=cf81cfa0bf" defer></script>
+<script src="../assets/kurs.js?v=a328b4052c"></script>
+<script src="../assets/minicalc.js?v=4098fea751" defer></script>
+<script src="../assets/register.js?v=85cdad4db0" defer></script>
+<script src="../assets/wdh.js?v=c00317caf8" defer></script>
 </head>
 <body>
 
@@ -85,8 +85,8 @@
   <div id="lernen">
   <!-- 1 · Start: Bauchgefühl -->
   <section class="card" id="problem" data-tab="Start" data-wait>
-    <h2><span class="step-no">1</span> 🚌 Drei Tage Bodensee <span class="chip">3 Min</span></h2>
-    <p class="lead">Eure Klasse fährt 3 Tage an den Bodensee. Ihr seid das <strong>Planungsteam</strong>. Mehr als <strong>250 € pro Person</strong> soll niemand zahlen. Du musst nichts eintippen.</p>
+    <h2><span class="step-no">1</span> 🚌 Vier Tage Bodensee <span class="chip">3 Min</span></h2>
+    <p class="lead">Eure Klasse fährt 4 Tage an den Bodensee. Ihr seid das <strong>Planungsteam</strong>. Mehr als <strong>250 € pro Person</strong> soll niemand zahlen. Du musst nichts eintippen.</p>
     <div class="bild-wrap" id="bild1"></div>
     <p><strong>Überleg:</strong> Bleibt die Fahrt unter 250 € pro Person? Was sagt dein Bauchgefühl?</p>
     <div class="choices" id="predict">
@@ -222,7 +222,7 @@
           <tr><td>rechnen lassen</td><td><code>=B6*B2</code>, Zellen anklicken statt Zahlen tippen</td><td><a href="02-erste-formeln.html">2</a></td></tr>
           <tr><td>alles zusammenzählen</td><td><code>=SUMME(C5:C10)</code></td><td><a href="03-funktionen.html">3</a></td></tr>
           <tr><td>eine Formel für viele Zeilen</td><td>Ausfüllkästchen nach unten ziehen</td><td><a href="04-ausfuellen.html">4</a></td></tr>
-          <tr><td>eine feste Zelle benutzen</td><td><code>$B$2</code> mit <kbd>Umschalt</kbd>+<kbd>F4</kbd></td><td><a href="05-absolute-bezuege.html">5</a></td></tr>
+          <tr><td>eine feste Zelle benutzen</td><td><code>$B$2</code> mit <kbd>F4</kbd></td><td><a href="05-absolute-bezuege.html">5</a></td></tr>
           <tr><td>Beträge mit €</td><td>Rechtsklick → Zellen formatieren … → Währung</td><td><a href="01-erste-schritte.html">1</a></td></tr>
           <tr><td>ein Diagramm</td><td>Bereich markieren → Einfügen → Diagramm …</td><td><a href="06-diagramme.html">6</a></td></tr>
         </tbody>
@@ -316,9 +316,9 @@ document.addEventListener("DOMContentLoaded", () => {
   Wdh(document.getElementById("wdh-box"), [
     { type: "wahl", href: "01-erste-schritte.html", title: "1 · Erste Schritte",
       q: "Die Busfahrt kostet 1.450 €. Was tippst du in die Zelle?",
-      options: ["<code>1450</code>", "<code>1450 €</code>", "<code>1.450 Euro</code>"], right: 0,
+      options: ["<code>1450</code>", "<code>1450 Euro</code>", "<code>1450.00</code>"], right: 0,
       why: "Nur die Zahl. Das € kommt beim Formatieren dazu.",
-      miss: [null, "Mit € getippt wird es Text. Das € kommt beim Formatieren dazu.", "Ein Wort in der Zelle macht alles zu Text."] },
+      miss: [null, "Ein Wort in der Zelle macht alles zu Text.", "Mit Punkt vor den Cent wird es Text. Im deutschen Calc schreibst du ein Komma."] },
     { type: "tippen", href: "02-erste-formeln.html", title: "2 · Erste Formeln",
       q: "Wie viel kostet der Kletterwald für alle? Rechne in C2.",
       table: { cols: 3, rows: 2, cells: { A1: "Teilnehmende", B1: "Preis", C1: "Gesamt", A2: 25, B2: 22 },
@@ -337,7 +337,7 @@ document.addEventListener("DOMContentLoaded", () => {
       why: "Drei Zeilen tiefer → beide Zeilennummern zählen um 3 weiter: 6 → 9.",
       miss: [null, "Beim Ziehen wandert die Formel mit. Sie bleibt nicht gleich.", "C10 wäre vier Zeilen tiefer. C9 ist drei Zeilen tiefer."] },
     { type: "wahl", href: "05-absolute-bezuege.html", title: "5 · Absolute Bezüge",
-      q: "Die Teilnehmerzahl steht nur in <code>B2</code>. Welche Formel in C6 kannst du nach unten ziehen?",
+      q: "Die Teilnehmerzahl steht nur in <code>B2</code>. Welche Formel in C6 rechnet nach dem Ziehen in jeder Zeile richtig?",
       options: ["<code>=B6*B2</code>", "<code>=B6*$B$2</code>", "<code>=$B$6*$B$2</code>"], right: 1,
       why: "B6 soll mitwandern, B2 nicht. Darum bekommt nur B2 den Anker.",
       miss: ["Beim Ziehen wird aus B2 dann B3, B4 … – und dort steht keine Teilnehmerzahl.", null, "Mit <code>$B$6</code> rechnet jede Zeile mit dem Preis aus Zeile 6."] },
@@ -347,7 +347,7 @@ document.addEventListener("DOMContentLoaded", () => {
       why: "Alle Kosten zusammen sind das Ganze. Anteile vom Ganzen zeigt der Kreis.",
       miss: [null, "Eine Linie zeigt einen Verlauf über die Zeit. Hier gibt es keine Zeit.", "Ein Diagramm zeigt auf einen Blick, welcher Posten am meisten kostet."] },
   ], { mode: "diagnose", key: "k8-07-kiste", allGood: "🏆 Eure Werkzeugkiste ist voll. Los geht's mit dem Projekt!",
-       tip: "Schaut euch dort das Merke an. Den Spickzettel findet ihr ganz unten.",
+       tip: "Lest dort den Spicker oder das Merke. Den Spickzettel findet ihr ganz unten.",
        onDone: () => Register.done("wdh") });
 });
 </script>

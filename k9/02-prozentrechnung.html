@@ -24,15 +24,15 @@
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="stylesheet" href="../assets/kurs.css?v=6194ecf799">
 <script src="../assets/i18n.js?v=86a573a20b" data-page="k9-02-prozentrechnung" data-langs="de,en,uk,ar,ru,tr,fa,ro,sq,pl,vi,fr,es,bs"></script>
-<script src="../assets/kurs.js?v=a069fee970"></script>
-<script src="../assets/minicalc.js?v=f83ea4fcf3" defer></script>
-<script src="../assets/register.js?v=851ec0bb51" defer></script>
+<script src="../assets/kurs.js?v=a328b4052c"></script>
+<script src="../assets/minicalc.js?v=4098fea751" defer></script>
+<script src="../assets/register.js?v=85cdad4db0" defer></script>
 <script src="../assets/anim.js?v=7348d88fa2" defer></script>
-<script src="../assets/spiel.js?v=346af569e8" defer></script>
-<script src="../assets/spiel-schiffe.js?v=fc42d4c791" defer></script>
-<script src="../assets/spiel-sudoku.js?v=914fc420a2" defer></script>
-<script src="../assets/spiel-verschmelzen.js?v=453e41a8ed" defer></script>
-<script src="../assets/wdh.js?v=cf81cfa0bf" defer></script>
+<script src="../assets/spiel.js?v=fe2328845f" defer></script>
+<script src="../assets/spiel-schiffe.js?v=49bdb45bca" defer></script>
+<script src="../assets/spiel-sudoku.js?v=67fb0d6351" defer></script>
+<script src="../assets/spiel-verschmelzen.js?v=6cbed176fa" defer></script>
+<script src="../assets/wdh.js?v=c00317caf8" defer></script>
 </head>
 <body>
 
@@ -220,7 +220,7 @@
   <!-- ★ · Minispiel: geht erst auf, wenn Kurz-Check und alle Pflichtaufgaben erledigt sind (register.js) -->
   <section class="card spiel-block sp-zu" id="spiel">
     <h2><span class="step-no">★</span> Minispiel <span class="chip">5 Min</span></h2>
-    <p class="lead">Geschafft! Du hast <strong>5 Minuten</strong> Spielzeit.</p>
+    <p class="lead">Geschafft! Für jede Lektion gibt es <strong>5 Minuten</strong> Spielzeit.</p>
     <div id="spiel1"></div>
   </section>
 
@@ -353,6 +353,7 @@ document.addEventListener("DOMContentLoaded", () => {
   const pctFb = (c, src) => {
     const v = c.get("C2");
     if (typeof v !== "number") { feedback(fbPct, T("Tippe in C2 eine Zahl oder die Formel <code>=B2/B3</code>."), "info"); return; }
+    if (!pctOn && !c.getRaw("C2").trim().startsWith("=")) { feedback(fbPct, T(`In C2 steht jetzt <strong>${c.format("C2", v)}</strong>. Klick auf <strong>% Als Prozent formatieren</strong>.`), "info"); return; }
     if (!pctOn) { feedback(fbPct, T(`<code>=B2/B3</code> → 10 von 25 = <strong>${c.format("C2", v)}</strong>. Klick jetzt auf <strong>% Als Prozent formatieren</strong>.`), "info"); return; }
     const zahl = String(v).replace(".", ",");
     if (v > 1) {
@@ -362,6 +363,11 @@ document.addEventListener("DOMContentLoaded", () => {
     }
     if (tried40 && /%\s*$/.test(c.getRaw("C2"))) {
       feedback(fbPct, T(`🏆 Genau! <code>${c.getRaw("C2").trim()}</code> mit Zeichen ist für Calc ${zahl} – angezeigt als ${c.format("C2", v)}. Experiment geschafft.`), "ok");
+      Register.done("pct");
+      return;
+    }
+    if (tried40 && near(v, 0.4) && c.getRaw("C2").trim().startsWith("=")) {
+      feedback(fbPct, T("🏆 Genau! Erst rechnen, dann formatieren: Aus 0,4 wird 40 %. Experiment geschafft."), "ok");
       Register.done("pct");
       return;
     }
@@ -429,6 +435,10 @@ document.addEventListener("DOMContentLoaded", () => {
       feedback(fb2, T("Du hast Zeile 5 geändert. Fülle noch einmal nach unten aus!"), "info"); return;
     }
     const ok = ["5", ...rows].every((r) => near(c.get("C" + r), c.get("B" + r) * p) && near(c.get("D" + r), c.get("B" + r) * (1 - p)));
+    if (!ok && rows.every((r) => near(c.get("C" + r), c.get("B" + r) * p))) {
+      feedback(fb2, T("Spalte C stimmt. Klick D6 an: Preis und Rabatt müssen aus Zeile 6 kommen. Schreib in D5 <code>=B5-C5</code> und füll noch einmal aus."), "hint");
+      return;
+    }
     if (!ok) {
       feedback(fb2, T("In Zeile 6 und 7 kommt kein Rabatt heraus. Klick C6 an: Aus B2 wurde B3 – und B3 ist leer. Setz in C5 den Anker: <code>=B5*$B$2</code>"), "hint");
       return;
@@ -469,7 +479,7 @@ document.addEventListener("DOMContentLoaded", () => {
     { q: "Die Jacke kostet 50 €, Rabatt 20 %. Was zeigt <code>=B5*$B$2/100</code>?",
       options: ["10,00 €", "0,10 €", "40,00 €"], right: 1,
       why: "Das /100 ist zu viel: 50 · 0,2 : 100 = 0,10 €." },
-    { q: "Rabatt steht in C5, Preis in B5. Welche Formel ergibt den neuen Preis?",
+    { q: "Der Rabatt in € steht in C5, der Preis in B5. Welche Formel ergibt den neuen Preis?",
       options: ["<code>=B5-C5</code>", "<code>=B5+C5</code>", "<code>=C5-B5</code>"], right: 0,
       why: "Neuer Preis = Preis minus Rabatt." },
     { q: "Wie tippst du 30 % richtig in eine Zelle?",

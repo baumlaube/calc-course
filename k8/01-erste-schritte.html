@@ -24,14 +24,14 @@
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="stylesheet" href="../assets/kurs.css?v=6194ecf799">
 <script src="../assets/i18n.js?v=86a573a20b" data-page="k8-01-erste-schritte" data-langs="de,en,uk,ar,ru,tr,fa,ro,sq,pl,vi,fr,es,bs"></script>
-<script src="../assets/kurs.js?v=a069fee970"></script>
-<script src="../assets/register.js?v=851ec0bb51" defer></script>
+<script src="../assets/kurs.js?v=a328b4052c"></script>
+<script src="../assets/register.js?v=85cdad4db0" defer></script>
 <script src="../assets/anim.js?v=7348d88fa2" defer></script>
-<script src="../assets/spiel.js?v=346af569e8" defer></script>
-<script src="../assets/spiel-schiffe.js?v=fc42d4c791" defer></script>
-<script src="../assets/spiel-sudoku.js?v=914fc420a2" defer></script>
-<script src="../assets/spiel-verschmelzen.js?v=453e41a8ed" defer></script>
-<script src="../assets/minicalc.js?v=f83ea4fcf3" defer></script>
+<script src="../assets/spiel.js?v=fe2328845f" defer></script>
+<script src="../assets/spiel-schiffe.js?v=49bdb45bca" defer></script>
+<script src="../assets/spiel-sudoku.js?v=67fb0d6351" defer></script>
+<script src="../assets/spiel-verschmelzen.js?v=6cbed176fa" defer></script>
+<script src="../assets/minicalc.js?v=4098fea751" defer></script>
 </head>
 <body>
 
@@ -271,7 +271,7 @@
   <!-- ★ · Minispiel: geht erst auf, wenn Kurz-Check und alle Pflichtaufgaben erledigt sind (register.js) -->
   <section class="card spiel-block sp-zu" id="spiel">
     <h2><span class="step-no">★</span> Minispiel <span class="chip">5 Min</span></h2>
-    <p class="lead">Geschafft! Du hast <strong>5 Minuten</strong> Spielzeit.</p>
+    <p class="lead">Geschafft! Für jede Lektion gibt es <strong>5 Minuten</strong> Spielzeit.</p>
     <div id="spiel1"></div>
   </section>
 
@@ -379,6 +379,8 @@ document.addEventListener("DOMContentLoaded", () => {
       if (/\d/.test(p)) { feedback(fb2, `In B${r} steht <code>${p}</code>. Das steht links, also ist es <strong>Text</strong>. Tippe nur die Zahl mit Komma, ohne € oder Wörter.`, "hint"); return; }
       feedback(fb2, `In B${r} gehört ein Preis, also eine Zahl.`, "hint"); return;
     }
+    const zahl = rows.find((r) => typeof c.get("A" + r) === "number");
+    if (zahl) { feedback(fb2, T(`In A${zahl} gehört ein Wort, zum Beispiel Brezel.`), "hint"); return; }
     const filled = rows.filter((r) => c.getRaw("A" + r).trim() && typeof c.get("B" + r) === "number").length;
     if (filled === 3) Register.done("ausprobieren");
     if (filled === 3) feedback(fb2, "✔ Super! Schau genau hin: Die Artikel stehen <strong>links</strong> (Text), die Preise <strong>rechts</strong> (Zahlen). So erkennst du immer, ob Calc eine Zahl verstanden hat.", "ok");
@@ -472,8 +474,9 @@ document.addEventListener("DOMContentLoaded", () => {
           return;
         }
       }
+      if (raw[0] && low(raw[0]) === low(bahnen[1 - i][0])) { feedback(fbAuf, T(`Der Name ist richtig geschrieben, gehört aber in die andere Zeile. In A${r} kommt: ${name}.`), "hint"); return; }
       if (raw[0] && low(raw[0]) !== low(name)) { feedback(fbAuf, T(`Prüfe den Namen in A${r}. Schreib ihn genau so wie in der Notiz.`), "hint"); return; }
-      if (raw[1] && low(raw[1]) !== low(park) && !low(park).endsWith(low(raw[1])) && low(raw[1]) !== "freizeitpark " + low(park)) { feedback(fbAuf, T(`Prüfe den Park in B${r}. Schreib ihn genau so wie in der Notiz.`), "hint"); return; }
+      if (raw[1] && low(raw[1]) !== low(park) && low(raw[1]) !== "freizeitpark " + low(park)) { feedback(fbAuf, T(`Prüfe den Park in B${r}. Schreib ihn genau so wie in der Notiz.`), "hint"); return; }
       if (raw[2] && c.get("C" + r) !== hoehe) { feedback(fbAuf, T(`Prüfe die Höhe in C${r}.`), "hint"); return; }
       if (raw[3] && c.get("D" + r) !== tempo) { feedback(fbAuf, T(`Prüfe das Tempo in D${r}.`), "hint"); return; }
       if (raw.every(Boolean)) done++;

@@ -24,16 +24,16 @@
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="stylesheet" href="../assets/kurs.css?v=6194ecf799">
 <script src="../assets/i18n.js?v=86a573a20b" data-page="k9-08-fit-fuer-die-probe" data-langs="de,en,uk,ar,ru,tr,fa,ro,sq,pl,vi,fr,es,bs"></script>
-<script src="../assets/kurs.js?v=a069fee970"></script>
-<script src="../assets/minicalc.js?v=f83ea4fcf3" defer></script>
-<script src="../assets/wdh.js?v=cf81cfa0bf" defer></script>
-<script src="../assets/regeln.js?v=8071f5833a" defer></script>
-<script src="../assets/register.js?v=851ec0bb51" defer></script>
-<script src="../assets/stufen.js?v=e1bdec1838" defer></script>
-<script src="../assets/spiel.js?v=346af569e8" defer></script>
-<script src="../assets/spiel-schiffe.js?v=fc42d4c791" defer></script>
-<script src="../assets/spiel-sudoku.js?v=914fc420a2" defer></script>
-<script src="../assets/spiel-verschmelzen.js?v=453e41a8ed" defer></script>
+<script src="../assets/kurs.js?v=a328b4052c"></script>
+<script src="../assets/minicalc.js?v=4098fea751" defer></script>
+<script src="../assets/wdh.js?v=c00317caf8" defer></script>
+<script src="../assets/regeln.js?v=e797996e1d" defer></script>
+<script src="../assets/register.js?v=85cdad4db0" defer></script>
+<script src="../assets/stufen.js?v=914563a9df" defer></script>
+<script src="../assets/spiel.js?v=fe2328845f" defer></script>
+<script src="../assets/spiel-schiffe.js?v=49bdb45bca" defer></script>
+<script src="../assets/spiel-sudoku.js?v=67fb0d6351" defer></script>
+<script src="../assets/spiel-verschmelzen.js?v=6cbed176fa" defer></script>
 </head>
 <body>
 
@@ -186,7 +186,7 @@
   <!-- ★ · Minispiel: geht erst auf, wenn Kurz-Check und alle Pflichtaufgaben erledigt sind (register.js) -->
   <section class="card spiel-block sp-zu" id="spiel">
     <h2><span class="step-no">★</span> Minispiel <span class="chip">5 Min</span></h2>
-    <p class="lead">Geschafft! Du hast <strong>5 Minuten</strong> Spielzeit.</p>
+    <p class="lead">Geschafft! Für jede Lektion gibt es <strong>5 Minuten</strong> Spielzeit.</p>
     <div id="spiel1"></div>
   </section>
 
@@ -273,34 +273,34 @@ document.addEventListener("DOMContentLoaded", () => {
   const eur = (x) => x.toLocaleString("de-DE", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
   const gens = [
     () => { const g = rnd(10, 20), ctx = pick([["Punkte", "Quiz"], ["Punkte", "Test"], ["Treffer", "Basketball"]]);
-      return { title: "WENN mit Text", head: ctx[0], vals: [g, g - rnd(1, 4)],
+      return { title: "WENN mit Text", head: ctx[0], vals: [g, g - rnd(1, 4)], probe: [g - 1, g + 5], zeichen: new RegExp(`A\\$?2>=${g}(?!\\d)|${g}<=\\$?A\\$?2`),
         q: `${ctx[1]}: Wer <strong>mindestens ${g} ${ctx[0]}</strong> hat, hat „bestanden“, sonst „durchgefallen“.`,
         want: (v) => (v >= g ? "bestanden" : "durchgefallen"),
         hint2: () => T(`A2 hat genau ${g}. „mindestens“ heißt <code>&gt;=</code> – die Grenze zählt mit.`) }; },
     () => { const g = rnd(2, 6);
-      return { title: "Ja/Nein-Frage", head: "Preis", vals: [g - 0.5, g], fmt: "eur",
+      return { title: "Ja/Nein-Frage", head: "Preis", vals: [g - 0.5, g], probe: [g - 0.7, g + 5], zeichen: new RegExp(`A\\$?2<${g}(?!\\d)|${g}>\\$?A\\$?2`), fmt: "eur",
         q: `Kostet der Snack <strong>weniger als ${g} €</strong>? Antwort Ja oder Nein.`,
         want: (v) => (v < g ? "Ja" : "Nein"),
         hint2: () => T(`„weniger als“ heißt <code>&lt;</code>. Schreib die Zahl ${g} ohne Anführungszeichen.`),
         hint3: () => T(`A3 kostet genau ${g} €. Das ist nicht weniger als ${g} € – also Nein. Nimm <code>&lt;</code>, nicht <code>&lt;=</code>.`) }; },
     () => { const g = pick([25, 29, 30, 39, 50]), x = pick([3.95, 4.95, 5.90]);
-      return { title: "Zahl als Antwort", head: "Warenwert", ansHead: "Versand", vals: [g, g - rnd(1, 9)], fmt: "eur", ansFmt: "eur", textOnly: false,
+      return { title: "Zahl als Antwort", head: "Warenwert", ansHead: "Versand", vals: [g, g - rnd(1, 9)], probe: [g - 0.7, g + 5], rechnung: true, zeichen: new RegExp(`A\\$?2>=${g}(?!\\d)|${g}<=\\$?A\\$?2`), fmt: "eur", ansFmt: "eur", textOnly: false,
         q: `Ab <strong>${g} €</strong> ist der Versand kostenlos (0), sonst kostet er <strong>${eur(x)} €</strong>.`,
         want: (v) => (v >= g ? 0 : x),
         hint2: () => T(`A2 hat genau ${g} €. „Ab ${g} €“ heißt: ${g} € zählt schon mit, also <code>&gt;=</code>. Zahlen ohne Anführungszeichen.`) }; },
     () => { const g = pick([5, 10, 15]), x = pick([10, 15, 20]);
-      return { title: "Rechnung im Dann-Teil", head: "Guthaben", ansHead: "neues Guthaben", vals: [g - rnd(1, 4), g], fmt: "eur", ansFmt: "eur", textOnly: false,
+      return { title: "Rechnung im Dann-Teil", head: "Guthaben", ansHead: "neues Guthaben", vals: [g - rnd(1, 4), g], probe: [g - 0.7, g + 5], rechnung: true, zeichen: new RegExp(`A\\$?2<${g}(?!\\d)|${g}>\\$?A\\$?2`), fmt: "eur", ansFmt: "eur", textOnly: false,
         q: `Unter <strong>${g} €</strong> Guthaben werden <strong>${x} €</strong> aufgeladen, sonst bleibt es gleich.`,
         want: (v) => (v < g ? v + x : v),
         hint2: () => T(`Dann-Teil: <code>A2+${x}</code>, Sonst-Teil: <code>A2</code>.`),
         hint3: () => T(`A3 hat genau ${g} €. Das ist nicht unter ${g} € – es bleibt gleich. Nimm <code>&lt;</code>, nicht <code>&lt;=</code>.`) }; },
     () => { const g = rnd(12, 20);
-      return { title: "Grenze in einer Zelle", head: "Punkte", ansHead: "Ergebnis", limit: { head: "Grenze", value: g }, vals: [g, g - rnd(1, 4)],
+      return { title: "Grenze in einer Zelle", head: "Punkte", ansHead: "Ergebnis", limit: { head: "Grenze", value: g }, vals: [g, g - rnd(1, 4)], probe: [g - 1, g + 5], zeichen: /A\$?2>=\$?C\$?2|\$?C\$?2<=\$?A\$?2/,
         q: `Die Grenze steht in <strong>C2</strong>. Wer mindestens so viele Punkte hat, hat „bestanden“, sonst „durchgefallen“. Nimm die Grenze aus C2 – mit <code>$</code>.`,
         want: (v) => (v >= g ? "bestanden" : "durchgefallen"),
         hint2: () => T(`A2 hat genau ${g} Punkte, so viel wie die Grenze. „mindestens“ heißt <code>&gt;=</code>.`) }; },
     () => { const p = pick([10, 20, 25, 30]);
-      return { title: "Prozent", head: "Preis", ansHead: "Rabatt (€)", vals: [rnd(2, 9) * 10, rnd(2, 9) * 10 + 5], fmt: "eur", ansFmt: "eur", textOnly: false, wenn: false,
+      return { title: "Prozent", head: "Preis", ansHead: "Rabatt (€)", vals: [rnd(2, 9) * 10, rnd(2, 9) * 10 + 5], probe: [120], fmt: "eur", ansFmt: "eur", textOnly: false, wenn: false,
         q: `Alles <strong>${p} % billiger</strong>! Wie viel € Rabatt sind das? (Ohne WENN)`,
         want: (v) => v * p / 100,
         tip: T(`Tipp: <code>=A2*${p}%</code>`),
@@ -333,8 +333,8 @@ document.addEventListener("DOMContentLoaded", () => {
         edge: `Wer genau ${g} Punkte hat, ist nicht „über ${g}“: Nimm <strong>größer als</strong>.` },
     ];
     const K = pick(kinds);
-    const vals = kids.map(() => rnd(g - 8, g + 8));
-    vals[rnd(0, kids.length - 1)] = g;                         // einer genau auf der Grenze
+    // genau auf der Grenze, knapp darunter und knapp darüber ist immer jemand dabei
+    const vals = [g - 1, g, g + 1, ...kids.slice(3).map(() => rnd(g - 8, g + 8))].sort(() => Math.random() - 0.5);
     const cells = kids.map((_, i) => "B" + (i + 2));
     const init = { A1: "Name", B1: "Punkte" };
     kids.forEach((n, i) => { init["A" + (i + 2)] = n; init["B" + (i + 2)] = vals[i]; });
@@ -368,7 +368,7 @@ document.addEventListener("DOMContentLoaded", () => {
     { q: "In B2 steht 20 %. Welche Formel berechnet 20 % von B5?",
       options: ["<code>=B5*B2/100</code>", "<code>=B5*B2</code>", "<code>=B5+B2</code>"], right: 1,
       why: "20 % ist schon 0,2 – kein /100.",
-      miss: ["Das /100 ist zu viel. In B2 steht schon 0,2.", null, "Plus rechnet 20 % dazu, nicht davon."] },
+      miss: ["Das /100 ist zu viel. In B2 steht schon 0,2.", null, "In B2 steht für Calc 0,2. Plus rechnet nur 0,2 dazu."] },
     { q: "Was zeigt <code>=WENN(A5=\"Hund\";\"Ja\";\"Nein\")</code>, wenn in A5 Katze steht?",
       options: ["Ja", "Nein", "#NAME?"], right: 1,
       why: "Die Frage „Steht in A5 Hund?“ wird mit Nein beantwortet.",
@@ -443,7 +443,7 @@ document.addEventListener("DOMContentLoaded", () => {
       check: Wdh.checks.wenn({ cell: "A2", cases: [[16, 8], [18, 10], [30, 10]], edge: [18, "Wer genau 18 ist, zahlt schon 10 €. „unter 18“ heißt <code>&lt;</code>."], at: "B2", number: true }),
       why: "Zahlen stehen ohne Anführungszeichen." },
     { type: "wahl", href: "05-wenn-grenzen.html", title: "5 · WENN 3",
-      q: "Die Grenze für „bestanden“ steht in B1. Welche Formel kannst du in C4 schreiben und nach unten ziehen?",
+      q: "Die Grenze für „bestanden“ steht in B1. Sie kann sich ändern. Welche Formel in C4 stimmt nach dem Ziehen und auch nach einer neuen Grenze?",
       options: ["<code>=WENN(B4&gt;=15;\"bestanden\";\"nochmal\")</code>", "<code>=WENN(B4&gt;=B1;\"bestanden\";\"nochmal\")</code>", "<code>=WENN(B4&gt;=$B$1;\"bestanden\";\"nochmal\")</code>"], right: 2,
       why: "Die Grenze kommt aus B1. Das <code>$</code> hält B1 beim Ziehen fest.",
       miss: ["Die 15 steht fest in der Formel. Ändert sich die Grenze, musst du jede Formel ändern.", "Beim Ziehen rutscht B1 nach unten auf B2, B3 …", null] },
@@ -458,7 +458,7 @@ document.addEventListener("DOMContentLoaded", () => {
       why: "Calc nimmt die erste Regel, die passt. Die strengere Regel kommt nach oben.",
       miss: [null, "15 % ist auch kleiner als 50 %. Dann bleibt die Zelle gelb.", "Calc nimmt die erste Regel, die passt. Die Reihenfolge ist wichtig."] },
   ], { mode: "diagnose", key: "k9-fit", allGood: "🏆 Alles sitzt. Weiter mit dem Aufgaben-Würfel!",
-       tip: "Lies dort das Merke und mach das Labor noch einmal. Dann komm hierher zurück.",
+       tip: "Öffne dort den Ratgeber und mach das Labor noch einmal. Dann komm hierher zurück.",
        onDone: () => setTimeout(() => { if (window.vergleicheSchaetzung) window.vergleicheSchaetzung(); Register.done("stand"); }, 0) });
 });
 </script>

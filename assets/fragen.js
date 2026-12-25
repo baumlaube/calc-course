@@ -13,6 +13,7 @@
   /**
    * opts: { cols, rows, cells, styles, formats, decimal, select, drag (true = Ausfüllkästchen zum Ziehen),
    *         tasks: [{ cell, q (HTML), want:(calc)=>Wert, fn: /REGEX/ (Funktion im Rohtext), fnName, hint:(calc, v)=>HTML,
+   *                bereich: "B4:B7" (diese Zellen muss die Funktion benutzen), nurZellen: true (keine getippte Zahl in der Formel),
    *                fehler:(calc, code)=>HTML oder null (eigener Hinweis bei #NV, #NAME? …) }],
    *         done (HTML), onDone }
    */
@@ -42,6 +43,7 @@
       const raw = clean(c.getRaw(t.cell));
       if (!raw) return null;
       if (!raw.startsWith("=")) return T("Eine Formel beginnt <strong>immer</strong> mit <code>=</code>.");
+      if (MiniCalc.punktZahl(raw)) return T("Im deutschen Calc schreibst du Kommazahlen mit <strong>Komma</strong>, z. B. <code>4,95</code>.");
       const v = c.get(t.cell);
       if (v instanceof MiniCalc.CalcError) {
         const eigen = t.fehler && t.fehler(c, v.code);
@@ -52,7 +54,8 @@
           : T(`${t.cell} zeigt ${v.code}. Prüfe Bereiche, Semikolons und Klammern.`);
       }
       if (t.fn && !t.fn.test(raw)) return T(`Nimm die Funktion <strong>${t.fnName}</strong>.`);
-      if (!same(v, t.want(c))) return t.hint ? t.hint(c, v) : T("Das Ergebnis stimmt noch nicht.");
+      if (t.nurZellen && MiniCalc.getippteZahl(raw)) return T("Tippe keine Zahlen in die Formel. Nimm die Zellen, dann rechnet Calc neu.");
+      if (!same(v, t.want(c)) || (t.bereich && !MiniCalc.deckt(c, raw, t.bereich))) return t.hint ? t.hint(c, v) : T("Das Ergebnis stimmt noch nicht.");
       return true;
     }
     calc.on((c, src) => {

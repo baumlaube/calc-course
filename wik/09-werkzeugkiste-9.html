@@ -24,16 +24,16 @@
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="stylesheet" href="../assets/kurs.css?v=6194ecf799">
 <script src="../assets/i18n.js?v=86a573a20b" data-page="wik-09-werkzeugkiste-9" data-langs="de,en,uk,ar,ru,tr,fa,ro,sq,pl,vi,fr,es,bs"></script>
-<script src="../assets/kurs.js?v=a069fee970"></script>
-<script src="../assets/minicalc.js?v=f83ea4fcf3" defer></script>
-<script src="../assets/wdh.js?v=cf81cfa0bf" defer></script>
-<script src="../assets/register.js?v=851ec0bb51" defer></script>
+<script src="../assets/kurs.js?v=a328b4052c"></script>
+<script src="../assets/minicalc.js?v=4098fea751" defer></script>
+<script src="../assets/wdh.js?v=c00317caf8" defer></script>
+<script src="../assets/register.js?v=85cdad4db0" defer></script>
 <script src="../assets/anim.js?v=7348d88fa2" defer></script>
-<script src="../assets/regeln.js?v=8071f5833a" defer></script>
-<script src="../assets/spiel.js?v=346af569e8" defer></script>
-<script src="../assets/spiel-schiffe.js?v=fc42d4c791" defer></script>
-<script src="../assets/spiel-sudoku.js?v=914fc420a2" defer></script>
-<script src="../assets/spiel-verschmelzen.js?v=453e41a8ed" defer></script>
+<script src="../assets/regeln.js?v=e797996e1d" defer></script>
+<script src="../assets/spiel.js?v=fe2328845f" defer></script>
+<script src="../assets/spiel-schiffe.js?v=49bdb45bca" defer></script>
+<script src="../assets/spiel-sudoku.js?v=67fb0d6351" defer></script>
+<script src="../assets/spiel-verschmelzen.js?v=6cbed176fa" defer></script>
 </head>
 <body>
 
@@ -213,7 +213,7 @@
   <!-- ★ · Minispiel: geht erst auf, wenn Kurz-Check und alle Pflichtaufgaben erledigt sind (register.js) -->
   <section class="card spiel-block sp-zu" id="spiel">
     <h2><span class="step-no">★</span> Minispiel <span class="chip">5 Min</span></h2>
-    <p class="lead">Geschafft! Du hast <strong>5 Minuten</strong> Spielzeit.</p>
+    <p class="lead">Geschafft! Für jede Lektion gibt es <strong>5 Minuten</strong> Spielzeit.</p>
     <div id="spiel1"></div>
   </section>
 
@@ -338,7 +338,7 @@ document.addEventListener("DOMContentLoaded", () => {
         rechnen: "WENN stimmt – aber steht die 20 in der Formel, musst du jede Formel ändern. Die Grenze gehört in eine eigene Zelle." } },
     { text: "Alle Bestellungen über 500 € sollen grün werden – auch wenn sich eine Zahl ändert.", ok: ["farbe", "ampel"],
       bsp: "Format → Bedingt → Bedingung …: Zellwert ist · größer als · 500 → Gut.",
-      miss: { text: "WENN schreibt ein Ergebnis in die Zelle. Färben kann WENN nicht.", rechnen: "WENN schreibt ein Ergebnis in die Zelle. Färben kann WENN nicht." } },
+      miss: { grenze: "Eine Grenze gibt es: 500. Aber der Auftrag will eine Farbe.", text: "WENN schreibt ein Ergebnis in die Zelle. Färben kann WENN nicht.", rechnen: "WENN schreibt ein Ergebnis in die Zelle. Färben kann WENN nicht." } },
     { text: "In E8 steht #WERT!. Paula weiß nicht, warum.", ok: ["fehler"],
       bsp: "E8 anklicken und die Formel lesen: Mit welchen Zellen rechnet sie? In einer steht Text, z. B. „17 Stück“.",
       miss: {} },
@@ -430,10 +430,10 @@ document.addEventListener("DOMContentLoaded", () => {
       options: ["<code>6,9</code>", "<code>\"6,90 €\"</code>", "<code>0</code>"], right: 0,
       why: "Eine Zahl ohne Anführungszeichen und ohne €. Das € kommt über das Format.",
       miss: [null, "In Anführungszeichen ist es Text – damit kann Calc nicht weiterrechnen.", "0 € gilt ab 150 € – das ist der Dann-Teil."] },
-    { q: "Die 9d hat 5 € zu viel bezahlt: offen = −5 €. Welche Frage zeigt trotzdem „bezahlt“?",
+    { q: "Die 9d hat 5 € zu viel bezahlt. In D9 steht −5 €. Die Formel <code>=WENN(…;\"bezahlt\";\"offen\")</code> soll „bezahlt“ zeigen. Welche Frage kommt vorne hinein?",
       options: ["<code>D9&lt;=0</code>", "<code>D9=0</code>", "<code>D9&gt;0</code>"], right: 0,
       why: "0 oder weniger heißt: Es fehlt nichts mehr. Das ist <code>&lt;=</code>.",
-      miss: [null, "−5 ist nicht gleich 0. Die 9d würde „offen“ zeigen.", "Das fragt: Fehlt noch Geld? Dann wäre es umgekehrt."] },
+      miss: [null, "−5 ist nicht gleich 0. Die 9d würde „offen“ zeigen.", "−5 ist nicht größer als 0. Dann zeigt diese Formel „offen“."] },
   ];
   // Kurz-Check: zufällige Runden aus allen Fragen
   kurzCheck(document.getElementById("quiz"), fragen, { onDone: () => Register.done("check") });
@@ -468,7 +468,7 @@ document.addEventListener("DOMContentLoaded", () => {
       table: { cols: 2, rows: 2, cells: { A1: "Betrag", B1: "Rabatt", A2: 600 },
         styles: { A1: "head", B1: "head" }, formats: { A: "eur", B: "eur" } },
       cell: "B2", solution: "=A2*10%",
-      check: Wdh.checks.formel({ refs: ["A2"], value: 60, bad: { "/100": "Mit % brauchst du kein /100: <code>=A2*10%</code>" } }),
+      check: Wdh.checks.formel({ refs: ["A2"], value: 60, bad: { "%/100": "Mit % brauchst du kein /100: <code>=A2*10%</code>" } }),
       why: "Rabatt = Betrag · Prozentsatz: 600 € · 10 % = 60,00 €." },
     { type: "tippen", href: "../k9/03-wenn.html", title: "3 · WENN 1",
       q: "Ist noch Geld offen? Schreib in B2 mit WENN: Ist A2 größer als 0, dann „offen“, sonst „bezahlt“.",
@@ -482,7 +482,7 @@ document.addEventListener("DOMContentLoaded", () => {
       table: { cols: 2, rows: 2, cells: { A1: "Bestellwert", B1: "Versand", A2: 120 },
         styles: { A1: "head", B1: "head" }, formats: { A: "eur", B: "eur" } },
       cell: "B2", solution: "=WENN(A2>=150;0;6,9)",
-      check: Wdh.checks.wenn({ cell: "A2", at: "B2", number: true, cases: [[120, 6.9], [150, 0], [200, 0]],
+      check: Wdh.checks.wenn({ cell: "A2", at: "B2", number: true, cases: [[120, 6.9], [100, 6.9], [150, 0], [200, 0]],
         edge: [150, "Bei genau 150 € kostet es bei dir noch Versand. „ab 150“ heißt <code>&gt;=</code>."] }),
       why: "<code>=WENN(A2&gt;=150;0;6,9)</code> – Zahlen ohne Anführungszeichen." },
     { type: "tippen", href: "../k9/05-wenn-grenzen.html", title: "5 · WENN 3",

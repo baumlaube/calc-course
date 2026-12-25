@@ -24,15 +24,15 @@
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="stylesheet" href="../assets/kurs.css?v=6194ecf799">
 <script src="../assets/i18n.js?v=86a573a20b" data-page="k8-05-absolute-bezuege" data-langs="de,en,uk,ar,ru,tr,fa,ro,sq,pl,vi,fr,es,bs"></script>
-<script src="../assets/kurs.js?v=a069fee970"></script>
-<script src="../assets/minicalc.js?v=f83ea4fcf3" defer></script>
-<script src="../assets/register.js?v=851ec0bb51" defer></script>
-<script src="../assets/wdh.js?v=cf81cfa0bf" defer></script>
+<script src="../assets/kurs.js?v=a328b4052c"></script>
+<script src="../assets/minicalc.js?v=4098fea751" defer></script>
+<script src="../assets/register.js?v=85cdad4db0" defer></script>
+<script src="../assets/wdh.js?v=c00317caf8" defer></script>
 <script src="../assets/anim.js?v=7348d88fa2" defer></script>
-<script src="../assets/spiel.js?v=346af569e8" defer></script>
-<script src="../assets/spiel-schiffe.js?v=fc42d4c791" defer></script>
-<script src="../assets/spiel-sudoku.js?v=914fc420a2" defer></script>
-<script src="../assets/spiel-verschmelzen.js?v=453e41a8ed" defer></script>
+<script src="../assets/spiel.js?v=fe2328845f" defer></script>
+<script src="../assets/spiel-schiffe.js?v=49bdb45bca" defer></script>
+<script src="../assets/spiel-sudoku.js?v=67fb0d6351" defer></script>
+<script src="../assets/spiel-verschmelzen.js?v=6cbed176fa" defer></script>
 </head>
 <body>
 
@@ -150,10 +150,10 @@
     <h3 class="sub">So setzt du das $</h3>
     <ol class="howto">
       <li>Klick in der Formel auf <code>B2</code>.</li>
-      <li>Drück <kbd>Umschalt</kbd> + <kbd>F4</kbd>.</li>
+      <li>Drück <kbd>F4</kbd>.</li>
     </ol>
     <p class="note">Auf manchen Laptops: zusätzlich <kbd>Fn</kbd> drücken. Du kannst das <code>$</code> auch selbst tippen: <kbd>Umschalt</kbd> + <kbd>4</kbd>.</p>
-    <p class="note"><strong>Profi-Trick: ein Name statt $.</strong> Klick B2 an, tipp oben links ins <strong>Namenfeld</strong> <code>Lohn</code> und drück <kbd>Enter</kbd>. Jetzt geht auch <code>=B5*Lohn</code>. Ein Name bleibt beim Ausfüllen immer fest.</p>
+    <p class="note"><strong>Profi-Trick: ein Name statt $.</strong> Klick B2 an, tipp oben links ins <strong>Namenfeld</strong> <code>Lohn</code> und drück <kbd>Enter</kbd>. Jetzt geht auch <code>=B5*Lohn</code>. Ein Name bleibt beim Ausfüllen immer fest. Das geht nur im echten Calc, nicht hier auf der Seite.</p>
 
   </section>
 
@@ -167,7 +167,7 @@
       <summary><span class="t">📋 Spicker: So setzt du den Anker</span></summary>
       <ul>
         <li>Ein <code>$</code> hält fest: <code>$B$2</code> bleibt beim Ausfüllen immer B2. Das ist ein <strong>absoluter Bezug</strong>.</li>
-        <li>Schnell gesetzt: In der Formel auf den Bezug klicken und <kbd>Umschalt</kbd> + <kbd>F4</kbd> drücken.</li>
+        <li>Schnell gesetzt: In der Formel auf den Bezug klicken und <kbd>F4</kbd> drücken.</li>
         <li><strong>Faustregel:</strong> Zeigt die Formel auf EINE feste Zelle (Preis, Lohn, Anzahl …), braucht sie ein <code>$</code>.</li>
       </ul>
     </details>
@@ -272,7 +272,7 @@
   <!-- ★ · Minispiel: geht erst auf, wenn Kurz-Check und alle Pflichtaufgaben erledigt sind (register.js) -->
   <section class="card spiel-block sp-zu" id="spiel">
     <h2><span class="step-no">★</span> Minispiel <span class="chip">5 Min</span></h2>
-    <p class="lead">Geschafft! Du hast <strong>5 Minuten</strong> Spielzeit.</p>
+    <p class="lead">Geschafft! Für jede Lektion gibt es <strong>5 Minuten</strong> Spielzeit.</p>
     <div id="spiel1"></div>
   </section>
 
@@ -395,6 +395,7 @@ document.addEventListener("DOMContentLoaded", () => {
     if (src === "fill") filled = true;
     const raw = c.getRaw("C5").replace(/\s/g, "");
     const lohn = c.get("B2");
+    if (typeof lohn !== "number") { feedback(fb2, "In B2 steht keine Zahl. Damit kann Calc nicht rechnen. Tippe nur die Zahl, zum Beispiel <code>12,50</code>.", "hint"); return; }
     if (solved && src === "edit" && c.sel === "B2") {
       const sum = ["C5", ...down].reduce((s, a) => s + (c.get(a) || 0), 0);
       feedback(fb2, `🎉 Siehst du? Alles rechnet sofort neu. Bei ${c.format("B2", lohn)} pro Stunde verdient Lena diese Woche ${c.format("C5", sum)}. <strong>Genau dafür steht der Lohn in einer eigenen Zelle.</strong>`, "ok");
@@ -435,12 +436,16 @@ document.addEventListener("DOMContentLoaded", () => {
       feedback(fb2, "Fast! <code>$B2</code> hält nur die <strong>Spalte</strong> B fest. Beim Ziehen nach unten wandert aber die <strong>Zeile</strong>: Aus <code>$B2</code> wird <code>$B3</code>. Du brauchst das $ vor der 2.", "hint");
       return;
     }
+    if (/B\$5/i.test(raw)) {
+      feedback(fb2, "Du hältst zu viel fest. B5 hat ein $. So rechnet jede Zeile mit den Stunden von Montag. Nur B2 bekommt das $: <code>=B5*$B$2</code>. Fülle dann neu aus.", "hint");
+      return;
+    }
     feedback(fb2, `Klick mal C6 an: Da steht <code>${c.getRaw("C6")}</code>. Der Bezug auf den Stundenlohn ist mitgewandert! Setze in C5 das Anker-Zeichen, z. B. <code>=B5*$B$2</code>, und fülle neu aus.`, "hint");
   });
 
   /* ---------- 4 · Quiz ---------- */
   const check = [
-    { q: "Der Preis für ein Kinoticket steht in <code>D2</code>. Welche Formel in E5 kannst du für alle Zeilen nach unten ziehen?",
+    { q: "Die Anzahl steht in Spalte C. Der Preis für ein Kinoticket steht nur in <code>D2</code>. Welche Formel in E5 rechnet nach dem Ziehen in jeder Zeile richtig?",
       options: ["<code>=C5*D2</code>", "<code>=C5*$D$2</code>", "<code>=$C$5*$D$2</code>"], right: 1,
       why: "Der Preis steht nur einmal in D2. Darum bekommt D2 den Anker, C5 wandert mit.",
       miss: ["Ohne $ rutscht D2 beim Ziehen mit: D3, D4 … Dort steht kein Preis.", null, "Jetzt hältst du zu viel fest."] },
@@ -448,14 +453,14 @@ document.addEventListener("DOMContentLoaded", () => {
       options: ["<code>=A8*$B$1</code>", "<code>=A8*$B$2</code>", "<code>=A7*$B$1</code>"], right: 0,
       why: "A7 ist relativ und wandert zu A8. $B$1 ist absolut und bleibt stehen.",
       miss: [null, "Das $ hält B1 fest. Es wandert nicht mit.", "A7 hat kein $. Darum wandert es mit."] },
-    { q: "Welche Formel in D5 kannst du <strong>ohne</strong> $ nach unten ziehen?",
+    { q: "Welche Formel in D5 braucht <strong>kein</strong> $ und rechnet nach dem Ziehen trotzdem in jeder Zeile richtig?",
       options: ["<code>=B5*C2</code> (der Preis steht nur in C2)", "Keine – beim Ziehen braucht man immer $", "<code>=B5*C5</code> (der Preis steht in jeder Zeile)"], right: 2,
       why: "Wenn alle Bezüge in derselben Zeile mitwandern sollen, ist der relative Bezug genau richtig.",
       miss: ["C2 rutscht beim Ziehen zu C3, C4 … Der eine Preis braucht ein $.", "Ein $ brauchst du nur für eine feste Zelle.", null] },
-    { q: "Mit welcher Tastenkombination setzt LibreOffice Calc die $-Zeichen?",
-      options: ["<kbd>F4</kbd>", "<kbd>Umschalt</kbd> + <kbd>F4</kbd>", "<kbd>Strg</kbd> + <kbd>$</kbd>"], right: 1,
-      why: "In LibreOffice Calc ist es Umschalt+F4.",
-      miss: ["Fast! Es fehlt eine Taste.", null, "Diese Kombination gibt es nicht."] },
+    { q: "Du klickst in der Formel auf <code>B2</code>. Mit welcher Taste setzt Calc die $-Zeichen?",
+      options: ["<kbd>Enter</kbd>", "<kbd>F4</kbd>", "<kbd>Strg</kbd> + <kbd>$</kbd>"], right: 1,
+      why: "F4 macht aus <code>B2</code> einen Anker: <code>$B$2</code>.",
+      miss: ["Enter macht die Formel fertig. Es kommt kein $ dazu.", null, "Damit setzt du keinen Anker."] },
   ];
 
   /* ---------- ★ · Minispiel als Belohnung ---------- */
@@ -470,7 +475,7 @@ document.addEventListener("DOMContentLoaded", () => {
     { q: "Alle Formeln rechnen mit <code>$B$2</code>. Der Stundenlohn ändert sich. Was musst du tun?",
       options: ["Nur B2 ändern.", "Jede Formel neu schreiben.", "Die Formeln löschen."], right: 0,
       why: "Alle Formeln holen den Lohn aus B2. Eine Zelle ändern – alles rechnet neu." },
-    { q: "Der Lohn steht in B2. Welche Formel in C5 kannst du nach unten ziehen?",
+    { q: "Der Lohn steht in B2. Er kann sich ändern. Welche Formel in C5 rechnet nach dem Ziehen in jeder Zeile richtig?",
       options: ["<code>=B5*$B$2</code>", "<code>=$B$5*B2</code>", "<code>=B5*11</code>"], right: 0,
       why: "Die Stunden wandern mit, der Lohn bleibt fest. Eine feste Zahl in der Formel rechnet bei einer Lohnerhöhung falsch." },
   ]);

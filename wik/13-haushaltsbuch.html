@@ -24,15 +24,15 @@
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="stylesheet" href="../assets/kurs.css?v=6194ecf799">
 <script src="../assets/i18n.js?v=86a573a20b" data-page="wik-13-haushaltsbuch" data-langs="de,en,uk,ar,ru,tr,fa,ro,sq,pl,vi,fr,es,bs"></script>
-<script src="../assets/kurs.js?v=a069fee970"></script>
-<script src="../assets/minicalc.js?v=f83ea4fcf3" defer></script>
-<script src="../assets/wdh.js?v=cf81cfa0bf" defer></script>
-<script src="../assets/register.js?v=851ec0bb51" defer></script>
+<script src="../assets/kurs.js?v=a328b4052c"></script>
+<script src="../assets/minicalc.js?v=4098fea751" defer></script>
+<script src="../assets/wdh.js?v=c00317caf8" defer></script>
+<script src="../assets/register.js?v=85cdad4db0" defer></script>
 <script src="../assets/anim.js?v=7348d88fa2" defer></script>
-<script src="../assets/spiel.js?v=346af569e8" defer></script>
-<script src="../assets/spiel-schiffe.js?v=fc42d4c791" defer></script>
-<script src="../assets/spiel-sudoku.js?v=914fc420a2" defer></script>
-<script src="../assets/spiel-verschmelzen.js?v=453e41a8ed" defer></script>
+<script src="../assets/spiel.js?v=fe2328845f" defer></script>
+<script src="../assets/spiel-schiffe.js?v=49bdb45bca" defer></script>
+<script src="../assets/spiel-sudoku.js?v=67fb0d6351" defer></script>
+<script src="../assets/spiel-verschmelzen.js?v=6cbed176fa" defer></script>
 </head>
 <body>
 
@@ -125,7 +125,7 @@
           <tr><td>du einen Betrag in zwei Spalten tippst</td><td>✘ Er wird doppelt gerechnet.</td><td>jeder Betrag nur in einer Spalte</td></tr>
           <tr><td>du <code>=H4+C5-D5</code> rechnest</td><td>✘ Nur Essen wird abgezogen. Handy, Freizeit und Sonstiges fehlen.</td><td><code>=H4+C5-SUMME(D5:G5)</code> – alle Ausgabenarten</td></tr>
           <tr><td>du den Bestand im Kopf rechnest und tippst</td><td>✘ Ändert sich ein Betrag, bleibt die Zahl falsch stehen.</td><td>immer eine Formel</td></tr>
-          <tr><td>du <code>4.99</code> mit Punkt tippst</td><td>✘ Text, steht links. Der Bestand zeigt #WERT!.</td><td><code>4,99</code> mit Komma</td></tr>
+          <tr><td>du <code>4.99</code> mit Punkt tippst</td><td>✘ Text, steht links. Calc zieht den Betrag nicht ab – ohne Fehlermeldung.</td><td><code>4,99</code> mit Komma</td></tr>
           <tr><td>du einen Kassenzettel wegwirfst</td><td>✘ Die Ausgabe fehlt. Dein Geldbeutel und der Bestand passen nicht mehr zusammen.</td><td>Zettel aufheben – oder gleich im Handy notieren</td></tr>
         </tbody>
       </table>
@@ -213,7 +213,7 @@
   <!-- ★ · Minispiel: geht erst auf, wenn Kurz-Check und alle Pflichtaufgaben erledigt sind (register.js) -->
   <section class="card spiel-block sp-zu" id="spiel">
     <h2><span class="step-no">★</span> Minispiel <span class="chip">5 Min</span></h2>
-    <p class="lead">Geschafft! Du hast <strong>5 Minuten</strong> Spielzeit.</p>
+    <p class="lead">Geschafft! Für jede Lektion gibt es <strong>5 Minuten</strong> Spielzeit.</p>
     <div id="spiel1"></div>
   </section>
 
@@ -351,7 +351,7 @@ document.addEventListener("DOMContentLoaded", () => {
     { start: 24.01, zettel: [
       { d: 9, art: "Notiz", von: "Nachbar Weber", was: "Rasen mähen", betrag: 10, s: "C" },
       { d: 10, art: "Kassenbon", von: "Kiosk", was: "Cola und Chips", betrag: 2.8, s: "D" },
-      { d: 12, art: "E-Mail", von: "App-Store", was: "Spiel-App", betrag: 3.99, s: "E" },
+      { d: 12, art: "E-Mail", von: "App-Store", was: "Klingelton", betrag: 3.99, s: "E" },
       { d: 13, art: "Eintrittskarte", von: "Minigolf", was: "Minigolf", betrag: 6, s: "F" },
       { d: 15, art: "Kassenbon", von: "Drogerie", was: "Haargummis", betrag: 1.99, s: "G" },
       { d: 16, art: "Kassenbon", von: "Bäckerei", was: "Brezel", betrag: 1.2, s: "D" } ] },
@@ -456,9 +456,9 @@ document.addEventListener("DOMContentLoaded", () => {
       options: ["nach Datum, der älteste zuerst", "der größte Betrag zuerst", "zuerst alle Einnahmen, dann die Ausgaben"], right: 0,
       why: "Chronologisch: So stimmt der Bestand an jedem Tag.",
       miss: [null, "Dann stimmt der Bestand an keinem Tag.", "Dann stimmt der Bestand zwischendurch nicht."] },
-    { q: "Du tippst <code>4.99</code> mit Punkt. Was passiert?",
-      options: ["Calc macht Text daraus. Der Bestand zeigt #WERT!.", "Calc rechnet mit 4,99 €.", "Calc rundet auf 5 €."], right: 0,
-      why: "Im deutschen Calc kommt ein Komma: 4,99.",
+    { q: "Du tippst bei Essen <code>4.99</code> mit Punkt. Was passiert?",
+      options: ["Calc macht Text daraus und zieht den Betrag nicht ab.", "Calc rechnet mit 4,99 €.", "Calc rundet auf 5 €."], right: 0,
+      why: "SUMME übergeht Text. Der Bestand bleibt zu hoch, und Calc meldet keinen Fehler. Richtig ist das Komma: 4,99.",
       miss: [null, "Mit Punkt erkennt das deutsche Calc keine Zahl.", "Gerundet wird nicht – es wird Text."] },
   ];
   // Kurz-Check: zufällige Runden aus allen Fragen

@@ -24,15 +24,15 @@
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="stylesheet" href="../assets/kurs.css?v=6194ecf799">
 <script src="../assets/i18n.js?v=86a573a20b" data-page="wik-08-drucken-2" data-langs="de,en,uk,ar,ru,tr,fa,ro,sq,pl,vi,fr,es,bs"></script>
-<script src="../assets/kurs.js?v=a069fee970"></script>
-<script src="../assets/minicalc.js?v=f83ea4fcf3" defer></script>
-<script src="../assets/wdh.js?v=cf81cfa0bf" defer></script>
-<script src="../assets/register.js?v=851ec0bb51" defer></script>
+<script src="../assets/kurs.js?v=a328b4052c"></script>
+<script src="../assets/minicalc.js?v=4098fea751" defer></script>
+<script src="../assets/wdh.js?v=c00317caf8" defer></script>
+<script src="../assets/register.js?v=85cdad4db0" defer></script>
 <script src="../assets/anim.js?v=7348d88fa2" defer></script>
-<script src="../assets/spiel.js?v=346af569e8" defer></script>
-<script src="../assets/spiel-schiffe.js?v=fc42d4c791" defer></script>
-<script src="../assets/spiel-sudoku.js?v=914fc420a2" defer></script>
-<script src="../assets/spiel-verschmelzen.js?v=453e41a8ed" defer></script>
+<script src="../assets/spiel.js?v=fe2328845f" defer></script>
+<script src="../assets/spiel-schiffe.js?v=49bdb45bca" defer></script>
+<script src="../assets/spiel-sudoku.js?v=67fb0d6351" defer></script>
+<script src="../assets/spiel-verschmelzen.js?v=6cbed176fa" defer></script>
 </head>
 <body>
 
@@ -220,7 +220,7 @@
   <!-- ★ · Minispiel: geht erst auf, wenn Kurz-Check und alle Pflichtaufgaben erledigt sind (register.js) -->
   <section class="card spiel-block sp-zu" id="spiel">
     <h2><span class="step-no">★</span> Minispiel <span class="chip">5 Min</span></h2>
-    <p class="lead">Geschafft! Du hast <strong>5 Minuten</strong> Spielzeit.</p>
+    <p class="lead">Geschafft! Für jede Lektion gibt es <strong>5 Minuten</strong> Spielzeit.</p>
     <div id="spiel1"></div>
   </section>
 
@@ -441,7 +441,7 @@ document.addEventListener("DOMContentLoaded", () => {
     { q: "Wo stellst du ein, dass die Formeln gedruckt werden?",
       options: ["Format → Seitenvorlage … → Tabelle → Formeln", "Ansicht → Formel", "Datei → Druckvorschau"], right: 0,
       why: "Alles, was auf das Papier kommt, steht in der Seitenvorlage. Formeln: Reiter Tabelle.",
-      miss: [null, "Das ändert nur den Bildschirm.", "Dort schaust du nur. Einstellen kannst du da nichts davon."] },
+      miss: [null, "Das ändert nur den Bildschirm.", "Die Druckvorschau zeigt nur, wie es aussieht. Das Häkchen bei Formeln setzt du in der Seitenvorlage."] },
     { q: "Warum druckst du zu den Formeln die <strong>Zeilen- und Spaltenköpfe</strong> mit?",
       options: ["Damit man sieht, welche Zelle B5 ist", "Damit das Blatt voller aussieht", "Damit die Formeln rechnen"], right: 0,
       why: "In der Formel steht B5. Ohne A, B, C und 1, 2, 3 findet niemand B5 auf dem Papier.",

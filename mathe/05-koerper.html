@@ -23,19 +23,19 @@
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="stylesheet" href="../assets/kurs.css?v=6194ecf799">
-<link rel="stylesheet" href="../assets/bausteine.css?v=55753a39aa">
+<link rel="stylesheet" href="../assets/bausteine.css?v=1f42610f18">
 <script src="../assets/i18n.js?v=86a573a20b" data-page="mathe-05-koerper" data-langs="de,en,uk,ar,ru,tr,fa,ro,sq,pl,vi,fr,es,bs"></script>
-<script src="../assets/kurs.js?v=a069fee970"></script>
-<script src="../assets/minicalc.js?v=f83ea4fcf3" defer></script>
-<script src="../assets/fragen.js?v=1e4289aa23" defer></script>
-<script src="../assets/wdh.js?v=cf81cfa0bf" defer></script>
-<script src="../assets/bausteine.js?v=313e0c3830" defer></script>
-<script src="../assets/register.js?v=851ec0bb51" defer></script>
+<script src="../assets/kurs.js?v=a328b4052c"></script>
+<script src="../assets/minicalc.js?v=4098fea751" defer></script>
+<script src="../assets/fragen.js?v=f8c6ba8d3f" defer></script>
+<script src="../assets/wdh.js?v=c00317caf8" defer></script>
+<script src="../assets/bausteine.js?v=0591025c46" defer></script>
+<script src="../assets/register.js?v=85cdad4db0" defer></script>
 <script src="../assets/anim.js?v=7348d88fa2" defer></script>
-<script src="../assets/spiel.js?v=346af569e8" defer></script>
-<script src="../assets/spiel-schiffe.js?v=fc42d4c791" defer></script>
-<script src="../assets/spiel-sudoku.js?v=914fc420a2" defer></script>
-<script src="../assets/spiel-verschmelzen.js?v=453e41a8ed" defer></script>
+<script src="../assets/spiel.js?v=fe2328845f" defer></script>
+<script src="../assets/spiel-schiffe.js?v=49bdb45bca" defer></script>
+<script src="../assets/spiel-sudoku.js?v=67fb0d6351" defer></script>
+<script src="../assets/spiel-verschmelzen.js?v=6cbed176fa" defer></script>
 <style>
   .figur { display: block; width: 100%; max-width: 380px; margin: 4px 0 8px; }
   .figur .f1 { fill: color-mix(in srgb, var(--accent) 22%, var(--surface)); stroke: var(--text); stroke-width: 2; }
@@ -74,7 +74,7 @@
     <table class="plain">
       <tbody>
         <tr><th class="wort" lang="de">das Volumen</th><td>so viel passt in einen Körper hinein, zum Beispiel in cm³, m³ oder Liter</td></tr>
-        <tr><th class="wort" lang="de">die Grundfläche</th><td>die Fläche, auf der der Körper steht</td></tr>
+        <tr><th class="wort" lang="de">die Grundfläche</th><td>die Fläche, auf der der Körper steht. Liegt ein Prisma, ist es die Fläche vorn und hinten.</td></tr>
         <tr><th class="wort" lang="de">der Radius</th><td>die halbe Breite eines Kreises, von der Mitte bis zum Rand</td></tr>
         <tr><th class="wort" lang="de">das Prisma, der Zylinder</th><td>Körper, die unten und oben gleich groß sind: Schachtel, Dose</td></tr>
         <tr><th class="wort" lang="de">die Pyramide, der Kegel</th><td>Körper, die spitz zulaufen: Turmdach, Eistüte</td></tr>
@@ -246,7 +246,7 @@
   <!-- ★ · Minispiel: geht erst auf, wenn Kurz-Check und alle Pflichtaufgaben erledigt sind (register.js) -->
   <section class="card spiel-block sp-zu" id="spiel">
     <h2><span class="step-no">★</span> Minispiel <span class="chip">5 Min</span></h2>
-    <p class="lead">Geschafft! Du hast <strong>5 Minuten</strong> Spielzeit.</p>
+    <p class="lead">Geschafft! Für jede Lektion gibt es <strong>5 Minuten</strong> Spielzeit.</p>
     <div id="spiel1"></div>
   </section>
 
@@ -366,7 +366,7 @@ document.addEventListener("DOMContentLoaded", () => {
         hint: (c) => (getippt(c, "C5") ? T(ZELLEN) : T("Der Radius ist die halbe Breite: <code>=C2/2</code>")) },
       { cell: "C6", q: "Wie groß ist die Grundfläche vom Kegel?", want: mitZellen("C6", kreis), fehler: wort,
         hint: (c, x) => (pi314(c, "C6") ? T("3,14 ist nur gerundet. Nimm <code>PI()</code>, das ist genauer.")
-          : nah(x, Math.PI * w(c, "C2")) ? T("Hoch 2 heißt: C5 mal C5, nicht mal 2.")
+          : nah(x, Math.PI * w(c, "C2")) ? T("Das ist noch nicht die Fläche. Rechne Pi mal C5 mal C5.")
           : getippt(c, "C6") ? T(ZELLEN)
           : nah(x, kreis(c) * 4) ? T("Das ist 4-mal zu groß. Nimm den Radius aus C5, nicht die Breite.")
           : T("Pi mal Radius hoch 2: <code>=PI()*C5^2</code>")) },
@@ -450,10 +450,10 @@ document.addEventListener("DOMContentLoaded", () => {
       options: ["50 cm in 0,5 m umrechnen", "2 mal 1 mal 50 rechnen", "alles durch 3 teilen"], right: 0,
       why: "Alle Maße brauchen die gleiche Einheit.",
       miss: [null, "So mischst du m und cm. Das Ergebnis stimmt nicht.", "Das Becken ist nicht spitz."] },
-    { q: "Ein Zelt sieht vorn und hinten wie das gleiche Dreieck aus. Was ist seine Grundfläche?",
+    { q: "Ein Zelt sieht vorn und hinten wie das gleiche Dreieck aus. Für das Volumen rechnest du Grundfläche mal Höhe. Welche Fläche nimmst du als Grundfläche?",
       options: ["das Dreieck vorn", "der Boden, auf dem du liegst", "das ganze Dach"], right: 0,
       why: "Das Zelt ist ein liegendes Prisma. Das Dreieck ist vorn und hinten gleich groß.",
-      miss: [null, "Nach oben wird das Zelt schmaler. Such die Fläche, die überall gleich bleibt.", "Das Dach ist schräg und liegt außen herum."] },
+      miss: [null, "Das Zelt steht darauf. Aber nach oben wird es schmaler. Such die Fläche, die überall gleich bleibt.", "Das Dach ist schräg und liegt außen herum."] },
   ];
   kurzCheck(document.getElementById("quiz"), fragen, { onDone: () => Register.done("check") });
   Spiel(document.getElementById("spiel1"), { key: "m05", minuten: 5, nachfuellen: "check", after: "ueben", fragen });

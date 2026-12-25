@@ -23,19 +23,19 @@
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="stylesheet" href="../assets/kurs.css?v=6194ecf799">
-<link rel="stylesheet" href="../assets/bausteine.css?v=55753a39aa">
+<link rel="stylesheet" href="../assets/bausteine.css?v=1f42610f18">
 <script src="../assets/i18n.js?v=86a573a20b" data-page="wik-19-datum" data-langs="de,en,uk,ar,ru,tr,fa,ro,sq,pl,vi,fr,es,bs"></script>
-<script src="../assets/kurs.js?v=a069fee970"></script>
-<script src="../assets/minicalc.js?v=f83ea4fcf3" defer></script>
-<script src="../assets/fragen.js?v=1e4289aa23" defer></script>
-<script src="../assets/wdh.js?v=cf81cfa0bf" defer></script>
-<script src="../assets/bausteine.js?v=313e0c3830" defer></script>
-<script src="../assets/register.js?v=851ec0bb51" defer></script>
+<script src="../assets/kurs.js?v=a328b4052c"></script>
+<script src="../assets/minicalc.js?v=4098fea751" defer></script>
+<script src="../assets/fragen.js?v=f8c6ba8d3f" defer></script>
+<script src="../assets/wdh.js?v=c00317caf8" defer></script>
+<script src="../assets/bausteine.js?v=0591025c46" defer></script>
+<script src="../assets/register.js?v=85cdad4db0" defer></script>
 <script src="../assets/anim.js?v=7348d88fa2" defer></script>
-<script src="../assets/spiel.js?v=346af569e8" defer></script>
-<script src="../assets/spiel-schiffe.js?v=fc42d4c791" defer></script>
-<script src="../assets/spiel-sudoku.js?v=914fc420a2" defer></script>
-<script src="../assets/spiel-verschmelzen.js?v=453e41a8ed" defer></script>
+<script src="../assets/spiel.js?v=fe2328845f" defer></script>
+<script src="../assets/spiel-schiffe.js?v=49bdb45bca" defer></script>
+<script src="../assets/spiel-sudoku.js?v=67fb0d6351" defer></script>
+<script src="../assets/spiel-verschmelzen.js?v=6cbed176fa" defer></script>
 </head>
 <body>
 
@@ -229,7 +229,7 @@
   <!-- ★ · Minispiel: geht erst auf, wenn Kurz-Check und alle Pflichtaufgaben erledigt sind (register.js) -->
   <section class="card spiel-block sp-zu" id="spiel">
     <h2><span class="step-no">★</span> Minispiel <span class="chip">5 Min</span></h2>
-    <p class="lead">Geschafft! Du hast <strong>5 Minuten</strong> Spielzeit.</p>
+    <p class="lead">Geschafft! Für jede Lektion gibt es <strong>5 Minuten</strong> Spielzeit.</p>
     <div id="spiel1"></div>
   </section>
 
@@ -324,8 +324,8 @@ document.addEventListener("DOMContentLoaded", () => {
   let abfahrt = HEUTE + 45;
   while (abfahrt % 7 !== 2) abfahrt += 1;            // Calc-Zahl mod 7: 2 = Montag
   const weg = "Hier fehlt das <code>$</code>: Beim Ziehen ist B1 nach unten gerutscht. Klick C4 an, schreib <code>$B$1</code> und zieh noch einmal.";
-  const tage = (r, q) => ({ cell: "C" + r, q, want: (c) => c.get("B" + r) - HEUTE,
-    fehler: (c, code) => (code === "#WERT!" ? T(weg) : null),
+  const tage = (r, q) => ({ cell: "C" + r, q, nurZellen: true, want: (c) => c.get("B" + r) - HEUTE,
+    fehler: (c, code) => (code === "#WERT!" ? T(r > 4 ? weg : "Eine Zelle in deiner Formel enthält Text. Der Termin steht in Spalte B, heute steht in B1.") : null),
     hint: (c, v) => {
       if (typeof c.get("B1") !== "number") return T("Zuerst braucht B1 das Datum von heute: <code>=HEUTE()</code>");
       if (v === HEUTE - c.get("B" + r)) return T("Andersherum: Das spätere Datum steht vorn, dann kommt minus heute.");
@@ -379,8 +379,8 @@ document.addEventListener("DOMContentLoaded", () => {
       options: ["eine Zahl", "ein Text", "eine Formel"], right: 0,
       why: "Calc zählt die Tage. Darum kann man mit einem Datum rechnen.",
       miss: [null, "Mit Text könnte Calc nicht rechnen.", "Eine Formel fängt immer mit = an."] },
-    { q: "In B1 steht <code>=HEUTE()</code>. Du öffnest die Datei morgen wieder. Was zeigt B1?",
-      options: ["das Datum von morgen", "das Datum von heute", "nichts"], right: 0,
+    { q: "Am 10. Mai tippst du in B1 <code>=HEUTE()</code>. Am 11. Mai öffnest du die Datei wieder. Was zeigt B1?",
+      options: ["den 11. Mai", "den 10. Mai", "nichts"], right: 0,
       why: "HEUTE() nimmt immer den Tag, an dem die Datei offen ist.",
       miss: [null, "So wäre es, wenn du das Datum tippst.", "Eine Formel verschwindet nicht."] },
     { q: "In B2 steht der Tag, an dem ein Paket kam. Welche Formel zeigt den letzten Tag der Frist von 14 Tagen?",
@@ -442,7 +442,7 @@ document.addEventListener("DOMContentLoaded", () => {
       q: "In A2 steht der Kontostand. Ist er kleiner als 0, soll in B2 <strong>Minus</strong> stehen, sonst <strong>ok</strong>.",
       table: { cols: 2, rows: 2, cells: { A1: "Konto", B1: "Status", A2: -5 }, styles: { A1: "head", B1: "head", A2: "fix" }, formats: { A2: "eur" } },
       cell: "B2", solution: "=WENN(A2<0;\"Minus\";\"ok\")",
-      check: Wdh.checks.wenn({ cell: "A2", at: "B2", cases: [[-5, "Minus"], [20, "ok"], [0, "ok"]], edge: [0, "Bei genau 0 € ist das Konto noch nicht im Minus. Nimm <code>&lt;</code> ohne =."] }),
+      check: Wdh.checks.wenn({ cell: "A2", at: "B2", cases: [[-5, "Minus"], [20, "ok"], [0, "ok"]], edge: [0, "Bei genau 0 € ist das Konto noch nicht im Minus. Prüf dein Zeichen: Was passiert bei 0?"] }),
       why: "<code>=WENN(A2&lt;0;\"Minus\";\"ok\")</code> – Frage; Dann; Sonst." },
     { type: "wahl", from: "aus Klasse 9", href: "../k9/05-wenn-grenzen.html",
       q: "Ein Film ist ab 12 Jahren. Das Alter steht in A2. Deniz ist genau 12. Mit welcher Frage darf er rein?",

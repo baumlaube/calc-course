@@ -246,7 +246,7 @@
     const PFEIL = { ArrowUp: "hoch", ArrowDown: "runter", ArrowLeft: "links", ArrowRight: "rechts" };
     on(brett, "keydown", (ev) => { if (PFEIL[ev.key]) { ev.preventDefault(); zug(PFEIL[ev.key]); } });
     on(brett, "click", () => brett.focus({ preventScroll: true }));
-    on(pfeile, "click", (ev) => { const b = ev.target.closest(".vs-pfeil"); if (b) zug(b.dataset.r); });
+    on(pfeile, "click", (ev) => { const b = ev.target.closest(".vs-pfeil"); if (b) { zug(b.dataset.r); if (!brett.hidden) brett.focus({ preventScroll: true }); } });
     let wisch = null;
     on(brett, "pointerdown", (ev) => { wisch = { x: ev.clientX, y: ev.clientY }; });
     on(brett, "pointerup", (ev) => {

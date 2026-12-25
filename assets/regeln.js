@@ -13,10 +13,10 @@
 
   // „30“ → Zahl, „"nein"“ → Text (wie im Calc-Dialog: Text in Anführungszeichen)
   function parseVal(s) {
-    s = String(s ?? "").trim();
+    s = String(s ?? "").trim().replace(/[„“”]/g, '"');   // Handys tippen „…“
     const m = /^"(.*)"$/.exec(s);
     if (m) return m[1];
-    if (/^\$?[A-Za-z]\$?\d+$/.test(s)) return { ref: s.toUpperCase() };   // Zelle wie $B$2
+    if (/^=?\$?[A-Za-z]\$?\d+$/.test(s)) return { ref: s.replace("=", "").toUpperCase() };   // Zelle wie $B$2
     if (/^-?\d+(?:,\d+)?\s*%$/.test(s)) return parseFloat(s.replace(",", ".")) / 100;
     if (/^-?\d+(?:[.,]\d+)?$/.test(s)) return parseFloat(s.replace(",", "."));
     return s === "" ? null : { bad: s };   // Text ohne Anführungszeichen

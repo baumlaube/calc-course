@@ -24,16 +24,16 @@
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="stylesheet" href="../assets/kurs.css?v=6194ecf799">
 <script src="../assets/i18n.js?v=86a573a20b" data-page="wik-10-werkzeugkiste-8" data-langs="de,en,uk,ar,ru,tr,fa,ro,sq,pl,vi,fr,es,bs"></script>
-<script src="../assets/kurs.js?v=a069fee970"></script>
-<script src="../assets/minicalc.js?v=f83ea4fcf3" defer></script>
+<script src="../assets/kurs.js?v=a328b4052c"></script>
+<script src="../assets/minicalc.js?v=4098fea751" defer></script>
 <script src="../assets/minichart.js?v=28363586ed" defer></script>
-<script src="../assets/wdh.js?v=cf81cfa0bf" defer></script>
-<script src="../assets/register.js?v=851ec0bb51" defer></script>
+<script src="../assets/wdh.js?v=c00317caf8" defer></script>
+<script src="../assets/register.js?v=85cdad4db0" defer></script>
 <script src="../assets/anim.js?v=7348d88fa2" defer></script>
-<script src="../assets/spiel.js?v=346af569e8" defer></script>
-<script src="../assets/spiel-schiffe.js?v=fc42d4c791" defer></script>
-<script src="../assets/spiel-sudoku.js?v=914fc420a2" defer></script>
-<script src="../assets/spiel-verschmelzen.js?v=453e41a8ed" defer></script>
+<script src="../assets/spiel.js?v=fe2328845f" defer></script>
+<script src="../assets/spiel-schiffe.js?v=49bdb45bca" defer></script>
+<script src="../assets/spiel-sudoku.js?v=67fb0d6351" defer></script>
+<script src="../assets/spiel-verschmelzen.js?v=6cbed176fa" defer></script>
 </head>
 <body>
 
@@ -205,7 +205,7 @@
   <!-- ★ · Minispiel: geht erst auf, wenn Kurz-Check und alle Pflichtaufgaben erledigt sind (register.js) -->
   <section class="card spiel-block sp-zu" id="spiel">
     <h2><span class="step-no">★</span> Minispiel <span class="chip">5 Min</span></h2>
-    <p class="lead">Geschafft! Du hast <strong>5 Minuten</strong> Spielzeit.</p>
+    <p class="lead">Geschafft! Für jede Lektion gibt es <strong>5 Minuten</strong> Spielzeit.</p>
     <div id="spiel1"></div>
   </section>
 
@@ -321,7 +321,7 @@ document.addEventListener("DOMContentLoaded", () => {
       options: ["<code>=SUMME(E4:E9)</code>", "<code>=SUMME(E4;E9)</code>", "<code>=MAX(E4:E9)</code>"],
       miss: [null, "Mit ; nimmt Calc nur E4 und E9. „bis“ ist der Doppelpunkt.", "MAX sucht den größten Wert. Zusammenzählen macht SUMME."],
       done: "Ein ganzer Bereich: <code>=SUMME(E4:E9)</code> – der Doppelpunkt heißt „bis“." },
-    { q: "An welchem Tag hat der Kiosk am meisten eingenommen? Die Einnahmen stehen in B2 bis B6.", ok: "funktion",
+    { q: "Wie viel hat der Kiosk am besten Tag eingenommen? Der Betrag soll in einer Zelle stehen. Die Einnahmen stehen in B2 bis B6.", ok: "funktion",
       falsch: { diagramm: { why: "Im Diagramm siehst du es auch – aber der Auftrag will den Betrag in einer Zelle." } },
       options: ["<code>=MAX(B2:B6)</code>", "<code>=MIN(B2:B6)</code>", "<code>=MITTELWERT(B2:B6)</code>"],
       miss: [null, "MIN sucht den kleinsten Wert – den schwächsten Tag.", "MITTELWERT rechnet den Durchschnitt aus."],
@@ -341,7 +341,7 @@ document.addEventListener("DOMContentLoaded", () => {
       options: ["<code>0,7</code>", "<code>0.70</code>", "<code>0,70 Euro</code>"],
       miss: [null, "Mit Punkt ist es für Calc Text. Damit rechnet es nicht.", "Mit einem Wort wird es Text. Das € kommt über das Format."],
       done: "Nur die Zahl, mit Komma. Als Währung formatiert zeigt Calc 0,70 €." },
-    { q: "Die Klasse will sehen: Wie haben sich die Einnahmen von Montag bis Freitag entwickelt?", ok: "diagramm",
+    { q: "Die Klasse will sehen: Wie haben sich die Einnahmen von Montag bis Freitag entwickelt? Nimm das Diagramm, das am besten passt.", ok: "diagramm",
       falsch: { funktion: { why: "Eine Funktion gibt eine Zahl. Der Auftrag will etwas zum Sehen." } },
       options: ["Linie", "Kreis", "Säule"],
       miss: [null, "Ein Kreis zeigt Anteile von einem Ganzen. Fünf Tage nacheinander sind ein Verlauf.", "Säulen vergleichen. Für einen Verlauf über die Zeit ist die Linie besser."],
@@ -432,7 +432,7 @@ document.addEventListener("DOMContentLoaded", () => {
       options: ["<code>=SUMME(E4:E9)</code>", "<code>=SUMME(E4;E9)</code>", "<code>=SUMME(E4-E9)</code>"], right: 0,
       why: "Der Doppelpunkt heißt „bis“: E4, E5, E6, E7, E8, E9.",
       miss: [null, "Mit ; nimmt Calc nur E4 und E9.", "Minus rechnet E4 − E9. Das ist kein Bereich."] },
-    { q: "Welche Funktion findet den <strong>schwächsten</strong> Tag?",
+    { q: "Welche Funktion zeigt, wie viel am <strong>schwächsten</strong> Tag eingenommen wurde?",
       options: ["<code>MIN</code>", "<code>MAX</code>", "<code>MITTELWERT</code>"], right: 0,
       why: "MIN sucht den kleinsten Wert.",
       miss: [null, "MAX sucht den größten Wert – den besten Tag.", "MITTELWERT rechnet den Durchschnitt."] },
@@ -452,8 +452,8 @@ document.addEventListener("DOMContentLoaded", () => {
       options: ["B1 ist beim Ziehen zu B2 gerutscht – B2 ist leer", "Apfelschorle ist zu billig", "Spalte C ist zu schmal"], right: 0,
       why: "Ohne $ rutscht B1 mit. In B2 steht nichts, also rechnet Calc mal 0.",
       miss: [null, "Der Preis spielt in dieser Formel keine Rolle.", "Ist eine Spalte zu schmal, zeigt Calc ###."] },
-    { q: "In C6 steht <code>#WERT!</code>. In D6 steht <code>0.55</code>. Was tust du?",
-      options: ["In D6 <code>0,55</code> mit Komma tippen", "Die Formel in C6 löschen", "Spalte C breiter ziehen"], right: 0,
+    { q: "In E6 steht <code>=C6*D6</code>. Calc zeigt <code>#WERT!</code>. In D6 steht <code>0.55</code>. Was tust du?",
+      options: ["In D6 <code>0,55</code> mit Komma tippen", "Die Formel in E6 löschen", "Spalte E breiter ziehen"], right: 0,
       why: "0.55 mit Punkt ist Text. Mit Text kann Calc nicht rechnen.",
       miss: [null, "Die Formel ist nicht schuld. Die Ursache steckt in D6.", "Bei ### hilft breiter ziehen. #WERT! heißt: Text in der Rechnung."] },
     { q: "In C7 steht <code>=B7*5</code>. Am Freitag ist Feiertag, B1 wird 4. Was passiert in C7?",
@@ -527,7 +527,7 @@ document.addEventListener("DOMContentLoaded", () => {
       cell: "C3", solution: "=B3*$B$1", check: Wdh.checks.dollar({ fix: "B1", move: "B3", value: 200 }),
       why: "<code>=B3*$B$1</code> – B3 wandert beim Ziehen mit, B1 bleibt fest." },
     { type: "wahl", href: "../k8/06-diagramme.html", title: "6 · Diagramme",
-      q: "Jonas will zeigen, wie die Einnahmen von Montag bis Freitag steigen und fallen. Welches Diagramm passt?",
+      q: "Jonas will zeigen, wie die Einnahmen von Montag bis Freitag steigen und fallen. Welches Diagramm passt am besten?",
       options: ["Linie", "Kreis", "Säule"], right: 0,
       why: "Montag bis Freitag ist ein Verlauf über die Zeit. Den zeigt die Linie.",
       miss: [null, "Ein Kreis zeigt Anteile von einem Ganzen. Hier geht es um einen Verlauf.", "Säulen vergleichen einzelne Werte. Für einen Verlauf über die Zeit ist die Linie besser."] },

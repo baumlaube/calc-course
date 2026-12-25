@@ -24,15 +24,15 @@
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="stylesheet" href="../assets/kurs.css?v=6194ecf799">
 <script src="../assets/i18n.js?v=86a573a20b" data-page="wik-07-formular-blattschutz" data-langs="de,en,uk,ar,ru,tr,fa,ro,sq,pl,vi,fr,es,bs"></script>
-<script src="../assets/kurs.js?v=a069fee970"></script>
-<script src="../assets/minicalc.js?v=f83ea4fcf3" defer></script>
-<script src="../assets/wdh.js?v=cf81cfa0bf" defer></script>
-<script src="../assets/register.js?v=851ec0bb51" defer></script>
+<script src="../assets/kurs.js?v=a328b4052c"></script>
+<script src="../assets/minicalc.js?v=4098fea751" defer></script>
+<script src="../assets/wdh.js?v=c00317caf8" defer></script>
+<script src="../assets/register.js?v=85cdad4db0" defer></script>
 <script src="../assets/anim.js?v=7348d88fa2" defer></script>
-<script src="../assets/spiel.js?v=346af569e8" defer></script>
-<script src="../assets/spiel-schiffe.js?v=fc42d4c791" defer></script>
-<script src="../assets/spiel-sudoku.js?v=914fc420a2" defer></script>
-<script src="../assets/spiel-verschmelzen.js?v=453e41a8ed" defer></script>
+<script src="../assets/spiel.js?v=fe2328845f" defer></script>
+<script src="../assets/spiel-schiffe.js?v=49bdb45bca" defer></script>
+<script src="../assets/spiel-sudoku.js?v=67fb0d6351" defer></script>
+<script src="../assets/spiel-verschmelzen.js?v=6cbed176fa" defer></script>
 </head>
 <body>
 
@@ -213,7 +213,7 @@
   <!-- ★ · Minispiel: geht erst auf, wenn Kurz-Check und alle Pflichtaufgaben erledigt sind (register.js) -->
   <section class="card spiel-block sp-zu" id="spiel">
     <h2><span class="step-no">★</span> Minispiel <span class="chip">5 Min</span></h2>
-    <p class="lead">Geschafft! Du hast <strong>5 Minuten</strong> Spielzeit.</p>
+    <p class="lead">Geschafft! Für jede Lektion gibt es <strong>5 Minuten</strong> Spielzeit.</p>
     <div id="spiel1"></div>
   </section>
 
@@ -510,7 +510,7 @@ document.addEventListener("DOMContentLoaded", () => {
       table: { cols: 2, rows: 4, cells: { A1: "Huber", B1: 430, A2: "Kaya", B2: 300, A4: "Günstiger" },
         styles: { A4: "label" }, formats: { B1: "eur", B2: "eur" } },
       cell: "B4", solution: "=WENN(B1<B2;\"Huber\";\"Kaya\")",
-      check: Wdh.checks.wenn({ cell: "B1", at: "B4", cases: [[430, "Kaya"], [200, "Huber"]] }),
+      check: Wdh.checks.wenn({ cell: "B1", at: "B4", refs: ["B1", "B2"], cases: [[430, "Kaya"], [200, "Huber"], [300, "Kaya"]], edge: [300, "Kosten beide gleich viel, ist Huber nicht kleiner. „kleiner als“ heißt <code>&lt;</code>."] }),
       why: "<code>=WENN(B1&lt;B2;\"Huber\";\"Kaya\")</code> – Text steht in Anführungszeichen." },
     { type: "wahl", from: "aus Klasse 8", href: "../k8/05-absolute-bezuege.html",
       q: "Die Kilometer stehen in B1. In D5 steht <code>=B5+C5*B1</code>. Du ziehst D5 nach unten. Was steht in D6?",

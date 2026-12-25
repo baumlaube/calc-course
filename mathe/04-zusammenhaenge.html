@@ -23,20 +23,20 @@
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="stylesheet" href="../assets/kurs.css?v=6194ecf799">
-<link rel="stylesheet" href="../assets/bausteine.css?v=55753a39aa">
+<link rel="stylesheet" href="../assets/bausteine.css?v=1f42610f18">
 <script src="../assets/i18n.js?v=86a573a20b" data-page="mathe-04-zusammenhaenge" data-langs="de,en,uk,ar,ru,tr,fa,ro,sq,pl,vi,fr,es,bs"></script>
-<script src="../assets/kurs.js?v=a069fee970"></script>
-<script src="../assets/minicalc.js?v=f83ea4fcf3" defer></script>
+<script src="../assets/kurs.js?v=a328b4052c"></script>
+<script src="../assets/minicalc.js?v=4098fea751" defer></script>
 <script src="../assets/minichart.js?v=28363586ed" defer></script>
-<script src="../assets/fragen.js?v=1e4289aa23" defer></script>
-<script src="../assets/wdh.js?v=cf81cfa0bf" defer></script>
-<script src="../assets/bausteine.js?v=313e0c3830" defer></script>
-<script src="../assets/register.js?v=851ec0bb51" defer></script>
+<script src="../assets/fragen.js?v=f8c6ba8d3f" defer></script>
+<script src="../assets/wdh.js?v=c00317caf8" defer></script>
+<script src="../assets/bausteine.js?v=0591025c46" defer></script>
+<script src="../assets/register.js?v=85cdad4db0" defer></script>
 <script src="../assets/anim.js?v=7348d88fa2" defer></script>
-<script src="../assets/spiel.js?v=346af569e8" defer></script>
-<script src="../assets/spiel-schiffe.js?v=fc42d4c791" defer></script>
-<script src="../assets/spiel-sudoku.js?v=914fc420a2" defer></script>
-<script src="../assets/spiel-verschmelzen.js?v=453e41a8ed" defer></script>
+<script src="../assets/spiel.js?v=fe2328845f" defer></script>
+<script src="../assets/spiel-schiffe.js?v=49bdb45bca" defer></script>
+<script src="../assets/spiel-sudoku.js?v=67fb0d6351" defer></script>
+<script src="../assets/spiel-verschmelzen.js?v=6cbed176fa" defer></script>
 </head>
 <body>
 
@@ -115,7 +115,7 @@
         <thead><tr><th>Das siehst du</th><th>Das ist passiert</th><th>So wird es richtig</th></tr></thead>
         <tbody>
           <tr><td>✘ Mit Karte kosten 10 Besuche 220 €.</td><td>Du hast die Karte für jeden Besuch neu bezahlt.</td><td>Lass die Klammer weg. Die Karte zählt nur einmal.</td></tr>
-          <tr><td>✘ Ab der 2. Zeile steht 0 €.</td><td>Der Preis ist beim Ziehen weggerutscht.</td><td>Halt ihn fest: <code>$B$3</code></td></tr>
+          <tr><td>✘ In der 2. Zeile steht 0 €. Darunter steht <code>#WERT!</code></td><td>Der Preis ist beim Ziehen weggerutscht.</td><td>Halt ihn fest: <code>$B$3</code></td></tr>
           <tr><td>✘ Im Diagramm ist eine Linie zu viel.</td><td>Beim Typ Linie zeichnet Calc auch die Spalte Besuche als Linie.</td><td>Nimm den Typ XY.</td></tr>
           <tr><td>✘ Du schaust nur auf eine Zeile und entscheidest.</td><td>Bei anderen Mengen kann es anders sein.</td><td>Schau, wo sich die Linien kreuzen.</td></tr>
         </tbody>
@@ -209,7 +209,7 @@
   <!-- ★ · Minispiel: geht erst auf, wenn Kurz-Check und alle Pflichtaufgaben erledigt sind (register.js) -->
   <section class="card spiel-block sp-zu" id="spiel">
     <h2><span class="step-no">★</span> Minispiel <span class="chip">5 Min</span></h2>
-    <p class="lead">Geschafft! Du hast <strong>5 Minuten</strong> Spielzeit.</p>
+    <p class="lead">Geschafft! Für jede Lektion gibt es <strong>5 Minuten</strong> Spielzeit.</p>
     <div id="spiel1"></div>
   </section>
 
@@ -382,7 +382,7 @@ document.addEventListener("DOMContentLoaded", () => {
       options: ["14 €", "30 €", "10 €"], right: 0,
       why: "5 mal 2 € sind 10 €. Dazu kommen einmal 4 €.",
       miss: [null, "Den Grundpreis zahlst du nur einmal, nicht für jeden Kilometer.", "Hier fehlt der Grundpreis."] },
-    { q: "Der Grundpreis steht in C2, der Preis pro Stück in C3, die Menge in A6. Welche Formel kannst du nach unten ziehen?",
+    { q: "Der Grundpreis steht in C2, der Preis pro Stück in C3, die Menge in A6. Du ziehst die Formel nach unten. Welche rechnet dann in jeder Zeile richtig?",
       options: ["<code>=$C$2+A6*$C$3</code>", "<code>=C2+A6*C3</code>", "<code>=($C$2+$C$3)*A6</code>"], right: 0,
       why: "C2 und C3 bleiben fest. A6 wandert mit.",
       miss: [null, "Ohne $ rutschen C2 und C3 beim Ziehen weg.", "So zahlst du den Grundpreis für jedes Stück."] },
@@ -414,12 +414,12 @@ document.addEventListener("DOMContentLoaded", () => {
       options: ["eine Flat", "ein Tarif ohne Grundpreis", "ein Tarif, der immer billiger wird"], right: 0,
       why: "Bei einer Flat zahlst du immer gleich viel.",
       miss: [null, "Ohne Grundpreis beginnt die Linie bei 0 und steigt.", "Dann würde die Linie fallen."] },
-    { q: "Firma A und Firma B kosten bei 12 T-Shirts gleich viel. A hat keinen Grundpreis. Du brauchst 30 T-Shirts. Welche Firma ist billiger?",
+    { q: "Firma A hat keinen Grundpreis, Firma B hat einen. Bei 12 T-Shirts kosten beide gleich viel. Du brauchst 30 T-Shirts. Welche Firma ist billiger?",
       options: ["Firma B", "Firma A", "beide gleich"], right: 0,
       why: "Nach der Kreuzung ist die Firma mit dem Grundpreis billiger. Bei ihr kostet jedes Stück weniger.",
       miss: [null, "Firma A ist nur bei weniger als 12 T-Shirts billiger.", "Gleich viel kosten sie nur bei 12 T-Shirts."] },
-    { q: "Der Grundpreis von Firma B wird höher. Was passiert mit der Kreuzung?",
-      options: ["Sie kommt erst bei einer größeren Menge.", "Sie bleibt, wo sie ist.", "Sie kommt schon bei einer kleineren Menge."], right: 0,
+    { q: "Firma A hat keinen Grundpreis. Firma B hat einen, dafür kostet jedes Stück weniger. Jetzt wird der Grundpreis von B höher. Wo kreuzen sich die Linien dann?",
+      options: ["bei einer größeren Menge", "an der gleichen Stelle", "bei einer kleineren Menge"], right: 0,
       why: "Du musst mehr kaufen, bis du den höheren Grundpreis wieder gespart hast.",
       miss: [null, "Die ganze Linie von B rutscht nach oben.", "Ein höherer Grundpreis lohnt sich später, nicht früher."] },
   ];

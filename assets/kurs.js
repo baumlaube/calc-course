@@ -236,7 +236,7 @@
       p.innerHTML = T(`${r} von ${n} richtig. Du brauchst ${need}.`);
       const tipp = document.createElement("p");
       tipp.className = "note";
-      tipp.textContent = T("Schau in den Reitern davor noch einmal nach. Die neue Runde hat andere Fragen.");
+      tipp.textContent = T("Schau in den Reitern davor noch einmal nach. In der neuen Runde sind die Fragen neu gemischt. Manche kommen wieder.");
       const row = document.createElement("div");
       row.className = "btn-row";
       const neu = document.createElement("button");

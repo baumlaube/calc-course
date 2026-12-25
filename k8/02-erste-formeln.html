@@ -24,15 +24,15 @@
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="stylesheet" href="../assets/kurs.css?v=6194ecf799">
 <script src="../assets/i18n.js?v=86a573a20b" data-page="k8-02-erste-formeln" data-langs="de,en,uk,ar,ru,tr,fa,ro,sq,pl,vi,fr,es,bs"></script>
-<script src="../assets/kurs.js?v=a069fee970"></script>
-<script src="../assets/minicalc.js?v=f83ea4fcf3" defer></script>
-<script src="../assets/register.js?v=851ec0bb51" defer></script>
+<script src="../assets/kurs.js?v=a328b4052c"></script>
+<script src="../assets/minicalc.js?v=4098fea751" defer></script>
+<script src="../assets/register.js?v=85cdad4db0" defer></script>
 <script src="../assets/anim.js?v=7348d88fa2" defer></script>
-<script src="../assets/spiel.js?v=346af569e8" defer></script>
-<script src="../assets/spiel-schiffe.js?v=fc42d4c791" defer></script>
-<script src="../assets/spiel-sudoku.js?v=914fc420a2" defer></script>
-<script src="../assets/spiel-verschmelzen.js?v=453e41a8ed" defer></script>
-<script src="../assets/wdh.js?v=cf81cfa0bf" defer></script>
+<script src="../assets/spiel.js?v=fe2328845f" defer></script>
+<script src="../assets/spiel-schiffe.js?v=49bdb45bca" defer></script>
+<script src="../assets/spiel-sudoku.js?v=67fb0d6351" defer></script>
+<script src="../assets/spiel-verschmelzen.js?v=6cbed176fa" defer></script>
+<script src="../assets/wdh.js?v=c00317caf8" defer></script>
 </head>
 <body>
 
@@ -251,7 +251,7 @@
   <!-- ★ · Minispiel: geht erst auf, wenn Kurz-Check und alle Pflichtaufgaben erledigt sind (register.js) -->
   <section class="card spiel-block sp-zu" id="spiel">
     <h2><span class="step-no">★</span> Minispiel <span class="chip">5 Min</span></h2>
-    <p class="lead">Geschafft! Du hast <strong>5 Minuten</strong> Spielzeit.</p>
+    <p class="lead">Geschafft! Für jede Lektion gibt es <strong>5 Minuten</strong> Spielzeit.</p>
     <div id="spiel1"></div>
   </section>
 
@@ -364,7 +364,7 @@ document.addEventListener("DOMContentLoaded", () => {
       ? `In ${cell} steht Text, keine Formel. Eine Formel beginnt mit <code>=</code>.`
       : `In ${cell} steht nur eine getippte Zahl. Was passiert, wenn sich ein Preis ändert? Beginne mit <code>=</code>.` };
     const v = c.get(cell);
-    if (v instanceof MiniCalc.CalcError && v.code === "#WERT!") return { ok: false, msg: `${cell} zeigt <strong>#WERT!</strong>: Calc soll mit Text rechnen. Steht in einer Zelle ein Wort, z. B. „2 Euro“? Dann nur die Zahl tippen.` };
+    if (v instanceof MiniCalc.CalcError && v.code === "#WERT!") return { ok: false, msg: `${cell} zeigt <strong>#WERT!</strong>: In deiner Formel ist eine Zelle mit einem Wort. Prüfe, ob du die richtigen Zellen angeklickt hast.` };
     if (v instanceof MiniCalc.CalcError) return { ok: false, msg: `In ${cell} steht der Fehler <strong>${v.code}</strong>. Prüfe die Schreibweise.` };
     if (onlyNumbers(raw)) return { ok: false, msg: `In deiner Formel in ${cell} steht eine <strong>Zahl</strong>. Klick lieber die Zellen an, dann rechnet Calc bei Änderungen neu.` };
     if (!near(v, want)) return { ok: false, msg: hintWrong };
@@ -373,7 +373,7 @@ document.addEventListener("DOMContentLoaded", () => {
   calc2.on((c, src) => {
     if (src === "reset") return;
     if (stage === 3 && typeof c.get("C2") !== "number" && c.getRaw("C2")) {
-      feedback(fb2, "D2 zeigt <strong>#WERT!</strong>: In C2 steht jetzt Text, z. B. mit € oder Euro. Mit Text kann Calc nicht rechnen. Tippe nur die Zahl <code>2</code> – das € kommt vom Format.", "hint");
+      feedback(fb2, "D2 zeigt <strong>#WERT!</strong>: In C2 steht jetzt Text, z. B. mit dem Wort Euro. Mit Text kann Calc nicht rechnen. Tippe nur die Zahl <code>2</code> – das € kommt vom Format.", "hint");
       return;
     }
     if (stage === 3 && c.sel === "C2") {
@@ -382,6 +382,8 @@ document.addEventListener("DOMContentLoaded", () => {
     }
     const d2 = check(c, "D2", c.get("B2") * c.get("C2"), "D2 stimmt noch nicht. Gesucht: Anzahl (B2) × Preis (C2).");
     if (!d2.ok) { feedback(fb2, d2.msg || "Fang mit D2 an: Anzahl × Preis.", d2.msg ? "hint" : "info"); stage = 0; return; }
+    // 3 + 1,50 ergibt zufällig auch 4,50: mit einem anderen Preis nachrechnen
+    if (!near(MiniCalc.probe(c, { C2: 5 }, "D2"), c.get("B2") * 5)) { feedback(fb2, "4,50 € kommt hier nur zufällig heraus. Gesucht ist Anzahl <strong>mal</strong> Preis. Welches Zeichen ist mal?", "hint"); stage = 0; return; }
     const sum = c.get("D2") + c.get("D3") + c.get("D4");
     const d5 = check(c, "D5", sum, "Die Summe stimmt noch nicht: D2 + D3 + D4.");
     if (!d5.ok) { feedback(fb2, d5.msg || "D2 stimmt. <strong>Noch nicht fertig:</strong> Jetzt D5, die Summe von D2, D3 und D4.", d5.msg ? "hint" : "info"); stage = 1; return; }

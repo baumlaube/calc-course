@@ -23,19 +23,19 @@
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="stylesheet" href="../assets/kurs.css?v=6194ecf799">
-<link rel="stylesheet" href="../assets/bausteine.css?v=55753a39aa">
+<link rel="stylesheet" href="../assets/bausteine.css?v=1f42610f18">
 <script src="../assets/i18n.js?v=86a573a20b" data-page="mathe-03-zinsen" data-langs="de,en,uk,ar,ru,tr,fa,ro,sq,pl,vi,fr,es,bs"></script>
-<script src="../assets/kurs.js?v=a069fee970"></script>
-<script src="../assets/minicalc.js?v=f83ea4fcf3" defer></script>
-<script src="../assets/fragen.js?v=1e4289aa23" defer></script>
-<script src="../assets/wdh.js?v=cf81cfa0bf" defer></script>
-<script src="../assets/bausteine.js?v=313e0c3830" defer></script>
-<script src="../assets/register.js?v=851ec0bb51" defer></script>
+<script src="../assets/kurs.js?v=a328b4052c"></script>
+<script src="../assets/minicalc.js?v=4098fea751" defer></script>
+<script src="../assets/fragen.js?v=f8c6ba8d3f" defer></script>
+<script src="../assets/wdh.js?v=c00317caf8" defer></script>
+<script src="../assets/bausteine.js?v=0591025c46" defer></script>
+<script src="../assets/register.js?v=85cdad4db0" defer></script>
 <script src="../assets/anim.js?v=7348d88fa2" defer></script>
-<script src="../assets/spiel.js?v=346af569e8" defer></script>
-<script src="../assets/spiel-schiffe.js?v=fc42d4c791" defer></script>
-<script src="../assets/spiel-sudoku.js?v=914fc420a2" defer></script>
-<script src="../assets/spiel-verschmelzen.js?v=453e41a8ed" defer></script>
+<script src="../assets/spiel.js?v=fe2328845f" defer></script>
+<script src="../assets/spiel-schiffe.js?v=49bdb45bca" defer></script>
+<script src="../assets/spiel-sudoku.js?v=67fb0d6351" defer></script>
+<script src="../assets/spiel-verschmelzen.js?v=6cbed176fa" defer></script>
 <style>
   .balken { display: flex; max-width: 520px; margin: 6px 0 14px; border-radius: 8px; overflow: hidden; border: 2px solid var(--text); }
   .balken > div { overflow-wrap: anywhere; padding: 10px 6px; text-align: center; font-size: 14px; line-height: 1.25; min-width: 0; }
@@ -121,7 +121,7 @@
       <table class="plain">
         <thead><tr><th>Das siehst du</th><th>Das ist passiert</th><th>So wird es richtig</th></tr></thead>
         <tbody>
-          <tr><td>✘ Ab dem 2. Jahr gibt es 0 € Zinsen.</td><td>Der Zinssatz ist beim Ziehen weggerutscht.</td><td>Halt ihn fest: <code>$B$1</code></td></tr>
+          <tr><td>✘ Im 2. Jahr gibt es 0 € Zinsen. Darunter steht <code>#WERT!</code></td><td>Der Zinssatz ist beim Ziehen weggerutscht.</td><td>Halt ihn fest: <code>$B$1</code></td></tr>
           <tr><td>✘ Die Zinsen sind jedes Jahr gleich.</td><td>Jedes Jahr startet wieder mit dem Startbetrag.</td><td>Nimm das Ende vom Jahr davor.</td></tr>
           <tr><td>✘ Bei 500 € gibt es 2.000 € Zinsen.</td><td>In der Zelle steht 4 statt 4 %. Calc nimmt dann alles mal 4.</td><td>Tipp <code>4%</code>, mit dem Zeichen.</td></tr>
           <tr><td>✘ Es gibt nur 20 Cent Zinsen.</td><td>Du hast noch durch 100 geteilt. Das macht % schon.</td><td>Lass <code>/100</code> weg.</td></tr>
@@ -215,7 +215,7 @@
   <!-- ★ · Minispiel: geht erst auf, wenn Kurz-Check und alle Pflichtaufgaben erledigt sind (register.js) -->
   <section class="card spiel-block sp-zu" id="spiel">
     <h2><span class="step-no">★</span> Minispiel <span class="chip">5 Min</span></h2>
-    <p class="lead">Geschafft! Du hast <strong>5 Minuten</strong> Spielzeit.</p>
+    <p class="lead">Geschafft! Für jede Lektion gibt es <strong>5 Minuten</strong> Spielzeit.</p>
     <div id="spiel1"></div>
   </section>
 
@@ -300,8 +300,8 @@ document.addEventListener("DOMContentLoaded", () => {
 
   /* ---------- 4 · Training, Teil 1: Sparen und Raten ---------- */
   const w = (c, a) => c.get(a);
-  // getippte Zahl statt Zelle?
-  const getippt = (c, cell) => /\d/.test(c.getRaw(cell).toUpperCase().replace(/\$?[A-Z]+\$?\d+/g, ""));
+  // getippte Zahl statt Zelle? 1 und 100 % sind erlaubt, z. B. =B1*(1+B2)
+  const getippt = (c, cell) => /\d/.test(c.getRaw(cell).replace(/\s/g, "").toUpperCase().replace(/\$?[A-Z]+\$?\d+/g, "").replace(/(^|[^\d,.])(100%|1)(?![\d,.])/g, "$1"));
   const ZELLEN = "Tipp keine Zahlen in die Formel. Klick die Zellen in Spalte B an.";
   const nah = (a, b) => typeof a === "number" && Math.abs(a - b) < 0.005;
   const mitZellen = (cell, wert) => (c) => (getippt(c, cell) ? NaN : wert(c));
@@ -316,7 +316,8 @@ document.addEventListener("DOMContentLoaded", () => {
     formats: { B1: "eur", B2: "pct", B3: "eur", B4: "eur", B5: "eur", B7: "eur", B8: "eur", B9: "eur", B11: "eur", B12: "eur" },
     tasks: [
       { cell: "B3", q: "Wie viel Zinsen bekommt Ben im 1. Jahr?", want: mitZellen("B3", zins1),
-        hint: (c, x) => (getippt(c, "B3") ? T(ZELLEN)
+        hint: (c, x) => (/\/100/.test(c.getRaw("B3").replace(/\s/g, "")) ? T("Das Zeichen % teilt schon durch 100. Lass <code>/100</code> weg.")
+          : getippt(c, "B3") ? T(ZELLEN)
           : nah(x, ende1(c)) ? T("Das ist schon das ganze Geld am Ende. Hier sollen nur die Zinsen stehen.")
           : T("Betrag mal Zinssatz: <code>=B1*B2</code>")) },
       { cell: "B4", q: "Wie viel Geld hat Ben am Ende vom 1. Jahr?", want: mitZellen("B4", ende1),
@@ -372,7 +373,7 @@ document.addEventListener("DOMContentLoaded", () => {
       options: ["<code>=D4</code>", "<code>=B4</code>", "<code>=C4</code>"], right: 0,
       why: "Das neue Jahr startet mit dem alten Ende.",
       miss: [null, "In B4 steht der Anfang vom 1. Jahr. Die Zinsen würden fehlen.", "In C4 stehen nur die Zinsen."] },
-    { q: "Der Zinssatz steht in B1. Welche Formel kannst du nach unten ziehen?",
+    { q: "Der Zinssatz steht in B1. Du ziehst die Formel nach unten. Welche rechnet dann in jeder Zeile richtig?",
       options: ["<code>=B4*$B$1</code>", "<code>=B4*B1</code>", "<code>=$B$4*$B$1</code>"], right: 0,
       why: "B1 bleibt fest. B4 wandert mit und wird zu B5, B6 und so weiter.",
       miss: [null, "B1 rutscht beim Ziehen weg.", "So bleibt auch B4 fest. Dann sind die Zinsen jedes Jahr gleich."] },

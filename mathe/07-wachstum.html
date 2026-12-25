@@ -23,20 +23,20 @@
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="stylesheet" href="../assets/kurs.css?v=6194ecf799">
-<link rel="stylesheet" href="../assets/bausteine.css?v=55753a39aa">
+<link rel="stylesheet" href="../assets/bausteine.css?v=1f42610f18">
 <script src="../assets/i18n.js?v=86a573a20b" data-page="mathe-07-wachstum" data-langs="de,en,uk,ar,ru,tr,fa,ro,sq,pl,vi,fr,es,bs"></script>
-<script src="../assets/kurs.js?v=a069fee970"></script>
-<script src="../assets/minicalc.js?v=f83ea4fcf3" defer></script>
+<script src="../assets/kurs.js?v=a328b4052c"></script>
+<script src="../assets/minicalc.js?v=4098fea751" defer></script>
 <script src="../assets/minichart.js?v=28363586ed" defer></script>
-<script src="../assets/fragen.js?v=1e4289aa23" defer></script>
-<script src="../assets/wdh.js?v=cf81cfa0bf" defer></script>
-<script src="../assets/bausteine.js?v=313e0c3830" defer></script>
-<script src="../assets/register.js?v=851ec0bb51" defer></script>
+<script src="../assets/fragen.js?v=f8c6ba8d3f" defer></script>
+<script src="../assets/wdh.js?v=c00317caf8" defer></script>
+<script src="../assets/bausteine.js?v=0591025c46" defer></script>
+<script src="../assets/register.js?v=85cdad4db0" defer></script>
 <script src="../assets/anim.js?v=7348d88fa2" defer></script>
-<script src="../assets/spiel.js?v=346af569e8" defer></script>
-<script src="../assets/spiel-schiffe.js?v=fc42d4c791" defer></script>
-<script src="../assets/spiel-sudoku.js?v=914fc420a2" defer></script>
-<script src="../assets/spiel-verschmelzen.js?v=453e41a8ed" defer></script>
+<script src="../assets/spiel.js?v=fe2328845f" defer></script>
+<script src="../assets/spiel-schiffe.js?v=49bdb45bca" defer></script>
+<script src="../assets/spiel-sudoku.js?v=67fb0d6351" defer></script>
+<script src="../assets/spiel-verschmelzen.js?v=6cbed176fa" defer></script>
 </head>
 <body>
 
@@ -114,7 +114,7 @@
       <table class="plain">
         <thead><tr><th>Das siehst du</th><th>Das ist passiert</th><th>So wird es richtig</th></tr></thead>
         <tbody>
-          <tr><td>✘ Ab der 2. Woche steht 0.</td><td>Der Faktor ist beim Ziehen weggerutscht.</td><td>Halt ihn fest: <code>$B$3</code></td></tr>
+          <tr><td>✘ In der 2. Woche steht 0. Darunter steht <code>#WERT!</code></td><td>Der Faktor ist beim Ziehen weggerutscht.</td><td>Halt ihn fest: <code>$B$3</code></td></tr>
           <tr><td>✘ Es kommen jede Woche genau 20 m² dazu.</td><td>Du nimmst immer 20 % vom Start.</td><td>Nimm die Woche davor mal den Faktor.</td></tr>
           <tr><td>✘ Nach 1 Woche sind es nur 20 m².</td><td>Du hast mal 0,2 gerechnet. Das sind nur die neuen Algen.</td><td>Es fehlt die 1: <code>=1+B2</code></td></tr>
           <tr><td>✘ Nach 4 Wochen steht 480.</td><td>Du hast mal 4 gerechnet statt hoch 4.</td><td>Nimm das Zeichen <code>^</code></td></tr>
@@ -210,7 +210,7 @@
   <!-- ★ · Minispiel: geht erst auf, wenn Kurz-Check und alle Pflichtaufgaben erledigt sind (register.js) -->
   <section class="card spiel-block sp-zu" id="spiel">
     <h2><span class="step-no">★</span> Minispiel <span class="chip">5 Min</span></h2>
-    <p class="lead">Geschafft! Du hast <strong>5 Minuten</strong> Spielzeit.</p>
+    <p class="lead">Geschafft! Für jede Lektion gibt es <strong>5 Minuten</strong> Spielzeit.</p>
     <div id="spiel1"></div>
   </section>
 
@@ -314,7 +314,7 @@ document.addEventListener("DOMContentLoaded", () => {
   /* ---------- 4 · Training, Teil 1: Zwei Dörfer ---------- */
   const w = (c, a) => c.get(a);
   // getippte Zahl statt Zelle? 1 und 100 % sind erlaubt
-  const getippt = (c, cell) => /\d/.test(c.getRaw(cell).toUpperCase().replace(/\$?[A-Z]+\$?\d+/g, "").replace(/(^|[^\d,.])(100%|1)(?![\d,.])/g, "$1"));
+  const getippt = (c, cell) => /\d/.test(c.getRaw(cell).replace(/\s/g, "").toUpperCase().replace(/\$?[A-Z]+\$?\d+/g, "").replace(/(^|[^\d,.])(100%|1)(?![\d,.])/g, "$1"));
   const ZELLEN = "Tipp keine Zahlen in die Formel. Klick die Zellen an.";
   const nah = (a, b) => typeof a === "number" && Math.abs(a - b) < 0.0005;
   const mitZellen = (cell, wert) => (c) => (getippt(c, cell) ? NaN : wert(c));
@@ -338,7 +338,7 @@ document.addEventListener("DOMContentLoaded", () => {
           : T("Von 100 % gehen 4 % weg: <code>=1-C4</code>")) },
       { cell: "B8", q: "Wie viele Einwohner hat Neudorf nach 1 Jahr?", want: mitZellen("B8", (c) => w(c, "B2") * nf(c)),
         hint: (c) => (getippt(c, "B8") ? T(ZELLEN) : T("Einwohner mal Faktor: <code>=B2*B5</code>")) },
-      { cell: "B9", q: "Und nach 10 Jahren? Rechne in einem Schritt, mit hoch.", want: mitZellen("B9", (c) => w(c, "B2") * Math.pow(nf(c), w(c, "A9"))),
+      { cell: "B9", q: "Und nach 10 Jahren? Rechne in einem Schritt, mit hoch. Runden musst du nicht.", want: mitZellen("B9", (c) => w(c, "B2") * Math.pow(nf(c), w(c, "A9"))),
         hint: zehn("B", nf, "Einwohner mal Faktor hoch Jahre: <code>=B2*B5^A9</code>") },
       { cell: "C9", q: "Wie viele Einwohner hat Altdorf nach 10 Jahren?", want: mitZellen("C9", (c) => w(c, "C2") * Math.pow(af(c), w(c, "A9"))),
         hint: zehn("C", af, "Einwohner mal Faktor hoch Jahre: <code>=C2*C5^A9</code>") },
@@ -442,7 +442,7 @@ document.addEventListener("DOMContentLoaded", () => {
     { type: "tippen", from: "aus Mathe",
       q: "3 hoch 4 heißt 3 · 3 · 3 · 3. Rechne das in B3 mit dem Zeichen <code>^</code>. Nimm die Zellen B1 und B2.",
       table: { cols: 2, rows: 3, cells: { A1: "Zahl", B1: 3, A2: "hoch", B2: 4, A3: "Ergebnis" }, styles: { A1: "label", A2: "label", A3: "label" } },
-      cell: "B3", solution: "=B1^B2", check: Wdh.checks.formel({ refs: ["B1", "B2"], value: 81, bad: { "*": "Mal rechnet nur 3 mal 4. Hoch schreibst du mit <code>^</code>." } }),
+      cell: "B3", solution: "=B1^B2", check: Wdh.checks.formel({ refs: ["B1", "B2"], value: 81, bad: { "*": "Hier übst du das Zeichen <code>^</code>. Schreib: erst die Zahl, dann ^, dann hoch wie viel." } }),
       why: "3 · 3 · 3 · 3 sind 81." },
     { type: "wahl", from: "aus Klasse 8", href: "../k8/05-absolute-bezuege.html",
       q: "In B7 steht <code>=B6*$B$3</code>. Du ziehst die Formel eine Zeile nach unten. Was steht dann in B8?",

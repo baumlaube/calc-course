@@ -248,17 +248,29 @@
     return el;
   }
 
+  /** Getippte Zahl lesen: „30.700“, „30 700 €“, „7,50“, „−3“. Punkt vor genau drei Ziffern = Tausenderpunkt,
+   *  außer die Zahl passt mit Dezimalpunkt zur Lösung (0.125). Nicht lesbar → NaN. */
+  function liesZahl(text, richtig) {
+    const roh = String(text).replace(/[\s\u00a0\u202f€%]/g, "").replace(/[−–]/g, "-").replace(/^\+/, "");
+    if (!/^-?(\d+([.,]\d+)*|[.,]\d+)$/.test(roh)) return NaN;
+    if (/^-?\d*\.\d+$/.test(roh) && Number(roh) === richtig) return Number(roh);
+    if (/^-?[1-9]\d{0,2}(\.\d{3})+(,\d+)?$/.test(roh)) return Number(roh.replace(/\./g, "").replace(",", "."));
+    return Number(roh.replace(",", "."));
+  }
+  /** Zahl zeigen wie auf der Seite: 30.700 · 7,5. Vierstellige ohne Einheit bleiben ohne Punkt (könnte eine Jahreszahl sein). */
+  const zeigZahl = (x, einheit) => x.toLocaleString("de-DE", { maximumFractionDigits: 10, useGrouping: Boolean(einheit) || Math.abs(x) >= 10000 });
+
   /** Schätzen: erst festlegen, dann die Wahrheit sehen. Nur die erste Zahl zählt.
    *  opts: { frage, richtig: Zahl, toleranz: 0, min?, max?, einheit?, warum?, onDone } – mit min/max kommt ein Zahlenstrahl dazu. */
   function schaetzen(el, opts) {
     const g = geruest(el, "schaetzen", Object.assign({}, opts, { aufgabe: opts.frage }));
     const reihe = h("div", "bs-schaetz-reihe");
     const eingabe = h("input", "bs-zahl");
-    eingabe.type = "number";
-    eingabe.inputMode = "numeric";
+    // Kein type="number": Das liest „30.700“ als 30,7. Mit Minus die volle Tastatur, das Ziffernfeld am iPhone hat keins.
+    eingabe.type = "text";
+    eingabe.inputMode = opts.richtig < 0 || opts.min < 0 ? "text" : "decimal";
+    eingabe.autocomplete = "off";
     eingabe.setAttribute("aria-label", T("Deine Schätzung"));
-    if (opts.min != null) eingabe.min = opts.min;
-    if (opts.max != null) eingabe.max = opts.max;
     reihe.appendChild(eingabe);
     if (opts.einheit) reihe.appendChild(h("span", "bs-einheit", T(opts.einheit)));
     let strahl = null;
@@ -268,25 +280,29 @@
       strahl.min = opts.min; strahl.max = opts.max; strahl.step = opts.schritt || 1;
       strahl.value = Math.round((opts.min + opts.max) / 2);
       strahl.setAttribute("aria-label", T("Zahlenstrahl"));
-      strahl.addEventListener("input", () => { eingabe.value = strahl.value; });
-      eingabe.addEventListener("input", () => { if (eingabe.value !== "") strahl.value = eingabe.value; });
-      g.inhalt.appendChild(strahl);
+      strahl.classList.add("unberuehrt");   // blass, solange noch keine Zahl gewählt ist – sonst sieht die Mitte wie eine Antwort aus
+      strahl.addEventListener("input", () => { eingabe.value = zeigZahl(Number(strahl.value), opts.einheit); strahl.classList.remove("unberuehrt"); });
+      eingabe.addEventListener("input", () => { const v = liesZahl(eingabe.value, opts.richtig); if (!Number.isNaN(v)) { strahl.value = v; strahl.classList.remove("unberuehrt"); } });
+      const skala = h("div", "bs-skala");
+      skala.append(h("span", "", String(opts.min)), strahl, h("span", "", String(opts.max)));
+      g.inhalt.appendChild(skala);
     }
     g.inhalt.prepend(reihe);
     const fest = knopf(T("Festlegen"));
     g.leiste.appendChild(fest);
     const los = () => {
-      const v = Number(String(eingabe.value).replace(",", "."));
-      if (eingabe.value === "" || Number.isNaN(v)) { g.melde(T("Gib zuerst eine Zahl ein."), "info"); eingabe.focus(); return; }
+      const v = liesZahl(eingabe.value, opts.richtig);
+      if (Number.isNaN(v)) { g.melde(T("Gib zuerst eine Zahl ein."), "info"); eingabe.focus(); return; }
       eingabe.disabled = true;
       if (strahl) strahl.disabled = true;
       const d = Math.abs(v - opts.richtig);
       const tol = opts.toleranz || 0;
+      const soll = zeigZahl(opts.richtig, opts.einheit);
       const warum = opts.warum ? " " + T(opts.warum) : "";
-      if (d <= tol) g.fertig((d === 0 ? T(`✔ Genau! Es sind ${opts.richtig}.`) : T(`✔ Gut geschätzt! Es sind ${opts.richtig}.`)) + warum);
+      if (d <= tol) g.fertig((d === 0 ? T(`✔ Genau! Es sind ${soll}.`) : T(`✔ Gut geschätzt! Es sind ${soll}.`)) + warum);
       else {
         el.classList.add("daneben");
-        g.fertig(T(`Es sind ${opts.richtig}. Du hast ${v} geschätzt.`) + warum, "info");
+        g.fertig(T(`Es sind ${soll}. Du hast ${zeigZahl(v, opts.einheit)} geschätzt.`) + warum, "info");
       }
       if (strahl) { strahl.value = opts.richtig; strahl.classList.add("wahr"); }
     };

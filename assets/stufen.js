@@ -13,6 +13,7 @@
   /**
    * box: Element für Stufenanzeige + Tabelle · fbEl: Rückmeldung · levels: [
    *   { title, q (HTML), head, ansHead, limit:{head,value} (Grenze in C2, muss mit $C$2 benutzt werden), vals:[a2,a3], fmt ("eur"|"pct"|…), want:(v)=>Ergebnis, ansFmt, tip (HTML), wenn (false = ohne WENN),
+   *     probe: [Werte für A2, mit denen die Formel auch stimmen muss], zeichen: /A2>=50/ (Vergleich richtig → Hinweis zu Dann/Sonst statt zum Zeichen), rechnung,
    *     hint3: (c)=>HTML für den Fall, dass nur Zeile 3 nicht stimmt, done (HTML) } ]
    * opts.onDone: wird nach der letzten Stufe aufgerufen
    */
@@ -41,6 +42,12 @@
       const raw = clean(c.getRaw("B2"));
       if (!raw) { feedback(fbEl, L.tip || T("Tippe in B2 deine WENN-Formel."), "info"); return; }
       if (!raw.startsWith("=")) { feedback(fbEl, T("Eine Formel beginnt <strong>immer</strong> mit <code>=</code>. Lass WENN die Antwort finden!"), "hint"); return; }
+      if (/\d\.\d/.test(raw)) {
+        feedback(fbEl, T("Im deutschen Calc schreibst du Kommazahlen mit <strong>Komma</strong>, z. B. <code>4,95</code>."), "hint"); return;
+      }
+      if (raw.includes("€")) {
+        feedback(fbEl, T("In der Formel steht kein €. Schreib nur die Zahl: <code>4,95</code>."), "hint"); return;
+      }
       const v = c.get("B2");
       if (v instanceof MiniCalc.CalcError) {
         feedback(fbEl, v.code === "#NAME?"
@@ -55,13 +62,15 @@
       if (L.limit && /\d/.test(raw.replace(/\$?[A-Z]+\$?\d+/g, ""))) {
         feedback(fbEl, T("In deiner Formel steht eine Zahl. Nimm die Grenze aus <code>C2</code> – dann kannst du sie später ändern."), "hint"); return;
       }
-      if (/\d\.\d/.test(raw)) {
-        feedback(fbEl, T("Im deutschen Calc schreibst du Kommazahlen mit <strong>Komma</strong>, z. B. <code>4,95</code>."), "hint"); return;
-      }
       if (/[<>=]"-?\d/.test(raw)) {
         feedback(fbEl, T("Die Zahl in der Frage steht <strong>ohne</strong> Anführungszeichen, z. B. <code>A2&gt;=50</code>. Mit Anführungszeichen ist sie für Calc Text."), "hint"); return;
       }
-      if (!same(v, L.want(c.get("A2")))) { feedback(fbEl, L.hint2 ? L.hint2(c) : T("B2 passt noch nicht. Lies deine Formel als Frage."), "hint"); return; }
+      // Vergleich schon richtig? Dann liegt es an Dann und Sonst, nicht am Zeichen.
+      const zeichenOk = !!L.zeichen && L.zeichen.test(raw);
+      const ANTWORTEN = T(L.rechnung
+        ? "Dein Vergleich stimmt. Prüfe die Antworten: Was soll beim Dann-Teil herauskommen, was beim Sonst-Teil?"
+        : "Dein Vergleich stimmt. Prüfe die Antworten: Was kommt zuerst, was danach? Sind die Wörter richtig geschrieben?");
+      if (!same(v, L.want(c.get("A2")))) { feedback(fbEl, zeichenOk ? ANTWORTEN : L.hint2 ? L.hint2(c) : T("B2 passt noch nicht. Lies deine Formel als Frage."), "hint"); return; }
       if (!filled) {   // B2 richtig – aber fertig ist die Stufe erst mit B3 (ausfüllen). Kein ✔, das sah nach „fertig“ aus.
         feedback(fbEl, T("B2 stimmt. <strong>Noch nicht fertig:</strong> Zieh jetzt das kleine Kästchen unten rechts an B2 nach unten bis B3."), "hint");
         if (c.handle) c.handle.classList.add("mc-pulse");
@@ -70,8 +79,13 @@
       if (src === "edit" && clean(c.getRaw("B3")) !== clean(MiniCalc.shiftFormula(c.getRaw("B2"), 1, 0))) {
         feedback(fbEl, T("Du hast B2 geändert. Fülle noch einmal nach unten aus!"), "info"); return;
       }
-      if (L.limit && !/\$C\$2/.test(raw)) { feedback(fbEl, T("Ohne <code>$</code> rutscht C2 beim Ziehen nach C3 – dort steht keine Grenze. Halte sie fest: <code>$C$2</code>."), "hint"); return; }
-      if (!same(c.get("B3"), L.want(c.get("A3")))) { feedback(fbEl, L.hint3 ? L.hint3(c) : T("Zeile 3 stimmt noch nicht."), "hint"); return; }
+      if (L.limit && !/C\$2/.test(raw)) { feedback(fbEl, T("Ohne <code>$</code> rutscht C2 beim Ziehen nach C3 – dort steht keine Grenze. Halte sie fest: <code>$C$2</code>."), "hint"); return; }
+      if (!same(c.get("B3"), L.want(c.get("A3")))) { feedback(fbEl, zeichenOk ? ANTWORTEN : L.hint3 ? L.hint3(c) : T("Zeile 3 stimmt noch nicht."), "hint"); return; }
+      const p = (L.probe || []).find((x) => !same(MiniCalc.probe(c, { A2: x }, "B2"), L.want(x)));
+      if (p !== undefined) {
+        const wert = String(p).replace(".", ",");
+        feedback(fbEl, T(`Für diese zwei Zeilen passt es. Aber wenn in A2 <strong>${wert}</strong> steht, stimmt das Ergebnis nicht. Prüfe deine Frage und die Antworten.`), "hint"); return;
+      }
       solved = true;
       const last = i === levels.length - 1;
       feedback(fbEl, (L.done || T("✔ Stufe geschafft!")) + (last ? "" : " " + T("Weiter mit <strong>Nächste Stufe →</strong>.")), "ok");

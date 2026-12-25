@@ -16,17 +16,7 @@
   const el = (tag, cls, html) => { const e = document.createElement(tag); if (cls) e.className = cls; if (html !== undefined) e.innerHTML = html; return e; };
 
   /** Wert einer Zelle, wenn andere Zellen probeweise anders gefüllt wären (z. B. WENN mit einem zweiten Alter testen). */
-  function probe(c, changes, cell) {
-    const keepRaw = {}, keepMemo = c._memo;
-    Object.keys(changes).forEach((k) => { keepRaw[k] = c.raw[k]; c.raw[k] = changes[k]; });
-    c._memo = new Map();
-    let v;
-    try { v = c.get(cell); } finally {
-      Object.keys(keepRaw).forEach((k) => { c.raw[k] = keepRaw[k]; });
-      c._memo = keepMemo;
-    }
-    return v;
-  }
+  const probe = (c, changes, cell) => MiniCalc.probe(c, changes, cell);
 
   /* ---------- fertige Prüfungen für typische Aufgaben ---------- */
   /** Fehlerwert erklären. Fehler:522 heißt: Die Formel zählt ihre eigene Zelle mit. */
@@ -35,44 +25,52 @@
     : `Calc zeigt ${v.code}. ` + rest;
   const NEED_EQ = "Eine Formel beginnt <strong>immer</strong> mit <code>=</code>.";
   const NO_REF = "Tippe keine Zahlen in die Formel. Nimm die Zellen, dann rechnet Calc neu.";
+  const FALSCHE_ZELLE = "Eine Zelle in deiner Formel stimmt nicht. Klick die Formel an und prüf: Welche Zellen brauchst du?";
+  const ohneZelle = (raw) => (MiniCalc.getippteZahl(raw) ? NO_REF : FALSCHE_ZELLE);
+  const KOMMA = "Im deutschen Calc schreibst du Kommazahlen mit <strong>Komma</strong>, z. B. <code>4,95</code>.";
   const checks = {
     /** Formel mit Zellbezügen: o = { refs:["B2","C2"], value, bad:{"/100":"Hinweis"} } */
     formel: (o) => (c, raw, v) => {
       if (!raw.startsWith("=")) return NEED_EQ;
       if (/\dX\d|[A-Z]\dX/.test(raw)) return "Mal ist in Calc das Sternchen <code>*</code>, nicht x.";
       for (const k of Object.keys(o.bad || {})) if (raw.includes(k)) return o.bad[k];
-      if (!o.refs.every((r) => raw.replace(/\$/g, "").includes(r))) return NO_REF;
+      if (!o.refs.every((r) => raw.replace(/\$/g, "").includes(r))) return ohneZelle(raw);
       if (v instanceof MiniCalc.CalcError) return errMsg(v, "Prüfe deine Formel.");
-      return near(v, o.value) || "Das Ergebnis stimmt noch nicht. Welches Rechenzeichen brauchst du?";
+      return near(v, o.value) || "Das Ergebnis stimmt noch nicht. Prüfe das Rechenzeichen und die Reihenfolge der Zellen.";
     },
-    /** Funktion über einen Bereich: o = { fn:"SUMME", en:"SUM", range:"B2:B5", value, wrong:{MAX:"…"} } */
-    funktion: (o) => (c, raw, v) => {
+    /** Funktion über einen Bereich: o = { fn:"SUMME", en:"SUM", range:"B2:B5" (sonst aus solution), value, wrong:{MAX:"…"} } */
+    funktion: (o) => (c, raw, v, item) => {
       if (!raw.startsWith("=")) return NEED_EQ;
       for (const k of Object.keys(o.wrong || {})) if (raw.includes(k + "(")) return o.wrong[k];
       if (!raw.includes(o.fn + "(") && !raw.includes(o.en + "(") && v instanceof MiniCalc.CalcError && v.code === "#NAME?" && /^=[A-ZÄÖÜ]+\(/.test(raw))
         return `Calc kennt diese Funktion nicht (#NAME?). Sie heißt <code>${o.fn}</code>.`;
       if (!raw.includes(o.fn + "(") && !raw.includes(o.en + "(")) {
-        return /^=[A-Z]\d+([+][A-Z]\d+)+$/.test(raw)
+        return /^=[A-Z]\d+([+][A-Z]\d+)+$/.test(raw) && near(v, o.value)
           ? "Das geht, aber nur bei wenigen Zellen. Nimm eine Funktion für den ganzen Bereich."
           : "Hier brauchst du eine Funktion mit einem Bereich in Klammern.";
       }
-      if (raw.includes(";") && !raw.includes(":")) return "Mit <code>;</code> nimmt Calc nur die zwei Zellen. „bis“ ist der Doppelpunkt.";
+      if (raw.includes(";") && !raw.includes(":") && !near(v, o.value)) return "Mit <code>;</code> nimmt Calc nur die Zellen, die du aufschreibst. „bis“ ist der Doppelpunkt.";
       if (v instanceof MiniCalc.CalcError) return errMsg(v, "Stimmt der Name? Ist die Klammer zu?");
-      return near(v, o.value) || "Das Ergebnis stimmt noch nicht. Hast du den ganzen Bereich genommen?";
+      if (!near(v, o.value)) return "Das Ergebnis stimmt noch nicht. Hast du den ganzen Bereich genommen?";
+      const range = o.range || (/[A-Z]\d+:[A-Z]\d+/.exec((item && item.solution) || "") || [])[0];
+      if (!range || MiniCalc.deckt(c, raw, range)) return true;
+      if (/\([^:;]*\+/.test(raw)) return "Dein Ergebnis stimmt. Kürzer geht es mit dem Doppelpunkt: Er heißt „bis“.";
+      const [a, b] = range.split(":");
+      return `Das Ergebnis passt nur zufällig. Nimm alle Zellen von ${a} bis ${b}.`;
     },
     /** Formel zum Ausfüllen mit einer festen Zelle: o = { fix:"B1", move:"B4", value } */
     dollar: (o) => (c, raw, v) => {
       if (!raw.startsWith("=")) return NEED_EQ;
       const plain = raw.replace(/\$/g, "");
-      if (!plain.includes(o.fix) || !plain.includes(o.move)) return NO_REF;
+      if (!plain.includes(o.fix) || !plain.includes(o.move)) return ohneZelle(raw);
       if (v instanceof MiniCalc.CalcError) return errMsg(v, "Prüfe deine Formel.");
-      if (!near(v, o.value)) return "Das Ergebnis stimmt noch nicht. Welches Rechenzeichen brauchst du?";
+      if (!near(v, o.value)) return "Das Ergebnis stimmt noch nicht. Prüfe das Rechenzeichen und die Reihenfolge der Zellen.";
       const m = o.move, f = o.fix;
       if (raw.includes(m[0] + "$" + m.slice(1))) return `${m} soll beim Ziehen mitwandern. Nur ${f} bekommt <code>$</code>.`;
       if (!raw.includes(f[0] + "$" + f.slice(1))) return `Das Ergebnis stimmt. Aber beim Ziehen rutscht ${f} nach unten. Halte ${f} mit <code>$</code> fest.`;
       return true;
     },
-    /** WENN-Formel: o = { cell:"A2", cases:[[12,5],[14,8]], edge:[14, Hinweis], at:"B2", number:true, fix:"B1" } */
+    /** WENN-Formel: o = { cell:"A2", cases:[[12,5],[14,8]], edge:[14, Hinweis], at:"B2", number:true, fix:"B1", refs:["B1"] (diese Zellen müssen vorkommen) } */
     wenn: (o) => (c, raw, v) => {
       if (!raw.startsWith("=")) return NEED_EQ;
       if (!raw.startsWith("=WENN(") && !raw.startsWith("=IF(")) return "Hier brauchst du <strong>WENN</strong>: <code>=WENN(Frage;Dann;Sonst)</code>";
@@ -81,16 +79,22 @@
           ? "Calc zeigt #NAME?: Text braucht Anführungszeichen, zum Beispiel <code>\"Ja\"</code>."
           : `Calc zeigt ${v.code}. Prüfe die zwei Semikolons und die Klammer.`;
       }
+      if (o.refs && !o.refs.every((r) => raw.replace(/\$/g, "").includes(r))) return ohneZelle(raw);
       if (o.number && typeof v === "string") return "In Anführungszeichen wird die Zahl zu Text. Zahlen schreibst du ohne Anführungszeichen.";
       if (o.fix) {
         const f = o.fix;
         if (!raw.replace(/\$/g, "").includes(f)) return `Tippe die Grenze nicht in die Formel. Sie steht in ${f}.`;
         if (!raw.includes(f[0] + "$" + f.slice(1))) return `Beim Ziehen rutscht ${f} nach unten. Halte ${f} mit <code>$</code> fest.`;
+        const m = o.cell;
+        if (raw.includes(m[0] + "$" + m.slice(1))) return `${m} soll beim Ziehen mitwandern. Nur ${f} bekommt <code>$</code>.`;
       }
       for (const [inp, want] of o.cases) {
         const got = probe(c, { [o.cell]: inp }, o.at);
         if (near(got, want)) continue;
-        return o.edge && inp === o.edge[0] ? o.edge[1] : "Die Formel passt noch nicht für alle Fälle. Prüfe Frage, Dann und Sonst.";
+        if (o.number && typeof got === "string") return "In Anführungszeichen wird die Zahl zu Text. Zahlen schreibst du ohne Anführungszeichen.";
+        // Der Grenz-Hinweis passt nur, wenn an der Grenze die andere Antwort herauskommt (sonst liegt es am Text oder am Sonst-Teil)
+        const andere = o.cases.some(([, w]) => !near(w, want) && near(got, w));
+        return o.edge && inp === o.edge[0] && andere ? o.edge[1] : "Die Formel passt noch nicht für alle Fälle. Prüfe Frage, Dann und Sonst.";
       }
       return true;
     },
@@ -198,7 +202,7 @@
         rec({ k: "tippen", raw: c.getRaw(item.cell) });
         const raw = clean(c.getRaw(item.cell));
         if (!raw) return;
-        const r = item.check(c, raw, c.get(item.cell));
+        const r = raw.startsWith("=") && MiniCalc.punktZahl(raw) ? KOMMA : item.check(c, raw, c.get(item.cell), item);
         if (r === true) {
           lock(c);
           feedback(fb, T("✔ Richtig!") + " " + T(item.why || ""), "ok");

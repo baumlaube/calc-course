@@ -23,20 +23,20 @@
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="stylesheet" href="../assets/kurs.css?v=6194ecf799">
-<link rel="stylesheet" href="../assets/bausteine.css?v=55753a39aa">
+<link rel="stylesheet" href="../assets/bausteine.css?v=1f42610f18">
 <script src="../assets/i18n.js?v=86a573a20b" data-page="mathe-06-zufall" data-langs="de,en,uk,ar,ru,tr,fa,ro,sq,pl,vi,fr,es,bs"></script>
-<script src="../assets/kurs.js?v=a069fee970"></script>
-<script src="../assets/minicalc.js?v=f83ea4fcf3" defer></script>
+<script src="../assets/kurs.js?v=a328b4052c"></script>
+<script src="../assets/minicalc.js?v=4098fea751" defer></script>
 <script src="../assets/minichart.js?v=28363586ed" defer></script>
-<script src="../assets/fragen.js?v=1e4289aa23" defer></script>
-<script src="../assets/wdh.js?v=cf81cfa0bf" defer></script>
-<script src="../assets/bausteine.js?v=313e0c3830" defer></script>
-<script src="../assets/register.js?v=851ec0bb51" defer></script>
+<script src="../assets/fragen.js?v=f8c6ba8d3f" defer></script>
+<script src="../assets/wdh.js?v=c00317caf8" defer></script>
+<script src="../assets/bausteine.js?v=0591025c46" defer></script>
+<script src="../assets/register.js?v=85cdad4db0" defer></script>
 <script src="../assets/anim.js?v=7348d88fa2" defer></script>
-<script src="../assets/spiel.js?v=346af569e8" defer></script>
-<script src="../assets/spiel-schiffe.js?v=fc42d4c791" defer></script>
-<script src="../assets/spiel-sudoku.js?v=914fc420a2" defer></script>
-<script src="../assets/spiel-verschmelzen.js?v=453e41a8ed" defer></script>
+<script src="../assets/spiel.js?v=fe2328845f" defer></script>
+<script src="../assets/spiel-schiffe.js?v=49bdb45bca" defer></script>
+<script src="../assets/spiel-sudoku.js?v=67fb0d6351" defer></script>
+<script src="../assets/spiel-verschmelzen.js?v=6cbed176fa" defer></script>
 <style>
   .streifen { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 8px 10px; align-items: center; max-width: 560px; margin: 10px 0 14px; }
   .streifen p { grid-column: 1 / -1; margin: 0; }
@@ -245,7 +245,7 @@
   <!-- ★ · Minispiel: geht erst auf, wenn Kurz-Check und alle Pflichtaufgaben erledigt sind (register.js) -->
   <section class="card spiel-block sp-zu" id="spiel">
     <h2><span class="step-no">★</span> Minispiel <span class="chip">5 Min</span></h2>
-    <p class="lead">Geschafft! Du hast <strong>5 Minuten</strong> Spielzeit.</p>
+    <p class="lead">Geschafft! Für jede Lektion gibt es <strong>5 Minuten</strong> Spielzeit.</p>
     <div id="spiel1"></div>
   </section>
 
@@ -495,7 +495,7 @@ document.addEventListener("DOMContentLoaded", () => {
       cell: "B3", solution: "=B2/B1", check: Wdh.checks.formel({ value: 0.32, refs: ["B1", "B2"] }),
       why: "8 geteilt durch 25 ist 0,32. Das sind 32 %. Der Teil steht vorn, das Ganze hinten." },
     { type: "tippen", from: "aus Klasse 8", href: "../k8/05-absolute-bezuege.html",
-      q: "Welchen Anteil hat Rot? Schreib die Formel in C2 so, dass du sie <strong>nach unten ziehen</strong> kannst.",
+      q: "Welchen Anteil hat Rot? Die Summe steht in B5. Schreib die Formel in C2 so, dass du sie <strong>nach unten ziehen</strong> kannst.",
       table: { cols: 3, rows: 5, cells: { A1: "Farbe", B1: "Anzahl", C1: "Anteil", A2: "Rot", B2: 6, A3: "Blau", B3: 9, A4: "Gelb", B4: 5, A5: "Summe", B5: 20 },
         styles: { A1: "head", B1: "head", C1: "head", A5: "label" }, formats: { C2: "pct", C3: "pct", C4: "pct" } },
       cell: "C2", solution: "=B2/$B$5", check: Wdh.checks.dollar({ fix: "B5", move: "B2", value: 0.3 }),

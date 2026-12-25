@@ -321,13 +321,14 @@
       if (ev.repeat) return;
       {
         if (mode === "run") { holding = true; jump(); ev.preventDefault(); }
-        else if (mode === "start" || mode === "dead") { const b = over.querySelector(".spiel-go"); if (b) { ev.preventDefault(); run(); } }
+        else if (mode === "start" || (mode === "dead" && performance.now() - gezeigt > SPERRE)) { const b = over.querySelector(".spiel-go"); if (b) { ev.preventDefault(); run(); } }
       }
     });
     on(document, "keyup", (ev) => { if (ev.key === " " || ev.key === "ArrowUp") holding = false; });
     on(over, "click", (ev) => {
       const go = ev.target.closest(".spiel-go");
       if (go) { if (mode === "start" || performance.now() - gezeigt > 500) run(go.dataset.s); }   // nach einem Treffer nicht aus Versehen die Stufe wechseln
+      else if (ev.target.closest(".spiel-antwort, .spiel-nein") && performance.now() - gezeigt < SPERRE) return;   // galt noch dem Springen
       else if (ev.target.closest(".spiel-antwort") && mode === "frage") antwort(+ev.target.closest(".spiel-antwort").dataset.k);
       else if (ev.target.closest(".spiel-nein") && mode === "frage") crash();
       else if (ev.target.closest(".spiel-weiter") && mode === "weiter") weiter();
@@ -445,8 +446,10 @@
         return;
       }
       zeigeEnde(`<p class="spiel-titel">⏱ ${T("Spielzeit vorbei!")}</p>` +
-        `<p>${T("Super gemacht. Noch Zeit? Oben warten weitere Aufgaben in Calc.")}</p>` +
-        `<button type="button" class="btn spiel-calc">${T("Zu den weiteren Aufgaben ↑")}</button>` +
+        (document.querySelector("#ueben .badge.plus, #ueben .badge.expedition")
+          ? `<p>${T("Super gemacht. Noch Zeit? Oben warten weitere Aufgaben in Calc.")}</p>` +
+            `<button type="button" class="btn spiel-calc">${T("Zu den weiteren Aufgaben ↑")}</button>`
+          : `<p>${T("Super gemacht.")}</p>`) +
         `<p class="spiel-klein">${T("Noch eine Runde? Dann arbeite den Lernblock noch einmal durch. Danach hast du wieder 5 Minuten.")}</p>` +
         `<button type="button" class="btn secondary spiel-neu">↺ ${T("Lernblock neu starten")}</button>`);
     }

@@ -78,7 +78,9 @@
 .bs-schaetz-reihe { display: flex; align-items: center; gap: 8px; }
 .bs-zahl { font: inherit; font-size: 1.15em; width: 7em; padding: 6px 10px; border: 2px solid var(--input-line, var(--line)); border-radius: 10px; background: var(--input-bg, var(--surface)); color: var(--text); }
 .bs-einheit { color: var(--muted); }
-.bs-strahl { width: 100%; margin-top: 10px; accent-color: var(--accent); }
+.bs-skala { display: flex; align-items: center; gap: 10px; margin-top: 10px; font-weight: 700; color: var(--muted); }
+.bs-strahl { flex: 1; min-width: 0; width: 100%; accent-color: var(--accent); }
+.bs-strahl.unberuehrt { opacity: .4; }
 .bs-strahl.wahr { accent-color: var(--basis); }
 
 /* Anklicken */

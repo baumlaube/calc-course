@@ -75,7 +75,8 @@
       if ((m = /^\$?[A-Za-z]\$?\d+(:\$?[A-Za-z]\$?\d+)?(?![A-Za-z\d])/.exec(rest))) {
         out.push({ t: m[1] ? "range" : "ref", v: m[0].toUpperCase().replace(/\$/g, "") }); i += m[0].length; continue;
       }
-      if ((m = /^\d+(?:[.,]\d+)?/.exec(rest))) { out.push({ t: "num", v: parseFloat(m[0].replace(",", ".")) }); i += m[0].length; continue; }
+      if (/^\d+\.\d/.test(rest)) throw E.NAME;   // 4.95 mit Punkt: Das deutsche Calc zeigt #NAME? (in LibreOffice 24.2 nachgeprüft)
+      if ((m = /^\d+(?:,\d+)?/.exec(rest))) { out.push({ t: "num", v: parseFloat(m[0].replace(",", ".")) }); i += m[0].length; continue; }
       if ((m = /^(<=|>=|<>|<|>|=)/.exec(rest))) { out.push({ t: "op", v: m[0] }); i += m[0].length; continue; }
       if ("+-*/^();%&".includes(rest[0])) { out.push({ t: "op", v: rest[0] }); i++; continue; }
       if ((m = /^[A-Za-zÄÖÜäöü_][A-Za-zÄÖÜäöü_\d]*/.exec(rest))) { out.push({ t: "name", v: m[0] }); i += m[0].length; continue; }
@@ -450,7 +451,7 @@
         if (t.t !== "dt") return t.v;
         const n = t.n;
         switch (t.v) {
-          case "T": return n >= 2 ? pad(d.getUTCDate(), 2) : String(d.getUTCDate());
+          case "T": return n >= 4 ? TAG_LANG[d.getUTCDay()] : n === 3 ? TAG_KURZ[d.getUTCDay()] : n === 2 ? pad(d.getUTCDate(), 2) : String(d.getUTCDate());
           case "J": return n <= 2 ? pad(d.getUTCFullYear() % 100, 2) : String(d.getUTCFullYear());
           case "N": return n <= 2 ? TAG_KURZ[d.getUTCDay()] : TAG_LANG[d.getUTCDay()] + (n >= 4 ? ", " : "");
           case "H": return pad(H, n);
@@ -525,8 +526,8 @@
     constructor(el, opts) {
       this.el = el;
       el.miniCalc = this;   // für die Browser-Tests (tools/browsertest/)
-      // decimal: "comma" = wie LibreOffice mit deutscher Einstellung (1.49 bleibt Text), "any" = Komma oder Punkt
-      this.o = Object.assign({ cols: 4, rows: 10, cells: {}, styles: {}, formats: {}, editable: [], actions: [], decimal: "any" }, opts);
+      // decimal: "comma" (Standard) = wie LibreOffice mit deutscher Einstellung (1.49 bleibt Text), "any" = Komma oder Punkt
+      this.o = Object.assign({ cols: 4, rows: 10, cells: {}, styles: {}, formats: {}, editable: [], actions: [], decimal: "comma" }, opts);
       // wie LibreOffice (deutsch): "0,85 €" wird als Zahl erkannt, "0.85" bleibt Text
       // Tausenderpunkt wie in Calc: 9.000 und 1.234,5 sind Zahlen (nur mit genau drei Ziffern nach jedem Punkt)
       this.numRe = this.o.decimal === "comma" ? /^-?(?:\d{1,3}(?:\.\d{3})+|\d+)(?:,\d+)?(?:\s*€)?$/ : /^-?\d+(?:[.,]\d+)?$/;
@@ -724,7 +725,10 @@
         inp.setSelectionRange(d.start + d.len, d.start + d.len);
         this.showRefs(inp.value);
       });
-      document.addEventListener("mouseup", () => { this._drag = null; });
+      document.addEventListener("mouseup", (ev) => {
+        this._drag = null;
+        if (!table.contains(ev.target)) this._skipClick = false;   // außerhalb losgelassen: Es folgt kein Klick auf eine Zelle
+      });
       table.addEventListener("click", (ev) => {
         if (this._skipClick) { this._skipClick = false; return; }
         if (this._selDrag) return;
@@ -744,7 +748,7 @@
           if (go) this.select(next, true, true);
           return;
         }
-        if (ev.key === "F4" && ev.shiftKey && !this.input.readOnly) { ev.preventDefault(); this.cycleRef(); return; }
+        if (ev.key === "F4" && !ev.ctrlKey && !ev.altKey && !ev.metaKey && !this.input.readOnly) { ev.preventDefault(); this.cycleRef(); return; }
         if (ev.key === "Escape") { if (this.editFrom) this.endPoint(); this.input.value = this.getRaw(this.sel); this.showRefs(); }
       });
       this.input.addEventListener("blur", () => {
@@ -786,7 +790,7 @@
       this.emit("edit");
     }
 
-    /** Umschalt+F4 wie in Calc: Bezug am Cursor durchschalten  B2 → $B$2 → B$2 → $B2 → B2 */
+    /** F4 wie in Calc (24.2 nachgemessen: Umschalt+F4 tut dort nichts): Bezug am Cursor durchschalten  B2 → $B$2 → B$2 → $B2 → B2 */
     cycleRef() {
       const inp = this.input, v = inp.value, pos = inp.selectionStart ?? v.length;
       const re = /(?<![A-Za-zÄÖÜäöü])\$?[A-Za-z]\$?\d+(?![\d(])/g;
@@ -1291,6 +1295,39 @@
     }
   }
 
+  /** Wert einer Zelle, wenn andere Zellen probeweise anders gefüllt wären (z. B. WENN mit einem zweiten Alter testen). */
+  MiniCalc.probe = function (c, changes, cell) {
+    const keepRaw = {}, keepMemo = c._memo;
+    Object.keys(changes).forEach((k) => { keepRaw[k] = c.raw[k]; c.raw[k] = changes[k]; });
+    c._memo = new Map();
+    let v;
+    try { v = c.get(cell); } finally {
+      Object.keys(keepRaw).forEach((k) => { c.raw[k] = keepRaw[k]; });
+      c._memo = keepMemo;
+    }
+    return v;
+  };
+  /** Benutzt =FUNKTION(…) alle Zellen von range ("B2:B5")? B5:B2 und B2;B3;B4;B5 gelten auch.
+      Leere Zellen und Überschriften dürfen zusätzlich dabei sein, weitere Zahlen nicht. */
+  MiniCalc.deckt = function (c, raw, range) {
+    const liste = (x) => {
+      const m = /^([A-Z]\d+):([A-Z]\d+)$/.exec(x);
+      if (!m) return [x];
+      const a = parseAddr(m[1]), b = parseAddr(m[2]), out = [];
+      for (let r = Math.min(a.r, b.r); r <= Math.max(a.r, b.r); r++) for (let k = Math.min(a.c, b.c); k <= Math.max(a.c, b.c); k++) out.push(addr(k, r));
+      return out;
+    };
+    const m = /^=[A-ZÄÖÜ]+\(([^()]*)\)$/.exec(String(raw).replace(/[\s$]/g, "").toUpperCase());
+    if (!m) return false;
+    const teile = m[1].split(";");
+    if (!teile.every((x) => /^[A-Z]\d+(:[A-Z]\d+)?$/.test(x))) return false;
+    const soll = liste(range), ist = teile.flatMap(liste);
+    return soll.every((a) => ist.includes(a)) && ist.every((a) => soll.includes(a) || typeof c.get(a) !== "number");
+  };
+  /** Steht in der Formel eine getippte Zahl (außerhalb von Zellen und Text)? */
+  MiniCalc.getippteZahl = (raw) => /\d/.test(String(raw).replace(/"[^"]*"/g, "").replace(/\$?[A-Z]+\$?\d+/gi, ""));
+  /** Kommazahl mit Punkt (4.95)? */
+  MiniCalc.punktZahl = (raw) => /\d\.\d/.test(String(raw).replace(/"[^"]*"/g, ""));
   MiniCalc.shiftFormula = shiftFormula;
   MiniCalc.formulaRefs = formulaRefs;
   MiniCalc.CalcError = CalcError;

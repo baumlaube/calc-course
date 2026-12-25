@@ -173,7 +173,7 @@
       }
       const info = document.createElement("p");
       info.className = "note";
-      info.textContent = T("Setz bei jeder Aufgabe den Haken, wenn du fertig bist. Dann geht unten das Minispiel auf.");
+      info.textContent = T("Setz bei jeder Aufgabe den Haken, wenn du fertig bist. Hast du auch den Kurz-Check geschafft? Dann geht unten das Minispiel auf.");
       kopf.after(info);
       const stand = document.createElement("div");
       stand.className = "pflicht-stand";
@@ -199,7 +199,7 @@
         stand.innerHTML = offen
           ? `<span>🎉 ${T("Alle Pflichtaufgaben erledigt! Das Minispiel ist offen.")}</span><button type="button" class="btn">${T("Zum Minispiel ↓")}</button>`
           : `<span>${zahl}</span>`;
-        zu.innerHTML = `<p class="ue-sperre-titel">🔒 ${T("Das Minispiel ist noch zu. Das fehlt noch:")}</p>` +
+        zu.innerHTML = `<p class="ue-sperre-titel">🔒 ${T("Das Minispiel ist noch zu. Das brauchst du dafür:")}</p>` +
           `<ul><li class="${lern ? "ok" : ""}">${lern ? "✔" : "○"} ${T("Lernblock bis zum Kurz-Check")}</li>` +
           `<li class="${n === alle ? "ok" : ""}">${n === alle ? "✔" : "○"} ${zahl}</li></ul>` +
           `<button type="button" class="btn secondary">${lern ? T("Zu den Pflichtaufgaben ↑") : T("Zum Lernblock ↑")}</button>`;

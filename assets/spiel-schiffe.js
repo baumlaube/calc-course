@@ -101,7 +101,7 @@
       `<div class="sv-box sv-meins"><p class="sv-kopf">🚢 ${T("Deine Flotte")}</p><table class="sv-brett"></table></div>` +
       '</div>' +
       `<p class="note spiel-hilfe">${T("Schieß mit einem Zellbezug: Tipp z. B. C4 ins Namenfeld und drück Enter. Oder klick eine Zelle an und dann auf „Feuer!“. Erst die Spalte (Buchstabe), dann die Zeile (Zahl).")} ` +
-      `${T("Treffer = du darfst nochmal.")}</p>`;
+      `${T("Treffer = nochmal schießen. Das gilt auch für den Computer. Schiffe berühren sich nie, auch nicht an den Ecken.")}</p>`;
     const [brettG, brettM] = el.querySelectorAll(".sv-brett");
     const eingabe = el.querySelector(".sv-ziel");
     const feuerEl = el.querySelector(".sv-feuer");
@@ -129,8 +129,7 @@
 
     function hud() {
       schuesseEl.textContent = T("Schüsse") + ": " + schuesse;
-      restEl.textContent = "🚢 " + T("Schiffe übrig") + ": " + (FLOTTE.length - versenktZahl(gegner)) + " : " + (FLOTTE.length - versenktZahl(meins));
-      restEl.title = T("Computer") + " : " + T("du");
+      restEl.textContent = "🚢 " + T("Schiffe übrig") + ": " + T("Computer") + " " + (FLOTTE.length - versenktZahl(gegner)) + " · " + T("du") + " " + (FLOTTE.length - versenktZahl(meins));
       rekordEl.textContent = "🏆 " + T("Rekord") + ": " + (best ? best + " " + T("Schüsse") : "–");
       if (tippEl) {
         tippEl.querySelector("span").textContent = (TIPPS - tipps) + "×";
@@ -214,6 +213,7 @@
         ({ r, c } = z);
       } else if (ziel) [r, c] = ziel;
       else { sag(T("Tipp eine Zelle ins Namenfeld, z. B. C4. Oder klick eine Zelle an.")); eingabe.focus({ preventScroll: true }); return; }
+      if (gegner.schuss[r][c] === "r") { sag(T("Hier ist sicher Wasser:") + " <strong>" + name(r, c) + "</strong>. " + T("Schiffe berühren sich nie.")); return; }
       if (gegner.schuss[r][c]) { sag(T("Da ist schon geschossen:") + " <strong>" + name(r, c) + "</strong>. " + T("Such dir eine andere Zelle.")); return; }
 
       schuesse += 1;

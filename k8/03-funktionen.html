@@ -24,15 +24,15 @@
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="stylesheet" href="../assets/kurs.css?v=6194ecf799">
 <script src="../assets/i18n.js?v=86a573a20b" data-page="k8-03-funktionen" data-langs="de,en,uk,ar,ru,tr,fa,ro,sq,pl,vi,fr,es,bs"></script>
-<script src="../assets/kurs.js?v=a069fee970"></script>
-<script src="../assets/minicalc.js?v=f83ea4fcf3" defer></script>
-<script src="../assets/register.js?v=851ec0bb51" defer></script>
+<script src="../assets/kurs.js?v=a328b4052c"></script>
+<script src="../assets/minicalc.js?v=4098fea751" defer></script>
+<script src="../assets/register.js?v=85cdad4db0" defer></script>
 <script src="../assets/anim.js?v=7348d88fa2" defer></script>
-<script src="../assets/spiel.js?v=346af569e8" defer></script>
-<script src="../assets/spiel-schiffe.js?v=fc42d4c791" defer></script>
-<script src="../assets/spiel-sudoku.js?v=914fc420a2" defer></script>
-<script src="../assets/spiel-verschmelzen.js?v=453e41a8ed" defer></script>
-<script src="../assets/wdh.js?v=cf81cfa0bf" defer></script>
+<script src="../assets/spiel.js?v=fe2328845f" defer></script>
+<script src="../assets/spiel-schiffe.js?v=49bdb45bca" defer></script>
+<script src="../assets/spiel-sudoku.js?v=67fb0d6351" defer></script>
+<script src="../assets/spiel-verschmelzen.js?v=6cbed176fa" defer></script>
+<script src="../assets/wdh.js?v=c00317caf8" defer></script>
 </head>
 <body>
 
@@ -281,7 +281,7 @@
   <!-- ★ · Minispiel: geht erst auf, wenn Kurz-Check und alle Pflichtaufgaben erledigt sind (register.js) -->
   <section class="card spiel-block sp-zu" id="spiel">
     <h2><span class="step-no">★</span> Minispiel <span class="chip">5 Min</span></h2>
-    <p class="lead">Geschafft! Du hast <strong>5 Minuten</strong> Spielzeit.</p>
+    <p class="lead">Geschafft! Für jede Lektion gibt es <strong>5 Minuten</strong> Spielzeit.</p>
     <div id="spiel1"></div>
   </section>
 
@@ -405,14 +405,21 @@ document.addEventListener("DOMContentLoaded", () => {
           : `In ${t.cell} steht eine getippte Zahl. Lass Calc rechnen: <code>=${t.name}(B2:B6)</code>`, "hint");
         return;
       }
-      if (/^=B2\+B3\+B4\+B5\+B6$/.test(raw)) { feedback(fb2, `Das stimmt, aber es geht kürzer: <code>=SUMME(B2:B6)</code>. Stell dir 365 Tage vor!`, "hint"); return; }
-      if (/;/.test(raw) && !/:/.test(raw)) { feedback(fb2, `Mit <code>;</code> nimmt Calc nur die einzelnen Zellen, also nur B2 und B6. Für „bis“ brauchst du den Doppelpunkt: <code>B2:B6</code>.`, "hint"); return; }
+      if (t.cell === "B7" && /^=B2\+B3\+B4\+B5\+B6$/.test(raw)) { feedback(fb2, `Das stimmt, aber es geht kürzer: <code>=SUMME(B2:B6)</code>. Stell dir 365 Tage vor!`, "hint"); return; }
+      if (/;/.test(raw) && !/:/.test(raw)) {
+        feedback(fb2, t.fn.test(raw) && MiniCalc.deckt(c, raw, "B2:B6")
+          ? `Das stimmt, aber es geht kürzer: mit dem Doppelpunkt. <code>B2:B6</code> heißt: B2 bis B6.`
+          : `Mit <code>;</code> nimmt Calc nur die Zellen, die du aufschreibst. Für „bis“ brauchst du den Doppelpunkt: <code>B2:B6</code>.`, "hint");
+        return;
+      }
       if (/^=[A-ZÄÖÜ]+\(/.test(raw) && c.get(t.cell) instanceof MiniCalc.CalcError && c.get(t.cell).code === "#NAME?") {
         feedback(fb2, `${t.cell} zeigt <strong>#NAME?</strong>: Diesen Namen kennt Calc nicht – ein Tippfehler. Die Funktion heißt <code>${t.name}</code>.`, "hint"); return;
       }
       if (!t.fn.test(raw)) { feedback(fb2, `Für ${T(t.what)} in ${t.cell} brauchst du die Funktion <strong>${t.name}</strong>.`, "hint"); return; }
       const v = c.get(t.cell);
+      if (v instanceof MiniCalc.CalcError && v.code === "Fehler:522") { feedback(fb2, `${t.cell} zeigt <strong>Fehler:522</strong>: Deine Formel zählt ihre eigene Zelle mit. Nimm nur B2 bis B6.`, "hint"); return; }
       if (v instanceof MiniCalc.CalcError) { feedback(fb2, `In ${t.cell} steht der Fehler <strong>${v.code}</strong>. Fehlt eine Klammer?`, "hint"); return; }
+      if (near(v, t.calc(vals)) && !MiniCalc.deckt(c, raw, "B2:B6")) { feedback(fb2, `Das Ergebnis passt nur zufällig. Nimm in ${t.cell} genau die fünf Tage: <code>B2:B6</code>.`, "hint"); return; }
       if (!near(v, t.calc(vals))) { feedback(fb2, `${t.cell} stimmt noch nicht. Hast du alle Tage von <strong>B2 bis B6</strong> markiert?`, "hint"); return; }
     }
     done = true;

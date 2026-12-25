@@ -24,15 +24,15 @@
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="stylesheet" href="../assets/kurs.css?v=6194ecf799">
 <script src="../assets/i18n.js?v=86a573a20b" data-page="wik-14-sortieren-filtern" data-langs="de,en,uk,ar,ru,tr,fa,ro,sq,pl,vi,fr,es,bs"></script>
-<script src="../assets/kurs.js?v=a069fee970"></script>
-<script src="../assets/minicalc.js?v=f83ea4fcf3" defer></script>
-<script src="../assets/wdh.js?v=cf81cfa0bf" defer></script>
-<script src="../assets/register.js?v=851ec0bb51" defer></script>
+<script src="../assets/kurs.js?v=a328b4052c"></script>
+<script src="../assets/minicalc.js?v=4098fea751" defer></script>
+<script src="../assets/wdh.js?v=c00317caf8" defer></script>
+<script src="../assets/register.js?v=85cdad4db0" defer></script>
 <script src="../assets/anim.js?v=7348d88fa2" defer></script>
-<script src="../assets/spiel.js?v=346af569e8" defer></script>
-<script src="../assets/spiel-schiffe.js?v=fc42d4c791" defer></script>
-<script src="../assets/spiel-sudoku.js?v=914fc420a2" defer></script>
-<script src="../assets/spiel-verschmelzen.js?v=453e41a8ed" defer></script>
+<script src="../assets/spiel.js?v=fe2328845f" defer></script>
+<script src="../assets/spiel-schiffe.js?v=49bdb45bca" defer></script>
+<script src="../assets/spiel-sudoku.js?v=67fb0d6351" defer></script>
+<script src="../assets/spiel-verschmelzen.js?v=6cbed176fa" defer></script>
 <style>
 /* AutoFilter-Pfeil in der Überschrift, wie in Calc */
 .mc-grid td.af { padding-right: 20px; position: relative; }
@@ -145,7 +145,7 @@
         <tbody>
           <tr><td>nur eine Spalte markierst und sortierst</td><td>Calc fragt nach. Bei „Aktuelle Auswahl“ ✘ passen die Zeilen nicht mehr zusammen.</td><td>nur eine Zelle anklicken – oder „Erweiterte Auswahl“</td></tr>
           <tr><td>eine leere Zeile in der Liste hast</td><td>✘ Calc sortiert nur bis zur leeren Zeile. Der Rest bleibt unten stehen.</td><td>leere Zeilen löschen – eine <a href="05-datenliste.html">saubere Liste</a></td></tr>
-          <tr><td>die Summe direkt unter die Liste schreibst</td><td>✘ Die Summe wird mitsortiert, rutscht nach oben und zeigt #BEZUG!</td><td>eine leere Zeile zwischen Liste und Summe</td></tr>
+          <tr><td>die Summe direkt unter die Liste schreibst</td><td>✘ Die Summe wird mitsortiert. Bei Absteigend rutscht sie nach oben und zeigt #BEZUG!</td><td>eine leere Zeile zwischen Liste und Summe</td></tr>
           <tr><td>eine Zahl als Text tippst (sie steht links)</td><td>✘ Sie steht beim Sortieren hinter allen Zahlen, ganz unten.</td><td>eine echte Zahl – sie steht rechts in der Zelle</td></tr>
           <tr><td>„mindestens 20“ mit &gt; filterst</td><td>✘ Wer genau 20 hat, fehlt.</td><td>&gt;= 20</td></tr>
           <tr><td>mit dem AutoFilter für einen Seriendruck filterst</td><td>✘ Writer sieht auch die versteckten Zeilen – und schreibt allen einen Brief.</td><td>Standardfilter mit „Ergebnisse ausgeben nach“ in ein eigenes Blatt</td></tr>
@@ -274,7 +274,7 @@
   <!-- ★ · Minispiel: geht erst auf, wenn Kurz-Check und alle Pflichtaufgaben erledigt sind (register.js) -->
   <section class="card spiel-block sp-zu" id="spiel">
     <h2><span class="step-no">★</span> Minispiel <span class="chip">5 Min</span></h2>
-    <p class="lead">Geschafft! Du hast <strong>5 Minuten</strong> Spielzeit.</p>
+    <p class="lead">Geschafft! Für jede Lektion gibt es <strong>5 Minuten</strong> Spielzeit.</p>
     <div id="spiel1"></div>
   </section>
 
@@ -403,7 +403,7 @@ document.addEventListener("DOMContentLoaded", () => {
     { q: "Die meisten Runden oben – für die Urkunden.", ok: (r) => gleich(r, [[3, -1]]) && !sel.value },
     { q: "Für die Mappe: Namen von A bis Z.", ok: (r) => gleich(r, [[1, 1]]) && !sel.value },
     { q: "Frau Kaya will nur ihre <strong>9b</strong> sehen. Wer ist dort die meisten Runden gelaufen?", ok: () => af && sel.value === "9b" && gewaehlt },
-    { q: "Filter aus. Dann: erst nach Klasse – und in jeder Klasse die meisten Runden oben.", ok: (r) => gleich(r, [[2, 1], [3, -1]]) && !sel.value },
+    { q: "Filter aus. Dann: erst nach Klasse, 9a ganz oben – und in jeder Klasse die meisten Runden oben.", ok: (r) => gleich(r, [[2, 1], [3, -1]]) && !sel.value },
     { q: "Alles wieder wie am Anfang: nach Nr aufsteigend.", ok: (r) => gleich(r, [[0, 1]]) && !sel.value },
   ];
   const paint = () => {
@@ -481,7 +481,7 @@ document.addEventListener("DOMContentLoaded", () => {
     } else if (t === 3) {
       if (sel.value) tipp = "Mach erst den Filter aus: beim Pfeil „Alle“ wählen – oder noch einmal auf AutoFilter.";
       else if (was === "af" || was === "filter") { feedback(fb2, T("Alle Zeilen sind wieder da. Jetzt sortieren: erst Klasse, dann Runden."), "info"); return; }
-      else if (was === "sort" && col === "C") tipp = "Die Klassen stimmen. Aber in jeder Klasse soll der Beste oben stehen – dafür brauchst du <strong>Sortieren …</strong> mit zwei Schlüsseln.";
+      else if (was === "sort" && col === "C" && d === 1) tipp = "Die Klassen stimmen. Aber in jeder Klasse soll der Beste oben stehen – dafür brauchst du <strong>Sortieren …</strong> mit zwei Schlüsseln.";
       else if (was === "sort") tipp = "Hier reicht ein Knopf nicht. Nimm <strong>Sortieren …</strong>: Schlüssel 1 Klasse, Schlüssel 2 Runden.";
       else if (was === "dlg" && keys && keys.length < 2) tipp = "Dir fehlt <strong>Sortierschlüssel 2</strong>: Runden, absteigend.";
       else if (was === "dlg") tipp = "Fast. Schlüssel 1: Klasse <strong>aufsteigend</strong>. Schlüssel 2: Runden <strong>absteigend</strong>.";
@@ -575,9 +575,9 @@ document.addEventListener("DOMContentLoaded", () => {
       why: "Ein Filter versteckt nur. Filter aus – alles ist wieder da.",
       miss: [null, "Ein Filter löscht nichts. Mach ihn aus, dann siehst du alle Zeilen.", "Du musst nichts rückgängig machen. Filter aus reicht."] },
     { q: "Erst nach Klasse, in jeder Klasse die meisten Runden oben. Wie?",
-      options: ["Daten → Sortieren … mit Sortierschlüssel 1 und 2", "Zweimal auf Absteigend sortieren klicken", "Mit dem AutoFilter"], right: 0,
+      options: ["Daten → Sortieren … mit Sortierschlüssel 1 und 2", "Erst die Klasse sortieren, danach die Runden", "Mit dem AutoFilter"], right: 0,
       why: "Sortierschlüssel 1: Klasse aufsteigend. Sortierschlüssel 2: Runden absteigend.",
-      miss: [null, "Dann zählt nur das letzte Sortieren – die Klassen sind wieder gemischt.", "Der AutoFilter versteckt Zeilen – er ordnet nicht nach zwei Spalten."] },
+      miss: [null, "Dann ordnet Calc am Ende nach Runden. Die Klassen sind wieder gemischt.", "Der AutoFilter versteckt Zeilen – er ordnet nicht nach zwei Spalten."] },
     { q: "Wann zählt Sortierschlüssel 2?",
       options: ["Nur wenn Schlüssel 1 gleich ist", "Immer zuerst", "Nie"], right: 0,
       why: "Zum Beispiel innerhalb einer Klasse: Erst wenn die Klasse gleich ist, entscheiden die Runden.",
@@ -594,8 +594,8 @@ document.addEventListener("DOMContentLoaded", () => {
       options: ["UND", "ODER"], right: 0,
       why: "UND: Beide Bedingungen müssen stimmen.",
       miss: [null, "ODER: Eine reicht. Dann siehst du alle aus der 9a und alle mit mindestens 20 Runden."] },
-    { q: "Direkt unter der Liste steht die Summe – ohne leere Zeile. Du sortierst. Was passiert?",
-      options: ["Die Summe wird mitsortiert und rutscht in die Liste", "Die Summe bleibt unten", "Calc fragt nach"], right: 0,
+    { q: "Direkt unter der Liste steht die Summe – ohne leere Zeile. Du sortierst nach Runden, absteigend. Was passiert?",
+      options: ["Die Summe wird mitsortiert und rutscht nach oben", "Die Summe bleibt unten", "Calc fragt nach"], right: 0,
       why: "Calc hält die Summenzeile für einen Datensatz. Lass eine leere Zeile zwischen Liste und Summe.",
       miss: [null, "Leider nicht – ohne leere Zeile gehört sie für Calc zur Liste.", "Calc fragt nicht. Es sortiert sie einfach mit."] },
     { q: "Für den Seriendruck sollen nur die Läufer mit Urkunde in Writer. Reicht der AutoFilter?",

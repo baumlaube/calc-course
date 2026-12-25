@@ -24,16 +24,16 @@
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="stylesheet" href="../assets/kurs.css?v=6194ecf799">
 <script src="../assets/i18n.js?v=86a573a20b" data-page="k9-03-wenn" data-langs="de,en,uk,ar,ru,tr,fa,ro,sq,pl,vi,fr,es,bs"></script>
-<script src="../assets/kurs.js?v=a069fee970"></script>
-<script src="../assets/minicalc.js?v=f83ea4fcf3" defer></script>
-<script src="../assets/wdh.js?v=cf81cfa0bf" defer></script>
-<script src="../assets/register.js?v=851ec0bb51" defer></script>
+<script src="../assets/kurs.js?v=a328b4052c"></script>
+<script src="../assets/minicalc.js?v=4098fea751" defer></script>
+<script src="../assets/wdh.js?v=c00317caf8" defer></script>
+<script src="../assets/register.js?v=85cdad4db0" defer></script>
 <script src="../assets/anim.js?v=7348d88fa2" defer></script>
-<script src="../assets/spiel.js?v=346af569e8" defer></script>
-<script src="../assets/spiel-schiffe.js?v=fc42d4c791" defer></script>
-<script src="../assets/spiel-sudoku.js?v=914fc420a2" defer></script>
-<script src="../assets/spiel-verschmelzen.js?v=453e41a8ed" defer></script>
-<script src="../assets/stufen.js?v=e1bdec1838" defer></script>
+<script src="../assets/spiel.js?v=fe2328845f" defer></script>
+<script src="../assets/spiel-schiffe.js?v=49bdb45bca" defer></script>
+<script src="../assets/spiel-sudoku.js?v=67fb0d6351" defer></script>
+<script src="../assets/spiel-verschmelzen.js?v=6cbed176fa" defer></script>
+<script src="../assets/stufen.js?v=914563a9df" defer></script>
 </head>
 <body>
 
@@ -252,7 +252,7 @@
   <!-- ★ · Minispiel: geht erst auf, wenn Kurz-Check und alle Pflichtaufgaben erledigt sind (register.js) -->
   <section class="card spiel-block sp-zu" id="spiel">
     <h2><span class="step-no">★</span> Minispiel <span class="chip">5 Min</span></h2>
-    <p class="lead">Geschafft! Du hast <strong>5 Minuten</strong> Spielzeit.</p>
+    <p class="lead">Geschafft! Für jede Lektion gibt es <strong>5 Minuten</strong> Spielzeit.</p>
     <div id="spiel1"></div>
   </section>
 
@@ -387,20 +387,20 @@ document.addEventListener("DOMContentLoaded", () => {
       want: (v) => yn(String(v).toLowerCase() === "bus"),
       hint2: () => T("In A2 steht Bus, also soll Ja herauskommen. Vergleiche mit <code>A2=\"Bus\"</code>."),
       done: T("✔ Stufe 1 geschafft! Bus → Ja, Fahrrad → Nein.") },
-    { title: "Stufe 2 · Zahlen vergleichen", head: "Alter", vals: [12, 15],
+    { title: "Stufe 2 · Zahlen vergleichen", head: "Alter", vals: [12, 15], probe: [14, 13], zeichen: /A\$?2<14(?!\d)|14>\$?A\$?2/,
       q: "Frage: <strong>Ist das Alter kleiner als 14?</strong> Jetzt ohne Vorlage. Tipp: kleiner heißt <code>&lt;</code>.",
       want: (v) => yn(v < 14),
       hint2: () => T("12 ist kleiner als 14 – also Ja. Zahlen stehen <strong>ohne</strong> Anführungszeichen: <code>A2&lt;14</code>."),
       hint3: () => T("15 ist nicht kleiner als 14 – also Nein. Prüfe dein Zeichen."),
       done: T("✔ Stufe 2 geschafft!") },
-    { title: "Stufe 3 · Achtung, Grenze!", head: "Punkte", vals: [50, 47],
-      q: "Frage: <strong>Hat jemand mindestens 50 Punkte?</strong>",
+    { title: "Stufe 3 · Achtung, Grenze!", head: "Punkte", vals: [50, 47], probe: [49, 80], zeichen: /A\$?2>=50(?!\d)|50<=\$?A\$?2/,
+      q: "Frage: <strong>Sind es mindestens 50 Punkte?</strong>",
       want: (v) => yn(v >= 50),
       hint2: () => T("In A2 stehen genau 50 Punkte. „Mindestens 50“ heißt: 50 zählt mit! Darum <code>&gt;=</code> und nicht <code>&gt;</code>."),
       hint3: () => T("47 ist weniger als 50 – also Nein."),
       done: T("✔ Stufe 3 geschafft! Bei „mindestens“ gehört die Grenze dazu: <code>&gt;=</code>.") },
-    { title: "Stufe 4 · Eigene Antworten", head: "Punkte", vals: [62, 49],
-      q: "Gleiche Frage wie in Stufe 3. Aber die Antworten heißen jetzt <strong>bestanden</strong> und <strong>durchgefallen</strong>.",
+    { title: "Stufe 4 · Eigene Antworten", head: "Punkte", vals: [62, 49], probe: [50, 49],
+      q: "Frage: <strong>Sind es mindestens 50 Punkte?</strong> Die Antworten heißen jetzt <strong>bestanden</strong> und <strong>durchgefallen</strong>.",
       want: (v) => (v >= 50 ? "bestanden" : "durchgefallen"),
       hint2: () => T("Statt <code>\"Ja\"</code> schreibst du <code>\"bestanden\"</code>, statt <code>\"Nein\"</code> schreibst du <code>\"durchgefallen\"</code>."),
       hint3: () => T("49 Punkte – durchgefallen. Prüfe die Sonst-Antwort."),
@@ -412,7 +412,7 @@ document.addEventListener("DOMContentLoaded", () => {
     { q: "In A5 steht Katze. Was zeigt <code>=WENN(A5=\"Hund\";\"Ja\";\"Nein\")</code>?",
       options: ["Ja", "Nein", "Katze"], right: 1,
       why: "Die Frage ist: Steht in A5 Hund? Nein – dort steht Katze.",
-      miss: ["Ja kommt nur, wenn die Frage stimmt.", null, "WENN zeigt nie einfach den Inhalt von A5. Es zeigt den Dann- oder den Sonst-Teil."] },
+      miss: ["Ja kommt nur, wenn die Frage stimmt.", null, "In dieser Formel stehen nur zwei Antworten: Ja und Nein. Katze kann nicht herauskommen."] },
     { q: "Welches Zeichen heißt „mindestens“?",
       options: ["<code>&gt;</code>", "<code>&lt;=</code>", "<code>&gt;=</code>"], right: 2,
       why: "Mindestens 50 heißt: 50 oder mehr. Die Grenze zählt mit: >=.",
