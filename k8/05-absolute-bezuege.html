@@ -22,11 +22,11 @@
 <link rel="icon" href="../favicon.ico" sizes="any">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-<link rel="stylesheet" href="../assets/kurs.css?v=6194ecf799">
+<link rel="stylesheet" href="../assets/kurs.css?v=faf2f8ff52">
 <script src="../assets/i18n.js?v=86a573a20b" data-page="k8-05-absolute-bezuege" data-langs="de,en,uk,ar,ru,tr,fa,ro,sq,pl,vi,fr,es,bs"></script>
 <script src="../assets/kurs.js?v=a328b4052c"></script>
 <script src="../assets/minicalc.js?v=4098fea751" defer></script>
-<script src="../assets/register.js?v=85cdad4db0" defer></script>
+<script src="../assets/register.js?v=62909d8a0b" defer></script>
 <script src="../assets/wdh.js?v=c00317caf8" defer></script>
 <script src="../assets/anim.js?v=7348d88fa2" defer></script>
 <script src="../assets/spiel.js?v=fe2328845f" defer></script>
@@ -149,7 +149,7 @@
 
     <h3 class="sub">So setzt du das $</h3>
     <ol class="howto">
-      <li>Klick in der Formel auf <code>B2</code>.</li>
+      <li>Klick auf C5. Klick dann oben in der Formel auf <code>B2</code>.</li>
       <li>Drück <kbd>F4</kbd>.</li>
     </ol>
     <p class="note">Auf manchen Laptops: zusätzlich <kbd>Fn</kbd> drücken. Du kannst das <code>$</code> auch selbst tippen: <kbd>Umschalt</kbd> + <kbd>4</kbd>.</p>
@@ -161,14 +161,14 @@
   <section class="card" id="ausprobieren" data-tab="Training" data-wait>
     <h2><span class="step-no">3</span> Selbst ausprobieren <span class="chip">5 Min</span></h2>
     <div id="calc2"></div>
-    <p class="lead">Klick auf die gelbe Zelle C5 und tippe oben in die Eingabezeile eine Formel, die du nach unten ziehen kannst. Mit <kbd>Enter</kbd> bestätigst du. Dann ziehst du am Ausfüllkästchen bis C9.</p>
+    <p class="lead">Berechne in C5 den Verdienst für Montag: Stunden mal Stundenlohn. Die Formel soll auch nach dem Ziehen in jeder Zeile stimmen. Tippe sie oben in die Eingabezeile und drück <kbd>Enter</kbd>. Dann ziehst du am Ausfüllkästchen bis C9.</p>
     <p class="fb" id="fb2" aria-live="polite"></p>
     <details class="spicker" open>
       <summary><span class="t">📋 Spicker: So setzt du den Anker</span></summary>
       <ul>
         <li>Ein <code>$</code> hält fest: <code>$B$2</code> bleibt beim Ausfüllen immer B2. Das ist ein <strong>absoluter Bezug</strong>.</li>
-        <li>Schnell gesetzt: In der Formel auf den Bezug klicken und <kbd>F4</kbd> drücken.</li>
-        <li><strong>Faustregel:</strong> Zeigt die Formel auf EINE feste Zelle (Preis, Lohn, Anzahl …), braucht sie ein <code>$</code>.</li>
+        <li>Schnell gesetzt: Oben in der Eingabezeile auf <code>B2</code> klicken und <kbd>F4</kbd> drücken.</li>
+        <li><strong>Faustregel:</strong> Brauchen alle Zeilen dieselbe Zelle (Preis, Lohn, Anzahl …)? Dann setz dort den Anker, zum Beispiel <code>$B$2</code>.</li>
       </ul>
     </details>
   </section>
@@ -347,7 +347,7 @@ document.addEventListener("DOMContentLoaded", () => {
     feedback(fb1, start +
       T("In C6 steht <strong>0,00 €</strong>. Schau dir die farbigen Rahmen an: Aus <code>=B5*B2</code> wurde <code>=B6*<strong>B3</strong></code>.") + " " +
       T("Der Bezug auf den Stundenlohn ist mit nach unten gewandert, und <strong>B3 ist leer</strong>.") + " " +
-      T("Klick auch C7 bis C9 an: Dort wird mit dem Text „Stunden“ gerechnet (#WERT!) oder mit Stunden statt Lohn."),
+      T("Klick auch C7 bis C9 an: C7 rechnet mit dem Wort „Stunden“, darum steht dort #WERT!. C8 und C9 rechnen mit Stunden statt mit dem Lohn."),
       b.dataset.v === "0" ? "ok" : "hint");
   });
 
@@ -440,7 +440,7 @@ document.addEventListener("DOMContentLoaded", () => {
       feedback(fb2, "Du hältst zu viel fest. B5 hat ein $. So rechnet jede Zeile mit den Stunden von Montag. Nur B2 bekommt das $: <code>=B5*$B$2</code>. Fülle dann neu aus.", "hint");
       return;
     }
-    feedback(fb2, `Klick mal C6 an: Da steht <code>${c.getRaw("C6")}</code>. Der Bezug auf den Stundenlohn ist mitgewandert! Setze in C5 das Anker-Zeichen, z. B. <code>=B5*$B$2</code>, und fülle neu aus.`, "hint");
+    feedback(fb2, `Klick mal C6 an: Da steht <code>${c.getRaw("C6")}</code>. Der Bezug auf den Stundenlohn ist mitgewandert! Setze in C5 den Anker bei B2 und fülle neu aus. Wie das geht, steht im Spicker.`, "hint");
   });
 
   /* ---------- 4 · Quiz ---------- */
@@ -468,16 +468,20 @@ document.addEventListener("DOMContentLoaded", () => {
   const rettung = check.concat([
     { q: "In C5 steht <code>=B5*B2</code>. Du ziehst die Formel nach C6. Was steht dann in C6?",
       options: ["<code>=B6*B3</code>", "<code>=B6*B2</code>", "<code>=B5*B2</code>"], right: 0,
-      why: "Ohne $ wandern beide Bezüge eine Zeile mit." },
+      why: "Ohne $ wandern beide Bezüge eine Zeile mit.",
+      miss: [null, "B2 hat kein $. Darum wandert auch B2 mit.", "Beim Ziehen nach unten zählen die Zeilennummern weiter."] },
     { q: "Was bedeutet das <code>$</code> in <code>$B$2</code>?",
       options: ["B2 bleibt beim Ausfüllen fest.", "In B2 steht ein Geldbetrag.", "B2 wird gelöscht."], right: 0,
-      why: "Das $ ist ein Anker – kein Euro-Zeichen." },
+      why: "Das $ ist ein Anker – kein Euro-Zeichen.",
+      miss: [null, "Das $ hat hier nichts mit Geld zu tun.", "Das $ löscht nichts. Es wirkt erst beim Ausfüllen."] },
     { q: "Alle Formeln rechnen mit <code>$B$2</code>. Der Stundenlohn ändert sich. Was musst du tun?",
       options: ["Nur B2 ändern.", "Jede Formel neu schreiben.", "Die Formeln löschen."], right: 0,
-      why: "Alle Formeln holen den Lohn aus B2. Eine Zelle ändern – alles rechnet neu." },
+      why: "Alle Formeln holen den Lohn aus B2. Eine Zelle ändern – alles rechnet neu.",
+      miss: [null, "Das ist nicht nötig. Alle Formeln schauen in B2 nach.", "Dann rechnet nichts mehr. Alle Formeln schauen in B2 nach."] },
     { q: "Der Lohn steht in B2. Er kann sich ändern. Welche Formel in C5 rechnet nach dem Ziehen in jeder Zeile richtig?",
       options: ["<code>=B5*$B$2</code>", "<code>=$B$5*B2</code>", "<code>=B5*11</code>"], right: 0,
-      why: "Die Stunden wandern mit, der Lohn bleibt fest. Eine feste Zahl in der Formel rechnet bei einer Lohnerhöhung falsch." },
+      why: "Die Stunden wandern mit, der Lohn bleibt fest. Eine feste Zahl in der Formel rechnet bei einer Lohnerhöhung falsch.",
+      miss: [null, "Der Anker sitzt an der falschen Stelle. Die Stunden in B5 sollen wandern.", "Das stimmt nur, solange der Lohn 11 € ist. Er kann sich aber ändern."] },
   ]);
   // Kurz-Check: zufällige Runden aus allen Fragen (Kurz-Check + Rettungsfragen)
   kurzCheck(document.getElementById("quiz"), rettung, { onDone: () => Register.done("check") });

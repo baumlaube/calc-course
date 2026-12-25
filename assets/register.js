@@ -97,7 +97,11 @@
       }
       nav.appendChild(nb);
       p.appendChild(nav);
-      return { b, nav, p };
+      const warte = document.createElement("p");   // wer an der Animation vorbeirollt, sucht unten „Weiter“ (Prüfung 25.12.2026)
+      warte.className = "note reg-warte";
+      warte.textContent = T("„Weiter“ erscheint hier, sobald du oben alles gemacht hast.");
+      p.appendChild(warte);
+      return { b, nav, p, warte };
     });
     bar.append(...tabs.map((t) => t.b));
     if (opts.nr) {   // Lektionsnummer rechts im Balken: Die Lehrkraft sieht im Vorbeigehen, ob die richtige Lektion offen ist
@@ -237,6 +241,7 @@
         t.b.tabIndex = i === cur ? 0 : -1;
         t.p.hidden = i !== cur;
         t.nav.hidden = !done.has(t.p.id);
+        t.warte.hidden = done.has(t.p.id);
       });
     }
 

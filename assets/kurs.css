@@ -555,6 +555,7 @@ details.woerter td { text-align: start; }
 .reg-panel > h2 .step-no { display: none; }
 .reg-next { display: flex; justify-content: flex-end; margin-top: 18px; }
 .reg-next .btn { font-size: 17px; padding: 12px 22px; }
+.reg-warte { text-align: end; margin: 18px 0 0; }
 /* Lernblock zugeklappt (nach „Weiter zu den Übungen in Calc“): nur eine Leiste zum Wiederaufklappen */
 .reg-zu-leiste { display: none; }
 .register.reg-zu > :not(.reg-zu-leiste) { display: none; }
