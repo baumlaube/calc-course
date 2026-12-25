@@ -590,6 +590,7 @@ details.woerter td { text-align: start; }
 .bild-tabs { display: inline-flex; border-top: 0; margin: 0 0 10px; padding-left: 38px; background: none; }
 .bild-tabs .mc-tab { cursor: default; }
 .bild-wrap { overflow-x: auto; }
+@media (max-width: 420px) { .bild { font-size: 14px; } .bild td { min-width: 56px; padding: 5px 6px; } .bild th { padding: 3px 5px; min-width: 24px; } }   /* sonst liegt bei vier Spalten die letzte außerhalb */
 @keyframes mc-blink { 0%, 100% { background: transparent; } 40% { background: #fff3a8; } }
 .mc-blink td.mc-sel, .mc-blink .mc-blink-cell { animation: mc-blink 1s ease-in-out 2; }
 /* Lektionsnummer rechts im Reiterbalken (nicht am Handy) */

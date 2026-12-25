@@ -22,7 +22,7 @@
 <link rel="icon" href="../favicon.ico" sizes="any">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-<link rel="stylesheet" href="../assets/kurs.css?v=faf2f8ff52">
+<link rel="stylesheet" href="../assets/kurs.css?v=a3e74927f8">
 <script src="../assets/i18n.js?v=86a573a20b" data-page="k8-02-erste-formeln" data-langs="de,en,uk,ar,ru,tr,fa,ro,sq,pl,vi,fr,es,bs"></script>
 <script src="../assets/kurs.js?v=a328b4052c"></script>
 <script src="../assets/minicalc.js?v=f93775b3f3" defer></script>
@@ -93,14 +93,14 @@
     <p class="lead">🛒 Mia kauft Schulsachen. Bei den <strong>Heften</strong> hat sie im Kopf gerechnet und in D2 einfach <code>4,50</code> eingetippt. Bei den <strong>Stiften</strong> steht in D3 eine Formel. Du musst nichts eintippen.</p>
     <div class="bild-wrap" id="bild1"></div>
     <div id="calc1" hidden></div>
-    <p><strong>Überleg:</strong> Beides wird teurer. Was zeigt <strong>D2</strong> danach?</p>
+    <p><strong>Überleg:</strong> Hefte und Stifte werden teurer. Mia ändert nur die Preise in Spalte C. Was zeigt <strong>D2</strong> danach?</p>
     <div class="choices" id="predict">
       <button type="button" class="choice" data-v="neu">Den neuen, höheren Betrag</button>
       <button type="button" class="choice" data-v="alt">Immer noch 4,50 €</button>
       <button type="button" class="choice" data-v="err">Eine Fehlermeldung</button>
     </div>
     <p class="fb" id="fb1" aria-live="polite"></p>
-    <p class="note">🏁 Heute schreibst du deine ersten Formeln: Calc rechnet für dich – und rechnet von selbst neu. Nach den Aufgaben in Calc wartet ein Minispiel auf dich.</p>
+    <p class="note">🏁 Heute schreibst du deine ersten Formeln. Nach dem Kurz-Check und den Aufgaben in Calc wartet ein Minispiel auf dich.</p>
   </section>
 
   <!-- 0 · Weißt du noch? -->
@@ -114,7 +114,7 @@
   <section class="card" id="erklaerung" data-tab="Formel" data-wait>
     <h2><span class="step-no">2</span> So baust du eine Formel <span class="chip">6 Min</span></h2>
     <div id="anim1"></div>
-    <div class="rule">Eine Formel beginnt immer mit <code>=</code>.<br>Statt Zahlen schreibst du <strong>Zellen</strong> hinein.</div>
+    <div class="rule">Eine Formel beginnt immer mit <code>=</code>.<br>Statt der Zahl schreibst du die <strong>Zelle</strong> hinein, z. B. <code>B2</code>.</div>
 
     <div class="tbl-scroll">
       <table class="plain">
@@ -134,21 +134,22 @@
       <li><kbd>=</kbd> tippen.</li>
       <li>Zelle B2 <strong>anklicken</strong>, nicht abtippen.</li>
       <li><kbd>*</kbd> tippen, dann C2 anklicken.</li>
-      <li><kbd>Enter</kbd>.</li>
+      <li><kbd>Enter</kbd> drücken.</li>
     </ol>
 
     <div class="compare">
       <div>
-        <h3>So rechnet Calc beim Schulbedarf</h3>
+        <h3>So rechnet Calc beim Kinoabend</h3>
+        <div class="bild-wrap" id="bild2"></div>
         <ol class="rows">
-          <li><span class="cell">D2</span><span class="day">Hefte</span><code>=B2*C2</code>
-              <span class="calc">B2 ist 3 Stück, C2 ist 1,50 € → 4,50 €</span></li>
-          <li><span class="cell">D5</span><span class="day">Summe</span><code>=D2+D3+D4</code>
-              <span class="calc">4,50 € + 3,20 € + 2,20 € → 9,90 €</span></li>
-          <li><span class="cell">D7</span><span class="day">Rest vom Budget</span><code>=D6-D5</code>
-              <span class="calc">D6 ist 30,00 €, D5 ist 9,90 € → 20,10 €</span></li>
+          <li><span class="cell">D2</span><span class="day">Kinokarten</span><code>=B2*C2</code>
+              <span class="calc">B2 ist 5 Stück, C2 ist 9,00 € → 45,00 €</span></li>
+          <li><span class="cell">D4</span><span class="day">Summe</span><code>=D2+D3</code>
+              <span class="calc">45,00 € + 8,00 € → 53,00 €</span></li>
+          <li><span class="cell">D6</span><span class="day">Rest</span><code>=D5-D4</code>
+              <span class="calc">D5 ist 60,00 €, D4 ist 53,00 € → 7,00 €</span></li>
         </ol>
-        <p class="note">Ändert sich eine Zahl, rechnet Calc alles von selbst neu.</p>
+        <p class="note">Ändert sich eine Zelle, rechnen alle Formeln mit dieser Zelle von selbst neu.</p>
       </div>
     </div>
 
@@ -158,7 +159,7 @@
   <section class="card" id="ausprobieren" data-tab="Training" data-wait>
     <h2><span class="step-no">3</span> Selbst ausprobieren <span class="chip">5 Min</span></h2>
     <div id="calc2"></div>
-    <p class="lead">Fülle die gelben Zellen von oben nach unten: D2, dann D5, dann D7.<br><strong>Tipp:</strong> Nach dem <code>=</code> kannst du die Zellen einfach in der Tabelle anklicken, wie in Calc.</p>
+    <p class="lead">Schreib in jede gelbe Zelle eine Formel: erst D2, dann D5, dann D7.<br>Das Budget ist das Geld, das Mia ausgeben darf. Der Rest ist das, was übrig bleibt.<br><strong>Tipp:</strong> Nach dem <code>=</code> kannst du die Zellen einfach in der Tabelle anklicken, wie in Calc.</p>
     <p class="fb" id="fb2" aria-live="polite"></p>
     <details class="spicker" open>
       <summary><span class="t">📋 Spicker: So baust du eine Formel</span></summary>
@@ -166,7 +167,7 @@
         <li>Eine Formel beginnt immer mit <code>=</code>.</li>
         <li>Rechenzeichen: <code>+</code> plus · <code>-</code> minus · <code>*</code> mal · <code>/</code> geteilt.</li>
         <li><strong>Zellen statt Zahlen:</strong> <code>=B2*C2</code> statt <code>=3*1,5</code>. Ändert sich eine Zahl, rechnet Calc von selbst neu.</li>
-        <li>Zellen einfügen: Beim Tippen der Formel die Zelle einfach <strong>anklicken</strong>.</li>
+        <li>Zellen in die Formel holen: Beim Tippen die Zelle einfach <strong>anklicken</strong>.</li>
         <li>Calc zeigt <code>#WERT!</code>? Dann steht in einer Zelle Text statt einer Zahl, z. B. <code>2 Euro</code>. Nur die Zahl tippen.</li>
       </ul>
     </details>
@@ -307,9 +308,9 @@ document.addEventListener("DOMContentLoaded", () => {
     const calc1 = new MiniCalc(box1, { cols: 4, rows: 3, cells: cells1, styles: styles1, formats: { C: "eur", D: "eur" }, select: "D2" });
     feedback(fb1, "Die Preise steigen … schau auf Spalte C und D!", "info");
     await new Promise((r) => setTimeout(r, 500));
-    calc1.select("C2"); calc1.set("C2", 2);
+    calc1.set("C2", 2); calc1.select("C2");
     await new Promise((r) => setTimeout(r, 700));
-    calc1.select("C3"); calc1.set("C3", 1);
+    calc1.set("C3", 1); calc1.select("C3");
     await new Promise((r) => setTimeout(r, 700));
     calc1.select("D2");
     Register.done("problem");
@@ -327,13 +328,13 @@ document.addEventListener("DOMContentLoaded", () => {
     calc: { cols: 4, rows: 3, cells: Object.fromEntries(Object.entries(cells1).filter(([a]) => a !== "D2")), styles: styles1, formats: { C: "eur", D: "eur" }, select: "A1" },
     intro: "Schau zu: So baut Mia die Formel für die Hefte. Klick auf Start.",
     steps: [
-      { say: "Ergebniszelle <strong>D2</strong> anklicken, dann <kbd>=</kbd> tippen.",
+      { say: "Mia klickt die Ergebniszelle <strong>D2</strong> an und tippt <kbd>=</kbd>.",
         run: async (h) => { h.select("D2"); await h.wait(400); h.c.input.value = "="; h.c.input.classList.add("anim-typing"); await h.wait(600); } },
-      { say: "Jetzt <strong>B2 anklicken</strong> – nicht abtippen. Calc schreibt die Adresse selbst in die Formel.",
+      { say: "Jetzt <strong>klickt sie B2 an</strong>, statt die Zahl abzutippen. Calc schreibt die Adresse selbst in die Formel.",
         run: async (h) => { h.c.input.value = "=B2"; h.c.showRefs("=B2"); h.flash(["B2"]); await h.wait(800); } },
-      { say: "<kbd>*</kbd> tippen (mal), dann <strong>C2</strong> anklicken.",
+      { say: "Sie tippt <kbd>*</kbd> (mal) und klickt <strong>C2</strong> an.",
         run: async (h) => { h.c.input.value = "=B2*C2"; h.c.showRefs("=B2*C2"); h.flash(["C2"]); await h.wait(800); } },
-      { say: "<kbd>Enter</kbd>: D2 zeigt das Ergebnis, 4,50 €. Oben in der Eingabezeile steht weiter die Formel.",
+      { say: "Mia drückt <kbd>Enter</kbd>: D2 zeigt das Ergebnis, 4,50 €. Klickt sie D2 wieder an, steht oben in der Eingabezeile die Formel.",
         run: async (h) => { h.c.input.classList.remove("anim-typing"); h.set("D2", "=B2*C2"); h.select("D2"); h.flash(["D2"]); await h.wait(800); } },
       { say: "Die Hefte werden teurer: 2,00 € statt 1,50 €. Schau auf D2 – noch steht dort 4,50 €.", knopf: "✎ Ändern ▶",
         run: async (h) => { h.select("C2"); h.mark(["C2", "D2"]); } },
@@ -342,6 +343,13 @@ document.addEventListener("DOMContentLoaded", () => {
     ],
     onDone: () => Register.done("erklaerung"),
   });
+
+  // eigenes Beispiel: Die Formeln fürs Training (D2, D5, D7) sollen die Schüler selbst finden
+  Kurs.bild(document.getElementById("bild2"), { cols: 4, rows: 6,
+    cells: { A1: "Artikel", B1: "Anzahl", C1: "Preis", D1: "Gesamt",
+             A2: "Kinokarten", B2: 5, C2: "9,00 €", D2: "45,00 €", A3: "Popcorn", B3: 2, C3: "4,00 €", D3: "8,00 €",
+             A4: "Summe", D4: "53,00 €", A5: "Geld dabei", D5: "60,00 €", A6: "Rest", D6: "7,00 €" },
+    styles: { A1: "head", B1: "head", C1: "head", D1: "head", C2: "num", C3: "num", D2: "num", D3: "num", D4: "num", D5: "num", D6: "num" } });
 
   /* ---------- 3 · Ausprobieren ---------- */
   const fb2 = document.getElementById("fb2");
@@ -363,9 +371,10 @@ document.addEventListener("DOMContentLoaded", () => {
     if (!raw.startsWith("=")) return { ok: false, msg: typeof c.get(cell) === "string"
       ? `In ${cell} steht Text, keine Formel. Eine Formel beginnt mit <code>=</code>.`
       : `In ${cell} steht nur eine getippte Zahl. Was passiert, wenn sich ein Preis ändert? Beginne mit <code>=</code>.` };
+    if (/\d[x×·]/i.test(raw)) return { ok: false, msg: `Welches Zeichen ist in Calc <strong>mal</strong>? Schau in den Spicker.` };
     const v = c.get(cell);
     if (v instanceof MiniCalc.CalcError && v.code === "#WERT!") return { ok: false, msg: `${cell} zeigt <strong>#WERT!</strong>: In deiner Formel ist eine Zelle mit einem Wort. Prüfe, ob du die richtigen Zellen angeklickt hast.` };
-    if (v instanceof MiniCalc.CalcError) return { ok: false, msg: `In ${cell} steht der Fehler <strong>${v.code}</strong>. Prüfe die Schreibweise.` };
+    if (v instanceof MiniCalc.CalcError) return { ok: false, msg: `${cell} zeigt <strong>${v.code}</strong>. Prüfe die Schreibweise.` };
     if (onlyNumbers(raw)) return { ok: false, msg: `In deiner Formel in ${cell} steht eine <strong>Zahl</strong>. Klick lieber die Zellen an, dann rechnet Calc bei Änderungen neu.` };
     if (!near(v, want)) return { ok: false, msg: hintWrong };
     return { ok: true };
@@ -405,14 +414,14 @@ document.addEventListener("DOMContentLoaded", () => {
       options: ["<kbd>*</kbd>", "<kbd>x</kbd>", "<kbd>·</kbd>"], right: 0,
       why: "Calc nimmt den Stern * für mal und den Schrägstrich / für geteilt.",
       miss: [null, "Für Calc ist x ein Buchstabe, kein Rechenzeichen.", "Den Malpunkt aus Mathe gibt es auf der Tastatur nicht."] },
-    { q: "In D5 steht <code>=3*1,5</code>. Der Preis in C5 ändert sich. Was passiert mit D5?",
+    { q: "In C5 steht der Preis 1,50 €. In D5 steht <code>=3*1,5</code>. Jemand ändert C5 auf 2,00 €. Was passiert mit D5?",
       options: ["D5 rechnet neu", "D5 bleibt 4,50", "D5 zeigt einen Fehler"], right: 1,
       why: "In der Formel stehen nur Zahlen, keine Zellen. Darum weiß Calc nicht, dass C5 dazugehört.",
       miss: ["C5 steht gar nicht in der Formel.", null, "Die Formel ist nicht kaputt. Sie rechnet nur weiter mit den alten Zahlen."] },
-    { q: "Wie kommt B5 am sichersten in eine Formel?",
-      options: ["Die Zahl aus B5 abtippen", "Das Ergebnis im Kopf rechnen und eintippen", "Die Zelle B5 anklicken"], right: 2,
+    { q: "Deine Formel soll mit der Zelle B5 rechnen. Was machst du nach dem <code>=</code>?",
+      options: ["Die Zahl aus B5 abtippen", "Im Kopf rechnen und das Ergebnis eintippen", "Die Zelle B5 anklicken"], right: 2,
       why: "Anklicken geht schnell und du vertippst dich nicht. Und die Formel rechnet mit, wenn sich B5 ändert.",
-      miss: ["Dann steht eine feste Zahl in der Formel. Ändert sich B5, rechnet sie nicht mit.", "Dann steht gar keine Formel in der Zelle. Calc kann nichts neu rechnen.", null] },
+      miss: ["Dann steht eine feste Zahl in der Formel. Ändert sich B5, rechnet sie nicht mit.", "Dann steht nur das fertige Ergebnis da. Calc kann nichts neu rechnen.", null] },
   ];
 
   /* ---------- ★ · Minispiel als Belohnung ---------- */
@@ -420,16 +429,20 @@ document.addEventListener("DOMContentLoaded", () => {
   const rettung = checkFragen.concat([
     { q: "Womit beginnt jede Formel?",
       options: ["<code>=</code>", "<code>+</code>", "<code>€</code>"], right: 0,
-      why: "Ohne <code>=</code> ist es für Calc nur Text." },
+      why: "Ohne <code>=</code> ist es für Calc nur Text.",
+      miss: [null, "Das Plus steht zwischen zwei Zellen, z. B. <code>=B5+B6</code>. Was steht ganz vorne?", "Das € ist eine Einheit. Damit beginnt keine Formel."] },
     { q: "Du willst Anzahl (B4) mal Preis (C4) rechnen. Welche Formel stimmt?",
       options: ["<code>=B4*C4</code>", "<code>=B4xC4</code>", "<code>B4*C4</code>"], right: 0,
-      why: "Mal ist in Calc der Stern <code>*</code>. Und vorne steht immer <code>=</code>." },
-    { q: "In D2 steht die getippte Zahl <code>4,50</code>. Der Preis ändert sich. Was zeigt D2?",
+      why: "Mal ist in Calc der Stern <code>*</code>. Und vorne steht immer <code>=</code>.",
+      miss: [null, "Für Calc ist x ein Buchstabe, kein Rechenzeichen.", "Vorne fehlt das <code>=</code>. Dann zeigt Calc nur den Text."] },
+    { q: "In C2 steht der Preis für ein Heft. In D2 hat jemand für drei Hefte <code>4,50</code> eingetippt. Jetzt ändert sich der Preis in C2. Was zeigt D2?",
       options: ["Immer noch 4,50", "Den neuen Betrag", "Eine Fehlermeldung"], right: 0,
-      why: "Eine getippte Zahl rechnet nie neu. Nur eine Formel tut das." },
+      why: "Eine getippte Zahl rechnet nie neu. Nur eine Formel tut das.",
+      miss: [null, "Dafür müsste in D2 eine Formel stehen. Dort steht aber nur eine Zahl.", "Calc meldet nichts. Eine getippte Zahl ist für Calc in Ordnung."] },
     { q: "Warum klickst du in der Formel die Zellen an, statt die Zahlen zu tippen?",
       options: ["Dann rechnet Calc bei Änderungen neu.", "Weil Calc mit Zahlen nicht rechnen kann.", "Damit die Formel kürzer ist."], right: 0,
-      why: "Mit Zellen holt sich die Formel immer die aktuelle Zahl." },
+      why: "Mit Zellen holt sich die Formel immer die aktuelle Zahl.",
+      miss: [null, "Calc kann auch mit Zahlen rechnen, z. B. <code>=3*1,5</code>. Aber was passiert, wenn sich der Preis ändert?", "<code>=B2*C2</code> ist nicht kürzer als <code>=3*1,5</code>. Um die Länge geht es nicht."] },
   ]);
   // Kurz-Check: zufällige Runden aus allen Fragen (Kurz-Check + Rettungsfragen)
   kurzCheck(document.getElementById("quiz"), rettung, { onDone: () => Register.done("check") });
@@ -444,7 +457,7 @@ document.addEventListener("DOMContentLoaded", () => {
       q: "Welche Zelle ist in der <strong>2. Spalte</strong> und in der <strong>3. Zeile</strong>? Klick sie an.",
       table: { cols: 3, rows: 4, cells: { A1: "Tier", B1: "Alter", C1: "Futter", A2: "Hund", B2: 3, C2: "Dose", A3: "Katze", B3: 5, C3: "Fisch", A4: "Hase", B4: 2, C4: "Möhre" }, styles: { A1: "head", B1: "head", C1: "head" } },
       cell: "B3",
-      miss: (a) => (a === "C2" ? "Das ist C2: 3. Spalte und 2. Zeile. Erst kommt die Spalte (Buchstabe), dann die Zeile (Zahl)." : `Das ist ${a}. Die 2. Spalte heißt B. Such dort die Zeile 3.`),
+      miss: (a) => (a === "C2" ? "Das ist C2: 3. Spalte und 2. Zeile. Erst kommt die Spalte (Buchstabe), dann die Zeile (Zahl)." : a === "B4" ? "Das ist B4. Die Überschriften zählen mit: Sie stehen in Zeile 1." : `Das ist ${a}. Die 2. Spalte heißt B. Such dort die Zeile 3.`),
       why: "2. Spalte ist B, 3. Zeile ist 3. Die Zelle heißt B3." },
     { type: "tippen", from: "aus Baustein 1", href: "01-erste-schritte.html",
       q: "Ein Eis kostet 3 Euro 50. Tippe den Preis in B2 – so, dass Calc eine <strong>Zahl</strong> erkennt.",
