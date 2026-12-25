@@ -64,7 +64,6 @@
  "Nichts, Writer überspringt sie": "Nothing, Writer skips it",
  "Einen leeren Brief": "An empty letter",
  "Jede Zeile wird ein Brief – auch eine leere.": "Every row becomes a letter – even an empty one.",
- "In E1 steht „PLZ “ mit Leerzeichen am Ende. Wo siehst du das?": "In E1 it says „PLZ “ with a space at the end. Where can you see that?",
  "In der Zelle": "In the cell",
  "In der Zelle sieht man es nicht. In der Eingabezeile steht der Cursor hinter dem Leerzeichen.": "You can't see it in the cell. In the Eingabezeile (input line) the cursor is behind the space.",
  "Die Liste ist schon mit Writer verbunden. Darfst du „Vorname“ in „Name“ ändern?": "The list is already connected to Writer. May you change „Vorname“ to „Name“?",
@@ -87,7 +86,6 @@
  "🏆 Alle 7 Fehler gefunden! Du bist ein echter Listen-Detektiv.": "🏆 All 7 mistakes found! You are a real list detective.",
  "Klick die Zelle an, in der Emres Nachname steht.": "Click the cell that contains Emre's Nachname (surname).",
  "Spalte B, Zeile 3: B3.": "Column B, row 3: B3.",
- "Calc richtet Zahlen rechts aus und Text links. Was ist in dieser Tabelle Text?": "Calc aligns numbers on the right and text on the left. What is text in this table?",
  "nur Augsburg": "only Augsburg",
  "nur 86150": "only 86150",
  "beides": "both",
@@ -111,5 +109,11 @@
  "Zum Vergleich – vorher: So sah die Liste am Anfang aus. Rot sind alle Fehler.": "<strong>To compare – before:</strong> This is what the list looked like at the start. All mistakes are red.",
  "Und nachher: Kopfzeile in Zeile 1, keine Leerzeichen, kein ß, keine Lücken, überall dieselbe Schreibweise. So klappt der Seriendruck.": "<strong>And after:</strong> Header row in row 1, no spaces, no ß, no gaps, the same spelling everywhere. This is how Seriendruck (mail merge) works.",
  "⇄ Vorher ▶": "⇄ Before ▶",
- "⇄ Nachher ▶": "⇄ After ▶"
+ "⇄ Nachher ▶": "⇄ After ▶",
+ "🔍 In dieser Liste stecken 7 Fehler. Klick die Zellen an, in denen ein Fehler steckt. Schau auch in die Eingabezeile! Ein Punkt · am Ende heißt dort: Da steht ein Leerzeichen.": "🔍 This list has <strong>7 mistakes</strong>. Click the cells that contain a mistake. Look in the Eingabezeile (input line) too! A dot <code>·</code> at the end there means: there is a space.",
+ "In E1 steht „PLZ “ mit Leerzeichen am Ende. Wie findest du es?": "In E1 it says “PLZ ” (postcode) with a space at the end. How do you find it?",
+ "Die Zelle genau ansehen": "Look closely at the cell",
+ "In die Eingabezeile klicken: Der Cursor steht nicht direkt hinter dem Z": "Click in the Eingabezeile (input line): the cursor is not directly after the Z",
+ "Calc zeigt eine Fehlermeldung": "Calc shows an error message",
+ "Calc richtet Zahlen rechts aus und Text links. Schau auf Zeile 2. Was ist dort Text?": "Calc aligns numbers on the right and text on the left. Look at row 2. What is text there?"
 }

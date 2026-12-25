@@ -17,7 +17,6 @@
  "🏁 Heute rechnest du aus, wie Geld wächst und was Raten wirklich kosten. Nach den Aufgaben in Calc wartet ein Minispiel auf dich.": "🏁 Bugün paranın nasıl büyüdüğünü ve taksitlerin gerçekte ne kadara mal olduğunu hesaplıyorsun. Calc'taki görevlerden sonra seni bir mini oyun bekliyor.",
  "3 Jahr für Jahr mehr 10 Min": "<span class=\"step-no\">3</span> Yıldan yıla daha fazla <span class=\"chip\">10 dk</span>",
  "Zinsen: =B4*$B$1Das neue Jahr startet mit dem alten Ende: =D4": "Faiz: <code>=B4*$B$1</code><br/>Yeni yıl, eski yılın sonuyla başlar: <code>=D4</code>",
- "✘ Ab dem 2. Jahr gibt es 0 € Zinsen.": "✘ 2. yıldan itibaren 0 € faiz çıkıyor.",
  "Der Zinssatz ist beim Ziehen weggerutscht.": "Sürüklerken faiz oranı kaydı.",
  "Halt ihn fest: $B$1": "Onu sabitle: <code>$B$1</code>",
  "✘ Die Zinsen sind jedes Jahr gleich.": "✘ Faiz her yıl aynı.",
@@ -87,7 +86,6 @@
  "Das neue Jahr startet mit dem alten Ende.": "Yeni yıl, eski yılın sonuyla başlar.",
  "In B4 steht der Anfang vom 1. Jahr. Die Zinsen würden fehlen.": "B4'te 1. yılın başlangıcı var. Faiz eksik kalırdı.",
  "In C4 stehen nur die Zinsen.": "C4'te sadece faiz var.",
- "Der Zinssatz steht in B1. Welche Formel kannst du nach unten ziehen?": "Faiz oranı B1'de. Hangi formülü aşağı sürükleyebilirsin?",
  "B1 bleibt fest. B4 wandert mit und wird zu B5, B6 und so weiter.": "B1 sabit kalır. B4 birlikte kayar ve B5, B6 vb. olur.",
  "B1 rutscht beim Ziehen weg.": "B1 sürüklerken kayar.",
  "So bleibt auch B4 fest. Dann sind die Zinsen jedes Jahr gleich.": "Böyle B4 de sabit kalır. O zaman faiz her yıl aynı olur.",
@@ -176,5 +174,7 @@
  "von Oma": "büyükanneden",
  "Zinsen": "faiz",
  "Zinseszins": "bileşik faiz",
- "🧮 Die Mathe dahinter verstehen, im Mathekurs: Zinsen · Zinseszins": "🧮 Arkasındaki matematiği anla, matematik kursunda (Almanca): <a href=\"https://mathe.herrseibert.de/zinsen/\">Faiz</a> · <a href=\"https://mathe.herrseibert.de/zinseszins/\">Bileşik faiz</a>"
+ "🧮 Die Mathe dahinter verstehen, im Mathekurs: Zinsen · Zinseszins": "🧮 Arkasındaki matematiği anla, matematik kursunda (Almanca): <a href=\"https://mathe.herrseibert.de/zinsen/\">Faiz</a> · <a href=\"https://mathe.herrseibert.de/zinseszins/\">Bileşik faiz</a>",
+ "✘ Im 2. Jahr gibt es 0 € Zinsen. Darunter steht #WERT!": "✘ 2. yılda 0 € faiz çıkıyor. Altında <code>#WERT!</code> var.",
+ "Der Zinssatz steht in B1. Du ziehst die Formel nach unten. Welche rechnet dann in jeder Zeile richtig?": "Faiz oranı B1'de. Formülü aşağı sürüklüyorsun. Hangisi o zaman her satırda doğru hesaplar?"
 }

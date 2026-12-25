@@ -65,7 +65,6 @@
  "Kino: Wer unter 18 ist, zahlt 8 €. Alle anderen zahlen 10 €. Schreib die Formel in B2.": "Kino: ko je <strong>mlađi od 18</strong>, plaća 8 €. Svi ostali plaćaju 10 €. Napiši formulu u B2.",
  "Wer genau 18 ist, zahlt schon 10 €. „unter 18“ heißt <.": "Ko ima tačno 18, već plaća 10 €. „mlađi od 18“ znači <code>&lt;</code>.",
  "Zahlen stehen ohne Anführungszeichen.": "Brojevi se pišu bez navodnika.",
- "Die Grenze für „bestanden“ steht in B1. Welche Formel kannst du in C4 schreiben und nach unten ziehen?": "Granica za „bestanden“ (položio) je u B1. Koju formulu možeš napisati u C4 i povući prema dolje?",
  "Die Grenze kommt aus B1. Das $ hält B1 beim Ziehen fest.": "Granica dolazi iz B1. <code>$</code> drži B1 fiksnim kad povlačiš.",
  "Die 15 steht fest in der Formel. Ändert sich die Grenze, musst du jede Formel ändern.": "15 je fiksno upisano u formulu. Ako se granica promijeni, moraš mijenjati svaku formulu.",
  "Beim Ziehen rutscht B1 nach unten auf B2, B3 …": "Kad povlačiš, B1 klizi dolje na B2, B3 …",
@@ -79,7 +78,6 @@
  "Das ist egal.": "Svejedno je.",
  "Calc nimmt die erste Regel, die passt. Die strengere Regel kommt nach oben.": "Calc uzima prvo pravilo koje odgovara. Strože pravilo ide gore.",
  "Calc nimmt die erste Regel, die passt. Die Reihenfolge ist wichtig.": "Calc uzima prvo pravilo koje odgovara. Redoslijed je važan.",
- "Lies dort das Merke und mach das Labor noch einmal. Dann komm hierher zurück.": "Pročitaj tamo Merke (sažetak) i uradi laboratoriju još jednom. Onda se vrati ovdje.",
  "Den Farbeimer": "Kanticu s bojom",
  "{}: Wer mindestens {} {} hat, hat „bestanden“, sonst „durchgefallen“.": "{}: Ko ima <strong>najmanje {} {}</strong>, dobija „bestanden“ (položio), inače „durchgefallen“ (pao).",
  "A3 kostet genau {} €. Das ist nicht weniger als {} € – also Nein. Nimm <, nicht <=.": "A3 košta tačno {} €. To nije manje od {} € – dakle Nein. Uzmi <code>&lt;</code>, a ne <code>&lt;=</code>.",
@@ -98,7 +96,6 @@
  "Die Farbe stimmt nicht. Prüfe die Vorlage.": "Boja nije tačna. Provjeri stil.",
  "Noch nicht ganz. Prüfe Bedingung und Zahl.": "Još ne sasvim. Provjeri uslov i broj.",
  "Das /100 ist zu viel. In B2 steht schon 0,2.": "/100 je višak. U B2 već stoji 0,2.",
- "Plus rechnet 20 % dazu, nicht davon.": "Plus dodaje 20 %, ne oduzima.",
  "Ja käme nur, wenn in A5 Hund stünde.": "Ja bi bilo samo kad bi u A5 stajalo Hund.",
  "Die Formel ist richtig geschrieben. Text steht in Anführungszeichen.": "Formula je tačno napisana. Tekst stoji u navodnicima.",
  "Bei > zählt 50 nicht mit. Wer genau 50 hat, fällt heraus.": "Kod &gt; se 50 ne računa. Ko ima tačno 50, ispada.",
@@ -157,5 +154,8 @@
  "Preis mal Prozentsatz: 50 € · 20 % = 10 €. Kein /100.": "Cijena puta procenat: 50 € · 20 % = 10 €. Bez /100.",
  "Tipp: =A2*{}%": "Savjet: <code>=A2*{}%</code>",
  "Rabatt in € = Preis mal Prozentsatz: =A2*{}%. Kein /100.": "Popust u € = cijena puta procenat: <code>=A2*{}%</code>. Bez /100.",
- "Auch für die Probe: Ratgeber Fehlerdetektiv · Ratgeber Prozentrechnung · Ratgeber Bedingte Formatierung": "I za test: <a href=\"fehler-ratgeber.pdf\">Ratgeber Fehlerdetektiv</a> · <a href=\"prozent-ratgeber.pdf\">Ratgeber Prozentrechnung</a> · <a href=\"bedingt-ratgeber.pdf\">Ratgeber Bedingte Formatierung</a>"
+ "Auch für die Probe: Ratgeber Fehlerdetektiv · Ratgeber Prozentrechnung · Ratgeber Bedingte Formatierung": "I za test: <a href=\"fehler-ratgeber.pdf\">Ratgeber Fehlerdetektiv</a> · <a href=\"prozent-ratgeber.pdf\">Ratgeber Prozentrechnung</a> · <a href=\"bedingt-ratgeber.pdf\">Ratgeber Bedingte Formatierung</a>",
+ "In B2 steht für Calc 0,2. Plus rechnet nur 0,2 dazu.": "Za Calc u B2 stoji 0,2. Plus dodaje samo 0,2.",
+ "Die Grenze für „bestanden“ steht in B1. Sie kann sich ändern. Welche Formel in C4 stimmt nach dem Ziehen und auch nach einer neuen Grenze?": "Granica za „bestanden“ (položio) je u B1. Može se promijeniti. Koja formula u C4 je tačna nakon povlačenja i nakon nove granice?",
+ "Öffne dort den Ratgeber und mach das Labor noch einmal. Dann komm hierher zurück.": "Otvori tamo vodič i uradi laboratoriju još jednom. Onda se vrati ovdje."
 }

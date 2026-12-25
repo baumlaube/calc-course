@@ -103,10 +103,8 @@
  "Eine Zahl ohne Anführungszeichen und ohne €. Das € kommt über das Format.": "Liczba bez cudzysłowu i bez €. Znak € pochodzi z formatu.",
  "In Anführungszeichen ist es Text – damit kann Calc nicht weiterrechnen.": "W cudzysłowie to tekst – Calc nie może z nim dalej liczyć.",
  "0 € gilt ab 150 € – das ist der Dann-Teil.": "0 € obowiązuje od 150 € – to jest część Dann (wtedy).",
- "Die 9d hat 5 € zu viel bezahlt: offen = −5 €. Welche Frage zeigt trotzdem „bezahlt“?": "9d zapłaciła 5 € za dużo: niezapłacone = −5 €. Które pytanie mimo to pokazuje „bezahlt“?",
  "0 oder weniger heißt: Es fehlt nichts mehr. Das ist <=.": "0 lub mniej oznacza: niczego już nie brakuje. To jest <code>&lt;=</code>.",
  "−5 ist nicht gleich 0. Die 9d würde „offen“ zeigen.": "−5 nie równa się 0. 9d pokazałaby „offen“.",
- "Das fragt: Fehlt noch Geld? Dann wäre es umgekehrt.": "To pyta: czy jeszcze brakuje pieniędzy? Wtedy byłoby odwrotnie.",
  "D7 zeigt 0,00 €. In der Formel steht > – „mehr als 20“. Die 9b hat genau 20 und bekommt keinen Rabatt, obwohl es im Angebot steht.": "D7 pokazuje <strong>0,00 €</strong>. W formule stoi <code>&gt;</code> – „więcej niż 20“. 9b ma dokładnie 20 i nie dostaje rabatu, choć stoi on w ofercie.",
  "Ein falsches Zeichen – 50 € und eine verärgerte Klasse. Darum prüfst du jetzt deine Werkzeuge.": "Jeden zły znak – 50 € i rozgniewana klasa. Dlatego teraz sprawdzasz swoje narzędzia.",
  "bezahlt?": "bezahlt? (zapłacone?)",
@@ -172,5 +170,8 @@
  "🔍 Fehlerdetektiv": "🔍 Detektyw błędów",
  "% Prozent": "% Procenty",
  "🔀 WENN rechnet": "🔀 WENN liczy",
- "📌 Grenze mit $": "📌 Granica z $"
+ "📌 Grenze mit $": "📌 Granica z $",
+ "Die 9d hat 5 € zu viel bezahlt. In D9 steht −5 €. Die Formel =WENN(…;\"bezahlt\";\"offen\") soll „bezahlt“ zeigen. Welche Frage kommt vorne hinein?": "9d zapłaciła 5 € za dużo. W D9 jest −5 €. Formuła <code>=WENN(…;\"bezahlt\";\"offen\")</code> ma pokazać „bezahlt” (zapłacone). Jakie pytanie wpisujesz na początek?",
+ "−5 ist nicht größer als 0. Dann zeigt diese Formel „offen“.": "−5 nie jest większe od 0. Wtedy ta formuła pokazuje „offen” (otwarte).",
+ "Eine Grenze gibt es: 500. Aber der Auftrag will eine Farbe.": "Granica jest: 500. Ale zadanie wymaga koloru."
 }

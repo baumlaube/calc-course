@@ -80,14 +80,11 @@
  "Darum rechnet D3 mit den Getränken: 2 × 8,00 € = 16,00 €. Klick auch D4 bis D6 an.": "Тому D3 рахує з напоями: 2 × 8,00 € = 16,00 €. Клацни також на D4–D6.",
  "■ D2 nach unten ausfüllen (bis D6)": "■ D2 nach unten ausfüllen (заповнити D2 вниз до D6)",
  "Erst eine Formel in D2 eintippen!": "Спочатку введи формулу в D2!",
- "In D7 hast du eine Zahl getippt. Lass Calc rechnen: =SUMME(D2:D6)": "У D7 ти ввів/ввела число. Нехай Calc рахує: <code>=SUMME(D2:D6)</code>",
  "✔ Summe stimmt! Bonus: Ändere die Anzahl Pizza in B4 auf 8. Was passiert?": "✔ Сума правильна! <strong>Бонус:</strong> зміни кількість піц у B4 на 8. Що станеться?",
  "Die Summe stimmt noch nicht. Tipp: =SUMME(D2:D6)": "Сума ще неправильна. Порада: <code>=SUMME(D2:D6)</code>",
  "Tippe in D2 eine Formel.": "Введи формулу в D2.",
  "In D2 steht der Fehler {}. Prüfe die Schreibweise.": "У D2 помилка <strong>{}</strong>. Перевір, як ти написав/написала.",
  "D2 rechnet noch nicht richtig. Gesucht ist: Anzahl (B2) × Preis (C2).": "D2 ще рахує неправильно. Потрібно: кількість (B2) × ціна (C2).",
- "D2 zeigt 6,00 €. Jetzt füll aus: Zieh das kleine Quadrat unten rechts an D2 nach unten bis D6.": "D2 показує 6,00 €. Тепер заповни: потягни маленький квадратик унизу праворуч у D2 вниз до D6.",
- "Überall steht 6,00 €! In deiner Formel stehen feste Zahlen. Die zählen beim Ausfüllen nicht mit. Nimm die Zellen: =B2*C2.": "Всюди 6,00 €! У твоїй формулі <strong>фіксовані числа</strong>. Вони не змінюються при заповненні. Використай клітинки: <code>=B2*C2</code>.",
  "Ein Stück zu weit gezogen: Jetzt steht auch in D7 eine Formel. Da soll aber die Summe hin. Klick D7 an und tipp dort =SUMME(D2:D6).": "Трохи задалеко: тепер і в D7 є формула. Але там має бути сума. Клацни D7 і введи там <code>=SUMME(D2:D6)</code>.",
  "Noch nicht ganz unten. Leer sind noch: {}. Zieh von D2 aus bis D6.": "Ще не до кінця. Порожні ще: {}. Тягни від D2 до D6.",
  "Du hast D2 geändert. Fülle noch einmal nach unten aus!": "Ти змінив/змінила D2. Заповни вниз ще раз!",
@@ -140,5 +137,9 @@
  "Handy": "Handy (мобільний)",
  "Kino": "Kino (кіно)",
  "Sparen": "Sparen (заощадження)",
- "Summe": "Summe (сума)"
+ "Summe": "Summe (сума)",
+ "In {} steht keine Zahl. Damit kann Calc nicht rechnen. Tippe nur die Zahl, zum Beispiel 8.": "У {} немає числа. З цим Calc не може рахувати. Напиши тільки число, наприклад <code>8</code>.",
+ "In D7 steht noch keine Formel. Eine Formel beginnt mit =: =SUMME(D2:D6)": "У D7 ще немає формули. Формула починається з <code>=</code>: <code>=SUMME(D2:D6)</code>",
+ "D2 stimmt. Jetzt füll aus: Zieh das kleine Quadrat unten rechts an D2 nach unten bis D6.": "D2 правильно. Тепер заповни: потягни маленький квадратик унизу праворуч у D2 вниз до D6.",
+ "In deiner Formel steht eine feste Zahl. Die ändert sich beim Ausfüllen nicht. Nimm nur Zellen: =B2*C2.": "У твоїй формулі стоїть <strong>фіксоване число</strong>. Воно не змінюється при заповненні. Використай тільки клітинки: <code>=B2*C2</code>."
 }

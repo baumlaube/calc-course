@@ -152,7 +152,6 @@
  "Nach dem Komma fehlt das Leerzeichen: \", \"": "Après la virgule, l'espace manque : <code>\", \"</code>",
  "Das Komma fehlt: \", \"": "La virgule manque : <code>\", \"</code>",
  "Kleb drei Teile zusammen: Nachname, Komma mit Leerzeichen, Vorname.": "Colle trois morceaux ensemble : nom de famille, virgule avec espace, prénom.",
- "Das ist erst ein Buchstabe. Kleb den ersten Buchstaben vom Nachnamen dazu.": "Ça fait seulement une lettre. Colle en plus la première lettre du nom de famille.",
  "Andersherum: zuerst der Buchstabe vom Vornamen.": "À l'envers : d'abord la lettre du prénom.",
  "Nimm zweimal LINKS und kleb die Buchstaben zusammen: =LINKS(B1;1)&LINKS(…;1)": "Prends deux fois LINKS et colle les lettres ensemble : <code>=LINKS(B1;1)&amp;LINKS(…;1)</code>",
  "Ein Teil ist noch groß geschrieben. Pack beide Namen in die Klammer von KLEIN.": "Une partie est encore en majuscules. Mets les deux noms dans la parenthèse de KLEIN.",
@@ -166,6 +165,7 @@
  "So bliebe es nur mit $.": "Ça resterait comme ça seulement avec <code>$</code>.",
  "Rechne in B5 die Summe von B2 bis B4 mit einer Funktion.": "En B5, calcule la somme de B2 à B4 avec une fonction.",
  "=SUMME(B2:B4) – Name der Funktion, dann die Klammer. So schreibst du heute auch LINKS und KLEIN.": "<code>=SUMME(B2:B4)</code> – le nom de la fonction, puis la parenthèse. Aujourd'hui, tu écris aussi LINKS et KLEIN comme ça.",
- "Mit genau 16 darf man auch helfen. Nimm >=.": "Avec 16 ans tout juste, on peut aussi aider. Prends <code>&gt;=</code>.",
- "Schild": "Badge"
+ "Schild": "Badge",
+ "Das ist erst ein Buchstabe. Du brauchst zwei: vom Vornamen und vom Nachnamen.": "Ça fait seulement une lettre. Il t'en faut deux : du prénom et du nom de famille.",
+ "Mit genau 16 darf man auch helfen. Prüf dein Zeichen: Was passiert bei 16?": "Avec 16 ans tout juste, on peut aussi aider. Vérifie ton signe : que se passe-t-il à 16 ?"
 }

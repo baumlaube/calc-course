@@ -65,7 +65,6 @@
  "Kino: Wer unter 18 ist, zahlt 8 €. Alle anderen zahlen 10 €. Schreib die Formel in B2.": "Cine: quien tiene <strong>menos de 18</strong> años paga 8 €. Todos los demás pagan 10 €. Escribe la fórmula en B2.",
  "Wer genau 18 ist, zahlt schon 10 €. „unter 18“ heißt <.": "Quien tiene justo 18 años ya paga 10 €. «menos de 18» significa <code>&lt;</code>.",
  "Zahlen stehen ohne Anführungszeichen.": "Los números se escriben sin comillas.",
- "Die Grenze für „bestanden“ steht in B1. Welche Formel kannst du in C4 schreiben und nach unten ziehen?": "El límite para «bestanden» (aprobado) está en B1. ¿Qué fórmula puedes escribir en C4 y arrastrar hacia abajo?",
  "Die Grenze kommt aus B1. Das $ hält B1 beim Ziehen fest.": "El límite viene de B1. El <code>$</code> fija B1 al arrastrar.",
  "Die 15 steht fest in der Formel. Ändert sich die Grenze, musst du jede Formel ändern.": "El 15 está escrito fijo en la fórmula. Si cambia el límite, tienes que cambiar cada fórmula.",
  "Beim Ziehen rutscht B1 nach unten auf B2, B3 …": "Al arrastrar, B1 baja a B2, B3 …",
@@ -79,7 +78,6 @@
  "Das ist egal.": "Da igual.",
  "Calc nimmt die erste Regel, die passt. Die strengere Regel kommt nach oben.": "Calc toma la primera regla que encaja. La regla más estricta va arriba.",
  "Calc nimmt die erste Regel, die passt. Die Reihenfolge ist wichtig.": "Calc toma la primera regla que encaja. El orden importa.",
- "Lies dort das Merke und mach das Labor noch einmal. Dann komm hierher zurück.": "Lee allí el Merke (resumen) y repite el laboratorio. Luego vuelve aquí.",
  "Den Farbeimer": "El bote de pintura",
  "{}: Wer mindestens {} {} hat, hat „bestanden“, sonst „durchgefallen“.": "{}: Quien tiene <strong>al menos {} {}</strong> saca «bestanden» (aprobado) y, si no, «durchgefallen» (suspenso).",
  "A3 kostet genau {} €. Das ist nicht weniger als {} € – also Nein. Nimm <, nicht <=.": "A3 cuesta exactamente {} €. Eso no es menos de {} €, así que Nein. Usa <code>&lt;</code>, no <code>&lt;=</code>.",
@@ -98,7 +96,6 @@
  "Die Farbe stimmt nicht. Prüfe die Vorlage.": "El color no es correcto. Revisa el estilo.",
  "Noch nicht ganz. Prüfe Bedingung und Zahl.": "Todavía no del todo. Revisa la condición y el número.",
  "Das /100 ist zu viel. In B2 steht schon 0,2.": "El /100 sobra. En B2 ya pone 0,2.",
- "Plus rechnet 20 % dazu, nicht davon.": "Más suma un 20 %, no lo resta.",
  "Ja käme nur, wenn in A5 Hund stünde.": "Ja solo saldría si en A5 pusiera Hund.",
  "Die Formel ist richtig geschrieben. Text steht in Anführungszeichen.": "La fórmula está bien escrita. El texto va entre comillas.",
  "Bei > zählt 50 nicht mit. Wer genau 50 hat, fällt heraus.": "Con &gt; el 50 no cuenta. Quien tiene exactamente 50 se queda fuera.",
@@ -157,5 +154,8 @@
  "Preis mal Prozentsatz: 50 € · 20 % = 10 €. Kein /100.": "Precio por porcentaje: 50 € · 20 % = 10 €. Sin /100.",
  "Tipp: =A2*{}%": "Pista: <code>=A2*{}%</code>",
  "Rabatt in € = Preis mal Prozentsatz: =A2*{}%. Kein /100.": "Descuento en € = precio por porcentaje: <code>=A2*{}%</code>. Sin /100.",
- "Auch für die Probe: Ratgeber Fehlerdetektiv · Ratgeber Prozentrechnung · Ratgeber Bedingte Formatierung": "También para el examen: <a href=\"fehler-ratgeber.pdf\">Ratgeber Fehlerdetektiv</a> · <a href=\"prozent-ratgeber.pdf\">Ratgeber Prozentrechnung</a> · <a href=\"bedingt-ratgeber.pdf\">Ratgeber Bedingte Formatierung</a>"
+ "Auch für die Probe: Ratgeber Fehlerdetektiv · Ratgeber Prozentrechnung · Ratgeber Bedingte Formatierung": "También para el examen: <a href=\"fehler-ratgeber.pdf\">Ratgeber Fehlerdetektiv</a> · <a href=\"prozent-ratgeber.pdf\">Ratgeber Prozentrechnung</a> · <a href=\"bedingt-ratgeber.pdf\">Ratgeber Bedingte Formatierung</a>",
+ "In B2 steht für Calc 0,2. Plus rechnet nur 0,2 dazu.": "Para Calc, en B2 hay 0,2. El más (+) solo suma 0,2.",
+ "Die Grenze für „bestanden“ steht in B1. Sie kann sich ändern. Welche Formel in C4 stimmt nach dem Ziehen und auch nach einer neuen Grenze?": "El límite para «bestanden» (aprobado) está en B1. Puede cambiar. ¿Qué fórmula en C4 está bien después de arrastrar y también con un límite nuevo?",
+ "Öffne dort den Ratgeber und mach das Labor noch einmal. Dann komm hierher zurück.": "Abre allí la guía y repite el laboratorio. Luego vuelve aquí."
 }

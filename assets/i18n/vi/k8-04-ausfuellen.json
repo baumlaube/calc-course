@@ -79,14 +79,11 @@
  "In D3 steht =B3*C3. Schau auf die farbigen Rahmen: Calc hat die Zeilennummern um 1 erhöht.": "Trong D3 có <code>=B3*C3</code>. Hãy nhìn các khung màu: Calc đã <strong>tăng số hàng thêm 1</strong>.",
  "Darum rechnet D3 mit den Getränken: 2 × 8,00 € = 16,00 €. Klick auch D4 bis D6 an.": "Vì vậy D3 tính với đồ uống: 2 × 8,00 € = 16,00 €. Hãy bấm thử cả D4 đến D6.",
  "■ D2 nach unten ausfüllen (bis D6)": "■ D2 nach unten ausfüllen (điền D2 xuống tới D6)",
- "In D7 hast du eine Zahl getippt. Lass Calc rechnen: =SUMME(D2:D6)": "Trong D7 bạn đã gõ một con số. Hãy để Calc tính: <code>=SUMME(D2:D6)</code>",
  "✔ Summe stimmt! Bonus: Ändere die Anzahl Pizza in B4 auf 8. Was passiert?": "✔ Tổng đúng rồi! <strong>Thưởng:</strong> Đổi số pizza trong B4 thành 8. Điều gì xảy ra?",
  "Die Summe stimmt noch nicht. Tipp: =SUMME(D2:D6)": "Tổng chưa đúng. Mẹo: <code>=SUMME(D2:D6)</code>",
  "Tippe in D2 eine Formel.": "Gõ một công thức vào D2.",
  "In D2 steht der Fehler {}. Prüfe die Schreibweise.": "Trong D2 có lỗi <strong>{}</strong>. Hãy kiểm tra cách viết.",
  "D2 rechnet noch nicht richtig. Gesucht ist: Anzahl (B2) × Preis (C2).": "D2 chưa tính đúng. Cần: số lượng (B2) × giá (C2).",
- "D2 zeigt 6,00 €. Jetzt füll aus: Zieh das kleine Quadrat unten rechts an D2 nach unten bis D6.": "D2 hiện 6,00 €. Bây giờ hãy điền: kéo ô vuông nhỏ ở góc dưới bên phải của D2 xuống tới D6.",
- "Überall steht 6,00 €! In deiner Formel stehen feste Zahlen. Die zählen beim Ausfüllen nicht mit. Nimm die Zellen: =B2*C2.": "Chỗ nào cũng là 6,00 €! Trong công thức của bạn có <strong>số cố định</strong>. Chúng không đếm tiếp khi điền. Hãy dùng ô: <code>=B2*C2</code>.",
  "Ein Stück zu weit gezogen: Jetzt steht auch in D7 eine Formel. Da soll aber die Summe hin. Klick D7 an und tipp dort =SUMME(D2:D6).": "Kéo hơi quá: bây giờ trong D7 cũng có công thức. Nhưng ở đó phải là tổng. Bấm vào D7 và gõ <code>=SUMME(D2:D6)</code>.",
  "Noch nicht ganz unten. Leer sind noch: {}. Zieh von D2 aus bis D6.": "Chưa tới cuối. Còn trống: {}. Hãy kéo từ D2 tới D6.",
  "Du hast D2 geändert. Fülle noch einmal nach unten aus!": "Bạn đã thay đổi D2. Hãy điền xuống dưới một lần nữa!",
@@ -140,5 +137,9 @@
  "Handy": "Handy (điện thoại)",
  "Kino": "Kino (rạp phim)",
  "Sparen": "Sparen (tiết kiệm)",
- "Summe": "Summe (tổng)"
+ "Summe": "Summe (tổng)",
+ "In {} steht keine Zahl. Damit kann Calc nicht rechnen. Tippe nur die Zahl, zum Beispiel 8.": "Trong {} không có số. Calc không thể tính với nó. Chỉ gõ số, ví dụ <code>8</code>.",
+ "In D7 steht noch keine Formel. Eine Formel beginnt mit =: =SUMME(D2:D6)": "Trong D7 chưa có công thức. Công thức bắt đầu bằng <code>=</code>: <code>=SUMME(D2:D6)</code>",
+ "D2 stimmt. Jetzt füll aus: Zieh das kleine Quadrat unten rechts an D2 nach unten bis D6.": "D2 đúng. Bây giờ hãy điền: kéo ô vuông nhỏ ở góc dưới bên phải của D2 xuống tới D6.",
+ "In deiner Formel steht eine feste Zahl. Die ändert sich beim Ausfüllen nicht. Nimm nur Zellen: =B2*C2.": "Trong công thức của bạn có một <strong>số cố định</strong>. Nó không thay đổi khi điền. Chỉ dùng ô: <code>=B2*C2</code>."
 }

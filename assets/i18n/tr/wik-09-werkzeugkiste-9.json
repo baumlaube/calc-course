@@ -103,10 +103,8 @@
  "Eine Zahl ohne Anführungszeichen und ohne €. Das € kommt über das Format.": "Tırnaksız ve € olmadan bir sayı. € biçimden gelir.",
  "In Anführungszeichen ist es Text – damit kann Calc nicht weiterrechnen.": "Tırnak içinde metin olur – Calc onunla hesaplamaya devam edemez.",
  "0 € gilt ab 150 € – das ist der Dann-Teil.": "0 € 150 €'dan itibaren geçerli – bu Dann (o zaman) kısmı.",
- "Die 9d hat 5 € zu viel bezahlt: offen = −5 €. Welche Frage zeigt trotzdem „bezahlt“?": "9d 5 € fazla ödedi: açık = −5 €. Hangi soru yine de „bezahlt“ gösterir?",
  "0 oder weniger heißt: Es fehlt nichts mehr. Das ist <=.": "0 veya daha az şu demek: artık eksik bir şey yok. Bu <code>&lt;=</code>.",
  "−5 ist nicht gleich 0. Die 9d würde „offen“ zeigen.": "−5, 0'a eşit değil. 9d „offen“ gösterirdi.",
- "Das fragt: Fehlt noch Geld? Dann wäre es umgekehrt.": "Bu şunu sorar: hâlâ para eksik mi? O zaman tersi olurdu.",
  "D7 zeigt 0,00 €. In der Formel steht > – „mehr als 20“. Die 9b hat genau 20 und bekommt keinen Rabatt, obwohl es im Angebot steht.": "D7 <strong>0,00 €</strong> gösteriyor. Formülde <code>&gt;</code> var – „20'den fazla“. 9b'nin tam 20'si var ve teklifte yazmasına rağmen indirim almıyor.",
  "Ein falsches Zeichen – 50 € und eine verärgerte Klasse. Darum prüfst du jetzt deine Werkzeuge.": "Tek bir yanlış işaret – 50 € ve kızgın bir sınıf. Bu yüzden şimdi aletlerini kontrol ediyorsun.",
  "bezahlt?": "bezahlt? (ödendi mi?)",
@@ -172,5 +170,8 @@
  "🔍 Fehlerdetektiv": "🔍 Hata dedektifi",
  "% Prozent": "% Yüzde",
  "🔀 WENN rechnet": "🔀 WENN hesaplar",
- "📌 Grenze mit $": "📌 $ ile sınır"
+ "📌 Grenze mit $": "📌 $ ile sınır",
+ "Die 9d hat 5 € zu viel bezahlt. In D9 steht −5 €. Die Formel =WENN(…;\"bezahlt\";\"offen\") soll „bezahlt“ zeigen. Welche Frage kommt vorne hinein?": "9d 5 € fazla ödedi. D9'da −5 € var. <code>=WENN(…;\"bezahlt\";\"offen\")</code> formülü „bezahlt“ (ödendi) göstermeli. Başa hangi soru gelir?",
+ "−5 ist nicht größer als 0. Dann zeigt diese Formel „offen“.": "−5, 0'dan büyük değil. O zaman bu formül „offen“ (açık) gösterir.",
+ "Eine Grenze gibt es: 500. Aber der Auftrag will eine Farbe.": "Bir sınır var: 500. Ama görev bir renk istiyor."
 }

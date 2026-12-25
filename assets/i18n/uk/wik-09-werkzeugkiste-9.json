@@ -103,10 +103,8 @@
  "Eine Zahl ohne Anführungszeichen und ohne €. Das € kommt über das Format.": "Число без лапок і без €. € з'являється завдяки формату.",
  "In Anführungszeichen ist es Text – damit kann Calc nicht weiterrechnen.": "У лапках це текст – з ним Calc не може рахувати далі.",
  "0 € gilt ab 150 € – das ist der Dann-Teil.": "0 € діє від 150 € – це частина Dann (тоді).",
- "Die 9d hat 5 € zu viel bezahlt: offen = −5 €. Welche Frage zeigt trotzdem „bezahlt“?": "9d заплатив на 5 € більше: не оплачено = −5 €. Яке питання все одно покаже „bezahlt“?",
  "0 oder weniger heißt: Es fehlt nichts mehr. Das ist <=.": "0 або менше означає: більше нічого не бракує. Це <code>&lt;=</code>.",
  "−5 ist nicht gleich 0. Die 9d würde „offen“ zeigen.": "−5 не дорівнює 0. 9d показав би „offen“.",
- "Das fragt: Fehlt noch Geld? Dann wäre es umgekehrt.": "Це питає: чи ще бракує грошей? Тоді було б навпаки.",
  "D7 zeigt 0,00 €. In der Formel steht > – „mehr als 20“. Die 9b hat genau 20 und bekommt keinen Rabatt, obwohl es im Angebot steht.": "D7 показує <strong>0,00 €</strong>. У формулі стоїть <code>&gt;</code> – „більше 20“. 9b має рівно 20 і не отримує знижки, хоча в пропозиції вона є.",
  "Ein falsches Zeichen – 50 € und eine verärgerte Klasse. Darum prüfst du jetzt deine Werkzeuge.": "Один неправильний знак – 50 € і сердитий клас. Тому зараз ти перевіряєш свої інструменти.",
  "bezahlt?": "bezahlt? (оплачено?)",
@@ -172,5 +170,8 @@
  "🔍 Fehlerdetektiv": "🔍 Детектив помилок",
  "% Prozent": "% Відсотки",
  "🔀 WENN rechnet": "🔀 WENN рахує",
- "📌 Grenze mit $": "📌 Межа з $"
+ "📌 Grenze mit $": "📌 Межа з $",
+ "Die 9d hat 5 € zu viel bezahlt. In D9 steht −5 €. Die Formel =WENN(…;\"bezahlt\";\"offen\") soll „bezahlt“ zeigen. Welche Frage kommt vorne hinein?": "9d заплатив на 5 € більше. У D9 стоїть −5 €. Формула <code>=WENN(…;\"bezahlt\";\"offen\")</code> має показати „bezahlt“ (оплачено). Яке питання ставиш спереду?",
+ "−5 ist nicht größer als 0. Dann zeigt diese Formel „offen“.": "−5 не більше за 0. Тоді ця формула показує „offen“ (не оплачено).",
+ "Eine Grenze gibt es: 500. Aber der Auftrag will eine Farbe.": "Межа є: 500. Але завдання вимагає колір."
 }

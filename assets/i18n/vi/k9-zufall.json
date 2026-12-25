@@ -19,7 +19,6 @@
  "Je öfter man würfelt, desto näher kommt jede Zahl an 1/6 ≈ 16,7 %.": "Càng tung nhiều lần, mỗi số càng gần 1/6 ≈ 16,7 %.",
  "So wäre es „gerecht“: jede Zahl 10-mal": "Như thế này mới „công bằng“: mỗi số 10 lần",
  "60 Würfe – Versuch {}": "60 lần tung – lần thử {}",
- "Diesmal kam die 6 {}-mal. Würfle nochmal – es ist fast nie genau 10!": "Lần này số 6 ra <strong>{} lần</strong>. Tung lại đi – hầu như không bao giờ đúng 10!",
  "=ZUFALLSBEREICH(1;6) – eine ganze Zahl von 1 bis 6.": "<code>=ZUFALLSBEREICH(1;6)</code> – một số nguyên từ 1 đến 6.",
  "=ZUFALLSZAHL() – eine Kommazahl zwischen 0 und 1.": "<code>=ZUFALLSZAHL()</code> – một số thập phân từ 0 đến 1.",
  "=WENN(B3<0,5;\"Kopf\";\"Zahl\") – die Hälfte der Zahlen ist unter 0,5.": "<code>=WENN(B3&lt;0,5;\"Kopf\";\"Zahl\")</code> – một nửa các số nằm dưới 0,5.",
@@ -27,7 +26,6 @@
  "Würfle eine Zahl von 1 bis 6.": "Tung ra một số từ 1 đến 6.",
  "Wirf eine Münze: Kopf oder Zahl.": "Tung một đồng xu: Kopf hoặc Zahl (mặt hình hoặc mặt số).",
  "Dreh das Glücksrad: 1 bis 10.": "Quay vòng quay may mắn: 1 đến 10.",
- "Feld 1 ist der Hauptgewinn, sonst „Niete“.": "Ô số 1 là giải nhất, nếu không thì „Niete“ (không trúng).",
  "🏆 Alle Spiele laufen! Klick auf eine Zelle und drück Enter – dann wird neu gewürfelt.": "🏆 Tất cả trò chơi đều chạy! Bấm vào một ô rồi nhấn Enter – khi đó sẽ tung lại.",
  "Ganze Zahlen von 1 bis 6.": "Số nguyên từ 1 đến 6.",
  "Was macht F9?": "<kbd>F9</kbd> làm gì?",
@@ -47,5 +45,8 @@
  "60-mal": "60 lần",
  "Eine Zahl": "Một con số",
  "Calc kann würfeln, eine Münze werfen und ein Glücksrad drehen. Damit baust du kleine Spiele. Und du probierst aus: Kommt die 6 bei 60 Würfen wirklich zehnmal?": "Calc biết tung xúc xắc, tung đồng xu và quay vòng quay may mắn. Với điều này bạn làm những trò chơi nhỏ. Và bạn thử xem: trong 60 lần tung, số 6 có thật sự ra mười lần không?",
- "🎲 Neu würfeln (F9)": "🎲 Neu würfeln (tung lại, F9)"
+ "🎲 Neu würfeln (F9)": "🎲 Neu würfeln (tung lại, F9)",
+ "Schau auf B3. Bei 1 soll Hauptgewinn dastehen, sonst Niete.": "Hãy nhìn B3. Nếu là 1 thì phải hiện <strong>Hauptgewinn</strong> (giải nhất), nếu không thì <strong>Niete</strong> (không trúng).",
+ "Immer eine Kommazahl": "Luôn là số thập phân",
+ "Diesmal kam die 6 {}-mal. Würfle nochmal: Mal sind es mehr als 10, mal weniger, manchmal genau 10.": "Lần này số 6 ra <strong>{} lần</strong>. Tung lại đi: Có lúc nhiều hơn 10, có lúc ít hơn, đôi khi đúng 10."
 }

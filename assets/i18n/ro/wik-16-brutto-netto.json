@@ -116,7 +116,6 @@
  "Ohne /100! 9,3 % ist für Calc schon 0,093.": "Fără /100! 9,3 % înseamnă pentru Calc deja 0,093.",
  "In C5 steht =B2*B5. Du ziehst C5 nach unten. Was steht in C6?": "În C5 scrie <code>=B2*B5</code>. Tragi C5 în jos. Ce scrie în C6?",
  "Ohne $ rutscht beides eine Zeile nach unten. Das Brutto ist weg.": "Fără $, ambele alunecă un rând mai jos. Brutto a dispărut.",
- "Das gibt es nur mit $ vor dem B und vor der 2.": "Asta există doar cu $ înainte de B și înainte de 2.",
  "Alle Abzüge zusammen stehen in B9: 21,15 %. Das Brutto steht in B2. Welche Formel gibt direkt das Netto?": "Toate reținerile împreună sunt în B9: 21,15 %. Brutto este în B2. Care formulă dă direct Netto?",
  "1 steht für 100 %. 100 % − 21,15 % = 78,85 % bleiben.": "1 înseamnă 100 %. Rămân 100 % − 21,15 % = 78,85 %.",
  "Dann ziehst du nur 0,21 € ab. Rechne erst 1 − Satz, dann mal Brutto.": "Atunci scazi doar 0,21 €. Calculează întâi 1 − cota, apoi înmulțește cu Brutto.",
@@ -190,5 +189,6 @@
  "Ohne /100! 20 % ist für Calc schon 0,2.": "Fără /100! 20 % înseamnă pentru Calc deja 0,2.",
  "Lohnzettel {} von {}": "Fluturașul de salariu {} din {}",
  "Nächster Lohnzettel ▶": "Fluturașul următor ▶",
- "✔ Alles stimmt": "✔ Totul e corect"
+ "✔ Alles stimmt": "✔ Totul e corect",
+ "Auch B2 rutscht mit. Fest bleibt es nur mit $: =$B$2*B5.": "Și B2 se mută. Rămâne fix doar cu $: <code>=$B$2*B5</code>."
 }

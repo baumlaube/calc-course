@@ -80,14 +80,11 @@
  "Darum rechnet D3 mit den Getränken: 2 × 8,00 € = 16,00 €. Klick auch D4 bis D6 an.": "That's why D3 calculates with the drinks: 2 × 8,00 € = 16,00 €. Also click D4 to D6.",
  "■ D2 nach unten ausfüllen (bis D6)": "■ Fill D2 down (to D6)",
  "Erst eine Formel in D2 eintippen!": "First type a formula into D2!",
- "In D7 hast du eine Zahl getippt. Lass Calc rechnen: =SUMME(D2:D6)": "You typed a number into D7. Let Calc calculate: <code>=SUMME(D2:D6)</code>",
  "✔ Summe stimmt! Bonus: Ändere die Anzahl Pizza in B4 auf 8. Was passiert?": "✔ The total is correct! <strong>Bonus:</strong> Change the number of pizzas in B4 to 8. What happens?",
  "Die Summe stimmt noch nicht. Tipp: =SUMME(D2:D6)": "The total is not right yet. Tip: <code>=SUMME(D2:D6)</code>",
  "Tippe in D2 eine Formel.": "Type a formula into D2.",
  "In D2 steht der Fehler {}. Prüfe die Schreibweise.": "D2 shows the error <strong>{}</strong>. Check how you wrote it.",
  "D2 rechnet noch nicht richtig. Gesucht ist: Anzahl (B2) × Preis (C2).": "D2 doesn't calculate correctly yet. We need: amount (B2) × price (C2).",
- "D2 zeigt 6,00 €. Jetzt füll aus: Zieh das kleine Quadrat unten rechts an D2 nach unten bis D6.": "D2 shows 6,00 €. Now fill: drag the small square at the bottom right of D2 down to D6.",
- "Überall steht 6,00 €! In deiner Formel stehen feste Zahlen. Die zählen beim Ausfüllen nicht mit. Nimm die Zellen: =B2*C2.": "Every row shows 6,00 €! Your formula contains <strong>fixed numbers</strong>. They don't count along when filling. Use the cells: <code>=B2*C2</code>.",
  "Ein Stück zu weit gezogen: Jetzt steht auch in D7 eine Formel. Da soll aber die Summe hin. Klick D7 an und tipp dort =SUMME(D2:D6).": "Dragged a bit too far: now D7 has a formula too. But the total belongs there. Click D7 and type <code>=SUMME(D2:D6)</code> there.",
  "Noch nicht ganz unten. Leer sind noch: {}. Zieh von D2 aus bis D6.": "Not quite at the bottom yet. Still empty: {}. Drag from D2 down to D6.",
  "Du hast D2 geändert. Fülle noch einmal nach unten aus!": "You changed D2. Fill it down again!",
@@ -140,5 +137,9 @@
  "Handy": "Handy (mobile phone)",
  "Kino": "Kino (cinema)",
  "Sparen": "Sparen (saving)",
- "Summe": "Summe (total)"
+ "Summe": "Summe (total)",
+ "In {} steht keine Zahl. Damit kann Calc nicht rechnen. Tippe nur die Zahl, zum Beispiel 8.": "{} contains no number. Calc cannot calculate with that. Type only the number, for example <code>8</code>.",
+ "In D7 steht noch keine Formel. Eine Formel beginnt mit =: =SUMME(D2:D6)": "There is no formula in D7 yet. A formula starts with <code>=</code>: <code>=SUMME(D2:D6)</code>",
+ "D2 stimmt. Jetzt füll aus: Zieh das kleine Quadrat unten rechts an D2 nach unten bis D6.": "D2 is right. Now fill down: drag the small square at the bottom right of D2 down to D6.",
+ "In deiner Formel steht eine feste Zahl. Die ändert sich beim Ausfüllen nicht. Nimm nur Zellen: =B2*C2.": "Your formula contains a <strong>fixed number</strong>. It doesn't change when you fill down. Use only cells: <code>=B2*C2</code>."
 }

@@ -87,7 +87,6 @@
  "20 % = 20 : 100 = 0,2. Das %-Format zeigt nur 20 % an.": "%20 = 20 : 100 = 0,2. % biçimi sadece %20 gösterir.",
  "Die Jacke kostet 50 €, Rabatt 20 %. Was zeigt =B5*$B$2/100?": "Ceket 50 €, indirim %20. <code>=B5*$B$2/100</code> ne gösterir?",
  "Das /100 ist zu viel: 50 · 0,2 : 100 = 0,10 €.": "/100 fazla: 50 · 0,2 : 100 = 0,10 €.",
- "Rabatt steht in C5, Preis in B5. Welche Formel ergibt den neuen Preis?": "İndirim C5'te, fiyat B5'te. Hangi formül yeni fiyatı verir?",
  "Neuer Preis = Preis minus Rabatt.": "Yeni fiyat = fiyat eksi indirim.",
  "Wie tippst du 30 % richtig in eine Zelle?": "%30'u bir hücreye nasıl doğru yazarsın?",
  "Mit %-Zeichen ist es für Calc die Zahl 0,3. Ein Wort macht alles zu Text.": "% işaretiyle Calc için 0,3 sayısıdır. Bir kelime her şeyi metne çevirir.",
@@ -109,5 +108,9 @@
  "Das ist nur die Steuer: 9,50 €. Der Netto-Preis fehlt noch.": "Bu sadece vergi: 9,50 €. Net fiyat hâlâ eksik.",
  "C5 ist 19 % = 0,19. Du addierst also nur 0,19 €.": "C5, %19 = 0,19. Yani sadece 0,19 € ekliyorsun.",
  "=B5-C5 → {} − {} = {}.Neuer Preis = Preis minus Rabatt.": "<code>=B5-C5</code> → {} − {} = <strong>{}</strong>.<br>Yeni fiyat = fiyat eksi indirim.",
- "🧮 Die Mathe dahinter verstehen, im Mathekurs: Die drei Prozentaufgaben": "🧮 Arkasındaki matematiği anla, matematik kursunda (Almanca): <a href=\"https://mathe.herrseibert.de/prozent/\">Üç yüzde problemi</a>"
+ "🧮 Die Mathe dahinter verstehen, im Mathekurs: Die drei Prozentaufgaben": "🧮 Arkasındaki matematiği anla, matematik kursunda (Almanca): <a href=\"https://mathe.herrseibert.de/prozent/\">Üç yüzde problemi</a>",
+ "Der Rabatt in € steht in C5, der Preis in B5. Welche Formel ergibt den neuen Preis?": "€ cinsinden indirim C5'te, fiyat B5'te. Hangi formül yeni fiyatı verir?",
+ "In C2 steht jetzt {}. Klick auf % Als Prozent formatieren.": "C2'de şimdi <strong>{}</strong> var. <strong>% Als Prozent formatieren</strong> (yüzde olarak biçimlendir) düğmesine tıkla.",
+ "🏆 Genau! Erst rechnen, dann formatieren: Aus 0,4 wird 40 %. Experiment geschafft.": "🏆 Aynen! Önce hesapla, sonra biçimlendir: 0,4 değeri %40 olur. Deney başarıldı.",
+ "Spalte C stimmt. Klick D6 an: Preis und Rabatt müssen aus Zeile 6 kommen. Schreib in D5 =B5-C5 und füll noch einmal aus.": "C sütunu doğru. D6'ya tıkla: Fiyat ve indirim 6. satırdan gelmeli. D5'e <code>=B5-C5</code> yaz ve bir kez daha doldur."
 }

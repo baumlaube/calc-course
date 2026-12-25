@@ -133,7 +133,6 @@
  "ein Minus": "мінус",
  "Leer lassen. Calc rechnet mit 0 weiter.": "Залиш порожнім. Calc рахує далі з 0.",
  "Mit Text kann Calc nicht rechnen: #WERT!.": "З текстом Calc рахувати не може: #WERT!.",
- "Ein Minus wäre ein falscher Betrag.": "Мінус був би неправильною сумою.",
  "Mia hat den Bestand im Kopf gerechnet und als Zahl getippt. Was ist das Problem?": "Мія порахувала залишок у голові й надрукувала як число. У чому проблема?",
  "Ändert sich oben ein Betrag, bleibt die Zahl falsch.": "Якщо вгорі зміниться сума, число залишиться неправильним.",
  "Calc kann getippte Zahlen nicht lesen.": "Calc не вміє читати надруковані числа.",
@@ -161,5 +160,6 @@
  "In der Zelle steht 1234,5. Du klickst auf „Als Währung formatieren“. Was zeigt Calc?": "У клітинці стоїть 1234,5. Ти клацаєш „Als Währung formatieren“. Що показує Calc?",
  "Zwei Nachkommastellen, Tausenderpunkt und € – mit einem Klick.": "Два знаки після коми, крапка тисяч і € – одним клацанням.",
  "Die Währung bringt auch den Tausenderpunkt und zwei Nachkommastellen.": "Валюта дає також крапку тисяч і два знаки після коми.",
- "Geld bekommt zwei Nachkommastellen – gerundet wird nicht.": "Гроші отримують два знаки після коми – нічого не округлюється."
+ "Geld bekommt zwei Nachkommastellen – gerundet wird nicht.": "Гроші отримують два знаки після коми – нічого не округлюється.",
+ "Ein Minus allein ist für Calc Text. Dann zeigt der Bestand #WERT!.": "Мінус сам по собі для Calc – це текст. Тоді залишок показує #WERT!."
 }

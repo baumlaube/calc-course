@@ -143,12 +143,10 @@
  "Alle Maße brauchen die gleiche Einheit.": "Wszystkie wymiary muszą mieć tę samą jednostkę.",
  "So mischst du m und cm. Das Ergebnis stimmt nicht.": "Tak mieszasz m i cm. Wynik się nie zgadza.",
  "Das Becken ist nicht spitz.": "Basen nie jest spiczasty.",
- "Ein Zelt sieht vorn und hinten wie das gleiche Dreieck aus. Was ist seine Grundfläche?": "Namiot z przodu i z tyłu wygląda jak ten sam trójkąt. Co jest jego podstawą?",
  "das Dreieck vorn": "trójkąt z przodu",
  "der Boden, auf dem du liegst": "podłoga, na której leżysz",
  "das ganze Dach": "cały dach",
  "Das Zelt ist ein liegendes Prisma. Das Dreieck ist vorn und hinten gleich groß.": "Namiot to leżący graniastosłup. Trójkąt z przodu i z tyłu jest tak samo duży.",
- "Nach oben wird das Zelt schmaler. Such die Fläche, die überall gleich bleibt.": "Ku górze namiot robi się węższy. Szukaj powierzchni, która wszędzie jest taka sama.",
  "Das Dach ist schräg und liegt außen herum.": "Dach jest skośny i leży dookoła na zewnątrz.",
  "eine Konservendose": "puszka konserwowa",
  "eine Eistüte, gerade voll": "rożek do lodów, pełny równo z brzegiem",
@@ -172,7 +170,6 @@
  "Grundfläche mal Höhe, dann durch 3: =B6*B3/3": "Pole podstawy razy wysokość, potem „przez 3”: <code>=B6*B3/3</code>",
  "Der Radius ist die halbe Breite: =C2/2": "Promień to połowa szerokości: <code>=C2/2</code>",
  "3,14 ist nur gerundet. Nimm PI(), das ist genauer.": "3,14 to tylko zaokrąglenie. Weź <code>PI()</code>, to jest dokładniejsze.",
- "Hoch 2 heißt: C5 mal C5, nicht mal 2.": "Do potęgi 2 znaczy: C5 razy C5, a nie razy 2.",
  "Das ist 4-mal zu groß. Nimm den Radius aus C5, nicht die Breite.": "To jest 4 razy za duże. Weź promień z C5, a nie szerokość.",
  "Pi mal Radius hoch 2: =PI()*C5^2": "Pi razy promień do potęgi 2: <code>=PI()*C5^2</code>",
  "Fast! So viel passt in eine Dose. Der Kegel ist spitz, da passt nur ein Drittel hinein.": "Prawie! Tyle mieści się w puszce. Stożek jest spiczasty, mieści się w nim tylko jedna trzecia.",
@@ -196,5 +193,9 @@
  "#NAME? heißt: Calc kennt ein Wort nicht. Schreib genau PI() mit Klammern.": "#NAME? znaczy: Calc nie zna jakiegoś słowa. Napisz dokładnie PI() z nawiasami.",
  "eingefüllt (cm³)": "eingefüllt (wsypano, cm³)",
  "volle Tüten": "volle Tüten (pełne rożki)",
- "🧮 Die Mathe dahinter verstehen, im Mathekurs: Prisma und Zylinder · Pyramide und Kegel": "🧮 Zrozum matematykę, która za tym stoi, na kursie matematyki (po niemiecku): <a href=\"https://mathe.herrseibert.de/zylinder/\">Graniastosłup i walec</a> · <a href=\"https://mathe.herrseibert.de/kegel/\">Ostrosłup i stożek</a>"
+ "🧮 Die Mathe dahinter verstehen, im Mathekurs: Prisma und Zylinder · Pyramide und Kegel": "🧮 Zrozum matematykę, która za tym stoi, na kursie matematyki (po niemiecku): <a href=\"https://mathe.herrseibert.de/zylinder/\">Graniastosłup i walec</a> · <a href=\"https://mathe.herrseibert.de/kegel/\">Ostrosłup i stożek</a>",
+ "die Fläche, auf der der Körper steht. Liegt ein Prisma, ist es die Fläche vorn und hinten.": "powierzchnia, na której stoi bryła. Gdy graniastosłup leży, jest to ściana z przodu i z tyłu.",
+ "Ein Zelt sieht vorn und hinten wie das gleiche Dreieck aus. Für das Volumen rechnest du Grundfläche mal Höhe. Welche Fläche nimmst du als Grundfläche?": "Namiot z przodu i z tyłu wygląda jak ten sam trójkąt. Do objętości liczysz pole podstawy razy wysokość. Którą ścianę bierzesz jako podstawę?",
+ "Das Zelt steht darauf. Aber nach oben wird es schmaler. Such die Fläche, die überall gleich bleibt.": "Namiot na niej stoi. Ale ku górze robi się węższy. Szukaj ściany, która wszędzie jest taka sama.",
+ "Das ist noch nicht die Fläche. Rechne Pi mal C5 mal C5.": "To jeszcze nie jest pole. Policz Pi razy C5 razy C5."
 }

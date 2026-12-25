@@ -103,10 +103,8 @@
  "Eine Zahl ohne Anführungszeichen und ohne €. Das € kommt über das Format.": "Një numër pa thonjëza dhe pa €. Shenja € vjen nga formati.",
  "In Anführungszeichen ist es Text – damit kann Calc nicht weiterrechnen.": "Në thonjëza është tekst – me të Calc nuk mund të vazhdojë llogaritjen.",
  "0 € gilt ab 150 € – das ist der Dann-Teil.": "0 € vlen nga 150 € – kjo është pjesa Dann (atëherë).",
- "Die 9d hat 5 € zu viel bezahlt: offen = −5 €. Welche Frage zeigt trotzdem „bezahlt“?": "9d ka paguar 5 € më shumë: e papaguar = −5 €. Cila pyetje tregon megjithatë „bezahlt“?",
  "0 oder weniger heißt: Es fehlt nichts mehr. Das ist <=.": "0 ose më pak do të thotë: nuk mungon më asgjë. Kjo është <code>&lt;=</code>.",
  "−5 ist nicht gleich 0. Die 9d würde „offen“ zeigen.": "−5 nuk është e barabartë me 0. 9d do të tregonte „offen“.",
- "Das fragt: Fehlt noch Geld? Dann wäre es umgekehrt.": "Kjo pyet: mungojnë ende para? Atëherë do të ishte e kundërta.",
  "D7 zeigt 0,00 €. In der Formel steht > – „mehr als 20“. Die 9b hat genau 20 und bekommt keinen Rabatt, obwohl es im Angebot steht.": "D7 tregon <strong>0,00 €</strong>. Në formulë shkruan <code>&gt;</code> – „më shumë se 20“. 9b ka saktësisht 20 dhe nuk merr zbritje, megjithëse shkruan në ofertë.",
  "Ein falsches Zeichen – 50 € und eine verärgerte Klasse. Darum prüfst du jetzt deine Werkzeuge.": "Një shenjë e gabuar – 50 € dhe një klasë e zemëruar. Prandaj tani i kontrollon veglat e tua.",
  "bezahlt?": "bezahlt? (paguar?)",
@@ -172,5 +170,8 @@
  "🔍 Fehlerdetektiv": "🔍 Detektivi i gabimeve",
  "% Prozent": "% Përqindje",
  "🔀 WENN rechnet": "🔀 WENN llogarit",
- "📌 Grenze mit $": "📌 Kufi me $"
+ "📌 Grenze mit $": "📌 Kufi me $",
+ "Die 9d hat 5 € zu viel bezahlt. In D9 steht −5 €. Die Formel =WENN(…;\"bezahlt\";\"offen\") soll „bezahlt“ zeigen. Welche Frage kommt vorne hinein?": "9d ka paguar 5 € më shumë. Në D9 është −5 €. Formula <code>=WENN(…;\"bezahlt\";\"offen\")</code> duhet të tregojë „bezahlt“ (paguar). Cila pyetje shkon përpara?",
+ "−5 ist nicht größer als 0. Dann zeigt diese Formel „offen“.": "−5 nuk është më e madhe se 0. Atëherë kjo formulë tregon „offen“ (e papaguar).",
+ "Eine Grenze gibt es: 500. Aber der Auftrag will eine Farbe.": "Ka një kufi: 500. Por detyra kërkon një ngjyrë."
 }

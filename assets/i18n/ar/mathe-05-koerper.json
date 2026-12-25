@@ -143,12 +143,10 @@
  "Alle Maße brauchen die gleiche Einheit.": "كل المقاسات تحتاج إلى نفس الوحدة.",
  "So mischst du m und cm. Das Ergebnis stimmt nicht.": "هكذا تخلط بين ‏m و‏cm. النتيجة غير صحيحة.",
  "Das Becken ist nicht spitz.": "الحوض ليس مدبَّبًا.",
- "Ein Zelt sieht vorn und hinten wie das gleiche Dreieck aus. Was ist seine Grundfläche?": "خيمة تبدو من الأمام ومن الخلف كنفس المثلث. ما هي قاعدتها؟",
  "das Dreieck vorn": "المثلث في الأمام",
  "der Boden, auf dem du liegst": "الأرضية التي تستلقي عليها",
  "das ganze Dach": "السقف كله",
  "Das Zelt ist ein liegendes Prisma. Das Dreieck ist vorn und hinten gleich groß.": "الخيمة منشور مستلقٍ. المثلث في الأمام وفي الخلف بنفس الحجم.",
- "Nach oben wird das Zelt schmaler. Such die Fläche, die überall gleich bleibt.": "الخيمة تضيق نحو الأعلى. ابحث عن المساحة التي تبقى نفسها في كل مكان.",
  "Das Dach ist schräg und liegt außen herum.": "السقف مائل ويحيط بها من الخارج.",
  "eine Konservendose": "علبة معلّبات",
  "eine Eistüte, gerade voll": "قمع بوظة، ممتلئ تمامًا حتى الحافة",
@@ -172,7 +170,6 @@
  "Grundfläche mal Höhe, dann durch 3: =B6*B3/3": "مساحة القاعدة ضرب الارتفاع، ثم قسمة على ‏3: ‏<code>=B6*B3/3</code>",
  "Der Radius ist die halbe Breite: =C2/2": "نصف القطر هو نصف العرض: ‏<code>=C2/2</code>",
  "3,14 ist nur gerundet. Nimm PI(), das ist genauer.": "‏3,14 مقرَّب فقط. استعمل ‏<code>PI()</code>، فهو أدقّ.",
- "Hoch 2 heißt: C5 mal C5, nicht mal 2.": "أُس ‏2 يعني: ‏C5 ضرب ‏C5، وليس ضرب ‏2.",
  "Das ist 4-mal zu groß. Nimm den Radius aus C5, nicht die Breite.": "هذا أكبر مما يجب بـ‏4 أضعاف. خذ نصف القطر من ‏C5، وليس العرض.",
  "Pi mal Radius hoch 2: =PI()*C5^2": "باي ضرب نصف القطر أُس ‏2: ‏<code>=PI()*C5^2</code>",
  "Fast! So viel passt in eine Dose. Der Kegel ist spitz, da passt nur ein Drittel hinein.": "تقريبًا! هذه الكمية تتّسع في علبة معدنية. المخروط مدبَّب، لذلك يتّسع لثلثها فقط.",
@@ -196,5 +193,9 @@
  "#NAME? heißt: Calc kennt ein Wort nicht. Schreib genau PI() mit Klammern.": "⁦#NAME?⁩ يعني: ‏Calc لا يعرف كلمة. اكتب بالضبط ⁦PI()⁩ مع القوسين.",
  "eingefüllt (cm³)": "eingefüllt (ما سُكب، cm³)",
  "volle Tüten": "volle Tüten (أقماع ممتلئة)",
- "🧮 Die Mathe dahinter verstehen, im Mathekurs: Prisma und Zylinder · Pyramide und Kegel": "🧮 افهم الرياضيات التي وراء ذلك في دورة الرياضيات (بالألمانية): <a href=\"https://mathe.herrseibert.de/zylinder/\">المنشور والأسطوانة</a> · <a href=\"https://mathe.herrseibert.de/kegel/\">الهرم والمخروط</a>"
+ "🧮 Die Mathe dahinter verstehen, im Mathekurs: Prisma und Zylinder · Pyramide und Kegel": "🧮 افهم الرياضيات التي وراء ذلك في دورة الرياضيات (بالألمانية): <a href=\"https://mathe.herrseibert.de/zylinder/\">المنشور والأسطوانة</a> · <a href=\"https://mathe.herrseibert.de/kegel/\">الهرم والمخروط</a>",
+ "die Fläche, auf der der Körper steht. Liegt ein Prisma, ist es die Fläche vorn und hinten.": "المساحة التي يقف عليها الجسم. إذا كان المنشور مستلقيًا، فهي المساحة في الأمام وفي الخلف.",
+ "Ein Zelt sieht vorn und hinten wie das gleiche Dreieck aus. Für das Volumen rechnest du Grundfläche mal Höhe. Welche Fläche nimmst du als Grundfläche?": "خيمة تبدو من الأمام ومن الخلف كنفس المثلث. لحساب الحجم تضرب القاعدة في الارتفاع. أيّ مساحة تأخذها كقاعدة؟",
+ "Das Zelt steht darauf. Aber nach oben wird es schmaler. Such die Fläche, die überall gleich bleibt.": "الخيمة تقف عليها. لكنها تضيق نحو الأعلى. ابحث عن المساحة التي تبقى نفسها في كل مكان.",
+ "Das ist noch nicht die Fläche. Rechne Pi mal C5 mal C5.": "هذه ليست المساحة بعد. احسب ‏Pi ضرب ‏C5 ضرب ‏C5."
 }

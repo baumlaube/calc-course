@@ -116,7 +116,6 @@
  "Ohne /100! 9,3 % ist für Calc schon 0,093.": "Bez /100! 9,3 % je za Calc već 0,093.",
  "In C5 steht =B2*B5. Du ziehst C5 nach unten. Was steht in C6?": "U C5 stoji <code>=B2*B5</code>. Povučeš C5 nadolje. Šta stoji u C6?",
  "Ohne $ rutscht beides eine Zeile nach unten. Das Brutto ist weg.": "Bez $ oboje klizi jedan red nadolje. Brutto je nestao.",
- "Das gibt es nur mit $ vor dem B und vor der 2.": "To postoji samo sa $ ispred B i ispred 2.",
  "Alle Abzüge zusammen stehen in B9: 21,15 %. Das Brutto steht in B2. Welche Formel gibt direkt das Netto?": "Svi odbici zajedno stoje u B9: 21,15 %. Brutto stoji u B2. Koja formula odmah daje Netto?",
  "1 steht für 100 %. 100 % − 21,15 % = 78,85 % bleiben.": "1 znači 100 %. 100 % − 21,15 % = 78,85 % ostaje.",
  "Dann ziehst du nur 0,21 € ab. Rechne erst 1 − Satz, dann mal Brutto.": "Onda odbiješ samo 0,21 €. Prvo izračunaj 1 − stopa, pa puta Brutto.",
@@ -190,5 +189,6 @@
  "Ohne /100! 20 % ist für Calc schon 0,2.": "Bez /100! 20 % je za Calc već 0,2.",
  "Lohnzettel {} von {}": "Platna lista {} od {}",
  "Nächster Lohnzettel ▶": "Sljedeća platna lista ▶",
- "✔ Alles stimmt": "✔ Sve je tačno"
+ "✔ Alles stimmt": "✔ Sve je tačno",
+ "Auch B2 rutscht mit. Fest bleibt es nur mit $: =$B$2*B5.": "I B2 klizne zajedno. Fiksno ostaje samo sa $: <code>=$B$2*B5</code>."
 }

@@ -140,12 +140,7 @@
  "Dieses Zeichen gibt es auf der Tastatur nicht.": "Semnul acesta nu există pe tastatură.",
  "Die Klasse will zeigen: Wofür geht das Geld beim Einkauf drauf? Welches Diagramm passt?": "Clasa vrea să arate: pe ce se duc banii la cumpărături? Ce diagramă se potrivește?",
  "Jeder Posten ist ein Teil vom ganzen Einkauf. Anteile vom Ganzen zeigt der Kreis.": "Fiecare poziție e o parte din toate cumpărăturile. Părțile dintr-un întreg le arată Kreis (cerc).",
- "Die Klasse will mindestens 60 € Gewinn. Bei 0,80 € sind es 42 €, bei 1,00 € 66 €, bei 1,20 € 90 €. Welchen Preis nimmst du?": "Clasa vrea cel puțin 60 € profit. La 0,80 € sunt 42 €, la 1,00 € 66 €, la 1,20 € 90 €. Ce preț alegi?",
- "1,00 € – der niedrigste, der reicht": "1,00 € – cel mai mic care ajunge",
- "1,20 € – je teurer, desto besser": "1,20 € – cu cât mai scump, cu atât mai bine",
- "0,80 € – billig verkauft sich gut": "0,80 € – ieftinul se vinde bine",
  "1,00 € schafft die 60 €. Ist die Waffel zu teuer, kaufen vielleicht weniger.": "1,00 € aduce cei 60 €. Dacă vafa e prea scumpă, poate cumpără mai puțini.",
- "Das reicht auch – aber bei einem hohen Preis kaufen vielleicht weniger Leute.": "Și asta ajunge – dar la un preț mare poate cumpără mai puțini oameni.",
  "Bei 0,80 € bleiben nur 42 €. Das reicht nicht.": "La 0,80 € rămân doar 42 €. Nu ajunge.",
  "Kosten pro Waffel": "cost pe vafă",
  "Die 8b nimmt nur 80 · 0,60 € = 48,00 € ein. Der Einkauf hat aber 54,00 € gekostet – er ist schon bezahlt. 48 − 54 = −6,00 €: ein Verlust.": "Clasa 8b încasează doar 80 · 0,60 € = <strong>48,00 €</strong>. Dar cumpărăturile au costat 54,00 € – sunt deja plătite. 48 − 54 = <strong>−6,00 €</strong>: o pierdere.",
@@ -165,5 +160,7 @@
  "Teilen ist in Calc der Schrägstrich /. Der Doppelpunkt heißt „bis“.": "În Calc, împărțirea este bara oblică <code>/</code>. Două puncte înseamnă „până la“.",
  "verkauft": "verkauft (vândut)",
  "Einnahmen": "Einnahmen (încasări)",
- "Gewinn": "Gewinn (profit)"
+ "Gewinn": "Gewinn (profit)",
+ "Die Klasse will mindestens 60 € Gewinn. Bei 0,80 € sind es 42 €, bei 1,00 € 66 €, bei 1,20 € 90 €. Welcher ist der niedrigste Preis, der reicht?": "Clasa vrea cel puțin 60 € profit. La 0,80 € sunt 42 €, la 1,00 € 66 €, la 1,20 € 90 €. Care este cel mai mic preț care ajunge?",
+ "Das reicht. Es geht aber auch billiger.": "Ajunge. Dar merge și mai ieftin."
 }

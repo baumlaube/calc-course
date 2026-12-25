@@ -64,7 +64,6 @@
  "Nichts, Writer überspringt sie": "Rien, Writer la saute",
  "Einen leeren Brief": "Une lettre vide",
  "Jede Zeile wird ein Brief – auch eine leere.": "Chaque ligne devient une lettre – même une ligne vide.",
- "In E1 steht „PLZ “ mit Leerzeichen am Ende. Wo siehst du das?": "En E1, il y a „PLZ “ avec une espace à la fin. Où le vois-tu ?",
  "In der Zelle": "Dans la cellule",
  "In der Zelle sieht man es nicht. In der Eingabezeile steht der Cursor hinter dem Leerzeichen.": "Dans la cellule, on ne le voit pas. Dans la Eingabezeile (ligne de saisie), le curseur est derrière l'espace.",
  "Die Liste ist schon mit Writer verbunden. Darfst du „Vorname“ in „Name“ ändern?": "La liste est déjà reliée à Writer. As-tu le droit de changer „Vorname“ en „Name“ ?",
@@ -87,7 +86,6 @@
  "🏆 Alle 7 Fehler gefunden! Du bist ein echter Listen-Detektiv.": "🏆 Les 7 erreurs sont trouvées ! Tu es un vrai détective des listes.",
  "Klick die Zelle an, in der Emres Nachname steht.": "Clique sur la cellule où se trouve le Nachname (nom de famille) d'Emre.",
  "Spalte B, Zeile 3: B3.": "Colonne B, ligne 3 : B3.",
- "Calc richtet Zahlen rechts aus und Text links. Was ist in dieser Tabelle Text?": "Calc aligne les nombres à droite et le texte à gauche. Qu'est-ce qui est du texte dans ce tableau ?",
  "nur Augsburg": "seulement Augsburg",
  "nur 86150": "seulement 86150",
  "beides": "les deux",
@@ -111,5 +109,11 @@
  "Zum Vergleich – vorher: So sah die Liste am Anfang aus. Rot sind alle Fehler.": "<strong>Pour comparer – avant :</strong> Voici à quoi ressemblait la liste au début. Toutes les erreurs sont en rouge.",
  "Und nachher: Kopfzeile in Zeile 1, keine Leerzeichen, kein ß, keine Lücken, überall dieselbe Schreibweise. So klappt der Seriendruck.": "<strong>Et après :</strong> ligne d'en-tête en ligne 1, pas d'espaces, pas de ß, pas de trous, partout la même écriture. Comme ça, le Seriendruck (publipostage) marche.",
  "⇄ Vorher ▶": "⇄ Avant ▶",
- "⇄ Nachher ▶": "⇄ Après ▶"
+ "⇄ Nachher ▶": "⇄ Après ▶",
+ "🔍 In dieser Liste stecken 7 Fehler. Klick die Zellen an, in denen ein Fehler steckt. Schau auch in die Eingabezeile! Ein Punkt · am Ende heißt dort: Da steht ein Leerzeichen.": "🔍 Dans cette liste, il y a <strong>7 erreurs</strong>. Clique sur les cellules qui contiennent une erreur. Regarde aussi dans la Eingabezeile (ligne de saisie) ! Un point <code>·</code> à la fin veut dire là-bas : il y a une espace.",
+ "In E1 steht „PLZ “ mit Leerzeichen am Ende. Wie findest du es?": "En E1, il y a „PLZ “ (code postal) avec une espace à la fin. Comment le trouves-tu ?",
+ "Die Zelle genau ansehen": "Regarder la cellule de près",
+ "In die Eingabezeile klicken: Der Cursor steht nicht direkt hinter dem Z": "Cliquer dans la Eingabezeile (ligne de saisie) : le curseur n'est pas juste après le Z",
+ "Calc zeigt eine Fehlermeldung": "Calc affiche un message d'erreur",
+ "Calc richtet Zahlen rechts aus und Text links. Schau auf Zeile 2. Was ist dort Text?": "Calc aligne les nombres à droite et le texte à gauche. Regarde la ligne 2. Qu'est-ce qui est du texte là ?"
 }

@@ -94,8 +94,6 @@
  "Calc zählt die Tage. Darum kann man mit einem Datum rechnen.": "‏Calc روزها را می‌شمارد. برای همین می‌شود با تاریخ حساب کرد.",
  "Mit Text könnte Calc nicht rechnen.": "با متن ‏Calc نمی‌توانست حساب کند.",
  "Eine Formel fängt immer mit = an.": "فرمول همیشه با = شروع می‌شود.",
- "In B1 steht =HEUTE(). Du öffnest die Datei morgen wieder. Was zeigt B1?": "در ‏B1 نوشته شده ‏<code>=HEUTE()</code>. فایل را فردا دوباره باز می‌کنی. ‏B1 چه نشان می‌دهد؟",
- "das Datum von morgen": "تاریخ فردا",
  "das Datum von heute": "تاریخ امروز",
  "nichts": "هیچ چیز",
  "HEUTE() nimmt immer den Tag, an dem die Datei offen ist.": "‏HEUTE() همیشه روزی را می‌گیرد که فایل باز است.",
@@ -179,8 +177,12 @@
  "Mit = gehört die 12 selbst dazu. Ohne = beginnt es erst bei 13.": "با = خود ‏12 هم جزو آن است. بدون = تازه از ‏13 شروع می‌شود.",
  "12 ist nicht größer als 12. Deniz müsste draußen bleiben.": "‏12 بزرگ‌تر از ‏12 نیست. ‏Deniz باید بیرون بماند.",
  "Das fragt nach allen, die jünger als 12 sind.": "این همهٔ کسانی را می‌پرسد که کمتر از ‏12 سال دارند.",
- "Bei genau 0 € ist das Konto noch nicht im Minus. Nimm < ohne =.": "با درست ‏0 €‎ حساب هنوز منفی نیست. ‏<code>&lt;</code> را بدون = بگیر.",
  "letzter Tag": "روز آخر",
  "Kurzvideo: Mit Datum rechnen in Calc": "<strong>ویدیوی کوتاه:</strong> حساب با تاریخ‌ها در ‏Calc",
- "Im Video siehst du eine neuere Version von Calc. Dort heißt das Format „Dezimalzahl“. In der Schule heißt es „Zahl“.": "در ویدیو نسخه‌ی جدیدتری از ‏Calc را می‌بینی. آنجا نام قالب ⁦„Dezimalzahl“⁩ (عدد اعشاری) است. در مدرسه نامش ⁦„Zahl“⁩ (عدد) است."
+ "Im Video siehst du eine neuere Version von Calc. Dort heißt das Format „Dezimalzahl“. In der Schule heißt es „Zahl“.": "در ویدیو نسخه‌ی جدیدتری از ‏Calc را می‌بینی. آنجا نام قالب ⁦„Dezimalzahl“⁩ (عدد اعشاری) است. در مدرسه نامش ⁦„Zahl“⁩ (عدد) است.",
+ "Am 10. Mai tippst du in B1 =HEUTE(). Am 11. Mai öffnest du die Datei wieder. Was zeigt B1?": "روز ‏10 مه در ‏B1 ‏<code>=HEUTE()</code> را تایپ می‌کنی. روز ‏11 مه فایل را دوباره باز می‌کنی. ‏B1 چه نشان می‌دهد؟",
+ "den 11. Mai": "‏11 مه",
+ "den 10. Mai": "‏10 مه",
+ "Eine Zelle in deiner Formel enthält Text. Der Termin steht in Spalte B, heute steht in B1.": "یکی از خانه‌های فرمولت متن دارد. تاریخ قرار در ستون ‏B است، امروز در ‏B1.",
+ "Bei genau 0 € ist das Konto noch nicht im Minus. Prüf dein Zeichen: Was passiert bei 0?": "با دقیقاً ‏0 €‎ حساب هنوز منفی نیست. علامتت را بررسی کن: با ‏0 چه می‌شود؟"
 }

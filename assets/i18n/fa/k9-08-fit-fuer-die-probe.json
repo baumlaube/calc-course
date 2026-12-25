@@ -65,7 +65,6 @@
  "Kino: Wer unter 18 ist, zahlt 8 €. Alle anderen zahlen 10 €. Schreib die Formel in B2.": "سینما: هر کس <strong>زیر ۱۸</strong> سال است ۸ € می‌دهد. بقیه ۱۰ € می‌دهند. فرمول را در B2 بنویس.",
  "Wer genau 18 ist, zahlt schon 10 €. „unter 18“ heißt <.": "کسی که دقیقاً ۱۸ سال دارد، ۱۰ € می‌دهد. «زیر ۱۸» یعنی <code>&lt;</code>.",
  "Zahlen stehen ohne Anführungszeichen.": "عددها بدون گیومه نوشته می‌شوند.",
- "Die Grenze für „bestanden“ steht in B1. Welche Formel kannst du in C4 schreiben und nach unten ziehen?": "مرز «bestanden» (قبول) در B1 است. کدام فرمول را می‌توانی در C4 بنویسی و به پایین بکشی؟",
  "Die Grenze kommt aus B1. Das $ hält B1 beim Ziehen fest.": "مرز از B1 می‌آید. <code>$</code> هنگام کشیدن B1 را ثابت نگه می‌دارد.",
  "Die 15 steht fest in der Formel. Ändert sich die Grenze, musst du jede Formel ändern.": "عدد ۱۵ ثابت در فرمول نوشته شده. اگر مرز عوض شود، باید همهٔ فرمول‌ها را عوض کنی.",
  "Beim Ziehen rutscht B1 nach unten auf B2, B3 …": "هنگام کشیدن، B1 پایین می‌رود و B2، B3 … می‌شود.",
@@ -79,7 +78,6 @@
  "Das ist egal.": "فرقی نمی‌کند.",
  "Calc nimmt die erste Regel, die passt. Die strengere Regel kommt nach oben.": "Calc اولین قاعدهٔ جور را برمی‌دارد. قاعدهٔ سخت‌گیرتر بالا قرار می‌گیرد.",
  "Calc nimmt die erste Regel, die passt. Die Reihenfolge ist wichtig.": "Calc اولین قاعدهٔ جور را برمی‌دارد. ترتیب مهم است.",
- "Lies dort das Merke und mach das Labor noch einmal. Dann komm hierher zurück.": "آنجا Merke (خلاصه) را بخوان و آزمایشگاه را دوباره انجام بده. بعد به اینجا برگرد.",
  "Den Farbeimer": "سطل رنگ",
  "{}: Wer mindestens {} {} hat, hat „bestanden“, sonst „durchgefallen“.": "{}: هر کس <strong>دست‌کم {} {}</strong> داشته باشد „bestanden“ (قبول) می‌گیرد، وگرنه „durchgefallen“ (رد).",
  "A3 kostet genau {} €. Das ist nicht weniger als {} € – also Nein. Nimm <, nicht <=.": "A3 دقیقاً {} € است. این کمتر از {} € نیست – پس Nein. <code>&lt;</code> را بگیر، نه <code>&lt;=</code>.",
@@ -98,7 +96,6 @@
  "Die Farbe stimmt nicht. Prüfe die Vorlage.": "رنگ درست نیست. سبک را بررسی کن.",
  "Noch nicht ganz. Prüfe Bedingung und Zahl.": "هنوز کاملاً نه. شرط و عدد را بررسی کن.",
  "Das /100 ist zu viel. In B2 steht schon 0,2.": "/100 اضافه است. در B2 از قبل 0,2 هست.",
- "Plus rechnet 20 % dazu, nicht davon.": "به‌علاوه 20 % اضافه می‌کند، کم نمی‌کند.",
  "Ja käme nur, wenn in A5 Hund stünde.": "Ja فقط وقتی می‌آمد که در A5 کلمهٔ Hund بود.",
  "Die Formel ist richtig geschrieben. Text steht in Anführungszeichen.": "فرمول درست نوشته شده. متن داخل گیومه می‌آید.",
  "Bei > zählt 50 nicht mit. Wer genau 50 hat, fällt heraus.": "با &gt; عدد 50 حساب نمی‌شود. کسی که دقیقاً 50 دارد بیرون می‌افتد.",
@@ -157,5 +154,8 @@
  "Preis mal Prozentsatz: 50 € · 20 % = 10 €. Kein /100.": "قیمت ضرب در درصد: 50 € · 20 % = 10 €. بدون /100.",
  "Tipp: =A2*{}%": "راهنما: <code>=A2*{}%</code>",
  "Rabatt in € = Preis mal Prozentsatz: =A2*{}%. Kein /100.": "تخفیف به یورو = قیمت ضرب در درصد: <code>=A2*{}%</code>. بدون /100.",
- "Auch für die Probe: Ratgeber Fehlerdetektiv · Ratgeber Prozentrechnung · Ratgeber Bedingte Formatierung": "برای امتحان هم: <a href=\"fehler-ratgeber.pdf\">Ratgeber Fehlerdetektiv</a> · <a href=\"prozent-ratgeber.pdf\">Ratgeber Prozentrechnung</a> · <a href=\"bedingt-ratgeber.pdf\">Ratgeber Bedingte Formatierung</a>"
+ "Auch für die Probe: Ratgeber Fehlerdetektiv · Ratgeber Prozentrechnung · Ratgeber Bedingte Formatierung": "برای امتحان هم: <a href=\"fehler-ratgeber.pdf\">Ratgeber Fehlerdetektiv</a> · <a href=\"prozent-ratgeber.pdf\">Ratgeber Prozentrechnung</a> · <a href=\"bedingt-ratgeber.pdf\">Ratgeber Bedingte Formatierung</a>",
+ "In B2 steht für Calc 0,2. Plus rechnet nur 0,2 dazu.": "برای ‏Calc در ‏B2 مقدار ‏0,2 است. به‌علاوه فقط ‏0,2 اضافه می‌کند.",
+ "Die Grenze für „bestanden“ steht in B1. Sie kann sich ändern. Welche Formel in C4 stimmt nach dem Ziehen und auch nach einer neuen Grenze?": "مرز «bestanden» (قبول) در ‏B1 است. ممکن است تغییر کند. کدام فرمول در ‏C4 بعد از کشیدن و همچنین با یک مرز جدید درست است؟",
+ "Öffne dort den Ratgeber und mach das Labor noch einmal. Dann komm hierher zurück.": "آن‌جا راهنما را باز کن و آزمایشگاه را دوباره انجام بده. بعد به این‌جا برگرد."
 }

@@ -143,12 +143,10 @@
  "Alle Maße brauchen die gleiche Einheit.": "Bütün ölçüler aynı birimde olmalı.",
  "So mischst du m und cm. Das Ergebnis stimmt nicht.": "Böylece m ile cm'yi karıştırırsın. Sonuç doğru çıkmaz.",
  "Das Becken ist nicht spitz.": "Havuz sivri değil.",
- "Ein Zelt sieht vorn und hinten wie das gleiche Dreieck aus. Was ist seine Grundfläche?": "Bir çadır önden ve arkadan aynı üçgen gibi görünüyor. Taban alanı nedir?",
  "das Dreieck vorn": "öndeki üçgen",
  "der Boden, auf dem du liegst": "üzerinde yattığın zemin",
  "das ganze Dach": "bütün çatı",
  "Das Zelt ist ein liegendes Prisma. Das Dreieck ist vorn und hinten gleich groß.": "Çadır, yatırılmış bir prizmadır. Üçgen önde ve arkada aynı büyüklükte.",
- "Nach oben wird das Zelt schmaler. Such die Fläche, die überall gleich bleibt.": "Çadır yukarıya doğru daralır. Her yerde aynı kalan yüzeyi bul.",
  "Das Dach ist schräg und liegt außen herum.": "Çatı eğiktir ve dışarıdan sarar.",
  "eine Konservendose": "bir konserve kutusu",
  "eine Eistüte, gerade voll": "bir dondurma külahı, tam ağzına kadar dolu",
@@ -172,7 +170,6 @@
  "Grundfläche mal Höhe, dann durch 3: =B6*B3/3": "Taban alanı çarpı yükseklik, sonra 3'e böl: <code>=B6*B3/3</code>",
  "Der Radius ist die halbe Breite: =C2/2": "Yarıçap, genişliğin yarısıdır: <code>=C2/2</code>",
  "3,14 ist nur gerundet. Nimm PI(), das ist genauer.": "3,14 sadece yuvarlanmış bir sayı. <code>PI()</code> kullan, o daha kesin.",
- "Hoch 2 heißt: C5 mal C5, nicht mal 2.": "Karesi demek: C5 çarpı C5, 2 ile çarpmak değil.",
  "Das ist 4-mal zu groß. Nimm den Radius aus C5, nicht die Breite.": "Bu 4 kat büyük çıkıyor. Genişliği değil, C5'teki yarıçapı al.",
  "Pi mal Radius hoch 2: =PI()*C5^2": "Pi çarpı yarıçapın karesi: <code>=PI()*C5^2</code>",
  "Fast! So viel passt in eine Dose. Der Kegel ist spitz, da passt nur ein Drittel hinein.": "Az kaldı! Bu kadarı bir teneke kutuya sığar. Koni sivri, içine sadece üçte biri sığar.",
@@ -196,5 +193,9 @@
  "#NAME? heißt: Calc kennt ein Wort nicht. Schreib genau PI() mit Klammern.": "#NAME? şu demek: Calc bir kelimeyi tanımıyor. Tam olarak parantezli PI() yaz.",
  "eingefüllt (cm³)": "eingefüllt (doldurulan, cm³)",
  "volle Tüten": "volle Tüten (dolu külahlar)",
- "🧮 Die Mathe dahinter verstehen, im Mathekurs: Prisma und Zylinder · Pyramide und Kegel": "🧮 Arkasındaki matematiği anla, matematik kursunda (Almanca): <a href=\"https://mathe.herrseibert.de/zylinder/\">Prizma ve silindir</a> · <a href=\"https://mathe.herrseibert.de/kegel/\">Piramit ve koni</a>"
+ "🧮 Die Mathe dahinter verstehen, im Mathekurs: Prisma und Zylinder · Pyramide und Kegel": "🧮 Arkasındaki matematiği anla, matematik kursunda (Almanca): <a href=\"https://mathe.herrseibert.de/zylinder/\">Prizma ve silindir</a> · <a href=\"https://mathe.herrseibert.de/kegel/\">Piramit ve koni</a>",
+ "die Fläche, auf der der Körper steht. Liegt ein Prisma, ist es die Fläche vorn und hinten.": "cismin üzerinde durduğu yüzey. Prizma yatıyorsa, ön ve arka yüzeydir.",
+ "Ein Zelt sieht vorn und hinten wie das gleiche Dreieck aus. Für das Volumen rechnest du Grundfläche mal Höhe. Welche Fläche nimmst du als Grundfläche?": "Bir çadır önden ve arkadan aynı üçgen gibi görünüyor. Hacim için taban alanı çarpı yükseklik hesaplarsın. Taban alanı olarak hangi yüzeyi alırsın?",
+ "Das Zelt steht darauf. Aber nach oben wird es schmaler. Such die Fläche, die überall gleich bleibt.": "Çadır bunun üzerinde duruyor. Ama yukarıya doğru daralıyor. Her yerde aynı kalan yüzeyi bul.",
+ "Das ist noch nicht die Fläche. Rechne Pi mal C5 mal C5.": "Bu henüz alan değil. Pi çarpı C5 çarpı C5 hesapla."
 }

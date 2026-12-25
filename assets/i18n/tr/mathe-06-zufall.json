@@ -178,7 +178,6 @@
  "✔ Richtig! 1 von 6 brauchst du heute oft: So groß ist die Chance auf eine 6.": "✔ Doğru! 6'da 1'e bugün sık ihtiyacın olacak: 6 gelme şansı bu kadar.",
  "In der Klasse sind 25 Jugendliche. 8 kommen mit dem Rad. Wie groß ist der Anteil? Schreib die Formel in B3.": "Sınıfta 25 genç var. 8'i bisikletle geliyor. Oran ne kadar? Formülü B3'e yaz.",
  "8 geteilt durch 25 ist 0,32. Das sind 32 %. Der Teil steht vorn, das Ganze hinten.": "8 bölü 25, 0,32 eder. Bu 32 %'dir. Parça önde, bütün arkada durur.",
- "Welchen Anteil hat Rot? Schreib die Formel in C2 so, dass du sie nach unten ziehen kannst.": "Kırmızının oranı ne kadar? Formülü C2'ye öyle yaz ki <strong>aşağı sürükleyebilesin</strong>.",
  "B2 wandert beim Ziehen mit. Die Summe in $B$5 bleibt fest.": "B2 sürüklerken birlikte kayar. <code>$B$5</code>'teki toplam sabit kalır.",
  "Das ist die Hälfte.": "Bu yarısı.",
  "Das ist die Hälfte von der Hälfte.": "Bu yarının yarısı.",
@@ -192,5 +191,6 @@
  "gewürfelte Zahl": "Atılan sayı",
  "gezinkter Würfel": "hileli zar",
  "normaler Würfel": "normal zar",
- "🧮 Die Mathe dahinter verstehen, im Mathekurs: Wahrscheinlichkeit · Mehrmals ziehen": "🧮 Arkasındaki matematiği anla, matematik kursunda (Almanca): <a href=\"https://mathe.herrseibert.de/wahrscheinlichkeit/\">Olasılık</a> · <a href=\"https://mathe.herrseibert.de/mehrmals-ziehen/\">Art arda birkaç kez çekmek</a>"
+ "🧮 Die Mathe dahinter verstehen, im Mathekurs: Wahrscheinlichkeit · Mehrmals ziehen": "🧮 Arkasındaki matematiği anla, matematik kursunda (Almanca): <a href=\"https://mathe.herrseibert.de/wahrscheinlichkeit/\">Olasılık</a> · <a href=\"https://mathe.herrseibert.de/mehrmals-ziehen/\">Art arda birkaç kez çekmek</a>",
+ "Welchen Anteil hat Rot? Die Summe steht in B5. Schreib die Formel in C2 so, dass du sie nach unten ziehen kannst.": "Kırmızının oranı ne kadar? Toplam B5'te. Formülü C2'ye öyle yaz ki <strong>aşağı sürükleyebilesin</strong>."
 }

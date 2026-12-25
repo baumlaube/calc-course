@@ -152,7 +152,6 @@
  "Nach dem Komma fehlt das Leerzeichen: \", \"": "بعد از ویرگول فاصله نیست: ‏<code>\", \"</code>",
  "Das Komma fehlt: \", \"": "ویرگول نیست: ‏<code>\", \"</code>",
  "Kleb drei Teile zusammen: Nachname, Komma mit Leerzeichen, Vorname.": "سه بخش را به هم بچسبان: فامیل، ویرگول با فاصله، اسم.",
- "Das ist erst ein Buchstabe. Kleb den ersten Buchstaben vom Nachnamen dazu.": "این فقط یک حرف است. حرف اول فامیل را هم به آن بچسبان.",
  "Andersherum: zuerst der Buchstabe vom Vornamen.": "برعکس: اول حرف اسم.",
  "Nimm zweimal LINKS und kleb die Buchstaben zusammen: =LINKS(B1;1)&LINKS(…;1)": "دو بار ‏LINKS بگیر و حرف‌ها را به هم بچسبان: ‏<code>=LINKS(B1;1)&amp;LINKS(…;1)</code>",
  "Ein Teil ist noch groß geschrieben. Pack beide Namen in die Klammer von KLEIN.": "یک بخش هنوز بزرگ نوشته شده. هر دو اسم را داخل پرانتز ‏KLEIN بگذار.",
@@ -166,6 +165,7 @@
  "So bliebe es nur mit $.": "فقط با ‏<code>$</code> همین‌طور می‌ماند.",
  "Rechne in B5 die Summe von B2 bis B4 mit einer Funktion.": "در ‏B5 جمع ‏B2 تا ‏B4 را با یک تابع حساب کن.",
  "=SUMME(B2:B4) – Name der Funktion, dann die Klammer. So schreibst du heute auch LINKS und KLEIN.": "‏<code>=SUMME(B2:B4)</code> – اسم تابع، بعد پرانتز. امروز ‏LINKS و ‏KLEIN را هم همین‌طور می‌نویسی.",
- "Mit genau 16 darf man auch helfen. Nimm >=.": "با دقیقاً ‏16 هم می‌شود کمک کرد. ‏<code>&gt;=</code> را بگیر.",
- "Schild": "کارت اسم"
+ "Schild": "کارت اسم",
+ "Das ist erst ein Buchstabe. Du brauchst zwei: vom Vornamen und vom Nachnamen.": "این فقط یک حرف است. دو حرف لازم داری: از اسم و از فامیل.",
+ "Mit genau 16 darf man auch helfen. Prüf dein Zeichen: Was passiert bei 16?": "با دقیقاً ‏16 هم می‌شود کمک کرد. علامتت را بررسی کن: با ‏16 چه می‌شود؟"
 }

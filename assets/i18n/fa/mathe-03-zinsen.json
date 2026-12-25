@@ -17,7 +17,6 @@
  "🏁 Heute rechnest du aus, wie Geld wächst und was Raten wirklich kosten. Nach den Aufgaben in Calc wartet ein Minispiel auf dich.": "🏁 امروز حساب می‌کنی که پول چگونه رشد می‌کند و قسط‌ها واقعاً چقدر خرج دارند. بعد از تمرین‌ها در Calc یک بازی کوچک منتظر توست.",
  "3 Jahr für Jahr mehr 10 Min": "<span class=\"step-no\">3</span> سال به سال بیشتر <span class=\"chip\">10 دقیقه</span>",
  "Zinsen: =B4*$B$1Das neue Jahr startet mit dem alten Ende: =D4": "سود: ‏<code>=B4*$B$1</code><br/>سال جدید با پایان سال قبل شروع می‌شود: ‏<code>=D4</code>",
- "✘ Ab dem 2. Jahr gibt es 0 € Zinsen.": "✘ از سال ‏2 به بعد ‏0 €‎ سود داده می‌شود.",
  "Der Zinssatz ist beim Ziehen weggerutscht.": "نرخ سود هنگام کشیدن جابه‌جا شده است.",
  "Halt ihn fest: $B$1": "آن را ثابت نگه دار: ‏<code>$B$1</code>",
  "✘ Die Zinsen sind jedes Jahr gleich.": "✘ سود هر سال یکسان است.",
@@ -87,7 +86,6 @@
  "Das neue Jahr startet mit dem alten Ende.": "سال جدید با پایان سال قبل شروع می‌شود.",
  "In B4 steht der Anfang vom 1. Jahr. Die Zinsen würden fehlen.": "در ‏B4 مبلغ اول سال ‏1 است. سود جا می‌افتاد.",
  "In C4 stehen nur die Zinsen.": "در ‏C4 فقط سود است.",
- "Der Zinssatz steht in B1. Welche Formel kannst du nach unten ziehen?": "نرخ سود در ‏B1 است. کدام فرمول را می‌توانی پایین بکشی؟",
  "B1 bleibt fest. B4 wandert mit und wird zu B5, B6 und so weiter.": "‏B1 ثابت می‌ماند. ‏B4 همراه جابه‌جا می‌شود و به ‏B5، ‏B6 و غیره تبدیل می‌شود.",
  "B1 rutscht beim Ziehen weg.": "‏B1 هنگام کشیدن جابه‌جا می‌شود.",
  "So bleibt auch B4 fest. Dann sind die Zinsen jedes Jahr gleich.": "این‌طور ‏B4 هم ثابت می‌ماند. آن‌وقت سود هر سال یکسان است.",
@@ -176,5 +174,7 @@
  "von Oma": "از مادربزرگ",
  "Zinsen": "سود",
  "Zinseszins": "سود مرکب",
- "🧮 Die Mathe dahinter verstehen, im Mathekurs: Zinsen · Zinseszins": "🧮 ریاضیِ پشت این موضوع را بفهم، در دوره‌ی ریاضی (به زبان آلمانی): <a href=\"https://mathe.herrseibert.de/zinsen/\">سود</a> · <a href=\"https://mathe.herrseibert.de/zinseszins/\">سود مرکب</a>"
+ "🧮 Die Mathe dahinter verstehen, im Mathekurs: Zinsen · Zinseszins": "🧮 ریاضیِ پشت این موضوع را بفهم، در دوره‌ی ریاضی (به زبان آلمانی): <a href=\"https://mathe.herrseibert.de/zinsen/\">سود</a> · <a href=\"https://mathe.herrseibert.de/zinseszins/\">سود مرکب</a>",
+ "✘ Im 2. Jahr gibt es 0 € Zinsen. Darunter steht #WERT!": "✘ در سال ‏2 سود ‏0 €‎ است. زیر آن ‏<code>#WERT!</code> نوشته شده.",
+ "Der Zinssatz steht in B1. Du ziehst die Formel nach unten. Welche rechnet dann in jeder Zeile richtig?": "نرخ سود در ‏B1 است. فرمول را به پایین می‌کشی. کدام فرمول آن‌وقت در هر ردیف درست حساب می‌کند؟"
 }

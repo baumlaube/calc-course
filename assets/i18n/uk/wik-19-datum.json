@@ -94,8 +94,6 @@
  "Calc zählt die Tage. Darum kann man mit einem Datum rechnen.": "Calc рахує дні. Тому з датою можна рахувати.",
  "Mit Text könnte Calc nicht rechnen.": "З текстом Calc не міг би рахувати.",
  "Eine Formel fängt immer mit = an.": "Формула завжди починається з =.",
- "In B1 steht =HEUTE(). Du öffnest die Datei morgen wieder. Was zeigt B1?": "У B1 стоїть <code>=HEUTE()</code>. Ти відкриваєш файл знову завтра. Що покаже B1?",
- "das Datum von morgen": "завтрашню дату",
  "das Datum von heute": "сьогоднішню дату",
  "nichts": "нічого",
  "HEUTE() nimmt immer den Tag, an dem die Datei offen ist.": "HEUTE() завжди бере день, коли файл відкрито.",
@@ -179,8 +177,12 @@
  "Mit = gehört die 12 selbst dazu. Ohne = beginnt es erst bei 13.": "З = саме 12 теж входить. Без = починається тільки з 13.",
  "12 ist nicht größer als 12. Deniz müsste draußen bleiben.": "12 не більше за 12. Deniz довелося б залишитися надворі.",
  "Das fragt nach allen, die jünger als 12 sind.": "Це питає про всіх, кому менше 12.",
- "Bei genau 0 € ist das Konto noch nicht im Minus. Nimm < ohne =.": "При рівно 0 € рахунок ще не в мінусі. Візьми <code>&lt;</code> без =.",
  "letzter Tag": "останній день",
  "Kurzvideo: Mit Datum rechnen in Calc": "<strong>Коротке відео:</strong> Рахувати з датами в Calc",
- "Im Video siehst du eine neuere Version von Calc. Dort heißt das Format „Dezimalzahl“. In der Schule heißt es „Zahl“.": "У відео ти бачиш новішу версію Calc. Там формат називається „Dezimalzahl“ (десяткове число). У школі він називається „Zahl“ (число)."
+ "Im Video siehst du eine neuere Version von Calc. Dort heißt das Format „Dezimalzahl“. In der Schule heißt es „Zahl“.": "У відео ти бачиш новішу версію Calc. Там формат називається „Dezimalzahl“ (десяткове число). У школі він називається „Zahl“ (число).",
+ "Am 10. Mai tippst du in B1 =HEUTE(). Am 11. Mai öffnest du die Datei wieder. Was zeigt B1?": "10 травня ти вводиш у B1 <code>=HEUTE()</code>. 11 травня ти знову відкриваєш файл. Що покаже B1?",
+ "den 11. Mai": "11 травня",
+ "den 10. Mai": "10 травня",
+ "Eine Zelle in deiner Formel enthält Text. Der Termin steht in Spalte B, heute steht in B1.": "Одна клітинка у твоїй формулі містить текст. Термін стоїть у стовпці B, сьогоднішня дата – у B1.",
+ "Bei genau 0 € ist das Konto noch nicht im Minus. Prüf dein Zeichen: Was passiert bei 0?": "При рівно 0 € рахунок ще не в мінусі. Перевір свій знак: що відбувається при 0?"
 }

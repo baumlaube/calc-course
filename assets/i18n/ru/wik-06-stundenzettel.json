@@ -110,7 +110,6 @@
  "Ein ganzer Tag ist 1. 12 Stunden sind ein halber Tag: 0,5.": "Целый день – это 1. 12 часов – полдня: 0,5.",
  "12 wären für Calc 12 Tage.": "12 для Calc были бы 12 дней.",
  "Calc zählt in Tagen, nicht in Stunden mit Komma.": "Calc считает в днях, а не в часах с запятой.",
- "Lina ist 15. Wie lange darf sie höchstens an einem Tag arbeiten?": "Лине 15 лет. Сколько она может работать в день самое большее?",
  "8 Stunden": "8 часов",
  "10 Stunden": "10 часов",
  "6 Stunden": "6 часов",
@@ -120,7 +119,6 @@
  "D3 zeigt 1,75 € – für 3½ Stunden Arbeit! Richtig wären 42,00 €.": "D3 показывает <strong>1,75 €</strong> – за 3½ часа работы! Правильно было бы 42,00 €.",
  "Calc rechnet mit Uhrzeiten anders, als du denkst. Wie, das siehst du gleich.": "Calc считает со временем иначе, чем ты думаешь. Как именно – сейчас увидишь.",
  "Schicht {} von {}": "Смена {} из {}",
- "Wie viele Stunden sind das?": "Сколько это часов?",
  "Gefragt ist eine Kommazahl wie 4,5 – keine Uhrzeit mit Doppelpunkt.": "Нужно десятичное число, как 4,5 – а не время с двоеточием.",
  "Tipp eine Zahl, z. B. 4,5.": "Введи число, напр. 4,5.",
  "{} sind {} Stunden.": "{} – это {} часа.",
@@ -152,5 +150,7 @@
  "Minuten": "минут",
  "keine Pause": "без перерыва",
  "Mit Uhrzeiten rechnen": "Считать со временем",
- "Kurzvideo: Mit Uhrzeiten rechnen in Calc": "<strong>Короткое видео:</strong> Считать со временем в Calc"
+ "Kurzvideo: Mit Uhrzeiten rechnen in Calc": "<strong>Короткое видео:</strong> Считать со временем в Calc",
+ "Lina ist 15 und hat einen Ferienjob. Wie viele Stunden darf sie höchstens an einem Tag arbeiten?": "Лине 15 лет, и у неё подработка на каникулах. Сколько часов она может работать в день самое большее?",
+ "Wie viele Stunden Arbeitszeit sind das?": "Сколько это часов рабочего времени?"
 }

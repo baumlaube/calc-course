@@ -103,10 +103,8 @@
  "Eine Zahl ohne Anführungszeichen und ohne €. Das € kommt über das Format.": "A number without quotation marks and without €. The € comes from the format.",
  "In Anführungszeichen ist es Text – damit kann Calc nicht weiterrechnen.": "In quotation marks it is text – Calc cannot keep calculating with it.",
  "0 € gilt ab 150 € – das ist der Dann-Teil.": "0 € applies from 150 € – that is the Dann (then) part.",
- "Die 9d hat 5 € zu viel bezahlt: offen = −5 €. Welche Frage zeigt trotzdem „bezahlt“?": "Class 9d paid 5 € too much: open = −5 €. Which question still shows „bezahlt“?",
  "0 oder weniger heißt: Es fehlt nichts mehr. Das ist <=.": "0 or less means: nothing is missing anymore. That is <code>&lt;=</code>.",
  "−5 ist nicht gleich 0. Die 9d würde „offen“ zeigen.": "−5 is not equal to 0. 9d would show „offen“.",
- "Das fragt: Fehlt noch Geld? Dann wäre es umgekehrt.": "That asks: is money still missing? Then it would be the other way round.",
  "D7 zeigt 0,00 €. In der Formel steht > – „mehr als 20“. Die 9b hat genau 20 und bekommt keinen Rabatt, obwohl es im Angebot steht.": "D7 shows <strong>0,00 €</strong>. The formula has <code>&gt;</code> – “more than 20”. Class 9b has exactly 20 and gets no discount, although the offer says so.",
  "Ein falsches Zeichen – 50 € und eine verärgerte Klasse. Darum prüfst du jetzt deine Werkzeuge.": "One wrong sign – 50 € and an angry class. That is why you now check your tools.",
  "bezahlt?": "bezahlt? (paid?)",
@@ -172,5 +170,8 @@
  "🔍 Fehlerdetektiv": "🔍 Error detective",
  "% Prozent": "% Percent",
  "🔀 WENN rechnet": "🔀 WENN calculates",
- "📌 Grenze mit $": "📌 Limit with $"
+ "📌 Grenze mit $": "📌 Limit with $",
+ "Die 9d hat 5 € zu viel bezahlt. In D9 steht −5 €. Die Formel =WENN(…;\"bezahlt\";\"offen\") soll „bezahlt“ zeigen. Welche Frage kommt vorne hinein?": "Class 9d paid 5 € too much. D9 shows −5 €. The formula <code>=WENN(…;\"bezahlt\";\"offen\")</code> should show “bezahlt” (paid). Which question goes at the front?",
+ "−5 ist nicht größer als 0. Dann zeigt diese Formel „offen“.": "−5 is not greater than 0. Then this formula shows “offen” (open).",
+ "Eine Grenze gibt es: 500. Aber der Auftrag will eine Farbe.": "There is a limit: 500. But the task asks for a colour."
 }

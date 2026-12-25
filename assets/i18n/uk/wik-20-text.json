@@ -152,7 +152,6 @@
  "Nach dem Komma fehlt das Leerzeichen: \", \"": "Після коми бракує пробілу: <code>\", \"</code>",
  "Das Komma fehlt: \", \"": "Бракує коми: <code>\", \"</code>",
  "Kleb drei Teile zusammen: Nachname, Komma mit Leerzeichen, Vorname.": "Склей три частини: прізвище, кома з пробілом, ім'я.",
- "Das ist erst ein Buchstabe. Kleb den ersten Buchstaben vom Nachnamen dazu.": "Це поки тільки одна літера. Доклей першу літеру прізвища.",
  "Andersherum: zuerst der Buchstabe vom Vornamen.": "Навпаки: спочатку літера імені.",
  "Nimm zweimal LINKS und kleb die Buchstaben zusammen: =LINKS(B1;1)&LINKS(…;1)": "Візьми двічі LINKS і склей літери: <code>=LINKS(B1;1)&amp;LINKS(…;1)</code>",
  "Ein Teil ist noch groß geschrieben. Pack beide Namen in die Klammer von KLEIN.": "Одна частина ще написана великою літерою. Поклади обидва імені в дужки KLEIN.",
@@ -166,6 +165,7 @@
  "So bliebe es nur mit $.": "Так залишилося б тільки з <code>$</code>.",
  "Rechne in B5 die Summe von B2 bis B4 mit einer Funktion.": "Порахуй у B5 суму від B2 до B4 за допомогою функції.",
  "=SUMME(B2:B4) – Name der Funktion, dann die Klammer. So schreibst du heute auch LINKS und KLEIN.": "<code>=SUMME(B2:B4)</code> – назва функції, потім дужка. Так ти сьогодні пишеш і LINKS, і KLEIN.",
- "Mit genau 16 darf man auch helfen. Nimm >=.": "Рівно з 16 теж можна допомагати. Візьми <code>&gt;=</code>.",
- "Schild": "Табличка"
+ "Schild": "Табличка",
+ "Das ist erst ein Buchstabe. Du brauchst zwei: vom Vornamen und vom Nachnamen.": "Це поки тільки одна літера. Тобі потрібні дві: з імені і з прізвища.",
+ "Mit genau 16 darf man auch helfen. Prüf dein Zeichen: Was passiert bei 16?": "Рівно з 16 теж можна допомагати. Перевір свій знак: що відбувається при 16?"
 }

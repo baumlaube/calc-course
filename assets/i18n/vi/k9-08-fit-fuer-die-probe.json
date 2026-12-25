@@ -66,7 +66,6 @@
  "Kino: Wer unter 18 ist, zahlt 8 €. Alle anderen zahlen 10 €. Schreib die Formel in B2.": "Rạp chiếu phim: ai <strong>dưới 18</strong> tuổi trả 8 €. Tất cả những người khác trả 10 €. Viết công thức vào B2.",
  "Wer genau 18 ist, zahlt schon 10 €. „unter 18“ heißt <.": "Ai đúng 18 tuổi thì đã trả 10 €. „dưới 18“ nghĩa là <code>&lt;</code>.",
  "Zahlen stehen ohne Anführungszeichen.": "Số được viết không có dấu ngoặc kép.",
- "Die Grenze für „bestanden“ steht in B1. Welche Formel kannst du in C4 schreiben und nach unten ziehen?": "Mốc để „bestanden“ (đạt) nằm trong B1. Công thức nào bạn viết được vào C4 rồi kéo xuống dưới?",
  "Die Grenze kommt aus B1. Das $ hält B1 beim Ziehen fest.": "Mốc lấy từ B1. Dấu <code>$</code> giữ cố định B1 khi kéo.",
  "Die 15 steht fest in der Formel. Ändert sich die Grenze, musst du jede Formel ändern.": "Số 15 được viết cố định trong công thức. Khi mốc thay đổi, bạn phải sửa từng công thức.",
  "Beim Ziehen rutscht B1 nach unten auf B2, B3 …": "Khi kéo, B1 trượt xuống thành B2, B3 …",
@@ -80,7 +79,6 @@
  "Das ist egal.": "Không quan trọng.",
  "Calc nimmt die erste Regel, die passt. Die strengere Regel kommt nach oben.": "Calc lấy quy tắc đầu tiên khớp. Quy tắc chặt hơn đặt ở trên.",
  "Calc nimmt die erste Regel, die passt. Die Reihenfolge ist wichtig.": "Calc lấy quy tắc đầu tiên khớp. Thứ tự rất quan trọng.",
- "Lies dort das Merke und mach das Labor noch einmal. Dann komm hierher zurück.": "Hãy đọc phần Merke (ghi nhớ) ở đó và làm lại phòng thí nghiệm. Rồi quay lại đây.",
  "Den Farbeimer": "Xô sơn",
  "{}: Wer mindestens {} {} hat, hat „bestanden“, sonst „durchgefallen“.": "{}: Ai có <strong>ít nhất {} {}</strong> thì „bestanden“ (đạt), nếu không thì „durchgefallen“ (trượt).",
  "A3 kostet genau {} €. Das ist nicht weniger als {} € – also Nein. Nimm <, nicht <=.": "A3 giá đúng {} €. Như vậy không ít hơn {} € – vậy là Nein. Hãy dùng <code>&lt;</code>, không phải <code>&lt;=</code>.",
@@ -99,7 +97,6 @@
  "Die Farbe stimmt nicht. Prüfe die Vorlage.": "Màu chưa đúng. Hãy kiểm tra kiểu mẫu.",
  "Noch nicht ganz. Prüfe Bedingung und Zahl.": "Chưa đúng hẳn. Hãy kiểm tra điều kiện và con số.",
  "Das /100 ist zu viel. In B2 steht schon 0,2.": "/100 là thừa. Trong B2 đã là 0,2 rồi.",
- "Plus rechnet 20 % dazu, nicht davon.": "Dấu cộng cộng thêm 20 %, chứ không trừ đi.",
  "Ja käme nur, wenn in A5 Hund stünde.": "Ja chỉ ra khi trong A5 là Hund.",
  "Die Formel ist richtig geschrieben. Text steht in Anführungszeichen.": "Công thức viết đúng. Chữ nằm trong dấu ngoặc kép.",
  "Bei > zählt 50 nicht mit. Wer genau 50 hat, fällt heraus.": "Với &gt; thì 50 không được tính. Ai có đúng 50 sẽ bị loại.",
@@ -158,5 +155,8 @@
  "Preis mal Prozentsatz: 50 € · 20 % = 10 €. Kein /100.": "Giá nhân phần trăm: 50 € · 20 % = 10 €. Không có /100.",
  "Tipp: =A2*{}%": "Mẹo: <code>=A2*{}%</code>",
  "Rabatt in € = Preis mal Prozentsatz: =A2*{}%. Kein /100.": "Tiền giảm bằng € = giá nhân phần trăm: <code>=A2*{}%</code>. Không có /100.",
- "Auch für die Probe: Ratgeber Fehlerdetektiv · Ratgeber Prozentrechnung · Ratgeber Bedingte Formatierung": "Cũng cho bài kiểm tra: <a href=\"fehler-ratgeber.pdf\">Ratgeber Fehlerdetektiv</a> · <a href=\"prozent-ratgeber.pdf\">Ratgeber Prozentrechnung</a> · <a href=\"bedingt-ratgeber.pdf\">Ratgeber Bedingte Formatierung</a>"
+ "Auch für die Probe: Ratgeber Fehlerdetektiv · Ratgeber Prozentrechnung · Ratgeber Bedingte Formatierung": "Cũng cho bài kiểm tra: <a href=\"fehler-ratgeber.pdf\">Ratgeber Fehlerdetektiv</a> · <a href=\"prozent-ratgeber.pdf\">Ratgeber Prozentrechnung</a> · <a href=\"bedingt-ratgeber.pdf\">Ratgeber Bedingte Formatierung</a>",
+ "In B2 steht für Calc 0,2. Plus rechnet nur 0,2 dazu.": "Với Calc, trong B2 là 0,2. Dấu cộng chỉ cộng thêm 0,2.",
+ "Die Grenze für „bestanden“ steht in B1. Sie kann sich ändern. Welche Formel in C4 stimmt nach dem Ziehen und auch nach einer neuen Grenze?": "Mốc để „bestanden“ (đạt) nằm trong B1. Nó có thể thay đổi. Công thức nào trong C4 vẫn đúng sau khi kéo và cả khi có mốc mới?",
+ "Öffne dort den Ratgeber und mach das Labor noch einmal. Dann komm hierher zurück.": "Hãy mở Ratgeber (tài liệu hướng dẫn) ở đó và làm lại phòng thí nghiệm. Rồi quay lại đây."
 }

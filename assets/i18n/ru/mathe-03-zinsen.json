@@ -17,7 +17,6 @@
  "🏁 Heute rechnest du aus, wie Geld wächst und was Raten wirklich kosten. Nach den Aufgaben in Calc wartet ein Minispiel auf dich.": "🏁 Сегодня ты посчитаешь, как растут деньги и сколько на самом деле стоит рассрочка. После заданий в Calc тебя ждёт мини-игра.",
  "3 Jahr für Jahr mehr 10 Min": "<span class=\"step-no\">3</span> Год за годом больше <span class=\"chip\">10 мин</span>",
  "Zinsen: =B4*$B$1Das neue Jahr startet mit dem alten Ende: =D4": "Проценты: <code>=B4*$B$1</code><br/>Новый год начинается с конца старого года: <code>=D4</code>",
- "✘ Ab dem 2. Jahr gibt es 0 € Zinsen.": "✘ Со 2-го года проценты 0 €.",
  "Der Zinssatz ist beim Ziehen weggerutscht.": "Процентная ставка при протягивании «съехала».",
  "Halt ihn fest: $B$1": "Закрепи её: <code>$B$1</code>",
  "✘ Die Zinsen sind jedes Jahr gleich.": "✘ Проценты каждый год одинаковые.",
@@ -87,7 +86,6 @@
  "Das neue Jahr startet mit dem alten Ende.": "Новый год начинается с конца старого года.",
  "In B4 steht der Anfang vom 1. Jahr. Die Zinsen würden fehlen.": "В B4 стоит начало 1-го года. Не хватало бы процентов.",
  "In C4 stehen nur die Zinsen.": "В C4 стоят только проценты.",
- "Der Zinssatz steht in B1. Welche Formel kannst du nach unten ziehen?": "Процентная ставка стоит в B1. Какую формулу можно протянуть вниз?",
  "B1 bleibt fest. B4 wandert mit und wird zu B5, B6 und so weiter.": "B1 остаётся закреплённой. B4 сдвигается и становится B5, B6 и так далее.",
  "B1 rutscht beim Ziehen weg.": "B1 при протягивании «съезжает».",
  "So bleibt auch B4 fest. Dann sind die Zinsen jedes Jahr gleich.": "Так B4 тоже закреплена. Тогда проценты каждый год одинаковые.",
@@ -176,5 +174,7 @@
  "von Oma": "от бабушки",
  "Zinsen": "проценты",
  "Zinseszins": "сложные проценты",
- "🧮 Die Mathe dahinter verstehen, im Mathekurs: Zinsen · Zinseszins": "🧮 Пойми математику, которая за этим стоит, в курсе математики (на немецком): <a href=\"https://mathe.herrseibert.de/zinsen/\">Проценты</a> · <a href=\"https://mathe.herrseibert.de/zinseszins/\">Сложные проценты</a>"
+ "🧮 Die Mathe dahinter verstehen, im Mathekurs: Zinsen · Zinseszins": "🧮 Пойми математику, которая за этим стоит, в курсе математики (на немецком): <a href=\"https://mathe.herrseibert.de/zinsen/\">Проценты</a> · <a href=\"https://mathe.herrseibert.de/zinseszins/\">Сложные проценты</a>",
+ "✘ Im 2. Jahr gibt es 0 € Zinsen. Darunter steht #WERT!": "✘ На 2-й год проценты 0 €. Ниже стоит <code>#WERT!</code>",
+ "Der Zinssatz steht in B1. Du ziehst die Formel nach unten. Welche rechnet dann in jeder Zeile richtig?": "Процентная ставка стоит в B1. Ты протягиваешь формулу вниз. Какая тогда считает верно в каждой строке?"
 }

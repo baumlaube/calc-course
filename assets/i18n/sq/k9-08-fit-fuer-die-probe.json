@@ -65,7 +65,6 @@
  "Kino: Wer unter 18 ist, zahlt 8 €. Alle anderen zahlen 10 €. Schreib die Formel in B2.": "Kinema: kush është <strong>nën 18</strong> vjeç paguan 8 €. Të gjithë të tjerët paguajnë 10 €. Shkruaj formulën në B2.",
  "Wer genau 18 ist, zahlt schon 10 €. „unter 18“ heißt <.": "Kush është saktësisht 18 vjeç paguan tashmë 10 €. „nën 18“ do të thotë <code>&lt;</code>.",
  "Zahlen stehen ohne Anführungszeichen.": "Numrat shkruhen pa thonjëza.",
- "Die Grenze für „bestanden“ steht in B1. Welche Formel kannst du in C4 schreiben und nach unten ziehen?": "Kufiri për „bestanden“ (kaloi) është në B1. Cilën formulë mund ta shkruash në C4 dhe ta tërheqësh poshtë?",
  "Die Grenze kommt aus B1. Das $ hält B1 beim Ziehen fest.": "Kufiri vjen nga B1. <code>$</code> e mban B1 të fiksuar kur tërheq.",
  "Die 15 steht fest in der Formel. Ändert sich die Grenze, musst du jede Formel ändern.": "15 është shkruar fiks në formulë. Nëse ndryshon kufiri, duhet të ndryshosh çdo formulë.",
  "Beim Ziehen rutscht B1 nach unten auf B2, B3 …": "Kur tërheq, B1 rrëshqet poshtë në B2, B3 …",
@@ -79,7 +78,6 @@
  "Das ist egal.": "Nuk ka rëndësi.",
  "Calc nimmt die erste Regel, die passt. Die strengere Regel kommt nach oben.": "Calc merr rregullin e parë që përputhet. Rregulli më i rreptë vihet sipër.",
  "Calc nimmt die erste Regel, die passt. Die Reihenfolge ist wichtig.": "Calc merr rregullin e parë që përputhet. Radha ka rëndësi.",
- "Lies dort das Merke und mach das Labor noch einmal. Dann komm hierher zurück.": "Lexo atje Merke (përmbledhjen) dhe bëje laboratorin edhe një herë. Pastaj kthehu këtu.",
  "Den Farbeimer": "Kovën e bojës",
  "{}: Wer mindestens {} {} hat, hat „bestanden“, sonst „durchgefallen“.": "{}: Kush ka <strong>të paktën {} {}</strong> merr „bestanden“ (kaloi), përndryshe „durchgefallen“ (ngeli).",
  "A3 kostet genau {} €. Das ist nicht weniger als {} € – also Nein. Nimm <, nicht <=.": "A3 kushton saktësisht {} €. Kjo nuk është më pak se {} € – pra Nein. Merr <code>&lt;</code>, jo <code>&lt;=</code>.",
@@ -98,7 +96,6 @@
  "Die Farbe stimmt nicht. Prüfe die Vorlage.": "Ngjyra nuk është e saktë. Kontrollo stilin.",
  "Noch nicht ganz. Prüfe Bedingung und Zahl.": "Ende jo plotësisht. Kontrollo kushtin dhe numrin.",
  "Das /100 ist zu viel. In B2 steht schon 0,2.": "/100 është tepër. Te B2 është tashmë 0,2.",
- "Plus rechnet 20 % dazu, nicht davon.": "Plusi i shton 20 %, nuk i heq.",
  "Ja käme nur, wenn in A5 Hund stünde.": "Ja do të dilte vetëm nëse te A5 do të shkruante Hund.",
  "Die Formel ist richtig geschrieben. Text steht in Anführungszeichen.": "Formula është shkruar saktë. Teksti shkon në thonjëza.",
  "Bei > zählt 50 nicht mit. Wer genau 50 hat, fällt heraus.": "Me &gt; 50 nuk numërohet. Kush ka saktësisht 50 mbetet jashtë.",
@@ -157,5 +154,8 @@
  "Preis mal Prozentsatz: 50 € · 20 % = 10 €. Kein /100.": "Çmimi herë përqindja: 50 € · 20 % = 10 €. Pa /100.",
  "Tipp: =A2*{}%": "Këshillë: <code>=A2*{}%</code>",
  "Rabatt in € = Preis mal Prozentsatz: =A2*{}%. Kein /100.": "Zbritja në € = çmimi herë përqindja: <code>=A2*{}%</code>. Pa /100.",
- "Auch für die Probe: Ratgeber Fehlerdetektiv · Ratgeber Prozentrechnung · Ratgeber Bedingte Formatierung": "Edhe për provimin: <a href=\"fehler-ratgeber.pdf\">Ratgeber Fehlerdetektiv</a> · <a href=\"prozent-ratgeber.pdf\">Ratgeber Prozentrechnung</a> · <a href=\"bedingt-ratgeber.pdf\">Ratgeber Bedingte Formatierung</a>"
+ "Auch für die Probe: Ratgeber Fehlerdetektiv · Ratgeber Prozentrechnung · Ratgeber Bedingte Formatierung": "Edhe për provimin: <a href=\"fehler-ratgeber.pdf\">Ratgeber Fehlerdetektiv</a> · <a href=\"prozent-ratgeber.pdf\">Ratgeber Prozentrechnung</a> · <a href=\"bedingt-ratgeber.pdf\">Ratgeber Bedingte Formatierung</a>",
+ "In B2 steht für Calc 0,2. Plus rechnet nur 0,2 dazu.": "Në B2 për Calc është 0,2. Plusi shton vetëm 0,2.",
+ "Die Grenze für „bestanden“ steht in B1. Sie kann sich ändern. Welche Formel in C4 stimmt nach dem Ziehen und auch nach einer neuen Grenze?": "Kufiri për „bestanden“ (kaloi) është në B1. Ai mund të ndryshojë. Cila formulë në C4 është e saktë pasi e tërheq poshtë dhe edhe me një kufi të ri?",
+ "Öffne dort den Ratgeber und mach das Labor noch einmal. Dann komm hierher zurück.": "Hap atje udhëzuesin (Ratgeber) dhe bëje laboratorin edhe një herë. Pastaj kthehu këtu."
 }

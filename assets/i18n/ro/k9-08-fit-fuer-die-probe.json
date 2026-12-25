@@ -65,7 +65,6 @@
  "Kino: Wer unter 18 ist, zahlt 8 €. Alle anderen zahlen 10 €. Schreib die Formel in B2.": "Cinema: cine are <strong>sub 18</strong> ani plătește 8 €. Toți ceilalți plătesc 10 €. Scrie formula în B2.",
  "Wer genau 18 ist, zahlt schon 10 €. „unter 18“ heißt <.": "Cine are exact 18 ani plătește deja 10 €. „sub 18” înseamnă <code>&lt;</code>.",
  "Zahlen stehen ohne Anführungszeichen.": "Numerele se scriu fără ghilimele.",
- "Die Grenze für „bestanden“ steht in B1. Welche Formel kannst du in C4 schreiben und nach unten ziehen?": "Pragul pentru „bestanden” (promovat) e în B1. Ce formulă poți scrie în C4 și trage în jos?",
  "Die Grenze kommt aus B1. Das $ hält B1 beim Ziehen fest.": "Pragul vine din B1. <code>$</code> ține B1 fix când tragi.",
  "Die 15 steht fest in der Formel. Ändert sich die Grenze, musst du jede Formel ändern.": "15 e scris fix în formulă. Dacă se schimbă pragul, trebuie să schimbi fiecare formulă.",
  "Beim Ziehen rutscht B1 nach unten auf B2, B3 …": "Când tragi, B1 alunecă în jos la B2, B3 …",
@@ -79,7 +78,6 @@
  "Das ist egal.": "Nu contează.",
  "Calc nimmt die erste Regel, die passt. Die strengere Regel kommt nach oben.": "Calc ia prima regulă care se potrivește. Regula mai strictă vine sus.",
  "Calc nimmt die erste Regel, die passt. Die Reihenfolge ist wichtig.": "Calc ia prima regulă care se potrivește. Ordinea contează.",
- "Lies dort das Merke und mach das Labor noch einmal. Dann komm hierher zurück.": "Citește acolo Merke (rezumatul) și fă din nou laboratorul. Apoi întoarce-te aici.",
  "Den Farbeimer": "Găleata de vopsea",
  "{}: Wer mindestens {} {} hat, hat „bestanden“, sonst „durchgefallen“.": "{}: Cine are <strong>cel puțin {} {}</strong> primește „bestanden” (promovat), altfel „durchgefallen” (picat).",
  "A3 kostet genau {} €. Das ist nicht weniger als {} € – also Nein. Nimm <, nicht <=.": "A3 costă exact {} €. Asta nu e mai puțin de {} € – deci Nein. Ia <code>&lt;</code>, nu <code>&lt;=</code>.",
@@ -98,7 +96,6 @@
  "Die Farbe stimmt nicht. Prüfe die Vorlage.": "Culoarea nu e bună. Verifică stilul.",
  "Noch nicht ganz. Prüfe Bedingung und Zahl.": "Încă nu chiar. Verifică condiția și numărul.",
  "Das /100 ist zu viel. In B2 steht schon 0,2.": "/100 e în plus. În B2 e deja 0,2.",
- "Plus rechnet 20 % dazu, nicht davon.": "Plusul adaugă 20 %, nu scade.",
  "Ja käme nur, wenn in A5 Hund stünde.": "Ja ar apărea doar dacă în A5 ar scrie Hund.",
  "Die Formel ist richtig geschrieben. Text steht in Anführungszeichen.": "Formula e scrisă corect. Textul stă între ghilimele.",
  "Bei > zählt 50 nicht mit. Wer genau 50 hat, fällt heraus.": "Cu &gt;, 50 nu se numără. Cine are exact 50 iese afară.",
@@ -157,5 +154,8 @@
  "Preis mal Prozentsatz: 50 € · 20 % = 10 €. Kein /100.": "Prețul ori procentul: 50 € · 20 % = 10 €. Fără /100.",
  "Tipp: =A2*{}%": "Sfat: <code>=A2*{}%</code>",
  "Rabatt in € = Preis mal Prozentsatz: =A2*{}%. Kein /100.": "Reducerea în € = prețul ori procentul: <code>=A2*{}%</code>. Fără /100.",
- "Auch für die Probe: Ratgeber Fehlerdetektiv · Ratgeber Prozentrechnung · Ratgeber Bedingte Formatierung": "Și pentru test: <a href=\"fehler-ratgeber.pdf\">Ratgeber Fehlerdetektiv</a> · <a href=\"prozent-ratgeber.pdf\">Ratgeber Prozentrechnung</a> · <a href=\"bedingt-ratgeber.pdf\">Ratgeber Bedingte Formatierung</a>"
+ "Auch für die Probe: Ratgeber Fehlerdetektiv · Ratgeber Prozentrechnung · Ratgeber Bedingte Formatierung": "Și pentru test: <a href=\"fehler-ratgeber.pdf\">Ratgeber Fehlerdetektiv</a> · <a href=\"prozent-ratgeber.pdf\">Ratgeber Prozentrechnung</a> · <a href=\"bedingt-ratgeber.pdf\">Ratgeber Bedingte Formatierung</a>",
+ "In B2 steht für Calc 0,2. Plus rechnet nur 0,2 dazu.": "Pentru Calc, în B2 este 0,2. Plusul adaugă doar 0,2.",
+ "Die Grenze für „bestanden“ steht in B1. Sie kann sich ändern. Welche Formel in C4 stimmt nach dem Ziehen und auch nach einer neuen Grenze?": "Pragul pentru „bestanden” (promovat) e în B1. El se poate schimba. Ce formulă din C4 e corectă după tragere și și după un prag nou?",
+ "Öffne dort den Ratgeber und mach das Labor noch einmal. Dann komm hierher zurück.": "Deschide acolo ghidul și fă din nou laboratorul. Apoi întoarce-te aici."
 }

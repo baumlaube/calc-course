@@ -116,7 +116,6 @@
  "Ohne /100! 9,3 % ist für Calc schon 0,093.": "Без /100! 9,3 % для Calc – это уже 0,093.",
  "In C5 steht =B2*B5. Du ziehst C5 nach unten. Was steht in C6?": "В C5 стоит <code>=B2*B5</code>. Ты протягиваешь C5 вниз. Что стоит в C6?",
  "Ohne $ rutscht beides eine Zeile nach unten. Das Brutto ist weg.": "Без $ обе ссылки съезжают на одну строку вниз. Brutto пропало.",
- "Das gibt es nur mit $ vor dem B und vor der 2.": "Так бывает только с $ перед B и перед 2.",
  "Alle Abzüge zusammen stehen in B9: 21,15 %. Das Brutto steht in B2. Welche Formel gibt direkt das Netto?": "Все вычеты вместе стоят в B9: 21,15 %. Brutto стоит в B2. Какая формула сразу даёт Netto?",
  "1 steht für 100 %. 100 % − 21,15 % = 78,85 % bleiben.": "1 означает 100 %. 100 % − 21,15 % = 78,85 % остаётся.",
  "Dann ziehst du nur 0,21 € ab. Rechne erst 1 − Satz, dann mal Brutto.": "Тогда ты вычитаешь только 0,21 €. Сначала посчитай 1 − ставка, потом умножь на Brutto.",
@@ -190,5 +189,6 @@
  "Ohne /100! 20 % ist für Calc schon 0,2.": "Без /100! 20 % для Calc – это уже 0,2.",
  "Lohnzettel {} von {}": "Расчётный листок {} из {}",
  "Nächster Lohnzettel ▶": "Следующий листок ▶",
- "✔ Alles stimmt": "✔ Всё верно"
+ "✔ Alles stimmt": "✔ Всё верно",
+ "Auch B2 rutscht mit. Fest bleibt es nur mit $: =$B$2*B5.": "B2 тоже съезжает. Закреплённым оно остаётся только с $: <code>=$B$2*B5</code>."
 }

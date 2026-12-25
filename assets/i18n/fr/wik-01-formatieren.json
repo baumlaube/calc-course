@@ -164,7 +164,6 @@
  "{} ist kein Geld – kein €.": "{} n'est pas de l'argent – pas de €.",
  "{} zeigt noch alle Nachkommastellen. Tipp: erst Als Dezimalzahl formatieren (zwei Stellen), dann einmal Dezimalstelle entfernen.": "{} affiche encore toutes les décimales. Astuce : d'abord Als Dezimalzahl formatieren (deux décimales), puis une fois Dezimalstelle entfernen.",
  "{}: genau eine Nachkommastelle – jetzt sind es {}.": "{} : exactement une décimale – maintenant il y en a {}.",
- "{}: Halbe Brezeln gibt es nicht – keine Nachkommastellen.": "{} : il n'y a pas de demi-bretzels – pas de décimales.",
  "{}: Der Tausenderpunkt fehlt – Tausendertrennzeichen.": "{} : il manque le point des milliers – Tausendertrennzeichen.",
  "{}: Die Kopfzeile ist fett.": "{} : la ligne de titre est en gras.",
  "{}: Die Summe ist fett.": "{} : la somme est en gras.",
@@ -188,5 +187,6 @@
  "Von vorn": "Recommencer",
  "Nächste Liste ▶": "Liste suivante ▶",
  "Liste {} von {}": "Liste {} sur {}",
- "Kurzvideo: Formatieren wie im Büro in Calc": "<strong>Courte vidéo :</strong> Mettre en forme comme au bureau dans Calc"
+ "Kurzvideo: Formatieren wie im Büro in Calc": "<strong>Courte vidéo :</strong> Mettre en forme comme au bureau dans Calc",
+ "{}: Hier zählst du ganze Dinge – keine Nachkommastellen.": "{} : ici, tu comptes des choses entières – pas de décimales."
 }

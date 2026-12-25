@@ -79,14 +79,11 @@
  "In D3 steht =B3*C3. Schau auf die farbigen Rahmen: Calc hat die Zeilennummern um 1 erhöht.": "В D3 стоит <code>=B3*C3</code>. Посмотри на цветные рамки: Calc <strong>увеличил номера строк на 1</strong>.",
  "Darum rechnet D3 mit den Getränken: 2 × 8,00 € = 16,00 €. Klick auch D4 bis D6 an.": "Поэтому D3 считает с напитками: 2 × 8,00 € = 16,00 €. Щёлкни также по D4–D6.",
  "■ D2 nach unten ausfüllen (bis D6)": "■ D2 nach unten ausfüllen (заполнить D2 вниз до D6)",
- "In D7 hast du eine Zahl getippt. Lass Calc rechnen: =SUMME(D2:D6)": "Ты ввёл(а) в D7 число. Пусть считает Calc: <code>=SUMME(D2:D6)</code>",
  "✔ Summe stimmt! Bonus: Ändere die Anzahl Pizza in B4 auf 8. Was passiert?": "✔ Сумма правильная! <strong>Бонус:</strong> измени количество пицц в B4 на 8. Что произойдёт?",
  "Die Summe stimmt noch nicht. Tipp: =SUMME(D2:D6)": "Сумма ещё не правильная. Подсказка: <code>=SUMME(D2:D6)</code>",
  "Tippe in D2 eine Formel.": "Введи формулу в D2.",
  "In D2 steht der Fehler {}. Prüfe die Schreibweise.": "D2 показывает ошибку <strong>{}</strong>. Проверь написание.",
  "D2 rechnet noch nicht richtig. Gesucht ist: Anzahl (B2) × Preis (C2).": "D2 ещё считает неправильно. Нам нужно: количество (B2) × цена (C2).",
- "D2 zeigt 6,00 €. Jetzt füll aus: Zieh das kleine Quadrat unten rechts an D2 nach unten bis D6.": "D2 показывает 6,00 €. Теперь заполни: потяни маленький квадратик справа внизу у D2 вниз до D6.",
- "Überall steht 6,00 €! In deiner Formel stehen feste Zahlen. Die zählen beim Ausfüllen nicht mit. Nimm die Zellen: =B2*C2.": "Каждая строка показывает 6,00 €! В твоей формуле <strong>постоянные числа</strong>. Они не считают вместе при заполнении. Используй ячейки: <code>=B2*C2</code>.",
  "Ein Stück zu weit gezogen: Jetzt steht auch in D7 eine Formel. Da soll aber die Summe hin. Klick D7 an und tipp dort =SUMME(D2:D6).": "Чуть-чуть дальше, чем нужно: теперь и в D7 стоит формула. Но там должна быть сумма. Щёлкни D7 и введи там <code>=SUMME(D2:D6)</code>.",
  "Noch nicht ganz unten. Leer sind noch: {}. Zieh von D2 aus bis D6.": "Ещё не до конца. Пустые ещё: {}. Тяни от D2 до D6.",
  "Du hast D2 geändert. Fülle noch einmal nach unten aus!": "Ты изменил(а) D2. Заполни вниз ещё раз!",
@@ -140,5 +137,9 @@
  "Handy": "Handy (мобильный)",
  "Kino": "Kino (кино)",
  "Sparen": "Sparen (сбережения)",
- "Summe": "Summe (сумма)"
+ "Summe": "Summe (сумма)",
+ "In {} steht keine Zahl. Damit kann Calc nicht rechnen. Tippe nur die Zahl, zum Beispiel 8.": "В {} нет числа. С этим Calc считать не может. Напиши только число, например <code>8</code>.",
+ "In D7 steht noch keine Formel. Eine Formel beginnt mit =: =SUMME(D2:D6)": "В D7 ещё нет формулы. Формула начинается с <code>=</code>: <code>=SUMME(D2:D6)</code>",
+ "D2 stimmt. Jetzt füll aus: Zieh das kleine Quadrat unten rechts an D2 nach unten bis D6.": "D2 верно. Теперь заполни: потяни маленький квадратик справа внизу у D2 вниз до D6.",
+ "In deiner Formel steht eine feste Zahl. Die ändert sich beim Ausfüllen nicht. Nimm nur Zellen: =B2*C2.": "В твоей формуле стоит <strong>постоянное число</strong>. Оно не меняется при заполнении. Используй только ячейки: <code>=B2*C2</code>."
 }

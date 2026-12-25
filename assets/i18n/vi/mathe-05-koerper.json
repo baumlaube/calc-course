@@ -143,12 +143,10 @@
  "Alle Maße brauchen die gleiche Einheit.": "Mọi số đo cần cùng một đơn vị.",
  "So mischst du m und cm. Das Ergebnis stimmt nicht.": "Như vậy bạn trộn m với cm. Kết quả sẽ sai.",
  "Das Becken ist nicht spitz.": "Cái bể không nhọn.",
- "Ein Zelt sieht vorn und hinten wie das gleiche Dreieck aus. Was ist seine Grundfläche?": "Một cái lều nhìn từ phía trước và phía sau giống cùng một hình tam giác. Đáy của nó là gì?",
  "das Dreieck vorn": "hình tam giác ở phía trước",
  "der Boden, auf dem du liegst": "nền mà bạn nằm lên",
  "das ganze Dach": "cả mái lều",
  "Das Zelt ist ein liegendes Prisma. Das Dreieck ist vorn und hinten gleich groß.": "Cái lều là một hình lăng trụ nằm. Hình tam giác ở phía trước và phía sau to bằng nhau.",
- "Nach oben wird das Zelt schmaler. Such die Fläche, die überall gleich bleibt.": "Lên trên, lều hẹp dần. Hãy tìm mặt giữ nguyên ở mọi chỗ.",
  "Das Dach ist schräg und liegt außen herum.": "Mái lều nghiêng và nằm bao bên ngoài.",
  "eine Konservendose": "một lon đồ hộp",
  "eine Eistüte, gerade voll": "một cây kem ốc quế, vừa đầy",
@@ -172,7 +170,6 @@
  "Grundfläche mal Höhe, dann durch 3: =B6*B3/3": "Diện tích đáy nhân chiều cao, rồi chia cho 3: <code>=B6*B3/3</code>",
  "Der Radius ist die halbe Breite: =C2/2": "Bán kính là một nửa chiều rộng: <code>=C2/2</code>",
  "3,14 ist nur gerundet. Nimm PI(), das ist genauer.": "3,14 chỉ là số làm tròn. Hãy dùng <code>PI()</code>, như vậy chính xác hơn.",
- "Hoch 2 heißt: C5 mal C5, nicht mal 2.": "Mũ 2 nghĩa là: C5 nhân C5, không phải nhân 2.",
  "Das ist 4-mal zu groß. Nimm den Radius aus C5, nicht die Breite.": "Lớn gấp 4 lần so với đúng. Hãy lấy bán kính ở C5, không phải chiều rộng.",
  "Pi mal Radius hoch 2: =PI()*C5^2": "Pi nhân bán kính mũ 2: <code>=PI()*C5^2</code>",
  "Fast! So viel passt in eine Dose. Der Kegel ist spitz, da passt nur ein Drittel hinein.": "Gần đúng rồi! Chừng đó vừa một cái lon. Hình nón nhọn, nên chỉ chứa được một phần ba.",
@@ -196,5 +193,9 @@
  "#NAME? heißt: Calc kennt ein Wort nicht. Schreib genau PI() mit Klammern.": "#NAME? nghĩa là: Calc không biết một từ. Hãy viết đúng PI() có dấu ngoặc.",
  "eingefüllt (cm³)": "eingefüllt (đã đổ vào, cm³)",
  "volle Tüten": "volle Tüten (phễu giấy đầy)",
- "🧮 Die Mathe dahinter verstehen, im Mathekurs: Prisma und Zylinder · Pyramide und Kegel": "🧮 Hiểu phần toán đằng sau, trong khóa học toán (bằng tiếng Đức): <a href=\"https://mathe.herrseibert.de/zylinder/\">Lăng trụ và hình trụ</a> · <a href=\"https://mathe.herrseibert.de/kegel/\">Hình chóp và hình nón</a>"
+ "🧮 Die Mathe dahinter verstehen, im Mathekurs: Prisma und Zylinder · Pyramide und Kegel": "🧮 Hiểu phần toán đằng sau, trong khóa học toán (bằng tiếng Đức): <a href=\"https://mathe.herrseibert.de/zylinder/\">Lăng trụ và hình trụ</a> · <a href=\"https://mathe.herrseibert.de/kegel/\">Hình chóp và hình nón</a>",
+ "die Fläche, auf der der Körper steht. Liegt ein Prisma, ist es die Fläche vorn und hinten.": "mặt mà vật thể đứng lên. Nếu lăng trụ nằm, đó là mặt phía trước và phía sau.",
+ "Ein Zelt sieht vorn und hinten wie das gleiche Dreieck aus. Für das Volumen rechnest du Grundfläche mal Höhe. Welche Fläche nimmst du als Grundfläche?": "Một cái lều nhìn từ phía trước và phía sau giống cùng một hình tam giác. Để tính thể tích, bạn lấy diện tích đáy nhân chiều cao. Bạn lấy mặt nào làm đáy?",
+ "Das Zelt steht darauf. Aber nach oben wird es schmaler. Such die Fläche, die überall gleich bleibt.": "Lều đứng trên mặt đó. Nhưng lên trên thì lều hẹp dần. Hãy tìm mặt giữ nguyên ở mọi chỗ.",
+ "Das ist noch nicht die Fläche. Rechne Pi mal C5 mal C5.": "Đó chưa phải là diện tích. Hãy tính Pi nhân C5 nhân C5."
 }

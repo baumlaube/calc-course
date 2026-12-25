@@ -121,11 +121,8 @@
  "In welcher Reihenfolge trägst du die Zettel ein?": "¿En qué orden anotas los tiques?",
  "zuerst alle Einnahmen, dann die Ausgaben": "primero todos los ingresos, luego los gastos",
  "Dann stimmt der Bestand zwischendurch nicht.": "Entonces el saldo no cuadra entre medias.",
- "Du tippst 4.99 mit Punkt. Was passiert?": "Escribes <code>4.99</code> con punto. ¿Qué pasa?",
- "Calc macht Text daraus. Der Bestand zeigt #WERT!.": "Calc lo convierte en texto. El saldo muestra #WERT!.",
  "Calc rechnet mit 4,99 €.": "Calc calcula con 4,99 €.",
  "Calc rundet auf 5 €.": "Calc redondea a 5 €.",
- "Im deutschen Calc kommt ein Komma: 4,99.": "En el Calc alemán se pone coma: 4,99.",
  "Mit Punkt erkennt das deutsche Calc keine Zahl.": "Con punto, el Calc alemán no reconoce un número.",
  "Gerundet wird nicht – es wird Text.": "No se redondea nada – se convierte en texto.",
  "Döner, Bäckerei und Snacks sind Essen: 6,00 € + 2,80 € + 3,20 € = 12,00 €. Das ist mehr als die 10,00 € fürs Handy.": "Kebab, panadería y snacks son comida: 6,00 € + 2,80 € + 3,20 € = 12,00 €. Eso es más que los 10,00 € del móvil.",
@@ -152,5 +149,9 @@
  "Ein Kreis zeigt, wie sich ein Ganzes in Teile aufteilt.": "Un Kreis (circular) muestra cómo un todo se reparte en partes.",
  "Eine Linie zeigt, wie sich etwas mit der Zeit ändert.": "Una Linie (línea) muestra cómo algo cambia con el tiempo.",
  "Ein Bild zeigt die Aufteilung auf einen Blick.": "Una imagen muestra el reparto de un vistazo.",
- "Spalte wählen": "Elige una columna"
+ "Spalte wählen": "Elige una columna",
+ "✘ Text, steht links. Calc zieht den Betrag nicht ab – ohne Fehlermeldung.": "✘ Es texto, está a la izquierda. Calc no resta el importe, sin mensaje de error.",
+ "Du tippst bei Essen 4.99 mit Punkt. Was passiert?": "En Essen (comida) escribes <code>4.99</code> con punto. ¿Qué pasa?",
+ "Calc macht Text daraus und zieht den Betrag nicht ab.": "Calc lo convierte en texto y no resta el importe.",
+ "SUMME übergeht Text. Der Bestand bleibt zu hoch, und Calc meldet keinen Fehler. Richtig ist das Komma: 4,99.": "SUMME se salta el texto. El saldo queda demasiado alto y Calc no avisa de ningún error. Lo correcto es la coma: 4,99."
 }

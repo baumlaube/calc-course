@@ -164,7 +164,6 @@
  "{} ist kein Geld – kein €.": "{} ليس مالًا – بدون €.",
  "{} zeigt noch alle Nachkommastellen. Tipp: erst Als Dezimalzahl formatieren (zwei Stellen), dann einmal Dezimalstelle entfernen.": "{} ما زال يُظهر كل المنازل العشرية. نصيحة: أولًا Als Dezimalzahl formatieren (منزلتان)، ثم مرة واحدة Dezimalstelle entfernen.",
  "{}: genau eine Nachkommastelle – jetzt sind es {}.": "{}: منزلة عشرية واحدة بالضبط – الآن هي {}.",
- "{}: Halbe Brezeln gibt es nicht – keine Nachkommastellen.": "{}: لا يوجد نصف بريتسل – بدون منازل عشرية.",
  "{}: Der Tausenderpunkt fehlt – Tausendertrennzeichen.": "{}: نقطة الآلاف ناقصة – Tausendertrennzeichen.",
  "{}: Die Kopfzeile ist fett.": "{}: صف العناوين عريض.",
  "{}: Die Summe ist fett.": "{}: المجموع عريض.",
@@ -188,5 +187,6 @@
  "Von vorn": "من البداية",
  "Nächste Liste ▶": "القائمة التالية ▶",
  "Liste {} von {}": "القائمة {} من {}",
- "Kurzvideo: Formatieren wie im Büro in Calc": "<strong>فيديو قصير:</strong> التنسيق كما في المكتب في ‏Calc"
+ "Kurzvideo: Formatieren wie im Büro in Calc": "<strong>فيديو قصير:</strong> التنسيق كما في المكتب في ‏Calc",
+ "{}: Hier zählst du ganze Dinge – keine Nachkommastellen.": "{}: هنا تعدّ أشياء كاملة – بدون منازل عشرية."
 }

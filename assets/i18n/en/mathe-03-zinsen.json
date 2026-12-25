@@ -17,7 +17,6 @@
  "🏁 Heute rechnest du aus, wie Geld wächst und was Raten wirklich kosten. Nach den Aufgaben in Calc wartet ein Minispiel auf dich.": "🏁 Today you work out how money grows and what instalments really cost. After the tasks in Calc, a mini game is waiting for you.",
  "3 Jahr für Jahr mehr 10 Min": "<span class=\"step-no\">3</span> More year by year <span class=\"chip\">10 min</span>",
  "Zinsen: =B4*$B$1Das neue Jahr startet mit dem alten Ende: =D4": "Interest: <code>=B4*$B$1</code><br/>The new year starts with the old end: <code>=D4</code>",
- "✘ Ab dem 2. Jahr gibt es 0 € Zinsen.": "✘ From the 2nd year on, there is 0 € interest.",
  "Der Zinssatz ist beim Ziehen weggerutscht.": "The interest rate slipped away when you dragged.",
  "Halt ihn fest: $B$1": "Hold it in place: <code>$B$1</code>",
  "✘ Die Zinsen sind jedes Jahr gleich.": "✘ The interest is the same every year.",
@@ -87,7 +86,6 @@
  "Das neue Jahr startet mit dem alten Ende.": "The new year starts with the old end.",
  "In B4 steht der Anfang vom 1. Jahr. Die Zinsen würden fehlen.": "B4 has the start of the 1st year. The interest would be missing.",
  "In C4 stehen nur die Zinsen.": "C4 has only the interest.",
- "Der Zinssatz steht in B1. Welche Formel kannst du nach unten ziehen?": "The interest rate is in B1. Which formula can you drag down?",
  "B1 bleibt fest. B4 wandert mit und wird zu B5, B6 und so weiter.": "B1 stays fixed. B4 moves along and becomes B5, B6 and so on.",
  "B1 rutscht beim Ziehen weg.": "B1 slips away when you drag.",
  "So bleibt auch B4 fest. Dann sind die Zinsen jedes Jahr gleich.": "This way B4 stays fixed too. Then the interest is the same every year.",
@@ -176,5 +174,7 @@
  "von Oma": "from Grandma",
  "Zinsen": "interest",
  "Zinseszins": "compound interest",
- "🧮 Die Mathe dahinter verstehen, im Mathekurs: Zinsen · Zinseszins": "🧮 Understand the maths behind it in the maths course (in German): <a href=\"https://mathe.herrseibert.de/zinsen/\">Interest</a> · <a href=\"https://mathe.herrseibert.de/zinseszins/\">Compound interest</a>"
+ "🧮 Die Mathe dahinter verstehen, im Mathekurs: Zinsen · Zinseszins": "🧮 Understand the maths behind it in the maths course (in German): <a href=\"https://mathe.herrseibert.de/zinsen/\">Interest</a> · <a href=\"https://mathe.herrseibert.de/zinseszins/\">Compound interest</a>",
+ "✘ Im 2. Jahr gibt es 0 € Zinsen. Darunter steht #WERT!": "✘ In the 2nd year there is 0 € interest. Below it shows <code>#WERT!</code>",
+ "Der Zinssatz steht in B1. Du ziehst die Formel nach unten. Welche rechnet dann in jeder Zeile richtig?": "The interest rate is in B1. You drag the formula down. Which one is then correct in every row?"
 }

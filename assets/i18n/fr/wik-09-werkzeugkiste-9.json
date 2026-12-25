@@ -103,10 +103,8 @@
  "Eine Zahl ohne Anführungszeichen und ohne €. Das € kommt über das Format.": "Un nombre sans guillemets et sans €. Le € vient du format.",
  "In Anführungszeichen ist es Text – damit kann Calc nicht weiterrechnen.": "Entre guillemets, c'est du texte – Calc ne peut pas continuer à calculer avec.",
  "0 € gilt ab 150 € – das ist der Dann-Teil.": "0 € vaut à partir de 150 € – c'est la partie Dann (alors).",
- "Die 9d hat 5 € zu viel bezahlt: offen = −5 €. Welche Frage zeigt trotzdem „bezahlt“?": "La 9d a payé 5 € de trop : impayé = −5 €. Quelle question affiche quand même « bezahlt » ?",
  "0 oder weniger heißt: Es fehlt nichts mehr. Das ist <=.": "0 ou moins veut dire : il ne manque plus rien. C'est <code>&lt;=</code>.",
  "−5 ist nicht gleich 0. Die 9d würde „offen“ zeigen.": "−5 n'est pas égal à 0. La 9d afficherait « offen ».",
- "Das fragt: Fehlt noch Geld? Dann wäre es umgekehrt.": "Ça demande : manque-t-il encore de l'argent ? Ce serait alors l'inverse.",
  "D7 zeigt 0,00 €. In der Formel steht > – „mehr als 20“. Die 9b hat genau 20 und bekommt keinen Rabatt, obwohl es im Angebot steht.": "D7 affiche <strong>0,00 €</strong>. La formule contient <code>&gt;</code> – « plus de 20 ». La 9b a exactement 20 et n'a pas de remise, alors que l'offre la promet.",
  "Ein falsches Zeichen – 50 € und eine verärgerte Klasse. Darum prüfst du jetzt deine Werkzeuge.": "Un seul mauvais signe – 50 € et une classe fâchée. C'est pourquoi tu vérifies maintenant tes outils.",
  "bezahlt?": "bezahlt? (payé ?)",
@@ -172,5 +170,8 @@
  "🔍 Fehlerdetektiv": "🔍 Détective des erreurs",
  "% Prozent": "% Pourcentage",
  "🔀 WENN rechnet": "🔀 WENN calcule",
- "📌 Grenze mit $": "📌 Seuil avec $"
+ "📌 Grenze mit $": "📌 Seuil avec $",
+ "Die 9d hat 5 € zu viel bezahlt. In D9 steht −5 €. Die Formel =WENN(…;\"bezahlt\";\"offen\") soll „bezahlt“ zeigen. Welche Frage kommt vorne hinein?": "La 9d a payé 5 € de trop. En D9, il y a −5 €. La formule <code>=WENN(…;\"bezahlt\";\"offen\")</code> doit afficher « bezahlt » (payé). Quelle question va devant ?",
+ "−5 ist nicht größer als 0. Dann zeigt diese Formel „offen“.": "−5 n'est pas plus grand que 0. Alors cette formule affiche « offen » (impayé).",
+ "Eine Grenze gibt es: 500. Aber der Auftrag will eine Farbe.": "Il y a une limite : 500. Mais la consigne demande une couleur."
 }

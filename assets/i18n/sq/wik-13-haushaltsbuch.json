@@ -121,11 +121,8 @@
  "In welcher Reihenfolge trägst du die Zettel ein?": "Me çfarë radhe i shënon faturat?",
  "zuerst alle Einnahmen, dann die Ausgaben": "së pari të gjitha hyrjet, pastaj shpenzimet",
  "Dann stimmt der Bestand zwischendurch nicht.": "Atëherë gjendja ndërkohë nuk është e saktë.",
- "Du tippst 4.99 mit Punkt. Was passiert?": "Shkruan <code>4.99</code> me pikë. Çfarë ndodh?",
- "Calc macht Text daraus. Der Bestand zeigt #WERT!.": "Calc e bën tekst. Gjendja tregon #WERT!.",
  "Calc rechnet mit 4,99 €.": "Calc llogarit me 4,99 €.",
  "Calc rundet auf 5 €.": "Calc e rrumbullakon në 5 €.",
- "Im deutschen Calc kommt ein Komma: 4,99.": "Në Calc-un gjerman vihet presje: 4,99.",
  "Mit Punkt erkennt das deutsche Calc keine Zahl.": "Me pikë, Calc-u gjerman nuk e njeh numrin.",
  "Gerundet wird nicht – es wird Text.": "Nuk rrumbullakohet – bëhet tekst.",
  "Döner, Bäckerei und Snacks sind Essen: 6,00 € + 2,80 € + 3,20 € = 12,00 €. Das ist mehr als die 10,00 € fürs Handy.": "Dyneri, furra e bukës dhe ushqimet e lehta janë ushqim: 6,00 € + 2,80 € + 3,20 € = 12,00 €. Kjo është më shumë se 10,00 € për telefonin.",
@@ -152,5 +149,9 @@
  "Ein Kreis zeigt, wie sich ein Ganzes in Teile aufteilt.": "Një Kreis (rreth) tregon si ndahet një e tërë në pjesë.",
  "Eine Linie zeigt, wie sich etwas mit der Zeit ändert.": "Një Linie (vijë) tregon si ndryshon diçka me kohën.",
  "Ein Bild zeigt die Aufteilung auf einen Blick.": "Një figurë e tregon ndarjen me një shikim.",
- "Spalte wählen": "Zgjidh një kolonë"
+ "Spalte wählen": "Zgjidh një kolonë",
+ "✘ Text, steht links. Calc zieht den Betrag nicht ab – ohne Fehlermeldung.": "✘ Tekst, qëndron majtas. Calc nuk e zbret shumën – pa mesazh gabimi.",
+ "Du tippst bei Essen 4.99 mit Punkt. Was passiert?": "Te ushqimi shkruan <code>4.99</code> me pikë. Çfarë ndodh?",
+ "Calc macht Text daraus und zieht den Betrag nicht ab.": "Calc e bën tekst dhe nuk e zbret shumën.",
+ "SUMME übergeht Text. Der Bestand bleibt zu hoch, und Calc meldet keinen Fehler. Richtig ist das Komma: 4,99.": "SUMME e anashkalon tekstin. Gjendja mbetet shumë e lartë dhe Calc nuk tregon gabim. E saktë është presja: 4,99."
 }

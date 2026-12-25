@@ -121,11 +121,8 @@
  "In welcher Reihenfolge trägst du die Zettel ein?": "У якому порядку ти записуєш чеки?",
  "zuerst alle Einnahmen, dann die Ausgaben": "спочатку всі надходження, потім витрати",
  "Dann stimmt der Bestand zwischendurch nicht.": "Тоді залишок посередині неправильний.",
- "Du tippst 4.99 mit Punkt. Was passiert?": "Ти вводиш <code>4.99</code> з крапкою. Що станеться?",
- "Calc macht Text daraus. Der Bestand zeigt #WERT!.": "Calc робить із цього текст. Залишок показує #WERT!.",
  "Calc rechnet mit 4,99 €.": "Calc рахує з 4,99 €.",
  "Calc rundet auf 5 €.": "Calc округлює до 5 €.",
- "Im deutschen Calc kommt ein Komma: 4,99.": "У німецькому Calc ставиться кома: 4,99.",
  "Mit Punkt erkennt das deutsche Calc keine Zahl.": "З крапкою німецький Calc не розпізнає числа.",
  "Gerundet wird nicht – es wird Text.": "Нічого не округлюється – виходить текст.",
  "Döner, Bäckerei und Snacks sind Essen: 6,00 € + 2,80 € + 3,20 € = 12,00 €. Das ist mehr als die 10,00 € fürs Handy.": "Шаурма, пекарня і снеки – це їжа: 6,00 € + 2,80 € + 3,20 € = 12,00 €. Це більше, ніж 10,00 € на телефон.",
@@ -152,5 +149,9 @@
  "Ein Kreis zeigt, wie sich ein Ganzes in Teile aufteilt.": "Kreis (кругова) показує, як ціле ділиться на частини.",
  "Eine Linie zeigt, wie sich etwas mit der Zeit ändert.": "Linie (лінійна) показує, як щось змінюється з часом.",
  "Ein Bild zeigt die Aufteilung auf einen Blick.": "Малюнок показує розподіл з першого погляду.",
- "Spalte wählen": "Вибери стовпець"
+ "Spalte wählen": "Вибери стовпець",
+ "✘ Text, steht links. Calc zieht den Betrag nicht ab – ohne Fehlermeldung.": "✘ Текст, стоїть ліворуч. Calc не віднімає суму – і не показує помилки.",
+ "Du tippst bei Essen 4.99 mit Punkt. Was passiert?": "Ти вводиш для їжі <code>4.99</code> з крапкою. Що станеться?",
+ "Calc macht Text daraus und zieht den Betrag nicht ab.": "Calc робить із цього текст і не віднімає суму.",
+ "SUMME übergeht Text. Der Bestand bleibt zu hoch, und Calc meldet keinen Fehler. Richtig ist das Komma: 4,99.": "SUMME пропускає текст. Залишок лишається завеликим, і Calc не повідомляє про помилку. Правильно – з комою: 4,99."
 }

@@ -116,7 +116,6 @@
  "Ohne /100! 9,3 % ist für Calc schon 0,093.": "بدون /100! ‏9,3 % برای ‏Calc از قبل ‏0,093 است.",
  "In C5 steht =B2*B5. Du ziehst C5 nach unten. Was steht in C6?": "در ‏C5 نوشته ‏<code>=B2*B5</code>. ‏C5 را پایین می‌کشی. در ‏C6 چه نوشته می‌شود؟",
  "Ohne $ rutscht beides eine Zeile nach unten. Das Brutto ist weg.": "بدون $ هر دو یک سطر پایین می‌لغزند. ‏Brutto از دست رفته.",
- "Das gibt es nur mit $ vor dem B und vor der 2.": "این فقط با $ قبل از ‏B و قبل از ‏2 هست.",
  "Alle Abzüge zusammen stehen in B9: 21,15 %. Das Brutto steht in B2. Welche Formel gibt direkt das Netto?": "همهٔ کسرها با هم در ‏B9 هستند: ‏21,15 %. ‏Brutto در ‏B2 است. کدام فرمول مستقیم ‏Netto را می‌دهد؟",
  "1 steht für 100 %. 100 % − 21,15 % = 78,85 % bleiben.": "‏1 یعنی ‏100 %. ‏100 % − 21,15 % = 78,85 % می‌ماند.",
  "Dann ziehst du nur 0,21 € ab. Rechne erst 1 − Satz, dann mal Brutto.": "آن‌وقت فقط ‏0,21 € کم می‌کنی. اول ‏1 − نرخ را حساب کن، بعد در ‏Brutto ضرب کن.",
@@ -190,5 +189,6 @@
  "Ohne /100! 20 % ist für Calc schon 0,2.": "بدون /100! ‏20 % برای ‏Calc از قبل ‏0,2 است.",
  "Lohnzettel {} von {}": "فیش حقوقی {} از {}",
  "Nächster Lohnzettel ▶": "فیش حقوقی بعدی ▶",
- "✔ Alles stimmt": "✔ همه درست است"
+ "✔ Alles stimmt": "✔ همه درست است",
+ "Auch B2 rutscht mit. Fest bleibt es nur mit $: =$B$2*B5.": "‏B2 هم جابه‌جا می‌شود. فقط با ⁦$⁩ ثابت می‌ماند: ‏<code>=$B$2*B5</code>."
 }

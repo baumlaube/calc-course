@@ -103,10 +103,8 @@
  "Eine Zahl ohne Anführungszeichen und ohne €. Das € kommt über das Format.": "Un număr fără ghilimele și fără €. Semnul € vine din format.",
  "In Anführungszeichen ist es Text – damit kann Calc nicht weiterrechnen.": "Între ghilimele e text – Calc nu mai poate calcula cu el.",
  "0 € gilt ab 150 € – das ist der Dann-Teil.": "0 € e valabil de la 150 € – asta e partea Dann (atunci).",
- "Die 9d hat 5 € zu viel bezahlt: offen = −5 €. Welche Frage zeigt trotzdem „bezahlt“?": "9d a plătit cu 5 € prea mult: restant = −5 €. Ce întrebare arată totuși „bezahlt“?",
  "0 oder weniger heißt: Es fehlt nichts mehr. Das ist <=.": "0 sau mai puțin înseamnă: nu mai lipsește nimic. Asta e <code>&lt;=</code>.",
  "−5 ist nicht gleich 0. Die 9d würde „offen“ zeigen.": "−5 nu e egal cu 0. 9d ar arăta „offen“.",
- "Das fragt: Fehlt noch Geld? Dann wäre es umgekehrt.": "Asta întreabă: mai lipsesc bani? Atunci ar fi invers.",
  "D7 zeigt 0,00 €. In der Formel steht > – „mehr als 20“. Die 9b hat genau 20 und bekommt keinen Rabatt, obwohl es im Angebot steht.": "D7 arată <strong>0,00 €</strong>. În formulă scrie <code>&gt;</code> – „mai mult de 20“. 9b are exact 20 și nu primește reducere, deși scrie în ofertă.",
  "Ein falsches Zeichen – 50 € und eine verärgerte Klasse. Darum prüfst du jetzt deine Werkzeuge.": "Un singur semn greșit – 50 € și o clasă supărată. De aceea îți verifici acum uneltele.",
  "bezahlt?": "bezahlt? (plătit?)",
@@ -172,5 +170,8 @@
  "🔍 Fehlerdetektiv": "🔍 Detectivul de erori",
  "% Prozent": "% Procente",
  "🔀 WENN rechnet": "🔀 WENN calculează",
- "📌 Grenze mit $": "📌 Prag cu $"
+ "📌 Grenze mit $": "📌 Prag cu $",
+ "Die 9d hat 5 € zu viel bezahlt. In D9 steht −5 €. Die Formel =WENN(…;\"bezahlt\";\"offen\") soll „bezahlt“ zeigen. Welche Frage kommt vorne hinein?": "9d a plătit cu 5 € prea mult. În D9 este −5 €. Formula <code>=WENN(…;\"bezahlt\";\"offen\")</code> trebuie să arate „bezahlt” (plătit). Ce întrebare vine în față?",
+ "−5 ist nicht größer als 0. Dann zeigt diese Formel „offen“.": "−5 nu e mai mare decât 0. Atunci această formulă arată „offen” (restant).",
+ "Eine Grenze gibt es: 500. Aber der Auftrag will eine Farbe.": "Există o limită: 500. Dar sarcina cere o culoare."
 }

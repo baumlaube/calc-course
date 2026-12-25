@@ -88,7 +88,6 @@
  "In {} steht Text, keine Formel. Eine Formel beginnt mit =: ={}(B2:B6)": "{} hücresinde formül değil, metin var. Formül <code>=</code> ile başlar: <code>={}(B2:B6)</code>",
  "In {} steht eine getippte Zahl. Lass Calc rechnen: ={}(B2:B6)": "{} içinde yazılmış bir sayı var. Calc hesaplasın: <code>={}(B2:B6)</code>",
  "Das stimmt, aber es geht kürzer: =SUMME(B2:B6). Stell dir 365 Tage vor!": "Doğru, ama daha kısa olabilir: <code>=SUMME(B2:B6)</code>. 365 günü düşün!",
- "Mit ; nimmt Calc nur die einzelnen Zellen, also nur B2 und B6. Für „bis“ brauchst du den Doppelpunkt: B2:B6.": "<code>;</code> ile Calc sadece tek hücreleri alır – sadece B2 ve B6. “-e kadar” için iki nokta gerekir: <code>B2:B6</code>.",
  "{} stimmt noch nicht. Hast du alle Tage von B2 bis B6 markiert?": "{} henüz doğru değil. <strong>B2'den B6'ya</strong> bütün günleri seçtin mi?",
  "✔ Alle vier richtig! Bonus: Am Mittwoch warst du doch fleißiger. Ändere B4 auf 9000. Was passiert?": "✔ Dördü de doğru! <strong>Bonus:</strong> Çarşamba aslında daha çok yürüdün. B4'ü 9000 yap. Ne olur?",
  "💡 Du kennst das schon: =B2+B3+B4+B5+B6 zählt fünf Tage zusammen. Aber was ist bei 365 Tagen? Dafür gibt es Funktionen.": "💡 <strong>Bunu zaten biliyorsun:</strong> <code>=B2+B3+B4+B5+B6</code> beş günü toplar. Peki ya 365 gün? İşte bunun için <strong>fonksiyonlar</strong> var.",
@@ -132,5 +131,9 @@
  "Calc zeigt #NAME?? Dann kennt Calc den Namen nicht – meist ein Tippfehler, z. B. =SUMM(…) statt =SUMME(…).": "Calc <code>#NAME?</code> mi gösteriyor? O zaman Calc bu adı tanımıyor – çoğu zaman yazım hatası, ör. <code>=SUMME(…)</code> yerine <code>=SUMM(…)</code>.",
  "{} zeigt #NAME?: Diesen Namen kennt Calc nicht – ein Tippfehler. Die Funktion heißt {}.": "{} <strong>#NAME?</strong> gösteriyor: Calc bu adı tanımıyor – yazım hatası. Fonksiyonun adı <code>{}</code>.",
  "ODS Üben: Wie ist die Probe ausgefallen?k8-03-funktionen-mehr-notenspiegel.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: Sınav nasıl geçti?</strong><small>k8-03-funktionen-mehr-notenspiegel.ods</small></span>",
- "Heute neu: Abschnitt ③ Funktionen. Jetzt ist dein Ratgeber komplett.": "<strong>Bugün yeni: Bölüm ③ Funktionen (fonksiyonlar).</strong> Artık rehberin tamam."
+ "Heute neu: Abschnitt ③ Funktionen. Jetzt ist dein Ratgeber komplett.": "<strong>Bugün yeni: Bölüm ③ Funktionen (fonksiyonlar).</strong> Artık rehberin tamam.",
+ "Das stimmt, aber es geht kürzer: mit dem Doppelpunkt. B2:B6 heißt: B2 bis B6.": "Bu doğru, ama daha kısa olur: iki nokta ile. <code>B2:B6</code> demek: B2'den B6'ya kadar.",
+ "Mit ; nimmt Calc nur die Zellen, die du aufschreibst. Für „bis“ brauchst du den Doppelpunkt: B2:B6.": "<code>;</code> ile Calc sadece yazdığın hücreleri alır. „bis“ (-e kadar) için iki nokta gerekir: <code>B2:B6</code>.",
+ "{} zeigt Fehler:522: Deine Formel zählt ihre eigene Zelle mit. Nimm nur B2 bis B6.": "{} <strong>Fehler:522</strong> gösteriyor: Formülün kendi hücresini de sayıyor. Sadece B2'den B6'ya kadar al.",
+ "Das Ergebnis passt nur zufällig. Nimm in {} genau die fünf Tage: B2:B6.": "Sonuç sadece tesadüfen uyuyor. {} hücresinde tam olarak beş günü al: <code>B2:B6</code>."
 }

@@ -164,7 +164,6 @@
  "{} ist kein Geld – kein €.": "{} no es dinero – sin €.",
  "{} zeigt noch alle Nachkommastellen. Tipp: erst Als Dezimalzahl formatieren (zwei Stellen), dann einmal Dezimalstelle entfernen.": "{} todavía muestra todos los decimales. Consejo: primero Als Dezimalzahl formatieren (dos decimales), luego una vez Dezimalstelle entfernen.",
  "{}: genau eine Nachkommastelle – jetzt sind es {}.": "{}: exactamente un decimal – ahora hay {}.",
- "{}: Halbe Brezeln gibt es nicht – keine Nachkommastellen.": "{}: no hay medios pretzels – sin decimales.",
  "{}: Der Tausenderpunkt fehlt – Tausendertrennzeichen.": "{}: falta el punto de miles – Tausendertrennzeichen.",
  "{}: Die Kopfzeile ist fett.": "{}: la fila de títulos va en negrita.",
  "{}: Die Summe ist fett.": "{}: la suma va en negrita.",
@@ -188,5 +187,6 @@
  "Von vorn": "Desde el principio",
  "Nächste Liste ▶": "Siguiente lista ▶",
  "Liste {} von {}": "Lista {} de {}",
- "Kurzvideo: Formatieren wie im Büro in Calc": "<strong>Vídeo corto:</strong> Dar formato como en la oficina en Calc"
+ "Kurzvideo: Formatieren wie im Büro in Calc": "<strong>Vídeo corto:</strong> Dar formato como en la oficina en Calc",
+ "{}: Hier zählst du ganze Dinge – keine Nachkommastellen.": "{}: aquí cuentas cosas enteras – sin decimales."
 }

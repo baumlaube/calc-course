@@ -152,7 +152,6 @@
  "Nach dem Komma fehlt das Leerzeichen: \", \"": "Iza zareza nedostaje razmak: <code>\", \"</code>",
  "Das Komma fehlt: \", \"": "Nedostaje zarez: <code>\", \"</code>",
  "Kleb drei Teile zusammen: Nachname, Komma mit Leerzeichen, Vorname.": "Zalijepi tri dijela zajedno: prezime, zarez s razmakom, ime.",
- "Das ist erst ein Buchstabe. Kleb den ersten Buchstaben vom Nachnamen dazu.": "To je tek jedno slovo. Zalijepi uz to prvo slovo prezimena.",
  "Andersherum: zuerst der Buchstabe vom Vornamen.": "Obrnuto: prvo slovo imena.",
  "Nimm zweimal LINKS und kleb die Buchstaben zusammen: =LINKS(B1;1)&LINKS(…;1)": "Uzmi dvaput LINKS i zalijepi slova zajedno: <code>=LINKS(B1;1)&amp;LINKS(…;1)</code>",
  "Ein Teil ist noch groß geschrieben. Pack beide Namen in die Klammer von KLEIN.": "Jedan dio je još napisan velikim slovom. Stavi oba imena u zagradu od KLEIN.",
@@ -166,6 +165,7 @@
  "So bliebe es nur mit $.": "Tako bi ostalo samo sa <code>$</code>.",
  "Rechne in B5 die Summe von B2 bis B4 mit einer Funktion.": "Izračunaj u B5 zbir od B2 do B4 pomoću funkcije.",
  "=SUMME(B2:B4) – Name der Funktion, dann die Klammer. So schreibst du heute auch LINKS und KLEIN.": "<code>=SUMME(B2:B4)</code> – naziv funkcije, onda zagrada. Tako danas pišeš i LINKS i KLEIN.",
- "Mit genau 16 darf man auch helfen. Nimm >=.": "Sa tačno 16 godina također smiješ pomagati. Uzmi <code>&gt;=</code>.",
- "Schild": "Pločica"
+ "Schild": "Pločica",
+ "Das ist erst ein Buchstabe. Du brauchst zwei: vom Vornamen und vom Nachnamen.": "To je tek jedno slovo. Trebaju ti dva: od imena i od prezimena.",
+ "Mit genau 16 darf man auch helfen. Prüf dein Zeichen: Was passiert bei 16?": "Sa tačno 16 godina također smiješ pomagati. Provjeri svoj znak: šta se desi kod 16?"
 }

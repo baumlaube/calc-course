@@ -164,7 +164,6 @@
  "{} ist kein Geld – kein €.": "{} – не деньги, без €.",
  "{} zeigt noch alle Nachkommastellen. Tipp: erst Als Dezimalzahl formatieren (zwei Stellen), dann einmal Dezimalstelle entfernen.": "{} ещё показывает все знаки после запятой. Совет: сначала Als Dezimalzahl formatieren (два знака), потом один раз Dezimalstelle entfernen.",
  "{}: genau eine Nachkommastelle – jetzt sind es {}.": "{}: ровно один знак после запятой – сейчас их {}.",
- "{}: Halbe Brezeln gibt es nicht – keine Nachkommastellen.": "{}: половинок брецелей не бывает – без знаков после запятой.",
  "{}: Der Tausenderpunkt fehlt – Tausendertrennzeichen.": "{}: не хватает точки тысяч – Tausendertrennzeichen.",
  "{}: Die Kopfzeile ist fett.": "{}: строка заголовков жирная.",
  "{}: Die Summe ist fett.": "{}: сумма жирная.",
@@ -188,5 +187,6 @@
  "Von vorn": "Сначала",
  "Nächste Liste ▶": "Следующий список ▶",
  "Liste {} von {}": "Список {} из {}",
- "Kurzvideo: Formatieren wie im Büro in Calc": "<strong>Короткое видео:</strong> Форматирование как в офисе в Calc"
+ "Kurzvideo: Formatieren wie im Büro in Calc": "<strong>Короткое видео:</strong> Форматирование как в офисе в Calc",
+ "{}: Hier zählst du ganze Dinge – keine Nachkommastellen.": "{}: здесь ты считаешь целые предметы – без знаков после запятой."
 }

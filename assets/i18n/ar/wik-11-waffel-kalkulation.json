@@ -140,12 +140,7 @@
  "Dieses Zeichen gibt es auf der Tastatur nicht.": "هذه العلامة غير موجودة على لوحة المفاتيح.",
  "Die Klasse will zeigen: Wofür geht das Geld beim Einkauf drauf? Welches Diagramm passt?": "يريد الصف أن يُظهر: على ماذا يُصرف المال في المشتريات؟ أي رسم بياني يناسب؟",
  "Jeder Posten ist ein Teil vom ganzen Einkauf. Anteile vom Ganzen zeigt der Kreis.": "كل بند هو جزء من المشتريات كلها. الأجزاء من الكل يُظهرها Kreis (دائري).",
- "Die Klasse will mindestens 60 € Gewinn. Bei 0,80 € sind es 42 €, bei 1,00 € 66 €, bei 1,20 € 90 €. Welchen Preis nimmst du?": "يريد الصف ربحًا لا يقل عن ‏60 €. عند ‏0,80 € يكون ‏42 €، وعند ‏1,00 € ‏66 €، وعند ‏1,20 € ‏90 €. أي سعر تأخذ؟",
- "1,00 € – der niedrigste, der reicht": "‏1,00 € – أقل سعر يكفي",
- "1,20 € – je teurer, desto besser": "‏1,20 € – كلما كان أغلى كان أفضل",
- "0,80 € – billig verkauft sich gut": "‏0,80 € – الرخيص يُباع جيدًا",
  "1,00 € schafft die 60 €. Ist die Waffel zu teuer, kaufen vielleicht weniger.": "‏1,00 € يحقّق ‏60 €. إذا كانت قطعة الوافل غالية جدًا، ربما يشتري عدد أقل.",
- "Das reicht auch – aber bei einem hohen Preis kaufen vielleicht weniger Leute.": "هذا يكفي أيضًا – لكن مع سعر مرتفع ربما يشتري عدد أقل من الناس.",
  "Bei 0,80 € bleiben nur 42 €. Das reicht nicht.": "عند ‏0,80 € يبقى ‏42 € فقط. هذا لا يكفي.",
  "Kosten pro Waffel": "التكلفة لكل قطعة وافل",
  "Die 8b nimmt nur 80 · 0,60 € = 48,00 € ein. Der Einkauf hat aber 54,00 € gekostet – er ist schon bezahlt. 48 − 54 = −6,00 €: ein Verlust.": "يحصل صف 8b على ‏80 · 0,60 € = <strong>48,00 €</strong> فقط. لكن المشتريات كلّفت ‏54,00 € – وهي مدفوعة من قبل. ‏48 − 54 = <strong>−6,00 €</strong>: خسارة.",
@@ -165,5 +160,7 @@
  "Teilen ist in Calc der Schrägstrich /. Der Doppelpunkt heißt „bis“.": "القسمة في Calc هي الشرطة المائلة ‏<code>/</code>. النقطتان تعنيان „إلى“.",
  "verkauft": "verkauft (مُباع)",
  "Einnahmen": "Einnahmen (الإيرادات)",
- "Gewinn": "Gewinn (الربح)"
+ "Gewinn": "Gewinn (الربح)",
+ "Die Klasse will mindestens 60 € Gewinn. Bei 0,80 € sind es 42 €, bei 1,00 € 66 €, bei 1,20 € 90 €. Welcher ist der niedrigste Preis, der reicht?": "يريد الصف ربحًا لا يقل عن ‏60 €‎. عند ‏0,80 €‎ يكون ‏42 €‎، وعند ‏1,00 €‎ يكون ‏66 €‎، وعند ‏1,20 €‎ يكون ‏90 €‎. ما هو أقل سعر يكفي؟",
+ "Das reicht. Es geht aber auch billiger.": "هذا يكفي. لكن يمكن أيضًا بسعر أرخص."
 }

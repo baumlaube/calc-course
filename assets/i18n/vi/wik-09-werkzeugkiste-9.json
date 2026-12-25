@@ -103,10 +103,8 @@
  "Eine Zahl ohne Anführungszeichen und ohne €. Das € kommt über das Format.": "Một số không có ngoặc kép và không có €. Dấu € đến từ định dạng.",
  "In Anführungszeichen ist es Text – damit kann Calc nicht weiterrechnen.": "Trong ngoặc kép là chữ – Calc không tính tiếp được với nó.",
  "0 € gilt ab 150 € – das ist der Dann-Teil.": "0 € áp dụng từ 150 € – đó là phần Dann (thì).",
- "Die 9d hat 5 € zu viel bezahlt: offen = −5 €. Welche Frage zeigt trotzdem „bezahlt“?": "Lớp 9d trả dư 5 €: còn nợ = −5 €. Câu hỏi nào vẫn hiện „bezahlt“?",
  "0 oder weniger heißt: Es fehlt nichts mehr. Das ist <=.": "0 hoặc ít hơn nghĩa là: không còn thiếu gì. Đó là <code>&lt;=</code>.",
  "−5 ist nicht gleich 0. Die 9d würde „offen“ zeigen.": "−5 không bằng 0. 9d sẽ hiện „offen“.",
- "Das fragt: Fehlt noch Geld? Dann wäre es umgekehrt.": "Câu đó hỏi: còn thiếu tiền không? Thế thì ngược lại.",
  "D7 zeigt 0,00 €. In der Formel steht > – „mehr als 20“. Die 9b hat genau 20 und bekommt keinen Rabatt, obwohl es im Angebot steht.": "D7 hiện <strong>0,00 €</strong>. Trong công thức có <code>&gt;</code> – „nhiều hơn 20“. Lớp 9b có đúng 20 và không được giảm giá, dù bảng chào hàng có ghi.",
  "Ein falsches Zeichen – 50 € und eine verärgerte Klasse. Darum prüfst du jetzt deine Werkzeuge.": "Chỉ một dấu sai – 50 € và một lớp bực mình. Vì vậy bây giờ em kiểm tra các công cụ của mình.",
  "bezahlt?": "bezahlt? (đã trả?)",
@@ -172,5 +170,8 @@
  "🔍 Fehlerdetektiv": "🔍 Thám tử tìm lỗi",
  "% Prozent": "% Phần trăm",
  "🔀 WENN rechnet": "🔀 WENN tính toán",
- "📌 Grenze mit $": "📌 Ngưỡng có $"
+ "📌 Grenze mit $": "📌 Ngưỡng có $",
+ "Die 9d hat 5 € zu viel bezahlt. In D9 steht −5 €. Die Formel =WENN(…;\"bezahlt\";\"offen\") soll „bezahlt“ zeigen. Welche Frage kommt vorne hinein?": "Lớp 9d trả dư 5 €. Trong D9 là −5 €. Công thức <code>=WENN(…;\"bezahlt\";\"offen\")</code> phải hiện „bezahlt“ (đã trả). Câu hỏi nào được đặt ở phía trước?",
+ "−5 ist nicht größer als 0. Dann zeigt diese Formel „offen“.": "−5 không lớn hơn 0. Khi đó công thức này hiện „offen“ (chưa trả).",
+ "Eine Grenze gibt es: 500. Aber der Auftrag will eine Farbe.": "Có một mốc: 500. Nhưng đề bài muốn một màu."
 }

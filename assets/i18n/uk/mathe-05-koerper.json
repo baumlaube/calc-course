@@ -143,12 +143,10 @@
  "Alle Maße brauchen die gleiche Einheit.": "Усім розмірам потрібна однакова одиниця.",
  "So mischst du m und cm. Das Ergebnis stimmt nicht.": "Так ти змішуєш m і cm. Результат буде неправильний.",
  "Das Becken ist nicht spitz.": "Басейн не гострий.",
- "Ein Zelt sieht vorn und hinten wie das gleiche Dreieck aus. Was ist seine Grundfläche?": "Намет спереду і ззаду має вигляд однакового трикутника. Що є його площею основи?",
  "das Dreieck vorn": "трикутник спереду",
  "der Boden, auf dem du liegst": "підлога, на якій ти лежиш",
  "das ganze Dach": "увесь дах",
  "Das Zelt ist ein liegendes Prisma. Das Dreieck ist vorn und hinten gleich groß.": "Намет – це призма, що лежить. Трикутник спереду і ззаду однаковий.",
- "Nach oben wird das Zelt schmaler. Such die Fläche, die überall gleich bleibt.": "Догори намет стає вужчим. Шукай площу, яка всюди залишається однаковою.",
  "Das Dach ist schräg und liegt außen herum.": "Дах похилий і лежить зовні навколо.",
  "eine Konservendose": "консервна банка",
  "eine Eistüte, gerade voll": "ріжок для морозива, наповнений рівно",
@@ -172,7 +170,6 @@
  "Grundfläche mal Höhe, dann durch 3: =B6*B3/3": "Площа основи помножити на висоту, потім поділити на 3: <code>=B6*B3/3</code>",
  "Der Radius ist die halbe Breite: =C2/2": "Радіус – це половина ширини: <code>=C2/2</code>",
  "3,14 ist nur gerundet. Nimm PI(), das ist genauer.": "3,14 – це лише округлене число. Візьми <code>PI()</code>, так точніше.",
- "Hoch 2 heißt: C5 mal C5, nicht mal 2.": "У степені 2 означає: C5 помножити на C5, а не на 2.",
  "Das ist 4-mal zu groß. Nimm den Radius aus C5, nicht die Breite.": "Це в 4 рази завелике. Візьми радіус із C5, а не ширину.",
  "Pi mal Radius hoch 2: =PI()*C5^2": "Пі помножити на радіус у степені 2: <code>=PI()*C5^2</code>",
  "Fast! So viel passt in eine Dose. Der Kegel ist spitz, da passt nur ein Drittel hinein.": "Майже! Стільки поміщається в банку. Конус гострий, у нього поміщається лише третина.",
@@ -196,5 +193,9 @@
  "#NAME? heißt: Calc kennt ein Wort nicht. Schreib genau PI() mit Klammern.": "#NAME? означає: Calc не знає якогось слова. Напиши точно PI() з дужками.",
  "eingefüllt (cm³)": "eingefüllt (насипано, cm³)",
  "volle Tüten": "volle Tüten (повні ріжки)",
- "🧮 Die Mathe dahinter verstehen, im Mathekurs: Prisma und Zylinder · Pyramide und Kegel": "🧮 Зрозумій математику, яка за цим стоїть, у курсі математики (німецькою): <a href=\"https://mathe.herrseibert.de/zylinder/\">Призма і циліндр</a> · <a href=\"https://mathe.herrseibert.de/kegel/\">Піраміда і конус</a>"
+ "🧮 Die Mathe dahinter verstehen, im Mathekurs: Prisma und Zylinder · Pyramide und Kegel": "🧮 Зрозумій математику, яка за цим стоїть, у курсі математики (німецькою): <a href=\"https://mathe.herrseibert.de/zylinder/\">Призма і циліндр</a> · <a href=\"https://mathe.herrseibert.de/kegel/\">Піраміда і конус</a>",
+ "die Fläche, auf der der Körper steht. Liegt ein Prisma, ist es die Fläche vorn und hinten.": "площа, на якій стоїть тіло. Якщо призма лежить, це площа спереду і ззаду.",
+ "Ein Zelt sieht vorn und hinten wie das gleiche Dreieck aus. Für das Volumen rechnest du Grundfläche mal Höhe. Welche Fläche nimmst du als Grundfläche?": "Намет спереду і ззаду має вигляд однакового трикутника. Для об'єму рахуєш площу основи помножити на висоту. Яку площу ти береш як площу основи?",
+ "Das Zelt steht darauf. Aber nach oben wird es schmaler. Such die Fläche, die überall gleich bleibt.": "Намет стоїть на ній. Але догори він стає вужчим. Шукай площу, яка всюди залишається однаковою.",
+ "Das ist noch nicht die Fläche. Rechne Pi mal C5 mal C5.": "Це ще не площа. Порахуй Pi помножити на C5 помножити на C5."
 }

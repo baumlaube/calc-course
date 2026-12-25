@@ -65,7 +65,6 @@
  "Kino: Wer unter 18 ist, zahlt 8 €. Alle anderen zahlen 10 €. Schreib die Formel in B2.": "Кино: кто <strong>младше 18</strong>, платит 8 €. Все остальные платят 10 €. Напиши формулу в B2.",
  "Wer genau 18 ist, zahlt schon 10 €. „unter 18“ heißt <.": "Кому ровно 18, уже платит 10 €. «младше 18» значит <code>&lt;</code>.",
  "Zahlen stehen ohne Anführungszeichen.": "Числа пишут без кавычек.",
- "Die Grenze für „bestanden“ steht in B1. Welche Formel kannst du in C4 schreiben und nach unten ziehen?": "Граница для «bestanden» (сдал) стоит в B1. Какую формулу можно написать в C4 и протянуть вниз?",
  "Die Grenze kommt aus B1. Das $ hält B1 beim Ziehen fest.": "Граница берётся из B1. <code>$</code> закрепляет B1, когда тянешь.",
  "Die 15 steht fest in der Formel. Ändert sich die Grenze, musst du jede Formel ändern.": "15 жёстко записано в формуле. Если граница изменится, придётся менять каждую формулу.",
  "Beim Ziehen rutscht B1 nach unten auf B2, B3 …": "Когда тянешь, B1 сдвигается вниз на B2, B3 …",
@@ -79,7 +78,6 @@
  "Das ist egal.": "Это неважно.",
  "Calc nimmt die erste Regel, die passt. Die strengere Regel kommt nach oben.": "Calc берёт первое подходящее правило. Более строгое правило ставят наверх.",
  "Calc nimmt die erste Regel, die passt. Die Reihenfolge ist wichtig.": "Calc берёт первое подходящее правило. Порядок важен.",
- "Lies dort das Merke und mach das Labor noch einmal. Dann komm hierher zurück.": "Прочитай там Merke (итог) и ещё раз пройди лабораторию. Потом возвращайся сюда.",
  "Den Farbeimer": "Ведёрко с краской",
  "{}: Wer mindestens {} {} hat, hat „bestanden“, sonst „durchgefallen“.": "{}: Кто набрал <strong>не меньше {} {}</strong>, получает «bestanden» (сдал), иначе «durchgefallen» (не сдал).",
  "A3 kostet genau {} €. Das ist nicht weniger als {} € – also Nein. Nimm <, nicht <=.": "A3 стоит ровно {} €. Это не меньше {} € – значит Nein. Возьми <code>&lt;</code>, а не <code>&lt;=</code>.",
@@ -98,7 +96,6 @@
  "Die Farbe stimmt nicht. Prüfe die Vorlage.": "Цвет неправильный. Проверь стиль.",
  "Noch nicht ganz. Prüfe Bedingung und Zahl.": "Ещё не совсем. Проверь условие и число.",
  "Das /100 ist zu viel. In B2 steht schon 0,2.": "/100 здесь лишнее. В B2 уже стоит 0,2.",
- "Plus rechnet 20 % dazu, nicht davon.": "Плюс прибавляет 20 %, а не вычитает.",
  "Ja käme nur, wenn in A5 Hund stünde.": "Ja было бы, только если бы в A5 стояло Hund.",
  "Die Formel ist richtig geschrieben. Text steht in Anführungszeichen.": "Формула написана правильно. Текст стоит в кавычках.",
  "Bei > zählt 50 nicht mit. Wer genau 50 hat, fällt heraus.": "С &gt; число 50 не считается. Кто набрал ровно 50, выпадает.",
@@ -157,5 +154,8 @@
  "Preis mal Prozentsatz: 50 € · 20 % = 10 €. Kein /100.": "Цена умножить на процент: 50 € · 20 % = 10 €. Без /100.",
  "Tipp: =A2*{}%": "Подсказка: <code>=A2*{}%</code>",
  "Rabatt in € = Preis mal Prozentsatz: =A2*{}%. Kein /100.": "Скидка в € = цена умножить на процент: <code>=A2*{}%</code>. Без /100.",
- "Auch für die Probe: Ratgeber Fehlerdetektiv · Ratgeber Prozentrechnung · Ratgeber Bedingte Formatierung": "Также для контрольной: <a href=\"fehler-ratgeber.pdf\">Ratgeber Fehlerdetektiv</a> · <a href=\"prozent-ratgeber.pdf\">Ratgeber Prozentrechnung</a> · <a href=\"bedingt-ratgeber.pdf\">Ratgeber Bedingte Formatierung</a>"
+ "Auch für die Probe: Ratgeber Fehlerdetektiv · Ratgeber Prozentrechnung · Ratgeber Bedingte Formatierung": "Также для контрольной: <a href=\"fehler-ratgeber.pdf\">Ratgeber Fehlerdetektiv</a> · <a href=\"prozent-ratgeber.pdf\">Ratgeber Prozentrechnung</a> · <a href=\"bedingt-ratgeber.pdf\">Ratgeber Bedingte Formatierung</a>",
+ "In B2 steht für Calc 0,2. Plus rechnet nur 0,2 dazu.": "Для Calc в B2 стоит 0,2. Плюс прибавляет только 0,2.",
+ "Die Grenze für „bestanden“ steht in B1. Sie kann sich ändern. Welche Formel in C4 stimmt nach dem Ziehen und auch nach einer neuen Grenze?": "Граница для «bestanden» (сдал) стоит в B1. Она может измениться. Какая формула в C4 верна после протягивания и при новой границе?",
+ "Öffne dort den Ratgeber und mach das Labor noch einmal. Dann komm hierher zurück.": "Открой там Ratgeber (памятку) и ещё раз пройди лабораторию. Потом возвращайся сюда."
 }

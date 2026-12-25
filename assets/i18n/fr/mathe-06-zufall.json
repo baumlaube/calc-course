@@ -178,7 +178,6 @@
  "✔ Richtig! 1 von 6 brauchst du heute oft: So groß ist die Chance auf eine 6.": "✔ Juste ! Tu as souvent besoin de 1 sur 6 aujourd’hui : c’est la chance d’avoir un 6.",
  "In der Klasse sind 25 Jugendliche. 8 kommen mit dem Rad. Wie groß ist der Anteil? Schreib die Formel in B3.": "Dans la classe, il y a 25 jeunes. 8 viennent à vélo. Quelle est la proportion ? Écris la formule dans B3.",
  "8 geteilt durch 25 ist 0,32. Das sind 32 %. Der Teil steht vorn, das Ganze hinten.": "8 divisé par 25 donne 0,32. Ça fait 32 %. La partie est devant, le tout derrière.",
- "Welchen Anteil hat Rot? Schreib die Formel in C2 so, dass du sie nach unten ziehen kannst.": "Quelle est la proportion du rouge ? Écris la formule dans C2 de façon à pouvoir la <strong>tirer vers le bas</strong>.",
  "B2 wandert beim Ziehen mit. Die Summe in $B$5 bleibt fest.": "B2 se déplace quand tu tires. La somme dans <code>$B$5</code> reste fixe.",
  "Das ist die Hälfte.": "C’est la moitié.",
  "Das ist die Hälfte von der Hälfte.": "C’est la moitié de la moitié.",
@@ -192,5 +191,6 @@
  "gewürfelte Zahl": "Nombre obtenu",
  "gezinkter Würfel": "dé truqué",
  "normaler Würfel": "dé normal",
- "🧮 Die Mathe dahinter verstehen, im Mathekurs: Wahrscheinlichkeit · Mehrmals ziehen": "🧮 Comprends les maths qui se cachent derrière, dans le cours de maths (en allemand) : <a href=\"https://mathe.herrseibert.de/wahrscheinlichkeit/\">Probabilité</a> · <a href=\"https://mathe.herrseibert.de/mehrmals-ziehen/\">Tirer plusieurs fois de suite</a>"
+ "🧮 Die Mathe dahinter verstehen, im Mathekurs: Wahrscheinlichkeit · Mehrmals ziehen": "🧮 Comprends les maths qui se cachent derrière, dans le cours de maths (en allemand) : <a href=\"https://mathe.herrseibert.de/wahrscheinlichkeit/\">Probabilité</a> · <a href=\"https://mathe.herrseibert.de/mehrmals-ziehen/\">Tirer plusieurs fois de suite</a>",
+ "Welchen Anteil hat Rot? Die Summe steht in B5. Schreib die Formel in C2 so, dass du sie nach unten ziehen kannst.": "Quelle est la proportion du rouge ? La somme est en B5. Écris la formule dans C2 de façon à pouvoir la <strong>tirer vers le bas</strong>."
 }

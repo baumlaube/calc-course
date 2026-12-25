@@ -152,7 +152,6 @@
  "Nach dem Komma fehlt das Leerzeichen: \", \"": "بعد الفاصلة تنقص المسافة: ‏<code>\", \"</code>",
  "Das Komma fehlt: \", \"": "الفاصلة ناقصة: ‏<code>\", \"</code>",
  "Kleb drei Teile zusammen: Nachname, Komma mit Leerzeichen, Vorname.": "الصق ثلاثة أجزاء ببعضها: اسم العائلة، فاصلة مع مسافة، الاسم الأول.",
- "Das ist erst ein Buchstabe. Kleb den ersten Buchstaben vom Nachnamen dazu.": "هذا حرف واحد فقط حتى الآن. الصق معه الحرف الأول من اسم العائلة.",
  "Andersherum: zuerst der Buchstabe vom Vornamen.": "بالعكس: أولًا الحرف من الاسم الأول.",
  "Nimm zweimal LINKS und kleb die Buchstaben zusammen: =LINKS(B1;1)&LINKS(…;1)": "خذ ‏LINKS مرتين والصق الحرفين ببعضهما: ‏<code>=LINKS(B1;1)&amp;LINKS(…;1)</code>",
  "Ein Teil ist noch groß geschrieben. Pack beide Namen in die Klammer von KLEIN.": "جزء ما زال بحروف كبيرة. ضع الاسمين كليهما داخل قوس ‏KLEIN.",
@@ -166,6 +165,7 @@
  "So bliebe es nur mit $.": "سيبقى هكذا فقط مع ‏<code>$</code>.",
  "Rechne in B5 die Summe von B2 bis B4 mit einer Funktion.": "احسب في ‏B5 مجموع ‏B2 حتى ‏B4 بدالة.",
  "=SUMME(B2:B4) – Name der Funktion, dann die Klammer. So schreibst du heute auch LINKS und KLEIN.": "<code>=SUMME(B2:B4)</code> – اسم الدالة، ثم القوس. هكذا تكتب اليوم أيضًا ‏LINKS و‏KLEIN.",
- "Mit genau 16 darf man auch helfen. Nimm >=.": "بعمر ‏16 بالضبط يُسمح بالمساعدة أيضًا. خذ ‏<code>&gt;=</code>.",
- "Schild": "البطاقة"
+ "Schild": "البطاقة",
+ "Das ist erst ein Buchstabe. Du brauchst zwei: vom Vornamen und vom Nachnamen.": "هذا حرف واحد فقط حتى الآن. تحتاج حرفين: من الاسم الأول ومن اسم العائلة.",
+ "Mit genau 16 darf man auch helfen. Prüf dein Zeichen: Was passiert bei 16?": "بعمر ‏16 بالضبط يُسمح بالمساعدة أيضًا. افحص علامتك: ماذا يحدث عند ‏16؟"
 }

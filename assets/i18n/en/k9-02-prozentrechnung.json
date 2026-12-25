@@ -87,7 +87,6 @@
  "20 % = 20 : 100 = 0,2. Das %-Format zeigt nur 20 % an.": "20 % = 20 : 100 = 0,2. The % format only shows 20 %.",
  "Die Jacke kostet 50 €, Rabatt 20 %. Was zeigt =B5*$B$2/100?": "The jacket costs 50 €, discount 20 %. What does <code>=B5*$B$2/100</code> show?",
  "Das /100 ist zu viel: 50 · 0,2 : 100 = 0,10 €.": "The /100 is too much: 50 · 0,2 : 100 = 0,10 €.",
- "Rabatt steht in C5, Preis in B5. Welche Formel ergibt den neuen Preis?": "The discount is in C5, the price in B5. Which formula gives the new price?",
  "Neuer Preis = Preis minus Rabatt.": "New price = price minus discount.",
  "Wie tippst du 30 % richtig in eine Zelle?": "How do you type 30 % correctly into a cell?",
  "Mit %-Zeichen ist es für Calc die Zahl 0,3. Ein Wort macht alles zu Text.": "With the % sign, it is the number 0,3 for Calc. A word turns everything into text.",
@@ -109,5 +108,9 @@
  "Das ist nur die Steuer: 9,50 €. Der Netto-Preis fehlt noch.": "That is only the tax: 9,50 €. The net price is still missing.",
  "C5 ist 19 % = 0,19. Du addierst also nur 0,19 €.": "C5 is 19 % = 0,19. So you only add 0,19 €.",
  "=B5-C5 → {} − {} = {}.Neuer Preis = Preis minus Rabatt.": "<code>=B5-C5</code> → {} − {} = <strong>{}</strong>.<br>New price = price minus discount.",
- "🧮 Die Mathe dahinter verstehen, im Mathekurs: Die drei Prozentaufgaben": "🧮 Understand the maths behind it in the maths course (in German): <a href=\"https://mathe.herrseibert.de/prozent/\">The three percentage problems</a>"
+ "🧮 Die Mathe dahinter verstehen, im Mathekurs: Die drei Prozentaufgaben": "🧮 Understand the maths behind it in the maths course (in German): <a href=\"https://mathe.herrseibert.de/prozent/\">The three percentage problems</a>",
+ "Der Rabatt in € steht in C5, der Preis in B5. Welche Formel ergibt den neuen Preis?": "The discount in € is in C5, the price in B5. Which formula gives the new price?",
+ "In C2 steht jetzt {}. Klick auf % Als Prozent formatieren.": "C2 now shows <strong>{}</strong>. Click <strong>% Als Prozent formatieren</strong> (format as percent).",
+ "🏆 Genau! Erst rechnen, dann formatieren: Aus 0,4 wird 40 %. Experiment geschafft.": "🏆 Exactly! First calculate, then format: 0,4 becomes 40 %. Experiment done.",
+ "Spalte C stimmt. Klick D6 an: Preis und Rabatt müssen aus Zeile 6 kommen. Schreib in D5 =B5-C5 und füll noch einmal aus.": "Column C is right. Click D6: price and discount must come from row 6. Write <code>=B5-C5</code> in D5 and fill down again."
 }

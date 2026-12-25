@@ -116,7 +116,6 @@
  "Ohne /100! 9,3 % ist für Calc schon 0,093.": "بدون ‏/100! ‏9,3 % هي بالنسبة لـ ‏Calc أصلًا ‏0,093.",
  "In C5 steht =B2*B5. Du ziehst C5 nach unten. Was steht in C6?": "في ‏C5 يوجد ‏<code>=B2*B5</code>. تسحب ‏C5 إلى الأسفل. ماذا يوجد في ‏C6؟",
  "Ohne $ rutscht beides eine Zeile nach unten. Das Brutto ist weg.": "بدون ‏$ ينزلق الاثنان صفًا واحدًا إلى الأسفل. الـ ‏Brutto ضاع.",
- "Das gibt es nur mit $ vor dem B und vor der 2.": "هذا يحدث فقط مع ‏$ قبل الـ ‏B وقبل الـ ‏2.",
  "Alle Abzüge zusammen stehen in B9: 21,15 %. Das Brutto steht in B2. Welche Formel gibt direkt das Netto?": "كل الاقتطاعات معًا في ‏B9: ‏21,15 %. الـ ‏Brutto في ‏B2. أيّ صيغة تعطي الـ ‏Netto مباشرة؟",
  "1 steht für 100 %. 100 % − 21,15 % = 78,85 % bleiben.": "الـ ‏1 تعني ‏100 %. ‏100 % − ‏21,15 % = ‏78,85 % تبقى.",
  "Dann ziehst du nur 0,21 € ab. Rechne erst 1 − Satz, dann mal Brutto.": "عندها تقتطع ‏0,21 € فقط. احسب أولًا ‏1 − النسبة، ثم اضرب في الـ ‏Brutto.",
@@ -190,5 +189,6 @@
  "Ohne /100! 20 % ist für Calc schon 0,2.": "بدون ‏/100! ‏20 % هي بالنسبة لـ ‏Calc أصلًا ‏0,2.",
  "Lohnzettel {} von {}": "كشف الراتب {} من {}",
  "Nächster Lohnzettel ▶": "كشف الراتب التالي ▶",
- "✔ Alles stimmt": "✔ كل شيء صحيح"
+ "✔ Alles stimmt": "✔ كل شيء صحيح",
+ "Auch B2 rutscht mit. Fest bleibt es nur mit $: =$B$2*B5.": "‏B2 أيضًا تنزلق معها. تبقى ثابتة فقط مع ⁦$⁩: ‏<code>=$B$2*B5</code>."
 }

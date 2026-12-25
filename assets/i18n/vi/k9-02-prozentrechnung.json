@@ -87,7 +87,6 @@
  "20 % = 20 : 100 = 0,2. Das %-Format zeigt nur 20 % an.": "20 % = 20 : 100 = 0,2. Định dạng % chỉ hiện 20 %.",
  "Die Jacke kostet 50 €, Rabatt 20 %. Was zeigt =B5*$B$2/100?": "Áo khoác giá 50 €, giảm 20 %. <code>=B5*$B$2/100</code> hiện gì?",
  "Das /100 ist zu viel: 50 · 0,2 : 100 = 0,10 €.": "/100 là thừa: 50 · 0,2 : 100 = 0,10 €.",
- "Rabatt steht in C5, Preis in B5. Welche Formel ergibt den neuen Preis?": "Tiền giảm ở C5, giá ở B5. Công thức nào cho ra giá mới?",
  "Neuer Preis = Preis minus Rabatt.": "Giá mới = giá trừ tiền giảm.",
  "Wie tippst du 30 % richtig in eine Zelle?": "Gõ 30 % vào ô thế nào cho đúng?",
  "Mit %-Zeichen ist es für Calc die Zahl 0,3. Ein Wort macht alles zu Text.": "Có dấu % thì với Calc đó là số 0,3. Một chữ làm mọi thứ thành văn bản.",
@@ -109,5 +108,9 @@
  "Das ist nur die Steuer: 9,50 €. Der Netto-Preis fehlt noch.": "Đó chỉ là tiền thuế: 9,50 €. Còn thiếu giá netto.",
  "C5 ist 19 % = 0,19. Du addierst also nur 0,19 €.": "C5 là 19 % = 0,19. Vậy bạn chỉ cộng thêm 0,19 €.",
  "=B5-C5 → {} − {} = {}.Neuer Preis = Preis minus Rabatt.": "<code>=B5-C5</code> → {} − {} = <strong>{}</strong>.<br>Giá mới = giá trừ tiền giảm.",
- "🧮 Die Mathe dahinter verstehen, im Mathekurs: Die drei Prozentaufgaben": "🧮 Hiểu phần toán đằng sau, trong khóa học toán (bằng tiếng Đức): <a href=\"https://mathe.herrseibert.de/prozent/\">Ba dạng bài phần trăm</a>"
+ "🧮 Die Mathe dahinter verstehen, im Mathekurs: Die drei Prozentaufgaben": "🧮 Hiểu phần toán đằng sau, trong khóa học toán (bằng tiếng Đức): <a href=\"https://mathe.herrseibert.de/prozent/\">Ba dạng bài phần trăm</a>",
+ "Der Rabatt in € steht in C5, der Preis in B5. Welche Formel ergibt den neuen Preis?": "Tiền giảm (bằng €) nằm ở C5, giá ở B5. Công thức nào cho ra giá mới?",
+ "In C2 steht jetzt {}. Klick auf % Als Prozent formatieren.": "Trong C2 bây giờ là <strong>{}</strong>. Hãy bấm <strong>% Als Prozent formatieren</strong> (định dạng phần trăm).",
+ "🏆 Genau! Erst rechnen, dann formatieren: Aus 0,4 wird 40 %. Experiment geschafft.": "🏆 Chính xác! Tính trước, định dạng sau: 0,4 thành 40 %. Thí nghiệm hoàn thành.",
+ "Spalte C stimmt. Klick D6 an: Preis und Rabatt müssen aus Zeile 6 kommen. Schreib in D5 =B5-C5 und füll noch einmal aus.": "Cột C đúng. Bấm vào D6: giá và tiền giảm phải lấy từ hàng 6. Hãy viết vào D5 <code>=B5-C5</code> rồi điền xuống lại một lần nữa."
 }

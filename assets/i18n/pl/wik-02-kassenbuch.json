@@ -133,7 +133,6 @@
  "ein Minus": "minus",
  "Leer lassen. Calc rechnet mit 0 weiter.": "Zostaw puste. Calc liczy dalej z 0.",
  "Mit Text kann Calc nicht rechnen: #WERT!.": "Z tekstem Calc nie umie liczyć: #WERT!.",
- "Ein Minus wäre ein falscher Betrag.": "Minus byłby złą kwotą.",
  "Mia hat den Bestand im Kopf gerechnet und als Zahl getippt. Was ist das Problem?": "Mia policzyła stan w głowie i wpisała jako liczbę. Jaki jest problem?",
  "Ändert sich oben ein Betrag, bleibt die Zahl falsch.": "Gdy wyżej zmieni się kwota, liczba zostaje błędna.",
  "Calc kann getippte Zahlen nicht lesen.": "Calc nie umie czytać wpisanych liczb.",
@@ -161,5 +160,6 @@
  "In der Zelle steht 1234,5. Du klickst auf „Als Währung formatieren“. Was zeigt Calc?": "W komórce jest 1234,5. Klikasz „Als Währung formatieren“. Co pokazuje Calc?",
  "Zwei Nachkommastellen, Tausenderpunkt und € – mit einem Klick.": "Dwa miejsca po przecinku, kropka tysięcy i € – jednym kliknięciem.",
  "Die Währung bringt auch den Tausenderpunkt und zwei Nachkommastellen.": "Waluta daje też kropkę tysięcy i dwa miejsca po przecinku.",
- "Geld bekommt zwei Nachkommastellen – gerundet wird nicht.": "Pieniądze dostają dwa miejsca po przecinku – nic się nie zaokrągla."
+ "Geld bekommt zwei Nachkommastellen – gerundet wird nicht.": "Pieniądze dostają dwa miejsca po przecinku – nic się nie zaokrągla.",
+ "Ein Minus allein ist für Calc Text. Dann zeigt der Bestand #WERT!.": "Sam minus to dla Calc tekst. Wtedy stan pokazuje #WERT!."
 }

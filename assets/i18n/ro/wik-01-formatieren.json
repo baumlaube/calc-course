@@ -164,7 +164,6 @@
  "{} ist kein Geld – kein €.": "{} nu e bani – fără €.",
  "{} zeigt noch alle Nachkommastellen. Tipp: erst Als Dezimalzahl formatieren (zwei Stellen), dann einmal Dezimalstelle entfernen.": "{} încă arată toate zecimalele. Sfat: întâi Als Dezimalzahl formatieren (două zecimale), apoi o dată Dezimalstelle entfernen.",
  "{}: genau eine Nachkommastelle – jetzt sind es {}.": "{}: exact o zecimală – acum sunt {}.",
- "{}: Halbe Brezeln gibt es nicht – keine Nachkommastellen.": "{}: jumătăți de covrigi nu există – fără zecimale.",
  "{}: Der Tausenderpunkt fehlt – Tausendertrennzeichen.": "{}: lipsește punctul de mii – Tausendertrennzeichen.",
  "{}: Die Kopfzeile ist fett.": "{}: rândul de titlu e aldin.",
  "{}: Die Summe ist fett.": "{}: suma e aldin.",
@@ -188,5 +187,6 @@
  "Von vorn": "De la capăt",
  "Nächste Liste ▶": "Lista următoare ▶",
  "Liste {} von {}": "Lista {} din {}",
- "Kurzvideo: Formatieren wie im Büro in Calc": "<strong>Video scurt:</strong> Formatare ca la birou în Calc"
+ "Kurzvideo: Formatieren wie im Büro in Calc": "<strong>Video scurt:</strong> Formatare ca la birou în Calc",
+ "{}: Hier zählst du ganze Dinge – keine Nachkommastellen.": "{}: aici numeri lucruri întregi – fără zecimale."
 }

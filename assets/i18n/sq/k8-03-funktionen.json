@@ -88,7 +88,6 @@
  "In {} steht Text, keine Formel. Eine Formel beginnt mit =: ={}(B2:B6)": "Në {} ka tekst, jo formulë. Një formulë fillon me <code>=</code>: <code>={}(B2:B6)</code>",
  "In {} steht eine getippte Zahl. Lass Calc rechnen: ={}(B2:B6)": "Në {} ka një numër të shkruar. Lëre Calc të llogarisë: <code>={}(B2:B6)</code>",
  "Das stimmt, aber es geht kürzer: =SUMME(B2:B6). Stell dir 365 Tage vor!": "Është saktë, por mund të jetë më e shkurtër: <code>=SUMME(B2:B6)</code>. Imagjino 365 ditë!",
- "Mit ; nimmt Calc nur die einzelnen Zellen, also nur B2 und B6. Für „bis“ brauchst du den Doppelpunkt: B2:B6.": "Me <code>;</code> Calc merr vetëm qelizat e veçanta – vetëm B2 dhe B6. Për „deri te” të duhen dy pikat: <code>B2:B6</code>.",
  "{} stimmt noch nicht. Hast du alle Tage von B2 bis B6 markiert?": "{} nuk është ende saktë. I zgjodhe të gjitha ditët nga <strong>B2 te B6</strong>?",
  "✔ Alle vier richtig! Bonus: Am Mittwoch warst du doch fleißiger. Ändere B4 auf 9000. Was passiert?": "✔ Të katra saktë! <strong>Bonus:</strong> Të mërkurën ece më shumë në fakt. Ndrysho B4 në 9000. Çfarë ndodh?",
  "💡 Du kennst das schon: =B2+B3+B4+B5+B6 zählt fünf Tage zusammen. Aber was ist bei 365 Tagen? Dafür gibt es Funktionen.": "💡 <strong>Këtë e di tashmë:</strong> <code>=B2+B3+B4+B5+B6</code> mbledh pesë ditë. Po 365 ditë? Për këtë ekzistojnë <strong>funksionet</strong>.",
@@ -132,5 +131,9 @@
  "Calc zeigt #NAME?? Dann kennt Calc den Namen nicht – meist ein Tippfehler, z. B. =SUMM(…) statt =SUMME(…).": "Calc tregon <code>#NAME?</code>? Atëherë Calc nuk e njeh emrin – zakonisht gabim shkrimi, p.sh. <code>=SUMM(…)</code> në vend të <code>=SUMME(…)</code>.",
  "{} zeigt #NAME?: Diesen Namen kennt Calc nicht – ein Tippfehler. Die Funktion heißt {}.": "{} tregon <strong>#NAME?</strong>: Calc nuk e njeh këtë emër – gabim shkrimi. Funksioni quhet <code>{}</code>.",
  "ODS Üben: Wie ist die Probe ausgefallen?k8-03-funktionen-mehr-notenspiegel.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: Si doli provimi?</strong><small>k8-03-funktionen-mehr-notenspiegel.ods</small></span>",
- "Heute neu: Abschnitt ③ Funktionen. Jetzt ist dein Ratgeber komplett.": "<strong>E re sot: pjesa ③ Funktionen (funksionet).</strong> Tani udhëzuesi yt është i plotë."
+ "Heute neu: Abschnitt ③ Funktionen. Jetzt ist dein Ratgeber komplett.": "<strong>E re sot: pjesa ③ Funktionen (funksionet).</strong> Tani udhëzuesi yt është i plotë.",
+ "Das stimmt, aber es geht kürzer: mit dem Doppelpunkt. B2:B6 heißt: B2 bis B6.": "Kjo është e saktë, por bëhet më shkurt: me dy pikat. <code>B2:B6</code> do të thotë: B2 deri B6.",
+ "Mit ; nimmt Calc nur die Zellen, die du aufschreibst. Für „bis“ brauchst du den Doppelpunkt: B2:B6.": "Me <code>;</code> Calc merr vetëm qelizat që shkruan ti. Për „bis“ (deri) të duhen dy pikat: <code>B2:B6</code>.",
+ "{} zeigt Fehler:522: Deine Formel zählt ihre eigene Zelle mit. Nimm nur B2 bis B6.": "{} tregon <strong>Fehler:522</strong>: Formula jote numëron edhe qelizën e saj. Merr vetëm B2 deri B6.",
+ "Das Ergebnis passt nur zufällig. Nimm in {} genau die fünf Tage: B2:B6.": "Rezultati përshtatet vetëm rastësisht. Merr në {} saktësisht pesë ditët: <code>B2:B6</code>."
 }

@@ -116,7 +116,6 @@
  "Ohne /100! 9,3 % ist für Calc schon 0,093.": "Bez /100! 9,3 % to dla Calc już 0,093.",
  "In C5 steht =B2*B5. Du ziehst C5 nach unten. Was steht in C6?": "W C5 jest <code>=B2*B5</code>. Przeciągasz C5 w dół. Co jest w C6?",
  "Ohne $ rutscht beides eine Zeile nach unten. Das Brutto ist weg.": "Bez $ oba przesuwają się o jeden wiersz w dół. Brutto znika.",
- "Das gibt es nur mit $ vor dem B und vor der 2.": "To jest tylko z $ przed B i przed 2.",
  "Alle Abzüge zusammen stehen in B9: 21,15 %. Das Brutto steht in B2. Welche Formel gibt direkt das Netto?": "Wszystkie potrącenia razem są w B9: 21,15 %. Brutto jest w B2. Która formuła daje od razu netto?",
  "1 steht für 100 %. 100 % − 21,15 % = 78,85 % bleiben.": "1 oznacza 100 %. 100 % − 21,15 % = 78,85 % zostaje.",
  "Dann ziehst du nur 0,21 € ab. Rechne erst 1 − Satz, dann mal Brutto.": "Wtedy odejmujesz tylko 0,21 €. Najpierw policz 1 − stawka, potem pomnóż przez brutto.",
@@ -190,5 +189,6 @@
  "Ohne /100! 20 % ist für Calc schon 0,2.": "Bez /100! 20 % to dla Calc już 0,2.",
  "Lohnzettel {} von {}": "Pasek wypłaty {} z {}",
  "Nächster Lohnzettel ▶": "Następny pasek wypłaty ▶",
- "✔ Alles stimmt": "✔ Wszystko się zgadza"
+ "✔ Alles stimmt": "✔ Wszystko się zgadza",
+ "Auch B2 rutscht mit. Fest bleibt es nur mit $: =$B$2*B5.": "B2 też się przesuwa. Stałe zostaje tylko z $: <code>=$B$2*B5</code>."
 }

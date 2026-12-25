@@ -94,8 +94,6 @@
  "Calc zählt die Tage. Darum kann man mit einem Datum rechnen.": "Calc считает дни. Поэтому с датой можно считать.",
  "Mit Text könnte Calc nicht rechnen.": "С текстом Calc не смог бы считать.",
  "Eine Formel fängt immer mit = an.": "Формула всегда начинается с =.",
- "In B1 steht =HEUTE(). Du öffnest die Datei morgen wieder. Was zeigt B1?": "В B1 стоит <code>=HEUTE()</code>. Ты завтра снова открываешь файл. Что показывает B1?",
- "das Datum von morgen": "завтрашнюю дату",
  "das Datum von heute": "сегодняшнюю дату",
  "nichts": "ничего",
  "HEUTE() nimmt immer den Tag, an dem die Datei offen ist.": "HEUTE() всегда берёт тот день, когда файл открыт.",
@@ -179,8 +177,12 @@
  "Mit = gehört die 12 selbst dazu. Ohne = beginnt es erst bei 13.": "Со знаком = само 12 тоже входит. Без = начинается только с 13.",
  "12 ist nicht größer als 12. Deniz müsste draußen bleiben.": "12 не больше 12. Deniz пришлось бы остаться снаружи.",
  "Das fragt nach allen, die jünger als 12 sind.": "Это спрашивает обо всех, кто младше 12.",
- "Bei genau 0 € ist das Konto noch nicht im Minus. Nimm < ohne =.": "При ровно 0 € счёт ещё не в минусе. Возьми <code>&lt;</code> без =.",
  "letzter Tag": "последний день",
  "Kurzvideo: Mit Datum rechnen in Calc": "<strong>Короткое видео:</strong> Считать с датами в Calc",
- "Im Video siehst du eine neuere Version von Calc. Dort heißt das Format „Dezimalzahl“. In der Schule heißt es „Zahl“.": "В видео ты видишь более новую версию Calc. Там формат называется „Dezimalzahl“ (десятичное число). В школе он называется „Zahl“ (число)."
+ "Im Video siehst du eine neuere Version von Calc. Dort heißt das Format „Dezimalzahl“. In der Schule heißt es „Zahl“.": "В видео ты видишь более новую версию Calc. Там формат называется „Dezimalzahl“ (десятичное число). В школе он называется „Zahl“ (число).",
+ "Am 10. Mai tippst du in B1 =HEUTE(). Am 11. Mai öffnest du die Datei wieder. Was zeigt B1?": "10 мая ты вводишь в B1 <code>=HEUTE()</code>. 11 мая ты снова открываешь файл. Что показывает B1?",
+ "den 11. Mai": "11 мая",
+ "den 10. Mai": "10 мая",
+ "Eine Zelle in deiner Formel enthält Text. Der Termin steht in Spalte B, heute steht in B1.": "Одна ячейка в твоей формуле содержит текст. Срок стоит в столбце B, сегодняшняя дата – в B1.",
+ "Bei genau 0 € ist das Konto noch nicht im Minus. Prüf dein Zeichen: Was passiert bei 0?": "При ровно 0 € счёт ещё не в минусе. Проверь свой знак: что будет при 0?"
 }

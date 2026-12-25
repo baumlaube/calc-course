@@ -94,8 +94,6 @@
  "Calc zählt die Tage. Darum kann man mit einem Datum rechnen.": "Calc numără zilele. De aceea poți calcula cu o dată.",
  "Mit Text könnte Calc nicht rechnen.": "Cu text, Calc n-ar putea calcula.",
  "Eine Formel fängt immer mit = an.": "O formulă începe mereu cu =.",
- "In B1 steht =HEUTE(). Du öffnest die Datei morgen wieder. Was zeigt B1?": "În B1 stă <code>=HEUTE()</code>. Deschizi fișierul din nou mâine. Ce arată B1?",
- "das Datum von morgen": "data de mâine",
  "das Datum von heute": "data de azi",
  "nichts": "nimic",
  "HEUTE() nimmt immer den Tag, an dem die Datei offen ist.": "HEUTE() ia mereu ziua în care fișierul e deschis.",
@@ -179,8 +177,12 @@
  "Mit = gehört die 12 selbst dazu. Ohne = beginnt es erst bei 13.": "Cu =, 12 face parte și el. Fără = începe abia de la 13.",
  "12 ist nicht größer als 12. Deniz müsste draußen bleiben.": "12 nu e mai mare decât 12. Deniz ar trebui să rămână afară.",
  "Das fragt nach allen, die jünger als 12 sind.": "Asta întreabă de toți cei mai tineri de 12.",
- "Bei genau 0 € ist das Konto noch nicht im Minus. Nimm < ohne =.": "La exact 0 € contul încă nu e pe minus. Folosește <code>&lt;</code> fără =.",
  "letzter Tag": "ultima zi",
  "Kurzvideo: Mit Datum rechnen in Calc": "<strong>Video scurt:</strong> Calcule cu date în Calc",
- "Im Video siehst du eine neuere Version von Calc. Dort heißt das Format „Dezimalzahl“. In der Schule heißt es „Zahl“.": "În video vezi o versiune mai nouă de Calc. Acolo formatul se numește „Dezimalzahl“ (număr zecimal). La școală se numește „Zahl“ (număr)."
+ "Im Video siehst du eine neuere Version von Calc. Dort heißt das Format „Dezimalzahl“. In der Schule heißt es „Zahl“.": "În video vezi o versiune mai nouă de Calc. Acolo formatul se numește „Dezimalzahl“ (număr zecimal). La școală se numește „Zahl“ (număr).",
+ "Am 10. Mai tippst du in B1 =HEUTE(). Am 11. Mai öffnest du die Datei wieder. Was zeigt B1?": "Pe 10 mai scrii în B1 <code>=HEUTE()</code>. Pe 11 mai deschizi din nou fișierul. Ce arată B1?",
+ "den 11. Mai": "11 mai",
+ "den 10. Mai": "10 mai",
+ "Eine Zelle in deiner Formel enthält Text. Der Termin steht in Spalte B, heute steht in B1.": "O celulă din formula ta conține text. Termenul e în coloana B, data de azi e în B1.",
+ "Bei genau 0 € ist das Konto noch nicht im Minus. Prüf dein Zeichen: Was passiert bei 0?": "La exact 0 € contul încă nu e pe minus. Verifică semnul: ce se întâmplă la 0?"
 }

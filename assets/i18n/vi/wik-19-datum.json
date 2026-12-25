@@ -94,8 +94,6 @@
  "Calc zählt die Tage. Darum kann man mit einem Datum rechnen.": "Calc đếm các ngày. Vì vậy có thể tính với ngày tháng.",
  "Mit Text könnte Calc nicht rechnen.": "Với chữ thì Calc không tính được.",
  "Eine Formel fängt immer mit = an.": "Công thức luôn bắt đầu bằng =.",
- "In B1 steht =HEUTE(). Du öffnest die Datei morgen wieder. Was zeigt B1?": "Ở B1 có <code>=HEUTE()</code>. Ngày mai bạn mở lại tệp. B1 hiện gì?",
- "das Datum von morgen": "ngày của ngày mai",
  "das Datum von heute": "ngày của hôm nay",
  "nichts": "không có gì",
  "HEUTE() nimmt immer den Tag, an dem die Datei offen ist.": "HEUTE() luôn lấy ngày mà tệp đang mở.",
@@ -179,8 +177,12 @@
  "Mit = gehört die 12 selbst dazu. Ohne = beginnt es erst bei 13.": "Với = thì chính số 12 cũng được tính. Không có = thì chỉ bắt đầu từ 13.",
  "12 ist nicht größer als 12. Deniz müsste draußen bleiben.": "12 không lớn hơn 12. Deniz sẽ phải ở ngoài.",
  "Das fragt nach allen, die jünger als 12 sind.": "Câu này hỏi tất cả những ai dưới 12 tuổi.",
- "Bei genau 0 € ist das Konto noch nicht im Minus. Nimm < ohne =.": "Với đúng 0 € thì tài khoản chưa bị âm. Hãy dùng <code>&lt;</code> không có =.",
  "letzter Tag": "ngày cuối cùng",
  "Kurzvideo: Mit Datum rechnen in Calc": "<strong>Video ngắn:</strong> Tính toán với ngày tháng trong Calc",
- "Im Video siehst du eine neuere Version von Calc. Dort heißt das Format „Dezimalzahl“. In der Schule heißt es „Zahl“.": "Trong video, bạn thấy một phiên bản Calc mới hơn. Ở đó định dạng tên là „Dezimalzahl“ (số thập phân). Ở trường, nó tên là „Zahl“ (số)."
+ "Im Video siehst du eine neuere Version von Calc. Dort heißt das Format „Dezimalzahl“. In der Schule heißt es „Zahl“.": "Trong video, bạn thấy một phiên bản Calc mới hơn. Ở đó định dạng tên là „Dezimalzahl“ (số thập phân). Ở trường, nó tên là „Zahl“ (số).",
+ "Am 10. Mai tippst du in B1 =HEUTE(). Am 11. Mai öffnest du die Datei wieder. Was zeigt B1?": "Ngày 10 tháng 5, bạn gõ <code>=HEUTE()</code> vào B1. Ngày 11 tháng 5, bạn mở lại tệp. B1 hiện gì?",
+ "den 11. Mai": "ngày 11 tháng 5",
+ "den 10. Mai": "ngày 10 tháng 5",
+ "Eine Zelle in deiner Formel enthält Text. Der Termin steht in Spalte B, heute steht in B1.": "Một ô trong công thức của bạn có chứa chữ. Ngày hẹn nằm ở cột B, ngày hôm nay nằm ở B1.",
+ "Bei genau 0 € ist das Konto noch nicht im Minus. Prüf dein Zeichen: Was passiert bei 0?": "Với đúng 0 € thì tài khoản chưa bị âm. Hãy kiểm tra dấu so sánh của bạn: Điều gì xảy ra khi là 0?"
 }

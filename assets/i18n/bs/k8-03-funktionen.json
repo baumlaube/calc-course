@@ -86,7 +86,6 @@
  "In {} steht Text, keine Formel. Eine Formel beginnt mit =: ={}(B2:B6)": "U {} je tekst, a ne formula. Formula počinje sa <code>=</code>: <code>={}(B2:B6)</code>",
  "In {} steht eine getippte Zahl. Lass Calc rechnen: ={}(B2:B6)": "U {} stoji upisan broj. Neka Calc računa: <code>={}(B2:B6)</code>",
  "Das stimmt, aber es geht kürzer: =SUMME(B2:B6). Stell dir 365 Tage vor!": "To je tačno, ali može kraće: <code>=SUMME(B2:B6)</code>. Zamisli 365 dana!",
- "Mit ; nimmt Calc nur die einzelnen Zellen, also nur B2 und B6. Für „bis“ brauchst du den Doppelpunkt: B2:B6.": "Sa <code>;</code> Calc uzima samo pojedinačne ćelije, dakle samo B2 i B6. Za „do“ ti treba dvotačka: <code>B2:B6</code>.",
  "{} stimmt noch nicht. Hast du alle Tage von B2 bis B6 markiert?": "{} još nije tačno. Jesi li označio/la sve dane od <strong>B2 do B6</strong>?",
  "✔ Alle vier richtig! Bonus: Am Mittwoch warst du doch fleißiger. Ändere B4 auf 9000. Was passiert?": "✔ Sva četiri tačna! <strong>Bonus:</strong> U srijedu si ipak bio/la vrijedniji/a. Promijeni B4 na 9000. Šta se desi?",
  "💡 Du kennst das schon: =B2+B3+B4+B5+B6 zählt fünf Tage zusammen. Aber was ist bei 365 Tagen? Dafür gibt es Funktionen.": "💡 <strong>Ovo već znaš:</strong> <code>=B2+B3+B4+B5+B6</code> sabira pet dana. Ali šta je sa 365 dana? Za to postoje <strong>funkcije</strong>.",
@@ -130,5 +129,9 @@
  "Calc zeigt #NAME?? Dann kennt Calc den Namen nicht – meist ein Tippfehler, z. B. =SUMM(…) statt =SUMME(…).": "Calc pokazuje <code>#NAME?</code>? Onda Calc ne poznaje to ime – obično greška u pisanju, npr. <code>=SUMM(…)</code> umjesto <code>=SUMME(…)</code>.",
  "{} zeigt #NAME?: Diesen Namen kennt Calc nicht – ein Tippfehler. Die Funktion heißt {}.": "{} pokazuje <strong>#NAME?</strong>: Calc ne poznaje ovo ime – greška u pisanju. Funkcija se zove <code>{}</code>.",
  "ODS Üben: Wie ist die Probe ausgefallen?k8-03-funktionen-mehr-notenspiegel.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: kako je ispala provjera?</strong><small>k8-03-funktionen-mehr-notenspiegel.ods</small></span>",
- "Heute neu: Abschnitt ③ Funktionen. Jetzt ist dein Ratgeber komplett.": "<strong>Danas novo: dio ③ Funktionen (funkcije).</strong> Sada je tvoj vodič potpun."
+ "Heute neu: Abschnitt ③ Funktionen. Jetzt ist dein Ratgeber komplett.": "<strong>Danas novo: dio ③ Funktionen (funkcije).</strong> Sada je tvoj vodič potpun.",
+ "Das stimmt, aber es geht kürzer: mit dem Doppelpunkt. B2:B6 heißt: B2 bis B6.": "To je tačno, ali ide i kraće: s dvotačkom. <code>B2:B6</code> znači: B2 do B6.",
+ "Mit ; nimmt Calc nur die Zellen, die du aufschreibst. Für „bis“ brauchst du den Doppelpunkt: B2:B6.": "Sa <code>;</code> Calc uzima samo ćelije koje napišeš. Za „bis“ (do) ti treba dvotačka: <code>B2:B6</code>.",
+ "{} zeigt Fehler:522: Deine Formel zählt ihre eigene Zelle mit. Nimm nur B2 bis B6.": "{} pokazuje <strong>Fehler:522</strong>: tvoja formula broji i svoju vlastitu ćeliju. Uzmi samo B2 do B6.",
+ "Das Ergebnis passt nur zufällig. Nimm in {} genau die fünf Tage: B2:B6.": "Rezultat odgovara samo slučajno. U {} uzmi tačno pet dana: <code>B2:B6</code>."
 }

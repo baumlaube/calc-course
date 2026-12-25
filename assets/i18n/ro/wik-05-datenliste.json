@@ -64,7 +64,6 @@
  "Nichts, Writer überspringt sie": "Nimic, Writer îl sare",
  "Einen leeren Brief": "O scrisoare goală",
  "Jede Zeile wird ein Brief – auch eine leere.": "Fiecare rând devine o scrisoare – chiar și unul gol.",
- "In E1 steht „PLZ “ mit Leerzeichen am Ende. Wo siehst du das?": "În E1 scrie „PLZ “ cu spațiu la sfârșit. Unde vezi asta?",
  "In der Zelle": "În celulă",
  "In der Zelle sieht man es nicht. In der Eingabezeile steht der Cursor hinter dem Leerzeichen.": "În celulă nu se vede. În Eingabezeile (linia de introducere) cursorul stă după spațiu.",
  "Die Liste ist schon mit Writer verbunden. Darfst du „Vorname“ in „Name“ ändern?": "Lista e deja legată de Writer. Ai voie să schimbi „Vorname“ în „Name“?",
@@ -87,7 +86,6 @@
  "🏆 Alle 7 Fehler gefunden! Du bist ein echter Listen-Detektiv.": "🏆 Toate cele 7 greșeli găsite! Ești un adevărat detectiv de liste.",
  "Klick die Zelle an, in der Emres Nachname steht.": "Dă clic pe celula în care e Nachname (numele de familie) lui Emre.",
  "Spalte B, Zeile 3: B3.": "Coloana B, rândul 3: B3.",
- "Calc richtet Zahlen rechts aus und Text links. Was ist in dieser Tabelle Text?": "Calc aliniază numerele la dreapta și textul la stânga. Ce e text în acest tabel?",
  "nur Augsburg": "doar Augsburg",
  "nur 86150": "doar 86150",
  "beides": "amândouă",
@@ -111,5 +109,11 @@
  "Zum Vergleich – vorher: So sah die Liste am Anfang aus. Rot sind alle Fehler.": "<strong>Pentru comparație – înainte:</strong> Așa arăta lista la început. Toate greșelile sunt roșii.",
  "Und nachher: Kopfzeile in Zeile 1, keine Leerzeichen, kein ß, keine Lücken, überall dieselbe Schreibweise. So klappt der Seriendruck.": "<strong>Și după:</strong> rândul de antet în rândul 1, fără spații, fără ß, fără goluri, peste tot aceeași scriere. Așa merge Seriendruck (corespondența în serie).",
  "⇄ Vorher ▶": "⇄ Înainte ▶",
- "⇄ Nachher ▶": "⇄ După ▶"
+ "⇄ Nachher ▶": "⇄ După ▶",
+ "🔍 In dieser Liste stecken 7 Fehler. Klick die Zellen an, in denen ein Fehler steckt. Schau auch in die Eingabezeile! Ein Punkt · am Ende heißt dort: Da steht ein Leerzeichen.": "🔍 În această listă sunt <strong>7 greșeli</strong>. Dă clic pe celulele în care e o greșeală. Uită-te și în Eingabezeile (linia de introducere)! Un punct <code>·</code> la sfârșit înseamnă acolo: e un spațiu.",
+ "In E1 steht „PLZ “ mit Leerzeichen am Ende. Wie findest du es?": "În E1 scrie „PLZ “ cu spațiu la sfârșit. Cum găsești asta?",
+ "Die Zelle genau ansehen": "Te uiți atent la celulă",
+ "In die Eingabezeile klicken: Der Cursor steht nicht direkt hinter dem Z": "Dai clic în Eingabezeile (linia de introducere): cursorul nu stă imediat după Z",
+ "Calc zeigt eine Fehlermeldung": "Calc arată un mesaj de eroare",
+ "Calc richtet Zahlen rechts aus und Text links. Schau auf Zeile 2. Was ist dort Text?": "Calc aliniază numerele la dreapta și textul la stânga. Uită-te la rândul 2. Ce e text acolo?"
 }

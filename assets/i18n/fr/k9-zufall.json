@@ -19,7 +19,6 @@
  "Je öfter man würfelt, desto näher kommt jede Zahl an 1/6 ≈ 16,7 %.": "Plus tu lances souvent, plus chaque nombre se rapproche de 1/6 ≈ 16,7 %.",
  "So wäre es „gerecht“: jede Zahl 10-mal": "Ce serait « juste » : chaque nombre 10 fois",
  "60 Würfe – Versuch {}": "60 lancers – essai {}",
- "Diesmal kam die 6 {}-mal. Würfle nochmal – es ist fast nie genau 10!": "Cette fois, le 6 est sorti <strong>{} fois</strong>. Relance – ce n'est presque jamais exactement 10 !",
  "=ZUFALLSBEREICH(1;6) – eine ganze Zahl von 1 bis 6.": "<code>=ZUFALLSBEREICH(1;6)</code> – un nombre entier de 1 à 6.",
  "=ZUFALLSZAHL() – eine Kommazahl zwischen 0 und 1.": "<code>=ZUFALLSZAHL()</code> – un nombre décimal entre 0 et 1.",
  "=WENN(B3<0,5;\"Kopf\";\"Zahl\") – die Hälfte der Zahlen ist unter 0,5.": "<code>=WENN(B3&lt;0,5;\"Kopf\";\"Zahl\")</code> – la moitié des nombres est inférieure à 0,5.",
@@ -28,7 +27,6 @@
  "Würfle eine Zahl von 1 bis 6.": "Tire un nombre de 1 à 6.",
  "Wirf eine Münze: Kopf oder Zahl.": "Lance une pièce : Kopf ou Zahl (face ou pile).",
  "Dreh das Glücksrad: 1 bis 10.": "Fais tourner la roue : de 1 à 10.",
- "Feld 1 ist der Hauptgewinn, sonst „Niete“.": "La case 1 est le gros lot, sinon „Niete“ (perdu).",
  "🏆 Alle Spiele laufen! Klick auf eine Zelle und drück Enter – dann wird neu gewürfelt.": "🏆 Tous les jeux marchent ! Clique sur une cellule et appuie sur Entrée – tout est relancé.",
  "Ganze Zahlen von 1 bis 6.": "Des nombres entiers de 1 à 6.",
  "Was macht F9?": "Que fait <kbd>F9</kbd> ?",
@@ -47,5 +45,8 @@
  "60-mal": "60 fois",
  "Eine Zahl": "Un nombre",
  "Calc kann würfeln, eine Münze werfen und ein Glücksrad drehen. Damit baust du kleine Spiele. Und du probierst aus: Kommt die 6 bei 60 Würfen wirklich zehnmal?": "Calc sait lancer un dé, lancer une pièce et tourner une roue de la fortune. Avec ça, tu construis de petits jeux. Et tu testes : le 6 sort-il vraiment dix fois sur 60 lancers ?",
- "🎲 Neu würfeln (F9)": "🎲 Neu würfeln (relancer, F9)"
+ "🎲 Neu würfeln (F9)": "🎲 Neu würfeln (relancer, F9)",
+ "Schau auf B3. Bei 1 soll Hauptgewinn dastehen, sonst Niete.": "Regarde B3. Pour 1, il doit y avoir <strong>Hauptgewinn</strong> (gros lot), sinon <strong>Niete</strong> (perdu).",
+ "Immer eine Kommazahl": "Toujours un nombre à virgule",
+ "Diesmal kam die 6 {}-mal. Würfle nochmal: Mal sind es mehr als 10, mal weniger, manchmal genau 10.": "Cette fois, le 6 est sorti <strong>{} fois</strong>. Relance : parfois c'est plus que 10, parfois moins, parfois exactement 10."
 }

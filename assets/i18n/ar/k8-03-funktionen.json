@@ -88,7 +88,6 @@
  "In {} steht Text, keine Formel. Eine Formel beginnt mit =: ={}(B2:B6)": "في {} نص، وليس صيغة. الصيغة تبدأ بـ <code>=</code>: <code>={}(B2:B6)</code>",
  "In {} steht eine getippte Zahl. Lass Calc rechnen: ={}(B2:B6)": "في {} رقم مكتوب يدويًا. دع Calc يحسب: <code>={}(B2:B6)</code>",
  "Das stimmt, aber es geht kürzer: =SUMME(B2:B6). Stell dir 365 Tage vor!": "هذا صحيح، لكن توجد طريقة أقصر: <code>=SUMME(B2:B6)</code>. تخيّل 365 يومًا!",
- "Mit ; nimmt Calc nur die einzelnen Zellen, also nur B2 und B6. Für „bis“ brauchst du den Doppelpunkt: B2:B6.": "مع <code>;</code> يأخذ Calc الخلايا المفردة فقط – B2 وB6 فقط. لـ «إلى» تحتاج النقطتين: <code>B2:B6</code>.",
  "{} stimmt noch nicht. Hast du alle Tage von B2 bis B6 markiert?": "{} ليست صحيحة بعد. هل حدّدت كل الأيام من <strong>B2 إلى B6</strong>؟",
  "✔ Alle vier richtig! Bonus: Am Mittwoch warst du doch fleißiger. Ändere B4 auf 9000. Was passiert?": "✔ الأربع كلها صحيحة! <strong>إضافة:</strong> يوم الأربعاء مشيت أكثر في النهاية. غيّر B4 إلى 9000. ماذا يحدث؟",
  "💡 Du kennst das schon: =B2+B3+B4+B5+B6 zählt fünf Tage zusammen. Aber was ist bei 365 Tagen? Dafür gibt es Funktionen.": "💡 <strong>أنت تعرف هذا:</strong> <code>=B2+B3+B4+B5+B6</code> تجمع خمسة أيام. لكن ماذا عن 365 يومًا؟ لهذا توجد <strong>الدوال</strong>.",
@@ -132,5 +131,9 @@
  "Calc zeigt #NAME?? Dann kennt Calc den Namen nicht – meist ein Tippfehler, z. B. =SUMM(…) statt =SUMME(…).": "Calc يُظهر <code>#NAME?</code>؟ إذن Calc لا يعرف هذا الاسم – غالبًا خطأ في الكتابة، مثل <code>=SUMM(…)</code> بدل <code>=SUMME(…)</code>.",
  "{} zeigt #NAME?: Diesen Namen kennt Calc nicht – ein Tippfehler. Die Funktion heißt {}.": "{} تُظهر <strong>⁦#NAME?⁩</strong>: Calc لا يعرف هذا الاسم – خطأ في الكتابة. اسم الدالة <code>{}</code>.",
  "ODS Üben: Wie ist die Probe ausgefallen?k8-03-funktionen-mehr-notenspiegel.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: كيف كانت نتيجة الاختبار؟</strong><small>k8-03-funktionen-mehr-notenspiegel.ods</small></span>",
- "Heute neu: Abschnitt ③ Funktionen. Jetzt ist dein Ratgeber komplett.": "<strong>جديد اليوم: القسم ③ Funktionen (الدوال).</strong> الآن دليلك كامل."
+ "Heute neu: Abschnitt ③ Funktionen. Jetzt ist dein Ratgeber komplett.": "<strong>جديد اليوم: القسم ③ Funktionen (الدوال).</strong> الآن دليلك كامل.",
+ "Das stimmt, aber es geht kürzer: mit dem Doppelpunkt. B2:B6 heißt: B2 bis B6.": "هذا صحيح، لكن يمكن بشكل أقصر: بالنقطتين. ‏<code>B2:B6</code> تعني: ‏B2 إلى ‏B6.",
+ "Mit ; nimmt Calc nur die Zellen, die du aufschreibst. Für „bis“ brauchst du den Doppelpunkt: B2:B6.": "مع ‏<code>;</code> يأخذ ‏Calc فقط الخلايا التي تكتبها. لـ „bis“ (إلى) تحتاج النقطتين: ‏<code>B2:B6</code>.",
+ "{} zeigt Fehler:522: Deine Formel zählt ihre eigene Zelle mit. Nimm nur B2 bis B6.": "{} تُظهر <strong>⁦Fehler:522⁩</strong>: صيغتك تعدّ خليتها نفسها معها. خذ فقط ‏B2 إلى ‏B6.",
+ "Das Ergebnis passt nur zufällig. Nimm in {} genau die fünf Tage: B2:B6.": "النتيجة صحيحة بالصدفة فقط. خذ في {} الأيام الخمسة بالضبط: ‏<code>B2:B6</code>."
 }

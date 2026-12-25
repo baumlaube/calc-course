@@ -79,14 +79,11 @@
  "In D3 steht =B3*C3. Schau auf die farbigen Rahmen: Calc hat die Zeilennummern um 1 erhöht.": "D3'te <code>=B3*C3</code> var. Renkli çerçevelere bak: Calc <strong>satır numaralarını 1 artırdı</strong>.",
  "Darum rechnet D3 mit den Getränken: 2 × 8,00 € = 16,00 €. Klick auch D4 bis D6 an.": "Bu yüzden D3 içeceklerle hesaplar: 2 × 8,00 € = 16,00 €. D4'ten D6'ya kadar da tıkla.",
  "■ D2 nach unten ausfüllen (bis D6)": "■ D2'yi aşağı doldur (D6'ya kadar)",
- "In D7 hast du eine Zahl getippt. Lass Calc rechnen: =SUMME(D2:D6)": "D7'ye bir sayı yazdın. Calc hesaplasın: <code>=SUMME(D2:D6)</code>",
  "✔ Summe stimmt! Bonus: Ändere die Anzahl Pizza in B4 auf 8. Was passiert?": "✔ Toplam doğru! <strong>Bonus:</strong> B4'teki pizza sayısını 8 yap. Ne olur?",
  "Die Summe stimmt noch nicht. Tipp: =SUMME(D2:D6)": "Toplam henüz doğru değil. İpucu: <code>=SUMME(D2:D6)</code>",
  "Tippe in D2 eine Formel.": "D2'ye bir formül yaz.",
  "In D2 steht der Fehler {}. Prüfe die Schreibweise.": "D2 <strong>{}</strong> hatasını gösteriyor. Nasıl yazdığını kontrol et.",
  "D2 rechnet noch nicht richtig. Gesucht ist: Anzahl (B2) × Preis (C2).": "D2 henüz doğru hesaplamıyor. Gereken: adet (B2) × fiyat (C2).",
- "D2 zeigt 6,00 €. Jetzt füll aus: Zieh das kleine Quadrat unten rechts an D2 nach unten bis D6.": "D2 6,00 € gösteriyor. Şimdi doldur: D2'nin sağ altındaki küçük kareyi aşağı D6'ya kadar sürükle.",
- "Überall steht 6,00 €! In deiner Formel stehen feste Zahlen. Die zählen beim Ausfüllen nicht mit. Nimm die Zellen: =B2*C2.": "Her satır 6,00 € gösteriyor! Formülünde <strong>sabit sayılar</strong> var. Doldururken bunlar birlikte saymaz. Hücreleri kullan: <code>=B2*C2</code>.",
  "Ein Stück zu weit gezogen: Jetzt steht auch in D7 eine Formel. Da soll aber die Summe hin. Klick D7 an und tipp dort =SUMME(D2:D6).": "Biraz fazla sürükledin: Şimdi D7'de da bir formül var. Ama oraya toplam gelmeli. D7'ye tıkla ve oraya <code>=SUMME(D2:D6)</code> yaz.",
  "Noch nicht ganz unten. Leer sind noch: {}. Zieh von D2 aus bis D6.": "Henüz en alta gelmedin. Hâlâ boş: {}. D2'den D6'ya kadar sürükle.",
  "Du hast D2 geändert. Fülle noch einmal nach unten aus!": "D2'yi değiştirdin. Tekrar aşağı doldur!",
@@ -140,5 +137,9 @@
  "Handy": "Handy (cep telefonu)",
  "Kino": "Kino (sinema)",
  "Sparen": "Sparen (biriktirme)",
- "Summe": "Summe (toplam)"
+ "Summe": "Summe (toplam)",
+ "In {} steht keine Zahl. Damit kann Calc nicht rechnen. Tippe nur die Zahl, zum Beispiel 8.": "{} hücresinde sayı yok. Calc bununla hesap yapamaz. Sadece sayıyı yaz, örneğin <code>8</code>.",
+ "In D7 steht noch keine Formel. Eine Formel beginnt mit =: =SUMME(D2:D6)": "D7'de henüz formül yok. Formül <code>=</code> ile başlar: <code>=SUMME(D2:D6)</code>",
+ "D2 stimmt. Jetzt füll aus: Zieh das kleine Quadrat unten rechts an D2 nach unten bis D6.": "D2 doğru. Şimdi doldur: D2'nin sağ altındaki küçük kareyi aşağı D6'ya kadar sürükle.",
+ "In deiner Formel steht eine feste Zahl. Die ändert sich beim Ausfüllen nicht. Nimm nur Zellen: =B2*C2.": "Formülünde <strong>sabit bir sayı</strong> var. Doldururken bu değişmez. Sadece hücreleri kullan: <code>=B2*C2</code>."
 }

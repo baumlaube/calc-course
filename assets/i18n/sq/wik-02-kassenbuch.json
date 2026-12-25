@@ -133,7 +133,6 @@
  "ein Minus": "një minus",
  "Leer lassen. Calc rechnet mit 0 weiter.": "Lëre bosh. Calc vazhdon të llogarisë me 0.",
  "Mit Text kann Calc nicht rechnen: #WERT!.": "Me tekst Calc nuk mund të llogarisë: #WERT!.",
- "Ein Minus wäre ein falscher Betrag.": "Një minus do të ishte shumë e gabuar.",
  "Mia hat den Bestand im Kopf gerechnet und als Zahl getippt. Was ist das Problem?": "Mia e llogariti gjendjen me mend dhe e shkroi si numër. Cili është problemi?",
  "Ändert sich oben ein Betrag, bleibt die Zahl falsch.": "Nëse ndryshon një shumë më lart, numri mbetet gabim.",
  "Calc kann getippte Zahlen nicht lesen.": "Calc nuk mund të lexojë numra të shkruar.",
@@ -161,5 +160,6 @@
  "In der Zelle steht 1234,5. Du klickst auf „Als Währung formatieren“. Was zeigt Calc?": "Në qelizë shkruhet 1234,5. Klikon „Als Währung formatieren“. Çfarë tregon Calc?",
  "Zwei Nachkommastellen, Tausenderpunkt und € – mit einem Klick.": "Dy shifra pas presjes, pikë e mijëshes dhe € – me një klikim.",
  "Die Währung bringt auch den Tausenderpunkt und zwei Nachkommastellen.": "Monedha sjell edhe pikën e mijëshes dhe dy shifra pas presjes.",
- "Geld bekommt zwei Nachkommastellen – gerundet wird nicht.": "Paratë marrin dy shifra pas presjes – nuk rrumbullakoset asgjë."
+ "Geld bekommt zwei Nachkommastellen – gerundet wird nicht.": "Paratë marrin dy shifra pas presjes – nuk rrumbullakoset asgjë.",
+ "Ein Minus allein ist für Calc Text. Dann zeigt der Bestand #WERT!.": "Një minus i vetëm për Calc është tekst. Atëherë gjendja tregon #WERT!."
 }

@@ -88,7 +88,6 @@
  "In {} steht Text, keine Formel. Eine Formel beginnt mit =: ={}(B2:B6)": "En {} hay texto, no una fórmula. Una fórmula empieza con <code>=</code>: <code>={}(B2:B6)</code>",
  "In {} steht eine getippte Zahl. Lass Calc rechnen: ={}(B2:B6)": "{} contiene un número escrito a mano. Deja que Calc calcule: <code>={}(B2:B6)</code>",
  "Das stimmt, aber es geht kürzer: =SUMME(B2:B6). Stell dir 365 Tage vor!": "Está bien, pero puede ser más corto: <code>=SUMME(B2:B6)</code>. ¡Imagina 365 días!",
- "Mit ; nimmt Calc nur die einzelnen Zellen, also nur B2 und B6. Für „bis“ brauchst du den Doppelpunkt: B2:B6.": "Con <code>;</code> Calc solo toma las celdas sueltas: solo B2 y B6. Para «hasta» necesitas los dos puntos: <code>B2:B6</code>.",
  "{} stimmt noch nicht. Hast du alle Tage von B2 bis B6 markiert?": "{} todavía no está bien. ¿Has seleccionado todos los días <strong>de B2 a B6</strong>?",
  "✔ Alle vier richtig! Bonus: Am Mittwoch warst du doch fleißiger. Ändere B4 auf 9000. Was passiert?": "✔ ¡Las cuatro están bien! <strong>Extra:</strong> el miércoles al final caminaste más. Cambia B4 a 9000. ¿Qué pasa?",
  "💡 Du kennst das schon: =B2+B3+B4+B5+B6 zählt fünf Tage zusammen. Aber was ist bei 365 Tagen? Dafür gibt es Funktionen.": "💡 <strong>Ya lo conoces:</strong> <code>=B2+B3+B4+B5+B6</code> suma cinco días. ¿Pero y con 365 días? Para eso están las <strong>funciones</strong>.",
@@ -132,5 +131,9 @@
  "Calc zeigt #NAME?? Dann kennt Calc den Namen nicht – meist ein Tippfehler, z. B. =SUMM(…) statt =SUMME(…).": "¿Calc muestra <code>#NAME?</code>? Entonces Calc no conoce el nombre – casi siempre es un error al escribir, p. ej. <code>=SUMM(…)</code> en vez de <code>=SUMME(…)</code>.",
  "{} zeigt #NAME?: Diesen Namen kennt Calc nicht – ein Tippfehler. Die Funktion heißt {}.": "{} muestra <strong>#NAME?</strong>: Calc no conoce este nombre – un error al escribir. La función se llama <code>{}</code>.",
  "ODS Üben: Wie ist die Probe ausgefallen?k8-03-funktionen-mehr-notenspiegel.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: ¿Cómo salió el examen?</strong><small>k8-03-funktionen-mehr-notenspiegel.ods</small></span>",
- "Heute neu: Abschnitt ③ Funktionen. Jetzt ist dein Ratgeber komplett.": "<strong>Nuevo hoy: apartado ③ Funktionen (funciones).</strong> Ahora tu guía está completa."
+ "Heute neu: Abschnitt ③ Funktionen. Jetzt ist dein Ratgeber komplett.": "<strong>Nuevo hoy: apartado ③ Funktionen (funciones).</strong> Ahora tu guía está completa.",
+ "Das stimmt, aber es geht kürzer: mit dem Doppelpunkt. B2:B6 heißt: B2 bis B6.": "Está bien, pero se puede más corto: con los dos puntos. <code>B2:B6</code> significa: de B2 a B6.",
+ "Mit ; nimmt Calc nur die Zellen, die du aufschreibst. Für „bis“ brauchst du den Doppelpunkt: B2:B6.": "Con <code>;</code> Calc toma solo las celdas que escribes. Para „bis“ (hasta) necesitas los dos puntos: <code>B2:B6</code>.",
+ "{} zeigt Fehler:522: Deine Formel zählt ihre eigene Zelle mit. Nimm nur B2 bis B6.": "{} muestra <strong>Fehler:522</strong>: tu fórmula cuenta también su propia celda. Toma solo de B2 a B6.",
+ "Das Ergebnis passt nur zufällig. Nimm in {} genau die fünf Tage: B2:B6.": "El resultado solo encaja por casualidad. Toma en {} exactamente los cinco días: <code>B2:B6</code>."
 }

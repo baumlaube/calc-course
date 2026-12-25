@@ -143,12 +143,10 @@
  "Alle Maße brauchen die gleiche Einheit.": "All measurements need the same unit.",
  "So mischst du m und cm. Das Ergebnis stimmt nicht.": "That way you mix m and cm. The result is wrong.",
  "Das Becken ist nicht spitz.": "The pool is not pointed.",
- "Ein Zelt sieht vorn und hinten wie das gleiche Dreieck aus. Was ist seine Grundfläche?": "At the front and at the back, a tent looks like the same triangle. What is its base area?",
  "das Dreieck vorn": "the triangle at the front",
  "der Boden, auf dem du liegst": "the floor you lie on",
  "das ganze Dach": "the whole roof",
  "Das Zelt ist ein liegendes Prisma. Das Dreieck ist vorn und hinten gleich groß.": "The tent is a prism lying on its side. The triangle is the same size at the front and at the back.",
- "Nach oben wird das Zelt schmaler. Such die Fläche, die überall gleich bleibt.": "The tent gets narrower towards the top. Look for the surface that stays the same everywhere.",
  "Das Dach ist schräg und liegt außen herum.": "The roof is slanted and goes around the outside.",
  "eine Konservendose": "a tin can",
  "eine Eistüte, gerade voll": "an ice cream cone, filled level to the top",
@@ -172,7 +170,6 @@
  "Grundfläche mal Höhe, dann durch 3: =B6*B3/3": "Base area times height, then divided by 3: <code>=B6*B3/3</code>",
  "Der Radius ist die halbe Breite: =C2/2": "The radius is half the width: <code>=C2/2</code>",
  "3,14 ist nur gerundet. Nimm PI(), das ist genauer.": "3,14 is only rounded. Use <code>PI()</code>, it is more exact.",
- "Hoch 2 heißt: C5 mal C5, nicht mal 2.": "To the power of 2 means: C5 times C5, not times 2.",
  "Das ist 4-mal zu groß. Nimm den Radius aus C5, nicht die Breite.": "That is 4 times too big. Take the radius from C5, not the width.",
  "Pi mal Radius hoch 2: =PI()*C5^2": "Pi times radius to the power of 2: <code>=PI()*C5^2</code>",
  "Fast! So viel passt in eine Dose. Der Kegel ist spitz, da passt nur ein Drittel hinein.": "Almost! That much fits into a tin. The cone is pointed, so only one third fits inside.",
@@ -196,5 +193,9 @@
  "#NAME? heißt: Calc kennt ein Wort nicht. Schreib genau PI() mit Klammern.": "#NAME? means: Calc does not know a word. Write exactly PI() with brackets.",
  "eingefüllt (cm³)": "eingefüllt (filled in, cm³)",
  "volle Tüten": "volle Tüten (full cones)",
- "🧮 Die Mathe dahinter verstehen, im Mathekurs: Prisma und Zylinder · Pyramide und Kegel": "🧮 Understand the maths behind it in the maths course (in German): <a href=\"https://mathe.herrseibert.de/zylinder/\">Prism and cylinder</a> · <a href=\"https://mathe.herrseibert.de/kegel/\">Pyramid and cone</a>"
+ "🧮 Die Mathe dahinter verstehen, im Mathekurs: Prisma und Zylinder · Pyramide und Kegel": "🧮 Understand the maths behind it in the maths course (in German): <a href=\"https://mathe.herrseibert.de/zylinder/\">Prism and cylinder</a> · <a href=\"https://mathe.herrseibert.de/kegel/\">Pyramid and cone</a>",
+ "die Fläche, auf der der Körper steht. Liegt ein Prisma, ist es die Fläche vorn und hinten.": "the face the solid stands on. If a prism is lying down, it is the face at the front and at the back.",
+ "Ein Zelt sieht vorn und hinten wie das gleiche Dreieck aus. Für das Volumen rechnest du Grundfläche mal Höhe. Welche Fläche nimmst du als Grundfläche?": "At the front and at the back, a tent looks like the same triangle. For the volume you calculate base area times height. Which face do you take as the base area?",
+ "Das Zelt steht darauf. Aber nach oben wird es schmaler. Such die Fläche, die überall gleich bleibt.": "The tent stands on it. But it gets narrower towards the top. Look for the face that stays the same everywhere.",
+ "Das ist noch nicht die Fläche. Rechne Pi mal C5 mal C5.": "That is not the area yet. Calculate Pi times C5 times C5."
 }

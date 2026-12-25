@@ -64,7 +64,6 @@
  "Nichts, Writer überspringt sie": "هیچ، Writer از آن رد می‌شود",
  "Einen leeren Brief": "یک نامهٔ خالی",
  "Jede Zeile wird ein Brief – auch eine leere.": "هر سطر یک نامه می‌شود – حتی سطر خالی.",
- "In E1 steht „PLZ “ mit Leerzeichen am Ende. Wo siehst du das?": "در E1 „PLZ “ با فاصله در آخر نوشته شده. کجا این را می‌بینی؟",
  "In der Zelle": "در خانه",
  "In der Zelle sieht man es nicht. In der Eingabezeile steht der Cursor hinter dem Leerzeichen.": "در خانه دیده نمی‌شود. در Eingabezeile (خط ورودی) مکان‌نما بعد از فاصله است.",
  "Die Liste ist schon mit Writer verbunden. Darfst du „Vorname“ in „Name“ ändern?": "فهرست به Writer وصل شده. اجازه داری „Vorname“ را به „Name“ تغییر دهی؟",
@@ -87,7 +86,6 @@
  "🏆 Alle 7 Fehler gefunden! Du bist ein echter Listen-Detektiv.": "🏆 همهٔ 7 اشتباه پیدا شد! تو یک کارآگاه واقعی فهرست هستی.",
  "Klick die Zelle an, in der Emres Nachname steht.": "روی خانه‌ای کلیک کن که Nachname (نام خانوادگی) امره در آن است.",
  "Spalte B, Zeile 3: B3.": "ستون B، سطر 3: B3.",
- "Calc richtet Zahlen rechts aus und Text links. Was ist in dieser Tabelle Text?": "‏Calc عددها را راست‌چین و متن را چپ‌چین می‌کند. در این جدول چه چیزی متن است؟",
  "nur Augsburg": "فقط Augsburg",
  "nur 86150": "فقط 86150",
  "beides": "هر دو",
@@ -111,5 +109,11 @@
  "Zum Vergleich – vorher: So sah die Liste am Anfang aus. Rot sind alle Fehler.": "<strong>برای مقایسه – قبل:</strong> فهرست در شروع این‌طور بود. همهٔ اشتباه‌ها قرمزند.",
  "Und nachher: Kopfzeile in Zeile 1, keine Leerzeichen, kein ß, keine Lücken, überall dieselbe Schreibweise. So klappt der Seriendruck.": "<strong>و بعد:</strong> سطر عنوان‌ها در سطر 1، بدون فاصله، بدون ß، بدون جای خالی، همه جا همان نوشتار. این‌طور Seriendruck (نامهٔ گروهی) کار می‌کند.",
  "⇄ Vorher ▶": "⇄ قبل ▶",
- "⇄ Nachher ▶": "⇄ بعد ▶"
+ "⇄ Nachher ▶": "⇄ بعد ▶",
+ "🔍 In dieser Liste stecken 7 Fehler. Klick die Zellen an, in denen ein Fehler steckt. Schau auch in die Eingabezeile! Ein Punkt · am Ende heißt dort: Da steht ein Leerzeichen.": "🔍 در این فهرست <strong>7 خطا</strong> هست. روی خانه‌هایی که خطا دارند کلیک کن. در ‏Eingabezeile (خط ورودی) هم نگاه کن! آن‌جا یک نقطهٔ ‏<code>·</code> در آخر یعنی: آن‌جا یک فاصله هست.",
+ "In E1 steht „PLZ “ mit Leerzeichen am Ende. Wie findest du es?": "در ‏E1 „PLZ “ با فاصله در آخر نوشته شده. چطور آن را پیدا می‌کنی؟",
+ "Die Zelle genau ansehen": "خانه را دقیق نگاه کن",
+ "In die Eingabezeile klicken: Der Cursor steht nicht direkt hinter dem Z": "در ‏Eingabezeile (خط ورودی) کلیک کن: مکان‌نما درست بعد از ‏Z نیست",
+ "Calc zeigt eine Fehlermeldung": "‏Calc یک پیام خطا نشان می‌دهد",
+ "Calc richtet Zahlen rechts aus und Text links. Schau auf Zeile 2. Was ist dort Text?": "‏Calc عددها را راست‌چین و متن را چپ‌چین می‌کند. به ردیف ‏2 نگاه کن. آن‌جا چه چیزی متن است؟"
 }

@@ -143,12 +143,10 @@
  "Alle Maße brauchen die gleiche Einheit.": "Sve mjere trebaju istu jedinicu.",
  "So mischst du m und cm. Das Ergebnis stimmt nicht.": "Tako miješaš m i cm. Rezultat nije tačan.",
  "Das Becken ist nicht spitz.": "Bazen nije šiljat.",
- "Ein Zelt sieht vorn und hinten wie das gleiche Dreieck aus. Was ist seine Grundfläche?": "Šator sprijeda i pozadi izgleda kao isti trougao. Šta je njegova osnova?",
  "das Dreieck vorn": "trougao sprijeda",
  "der Boden, auf dem du liegst": "pod na kojem ležiš",
  "das ganze Dach": "cijeli krov",
  "Das Zelt ist ein liegendes Prisma. Das Dreieck ist vorn und hinten gleich groß.": "Šator je prizma koja leži. Trougao je sprijeda i pozadi jednako velik.",
- "Nach oben wird das Zelt schmaler. Such die Fläche, die überall gleich bleibt.": "Prema gore šator postaje uži. Traži površinu koja svuda ostaje ista.",
  "Das Dach ist schräg und liegt außen herum.": "Krov je kos i nalazi se okolo s vanjske strane.",
  "eine Konservendose": "konzerva",
  "eine Eistüte, gerade voll": "kornet za sladoled, ravno pun",
@@ -172,7 +170,6 @@
  "Grundfläche mal Höhe, dann durch 3: =B6*B3/3": "Površina osnove puta visina, pa podijeljeno sa 3: <code>=B6*B3/3</code>",
  "Der Radius ist die halbe Breite: =C2/2": "Poluprečnik je pola širine: <code>=C2/2</code>",
  "3,14 ist nur gerundet. Nimm PI(), das ist genauer.": "3,14 je samo zaokruženo. Uzmi <code>PI()</code>, to je tačnije.",
- "Hoch 2 heißt: C5 mal C5, nicht mal 2.": "Na kvadrat znači: C5 puta C5, a ne puta 2.",
  "Das ist 4-mal zu groß. Nimm den Radius aus C5, nicht die Breite.": "To je 4 puta preveliko. Uzmi poluprečnik iz C5, a ne širinu.",
  "Pi mal Radius hoch 2: =PI()*C5^2": "Pi puta poluprečnik na kvadrat: <code>=PI()*C5^2</code>",
  "Fast! So viel passt in eine Dose. Der Kegel ist spitz, da passt nur ein Drittel hinein.": "Skoro! Toliko stane u konzervu. Kupa je šiljata, u nju stane samo trećina.",
@@ -196,5 +193,9 @@
  "#NAME? heißt: Calc kennt ein Wort nicht. Schreib genau PI() mit Klammern.": "#NAME? znači: Calc ne poznaje neku riječ. Napiši tačno PI() sa zagradama.",
  "eingefüllt (cm³)": "eingefüllt (napunjeno, cm³)",
  "volle Tüten": "volle Tüten (puni korneti)",
- "🧮 Die Mathe dahinter verstehen, im Mathekurs: Prisma und Zylinder · Pyramide und Kegel": "🧮 Razumi matematiku koja stoji iza toga, u kursu matematike (na njemačkom): <a href=\"https://mathe.herrseibert.de/zylinder/\">Prizma i valjak</a> · <a href=\"https://mathe.herrseibert.de/kegel/\">Piramida i kupa</a>"
+ "🧮 Die Mathe dahinter verstehen, im Mathekurs: Prisma und Zylinder · Pyramide und Kegel": "🧮 Razumi matematiku koja stoji iza toga, u kursu matematike (na njemačkom): <a href=\"https://mathe.herrseibert.de/zylinder/\">Prizma i valjak</a> · <a href=\"https://mathe.herrseibert.de/kegel/\">Piramida i kupa</a>",
+ "die Fläche, auf der der Körper steht. Liegt ein Prisma, ist es die Fläche vorn und hinten.": "površina na kojoj tijelo stoji. Ako prizma leži, to je površina sprijeda i pozadi.",
+ "Ein Zelt sieht vorn und hinten wie das gleiche Dreieck aus. Für das Volumen rechnest du Grundfläche mal Höhe. Welche Fläche nimmst du als Grundfläche?": "Šator sprijeda i pozadi izgleda kao isti trougao. Za zapreminu računaš osnovu puta visinu. Koju površinu uzimaš kao osnovu?",
+ "Das Zelt steht darauf. Aber nach oben wird es schmaler. Such die Fläche, die überall gleich bleibt.": "Šator stoji na njoj. Ali prema gore postaje uži. Traži površinu koja svuda ostaje ista.",
+ "Das ist noch nicht die Fläche. Rechne Pi mal C5 mal C5.": "To još nije površina. Izračunaj Pi puta C5 puta C5."
 }

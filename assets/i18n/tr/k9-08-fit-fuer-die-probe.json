@@ -65,7 +65,6 @@
  "Kino: Wer unter 18 ist, zahlt 8 €. Alle anderen zahlen 10 €. Schreib die Formel in B2.": "Sinema: <strong>18 yaşından küçük</strong> olan 8 € öder. Diğer herkes 10 € öder. Formülü B2’ye yaz.",
  "Wer genau 18 ist, zahlt schon 10 €. „unter 18“ heißt <.": "Tam 18 yaşında olan zaten 10 € öder. „18’den küçük“ <code>&lt;</code> demektir.",
  "Zahlen stehen ohne Anführungszeichen.": "Sayılar tırnak işaretsiz yazılır.",
- "Die Grenze für „bestanden“ steht in B1. Welche Formel kannst du in C4 schreiben und nach unten ziehen?": "„bestanden“ (geçti) sınırı B1’de. Hangi formülü C4’e yazıp aşağı çekebilirsin?",
  "Die Grenze kommt aus B1. Das $ hält B1 beim Ziehen fest.": "Sınır B1’den gelir. <code>$</code> çekerken B1’i sabit tutar.",
  "Die 15 steht fest in der Formel. Ändert sich die Grenze, musst du jede Formel ändern.": "15 formülde sabit yazılı. Sınır değişirse her formülü değiştirmen gerekir.",
  "Beim Ziehen rutscht B1 nach unten auf B2, B3 …": "Çekerken B1 aşağı kayar: B2, B3 …",
@@ -79,7 +78,6 @@
  "Das ist egal.": "Fark etmez.",
  "Calc nimmt die erste Regel, die passt. Die strengere Regel kommt nach oben.": "Calc uyan ilk kuralı alır. Daha katı kural üste gelir.",
  "Calc nimmt die erste Regel, die passt. Die Reihenfolge ist wichtig.": "Calc uyan ilk kuralı alır. Sıra önemlidir.",
- "Lies dort das Merke und mach das Labor noch einmal. Dann komm hierher zurück.": "Orada Merke’yi (özet) oku ve laboratuvarı bir kez daha yap. Sonra buraya geri dön.",
  "Den Farbeimer": "Boya kovası",
  "{}: Wer mindestens {} {} hat, hat „bestanden“, sonst „durchgefallen“.": "{}: <strong>En az {} {}</strong> olan „bestanden“ (geçti) alır, değilse „durchgefallen“ (kaldı).",
  "A3 kostet genau {} €. Das ist nicht weniger als {} € – also Nein. Nimm <, nicht <=.": "A3 tam {} € tutuyor. Bu {} €'dan az değil – yani Nein. <code>&lt;</code> al, <code>&lt;=</code> değil.",
@@ -98,7 +96,6 @@
  "Die Farbe stimmt nicht. Prüfe die Vorlage.": "Renk doğru değil. Stili kontrol et.",
  "Noch nicht ganz. Prüfe Bedingung und Zahl.": "Henüz tam değil. Koşulu ve sayıyı kontrol et.",
  "Das /100 ist zu viel. In B2 steht schon 0,2.": "/100 fazla. B2'de zaten 0,2 var.",
- "Plus rechnet 20 % dazu, nicht davon.": "Artı %20'yi ekler, çıkarmaz.",
  "Ja käme nur, wenn in A5 Hund stünde.": "Ja ancak A5'te Hund yazsaydı çıkardı.",
  "Die Formel ist richtig geschrieben. Text steht in Anführungszeichen.": "Formül doğru yazılmış. Metin tırnak içinde yazılır.",
  "Bei > zählt 50 nicht mit. Wer genau 50 hat, fällt heraus.": "&gt; ile 50 sayılmaz. Tam 50'si olan dışarıda kalır.",
@@ -157,5 +154,8 @@
  "Preis mal Prozentsatz: 50 € · 20 % = 10 €. Kein /100.": "Fiyat çarpı yüzde: 50 € · %20 = 10 €. /100 yok.",
  "Tipp: =A2*{}%": "İpucu: <code>=A2*{}%</code>",
  "Rabatt in € = Preis mal Prozentsatz: =A2*{}%. Kein /100.": "€ olarak indirim = fiyat çarpı yüzde: <code>=A2*{}%</code>. /100 yok.",
- "Auch für die Probe: Ratgeber Fehlerdetektiv · Ratgeber Prozentrechnung · Ratgeber Bedingte Formatierung": "Sınav için de: <a href=\"fehler-ratgeber.pdf\">Ratgeber Fehlerdetektiv</a> · <a href=\"prozent-ratgeber.pdf\">Ratgeber Prozentrechnung</a> · <a href=\"bedingt-ratgeber.pdf\">Ratgeber Bedingte Formatierung</a>"
+ "Auch für die Probe: Ratgeber Fehlerdetektiv · Ratgeber Prozentrechnung · Ratgeber Bedingte Formatierung": "Sınav için de: <a href=\"fehler-ratgeber.pdf\">Ratgeber Fehlerdetektiv</a> · <a href=\"prozent-ratgeber.pdf\">Ratgeber Prozentrechnung</a> · <a href=\"bedingt-ratgeber.pdf\">Ratgeber Bedingte Formatierung</a>",
+ "In B2 steht für Calc 0,2. Plus rechnet nur 0,2 dazu.": "B2'de Calc için 0,2 var. Artı sadece 0,2 ekler.",
+ "Die Grenze für „bestanden“ steht in B1. Sie kann sich ändern. Welche Formel in C4 stimmt nach dem Ziehen und auch nach einer neuen Grenze?": "„bestanden“ (geçti) sınırı B1'de. Değişebilir. C4'teki hangi formül sürükledikten sonra ve yeni bir sınırda da doğru olur?",
+ "Öffne dort den Ratgeber und mach das Labor noch einmal. Dann komm hierher zurück.": "Orada rehberi (Ratgeber) aç ve laboratuvarı bir kez daha yap. Sonra buraya geri dön."
 }

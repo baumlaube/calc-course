@@ -20,7 +20,6 @@
  "🏁 Heute rechnest du aus, wie schnell etwas wächst oder weniger wird. Nach den Aufgaben in Calc wartet ein Minispiel auf dich.": "🏁 اليوم تحسب كم بسرعة ينمو شيء ما أو ينقص. بعد المهام في Calc تنتظرك لعبة صغيرة.",
  "3 Algen im Badesee 10 Min": "<span class=\"step-no\">3</span> الطحالب في بحيرة السباحة <span class=\"chip\">10 دقائق</span>",
  "Wachstumsfaktor bei 20 % mehr: =1+B2Schritt für Schritt: =B6*$B$3In einem Schritt: =$B$1*$B$3^A6": "معامل النمو مع زيادة ‏20 %: ‏<code>=1+B2</code><br/>خطوة بخطوة: ‏<code>=B6*$B$3</code><br/>في خطوة واحدة: ‏<code>=$B$1*$B$3^A6</code>",
- "✘ Ab der 2. Woche steht 0.": "✘ من الأسبوع الثاني يظهر ‏0.",
  "Der Faktor ist beim Ziehen weggerutscht.": "المعامل انزلق عند السحب.",
  "✘ Es kommen jede Woche genau 20 m² dazu.": "✘ كل أسبوع تُضاف ⁦20 m²⁩ بالضبط.",
  "Du nimmst immer 20 % vom Start.": "أنت تأخذ دائمًا ‏20 % من البداية.",
@@ -178,7 +177,6 @@
  "Das $ hält B3 fest. Da ändert sich nichts.": "الـ⁦$⁩ يثبّت ‏B3. هنا لا يتغيّر شيء.",
  "Das ist alles, also ein Ganzes.": "هذا هو الكل، أي واحد كامل.",
  "Das ist mehr als ein Ganzes.": "هذا أكثر من واحد كامل.",
- "Mal rechnet nur 3 mal 4. Hoch schreibst du mit ^.": "الضرب يحسب فقط ‏3 ضرب ‏4. الأُس تكتبه بـ ‏<code>^</code>.",
  "Tage": "Tage (الأيام)",
  "Angebot A": "Angebot A (⁧العرض A⁩)",
  "Angebot B": "Angebot B (⁧العرض B⁩)",
@@ -186,5 +184,8 @@
  "Wochen": "الأسابيع",
  "plus 20 m²": "⁧زائد ⁦20 m²⁩⁩",
  "plus 20 %": "⁧زائد ⁦20 %⁩⁩",
- "Jahre": "السنوات"
+ "Jahre": "السنوات",
+ "✘ In der 2. Woche steht 0. Darunter steht #WERT!": "✘ في الأسبوع الثاني يظهر ‏0. تحته يظهر ‏<code>#WERT!</code>",
+ "Und nach 10 Jahren? Rechne in einem Schritt, mit hoch. Runden musst du nicht.": "وبعد ‏10 سنوات؟ احسب في خطوة واحدة، بالأُس. لا تحتاج إلى التقريب.",
+ "Hier übst du das Zeichen ^. Schreib: erst die Zahl, dann ^, dann hoch wie viel.": "هنا تتمرّن على الرمز ‏<code>^</code>. اكتب: أولًا العدد، ثم ⁦^⁩، ثم الأُس."
 }

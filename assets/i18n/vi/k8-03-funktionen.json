@@ -88,7 +88,6 @@
  "In {} steht Text, keine Formel. Eine Formel beginnt mit =: ={}(B2:B6)": "Trong {} là chữ, không phải công thức. Công thức bắt đầu bằng <code>=</code>: <code>={}(B2:B6)</code>",
  "In {} steht eine getippte Zahl. Lass Calc rechnen: ={}(B2:B6)": "Trong {} có một số được gõ tay. Hãy để Calc tính: <code>={}(B2:B6)</code>",
  "Das stimmt, aber es geht kürzer: =SUMME(B2:B6). Stell dir 365 Tage vor!": "Đúng rồi, nhưng có cách ngắn hơn: <code>=SUMME(B2:B6)</code>. Hãy tưởng tượng 365 ngày!",
- "Mit ; nimmt Calc nur die einzelnen Zellen, also nur B2 und B6. Für „bis“ brauchst du den Doppelpunkt: B2:B6.": "Với <code>;</code> Calc chỉ lấy từng ô riêng lẻ, tức là chỉ B2 và B6. Để có „đến“, bạn cần dấu hai chấm: <code>B2:B6</code>.",
  "{} stimmt noch nicht. Hast du alle Tage von B2 bis B6 markiert?": "{} chưa đúng. Bạn đã chọn tất cả các ngày từ <strong>B2 đến B6</strong> chưa?",
  "✔ Alle vier richtig! Bonus: Am Mittwoch warst du doch fleißiger. Ändere B4 auf 9000. Was passiert?": "✔ Cả bốn đều đúng! <strong>Thưởng:</strong> Hóa ra thứ Tư bạn đi nhiều hơn. Đổi B4 thành 9000. Điều gì xảy ra?",
  "💡 Du kennst das schon: =B2+B3+B4+B5+B6 zählt fünf Tage zusammen. Aber was ist bei 365 Tagen? Dafür gibt es Funktionen.": "💡 <strong>Bạn đã biết điều này:</strong> <code>=B2+B3+B4+B5+B6</code> cộng năm ngày lại. Nhưng nếu có 365 ngày thì sao? Vì vậy mới có <strong>hàm</strong>.",
@@ -132,5 +131,9 @@
  "Calc zeigt #NAME?? Dann kennt Calc den Namen nicht – meist ein Tippfehler, z. B. =SUMM(…) statt =SUMME(…).": "Calc hiện <code>#NAME?</code>? Vậy là Calc không biết tên này – thường là gõ sai, ví dụ <code>=SUMM(…)</code> thay vì <code>=SUMME(…)</code>.",
  "{} zeigt #NAME?: Diesen Namen kennt Calc nicht – ein Tippfehler. Die Funktion heißt {}.": "{} hiện <strong>#NAME?</strong>: Calc không biết tên này – gõ sai rồi. Hàm này tên là <code>{}</code>.",
  "ODS Üben: Wie ist die Probe ausgefallen?k8-03-funktionen-mehr-notenspiegel.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: Bài kiểm tra kết quả thế nào?</strong><small>k8-03-funktionen-mehr-notenspiegel.ods</small></span>",
- "Heute neu: Abschnitt ③ Funktionen. Jetzt ist dein Ratgeber komplett.": "<strong>Hôm nay mới: phần ③ Funktionen (hàm).</strong> Bây giờ tài liệu của bạn đã đầy đủ."
+ "Heute neu: Abschnitt ③ Funktionen. Jetzt ist dein Ratgeber komplett.": "<strong>Hôm nay mới: phần ③ Funktionen (hàm).</strong> Bây giờ tài liệu của bạn đã đầy đủ.",
+ "Das stimmt, aber es geht kürzer: mit dem Doppelpunkt. B2:B6 heißt: B2 bis B6.": "Đúng rồi, nhưng có cách ngắn hơn: bằng dấu hai chấm. <code>B2:B6</code> nghĩa là: B2 đến B6.",
+ "Mit ; nimmt Calc nur die Zellen, die du aufschreibst. Für „bis“ brauchst du den Doppelpunkt: B2:B6.": "Với <code>;</code> Calc chỉ lấy những ô bạn viết ra. Để có „bis“ (đến), bạn cần dấu hai chấm: <code>B2:B6</code>.",
+ "{} zeigt Fehler:522: Deine Formel zählt ihre eigene Zelle mit. Nimm nur B2 bis B6.": "{} hiện <strong>Fehler:522</strong>: Công thức của bạn tính cả chính ô của nó. Chỉ lấy B2 đến B6.",
+ "Das Ergebnis passt nur zufällig. Nimm in {} genau die fünf Tage: B2:B6.": "Kết quả chỉ đúng một cách tình cờ. Trong {}, hãy lấy đúng năm ngày: <code>B2:B6</code>."
 }

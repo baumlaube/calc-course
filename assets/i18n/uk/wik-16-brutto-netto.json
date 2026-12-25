@@ -116,7 +116,6 @@
  "Ohne /100! 9,3 % ist für Calc schon 0,093.": "Без /100! 9,3 % для Calc – це вже 0,093.",
  "In C5 steht =B2*B5. Du ziehst C5 nach unten. Was steht in C6?": "У C5 стоїть <code>=B2*B5</code>. Ти протягуєш C5 вниз. Що стоїть у C6?",
  "Ohne $ rutscht beides eine Zeile nach unten. Das Brutto ist weg.": "Без $ обидва зсуваються на один рядок униз. Brutto зникло.",
- "Das gibt es nur mit $ vor dem B und vor der 2.": "Таке буває тільки з $ перед B і перед 2.",
  "Alle Abzüge zusammen stehen in B9: 21,15 %. Das Brutto steht in B2. Welche Formel gibt direkt das Netto?": "Усі відрахування разом стоять у B9: 21,15 %. Brutto стоїть у B2. Яка формула відразу дає Netto?",
  "1 steht für 100 %. 100 % − 21,15 % = 78,85 % bleiben.": "1 означає 100 %. Залишається 100 % − 21,15 % = 78,85 %.",
  "Dann ziehst du nur 0,21 € ab. Rechne erst 1 − Satz, dann mal Brutto.": "Тоді ти віднімаєш лише 0,21 €. Спочатку порахуй 1 − ставка, потім помнож на Brutto.",
@@ -190,5 +189,6 @@
  "Ohne /100! 20 % ist für Calc schon 0,2.": "Без /100! 20 % для Calc – це вже 0,2.",
  "Lohnzettel {} von {}": "Розрахунковий листок {} з {}",
  "Nächster Lohnzettel ▶": "Наступний розрахунковий листок ▶",
- "✔ Alles stimmt": "✔ Усе правильно"
+ "✔ Alles stimmt": "✔ Усе правильно",
+ "Auch B2 rutscht mit. Fest bleibt es nur mit $: =$B$2*B5.": "B2 теж зсувається. Незмінною вона лишається тільки з $: <code>=$B$2*B5</code>."
 }

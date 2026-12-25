@@ -79,14 +79,11 @@
  "In D3 steht =B3*C3. Schau auf die farbigen Rahmen: Calc hat die Zeilennummern um 1 erhöht.": "U D3 stoji <code>=B3*C3</code>. Pogledaj obojene okvire: Calc je <strong>brojeve redova povećao za 1</strong>.",
  "Darum rechnet D3 mit den Getränken: 2 × 8,00 € = 16,00 €. Klick auch D4 bis D6 an.": "Zato D3 računa s pićima: 2 × 8,00 € = 16,00 €. Klikni i na D4 do D6.",
  "■ D2 nach unten ausfüllen (bis D6)": "■ D2 nach unten ausfüllen (popuni nadolje, do D6)",
- "In D7 hast du eine Zahl getippt. Lass Calc rechnen: =SUMME(D2:D6)": "U D7 si upisao/la broj. Neka Calc računa: <code>=SUMME(D2:D6)</code>",
  "✔ Summe stimmt! Bonus: Ändere die Anzahl Pizza in B4 auf 8. Was passiert?": "✔ Zbir je tačan! <strong>Bonus:</strong> Promijeni broj pizza u B4 na 8. Šta se desi?",
  "Die Summe stimmt noch nicht. Tipp: =SUMME(D2:D6)": "Zbir još nije tačan. Savjet: <code>=SUMME(D2:D6)</code>",
  "Tippe in D2 eine Formel.": "Upiši formulu u D2.",
  "In D2 steht der Fehler {}. Prüfe die Schreibweise.": "U D2 stoji greška <strong>{}</strong>. Provjeri kako si napisao/la.",
  "D2 rechnet noch nicht richtig. Gesucht ist: Anzahl (B2) × Preis (C2).": "D2 još ne računa tačno. Traži se: količina (B2) × cijena (C2).",
- "D2 zeigt 6,00 €. Jetzt füll aus: Zieh das kleine Quadrat unten rechts an D2 nach unten bis D6.": "D2 pokazuje 6,00 €. Sada popuni: povuci mali kvadratić dolje desno na D2 nadolje do D6.",
- "Überall steht 6,00 €! In deiner Formel stehen feste Zahlen. Die zählen beim Ausfüllen nicht mit. Nimm die Zellen: =B2*C2.": "Svuda stoji 6,00 €! U tvojoj formuli stoje <strong>fiksni brojevi</strong>. Oni pri popunjavanju ne broje dalje. Uzmi ćelije: <code>=B2*C2</code>.",
  "Ein Stück zu weit gezogen: Jetzt steht auch in D7 eine Formel. Da soll aber die Summe hin. Klick D7 an und tipp dort =SUMME(D2:D6).": "Malo predaleko: sada i u D7 stoji formula. Ali tu treba doći zbir. Klikni D7 i upiši tu <code>=SUMME(D2:D6)</code>.",
  "Noch nicht ganz unten. Leer sind noch: {}. Zieh von D2 aus bis D6.": "Još nije skroz dolje. Još su prazne: {}. Povuci od D2 do D6.",
  "Du hast D2 geändert. Fülle noch einmal nach unten aus!": "Promijenio/la si D2. Popuni još jednom nadolje!",
@@ -140,5 +137,9 @@
  "Handy": "Handy (mobitel)",
  "Kino": "Kino",
  "Sparen": "Sparen (štednja)",
- "Summe": "Summe (zbir)"
+ "Summe": "Summe (zbir)",
+ "In {} steht keine Zahl. Damit kann Calc nicht rechnen. Tippe nur die Zahl, zum Beispiel 8.": "U {} nema broja. S tim Calc ne može računati. Upiši samo broj, na primjer <code>8</code>.",
+ "In D7 steht noch keine Formel. Eine Formel beginnt mit =: =SUMME(D2:D6)": "U D7 još nema formule. Formula počinje sa <code>=</code>: <code>=SUMME(D2:D6)</code>",
+ "D2 stimmt. Jetzt füll aus: Zieh das kleine Quadrat unten rechts an D2 nach unten bis D6.": "D2 je tačno. Sada popuni: povuci mali kvadratić dolje desno na D2 nadolje do D6.",
+ "In deiner Formel steht eine feste Zahl. Die ändert sich beim Ausfüllen nicht. Nimm nur Zellen: =B2*C2.": "U tvojoj formuli stoji <strong>fiksni broj</strong>. On se pri popunjavanju ne mijenja. Uzmi samo ćelije: <code>=B2*C2</code>."
 }

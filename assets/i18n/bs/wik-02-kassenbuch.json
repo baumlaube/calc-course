@@ -133,7 +133,6 @@
  "ein Minus": "minus",
  "Leer lassen. Calc rechnet mit 0 weiter.": "Ostavi prazno. Calc dalje računa s 0.",
  "Mit Text kann Calc nicht rechnen: #WERT!.": "S tekstom Calc ne može računati: #WERT!.",
- "Ein Minus wäre ein falscher Betrag.": "Minus bi bio pogrešan iznos.",
  "Mia hat den Bestand im Kopf gerechnet und als Zahl getippt. Was ist das Problem?": "Mia je stanje izračunala napamet i ukucala kao broj. U čemu je problem?",
  "Ändert sich oben ein Betrag, bleibt die Zahl falsch.": "Ako se gore promijeni iznos, broj ostaje pogrešan.",
  "Calc kann getippte Zahlen nicht lesen.": "Calc ne može čitati ukucane brojeve.",
@@ -161,5 +160,6 @@
  "In der Zelle steht 1234,5. Du klickst auf „Als Währung formatieren“. Was zeigt Calc?": "U ćeliji stoji 1234,5. Klikneš „Als Währung formatieren“. Šta pokazuje Calc?",
  "Zwei Nachkommastellen, Tausenderpunkt und € – mit einem Klick.": "Dvije decimale, tačka za hiljade i € – jednim klikom.",
  "Die Währung bringt auch den Tausenderpunkt und zwei Nachkommastellen.": "Valuta donosi i tačku za hiljade i dvije decimale.",
- "Geld bekommt zwei Nachkommastellen – gerundet wird nicht.": "Novac dobija dvije decimale – ništa se ne zaokružuje."
+ "Geld bekommt zwei Nachkommastellen – gerundet wird nicht.": "Novac dobija dvije decimale – ništa se ne zaokružuje.",
+ "Ein Minus allein ist für Calc Text. Dann zeigt der Bestand #WERT!.": "Sam minus je za Calc tekst. Onda stanje pokazuje #WERT!."
 }

@@ -19,7 +19,6 @@
  "Je öfter man würfelt, desto näher kommt jede Zahl an 1/6 ≈ 16,7 %.": "Sa më shpesh të hedhësh, aq më shumë çdo numër i afrohet 1/6 ≈ 16,7 %.",
  "So wäre es „gerecht“: jede Zahl 10-mal": "Kështu do të ishte „e drejtë”: çdo numër 10 herë",
  "60 Würfe – Versuch {}": "60 hedhje – prova {}",
- "Diesmal kam die 6 {}-mal. Würfle nochmal – es ist fast nie genau 10!": "Këtë herë 6 doli <strong>{} herë</strong>. Hidh përsëri – pothuajse kurrë nuk është saktësisht 10!",
  "=ZUFALLSBEREICH(1;6) – eine ganze Zahl von 1 bis 6.": "<code>=ZUFALLSBEREICH(1;6)</code> – një numër i plotë nga 1 te 6.",
  "=ZUFALLSZAHL() – eine Kommazahl zwischen 0 und 1.": "<code>=ZUFALLSZAHL()</code> – një numër dhjetor ndërmjet 0 dhe 1.",
  "=WENN(B3<0,5;\"Kopf\";\"Zahl\") – die Hälfte der Zahlen ist unter 0,5.": "<code>=WENN(B3&lt;0,5;\"Kopf\";\"Zahl\")</code> – gjysma e numrave janë nën 0,5.",
@@ -28,7 +27,6 @@
  "Würfle eine Zahl von 1 bis 6.": "Hidh një numër nga 1 te 6.",
  "Wirf eine Münze: Kopf oder Zahl.": "Hidh monedhën: Kopf ose Zahl (kokë ose pil).",
  "Dreh das Glücksrad: 1 bis 10.": "Rrotullo rrotën: 1 deri në 10.",
- "Feld 1 ist der Hauptgewinn, sonst „Niete“.": "Fusha 1 është çmimi i madh, përndryshe „Niete” (asgjë).",
  "🏆 Alle Spiele laufen! Klick auf eine Zelle und drück Enter – dann wird neu gewürfelt.": "🏆 Të gjitha lojërat funksionojnë! Kliko një qelizë dhe shtyp Enter – atëherë gjithçka hidhet përsëri.",
  "Ganze Zahlen von 1 bis 6.": "Numra të plotë nga 1 te 6.",
  "Was macht F9?": "Çfarë bën <kbd>F9</kbd>?",
@@ -47,5 +45,8 @@
  "60-mal": "60 herë",
  "Eine Zahl": "Një numër",
  "Calc kann würfeln, eine Münze werfen und ein Glücksrad drehen. Damit baust du kleine Spiele. Und du probierst aus: Kommt die 6 bei 60 Würfen wirklich zehnmal?": "Calc mund të hedhë zarin, të hedhë një monedhë dhe të rrotullojë rrotën e fatit. Me këtë ndërton lojëra të vogla. Dhe provon: a del vërtet 6-shi dhjetë herë në 60 hedhje?",
- "🎲 Neu würfeln (F9)": "🎲 Neu würfeln (hidh përsëri, F9)"
+ "🎲 Neu würfeln (F9)": "🎲 Neu würfeln (hidh përsëri, F9)",
+ "Schau auf B3. Bei 1 soll Hauptgewinn dastehen, sonst Niete.": "Shiko te B3. Me 1 duhet të shkruhet <strong>Hauptgewinn</strong> (çmimi i madh), përndryshe <strong>Niete</strong> (asgjë).",
+ "Immer eine Kommazahl": "Gjithmonë një numër me presje",
+ "Diesmal kam die 6 {}-mal. Würfle nochmal: Mal sind es mehr als 10, mal weniger, manchmal genau 10.": "Këtë herë 6 doli <strong>{} herë</strong>. Hidh përsëri: herë janë më shumë se 10, herë më pak, ndonjëherë saktësisht 10."
 }

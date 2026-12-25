@@ -88,7 +88,6 @@
  "In {} steht Text, keine Formel. Eine Formel beginnt mit =: ={}(B2:B6)": "În {} e text, nu o formulă. O formulă începe cu <code>=</code>: <code>={}(B2:B6)</code>",
  "In {} steht eine getippte Zahl. Lass Calc rechnen: ={}(B2:B6)": "În {} e un număr scris. Lasă Calc să calculeze: <code>={}(B2:B6)</code>",
  "Das stimmt, aber es geht kürzer: =SUMME(B2:B6). Stell dir 365 Tage vor!": "E corect, dar poate fi mai scurt: <code>=SUMME(B2:B6)</code>. Gândește-te la 365 de zile!",
- "Mit ; nimmt Calc nur die einzelnen Zellen, also nur B2 und B6. Für „bis“ brauchst du den Doppelpunkt: B2:B6.": "Cu <code>;</code> Calc ia doar celulele separate – doar B2 și B6. Pentru „până la” ai nevoie de două puncte: <code>B2:B6</code>.",
  "{} stimmt noch nicht. Hast du alle Tage von B2 bis B6 markiert?": "{} nu e încă corect. Ai selectat toate zilele de la <strong>B2 la B6</strong>?",
  "✔ Alle vier richtig! Bonus: Am Mittwoch warst du doch fleißiger. Ändere B4 auf 9000. Was passiert?": "✔ Toate patru corecte! <strong>Bonus:</strong> Miercuri ai mers totuși mai mult. Schimbă B4 în 9000. Ce se întâmplă?",
  "💡 Du kennst das schon: =B2+B3+B4+B5+B6 zählt fünf Tage zusammen. Aber was ist bei 365 Tagen? Dafür gibt es Funktionen.": "💡 <strong>Știi deja asta:</strong> <code>=B2+B3+B4+B5+B6</code> adună cinci zile. Dar 365 de zile? Pentru asta există <strong>funcțiile</strong>.",
@@ -132,5 +131,9 @@
  "Calc zeigt #NAME?? Dann kennt Calc den Namen nicht – meist ein Tippfehler, z. B. =SUMM(…) statt =SUMME(…).": "Calc arată <code>#NAME?</code>? Atunci Calc nu cunoaște numele – de obicei o greșeală de scriere, de ex. <code>=SUMM(…)</code> în loc de <code>=SUMME(…)</code>.",
  "{} zeigt #NAME?: Diesen Namen kennt Calc nicht – ein Tippfehler. Die Funktion heißt {}.": "{} arată <strong>#NAME?</strong>: Calc nu cunoaște acest nume – o greșeală de scriere. Funcția se numește <code>{}</code>.",
  "ODS Üben: Wie ist die Probe ausgefallen?k8-03-funktionen-mehr-notenspiegel.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: Cum a ieșit testul?</strong><small>k8-03-funktionen-mehr-notenspiegel.ods</small></span>",
- "Heute neu: Abschnitt ③ Funktionen. Jetzt ist dein Ratgeber komplett.": "<strong>Nou azi: secțiunea ③ Funktionen (funcții).</strong> Acum ghidul tău e complet."
+ "Heute neu: Abschnitt ③ Funktionen. Jetzt ist dein Ratgeber komplett.": "<strong>Nou azi: secțiunea ③ Funktionen (funcții).</strong> Acum ghidul tău e complet.",
+ "Das stimmt, aber es geht kürzer: mit dem Doppelpunkt. B2:B6 heißt: B2 bis B6.": "E corect, dar merge mai scurt: cu două puncte. <code>B2:B6</code> înseamnă: B2 până la B6.",
+ "Mit ; nimmt Calc nur die Zellen, die du aufschreibst. Für „bis“ brauchst du den Doppelpunkt: B2:B6.": "Cu <code>;</code> Calc ia doar celulele pe care le scrii. Pentru „bis” (până la) ai nevoie de două puncte: <code>B2:B6</code>.",
+ "{} zeigt Fehler:522: Deine Formel zählt ihre eigene Zelle mit. Nimm nur B2 bis B6.": "{} arată <strong>Fehler:522</strong>: formula ta își numără și propria celulă. Ia doar B2 până la B6.",
+ "Das Ergebnis passt nur zufällig. Nimm in {} genau die fünf Tage: B2:B6.": "Rezultatul se potrivește doar întâmplător. Ia în {} exact cele cinci zile: <code>B2:B6</code>."
 }

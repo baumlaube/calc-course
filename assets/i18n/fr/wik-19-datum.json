@@ -94,8 +94,6 @@
  "Calc zählt die Tage. Darum kann man mit einem Datum rechnen.": "Calc compte les jours. C'est pourquoi on peut calculer avec une date.",
  "Mit Text könnte Calc nicht rechnen.": "Avec du texte, Calc ne pourrait pas calculer.",
  "Eine Formel fängt immer mit = an.": "Une formule commence toujours par =.",
- "In B1 steht =HEUTE(). Du öffnest die Datei morgen wieder. Was zeigt B1?": "En B1, il y a <code>=HEUTE()</code>. Tu rouvres le fichier demain. Que montre B1 ?",
- "das Datum von morgen": "la date de demain",
  "das Datum von heute": "la date d'aujourd'hui",
  "nichts": "rien",
  "HEUTE() nimmt immer den Tag, an dem die Datei offen ist.": "HEUTE() prend toujours le jour où le fichier est ouvert.",
@@ -179,8 +177,12 @@
  "Mit = gehört die 12 selbst dazu. Ohne = beginnt es erst bei 13.": "Avec =, le 12 lui-même en fait partie. Sans =, ça commence seulement à 13.",
  "12 ist nicht größer als 12. Deniz müsste draußen bleiben.": "12 n'est pas plus grand que 12. Deniz devrait rester dehors.",
  "Das fragt nach allen, die jünger als 12 sind.": "Ça demande tous ceux qui ont moins de 12 ans.",
- "Bei genau 0 € ist das Konto noch nicht im Minus. Nimm < ohne =.": "À exactement 0 €, le compte n'est pas encore dans le rouge. Prends <code>&lt;</code> sans =.",
  "letzter Tag": "dernier jour",
  "Kurzvideo: Mit Datum rechnen in Calc": "<strong>Courte vidéo :</strong> Calculer avec des dates dans Calc",
- "Im Video siehst du eine neuere Version von Calc. Dort heißt das Format „Dezimalzahl“. In der Schule heißt es „Zahl“.": "Dans la vidéo, tu vois une version plus récente de Calc. Là, le format s’appelle „Dezimalzahl“ (nombre décimal). À l’école, il s’appelle „Zahl“ (nombre)."
+ "Im Video siehst du eine neuere Version von Calc. Dort heißt das Format „Dezimalzahl“. In der Schule heißt es „Zahl“.": "Dans la vidéo, tu vois une version plus récente de Calc. Là, le format s’appelle „Dezimalzahl“ (nombre décimal). À l’école, il s’appelle „Zahl“ (nombre).",
+ "Am 10. Mai tippst du in B1 =HEUTE(). Am 11. Mai öffnest du die Datei wieder. Was zeigt B1?": "Le 10 mai, tu tapes <code>=HEUTE()</code> en B1. Le 11 mai, tu rouvres le fichier. Que montre B1 ?",
+ "den 11. Mai": "le 11 mai",
+ "den 10. Mai": "le 10 mai",
+ "Eine Zelle in deiner Formel enthält Text. Der Termin steht in Spalte B, heute steht in B1.": "Une cellule de ta formule contient du texte. La date est dans la colonne B, aujourd'hui est en B1.",
+ "Bei genau 0 € ist das Konto noch nicht im Minus. Prüf dein Zeichen: Was passiert bei 0?": "À exactement 0 €, le compte n'est pas encore dans le rouge. Vérifie ton signe : que se passe-t-il à 0 ?"
 }

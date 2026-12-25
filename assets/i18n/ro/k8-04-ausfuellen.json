@@ -79,14 +79,11 @@
  "In D3 steht =B3*C3. Schau auf die farbigen Rahmen: Calc hat die Zeilennummern um 1 erhöht.": "În D3 e <code>=B3*C3</code>. Uită-te la chenarele colorate: Calc a <strong>mărit numerele rândurilor cu 1</strong>.",
  "Darum rechnet D3 mit den Getränken: 2 × 8,00 € = 16,00 €. Klick auch D4 bis D6 an.": "De aceea D3 calculează cu băuturile: 2 × 8,00 € = 16,00 €. Dă clic și pe D4 până la D6.",
  "■ D2 nach unten ausfüllen (bis D6)": "■ Umple D2 în jos (până la D6)",
- "In D7 hast du eine Zahl getippt. Lass Calc rechnen: =SUMME(D2:D6)": "Ai scris un număr în D7. Lasă Calc să calculeze: <code>=SUMME(D2:D6)</code>",
  "✔ Summe stimmt! Bonus: Ändere die Anzahl Pizza in B4 auf 8. Was passiert?": "✔ Totalul e corect! <strong>Bonus:</strong> Schimbă numărul de pizza din B4 în 8. Ce se întâmplă?",
  "Die Summe stimmt noch nicht. Tipp: =SUMME(D2:D6)": "Totalul nu e încă corect. Sfat: <code>=SUMME(D2:D6)</code>",
  "Tippe in D2 eine Formel.": "Scrie o formulă în D2.",
  "In D2 steht der Fehler {}. Prüfe die Schreibweise.": "D2 arată eroarea <strong>{}</strong>. Verifică ce ai scris.",
  "D2 rechnet noch nicht richtig. Gesucht ist: Anzahl (B2) × Preis (C2).": "D2 nu calculează încă corect. Ne trebuie: cantitatea (B2) × prețul (C2).",
- "D2 zeigt 6,00 €. Jetzt füll aus: Zieh das kleine Quadrat unten rechts an D2 nach unten bis D6.": "D2 arată 6,00 €. Acum umple: trage pătrățelul din dreapta jos al lui D2 în jos până la D6.",
- "Überall steht 6,00 €! In deiner Formel stehen feste Zahlen. Die zählen beim Ausfüllen nicht mit. Nimm die Zellen: =B2*C2.": "Fiecare rând arată 6,00 €! Formula ta conține <strong>numere fixe</strong>. Ele nu se mută la umplere. Folosește celulele: <code>=B2*C2</code>.",
  "Ein Stück zu weit gezogen: Jetzt steht auch in D7 eine Formel. Da soll aber die Summe hin. Klick D7 an und tipp dort =SUMME(D2:D6).": "Ai tras puțin prea departe: acum și în D7 e o formulă. Dar acolo trebuie suma. Dă clic pe D7 și scrie acolo <code>=SUMME(D2:D6)</code>.",
  "Noch nicht ganz unten. Leer sind noch: {}. Zieh von D2 aus bis D6.": "Încă nu ai ajuns jos. Mai sunt goale: {}. Trage de la D2 până la D6.",
  "Du hast D2 geändert. Fülle noch einmal nach unten aus!": "Ai schimbat D2. Umple din nou în jos!",
@@ -140,5 +137,9 @@
  "Handy": "Handy (telefon mobil)",
  "Kino": "Kino (cinema)",
  "Sparen": "Sparen (economii)",
- "Summe": "Summe (total)"
+ "Summe": "Summe (total)",
+ "In {} steht keine Zahl. Damit kann Calc nicht rechnen. Tippe nur die Zahl, zum Beispiel 8.": "În {} nu este un număr. Cu asta Calc nu poate calcula. Scrie doar numărul, de exemplu <code>8</code>.",
+ "In D7 steht noch keine Formel. Eine Formel beginnt mit =: =SUMME(D2:D6)": "În D7 nu este încă o formulă. O formulă începe cu <code>=</code>: <code>=SUMME(D2:D6)</code>",
+ "D2 stimmt. Jetzt füll aus: Zieh das kleine Quadrat unten rechts an D2 nach unten bis D6.": "D2 e corect. Acum umple: trage pătrățelul din dreapta jos al lui D2 în jos până la D6.",
+ "In deiner Formel steht eine feste Zahl. Die ändert sich beim Ausfüllen nicht. Nimm nur Zellen: =B2*C2.": "În formula ta este un <strong>număr fix</strong>. El nu se schimbă la umplere. Folosește doar celule: <code>=B2*C2</code>."
 }

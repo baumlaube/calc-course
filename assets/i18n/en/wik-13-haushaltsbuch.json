@@ -121,11 +121,8 @@
  "In welcher Reihenfolge trägst du die Zettel ein?": "In which order do you enter the slips?",
  "zuerst alle Einnahmen, dann die Ausgaben": "first all income, then the expenses",
  "Dann stimmt der Bestand zwischendurch nicht.": "Then the balance is not right in between.",
- "Du tippst 4.99 mit Punkt. Was passiert?": "You type <code>4.99</code> with a dot. What happens?",
- "Calc macht Text daraus. Der Bestand zeigt #WERT!.": "Calc turns it into text. The balance shows #WERT!.",
  "Calc rechnet mit 4,99 €.": "Calc calculates with 4,99 €.",
  "Calc rundet auf 5 €.": "Calc rounds to 5 €.",
- "Im deutschen Calc kommt ein Komma: 4,99.": "In German Calc you use a comma: 4,99.",
  "Mit Punkt erkennt das deutsche Calc keine Zahl.": "With a dot, German Calc does not recognise a number.",
  "Gerundet wird nicht – es wird Text.": "Nothing is rounded – it becomes text.",
  "Döner, Bäckerei und Snacks sind Essen: 6,00 € + 2,80 € + 3,20 € = 12,00 €. Das ist mehr als die 10,00 € fürs Handy.": "Döner, bakery and snacks are food: 6,00 € + 2,80 € + 3,20 € = 12,00 €. That is more than the 10,00 € for the phone.",
@@ -152,5 +149,9 @@
  "Ein Kreis zeigt, wie sich ein Ganzes in Teile aufteilt.": "A Kreis (pie) shows how a whole is split into parts.",
  "Eine Linie zeigt, wie sich etwas mit der Zeit ändert.": "A Linie (line) shows how something changes over time.",
  "Ein Bild zeigt die Aufteilung auf einen Blick.": "A picture shows the split at a glance.",
- "Spalte wählen": "Choose a column"
+ "Spalte wählen": "Choose a column",
+ "✘ Text, steht links. Calc zieht den Betrag nicht ab – ohne Fehlermeldung.": "✘ Text, aligned left. Calc doesn't subtract the amount – with no error message.",
+ "Du tippst bei Essen 4.99 mit Punkt. Was passiert?": "For Essen (food) you type <code>4.99</code> with a dot. What happens?",
+ "Calc macht Text daraus und zieht den Betrag nicht ab.": "Calc turns it into text and doesn't subtract the amount.",
+ "SUMME übergeht Text. Der Bestand bleibt zu hoch, und Calc meldet keinen Fehler. Richtig ist das Komma: 4,99.": "SUMME skips text. The balance stays too high, and Calc shows no error. The comma is correct: 4,99."
 }

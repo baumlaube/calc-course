@@ -164,7 +164,6 @@
  "{} ist kein Geld – kein €.": "{} para değil – € yok.",
  "{} zeigt noch alle Nachkommastellen. Tipp: erst Als Dezimalzahl formatieren (zwei Stellen), dann einmal Dezimalstelle entfernen.": "{} hâlâ bütün ondalık basamakları gösteriyor. İpucu: önce Als Dezimalzahl formatieren (iki basamak), sonra bir kez Dezimalstelle entfernen.",
  "{}: genau eine Nachkommastelle – jetzt sind es {}.": "{}: tam olarak bir ondalık basamak – şimdi {} tane.",
- "{}: Halbe Brezeln gibt es nicht – keine Nachkommastellen.": "{}: yarım Brezel olmaz – ondalık basamak yok.",
  "{}: Der Tausenderpunkt fehlt – Tausendertrennzeichen.": "{}: binlik nokta eksik – Tausendertrennzeichen.",
  "{}: Die Kopfzeile ist fett.": "{}: başlık satırı kalın.",
  "{}: Die Summe ist fett.": "{}: toplam kalın.",
@@ -188,5 +187,6 @@
  "Von vorn": "Baştan",
  "Nächste Liste ▶": "Sonraki liste ▶",
  "Liste {} von {}": "Liste {} / {}",
- "Kurzvideo: Formatieren wie im Büro in Calc": "<strong>Kısa video:</strong> Calc'te ofisteki gibi biçimlendirmek"
+ "Kurzvideo: Formatieren wie im Büro in Calc": "<strong>Kısa video:</strong> Calc'te ofisteki gibi biçimlendirmek",
+ "{}: Hier zählst du ganze Dinge – keine Nachkommastellen.": "{}: Burada tam şeyleri sayıyorsun – ondalık basamak yok."
 }

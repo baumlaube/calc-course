@@ -79,14 +79,11 @@
  "In D3 steht =B3*C3. Schau auf die farbigen Rahmen: Calc hat die Zeilennummern um 1 erhöht.": "W D3 jest <code>=B3*C3</code>. Spójrz na kolorowe ramki: Calc <strong>zwiększył numery wierszy o 1</strong>.",
  "Darum rechnet D3 mit den Getränken: 2 × 8,00 € = 16,00 €. Klick auch D4 bis D6 an.": "Dlatego D3 liczy z napojami: 2 × 8,00 € = 16,00 €. Kliknij też D4 do D6.",
  "■ D2 nach unten ausfüllen (bis D6)": "■ Wypełnij D2 w dół (do D6)",
- "In D7 hast du eine Zahl getippt. Lass Calc rechnen: =SUMME(D2:D6)": "W D7 jest wpisana liczba. Niech Calc liczy: <code>=SUMME(D2:D6)</code>",
  "✔ Summe stimmt! Bonus: Ändere die Anzahl Pizza in B4 auf 8. Was passiert?": "✔ Suma jest dobrze! <strong>Bonus:</strong> Zmień liczbę pizz w B4 na 8. Co się dzieje?",
  "Die Summe stimmt noch nicht. Tipp: =SUMME(D2:D6)": "Suma jeszcze nie jest dobrze. Wskazówka: <code>=SUMME(D2:D6)</code>",
  "Tippe in D2 eine Formel.": "Wpisz formułę w D2.",
  "In D2 steht der Fehler {}. Prüfe die Schreibweise.": "D2 pokazuje błąd <strong>{}</strong>. Sprawdź, jak to jest napisane.",
  "D2 rechnet noch nicht richtig. Gesucht ist: Anzahl (B2) × Preis (C2).": "D2 jeszcze nie liczy dobrze. Potrzeba: ilość (B2) × cena (C2).",
- "D2 zeigt 6,00 €. Jetzt füll aus: Zieh das kleine Quadrat unten rechts an D2 nach unten bis D6.": "D2 pokazuje 6,00 €. Teraz wypełnij: przeciągnij mały kwadrat w prawym dolnym rogu D2 w dół do D6.",
- "Überall steht 6,00 €! In deiner Formel stehen feste Zahlen. Die zählen beim Ausfüllen nicht mit. Nimm die Zellen: =B2*C2.": "Każdy wiersz pokazuje 6,00 €! Twoja formuła zawiera <strong>stałe liczby</strong>. Przy wypełnianiu się nie przesuwają. Użyj komórek: <code>=B2*C2</code>.",
  "Ein Stück zu weit gezogen: Jetzt steht auch in D7 eine Formel. Da soll aber die Summe hin. Klick D7 an und tipp dort =SUMME(D2:D6).": "Trochę za daleko: teraz także w D7 jest formuła. A tam ma być suma. Kliknij D7 i wpisz tam <code>=SUMME(D2:D6)</code>.",
  "Noch nicht ganz unten. Leer sind noch: {}. Zieh von D2 aus bis D6.": "Jeszcze nie do końca. Puste są jeszcze: {}. Przeciągnij od D2 do D6.",
  "Du hast D2 geändert. Fülle noch einmal nach unten aus!": "D2 jest zmienione. Wypełnij jeszcze raz w dół!",
@@ -140,5 +137,9 @@
  "Handy": "Handy (komórka)",
  "Kino": "Kino",
  "Sparen": "Sparen (oszczędzanie)",
- "Summe": "Summe (suma)"
+ "Summe": "Summe (suma)",
+ "In {} steht keine Zahl. Damit kann Calc nicht rechnen. Tippe nur die Zahl, zum Beispiel 8.": "W {} nie ma liczby. Z tym Calc nie umie liczyć. Wpisz tylko liczbę, na przykład <code>8</code>.",
+ "In D7 steht noch keine Formel. Eine Formel beginnt mit =: =SUMME(D2:D6)": "W D7 nie ma jeszcze formuły. Formuła zaczyna się od <code>=</code>: <code>=SUMME(D2:D6)</code>",
+ "D2 stimmt. Jetzt füll aus: Zieh das kleine Quadrat unten rechts an D2 nach unten bis D6.": "D2 się zgadza. Teraz wypełnij: przeciągnij mały kwadrat w prawym dolnym rogu D2 w dół do D6.",
+ "In deiner Formel steht eine feste Zahl. Die ändert sich beim Ausfüllen nicht. Nimm nur Zellen: =B2*C2.": "W twojej formule jest <strong>stała liczba</strong>. Przy wypełnianiu się nie zmienia. Użyj tylko komórek: <code>=B2*C2</code>."
 }

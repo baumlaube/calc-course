@@ -65,7 +65,6 @@
  "Kino: Wer unter 18 ist, zahlt 8 €. Alle anderen zahlen 10 €. Schreib die Formel in B2.": "Cinema: anyone <strong>under 18</strong> pays 8 €. Everyone else pays 10 €. Write the formula in B2.",
  "Wer genau 18 ist, zahlt schon 10 €. „unter 18“ heißt <.": "Anyone who is exactly 18 already pays 10 €. “under 18” means <code>&lt;</code>.",
  "Zahlen stehen ohne Anführungszeichen.": "Numbers are written without quotation marks.",
- "Die Grenze für „bestanden“ steht in B1. Welche Formel kannst du in C4 schreiben und nach unten ziehen?": "The limit for “bestanden” (passed) is in B1. Which formula can you write in C4 and drag down?",
  "Die Grenze kommt aus B1. Das $ hält B1 beim Ziehen fest.": "The limit comes from B1. The <code>$</code> keeps B1 fixed when you drag.",
  "Die 15 steht fest in der Formel. Ändert sich die Grenze, musst du jede Formel ändern.": "The 15 is fixed in the formula. If the limit changes, you have to change every formula.",
  "Beim Ziehen rutscht B1 nach unten auf B2, B3 …": "When you drag, B1 slides down to B2, B3 …",
@@ -79,7 +78,6 @@
  "Das ist egal.": "It doesn’t matter.",
  "Calc nimmt die erste Regel, die passt. Die strengere Regel kommt nach oben.": "Calc takes the first rule that fits. The stricter rule goes at the top.",
  "Calc nimmt die erste Regel, die passt. Die Reihenfolge ist wichtig.": "Calc takes the first rule that fits. The order matters.",
- "Lies dort das Merke und mach das Labor noch einmal. Dann komm hierher zurück.": "Read the Merke (summary) there and do the lab again. Then come back here.",
  "Den Farbeimer": "The paint bucket",
  "{}: Wer mindestens {} {} hat, hat „bestanden“, sonst „durchgefallen“.": "{}: Anyone with <strong>at least {} {}</strong> gets „bestanden“ (passed), otherwise „durchgefallen“ (failed).",
  "A3 kostet genau {} €. Das ist nicht weniger als {} € – also Nein. Nimm <, nicht <=.": "A3 costs exactly {} €. That is not less than {} € – so Nein. Use <code>&lt;</code>, not <code>&lt;=</code>.",
@@ -98,7 +96,6 @@
  "Die Farbe stimmt nicht. Prüfe die Vorlage.": "The colour is wrong. Check the style.",
  "Noch nicht ganz. Prüfe Bedingung und Zahl.": "Not quite yet. Check the condition and the number.",
  "Das /100 ist zu viel. In B2 steht schon 0,2.": "The /100 is too much. B2 already contains 0,2.",
- "Plus rechnet 20 % dazu, nicht davon.": "Plus adds 20 %, it doesn't take it away.",
  "Ja käme nur, wenn in A5 Hund stünde.": "Ja would only come if A5 contained Hund.",
  "Die Formel ist richtig geschrieben. Text steht in Anführungszeichen.": "The formula is written correctly. Text goes in quotation marks.",
  "Bei > zählt 50 nicht mit. Wer genau 50 hat, fällt heraus.": "With &gt;, 50 doesn't count. Someone with exactly 50 drops out.",
@@ -157,5 +154,8 @@
  "Preis mal Prozentsatz: 50 € · 20 % = 10 €. Kein /100.": "Price times percentage: 50 € · 20 % = 10 €. No /100.",
  "Tipp: =A2*{}%": "Tip: <code>=A2*{}%</code>",
  "Rabatt in € = Preis mal Prozentsatz: =A2*{}%. Kein /100.": "Discount in € = price times percentage: <code>=A2*{}%</code>. No /100.",
- "Auch für die Probe: Ratgeber Fehlerdetektiv · Ratgeber Prozentrechnung · Ratgeber Bedingte Formatierung": "Also for the test: <a href=\"fehler-ratgeber.pdf\">Ratgeber Fehlerdetektiv</a> · <a href=\"prozent-ratgeber.pdf\">Ratgeber Prozentrechnung</a> · <a href=\"bedingt-ratgeber.pdf\">Ratgeber Bedingte Formatierung</a>"
+ "Auch für die Probe: Ratgeber Fehlerdetektiv · Ratgeber Prozentrechnung · Ratgeber Bedingte Formatierung": "Also for the test: <a href=\"fehler-ratgeber.pdf\">Ratgeber Fehlerdetektiv</a> · <a href=\"prozent-ratgeber.pdf\">Ratgeber Prozentrechnung</a> · <a href=\"bedingt-ratgeber.pdf\">Ratgeber Bedingte Formatierung</a>",
+ "In B2 steht für Calc 0,2. Plus rechnet nur 0,2 dazu.": "For Calc, B2 contains 0,2. Plus only adds 0,2.",
+ "Die Grenze für „bestanden“ steht in B1. Sie kann sich ändern. Welche Formel in C4 stimmt nach dem Ziehen und auch nach einer neuen Grenze?": "The limit for “bestanden” (passed) is in B1. It can change. Which formula in C4 is correct after dragging and also after a new limit?",
+ "Öffne dort den Ratgeber und mach das Labor noch einmal. Dann komm hierher zurück.": "Open the guide (Ratgeber) there and do the lab again. Then come back here."
 }

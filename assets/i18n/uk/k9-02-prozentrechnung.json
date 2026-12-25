@@ -87,7 +87,6 @@
  "20 % = 20 : 100 = 0,2. Das %-Format zeigt nur 20 % an.": "20 % = 20 : 100 = 0,2. Формат % лише показує 20 %.",
  "Die Jacke kostet 50 €, Rabatt 20 %. Was zeigt =B5*$B$2/100?": "Куртка коштує 50 €, знижка 20 %. Що показує <code>=B5*$B$2/100</code>?",
  "Das /100 ist zu viel: 50 · 0,2 : 100 = 0,10 €.": "/100 – зайве: 50 · 0,2 : 100 = 0,10 €.",
- "Rabatt steht in C5, Preis in B5. Welche Formel ergibt den neuen Preis?": "Знижка в C5, ціна в B5. Яка формула дає нову ціну?",
  "Neuer Preis = Preis minus Rabatt.": "Нова ціна = ціна мінус знижка.",
  "Wie tippst du 30 % richtig in eine Zelle?": "Як правильно ввести 30 % у клітинку?",
  "Mit %-Zeichen ist es für Calc die Zahl 0,3. Ein Wort macht alles zu Text.": "Зі знаком % для Calc це число 0,3. Слово робить усе текстом.",
@@ -109,5 +108,9 @@
  "Das ist nur die Steuer: 9,50 €. Der Netto-Preis fehlt noch.": "Це лише податок: 9,50 €. Ціни нетто ще бракує.",
  "C5 ist 19 % = 0,19. Du addierst also nur 0,19 €.": "C5 – це 19 % = 0,19. Тобто ти додаєш лише 0,19 €.",
  "=B5-C5 → {} − {} = {}.Neuer Preis = Preis minus Rabatt.": "<code>=B5-C5</code> → {} − {} = <strong>{}</strong>.<br>Нова ціна = ціна мінус знижка.",
- "🧮 Die Mathe dahinter verstehen, im Mathekurs: Die drei Prozentaufgaben": "🧮 Зрозумій математику, яка за цим стоїть, у курсі математики (німецькою): <a href=\"https://mathe.herrseibert.de/prozent/\">Три задачі на відсотки</a>"
+ "🧮 Die Mathe dahinter verstehen, im Mathekurs: Die drei Prozentaufgaben": "🧮 Зрозумій математику, яка за цим стоїть, у курсі математики (німецькою): <a href=\"https://mathe.herrseibert.de/prozent/\">Три задачі на відсотки</a>",
+ "Der Rabatt in € steht in C5, der Preis in B5. Welche Formel ergibt den neuen Preis?": "Знижка в € стоїть у C5, ціна – у B5. Яка формула дає нову ціну?",
+ "In C2 steht jetzt {}. Klick auf % Als Prozent formatieren.": "У C2 тепер стоїть <strong>{}</strong>. Клацни на <strong>% Als Prozent formatieren</strong> (форматувати як відсоток).",
+ "🏆 Genau! Erst rechnen, dann formatieren: Aus 0,4 wird 40 %. Experiment geschafft.": "🏆 Саме так! Спочатку рахувати, потім форматувати: з 0,4 стає 40 %. Експеримент виконано.",
+ "Spalte C stimmt. Klick D6 an: Preis und Rabatt müssen aus Zeile 6 kommen. Schreib in D5 =B5-C5 und füll noch einmal aus.": "Стовпець C правильний. Клацни на D6: ціна і знижка мають бути з рядка 6. Напиши в D5 <code>=B5-C5</code> і заповни ще раз."
 }

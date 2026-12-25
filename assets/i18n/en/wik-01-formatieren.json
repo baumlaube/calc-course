@@ -164,7 +164,6 @@
  "{} ist kein Geld – kein €.": "{} is not money – no €.",
  "{} zeigt noch alle Nachkommastellen. Tipp: erst Als Dezimalzahl formatieren (zwei Stellen), dann einmal Dezimalstelle entfernen.": "{} still shows all decimal places. Tip: first Als Dezimalzahl formatieren (two places), then Dezimalstelle entfernen once.",
  "{}: genau eine Nachkommastelle – jetzt sind es {}.": "{}: exactly one decimal place – now there are {}.",
- "{}: Halbe Brezeln gibt es nicht – keine Nachkommastellen.": "{}: there are no half pretzels – no decimal places.",
  "{}: Der Tausenderpunkt fehlt – Tausendertrennzeichen.": "{}: the thousands separator is missing – Tausendertrennzeichen.",
  "{}: Die Kopfzeile ist fett.": "{}: the header row is bold.",
  "{}: Die Summe ist fett.": "{}: the sum is bold.",
@@ -188,5 +187,6 @@
  "Von vorn": "Start again",
  "Nächste Liste ▶": "Next list ▶",
  "Liste {} von {}": "List {} of {}",
- "Kurzvideo: Formatieren wie im Büro in Calc": "<strong>Short video:</strong> Formatting like in an office in Calc"
+ "Kurzvideo: Formatieren wie im Büro in Calc": "<strong>Short video:</strong> Formatting like in an office in Calc",
+ "{}: Hier zählst du ganze Dinge – keine Nachkommastellen.": "{}: here you count whole things – no decimal places."
 }

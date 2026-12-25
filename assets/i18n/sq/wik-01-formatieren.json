@@ -164,7 +164,6 @@
  "{} ist kein Geld – kein €.": "{} nuk është para – pa €.",
  "{} zeigt noch alle Nachkommastellen. Tipp: erst Als Dezimalzahl formatieren (zwei Stellen), dann einmal Dezimalstelle entfernen.": "{} ende tregon të gjitha shifrat pas presjes. Këshillë: fillimisht Als Dezimalzahl formatieren (dy shifra), pastaj një herë Dezimalstelle entfernen.",
  "{}: genau eine Nachkommastelle – jetzt sind es {}.": "{}: saktësisht një shifër pas presjes – tani janë {}.",
- "{}: Halbe Brezeln gibt es nicht – keine Nachkommastellen.": "{}: gjysmë gjevrekësh nuk ka – pa shifra pas presjes.",
  "{}: Der Tausenderpunkt fehlt – Tausendertrennzeichen.": "{}: mungon pika mijëshe – Tausendertrennzeichen.",
  "{}: Die Kopfzeile ist fett.": "{}: rreshti i titujve është i trashë.",
  "{}: Die Summe ist fett.": "{}: shuma është e trashë.",
@@ -188,5 +187,6 @@
  "Von vorn": "Nga fillimi",
  "Nächste Liste ▶": "Lista tjetër ▶",
  "Liste {} von {}": "Lista {} nga {}",
- "Kurzvideo: Formatieren wie im Büro in Calc": "<strong>Video e shkurtër:</strong> Formatim si në zyrë në Calc"
+ "Kurzvideo: Formatieren wie im Büro in Calc": "<strong>Video e shkurtër:</strong> Formatim si në zyrë në Calc",
+ "{}: Hier zählst du ganze Dinge – keine Nachkommastellen.": "{}: Këtu numëron gjëra të plota – pa shifra pas presjes."
 }

@@ -65,7 +65,6 @@
  "Kino: Wer unter 18 ist, zahlt 8 €. Alle anderen zahlen 10 €. Schreib die Formel in B2.": "Кіно: хто <strong>молодший за 18</strong>, платить 8 €. Усі інші платять 10 €. Напиши формулу в B2.",
  "Wer genau 18 ist, zahlt schon 10 €. „unter 18“ heißt <.": "Хто має рівно 18, уже платить 10 €. «молодший за 18» означає <code>&lt;</code>.",
  "Zahlen stehen ohne Anführungszeichen.": "Числа пишуть без лапок.",
- "Die Grenze für „bestanden“ steht in B1. Welche Formel kannst du in C4 schreiben und nach unten ziehen?": "Межа для «bestanden» (склав) стоїть у B1. Яку формулу можна написати в C4 і потягнути вниз?",
  "Die Grenze kommt aus B1. Das $ hält B1 beim Ziehen fest.": "Межа береться з B1. <code>$</code> закріплює B1, коли тягнеш.",
  "Die 15 steht fest in der Formel. Ändert sich die Grenze, musst du jede Formel ändern.": "15 записано у формулі назавжди. Якщо межа зміниться, доведеться змінювати кожну формулу.",
  "Beim Ziehen rutscht B1 nach unten auf B2, B3 …": "Коли тягнеш, B1 зсувається вниз на B2, B3 …",
@@ -79,7 +78,6 @@
  "Das ist egal.": "Це не важливо.",
  "Calc nimmt die erste Regel, die passt. Die strengere Regel kommt nach oben.": "Calc бере перше правило, яке підходить. Суворіше правило ставлять угору.",
  "Calc nimmt die erste Regel, die passt. Die Reihenfolge ist wichtig.": "Calc бере перше правило, яке підходить. Порядок важливий.",
- "Lies dort das Merke und mach das Labor noch einmal. Dann komm hierher zurück.": "Прочитай там Merke (підсумок) і ще раз пройди лабораторію. Потім повертайся сюди.",
  "Den Farbeimer": "Відерце з фарбою",
  "{}: Wer mindestens {} {} hat, hat „bestanden“, sonst „durchgefallen“.": "{}: Хто має <strong>щонайменше {} {}</strong>, отримує «bestanden» (склав), інакше «durchgefallen» (не склав).",
  "A3 kostet genau {} €. Das ist nicht weniger als {} € – also Nein. Nimm <, nicht <=.": "A3 коштує рівно {} €. Це не менше ніж {} € – отже Nein. Візьми <code>&lt;</code>, а не <code>&lt;=</code>.",
@@ -98,7 +96,6 @@
  "Die Farbe stimmt nicht. Prüfe die Vorlage.": "Колір неправильний. Перевір стиль.",
  "Noch nicht ganz. Prüfe Bedingung und Zahl.": "Ще не зовсім. Перевір умову і число.",
  "Das /100 ist zu viel. In B2 steht schon 0,2.": "/100 тут зайве. У B2 вже стоїть 0,2.",
- "Plus rechnet 20 % dazu, nicht davon.": "Плюс додає 20 %, а не віднімає.",
  "Ja käme nur, wenn in A5 Hund stünde.": "Ja було б тільки тоді, якби в A5 стояло Hund.",
  "Die Formel ist richtig geschrieben. Text steht in Anführungszeichen.": "Формулу написано правильно. Текст стоїть у лапках.",
  "Bei > zählt 50 nicht mit. Wer genau 50 hat, fällt heraus.": "З &gt; число 50 не рахується. Хто має рівно 50, випадає.",
@@ -157,5 +154,8 @@
  "Preis mal Prozentsatz: 50 € · 20 % = 10 €. Kein /100.": "Ціна помножити на відсоток: 50 € · 20 % = 10 €. Без /100.",
  "Tipp: =A2*{}%": "Підказка: <code>=A2*{}%</code>",
  "Rabatt in € = Preis mal Prozentsatz: =A2*{}%. Kein /100.": "Знижка в € = ціна помножити на відсоток: <code>=A2*{}%</code>. Без /100.",
- "Auch für die Probe: Ratgeber Fehlerdetektiv · Ratgeber Prozentrechnung · Ratgeber Bedingte Formatierung": "Також для контрольної: <a href=\"fehler-ratgeber.pdf\">Ratgeber Fehlerdetektiv</a> · <a href=\"prozent-ratgeber.pdf\">Ratgeber Prozentrechnung</a> · <a href=\"bedingt-ratgeber.pdf\">Ratgeber Bedingte Formatierung</a>"
+ "Auch für die Probe: Ratgeber Fehlerdetektiv · Ratgeber Prozentrechnung · Ratgeber Bedingte Formatierung": "Також для контрольної: <a href=\"fehler-ratgeber.pdf\">Ratgeber Fehlerdetektiv</a> · <a href=\"prozent-ratgeber.pdf\">Ratgeber Prozentrechnung</a> · <a href=\"bedingt-ratgeber.pdf\">Ratgeber Bedingte Formatierung</a>",
+ "In B2 steht für Calc 0,2. Plus rechnet nur 0,2 dazu.": "У B2 для Calc стоїть 0,2. Плюс додає лише 0,2.",
+ "Die Grenze für „bestanden“ steht in B1. Sie kann sich ändern. Welche Formel in C4 stimmt nach dem Ziehen und auch nach einer neuen Grenze?": "Межа для «bestanden» (склав) стоїть у B1. Вона може змінитися. Яка формула в C4 правильна після протягування і також після нової межі?",
+ "Öffne dort den Ratgeber und mach das Labor noch einmal. Dann komm hierher zurück.": "Відкрий там порадник і ще раз пройди лабораторію. Потім повертайся сюди."
 }

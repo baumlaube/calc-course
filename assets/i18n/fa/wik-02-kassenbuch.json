@@ -133,7 +133,6 @@
  "ein Minus": "یک منفی",
  "Leer lassen. Calc rechnet mit 0 weiter.": "خالی بگذار. Calc با 0 ادامه می‌دهد.",
  "Mit Text kann Calc nicht rechnen: #WERT!.": "Calc با متن نمی‌تواند حساب کند: ⁦#WERT!⁩.",
- "Ein Minus wäre ein falscher Betrag.": "منفی یک مبلغ اشتباه بود.",
  "Mia hat den Bestand im Kopf gerechnet und als Zahl getippt. Was ist das Problem?": "میا موجودی را در ذهن حساب کرده و به شکل عدد تایپ کرده است. مشکل چیست؟",
  "Ändert sich oben ein Betrag, bleibt die Zahl falsch.": "اگر بالا مبلغی عوض شود، عدد اشتباه می‌ماند.",
  "Calc kann getippte Zahlen nicht lesen.": "Calc عددهای تایپ‌شده را نمی‌تواند بخواند.",
@@ -161,5 +160,6 @@
  "In der Zelle steht 1234,5. Du klickst auf „Als Währung formatieren“. Was zeigt Calc?": "در خانه 1234,5 نوشته است. روی „Als Währung formatieren“ کلیک می‌کنی. Calc چه نشان می‌دهد؟",
  "Zwei Nachkommastellen, Tausenderpunkt und € – mit einem Klick.": "دو رقم اعشار، نقطه هزارگان و € – با یک کلیک.",
  "Die Währung bringt auch den Tausenderpunkt und zwei Nachkommastellen.": "قالب پول نقطه هزارگان و دو رقم اعشار را هم می‌آورد.",
- "Geld bekommt zwei Nachkommastellen – gerundet wird nicht.": "پول دو رقم اعشار می‌گیرد – چیزی گرد نمی‌شود."
+ "Geld bekommt zwei Nachkommastellen – gerundet wird nicht.": "پول دو رقم اعشار می‌گیرد – چیزی گرد نمی‌شود.",
+ "Ein Minus allein ist für Calc Text. Dann zeigt der Bestand #WERT!.": "یک منها به‌تنهایی برای ‏Calc متن است. آن‌وقت موجودی ⁦#WERT!⁩ نشان می‌دهد."
 }

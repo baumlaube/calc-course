@@ -133,7 +133,6 @@
  "ein Minus": "bir eksi",
  "Leer lassen. Calc rechnet mit 0 weiter.": "Boş bırak. Calc 0 ile hesaplamaya devam eder.",
  "Mit Text kann Calc nicht rechnen: #WERT!.": "Calc metinle hesap yapamaz: #WERT!.",
- "Ein Minus wäre ein falscher Betrag.": "Eksi yanlış bir tutar olurdu.",
  "Mia hat den Bestand im Kopf gerechnet und als Zahl getippt. Was ist das Problem?": "Mia bakiyeyi kafadan hesaplayıp sayı olarak yazdı. Sorun ne?",
  "Ändert sich oben ein Betrag, bleibt die Zahl falsch.": "Yukarıda bir tutar değişirse sayı yanlış kalır.",
  "Calc kann getippte Zahlen nicht lesen.": "Calc yazılmış sayıları okuyamaz.",
@@ -161,5 +160,6 @@
  "In der Zelle steht 1234,5. Du klickst auf „Als Währung formatieren“. Was zeigt Calc?": "Hücrede 1234,5 yazıyor. „Als Währung formatieren“e tıklıyorsun. Calc ne gösterir?",
  "Zwei Nachkommastellen, Tausenderpunkt und € – mit einem Klick.": "İki ondalık basamak, binlik nokta ve € – tek tıkla.",
  "Die Währung bringt auch den Tausenderpunkt und zwei Nachkommastellen.": "Para birimi binlik noktayı ve iki ondalık basamağı da getirir.",
- "Geld bekommt zwei Nachkommastellen – gerundet wird nicht.": "Para iki ondalık basamak alır – yuvarlanmaz."
+ "Geld bekommt zwei Nachkommastellen – gerundet wird nicht.": "Para iki ondalık basamak alır – yuvarlanmaz.",
+ "Ein Minus allein ist für Calc Text. Dann zeigt der Bestand #WERT!.": "Tek başına eksi işareti Calc için metindir. O zaman bakiye #WERT! gösterir."
 }

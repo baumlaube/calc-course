@@ -17,7 +17,6 @@
  "🏁 Heute rechnest du aus, wie Geld wächst und was Raten wirklich kosten. Nach den Aufgaben in Calc wartet ein Minispiel auf dich.": "🏁 Dziś obliczysz, jak rośnie pieniądz i ile naprawdę kosztują raty. Po zadaniach w Calc czeka na ciebie minigra.",
  "3 Jahr für Jahr mehr 10 Min": "<span class=\"step-no\">3</span> Rok po roku więcej <span class=\"chip\">10 min</span>",
  "Zinsen: =B4*$B$1Das neue Jahr startet mit dem alten Ende: =D4": "Odsetki: <code>=B4*$B$1</code><br/>Nowy rok zaczyna się od końca starego: <code>=D4</code>",
- "✘ Ab dem 2. Jahr gibt es 0 € Zinsen.": "✘ Od 2. roku jest 0 € odsetek.",
  "Der Zinssatz ist beim Ziehen weggerutscht.": "Stopa procentowa przesunęła się przy przeciąganiu.",
  "Halt ihn fest: $B$1": "Zablokuj ją: <code>$B$1</code>",
  "✘ Die Zinsen sind jedes Jahr gleich.": "✘ Odsetki są co roku takie same.",
@@ -87,7 +86,6 @@
  "Das neue Jahr startet mit dem alten Ende.": "Nowy rok zaczyna się od końca starego.",
  "In B4 steht der Anfang vom 1. Jahr. Die Zinsen würden fehlen.": "W B4 jest początek 1. roku. Brakowałoby odsetek.",
  "In C4 stehen nur die Zinsen.": "W C4 są tylko odsetki.",
- "Der Zinssatz steht in B1. Welche Formel kannst du nach unten ziehen?": "Stopa procentowa jest w B1. Którą formułę możesz przeciągnąć w dół?",
  "B1 bleibt fest. B4 wandert mit und wird zu B5, B6 und so weiter.": "B1 zostaje na miejscu. B4 przesuwa się i zmienia w B5, B6 i tak dalej.",
  "B1 rutscht beim Ziehen weg.": "B1 przesuwa się przy przeciąganiu.",
  "So bleibt auch B4 fest. Dann sind die Zinsen jedes Jahr gleich.": "Wtedy także B4 zostaje na miejscu. Odsetki są wtedy co roku takie same.",
@@ -176,5 +174,7 @@
  "von Oma": "od babci",
  "Zinsen": "odsetki",
  "Zinseszins": "procent składany",
- "🧮 Die Mathe dahinter verstehen, im Mathekurs: Zinsen · Zinseszins": "🧮 Zrozum matematykę, która za tym stoi, na kursie matematyki (po niemiecku): <a href=\"https://mathe.herrseibert.de/zinsen/\">Odsetki</a> · <a href=\"https://mathe.herrseibert.de/zinseszins/\">Procent składany</a>"
+ "🧮 Die Mathe dahinter verstehen, im Mathekurs: Zinsen · Zinseszins": "🧮 Zrozum matematykę, która za tym stoi, na kursie matematyki (po niemiecku): <a href=\"https://mathe.herrseibert.de/zinsen/\">Odsetki</a> · <a href=\"https://mathe.herrseibert.de/zinseszins/\">Procent składany</a>",
+ "✘ Im 2. Jahr gibt es 0 € Zinsen. Darunter steht #WERT!": "✘ W 2. roku jest 0 € odsetek. Pod spodem jest <code>#WERT!</code>",
+ "Der Zinssatz steht in B1. Du ziehst die Formel nach unten. Welche rechnet dann in jeder Zeile richtig?": "Stopa procentowa jest w B1. Przeciągasz formułę w dół. Która wtedy liczy dobrze w każdym wierszu?"
 }

@@ -64,7 +64,6 @@
  "Nichts, Writer überspringt sie": "لا شيء، Writer يتخطّاه",
  "Einen leeren Brief": "رسالة فارغة",
  "Jede Zeile wird ein Brief – auch eine leere.": "كل سطر يصبح رسالة – حتى السطر الفارغ.",
- "In E1 steht „PLZ “ mit Leerzeichen am Ende. Wo siehst du das?": "في E1 مكتوب „PLZ “ مع مسافة في النهاية. أين ترى ذلك؟",
  "In der Zelle": "في الخلية",
  "In der Zelle sieht man es nicht. In der Eingabezeile steht der Cursor hinter dem Leerzeichen.": "في الخلية لا تراه. في Eingabezeile (سطر الإدخال) يقف المؤشر بعد المسافة.",
  "Die Liste ist schon mit Writer verbunden. Darfst du „Vorname“ in „Name“ ändern?": "القائمة مربوطة بـ Writer. هل يجوز أن تغيّر „Vorname“ إلى „Name“؟",
@@ -87,7 +86,6 @@
  "🏆 Alle 7 Fehler gefunden! Du bist ein echter Listen-Detektiv.": "🏆 وجدت كل الأخطاء السبعة! أنت محقّق قوائم حقيقي.",
  "Klick die Zelle an, in der Emres Nachname steht.": "اضغط على الخلية التي فيها Nachname (اسم العائلة) لـ إمره.",
  "Spalte B, Zeile 3: B3.": "العمود B، السطر 3: B3.",
- "Calc richtet Zahlen rechts aus und Text links. Was ist in dieser Tabelle Text?": "‏Calc يضع الأرقام على اليمين والنص على اليسار. ما هو النص في هذا الجدول؟",
  "nur Augsburg": "فقط Augsburg",
  "nur 86150": "فقط 86150",
  "beides": "الاثنان",
@@ -111,5 +109,11 @@
  "Zum Vergleich – vorher: So sah die Liste am Anfang aus. Rot sind alle Fehler.": "<strong>للمقارنة – قبل:</strong> هكذا كانت القائمة في البداية. كل الأخطاء باللون الأحمر.",
  "Und nachher: Kopfzeile in Zeile 1, keine Leerzeichen, kein ß, keine Lücken, überall dieselbe Schreibweise. So klappt der Seriendruck.": "<strong>وبعد:</strong> سطر العناوين في السطر 1، بدون مسافات، بدون ß، بدون فراغات، ونفس الكتابة في كل مكان. هكذا ينجح Seriendruck (دمج المراسلات).",
  "⇄ Vorher ▶": "⇄ قبل ▶",
- "⇄ Nachher ▶": "⇄ بعد ▶"
+ "⇄ Nachher ▶": "⇄ بعد ▶",
+ "🔍 In dieser Liste stecken 7 Fehler. Klick die Zellen an, in denen ein Fehler steckt. Schau auch in die Eingabezeile! Ein Punkt · am Ende heißt dort: Da steht ein Leerzeichen.": "🔍 في هذه القائمة <strong>7 أخطاء</strong>. انقر على الخلايا التي فيها خطأ. انظر أيضًا في ‏Eingabezeile (سطر الإدخال)! النقطة ‏<code>·</code> في النهاية تعني هناك: توجد مسافة.",
+ "In E1 steht „PLZ “ mit Leerzeichen am Ende. Wie findest du es?": "في ‏E1 مكتوب „PLZ “ مع مسافة في النهاية. كيف تجد ذلك؟",
+ "Die Zelle genau ansehen": "انظر إلى الخلية بدقة",
+ "In die Eingabezeile klicken: Der Cursor steht nicht direkt hinter dem Z": "انقر في ‏Eingabezeile (سطر الإدخال): المؤشر لا يقف مباشرة بعد ‏Z",
+ "Calc zeigt eine Fehlermeldung": "‏Calc يُظهر رسالة خطأ",
+ "Calc richtet Zahlen rechts aus und Text links. Schau auf Zeile 2. Was ist dort Text?": "‏Calc يضع الأرقام على اليمين والنص على اليسار. انظر إلى الصف ‏2. ما هو النص هناك؟"
 }

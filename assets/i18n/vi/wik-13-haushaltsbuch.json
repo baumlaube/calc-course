@@ -121,11 +121,8 @@
  "In welcher Reihenfolge trägst du die Zettel ein?": "Em ghi các tờ hóa đơn theo thứ tự nào?",
  "zuerst alle Einnahmen, dann die Ausgaben": "trước hết mọi khoản thu, rồi đến khoản chi",
  "Dann stimmt der Bestand zwischendurch nicht.": "Khi đó số dư ở giữa chừng không đúng.",
- "Du tippst 4.99 mit Punkt. Was passiert?": "Em gõ <code>4.99</code> bằng dấu chấm. Chuyện gì xảy ra?",
- "Calc macht Text daraus. Der Bestand zeigt #WERT!.": "Calc biến nó thành chữ. Số dư hiện #WERT!.",
  "Calc rechnet mit 4,99 €.": "Calc tính với 4,99 €.",
  "Calc rundet auf 5 €.": "Calc làm tròn thành 5 €.",
- "Im deutschen Calc kommt ein Komma: 4,99.": "Trong Calc tiếng Đức dùng dấu phẩy: 4,99.",
  "Mit Punkt erkennt das deutsche Calc keine Zahl.": "Với dấu chấm, Calc tiếng Đức không nhận ra số.",
  "Gerundet wird nicht – es wird Text.": "Không làm tròn gì cả – nó thành chữ.",
  "Döner, Bäckerei und Snacks sind Essen: 6,00 € + 2,80 € + 3,20 € = 12,00 €. Das ist mehr als die 10,00 € fürs Handy.": "Döner, tiệm bánh và đồ ăn vặt là ăn uống: 6,00 € + 2,80 € + 3,20 € = 12,00 €. Nhiều hơn 10,00 € cho điện thoại.",
@@ -152,5 +149,9 @@
  "Ein Kreis zeigt, wie sich ein Ganzes in Teile aufteilt.": "Kreis (tròn) cho thấy một tổng thể chia thành các phần như thế nào.",
  "Eine Linie zeigt, wie sich etwas mit der Zeit ändert.": "Linie (đường) cho thấy một thứ thay đổi theo thời gian như thế nào.",
  "Ein Bild zeigt die Aufteilung auf einen Blick.": "Một hình ảnh cho thấy sự phân chia chỉ trong một cái nhìn.",
- "Spalte wählen": "Chọn một cột"
+ "Spalte wählen": "Chọn một cột",
+ "✘ Text, steht links. Calc zieht den Betrag nicht ab – ohne Fehlermeldung.": "✘ Là chữ, nằm bên trái. Calc không trừ số tiền – mà không báo lỗi.",
+ "Du tippst bei Essen 4.99 mit Punkt. Was passiert?": "Ở mục Essen (ăn uống), bạn gõ <code>4.99</code> bằng dấu chấm. Điều gì xảy ra?",
+ "Calc macht Text daraus und zieht den Betrag nicht ab.": "Calc biến nó thành chữ và không trừ số tiền.",
+ "SUMME übergeht Text. Der Bestand bleibt zu hoch, und Calc meldet keinen Fehler. Richtig ist das Komma: 4,99.": "SUMME bỏ qua chữ. Số dư vẫn quá cao, và Calc không báo lỗi. Đúng là dấu phẩy: 4,99."
 }

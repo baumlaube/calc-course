@@ -133,7 +133,6 @@
  "ein Minus": "un menos",
  "Leer lassen. Calc rechnet mit 0 weiter.": "Déjala vacía. Calc sigue calculando con 0.",
  "Mit Text kann Calc nicht rechnen: #WERT!.": "Con texto Calc no puede calcular: #WERT!.",
- "Ein Minus wäre ein falscher Betrag.": "Un menos sería un importe equivocado.",
  "Mia hat den Bestand im Kopf gerechnet und als Zahl getippt. Was ist das Problem?": "Mia calculó el saldo de cabeza y lo escribió como número. ¿Cuál es el problema?",
  "Ändert sich oben ein Betrag, bleibt die Zahl falsch.": "Si cambia un importe más arriba, el número se queda mal.",
  "Calc kann getippte Zahlen nicht lesen.": "Calc no sabe leer números escritos.",
@@ -161,5 +160,6 @@
  "In der Zelle steht 1234,5. Du klickst auf „Als Währung formatieren“. Was zeigt Calc?": "En la celda está 1234,5. Haces clic en „Als Währung formatieren“. ¿Qué muestra Calc?",
  "Zwei Nachkommastellen, Tausenderpunkt und € – mit einem Klick.": "Dos decimales, punto de miles y € – con un clic.",
  "Die Währung bringt auch den Tausenderpunkt und zwei Nachkommastellen.": "La moneda trae también el punto de miles y dos decimales.",
- "Geld bekommt zwei Nachkommastellen – gerundet wird nicht.": "El dinero lleva dos decimales – no se redondea nada."
+ "Geld bekommt zwei Nachkommastellen – gerundet wird nicht.": "El dinero lleva dos decimales – no se redondea nada.",
+ "Ein Minus allein ist für Calc Text. Dann zeigt der Bestand #WERT!.": "Para Calc, un menos solo es texto. Entonces el saldo muestra #WERT!."
 }

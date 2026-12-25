@@ -116,7 +116,6 @@
  "Ohne /100! 9,3 % ist für Calc schon 0,093.": "Without /100! For Calc, 9,3 % is already 0,093.",
  "In C5 steht =B2*B5. Du ziehst C5 nach unten. Was steht in C6?": "C5 has <code>=B2*B5</code>. You drag C5 down. What is in C6?",
  "Ohne $ rutscht beides eine Zeile nach unten. Das Brutto ist weg.": "Without $, both slide down one row. The Brutto is gone.",
- "Das gibt es nur mit $ vor dem B und vor der 2.": "You only get that with $ before the B and before the 2.",
  "Alle Abzüge zusammen stehen in B9: 21,15 %. Das Brutto steht in B2. Welche Formel gibt direkt das Netto?": "All deductions together are in B9: 21,15 %. The Brutto is in B2. Which formula gives the Netto directly?",
  "1 steht für 100 %. 100 % − 21,15 % = 78,85 % bleiben.": "1 stands for 100 %. 100 % − 21,15 % = 78,85 % is left.",
  "Dann ziehst du nur 0,21 € ab. Rechne erst 1 − Satz, dann mal Brutto.": "Then you only subtract 0,21 €. First work out 1 − rate, then multiply by the Brutto.",
@@ -190,5 +189,6 @@
  "Ohne /100! 20 % ist für Calc schon 0,2.": "Without /100! For Calc, 20 % is already 0,2.",
  "Lohnzettel {} von {}": "Payslip {} of {}",
  "Nächster Lohnzettel ▶": "Next payslip ▶",
- "✔ Alles stimmt": "✔ All correct"
+ "✔ Alles stimmt": "✔ All correct",
+ "Auch B2 rutscht mit. Fest bleibt es nur mit $: =$B$2*B5.": "B2 moves along too. It only stays fixed with $: <code>=$B$2*B5</code>."
 }

@@ -121,11 +121,8 @@
  "In welcher Reihenfolge trägst du die Zettel ein?": "Fişleri hangi sırayla yazarsın?",
  "zuerst alle Einnahmen, dann die Ausgaben": "önce bütün gelirler, sonra giderler",
  "Dann stimmt der Bestand zwischendurch nicht.": "O zaman bakiye arada doğru olmaz.",
- "Du tippst 4.99 mit Punkt. Was passiert?": "<code>4.99</code>'u noktayla yazıyorsun. Ne olur?",
- "Calc macht Text daraus. Der Bestand zeigt #WERT!.": "Calc bunu metne çevirir. Bakiye #WERT! gösterir.",
  "Calc rechnet mit 4,99 €.": "Calc 4,99 € ile hesaplar.",
  "Calc rundet auf 5 €.": "Calc 5 €'ya yuvarlar.",
- "Im deutschen Calc kommt ein Komma: 4,99.": "Almanca Calc'ta virgül kullanılır: 4,99.",
  "Mit Punkt erkennt das deutsche Calc keine Zahl.": "Noktayla Almanca Calc sayıyı tanımaz.",
  "Gerundet wird nicht – es wird Text.": "Yuvarlama olmaz – metin olur.",
  "Döner, Bäckerei und Snacks sind Essen: 6,00 € + 2,80 € + 3,20 € = 12,00 €. Das ist mehr als die 10,00 € fürs Handy.": "Döner, fırın ve atıştırmalık yemektir: 6,00 € + 2,80 € + 3,20 € = 12,00 €. Bu, telefona giden 10,00 €'dan fazla.",
@@ -152,5 +149,9 @@
  "Ein Kreis zeigt, wie sich ein Ganzes in Teile aufteilt.": "Kreis (daire), bir bütünün parçalara nasıl bölündüğünü gösterir.",
  "Eine Linie zeigt, wie sich etwas mit der Zeit ändert.": "Linie (çizgi), bir şeyin zamanla nasıl değiştiğini gösterir.",
  "Ein Bild zeigt die Aufteilung auf einen Blick.": "Bir resim dağılımı bir bakışta gösterir.",
- "Spalte wählen": "Bir sütun seç"
+ "Spalte wählen": "Bir sütun seç",
+ "✘ Text, steht links. Calc zieht den Betrag nicht ab – ohne Fehlermeldung.": "✘ Metin, solda duruyor. Calc tutarı çıkarmıyor – hata mesajı olmadan.",
+ "Du tippst bei Essen 4.99 mit Punkt. Was passiert?": "Yemek satırına <code>4.99</code>'u noktayla yazıyorsun. Ne olur?",
+ "Calc macht Text daraus und zieht den Betrag nicht ab.": "Calc bunu metne çevirir ve tutarı çıkarmaz.",
+ "SUMME übergeht Text. Der Bestand bleibt zu hoch, und Calc meldet keinen Fehler. Richtig ist das Komma: 4,99.": "SUMME metni atlar. Bakiye fazla yüksek kalır ve Calc hata bildirmez. Doğrusu virgül: 4,99."
 }

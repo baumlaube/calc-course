@@ -110,7 +110,6 @@
  "Ein ganzer Tag ist 1. 12 Stunden sind ein halber Tag: 0,5.": "Bütün bir gün 1'dir. 12 saat yarım gündür: 0,5.",
  "12 wären für Calc 12 Tage.": "12, Calc için 12 gün olurdu.",
  "Calc zählt in Tagen, nicht in Stunden mit Komma.": "Calc günlerle sayar, virgüllü saatlerle değil.",
- "Lina ist 15. Wie lange darf sie höchstens an einem Tag arbeiten?": "Lina 15 yaşında. Bir günde en fazla ne kadar çalışabilir?",
  "8 Stunden": "8 saat",
  "10 Stunden": "10 saat",
  "6 Stunden": "6 saat",
@@ -120,7 +119,6 @@
  "D3 zeigt 1,75 € – für 3½ Stunden Arbeit! Richtig wären 42,00 €.": "D3 <strong>1,75 €</strong> gösteriyor – 3½ saatlik iş için! Doğrusu 42,00 € olurdu.",
  "Calc rechnet mit Uhrzeiten anders, als du denkst. Wie, das siehst du gleich.": "Calc saatlerle senin düşündüğünden farklı hesaplar. Nasıl olduğunu birazdan göreceksin.",
  "Schicht {} von {}": "Vardiya {} / {}",
- "Wie viele Stunden sind das?": "Bu kaç saat eder?",
  "Gefragt ist eine Kommazahl wie 4,5 – keine Uhrzeit mit Doppelpunkt.": "4,5 gibi bir ondalık sayı isteniyor – iki noktalı bir saat değil.",
  "Tipp eine Zahl, z. B. 4,5.": "Bir sayı yaz, ör. 4,5.",
  "{} sind {} Stunden.": "{}, {} saat eder.",
@@ -152,5 +150,7 @@
  "Minuten": "dakika",
  "keine Pause": "mola yok",
  "Mit Uhrzeiten rechnen": "Saatlerle hesap",
- "Kurzvideo: Mit Uhrzeiten rechnen in Calc": "<strong>Kısa video:</strong> Calc'te saatlerle hesaplamak"
+ "Kurzvideo: Mit Uhrzeiten rechnen in Calc": "<strong>Kısa video:</strong> Calc'te saatlerle hesaplamak",
+ "Lina ist 15 und hat einen Ferienjob. Wie viele Stunden darf sie höchstens an einem Tag arbeiten?": "Lina 15 yaşında ve tatil işi var. Bir günde en fazla kaç saat çalışabilir?",
+ "Wie viele Stunden Arbeitszeit sind das?": "Bu kaç saat çalışma süresi eder?"
 }

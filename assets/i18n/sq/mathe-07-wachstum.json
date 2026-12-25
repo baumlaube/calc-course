@@ -20,7 +20,6 @@
  "🏁 Heute rechnest du aus, wie schnell etwas wächst oder weniger wird. Nach den Aufgaben in Calc wartet ein Minispiel auf dich.": "🏁 Sot llogarit sa shpejt rritet ose pakësohet diçka. Pas detyrave në Calc të pret një minilojë.",
  "3 Algen im Badesee 10 Min": "<span class=\"step-no\">3</span> Alga në liqenin për not <span class=\"chip\">10 min</span>",
  "Wachstumsfaktor bei 20 % mehr: =1+B2Schritt für Schritt: =B6*$B$3In einem Schritt: =$B$1*$B$3^A6": "Faktori i rritjes për 20 % më shumë: <code>=1+B2</code><br/>Hap pas hapi: <code>=B6*$B$3</code><br/>Me një hap: <code>=$B$1*$B$3^A6</code>",
- "✘ Ab der 2. Woche steht 0.": "✘ Nga java e 2-të shkruan 0.",
  "Der Faktor ist beim Ziehen weggerutscht.": "Faktori u zhvendos gjatë tërheqjes.",
  "✘ Es kommen jede Woche genau 20 m² dazu.": "✘ Çdo javë shtohen saktësisht 20 m².",
  "Du nimmst immer 20 % vom Start.": "Ti merr gjithmonë 20 % të vlerës së fillimit.",
@@ -178,7 +177,6 @@
  "Das $ hält B3 fest. Da ändert sich nichts.": "$ e mban B3 fiks. Aty nuk ndryshon asgjë.",
  "Das ist alles, also ein Ganzes.": "Kjo është gjithçka, pra një e tërë.",
  "Das ist mehr als ein Ganzes.": "Kjo është më shumë se një e tërë.",
- "Mal rechnet nur 3 mal 4. Hoch schreibst du mit ^.": "Herë llogarit vetëm 3 herë 4. Fuqinë e shkruan me <code>^</code>.",
  "Tage": "Tage (ditë)",
  "Angebot A": "Angebot A (oferta A)",
  "Angebot B": "Angebot B (oferta B)",
@@ -186,5 +184,8 @@
  "Wochen": "Javë",
  "plus 20 m²": "plus 20 m²",
  "plus 20 %": "plus 20 %",
- "Jahre": "Vite"
+ "Jahre": "Vite",
+ "✘ In der 2. Woche steht 0. Darunter steht #WERT!": "✘ Në javën e 2-të shkruhet 0. Poshtë shkruhet <code>#WERT!</code>",
+ "Und nach 10 Jahren? Rechne in einem Schritt, mit hoch. Runden musst du nicht.": "Dhe pas 10 vjetësh? Llogarit me një hap, me fuqi. Nuk ke nevojë të rrumbullakosh.",
+ "Hier übst du das Zeichen ^. Schreib: erst die Zahl, dann ^, dann hoch wie viel.": "Këtu ushtron shenjën <code>^</code>. Shkruaj: së pari numrin, pastaj ^, pastaj në sa fuqi."
 }

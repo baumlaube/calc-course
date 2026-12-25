@@ -17,7 +17,6 @@
  "🏁 Heute rechnest du aus, wie Geld wächst und was Raten wirklich kosten. Nach den Aufgaben in Calc wartet ein Minispiel auf dich.": "🏁 Hôm nay bạn tính xem tiền lớn lên như thế nào và trả góp thật ra tốn bao nhiêu. Sau các bài tập trong Calc có một trò chơi nhỏ đang chờ bạn.",
  "3 Jahr für Jahr mehr 10 Min": "<span class=\"step-no\">3</span> Năm này qua năm khác nhiều hơn <span class=\"chip\">10 phút</span>",
  "Zinsen: =B4*$B$1Das neue Jahr startet mit dem alten Ende: =D4": "Tiền lãi: <code>=B4*$B$1</code><br/>Năm mới bắt đầu bằng số tiền cuối năm cũ: <code>=D4</code>",
- "✘ Ab dem 2. Jahr gibt es 0 € Zinsen.": "✘ Từ năm thứ 2 thì tiền lãi là 0 €.",
  "Der Zinssatz ist beim Ziehen weggerutscht.": "Lãi suất đã bị trượt đi khi kéo.",
  "Halt ihn fest: $B$1": "Hãy giữ cố định nó: <code>$B$1</code>",
  "✘ Die Zinsen sind jedes Jahr gleich.": "✘ Năm nào tiền lãi cũng bằng nhau.",
@@ -87,7 +86,6 @@
  "Das neue Jahr startet mit dem alten Ende.": "Năm mới bắt đầu bằng số tiền cuối năm cũ.",
  "In B4 steht der Anfang vom 1. Jahr. Die Zinsen würden fehlen.": "Ô B4 chứa số tiền đầu năm thứ 1. Như vậy sẽ thiếu tiền lãi.",
  "In C4 stehen nur die Zinsen.": "Ô C4 chỉ chứa tiền lãi.",
- "Der Zinssatz steht in B1. Welche Formel kannst du nach unten ziehen?": "Lãi suất nằm ở ô B1. Bạn có thể kéo công thức nào xuống dưới?",
  "B1 bleibt fest. B4 wandert mit und wird zu B5, B6 und so weiter.": "B1 được giữ cố định. B4 di chuyển theo và trở thành B5, B6, v.v.",
  "B1 rutscht beim Ziehen weg.": "B1 bị trượt đi khi kéo.",
  "So bleibt auch B4 fest. Dann sind die Zinsen jedes Jahr gleich.": "Như vậy B4 cũng bị giữ cố định. Khi đó năm nào tiền lãi cũng bằng nhau.",
@@ -176,5 +174,7 @@
  "von Oma": "của bà",
  "Zinsen": "tiền lãi",
  "Zinseszins": "lãi kép",
- "🧮 Die Mathe dahinter verstehen, im Mathekurs: Zinsen · Zinseszins": "🧮 Hiểu phần toán đằng sau, trong khóa học toán (bằng tiếng Đức): <a href=\"https://mathe.herrseibert.de/zinsen/\">Tiền lãi</a> · <a href=\"https://mathe.herrseibert.de/zinseszins/\">Lãi kép</a>"
+ "🧮 Die Mathe dahinter verstehen, im Mathekurs: Zinsen · Zinseszins": "🧮 Hiểu phần toán đằng sau, trong khóa học toán (bằng tiếng Đức): <a href=\"https://mathe.herrseibert.de/zinsen/\">Tiền lãi</a> · <a href=\"https://mathe.herrseibert.de/zinseszins/\">Lãi kép</a>",
+ "✘ Im 2. Jahr gibt es 0 € Zinsen. Darunter steht #WERT!": "✘ Năm thứ 2 tiền lãi là 0 €. Bên dưới hiện <code>#WERT!</code>",
+ "Der Zinssatz steht in B1. Du ziehst die Formel nach unten. Welche rechnet dann in jeder Zeile richtig?": "Lãi suất nằm ở B1. Bạn kéo công thức xuống dưới. Công thức nào khi đó tính đúng ở mọi hàng?"
 }

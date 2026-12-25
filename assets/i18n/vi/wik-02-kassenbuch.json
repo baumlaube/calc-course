@@ -133,7 +133,6 @@
  "ein Minus": "một dấu trừ",
  "Leer lassen. Calc rechnet mit 0 weiter.": "Để trống. Calc tiếp tục tính với 0.",
  "Mit Text kann Calc nicht rechnen: #WERT!.": "Calc không tính được với văn bản: #WERT!.",
- "Ein Minus wäre ein falscher Betrag.": "Dấu trừ sẽ là một số tiền sai.",
  "Mia hat den Bestand im Kopf gerechnet und als Zahl getippt. Was ist das Problem?": "Mia tính số dư trong đầu rồi gõ vào thành số. Vấn đề là gì?",
  "Ändert sich oben ein Betrag, bleibt die Zahl falsch.": "Nếu một số tiền ở trên thay đổi, con số vẫn sai.",
  "Calc kann getippte Zahlen nicht lesen.": "Calc không đọc được số đã gõ.",
@@ -161,5 +160,6 @@
  "In der Zelle steht 1234,5. Du klickst auf „Als Währung formatieren“. Was zeigt Calc?": "Trong ô là 1234,5. Em bấm „Als Währung formatieren“. Calc hiện gì?",
  "Zwei Nachkommastellen, Tausenderpunkt und € – mit einem Klick.": "Hai chữ số thập phân, dấu chấm hàng nghìn và € – chỉ một lần bấm.",
  "Die Währung bringt auch den Tausenderpunkt und zwei Nachkommastellen.": "Định dạng tiền tệ cũng mang theo dấu chấm hàng nghìn và hai chữ số thập phân.",
- "Geld bekommt zwei Nachkommastellen – gerundet wird nicht.": "Tiền có hai chữ số thập phân – không làm tròn gì cả."
+ "Geld bekommt zwei Nachkommastellen – gerundet wird nicht.": "Tiền có hai chữ số thập phân – không làm tròn gì cả.",
+ "Ein Minus allein ist für Calc Text. Dann zeigt der Bestand #WERT!.": "Chỉ một dấu trừ thì với Calc là chữ. Khi đó số dư hiện #WERT!."
 }

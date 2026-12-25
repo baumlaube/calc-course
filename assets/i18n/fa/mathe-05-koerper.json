@@ -143,12 +143,10 @@
  "Alle Maße brauchen die gleiche Einheit.": "همه‌ی اندازه‌ها یک واحد لازم دارند.",
  "So mischst du m und cm. Das Ergebnis stimmt nicht.": "این‌طور ‏m و ‏cm را قاطی می‌کنی. نتیجه درست نیست.",
  "Das Becken ist nicht spitz.": "حوض نوک‌تیز نیست.",
- "Ein Zelt sieht vorn und hinten wie das gleiche Dreieck aus. Was ist seine Grundfläche?": "یک چادر از جلو و پشت شبیه یک مثلث یکسان است. قاعده‌ی آن چیست؟",
  "das Dreieck vorn": "مثلثِ جلو",
  "der Boden, auf dem du liegst": "کفی که رویش دراز می‌کشی",
  "das ganze Dach": "کل سقف",
  "Das Zelt ist ein liegendes Prisma. Das Dreieck ist vorn und hinten gleich groß.": "چادر یک منشورِ خوابیده است. مثلث جلو و پشت هم‌اندازه است.",
- "Nach oben wird das Zelt schmaler. Such die Fläche, die überall gleich bleibt.": "چادر رو به بالا باریک‌تر می‌شود. سطحی را پیدا کن که همه‌جا یکسان می‌ماند.",
  "Das Dach ist schräg und liegt außen herum.": "سقف شیب‌دار است و دورتادور بیرون قرار دارد.",
  "eine Konservendose": "یک قوطی کنسرو",
  "eine Eistüte, gerade voll": "یک بستنی قیفی، صاف پر شده",
@@ -172,7 +170,6 @@
  "Grundfläche mal Höhe, dann durch 3: =B6*B3/3": "مساحت قاعده ضرب در ارتفاع، بعد تقسیم بر ‏3: ‏<code>=B6*B3/3</code>",
  "Der Radius ist die halbe Breite: =C2/2": "شعاع نصف پهناست: ‏<code>=C2/2</code>",
  "3,14 ist nur gerundet. Nimm PI(), das ist genauer.": "‏3,14 فقط گرد شده است. ‏<code>PI()</code> را بگیر، دقیق‌تر است.",
- "Hoch 2 heißt: C5 mal C5, nicht mal 2.": "به توان ‏2 یعنی: ‏C5 ضرب در ‏C5، نه ضرب در ‏2.",
  "Das ist 4-mal zu groß. Nimm den Radius aus C5, nicht die Breite.": "این ‏4 برابر بیش از اندازه است. شعاع را از ‏C5 بگیر، نه پهنا را.",
  "Pi mal Radius hoch 2: =PI()*C5^2": "پی ضرب در شعاع به توان ‏2: ‏<code>=PI()*C5^2</code>",
  "Fast! So viel passt in eine Dose. Der Kegel ist spitz, da passt nur ein Drittel hinein.": "تقریباً! این‌قدر در یک قوطی جا می‌شود. مخروط نوک‌تیز است، پس فقط یک‌سوم در آن جا می‌شود.",
@@ -196,5 +193,9 @@
  "#NAME? heißt: Calc kennt ein Wort nicht. Schreib genau PI() mit Klammern.": "⁦#NAME?⁩ یعنی: ‏Calc یک کلمه را نمی‌شناسد. دقیقاً ⁦PI()⁩ را با پرانتز بنویس.",
  "eingefüllt (cm³)": "eingefüllt (ریخته‌شده، ‏cm³)",
  "volle Tüten": "volle Tüten (قیف‌های پر)",
- "🧮 Die Mathe dahinter verstehen, im Mathekurs: Prisma und Zylinder · Pyramide und Kegel": "🧮 ریاضیِ پشت این موضوع را بفهم، در دوره‌ی ریاضی (به زبان آلمانی): <a href=\"https://mathe.herrseibert.de/zylinder/\">منشور و استوانه</a> · <a href=\"https://mathe.herrseibert.de/kegel/\">هرم و مخروط</a>"
+ "🧮 Die Mathe dahinter verstehen, im Mathekurs: Prisma und Zylinder · Pyramide und Kegel": "🧮 ریاضیِ پشت این موضوع را بفهم، در دوره‌ی ریاضی (به زبان آلمانی): <a href=\"https://mathe.herrseibert.de/zylinder/\">منشور و استوانه</a> · <a href=\"https://mathe.herrseibert.de/kegel/\">هرم و مخروط</a>",
+ "die Fläche, auf der der Körper steht. Liegt ein Prisma, ist es die Fläche vorn und hinten.": "سطحی که جسم روی آن ایستاده است. اگر منشور خوابیده باشد، سطح جلو و پشت است.",
+ "Ein Zelt sieht vorn und hinten wie das gleiche Dreieck aus. Für das Volumen rechnest du Grundfläche mal Höhe. Welche Fläche nimmst du als Grundfläche?": "یک چادر از جلو و پشت شبیه یک مثلث یکسان است. برای حجم، مساحت قاعده را ضربدر ارتفاع می‌کنی. کدام سطح را قاعده می‌گیری؟",
+ "Das Zelt steht darauf. Aber nach oben wird es schmaler. Such die Fläche, die überall gleich bleibt.": "چادر روی آن ایستاده است. ولی رو به بالا باریک‌تر می‌شود. سطحی را پیدا کن که همه‌جا یکسان می‌ماند.",
+ "Das ist noch nicht die Fläche. Rechne Pi mal C5 mal C5.": "این هنوز مساحت نیست. عدد پی (Pi) ضربدر ‏C5 ضربدر ‏C5 را حساب کن."
 }

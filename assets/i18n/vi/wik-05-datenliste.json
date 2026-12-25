@@ -64,7 +64,6 @@
  "Nichts, Writer überspringt sie": "Không làm gì, Writer bỏ qua nó",
  "Einen leeren Brief": "Một lá thư trống",
  "Jede Zeile wird ein Brief – auch eine leere.": "Mỗi dòng thành một lá thư – kể cả dòng trống.",
- "In E1 steht „PLZ “ mit Leerzeichen am Ende. Wo siehst du das?": "Trong E1 là „PLZ “ có dấu cách ở cuối. Bạn thấy điều đó ở đâu?",
  "In der Zelle": "Trong ô",
  "In der Zelle sieht man es nicht. In der Eingabezeile steht der Cursor hinter dem Leerzeichen.": "Trong ô thì không thấy. Trong Eingabezeile (dòng nhập), con trỏ đứng sau dấu cách.",
  "Die Liste ist schon mit Writer verbunden. Darfst du „Vorname“ in „Name“ ändern?": "Danh sách đã được nối với Writer. Bạn có được đổi „Vorname“ thành „Name“ không?",
@@ -87,7 +86,6 @@
  "🏆 Alle 7 Fehler gefunden! Du bist ein echter Listen-Detektiv.": "🏆 Đã tìm thấy cả 7 lỗi! Bạn là một thám tử danh sách thực thụ.",
  "Klick die Zelle an, in der Emres Nachname steht.": "Nhấn vào ô có Nachname (họ) của Emre.",
  "Spalte B, Zeile 3: B3.": "Cột B, dòng 3: B3.",
- "Calc richtet Zahlen rechts aus und Text links. Was ist in dieser Tabelle Text?": "Calc căn số sang phải và văn bản sang trái. Trong bảng này, cái gì là văn bản?",
  "nur Augsburg": "chỉ Augsburg",
  "nur 86150": "chỉ 86150",
  "beides": "cả hai",
@@ -111,5 +109,11 @@
  "Zum Vergleich – vorher: So sah die Liste am Anfang aus. Rot sind alle Fehler.": "<strong>Để so sánh – trước:</strong> Lúc đầu danh sách trông như thế này. Tất cả các lỗi đều màu đỏ.",
  "Und nachher: Kopfzeile in Zeile 1, keine Leerzeichen, kein ß, keine Lücken, überall dieselbe Schreibweise. So klappt der Seriendruck.": "<strong>Và sau:</strong> dòng tiêu đề ở dòng 1, không dấu cách, không ß, không chỗ trống, mọi nơi viết giống nhau. Như vậy Seriendruck (trộn thư) sẽ chạy được.",
  "⇄ Vorher ▶": "⇄ Trước ▶",
- "⇄ Nachher ▶": "⇄ Sau ▶"
+ "⇄ Nachher ▶": "⇄ Sau ▶",
+ "🔍 In dieser Liste stecken 7 Fehler. Klick die Zellen an, in denen ein Fehler steckt. Schau auch in die Eingabezeile! Ein Punkt · am Ende heißt dort: Da steht ein Leerzeichen.": "🔍 Trong danh sách này có <strong>7 lỗi</strong>. Hãy bấm vào các ô có lỗi. Hãy nhìn cả vào Eingabezeile (dòng nhập)! Ở đó, một dấu chấm <code>·</code> ở cuối nghĩa là: Ở đây có một dấu cách.",
+ "In E1 steht „PLZ “ mit Leerzeichen am Ende. Wie findest du es?": "Trong E1 là „PLZ “ có dấu cách ở cuối. Làm sao bạn tìm ra?",
+ "Die Zelle genau ansehen": "Nhìn kỹ ô đó",
+ "In die Eingabezeile klicken: Der Cursor steht nicht direkt hinter dem Z": "Bấm vào Eingabezeile (dòng nhập): Con trỏ không nằm ngay sau chữ Z",
+ "Calc zeigt eine Fehlermeldung": "Calc hiện thông báo lỗi",
+ "Calc richtet Zahlen rechts aus und Text links. Schau auf Zeile 2. Was ist dort Text?": "Calc căn số sang phải và văn bản sang trái. Hãy nhìn hàng 2. Ở đó cái gì là văn bản?"
 }

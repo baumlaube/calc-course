@@ -121,11 +121,8 @@
  "In welcher Reihenfolge trägst du die Zettel ein?": "În ce ordine treci bonurile?",
  "zuerst alle Einnahmen, dann die Ausgaben": "întâi toate încasările, apoi cheltuielile",
  "Dann stimmt der Bestand zwischendurch nicht.": "Atunci soldul nu e corect între timp.",
- "Du tippst 4.99 mit Punkt. Was passiert?": "Scrii <code>4.99</code> cu punct. Ce se întâmplă?",
- "Calc macht Text daraus. Der Bestand zeigt #WERT!.": "Calc face din asta text. Soldul arată #WERT!.",
  "Calc rechnet mit 4,99 €.": "Calc calculează cu 4,99 €.",
  "Calc rundet auf 5 €.": "Calc rotunjește la 5 €.",
- "Im deutschen Calc kommt ein Komma: 4,99.": "În Calc-ul german se pune virgulă: 4,99.",
  "Mit Punkt erkennt das deutsche Calc keine Zahl.": "Cu punct, Calc-ul german nu recunoaște un număr.",
  "Gerundet wird nicht – es wird Text.": "Nu se rotunjește nimic – devine text.",
  "Döner, Bäckerei und Snacks sind Essen: 6,00 € + 2,80 € + 3,20 € = 12,00 €. Das ist mehr als die 10,00 € fürs Handy.": "Döner, brutărie și gustări sunt mâncare: 6,00 € + 2,80 € + 3,20 € = 12,00 €. Asta e mai mult decât cei 10,00 € pentru telefon.",
@@ -152,5 +149,9 @@
  "Ein Kreis zeigt, wie sich ein Ganzes in Teile aufteilt.": "Un Kreis (cerc) arată cum se împarte un întreg în părți.",
  "Eine Linie zeigt, wie sich etwas mit der Zeit ändert.": "O Linie (linie) arată cum se schimbă ceva în timp.",
  "Ein Bild zeigt die Aufteilung auf einen Blick.": "O imagine arată împărțirea dintr-o privire.",
- "Spalte wählen": "Alege o coloană"
+ "Spalte wählen": "Alege o coloană",
+ "✘ Text, steht links. Calc zieht den Betrag nicht ab – ohne Fehlermeldung.": "✘ Text, stă la stânga. Calc nu scade suma – fără mesaj de eroare.",
+ "Du tippst bei Essen 4.99 mit Punkt. Was passiert?": "La mâncare scrii <code>4.99</code> cu punct. Ce se întâmplă?",
+ "Calc macht Text daraus und zieht den Betrag nicht ab.": "Calc face din asta text și nu scade suma.",
+ "SUMME übergeht Text. Der Bestand bleibt zu hoch, und Calc meldet keinen Fehler. Richtig ist das Komma: 4,99.": "SUMME sare peste text. Soldul rămâne prea mare și Calc nu arată nicio eroare. Corect este virgula: 4,99."
 }

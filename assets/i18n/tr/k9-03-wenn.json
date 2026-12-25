@@ -33,12 +33,10 @@
  "15 ist nicht kleiner als 14 – also Nein. Prüfe dein Zeichen.": "15, 14'ten küçük değil – yani Nein. İşaretini kontrol et.",
  "✔ Stufe 2 geschafft!": "✔ Seviye 2 tamam!",
  "Stufe 3 · Achtung, Grenze!": "Seviye 3 · Sınıra dikkat!",
- "Frage: Hat jemand mindestens 50 Punkte?": "Soru: <strong>Birinin en az 50 puanı var mı?</strong>",
  "In A2 stehen genau 50 Punkte. „Mindestens 50“ heißt: 50 zählt mit! Darum >= und nicht >.": "A2'nin tam 50 puanı var. “En az 50” şu demek: 50 de sayılır! Bu yüzden <code>&gt;</code> değil <code>&gt;=</code>.",
  "47 ist weniger als 50 – also Nein.": "47, 50'den küçük – yani Nein.",
  "✔ Stufe 3 geschafft! Bei „mindestens“ gehört die Grenze dazu: >=.": "✔ Seviye 3 tamam! “En az” ile sınır dahildir: <code>&gt;=</code>.",
  "Stufe 4 · Eigene Antworten": "Seviye 4 · Kendi cevapların",
- "Gleiche Frage wie in Stufe 3. Aber die Antworten heißen jetzt bestanden und durchgefallen.": "Seviye 3'teki soru. Ama cevaplar artık <strong>bestanden</strong> (geçti) ve <strong>durchgefallen</strong> (kaldı).",
  "Statt \"Ja\" schreibst du \"bestanden\", statt \"Nein\" schreibst du \"durchgefallen\".": "<code>\"Ja\"</code> yerine <code>\"bestanden\"</code>, <code>\"Nein\"</code> yerine <code>\"durchgefallen\"</code> yaz.",
  "49 Punkte – durchgefallen. Prüfe die Sonst-Antwort.": "49 puan – durchgefallen. Sonst (değilse) cevabını kontrol et.",
  "🏆 Alle 4 Stufen geschafft! Du kannst jetzt WENN-Formeln schreiben.": "🏆 4 seviyenin hepsi tamam! Artık WENN formülleri yazabiliyorsun.",
@@ -69,7 +67,6 @@
  "nicht gleich": "eşit değil",
  "Katze": "Katze (kedi)",
  "Ja kommt nur, wenn die Frage stimmt.": "Ja sadece soru doğruysa çıkar.",
- "WENN zeigt nie einfach den Inhalt von A5. Es zeigt den Dann- oder den Sonst-Teil.": "WENN asla sadece A5'in içeriğini göstermez. Dann kısmını ya da Sonst kısmını gösterir.",
  "Mit > zählt die Grenze nicht mit.": "<code>&gt;</code> ile sınır sayılmaz.",
  "<= heißt höchstens.": "<code>&lt;=</code> en fazla demektir.",
  "Ein Semikolon": "Bir noktalı virgül",
@@ -142,5 +139,8 @@
  "Baukasten": "Yapım seti",
  "Beispiel: =WENN(A2=\"Bus\";\"Ja\";\"Nein\") heißt: Steht in A2 das Wort Bus? Dann Ja, sonst Nein.": "Örnek: <code class=\"long\">=WENN(A2=\"Bus\";\"Ja\";\"Nein\")</code> şu demek: A2'de Bus kelimesi mi yazıyor? Öyleyse Ja, değilse Nein.",
  "✔ A2=\"Bus\"": "✔ <code>A2=\"Bus\"</code>",
- "✔ A2<>\"Bus\"": "✔ <code>A2&lt;&gt;\"Bus\"</code>"
+ "✔ A2<>\"Bus\"": "✔ <code>A2&lt;&gt;\"Bus\"</code>",
+ "Frage: Sind es mindestens 50 Punkte?": "Soru: <strong>En az 50 puan mı?</strong>",
+ "Frage: Sind es mindestens 50 Punkte? Die Antworten heißen jetzt bestanden und durchgefallen.": "Soru: <strong>En az 50 puan mı?</strong> Cevaplar artık <strong>bestanden</strong> (geçti) ve <strong>durchgefallen</strong> (kaldı).",
+ "In dieser Formel stehen nur zwei Antworten: Ja und Nein. Katze kann nicht herauskommen.": "Bu formülde sadece iki cevap var: Ja (evet) ve Nein (hayır). Katze (kedi) çıkamaz."
 }

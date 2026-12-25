@@ -94,8 +94,6 @@
  "Calc zählt die Tage. Darum kann man mit einem Datum rechnen.": "‏Calc يعدّ الأيام. لهذا يمكن الحساب بالتاريخ.",
  "Mit Text könnte Calc nicht rechnen.": "بالنص لا يستطيع ‏Calc أن يحسب.",
  "Eine Formel fängt immer mit = an.": "الصيغة تبدأ دائمًا بـ ‏=.",
- "In B1 steht =HEUTE(). Du öffnest die Datei morgen wieder. Was zeigt B1?": "في ‏B1 توجد ‏<code>=HEUTE()</code>. تفتح الملف مرة أخرى غدًا. ماذا تُظهر ‏B1؟",
- "das Datum von morgen": "تاريخ الغد",
  "das Datum von heute": "تاريخ اليوم",
  "nichts": "لا شيء",
  "HEUTE() nimmt immer den Tag, an dem die Datei offen ist.": "‏HEUTE() تأخذ دائمًا اليوم الذي يكون فيه الملف مفتوحًا.",
@@ -179,8 +177,12 @@
  "Mit = gehört die 12 selbst dazu. Ohne = beginnt es erst bei 13.": "مع ‏= يدخل الرقم ‏12 نفسه. بدون ‏= يبدأ فقط من ‏13.",
  "12 ist nicht größer als 12. Deniz müsste draußen bleiben.": "‏12 ليس أكبر من ‏12. ‏Deniz سيبقى في الخارج.",
  "Das fragt nach allen, die jünger als 12 sind.": "هذا يسأل عن كل من عمره أقل من ‏12.",
- "Bei genau 0 € ist das Konto noch nicht im Minus. Nimm < ohne =.": "عند ‏0 €‎ بالضبط لا يكون الحساب بالسالب بعد. خذ ‏<code>&lt;</code> بدون ‏=.",
  "letzter Tag": "آخر يوم",
  "Kurzvideo: Mit Datum rechnen in Calc": "<strong>فيديو قصير:</strong> الحساب بالتواريخ في ‏Calc",
- "Im Video siehst du eine neuere Version von Calc. Dort heißt das Format „Dezimalzahl“. In der Schule heißt es „Zahl“.": "في الفيديو ترى إصدارًا أحدث من ‏Calc. هناك اسم التنسيق ⁦„Dezimalzahl“⁩ (عدد عشري). في المدرسة اسمه ⁦„Zahl“⁩ (عدد)."
+ "Im Video siehst du eine neuere Version von Calc. Dort heißt das Format „Dezimalzahl“. In der Schule heißt es „Zahl“.": "في الفيديو ترى إصدارًا أحدث من ‏Calc. هناك اسم التنسيق ⁦„Dezimalzahl“⁩ (عدد عشري). في المدرسة اسمه ⁦„Zahl“⁩ (عدد).",
+ "Am 10. Mai tippst du in B1 =HEUTE(). Am 11. Mai öffnest du die Datei wieder. Was zeigt B1?": "في ‏10 مايو تكتب في ‏B1 ‏<code>=HEUTE()</code>. في ‏11 مايو تفتح الملف مرة أخرى. ماذا تُظهر ‏B1؟",
+ "den 11. Mai": "‏11 مايو",
+ "den 10. Mai": "‏10 مايو",
+ "Eine Zelle in deiner Formel enthält Text. Der Termin steht in Spalte B, heute steht in B1.": "خلية في صيغتك فيها نصّ. الموعد في العمود ‏B، واليوم في ‏B1.",
+ "Bei genau 0 € ist das Konto noch nicht im Minus. Prüf dein Zeichen: Was passiert bei 0?": "عند ‏0 €‎ بالضبط لا يكون الحساب بالسالب بعد. افحص علامتك: ماذا يحدث عند ‏0؟"
 }

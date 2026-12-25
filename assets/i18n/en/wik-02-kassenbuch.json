@@ -133,7 +133,6 @@
  "ein Minus": "a minus",
  "Leer lassen. Calc rechnet mit 0 weiter.": "Leave it empty. Calc calculates on with 0.",
  "Mit Text kann Calc nicht rechnen: #WERT!.": "Calc cannot calculate with text: #WERT!.",
- "Ein Minus wäre ein falscher Betrag.": "A minus would be a wrong amount.",
  "Mia hat den Bestand im Kopf gerechnet und als Zahl getippt. Was ist das Problem?": "Mia worked out the balance in her head and typed it as a number. What is the problem?",
  "Ändert sich oben ein Betrag, bleibt die Zahl falsch.": "If an amount above changes, the number stays wrong.",
  "Calc kann getippte Zahlen nicht lesen.": "Calc cannot read typed numbers.",
@@ -161,5 +160,6 @@
  "In der Zelle steht 1234,5. Du klickst auf „Als Währung formatieren“. Was zeigt Calc?": "The cell contains 1234,5. You click „Als Währung formatieren“. What does Calc show?",
  "Zwei Nachkommastellen, Tausenderpunkt und € – mit einem Klick.": "Two decimal places, thousands separator and € – with one click.",
  "Die Währung bringt auch den Tausenderpunkt und zwei Nachkommastellen.": "Currency also brings the thousands separator and two decimal places.",
- "Geld bekommt zwei Nachkommastellen – gerundet wird nicht.": "Money gets two decimal places – nothing is rounded."
+ "Geld bekommt zwei Nachkommastellen – gerundet wird nicht.": "Money gets two decimal places – nothing is rounded.",
+ "Ein Minus allein ist für Calc Text. Dann zeigt der Bestand #WERT!.": "A minus on its own is text for Calc. Then the balance shows #WERT!."
 }

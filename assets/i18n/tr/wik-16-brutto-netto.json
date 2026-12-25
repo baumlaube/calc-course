@@ -116,7 +116,6 @@
  "Ohne /100! 9,3 % ist für Calc schon 0,093.": "/100 olmadan! %9,3 Calc için zaten 0,093'tür.",
  "In C5 steht =B2*B5. Du ziehst C5 nach unten. Was steht in C6?": "C5'te <code>=B2*B5</code> yazıyor. C5'i aşağı çekiyorsun. C6'da ne yazar?",
  "Ohne $ rutscht beides eine Zeile nach unten. Das Brutto ist weg.": "$ olmadan ikisi de bir satır aşağı kayar. Brutto gitti.",
- "Das gibt es nur mit $ vor dem B und vor der 2.": "Bu sadece B'nin ve 2'nin önünde $ varsa olur.",
  "Alle Abzüge zusammen stehen in B9: 21,15 %. Das Brutto steht in B2. Welche Formel gibt direkt das Netto?": "Bütün kesintiler birlikte B9'da: %21,15. Brutto B2'de. Hangi formül doğrudan Netto'yu verir?",
  "1 steht für 100 %. 100 % − 21,15 % = 78,85 % bleiben.": "1, %100 demektir. %100 − %21,15 = %78,85 kalır.",
  "Dann ziehst du nur 0,21 € ab. Rechne erst 1 − Satz, dann mal Brutto.": "O zaman sadece 0,21 € çıkarırsın. Önce 1 − oran hesapla, sonra Brutto ile çarp.",
@@ -190,5 +189,6 @@
  "Ohne /100! 20 % ist für Calc schon 0,2.": "/100 olmadan! %20 Calc için zaten 0,2'dir.",
  "Lohnzettel {} von {}": "Maaş bordrosu {} / {}",
  "Nächster Lohnzettel ▶": "Sonraki maaş bordrosu ▶",
- "✔ Alles stimmt": "✔ Her şey doğru"
+ "✔ Alles stimmt": "✔ Her şey doğru",
+ "Auch B2 rutscht mit. Fest bleibt es nur mit $: =$B$2*B5.": "B2 de birlikte kayar. Sadece $ ile sabit kalır: <code>=$B$2*B5</code>."
 }

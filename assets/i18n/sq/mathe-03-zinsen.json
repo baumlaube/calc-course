@@ -17,7 +17,6 @@
  "🏁 Heute rechnest du aus, wie Geld wächst und was Raten wirklich kosten. Nach den Aufgaben in Calc wartet ein Minispiel auf dich.": "🏁 Sot llogarit si rritet paraja dhe sa kushtojnë vërtet këstet. Pas detyrave në Calc të pret një minilojë.",
  "3 Jahr für Jahr mehr 10 Min": "<span class=\"step-no\">3</span> Vit pas viti më shumë <span class=\"chip\">10 min</span>",
  "Zinsen: =B4*$B$1Das neue Jahr startet mit dem alten Ende: =D4": "Interesi: <code>=B4*$B$1</code><br/>Viti i ri fillon me fundin e vitit të vjetër: <code>=D4</code>",
- "✘ Ab dem 2. Jahr gibt es 0 € Zinsen.": "✘ Nga viti i 2-të ka 0 € interes.",
  "Der Zinssatz ist beim Ziehen weggerutscht.": "Norma e interesit u zhvendos gjatë tërheqjes.",
  "Halt ihn fest: $B$1": "Mbaje fiks: <code>$B$1</code>",
  "✘ Die Zinsen sind jedes Jahr gleich.": "✘ Interesi është i njëjtë çdo vit.",
@@ -87,7 +86,6 @@
  "Das neue Jahr startet mit dem alten Ende.": "Viti i ri fillon me fundin e vjetër.",
  "In B4 steht der Anfang vom 1. Jahr. Die Zinsen würden fehlen.": "Në B4 është fillimi i vitit të 1-rë. Interesi do të mungonte.",
  "In C4 stehen nur die Zinsen.": "Në C4 është vetëm interesi.",
- "Der Zinssatz steht in B1. Welche Formel kannst du nach unten ziehen?": "Norma e interesit është në B1. Cilën formulë mund ta tërheqësh poshtë?",
  "B1 bleibt fest. B4 wandert mit und wird zu B5, B6 und so weiter.": "B1 mbetet fikse. B4 lëviz bashkë dhe bëhet B5, B6 e kështu me radhë.",
  "B1 rutscht beim Ziehen weg.": "B1 zhvendoset gjatë tërheqjes.",
  "So bleibt auch B4 fest. Dann sind die Zinsen jedes Jahr gleich.": "Kështu edhe B4 mbetet fikse. Atëherë interesi është i njëjtë çdo vit.",
@@ -176,5 +174,7 @@
  "von Oma": "nga gjyshja",
  "Zinsen": "interesi",
  "Zinseszins": "interesi i përbërë",
- "🧮 Die Mathe dahinter verstehen, im Mathekurs: Zinsen · Zinseszins": "🧮 Kupto matematikën që qëndron pas, në kursin e matematikës (në gjermanisht): <a href=\"https://mathe.herrseibert.de/zinsen/\">Interesi</a> · <a href=\"https://mathe.herrseibert.de/zinseszins/\">Interesi i përbërë</a>"
+ "🧮 Die Mathe dahinter verstehen, im Mathekurs: Zinsen · Zinseszins": "🧮 Kupto matematikën që qëndron pas, në kursin e matematikës (në gjermanisht): <a href=\"https://mathe.herrseibert.de/zinsen/\">Interesi</a> · <a href=\"https://mathe.herrseibert.de/zinseszins/\">Interesi i përbërë</a>",
+ "✘ Im 2. Jahr gibt es 0 € Zinsen. Darunter steht #WERT!": "✘ Në vitin e 2-të ka 0 € interes. Poshtë shkruhet <code>#WERT!</code>",
+ "Der Zinssatz steht in B1. Du ziehst die Formel nach unten. Welche rechnet dann in jeder Zeile richtig?": "Norma e interesit është në B1. Ti e tërheq formulën poshtë. Cila llogarit atëherë saktë në çdo rresht?"
 }

@@ -116,7 +116,6 @@
  "Ohne /100! 9,3 % ist für Calc schon 0,093.": "Không cần /100! Với Calc, 9,3 % đã là 0,093.",
  "In C5 steht =B2*B5. Du ziehst C5 nach unten. Was steht in C6?": "Trong C5 là <code>=B2*B5</code>. Bạn kéo C5 xuống dưới. Trong C6 là gì?",
  "Ohne $ rutscht beides eine Zeile nach unten. Das Brutto ist weg.": "Không có $ thì cả hai đều trượt xuống một hàng. Brutto mất rồi.",
- "Das gibt es nur mit $ vor dem B und vor der 2.": "Cái này chỉ có khi có $ trước chữ B và trước số 2.",
  "Alle Abzüge zusammen stehen in B9: 21,15 %. Das Brutto steht in B2. Welche Formel gibt direkt das Netto?": "Tất cả các khoản trừ cộng lại nằm ở B9: 21,15 %. Brutto nằm ở B2. Công thức nào cho ra Netto ngay?",
  "1 steht für 100 %. 100 % − 21,15 % = 78,85 % bleiben.": "Số 1 là 100 %. 100 % − 21,15 % = còn lại 78,85 %.",
  "Dann ziehst du nur 0,21 € ab. Rechne erst 1 − Satz, dann mal Brutto.": "Khi đó bạn chỉ trừ 0,21 €. Trước hết tính 1 − tỉ lệ, rồi nhân với Brutto.",
@@ -190,5 +189,6 @@
  "Ohne /100! 20 % ist für Calc schon 0,2.": "Không cần /100! Với Calc, 20 % đã là 0,2.",
  "Lohnzettel {} von {}": "Phiếu lương {} trên {}",
  "Nächster Lohnzettel ▶": "Phiếu lương tiếp theo ▶",
- "✔ Alles stimmt": "✔ Tất cả đều đúng"
+ "✔ Alles stimmt": "✔ Tất cả đều đúng",
+ "Auch B2 rutscht mit. Fest bleibt es nur mit $: =$B$2*B5.": "B2 cũng trượt theo. Chỉ với $ thì nó mới giữ cố định: <code>=$B$2*B5</code>."
 }

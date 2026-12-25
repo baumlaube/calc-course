@@ -79,14 +79,11 @@
  "In D3 steht =B3*C3. Schau auf die farbigen Rahmen: Calc hat die Zeilennummern um 1 erhöht.": "D3 ka <code>=B3*C3</code>. Shiko kornizat me ngjyrë: Calc <strong>i rriti numrat e rreshtave me 1</strong>.",
  "Darum rechnet D3 mit den Getränken: 2 × 8,00 € = 16,00 €. Klick auch D4 bis D6 an.": "Prandaj D3 llogarit me pijet: 2 × 8,00 € = 16,00 €. Kliko edhe D4 deri te D6.",
  "■ D2 nach unten ausfüllen (bis D6)": "■ Plotëso D2 poshtë (deri te D6)",
- "In D7 hast du eine Zahl getippt. Lass Calc rechnen: =SUMME(D2:D6)": "Shkrove një numër në D7. Lëre Calc të llogarisë: <code>=SUMME(D2:D6)</code>",
  "✔ Summe stimmt! Bonus: Ändere die Anzahl Pizza in B4 auf 8. Was passiert?": "✔ Shuma është saktë! <strong>Bonus:</strong> Ndrysho numrin e picave në B4 në 8. Çfarë ndodh?",
  "Die Summe stimmt noch nicht. Tipp: =SUMME(D2:D6)": "Shuma nuk është ende saktë. Këshillë: <code>=SUMME(D2:D6)</code>",
  "Tippe in D2 eine Formel.": "Shkruaj një formulë në D2.",
  "In D2 steht der Fehler {}. Prüfe die Schreibweise.": "D2 tregon gabimin <strong>{}</strong>. Kontrollo si e shkrove.",
  "D2 rechnet noch nicht richtig. Gesucht ist: Anzahl (B2) × Preis (C2).": "D2 nuk llogarit ende saktë. Na duhet: sasia (B2) × çmimi (C2).",
- "D2 zeigt 6,00 €. Jetzt füll aus: Zieh das kleine Quadrat unten rechts an D2 nach unten bis D6.": "D2 tregon 6,00 €. Tani plotëso: tërhiq katrorin e vogël poshtë djathtas te D2 poshtë deri në D6.",
- "Überall steht 6,00 €! In deiner Formel stehen feste Zahlen. Die zählen beim Ausfüllen nicht mit. Nimm die Zellen: =B2*C2.": "Çdo rresht tregon 6,00 €! Formula jote ka <strong>numra fiks</strong>. Ata nuk lëvizin gjatë plotësimit. Përdor qelizat: <code>=B2*C2</code>.",
  "Ein Stück zu weit gezogen: Jetzt steht auch in D7 eine Formel. Da soll aber die Summe hin. Klick D7 an und tipp dort =SUMME(D2:D6).": "E tërhoqe pak më larg se duhet: tani edhe në D7 ka një formulë. Por aty duhet shuma. Kliko D7 dhe shkruaj aty <code>=SUMME(D2:D6)</code>.",
  "Noch nicht ganz unten. Leer sind noch: {}. Zieh von D2 aus bis D6.": "Ende jo deri në fund. Ende bosh: {}. Tërhiq nga D2 deri në D6.",
  "Du hast D2 geändert. Fülle noch einmal nach unten aus!": "E ndryshove D2. Plotëso përsëri poshtë!",
@@ -140,5 +137,9 @@
  "Handy": "Handy (celulari)",
  "Kino": "Kino (kinema)",
  "Sparen": "Sparen (kursimi)",
- "Summe": "Summe (shuma)"
+ "Summe": "Summe (shuma)",
+ "In {} steht keine Zahl. Damit kann Calc nicht rechnen. Tippe nur die Zahl, zum Beispiel 8.": "Në {} nuk ka numër. Me këtë Calc nuk mund të llogarisë. Shkruaj vetëm numrin, për shembull <code>8</code>.",
+ "In D7 steht noch keine Formel. Eine Formel beginnt mit =: =SUMME(D2:D6)": "Në D7 ende nuk ka formulë. Një formulë fillon me <code>=</code>: <code>=SUMME(D2:D6)</code>",
+ "D2 stimmt. Jetzt füll aus: Zieh das kleine Quadrat unten rechts an D2 nach unten bis D6.": "D2 është e saktë. Tani plotëso: tërhiq katrorin e vogël poshtë djathtas te D2 poshtë deri në D6.",
+ "In deiner Formel steht eine feste Zahl. Die ändert sich beim Ausfüllen nicht. Nimm nur Zellen: =B2*C2.": "Në formulën tënde ka një <strong>numër fiks</strong>. Ai nuk ndryshon gjatë plotësimit. Përdor vetëm qeliza: <code>=B2*C2</code>."
 }

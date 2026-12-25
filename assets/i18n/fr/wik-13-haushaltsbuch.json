@@ -121,11 +121,8 @@
  "In welcher Reihenfolge trägst du die Zettel ein?": "Dans quel ordre notes-tu les tickets ?",
  "zuerst alle Einnahmen, dann die Ausgaben": "d'abord toutes les recettes, puis les dépenses",
  "Dann stimmt der Bestand zwischendurch nicht.": "Alors le solde n'est pas juste entre-temps.",
- "Du tippst 4.99 mit Punkt. Was passiert?": "Tu tapes <code>4.99</code> avec un point. Que se passe-t-il ?",
- "Calc macht Text daraus. Der Bestand zeigt #WERT!.": "Calc en fait du texte. Le solde affiche #WERT!.",
  "Calc rechnet mit 4,99 €.": "Calc calcule avec 4,99 €.",
  "Calc rundet auf 5 €.": "Calc arrondit à 5 €.",
- "Im deutschen Calc kommt ein Komma: 4,99.": "Dans le Calc allemand, on met une virgule : 4,99.",
  "Mit Punkt erkennt das deutsche Calc keine Zahl.": "Avec un point, le Calc allemand ne reconnaît pas de nombre.",
  "Gerundet wird nicht – es wird Text.": "Rien n'est arrondi – ça devient du texte.",
  "Döner, Bäckerei und Snacks sind Essen: 6,00 € + 2,80 € + 3,20 € = 12,00 €. Das ist mehr als die 10,00 € fürs Handy.": "Kebab, boulangerie et snacks, c'est de la nourriture : 6,00 € + 2,80 € + 3,20 € = 12,00 €. C'est plus que les 10,00 € pour le téléphone.",
@@ -152,5 +149,9 @@
  "Ein Kreis zeigt, wie sich ein Ganzes in Teile aufteilt.": "Un Kreis (secteurs) montre comment un tout se partage en parts.",
  "Eine Linie zeigt, wie sich etwas mit der Zeit ändert.": "Une Linie (ligne) montre comment quelque chose change avec le temps.",
  "Ein Bild zeigt die Aufteilung auf einen Blick.": "Une image montre la répartition en un coup d'œil.",
- "Spalte wählen": "Choisir une colonne"
+ "Spalte wählen": "Choisir une colonne",
+ "✘ Text, steht links. Calc zieht den Betrag nicht ab – ohne Fehlermeldung.": "✘ Du texte, aligné à gauche. Calc ne soustrait pas le montant – sans message d'erreur.",
+ "Du tippst bei Essen 4.99 mit Punkt. Was passiert?": "Pour la nourriture, tu tapes <code>4.99</code> avec un point. Que se passe-t-il ?",
+ "Calc macht Text daraus und zieht den Betrag nicht ab.": "Calc en fait du texte et ne soustrait pas le montant.",
+ "SUMME übergeht Text. Der Bestand bleibt zu hoch, und Calc meldet keinen Fehler. Richtig ist das Komma: 4,99.": "SUMME ignore le texte. Le solde reste trop élevé, et Calc ne signale pas d'erreur. La virgule est juste : 4,99."
 }

@@ -17,7 +17,6 @@
  "🏁 Heute rechnest du aus, wie Geld wächst und was Raten wirklich kosten. Nach den Aufgaben in Calc wartet ein Minispiel auf dich.": "🏁 Azi calculezi cum cresc banii și cât costă de fapt ratele. După temele din Calc te așteaptă un minijoc.",
  "3 Jahr für Jahr mehr 10 Min": "<span class=\"step-no\">3</span> An de an mai mult <span class=\"chip\">10 min</span>",
  "Zinsen: =B4*$B$1Das neue Jahr startet mit dem alten Ende: =D4": "Dobânda: <code>=B4*$B$1</code><br/>Anul nou începe cu sfârșitul celui vechi: <code>=D4</code>",
- "✘ Ab dem 2. Jahr gibt es 0 € Zinsen.": "✘ Din anul 2 dobânda este 0 €.",
  "Der Zinssatz ist beim Ziehen weggerutscht.": "Procentul dobânzii a alunecat la tragere.",
  "Halt ihn fest: $B$1": "Fixează-l: <code>$B$1</code>",
  "✘ Die Zinsen sind jedes Jahr gleich.": "✘ Dobânda e la fel în fiecare an.",
@@ -87,7 +86,6 @@
  "Das neue Jahr startet mit dem alten Ende.": "Anul nou începe cu sfârșitul vechi.",
  "In B4 steht der Anfang vom 1. Jahr. Die Zinsen würden fehlen.": "În B4 e începutul anului 1. Ar lipsi dobânda.",
  "In C4 stehen nur die Zinsen.": "În C4 e doar dobânda.",
- "Der Zinssatz steht in B1. Welche Formel kannst du nach unten ziehen?": "Procentul dobânzii e în B1. Ce formulă poți trage în jos?",
  "B1 bleibt fest. B4 wandert mit und wird zu B5, B6 und so weiter.": "B1 rămâne fix. B4 se mută odată cu formula și devine B5, B6 și așa mai departe.",
  "B1 rutscht beim Ziehen weg.": "B1 alunecă la tragere.",
  "So bleibt auch B4 fest. Dann sind die Zinsen jedes Jahr gleich.": "Așa rămâne fix și B4. Atunci dobânda e la fel în fiecare an.",
@@ -176,5 +174,7 @@
  "von Oma": "de la bunica",
  "Zinsen": "dobânda",
  "Zinseszins": "dobânda compusă",
- "🧮 Die Mathe dahinter verstehen, im Mathekurs: Zinsen · Zinseszins": "🧮 Înțelege matematica din spate, la cursul de matematică (în germană): <a href=\"https://mathe.herrseibert.de/zinsen/\">Dobânda</a> · <a href=\"https://mathe.herrseibert.de/zinseszins/\">Dobânda compusă</a>"
+ "🧮 Die Mathe dahinter verstehen, im Mathekurs: Zinsen · Zinseszins": "🧮 Înțelege matematica din spate, la cursul de matematică (în germană): <a href=\"https://mathe.herrseibert.de/zinsen/\">Dobânda</a> · <a href=\"https://mathe.herrseibert.de/zinseszins/\">Dobânda compusă</a>",
+ "✘ Im 2. Jahr gibt es 0 € Zinsen. Darunter steht #WERT!": "✘ În anul 2 dobânda este 0 €. Dedesubt apare <code>#WERT!</code>",
+ "Der Zinssatz steht in B1. Du ziehst die Formel nach unten. Welche rechnet dann in jeder Zeile richtig?": "Procentul dobânzii e în B1. Tragi formula în jos. Care calculează atunci corect în fiecare rând?"
 }

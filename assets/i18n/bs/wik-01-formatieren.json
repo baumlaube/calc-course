@@ -164,7 +164,6 @@
  "{} ist kein Geld – kein €.": "{} nije novac – bez €.",
  "{} zeigt noch alle Nachkommastellen. Tipp: erst Als Dezimalzahl formatieren (zwei Stellen), dann einmal Dezimalstelle entfernen.": "{} još pokazuje sve decimale. Savjet: prvo Als Dezimalzahl formatieren (dvije decimale), onda jednom Dezimalstelle entfernen.",
  "{}: genau eine Nachkommastelle – jetzt sind es {}.": "{}: tačno jedna decimala – sada ih je {}.",
- "{}: Halbe Brezeln gibt es nicht – keine Nachkommastellen.": "{}: pola perece ne postoji – bez decimala.",
  "{}: Der Tausenderpunkt fehlt – Tausendertrennzeichen.": "{}: nedostaje tačka za hiljade – Tausendertrennzeichen.",
  "{}: Die Kopfzeile ist fett.": "{}: red naslova je podebljan.",
  "{}: Die Summe ist fett.": "{}: zbir je podebljan.",
@@ -188,5 +187,6 @@
  "Von vorn": "Ispočetka",
  "Nächste Liste ▶": "Sljedeći spisak ▶",
  "Liste {} von {}": "Spisak {} od {}",
- "Kurzvideo: Formatieren wie im Büro in Calc": "<strong>Kratki video:</strong> Formatiranje kao u kancelariji u Calcu"
+ "Kurzvideo: Formatieren wie im Büro in Calc": "<strong>Kratki video:</strong> Formatiranje kao u kancelariji u Calcu",
+ "{}: Hier zählst du ganze Dinge – keine Nachkommastellen.": "{}: Ovdje brojiš cijele stvari – bez decimala."
 }

@@ -64,7 +64,6 @@
  "Nichts, Writer überspringt sie": "Hiçbir şey, Writer onu atlar",
  "Einen leeren Brief": "Boş bir mektup",
  "Jede Zeile wird ein Brief – auch eine leere.": "Her satır bir mektup olur – boş olan da.",
- "In E1 steht „PLZ “ mit Leerzeichen am Ende. Wo siehst du das?": "E1'de sonunda boşluk olan „PLZ “ yazıyor. Bunu nerede görürsün?",
  "In der Zelle": "Hücrede",
  "In der Zelle sieht man es nicht. In der Eingabezeile steht der Cursor hinter dem Leerzeichen.": "Hücrede görünmez. Eingabezeile'de (giriş satırı) imleç boşluğun arkasında durur.",
  "Die Liste ist schon mit Writer verbunden. Darfst du „Vorname“ in „Name“ ändern?": "Liste Writer'a zaten bağlı. „Vorname“yi „Name“ olarak değiştirebilir misin?",
@@ -87,7 +86,6 @@
  "🏆 Alle 7 Fehler gefunden! Du bist ein echter Listen-Detektiv.": "🏆 7 hatanın hepsi bulundu! Sen gerçek bir liste dedektifisin.",
  "Klick die Zelle an, in der Emres Nachname steht.": "Emre'nin Nachname'inin (soyadı) olduğu hücreye tıkla.",
  "Spalte B, Zeile 3: B3.": "B sütunu, 3. satır: B3.",
- "Calc richtet Zahlen rechts aus und Text links. Was ist in dieser Tabelle Text?": "Calc sayıları sağa, metni sola hizalar. Bu tabloda metin olan ne?",
  "nur Augsburg": "sadece Augsburg",
  "nur 86150": "sadece 86150",
  "beides": "ikisi de",
@@ -111,5 +109,11 @@
  "Zum Vergleich – vorher: So sah die Liste am Anfang aus. Rot sind alle Fehler.": "<strong>Karşılaştırma – önce:</strong> Liste başta böyle görünüyordu. Tüm hatalar kırmızı.",
  "Und nachher: Kopfzeile in Zeile 1, keine Leerzeichen, kein ß, keine Lücken, überall dieselbe Schreibweise. So klappt der Seriendruck.": "<strong>Ve sonra:</strong> Başlık satırı 1. satırda, boşluk yok, ß yok, boşluk satırı yok, her yerde aynı yazım. Seriendruck (mektup birleştirme) böyle çalışır.",
  "⇄ Vorher ▶": "⇄ Önce ▶",
- "⇄ Nachher ▶": "⇄ Sonra ▶"
+ "⇄ Nachher ▶": "⇄ Sonra ▶",
+ "🔍 In dieser Liste stecken 7 Fehler. Klick die Zellen an, in denen ein Fehler steckt. Schau auch in die Eingabezeile! Ein Punkt · am Ende heißt dort: Da steht ein Leerzeichen.": "🔍 Bu listede <strong>7 hata</strong> var. Hata olan hücrelere tıkla. Eingabezeile'ye (giriş satırı) de bak! Sondaki <code>·</code> noktası orada şu demek: Orada bir boşluk var.",
+ "In E1 steht „PLZ “ mit Leerzeichen am Ende. Wie findest du es?": "E1'de sonunda boşluk olan „PLZ “ yazıyor. Bunu nasıl bulursun?",
+ "Die Zelle genau ansehen": "Hücreye dikkatlice bak",
+ "In die Eingabezeile klicken: Der Cursor steht nicht direkt hinter dem Z": "Eingabezeile'ye (giriş satırı) tıkla: İmleç Z'nin hemen arkasında durmuyor",
+ "Calc zeigt eine Fehlermeldung": "Calc bir hata mesajı gösterir",
+ "Calc richtet Zahlen rechts aus und Text links. Schau auf Zeile 2. Was ist dort Text?": "Calc sayıları sağa, metni sola hizalar. 2. satıra bak. Orada metin olan ne?"
 }

@@ -133,7 +133,6 @@
  "ein Minus": "un moins",
  "Leer lassen. Calc rechnet mit 0 weiter.": "Laisse vide. Calc continue à calculer avec 0.",
  "Mit Text kann Calc nicht rechnen: #WERT!.": "Calc ne peut pas calculer avec du texte : #WERT!.",
- "Ein Minus wäre ein falscher Betrag.": "Un moins serait un montant faux.",
  "Mia hat den Bestand im Kopf gerechnet und als Zahl getippt. Was ist das Problem?": "Mia a calculé le solde de tête et l'a tapé comme nombre. Quel est le problème ?",
  "Ändert sich oben ein Betrag, bleibt die Zahl falsch.": "Si un montant change plus haut, le nombre reste faux.",
  "Calc kann getippte Zahlen nicht lesen.": "Calc ne sait pas lire les nombres tapés.",
@@ -161,5 +160,6 @@
  "In der Zelle steht 1234,5. Du klickst auf „Als Währung formatieren“. Was zeigt Calc?": "Dans la cellule, il y a 1234,5. Tu cliques sur « Als Währung formatieren ». Qu'affiche Calc ?",
  "Zwei Nachkommastellen, Tausenderpunkt und € – mit einem Klick.": "Deux décimales, point des milliers et € – en un clic.",
  "Die Währung bringt auch den Tausenderpunkt und zwei Nachkommastellen.": "La monnaie apporte aussi le point des milliers et deux décimales.",
- "Geld bekommt zwei Nachkommastellen – gerundet wird nicht.": "L'argent reçoit deux décimales – rien n'est arrondi."
+ "Geld bekommt zwei Nachkommastellen – gerundet wird nicht.": "L'argent reçoit deux décimales – rien n'est arrondi.",
+ "Ein Minus allein ist für Calc Text. Dann zeigt der Bestand #WERT!.": "Un moins tout seul, c'est du texte pour Calc. Alors le solde affiche #WERT!."
 }

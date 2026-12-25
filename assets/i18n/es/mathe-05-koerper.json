@@ -143,12 +143,10 @@
  "Alle Maße brauchen die gleiche Einheit.": "Todas las medidas necesitan la misma unidad.",
  "So mischst du m und cm. Das Ergebnis stimmt nicht.": "Así mezclas m y cm. El resultado no es correcto.",
  "Das Becken ist nicht spitz.": "El depósito no termina en punta.",
- "Ein Zelt sieht vorn und hinten wie das gleiche Dreieck aus. Was ist seine Grundfläche?": "Una tienda de campaña parece por delante y por detrás el mismo triángulo. ¿Cuál es su área de la base?",
  "das Dreieck vorn": "el triángulo de delante",
  "der Boden, auf dem du liegst": "el suelo en el que te tumbas",
  "das ganze Dach": "todo el techo",
  "Das Zelt ist ein liegendes Prisma. Das Dreieck ist vorn und hinten gleich groß.": "La tienda de campaña es un prisma tumbado. El triángulo es igual de grande delante y detrás.",
- "Nach oben wird das Zelt schmaler. Such die Fläche, die überall gleich bleibt.": "Hacia arriba, la tienda de campaña se hace más estrecha. Busca la superficie que se queda igual en todas partes.",
  "Das Dach ist schräg und liegt außen herum.": "El techo está inclinado y va por fuera alrededor.",
  "eine Konservendose": "una lata de conserva",
  "eine Eistüte, gerade voll": "un cucurucho de helado, lleno justo hasta el borde",
@@ -172,7 +170,6 @@
  "Grundfläche mal Höhe, dann durch 3: =B6*B3/3": "Área de la base por altura, luego dividido entre 3: <code>=B6*B3/3</code>",
  "Der Radius ist die halbe Breite: =C2/2": "El radio es la mitad del ancho: <code>=C2/2</code>",
  "3,14 ist nur gerundet. Nimm PI(), das ist genauer.": "3,14 está solo redondeado. Usa <code>PI()</code>, es más exacto.",
- "Hoch 2 heißt: C5 mal C5, nicht mal 2.": "Al cuadrado significa: C5 por C5, no por 2.",
  "Das ist 4-mal zu groß. Nimm den Radius aus C5, nicht die Breite.": "Es 4 veces demasiado grande. Usa el radio de C5, no el ancho.",
  "Pi mal Radius hoch 2: =PI()*C5^2": "Pi por radio al cuadrado: <code>=PI()*C5^2</code>",
  "Fast! So viel passt in eine Dose. Der Kegel ist spitz, da passt nur ein Drittel hinein.": "¡Casi! Eso cabe en una lata. El cono termina en punta, ahí cabe solo un tercio.",
@@ -196,5 +193,9 @@
  "#NAME? heißt: Calc kennt ein Wort nicht. Schreib genau PI() mit Klammern.": "#NAME? significa: Calc no conoce una palabra. Escribe exactamente PI() con paréntesis.",
  "eingefüllt (cm³)": "eingefüllt (llenado, cm³)",
  "volle Tüten": "volle Tüten (cucuruchos llenos)",
- "🧮 Die Mathe dahinter verstehen, im Mathekurs: Prisma und Zylinder · Pyramide und Kegel": "🧮 Entiende las mates que hay detrás, en el curso de mates (en alemán): <a href=\"https://mathe.herrseibert.de/zylinder/\">Prisma y cilindro</a> · <a href=\"https://mathe.herrseibert.de/kegel/\">Pirámide y cono</a>"
+ "🧮 Die Mathe dahinter verstehen, im Mathekurs: Prisma und Zylinder · Pyramide und Kegel": "🧮 Entiende las mates que hay detrás, en el curso de mates (en alemán): <a href=\"https://mathe.herrseibert.de/zylinder/\">Prisma y cilindro</a> · <a href=\"https://mathe.herrseibert.de/kegel/\">Pirámide y cono</a>",
+ "die Fläche, auf der der Körper steht. Liegt ein Prisma, ist es die Fläche vorn und hinten.": "la superficie sobre la que está el cuerpo. Si un prisma está tumbado, es la superficie de delante y de detrás.",
+ "Ein Zelt sieht vorn und hinten wie das gleiche Dreieck aus. Für das Volumen rechnest du Grundfläche mal Höhe. Welche Fläche nimmst du als Grundfläche?": "Una tienda de campaña parece por delante y por detrás el mismo triángulo. Para el volumen calculas área de la base por altura. ¿Qué superficie tomas como base?",
+ "Das Zelt steht darauf. Aber nach oben wird es schmaler. Such die Fläche, die überall gleich bleibt.": "La tienda de campaña está apoyada sobre ella. Pero hacia arriba se hace más estrecha. Busca la superficie que se queda igual en todas partes.",
+ "Das ist noch nicht die Fläche. Rechne Pi mal C5 mal C5.": "Esto todavía no es la superficie. Calcula Pi por C5 por C5."
 }

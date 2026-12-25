@@ -88,7 +88,6 @@
  "In {} steht Text, keine Formel. Eine Formel beginnt mit =: ={}(B2:B6)": "У {} стоїть текст, а не формула. Формула починається з <code>=</code>: <code>={}(B2:B6)</code>",
  "In {} steht eine getippte Zahl. Lass Calc rechnen: ={}(B2:B6)": "У {} введене число. Нехай Calc рахує: <code>={}(B2:B6)</code>",
  "Das stimmt, aber es geht kürzer: =SUMME(B2:B6). Stell dir 365 Tage vor!": "Правильно, але можна коротше: <code>=SUMME(B2:B6)</code>. Уяви собі 365 днів!",
- "Mit ; nimmt Calc nur die einzelnen Zellen, also nur B2 und B6. Für „bis“ brauchst du den Doppelpunkt: B2:B6.": "З <code>;</code> Calc бере лише окремі клітинки – тобто тільки B2 і B6. Для «до» потрібна двокрапка: <code>B2:B6</code>.",
  "{} stimmt noch nicht. Hast du alle Tage von B2 bis B6 markiert?": "{} ще неправильно. Ти виділив/виділила всі дні від <strong>B2 до B6</strong>?",
  "✔ Alle vier richtig! Bonus: Am Mittwoch warst du doch fleißiger. Ändere B4 auf 9000. Was passiert?": "✔ Усі чотири правильні! <strong>Бонус:</strong> у середу ти все-таки пройшов/пройшла більше. Зміни B4 на 9000. Що станеться?",
  "💡 Du kennst das schon: =B2+B3+B4+B5+B6 zählt fünf Tage zusammen. Aber was ist bei 365 Tagen? Dafür gibt es Funktionen.": "💡 <strong>Ти вже це знаєш:</strong> <code>=B2+B3+B4+B5+B6</code> додає п'ять днів. А якщо днів 365? Для цього є <strong>функції</strong>.",
@@ -132,5 +131,9 @@
  "Calc zeigt #NAME?? Dann kennt Calc den Namen nicht – meist ein Tippfehler, z. B. =SUMM(…) statt =SUMME(…).": "Calc показує <code>#NAME?</code>? Тоді Calc не знає цієї назви – зазвичай це помилка в написанні, напр. <code>=SUMM(…)</code> замість <code>=SUMME(…)</code>.",
  "{} zeigt #NAME?: Diesen Namen kennt Calc nicht – ein Tippfehler. Die Funktion heißt {}.": "{} показує <strong>#NAME?</strong>: цієї назви Calc не знає – помилка в написанні. Функція називається <code>{}</code>.",
  "ODS Üben: Wie ist die Probe ausgefallen?k8-03-funktionen-mehr-notenspiegel.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: Як написали контрольну?</strong><small>k8-03-funktionen-mehr-notenspiegel.ods</small></span>",
- "Heute neu: Abschnitt ③ Funktionen. Jetzt ist dein Ratgeber komplett.": "<strong>Сьогодні нове: розділ ③ Funktionen (функції).</strong> Тепер твій порадник повний."
+ "Heute neu: Abschnitt ③ Funktionen. Jetzt ist dein Ratgeber komplett.": "<strong>Сьогодні нове: розділ ③ Funktionen (функції).</strong> Тепер твій порадник повний.",
+ "Das stimmt, aber es geht kürzer: mit dem Doppelpunkt. B2:B6 heißt: B2 bis B6.": "Це правильно, але можна коротше: з двокрапкою. <code>B2:B6</code> означає: від B2 до B6.",
+ "Mit ; nimmt Calc nur die Zellen, die du aufschreibst. Für „bis“ brauchst du den Doppelpunkt: B2:B6.": "З <code>;</code> Calc бере тільки ті клітинки, які ти записуєш. Для «bis» (до) потрібна двокрапка: <code>B2:B6</code>.",
+ "{} zeigt Fehler:522: Deine Formel zählt ihre eigene Zelle mit. Nimm nur B2 bis B6.": "{} показує <strong>Fehler:522</strong>: твоя формула рахує і свою власну клітинку. Візьми тільки від B2 до B6.",
+ "Das Ergebnis passt nur zufällig. Nimm in {} genau die fünf Tage: B2:B6.": "Результат підходить тільки випадково. Візьми в {} рівно п'ять днів: <code>B2:B6</code>."
 }

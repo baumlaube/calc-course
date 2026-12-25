@@ -143,12 +143,10 @@
  "Alle Maße brauchen die gleiche Einheit.": "Toate măsurile au nevoie de aceeași unitate.",
  "So mischst du m und cm. Das Ergebnis stimmt nicht.": "Așa amesteci m și cm. Rezultatul nu este corect.",
  "Das Becken ist nicht spitz.": "Bazinul nu are vârf.",
- "Ein Zelt sieht vorn und hinten wie das gleiche Dreieck aus. Was ist seine Grundfläche?": "Un cort arată în față și în spate ca același triunghi. Care este baza lui?",
  "das Dreieck vorn": "triunghiul din față",
  "der Boden, auf dem du liegst": "podeaua pe care stai culcat",
  "das ganze Dach": "tot acoperișul",
  "Das Zelt ist ein liegendes Prisma. Das Dreieck ist vorn und hinten gleich groß.": "Cortul este o prismă culcată. Triunghiul este la fel de mare în față și în spate.",
- "Nach oben wird das Zelt schmaler. Such die Fläche, die überall gleich bleibt.": "Spre sus, cortul devine mai îngust. Caută suprafața care rămâne peste tot la fel.",
  "Das Dach ist schräg und liegt außen herum.": "Acoperișul este înclinat și stă pe dinafară.",
  "eine Konservendose": "o conservă",
  "eine Eistüte, gerade voll": "un cornet de înghețată, plin până la margine",
@@ -172,7 +170,6 @@
  "Grundfläche mal Höhe, dann durch 3: =B6*B3/3": "Aria bazei ori înălțimea, apoi împărțit la 3: <code>=B6*B3/3</code>",
  "Der Radius ist die halbe Breite: =C2/2": "Raza este jumătate din lățime: <code>=C2/2</code>",
  "3,14 ist nur gerundet. Nimm PI(), das ist genauer.": "3,14 este doar rotunjit. Folosește <code>PI()</code>, este mai exact.",
- "Hoch 2 heißt: C5 mal C5, nicht mal 2.": "La puterea 2 înseamnă: C5 ori C5, nu ori 2.",
  "Das ist 4-mal zu groß. Nimm den Radius aus C5, nicht die Breite.": "Este de 4 ori prea mare. Ia raza din C5, nu lățimea.",
  "Pi mal Radius hoch 2: =PI()*C5^2": "Pi ori raza la puterea 2: <code>=PI()*C5^2</code>",
  "Fast! So viel passt in eine Dose. Der Kegel ist spitz, da passt nur ein Drittel hinein.": "Aproape! Atât încape într-o conservă. Conul are vârf, acolo încape doar o treime.",
@@ -196,5 +193,9 @@
  "#NAME? heißt: Calc kennt ein Wort nicht. Schreib genau PI() mit Klammern.": "#NAME? înseamnă: Calc nu cunoaște un cuvânt. Scrie exact PI() cu paranteze.",
  "eingefüllt (cm³)": "eingefüllt (turnat, cm³)",
  "volle Tüten": "volle Tüten (cornete pline)",
- "🧮 Die Mathe dahinter verstehen, im Mathekurs: Prisma und Zylinder · Pyramide und Kegel": "🧮 Înțelege matematica din spate, la cursul de matematică (în germană): <a href=\"https://mathe.herrseibert.de/zylinder/\">Prismă și cilindru</a> · <a href=\"https://mathe.herrseibert.de/kegel/\">Piramidă și con</a>"
+ "🧮 Die Mathe dahinter verstehen, im Mathekurs: Prisma und Zylinder · Pyramide und Kegel": "🧮 Înțelege matematica din spate, la cursul de matematică (în germană): <a href=\"https://mathe.herrseibert.de/zylinder/\">Prismă și cilindru</a> · <a href=\"https://mathe.herrseibert.de/kegel/\">Piramidă și con</a>",
+ "die Fläche, auf der der Körper steht. Liegt ein Prisma, ist es die Fläche vorn und hinten.": "suprafața pe care stă corpul. Dacă o prismă e culcată, este suprafața din față și din spate.",
+ "Ein Zelt sieht vorn und hinten wie das gleiche Dreieck aus. Für das Volumen rechnest du Grundfläche mal Höhe. Welche Fläche nimmst du als Grundfläche?": "Un cort arată în față și în spate ca același triunghi. Pentru volum calculezi baza ori înălțimea. Ce suprafață iei ca bază?",
+ "Das Zelt steht darauf. Aber nach oben wird es schmaler. Such die Fläche, die überall gleich bleibt.": "Cortul stă pe ea. Dar spre sus devine mai îngust. Caută suprafața care rămâne peste tot la fel.",
+ "Das ist noch nicht die Fläche. Rechne Pi mal C5 mal C5.": "Aceasta nu e încă suprafața. Calculează Pi ori C5 ori C5."
 }

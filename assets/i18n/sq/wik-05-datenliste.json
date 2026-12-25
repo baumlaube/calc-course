@@ -64,7 +64,6 @@
  "Nichts, Writer überspringt sie": "Asgjë, Writer e kapërcen",
  "Einen leeren Brief": "Një letër bosh",
  "Jede Zeile wird ein Brief – auch eine leere.": "Çdo rresht bëhet letër – edhe një rresht bosh.",
- "In E1 steht „PLZ “ mit Leerzeichen am Ende. Wo siehst du das?": "Te E1 shkruhet „PLZ “ me hapësirë në fund. Ku e sheh këtë?",
  "In der Zelle": "Në qelizë",
  "In der Zelle sieht man es nicht. In der Eingabezeile steht der Cursor hinter dem Leerzeichen.": "Në qelizë nuk duket. Te Eingabezeile (rreshti i hyrjes) kursori qëndron pas hapësirës.",
  "Die Liste ist schon mit Writer verbunden. Darfst du „Vorname“ in „Name“ ändern?": "Lista është lidhur tashmë me Writer. A mund ta ndryshosh „Vorname“ në „Name“?",
@@ -87,7 +86,6 @@
  "🏆 Alle 7 Fehler gefunden! Du bist ein echter Listen-Detektiv.": "🏆 U gjetën të 7 gabimet! Je një detektiv i vërtetë listash.",
  "Klick die Zelle an, in der Emres Nachname steht.": "Kliko qelizën ku është Nachname (mbiemri) i Emres.",
  "Spalte B, Zeile 3: B3.": "Kolona B, rreshti 3: B3.",
- "Calc richtet Zahlen rechts aus und Text links. Was ist in dieser Tabelle Text?": "Calc i rreshton numrat djathtas dhe tekstin majtas. Çfarë është tekst në këtë tabelë?",
  "nur Augsburg": "vetëm Augsburg",
  "nur 86150": "vetëm 86150",
  "beides": "të dyja",
@@ -111,5 +109,11 @@
  "Zum Vergleich – vorher: So sah die Liste am Anfang aus. Rot sind alle Fehler.": "<strong>Për krahasim – para:</strong> Kështu dukej lista në fillim. Të gjitha gabimet janë të kuqe.",
  "Und nachher: Kopfzeile in Zeile 1, keine Leerzeichen, kein ß, keine Lücken, überall dieselbe Schreibweise. So klappt der Seriendruck.": "<strong>Dhe pas:</strong> rreshti i titujve në rreshtin 1, pa hapësira, pa ß, pa boshllëqe, kudo i njëjti shkrim. Kështu funksionon Seriendruck (letrat masive).",
  "⇄ Vorher ▶": "⇄ Para ▶",
- "⇄ Nachher ▶": "⇄ Pas ▶"
+ "⇄ Nachher ▶": "⇄ Pas ▶",
+ "🔍 In dieser Liste stecken 7 Fehler. Klick die Zellen an, in denen ein Fehler steckt. Schau auch in die Eingabezeile! Ein Punkt · am Ende heißt dort: Da steht ein Leerzeichen.": "🔍 Në këtë listë fshihen <strong>7 gabime</strong>. Kliko qelizat ku ka një gabim. Shiko edhe në Eingabezeile (rreshti i hyrjes)! Një pikë <code>·</code> në fund atje do të thotë: aty ka një hapësirë.",
+ "In E1 steht „PLZ “ mit Leerzeichen am Ende. Wie findest du es?": "Te E1 shkruhet „PLZ “ me hapësirë në fund. Si e gjen këtë?",
+ "Die Zelle genau ansehen": "E shikoj qelizën me kujdes",
+ "In die Eingabezeile klicken: Der Cursor steht nicht direkt hinter dem Z": "Klikoj në Eingabezeile (rreshti i hyrjes): kursori nuk qëndron direkt pas Z",
+ "Calc zeigt eine Fehlermeldung": "Calc tregon një mesazh gabimi",
+ "Calc richtet Zahlen rechts aus und Text links. Schau auf Zeile 2. Was ist dort Text?": "Calc i rreshton numrat djathtas dhe tekstin majtas. Shiko rreshtin 2. Çfarë është tekst atje?"
 }

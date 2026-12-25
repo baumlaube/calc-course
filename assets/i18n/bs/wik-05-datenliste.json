@@ -64,7 +64,6 @@
  "Nichts, Writer überspringt sie": "Ništa, Writer ga preskoči",
  "Einen leeren Brief": "Prazno pismo",
  "Jede Zeile wird ein Brief – auch eine leere.": "Svaki red postane pismo – i prazan.",
- "In E1 steht „PLZ “ mit Leerzeichen am Ende. Wo siehst du das?": "U E1 piše „PLZ “ s razmakom na kraju. Gdje to vidiš?",
  "In der Zelle": "U ćeliji",
  "In der Zelle sieht man es nicht. In der Eingabezeile steht der Cursor hinter dem Leerzeichen.": "U ćeliji se ne vidi. U Eingabezeile (red za unos) kursor stoji iza razmaka.",
  "Die Liste ist schon mit Writer verbunden. Darfst du „Vorname“ in „Name“ ändern?": "Lista je već povezana s Writerom. Smiješ li „Vorname“ promijeniti u „Name“?",
@@ -87,7 +86,6 @@
  "🏆 Alle 7 Fehler gefunden! Du bist ein echter Listen-Detektiv.": "🏆 Pronađeno svih 7 grešaka! Ti si pravi detektiv za liste.",
  "Klick die Zelle an, in der Emres Nachname steht.": "Klikni na ćeliju u kojoj je Emreov Nachname (prezime).",
  "Spalte B, Zeile 3: B3.": "Kolona B, red 3: B3.",
- "Calc richtet Zahlen rechts aus und Text links. Was ist in dieser Tabelle Text?": "Calc poravnava brojeve desno, a tekst lijevo. Šta je u ovoj tabeli tekst?",
  "nur Augsburg": "samo Augsburg",
  "nur 86150": "samo 86150",
  "beides": "oboje",
@@ -111,5 +109,11 @@
  "Zum Vergleich – vorher: So sah die Liste am Anfang aus. Rot sind alle Fehler.": "<strong>Za poređenje – prije:</strong> Ovako je lista izgledala na početku. Sve greške su crvene.",
  "Und nachher: Kopfzeile in Zeile 1, keine Leerzeichen, kein ß, keine Lücken, überall dieselbe Schreibweise. So klappt der Seriendruck.": "<strong>I poslije:</strong> red zaglavlja u redu 1, bez razmaka, bez ß, bez praznina, svugdje isto pisanje. Tako Seriendruck (serijska pisma) radi.",
  "⇄ Vorher ▶": "⇄ Prije ▶",
- "⇄ Nachher ▶": "⇄ Poslije ▶"
+ "⇄ Nachher ▶": "⇄ Poslije ▶",
+ "🔍 In dieser Liste stecken 7 Fehler. Klick die Zellen an, in denen ein Fehler steckt. Schau auch in die Eingabezeile! Ein Punkt · am Ende heißt dort: Da steht ein Leerzeichen.": "🔍 U ovoj listi krije se <strong>7 grešaka</strong>. Klikni na ćelije u kojima je greška. Pogledaj i u Eingabezeile (red za unos)! Tačka <code>·</code> na kraju tamo znači: tu stoji razmak.",
+ "In E1 steht „PLZ “ mit Leerzeichen am Ende. Wie findest du es?": "U E1 piše „PLZ “ s razmakom na kraju. Kako to pronalaziš?",
+ "Die Zelle genau ansehen": "Pažljivo pogledati ćeliju",
+ "In die Eingabezeile klicken: Der Cursor steht nicht direkt hinter dem Z": "Kliknuti u Eingabezeile (red za unos): kursor ne stoji odmah iza Z",
+ "Calc zeigt eine Fehlermeldung": "Calc pokazuje poruku o grešci",
+ "Calc richtet Zahlen rechts aus und Text links. Schau auf Zeile 2. Was ist dort Text?": "Calc poravnava brojeve desno, a tekst lijevo. Pogledaj red 2. Šta je tamo tekst?"
 }

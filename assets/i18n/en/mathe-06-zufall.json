@@ -178,7 +178,6 @@
  "✔ Richtig! 1 von 6 brauchst du heute oft: So groß ist die Chance auf eine 6.": "✔ Right! You will often need 1 in 6 today: that is how big the chance of a 6 is.",
  "In der Klasse sind 25 Jugendliche. 8 kommen mit dem Rad. Wie groß ist der Anteil? Schreib die Formel in B3.": "There are 25 young people in the class. 8 come by bike. How big is the share? Write the formula in B3.",
  "8 geteilt durch 25 ist 0,32. Das sind 32 %. Der Teil steht vorn, das Ganze hinten.": "8 divided by 25 is 0,32. That is 32 %. The part comes first, the whole comes second.",
- "Welchen Anteil hat Rot? Schreib die Formel in C2 so, dass du sie nach unten ziehen kannst.": "What share does red have? Write the formula in C2 so that you can <strong>drag it down</strong>.",
  "B2 wandert beim Ziehen mit. Die Summe in $B$5 bleibt fest.": "B2 moves along when you drag. The sum in <code>$B$5</code> stays fixed.",
  "Das ist die Hälfte.": "That is half.",
  "Das ist die Hälfte von der Hälfte.": "That is half of a half.",
@@ -192,5 +191,6 @@
  "gewürfelte Zahl": "Number rolled",
  "gezinkter Würfel": "loaded die",
  "normaler Würfel": "normal die",
- "🧮 Die Mathe dahinter verstehen, im Mathekurs: Wahrscheinlichkeit · Mehrmals ziehen": "🧮 Understand the maths behind it in the maths course (in German): <a href=\"https://mathe.herrseibert.de/wahrscheinlichkeit/\">Probability</a> · <a href=\"https://mathe.herrseibert.de/mehrmals-ziehen/\">Drawing several times in a row</a>"
+ "🧮 Die Mathe dahinter verstehen, im Mathekurs: Wahrscheinlichkeit · Mehrmals ziehen": "🧮 Understand the maths behind it in the maths course (in German): <a href=\"https://mathe.herrseibert.de/wahrscheinlichkeit/\">Probability</a> · <a href=\"https://mathe.herrseibert.de/mehrmals-ziehen/\">Drawing several times in a row</a>",
+ "Welchen Anteil hat Rot? Die Summe steht in B5. Schreib die Formel in C2 so, dass du sie nach unten ziehen kannst.": "What share does red have? The total is in B5. Write the formula in C2 so that you can <strong>drag it down</strong>."
 }

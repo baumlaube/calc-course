@@ -178,7 +178,6 @@
  "✔ Richtig! 1 von 6 brauchst du heute oft: So groß ist die Chance auf eine 6.": "✔ ¡Correcto! Hoy necesitarás a menudo 1 de 6: esa es la posibilidad de sacar un 6.",
  "In der Klasse sind 25 Jugendliche. 8 kommen mit dem Rad. Wie groß ist der Anteil? Schreib die Formel in B3.": "En la clase hay 25 jóvenes. 8 vienen en bici. ¿Cuál es la proporción? Escribe la fórmula en B3.",
  "8 geteilt durch 25 ist 0,32. Das sind 32 %. Der Teil steht vorn, das Ganze hinten.": "8 dividido entre 25 es 0,32. Eso es 32 %. La parte va delante, el total detrás.",
- "Welchen Anteil hat Rot? Schreib die Formel in C2 so, dass du sie nach unten ziehen kannst.": "¿Qué proporción tiene el rojo? Escribe la fórmula en C2 de forma que puedas <strong>arrastrarla hacia abajo</strong>.",
  "B2 wandert beim Ziehen mit. Die Summe in $B$5 bleibt fest.": "B2 se mueve al arrastrar. La suma en <code>$B$5</code> se queda fija.",
  "Das ist die Hälfte.": "Eso es la mitad.",
  "Das ist die Hälfte von der Hälfte.": "Eso es la mitad de la mitad.",
@@ -192,5 +191,6 @@
  "gewürfelte Zahl": "Número sacado",
  "gezinkter Würfel": "Dado trucado",
  "normaler Würfel": "Dado normal",
- "🧮 Die Mathe dahinter verstehen, im Mathekurs: Wahrscheinlichkeit · Mehrmals ziehen": "🧮 Entiende las mates que hay detrás, en el curso de mates (en alemán): <a href=\"https://mathe.herrseibert.de/wahrscheinlichkeit/\">Probabilidad</a> · <a href=\"https://mathe.herrseibert.de/mehrmals-ziehen/\">Sacar varias veces seguidas</a>"
+ "🧮 Die Mathe dahinter verstehen, im Mathekurs: Wahrscheinlichkeit · Mehrmals ziehen": "🧮 Entiende las mates que hay detrás, en el curso de mates (en alemán): <a href=\"https://mathe.herrseibert.de/wahrscheinlichkeit/\">Probabilidad</a> · <a href=\"https://mathe.herrseibert.de/mehrmals-ziehen/\">Sacar varias veces seguidas</a>",
+ "Welchen Anteil hat Rot? Die Summe steht in B5. Schreib die Formel in C2 so, dass du sie nach unten ziehen kannst.": "¿Qué proporción tiene el rojo? La suma está en B5. Escribe la fórmula en C2 de forma que puedas <strong>arrastrarla hacia abajo</strong>."
 }

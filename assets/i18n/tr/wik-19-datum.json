@@ -94,8 +94,6 @@
  "Calc zählt die Tage. Darum kann man mit einem Datum rechnen.": "Calc günleri sayar. Bu yüzden tarihle hesap yapılabilir.",
  "Mit Text könnte Calc nicht rechnen.": "Calc metinle hesap yapamazdı.",
  "Eine Formel fängt immer mit = an.": "Bir formül her zaman = ile başlar.",
- "In B1 steht =HEUTE(). Du öffnest die Datei morgen wieder. Was zeigt B1?": "B1'de <code>=HEUTE()</code> yazıyor. Dosyayı yarın yeniden açıyorsun. B1 ne gösterir?",
- "das Datum von morgen": "yarının tarihi",
  "das Datum von heute": "bugünün tarihi",
  "nichts": "hiçbir şey",
  "HEUTE() nimmt immer den Tag, an dem die Datei offen ist.": "HEUTE() her zaman dosyanın açık olduğu günü alır.",
@@ -179,8 +177,12 @@
  "Mit = gehört die 12 selbst dazu. Ohne = beginnt es erst bei 13.": "= ile 12'nin kendisi de dahil. = olmadan ancak 13'ten başlar.",
  "12 ist nicht größer als 12. Deniz müsste draußen bleiben.": "12, 12'den büyük değil. Deniz dışarıda kalmak zorunda kalırdı.",
  "Das fragt nach allen, die jünger als 12 sind.": "Bu, 12'den küçük olan herkesi sorar.",
- "Bei genau 0 € ist das Konto noch nicht im Minus. Nimm < ohne =.": "Tam 0 €'da hesap henüz ekside değil. = olmadan <code>&lt;</code> kullan.",
  "letzter Tag": "son gün",
  "Kurzvideo: Mit Datum rechnen in Calc": "<strong>Kısa video:</strong> Calc'te tarihlerle hesaplamak",
- "Im Video siehst du eine neuere Version von Calc. Dort heißt das Format „Dezimalzahl“. In der Schule heißt es „Zahl“.": "Videoda Calc'in daha yeni bir sürümünü görüyorsun. Orada biçimin adı „Dezimalzahl“ (ondalık sayı). Okulda adı „Zahl“ (sayı)."
+ "Im Video siehst du eine neuere Version von Calc. Dort heißt das Format „Dezimalzahl“. In der Schule heißt es „Zahl“.": "Videoda Calc'in daha yeni bir sürümünü görüyorsun. Orada biçimin adı „Dezimalzahl“ (ondalık sayı). Okulda adı „Zahl“ (sayı).",
+ "Am 10. Mai tippst du in B1 =HEUTE(). Am 11. Mai öffnest du die Datei wieder. Was zeigt B1?": "10 Mayıs'ta B1'e <code>=HEUTE()</code> yazıyorsun. 11 Mayıs'ta dosyayı yeniden açıyorsun. B1 ne gösterir?",
+ "den 11. Mai": "11 Mayıs",
+ "den 10. Mai": "10 Mayıs",
+ "Eine Zelle in deiner Formel enthält Text. Der Termin steht in Spalte B, heute steht in B1.": "Formülündeki bir hücrede metin var. Tarih B sütununda, bugün B1'de.",
+ "Bei genau 0 € ist das Konto noch nicht im Minus. Prüf dein Zeichen: Was passiert bei 0?": "Tam 0 €'da hesap henüz ekside değil. İşaretini kontrol et: 0'da ne olur?"
 }

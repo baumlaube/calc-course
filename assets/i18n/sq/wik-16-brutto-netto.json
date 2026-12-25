@@ -116,7 +116,6 @@
  "Ohne /100! 9,3 % ist für Calc schon 0,093.": "Pa /100! Për Calc 9,3 % është tashmë 0,093.",
  "In C5 steht =B2*B5. Du ziehst C5 nach unten. Was steht in C6?": "Te C5 është <code>=B2*B5</code>. Tërheq C5 poshtë. Çfarë është te C6?",
  "Ohne $ rutscht beides eine Zeile nach unten. Das Brutto ist weg.": "Pa $ të dyja rrëshqasin një rresht poshtë. Brutto është zhdukur.",
- "Das gibt es nur mit $ vor dem B und vor der 2.": "Kjo ndodh vetëm me $ para B dhe para 2.",
  "Alle Abzüge zusammen stehen in B9: 21,15 %. Das Brutto steht in B2. Welche Formel gibt direkt das Netto?": "Të gjitha ndalesat bashkë janë te B9: 21,15 %. Brutto është te B2. Cila formulë jep direkt Netto?",
  "1 steht für 100 %. 100 % − 21,15 % = 78,85 % bleiben.": "1 do të thotë 100 %. Mbeten 100 % − 21,15 % = 78,85 %.",
  "Dann ziehst du nur 0,21 € ab. Rechne erst 1 − Satz, dann mal Brutto.": "Atëherë zbret vetëm 0,21 €. Llogarit së pari 1 − norma, pastaj herë Brutto.",
@@ -190,5 +189,6 @@
  "Ohne /100! 20 % ist für Calc schon 0,2.": "Pa /100! Për Calc 20 % është tashmë 0,2.",
  "Lohnzettel {} von {}": "Fleta e pagës {} nga {}",
  "Nächster Lohnzettel ▶": "Fleta tjetër e pagës ▶",
- "✔ Alles stimmt": "✔ Gjithçka në rregull"
+ "✔ Alles stimmt": "✔ Gjithçka në rregull",
+ "Auch B2 rutscht mit. Fest bleibt es nur mit $: =$B$2*B5.": "Edhe B2 lëviz bashkë. Fiks mbetet vetëm me $: <code>=$B$2*B5</code>."
 }

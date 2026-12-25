@@ -103,10 +103,8 @@
  "Eine Zahl ohne Anführungszeichen und ohne €. Das € kommt über das Format.": "Broj bez navodnika i bez €. Znak € dolazi iz formata.",
  "In Anführungszeichen ist es Text – damit kann Calc nicht weiterrechnen.": "U navodnicima je tekst – s njim Calc ne može dalje računati.",
  "0 € gilt ab 150 € – das ist der Dann-Teil.": "0 € važi od 150 € – to je dio Dann (onda).",
- "Die 9d hat 5 € zu viel bezahlt: offen = −5 €. Welche Frage zeigt trotzdem „bezahlt“?": "9d je platio 5 € previše: neplaćeno = −5 €. Koje pitanje ipak pokazuje „bezahlt“?",
  "0 oder weniger heißt: Es fehlt nichts mehr. Das ist <=.": "0 ili manje znači: ništa više ne nedostaje. To je <code>&lt;=</code>.",
  "−5 ist nicht gleich 0. Die 9d würde „offen“ zeigen.": "−5 nije jednako 0. 9d bi pokazao „offen“.",
- "Das fragt: Fehlt noch Geld? Dann wäre es umgekehrt.": "To pita: nedostaje li još novca? Onda bi bilo obrnuto.",
  "D7 zeigt 0,00 €. In der Formel steht > – „mehr als 20“. Die 9b hat genau 20 und bekommt keinen Rabatt, obwohl es im Angebot steht.": "D7 pokazuje <strong>0,00 €</strong>. U formuli stoji <code>&gt;</code> – „više od 20“. 9b ima tačno 20 i ne dobije popust, iako piše u ponudi.",
  "Ein falsches Zeichen – 50 € und eine verärgerte Klasse. Darum prüfst du jetzt deine Werkzeuge.": "Jedan pogrešan znak – 50 € i ljut razred. Zato sada provjeravaš svoje alate.",
  "bezahlt?": "bezahlt? (plaćeno?)",
@@ -172,5 +170,8 @@
  "🔍 Fehlerdetektiv": "🔍 Detektiv za greške",
  "% Prozent": "% Procenti",
  "🔀 WENN rechnet": "🔀 WENN računa",
- "📌 Grenze mit $": "📌 Granica sa $"
+ "📌 Grenze mit $": "📌 Granica sa $",
+ "Die 9d hat 5 € zu viel bezahlt. In D9 steht −5 €. Die Formel =WENN(…;\"bezahlt\";\"offen\") soll „bezahlt“ zeigen. Welche Frage kommt vorne hinein?": "9d je platio 5 € previše. U D9 stoji −5 €. Formula <code>=WENN(…;\"bezahlt\";\"offen\")</code> treba pokazati „bezahlt“ (plaćeno). Koje pitanje ide naprijed?",
+ "−5 ist nicht größer als 0. Dann zeigt diese Formel „offen“.": "−5 nije veće od 0. Onda ova formula pokazuje „offen“ (otvoreno).",
+ "Eine Grenze gibt es: 500. Aber der Auftrag will eine Farbe.": "Postoji jedna granica: 500. Ali zadatak traži boju."
 }

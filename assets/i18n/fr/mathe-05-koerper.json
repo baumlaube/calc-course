@@ -143,12 +143,10 @@
  "Alle Maße brauchen die gleiche Einheit.": "Toutes les mesures ont besoin de la même unité.",
  "So mischst du m und cm. Das Ergebnis stimmt nicht.": "Comme ça, tu mélanges m et cm. Le résultat est faux.",
  "Das Becken ist nicht spitz.": "Le bassin n’est pas pointu.",
- "Ein Zelt sieht vorn und hinten wie das gleiche Dreieck aus. Was ist seine Grundfläche?": "Une tente ressemble devant et derrière au même triangle. Quelle est sa base ?",
  "das Dreieck vorn": "le triangle de devant",
  "der Boden, auf dem du liegst": "le sol sur lequel tu es couché",
  "das ganze Dach": "tout le toit",
  "Das Zelt ist ein liegendes Prisma. Das Dreieck ist vorn und hinten gleich groß.": "La tente est un prisme couché. Le triangle est aussi grand devant et derrière.",
- "Nach oben wird das Zelt schmaler. Such die Fläche, die überall gleich bleibt.": "Vers le haut, la tente devient plus étroite. Cherche la surface qui reste partout pareille.",
  "Das Dach ist schräg und liegt außen herum.": "Le toit est en pente et se trouve tout autour, à l’extérieur.",
  "eine Konservendose": "une boîte de conserve",
  "eine Eistüte, gerade voll": "un cornet de glace, plein à ras bord",
@@ -172,7 +170,6 @@
  "Grundfläche mal Höhe, dann durch 3: =B6*B3/3": "Aire de la base fois hauteur, puis divisé par 3 : <code>=B6*B3/3</code>",
  "Der Radius ist die halbe Breite: =C2/2": "Le rayon est la moitié de la largeur : <code>=C2/2</code>",
  "3,14 ist nur gerundet. Nimm PI(), das ist genauer.": "3,14 est seulement arrondi. Prends <code>PI()</code>, c’est plus précis.",
- "Hoch 2 heißt: C5 mal C5, nicht mal 2.": "Au carré veut dire : C5 fois C5, pas fois 2.",
  "Das ist 4-mal zu groß. Nimm den Radius aus C5, nicht die Breite.": "C’est 4 fois trop grand. Prends le rayon de C5, pas la largeur.",
  "Pi mal Radius hoch 2: =PI()*C5^2": "Pi fois rayon au carré : <code>=PI()*C5^2</code>",
  "Fast! So viel passt in eine Dose. Der Kegel ist spitz, da passt nur ein Drittel hinein.": "Presque ! Ça, c’est ce qui entre dans une canette. Le cône est pointu, il n’y entre qu’un tiers.",
@@ -196,5 +193,9 @@
  "#NAME? heißt: Calc kennt ein Wort nicht. Schreib genau PI() mit Klammern.": "#NAME? veut dire : Calc ne connaît pas un mot. Écris exactement PI() avec les parenthèses.",
  "eingefüllt (cm³)": "eingefüllt (versé, cm³)",
  "volle Tüten": "volle Tüten (cornets pleins)",
- "🧮 Die Mathe dahinter verstehen, im Mathekurs: Prisma und Zylinder · Pyramide und Kegel": "🧮 Comprends les maths qui se cachent derrière, dans le cours de maths (en allemand) : <a href=\"https://mathe.herrseibert.de/zylinder/\">Prisme et cylindre</a> · <a href=\"https://mathe.herrseibert.de/kegel/\">Pyramide et cône</a>"
+ "🧮 Die Mathe dahinter verstehen, im Mathekurs: Prisma und Zylinder · Pyramide und Kegel": "🧮 Comprends les maths qui se cachent derrière, dans le cours de maths (en allemand) : <a href=\"https://mathe.herrseibert.de/zylinder/\">Prisme et cylindre</a> · <a href=\"https://mathe.herrseibert.de/kegel/\">Pyramide et cône</a>",
+ "die Fläche, auf der der Körper steht. Liegt ein Prisma, ist es die Fläche vorn und hinten.": "la surface sur laquelle le solide est posé. Si un prisme est couché, c'est la surface devant et derrière.",
+ "Ein Zelt sieht vorn und hinten wie das gleiche Dreieck aus. Für das Volumen rechnest du Grundfläche mal Höhe. Welche Fläche nimmst du als Grundfläche?": "Une tente ressemble devant et derrière au même triangle. Pour le volume, tu calcules la base fois la hauteur. Quelle surface prends-tu comme base ?",
+ "Das Zelt steht darauf. Aber nach oben wird es schmaler. Such die Fläche, die überall gleich bleibt.": "La tente est posée dessus. Mais vers le haut, elle devient plus étroite. Cherche la surface qui reste partout pareille.",
+ "Das ist noch nicht die Fläche. Rechne Pi mal C5 mal C5.": "Ce n'est pas encore la surface. Calcule Pi fois C5 fois C5."
 }

@@ -17,7 +17,6 @@
  "🏁 Heute rechnest du aus, wie Geld wächst und was Raten wirklich kosten. Nach den Aufgaben in Calc wartet ein Minispiel auf dich.": "🏁 Danas računaš kako novac raste i koliko rate stvarno koštaju. Poslije zadataka u Calcu čeka te mini-igra.",
  "3 Jahr für Jahr mehr 10 Min": "<span class=\"step-no\">3</span> Iz godine u godinu više <span class=\"chip\">10 min</span>",
  "Zinsen: =B4*$B$1Das neue Jahr startet mit dem alten Ende: =D4": "Kamate: <code>=B4*$B$1</code><br/>Nova godina počinje sa starim krajem: <code>=D4</code>",
- "✘ Ab dem 2. Jahr gibt es 0 € Zinsen.": "✘ Od 2. godine ima 0 € kamata.",
  "Der Zinssatz ist beim Ziehen weggerutscht.": "Kamatna stopa je pri povlačenju skliznula.",
  "Halt ihn fest: $B$1": "Drži je fiksno: <code>$B$1</code>",
  "✘ Die Zinsen sind jedes Jahr gleich.": "✘ Kamate su svake godine iste.",
@@ -87,7 +86,6 @@
  "Das neue Jahr startet mit dem alten Ende.": "Nova godina počinje sa starim krajem.",
  "In B4 steht der Anfang vom 1. Jahr. Die Zinsen würden fehlen.": "U B4 je početak 1. godine. Kamate bi nedostajale.",
  "In C4 stehen nur die Zinsen.": "U C4 su samo kamate.",
- "Der Zinssatz steht in B1. Welche Formel kannst du nach unten ziehen?": "Kamatna stopa je u B1. Koju formulu možeš povući dolje?",
  "B1 bleibt fest. B4 wandert mit und wird zu B5, B6 und so weiter.": "B1 ostaje fiksno. B4 se pomjera i postaje B5, B6 i tako dalje.",
  "B1 rutscht beim Ziehen weg.": "B1 pri povlačenju sklizne.",
  "So bleibt auch B4 fest. Dann sind die Zinsen jedes Jahr gleich.": "Tako i B4 ostaje fiksno. Onda su kamate svake godine iste.",
@@ -176,5 +174,7 @@
  "von Oma": "od nane",
  "Zinsen": "kamate",
  "Zinseszins": "složena kamata",
- "🧮 Die Mathe dahinter verstehen, im Mathekurs: Zinsen · Zinseszins": "🧮 Razumi matematiku koja stoji iza toga, u kursu matematike (na njemačkom): <a href=\"https://mathe.herrseibert.de/zinsen/\">Kamata</a> · <a href=\"https://mathe.herrseibert.de/zinseszins/\">Složena kamata</a>"
+ "🧮 Die Mathe dahinter verstehen, im Mathekurs: Zinsen · Zinseszins": "🧮 Razumi matematiku koja stoji iza toga, u kursu matematike (na njemačkom): <a href=\"https://mathe.herrseibert.de/zinsen/\">Kamata</a> · <a href=\"https://mathe.herrseibert.de/zinseszins/\">Složena kamata</a>",
+ "✘ Im 2. Jahr gibt es 0 € Zinsen. Darunter steht #WERT!": "✘ U 2. godini ima 0 € kamata. Ispod stoji <code>#WERT!</code>",
+ "Der Zinssatz steht in B1. Du ziehst die Formel nach unten. Welche rechnet dann in jeder Zeile richtig?": "Kamatna stopa je u B1. Povlačiš formulu prema dolje. Koja onda računa tačno u svakom redu?"
 }

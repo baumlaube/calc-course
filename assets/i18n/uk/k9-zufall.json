@@ -19,7 +19,6 @@
  "Je öfter man würfelt, desto näher kommt jede Zahl an 1/6 ≈ 16,7 %.": "Що частіше кидаєш, то ближче кожне число до 1/6 ≈ 16,7 %.",
  "So wäre es „gerecht“: jede Zahl 10-mal": "Так було б «чесно»: кожне число 10 разів",
  "60 Würfe – Versuch {}": "60 кидків – спроба {}",
- "Diesmal kam die 6 {}-mal. Würfle nochmal – es ist fast nie genau 10!": "Цього разу 6 випала <strong>{} разів</strong>. Кинь ще раз – рівно 10 майже ніколи не буває!",
  "=ZUFALLSBEREICH(1;6) – eine ganze Zahl von 1 bis 6.": "<code>=ZUFALLSBEREICH(1;6)</code> – ціле число від 1 до 6.",
  "=ZUFALLSZAHL() – eine Kommazahl zwischen 0 und 1.": "<code>=ZUFALLSZAHL()</code> – десятковий дріб між 0 і 1.",
  "=WENN(B3<0,5;\"Kopf\";\"Zahl\") – die Hälfte der Zahlen ist unter 0,5.": "<code>=WENN(B3&lt;0,5;\"Kopf\";\"Zahl\")</code> – половина чисел менша за 0,5.",
@@ -28,7 +27,6 @@
  "Würfle eine Zahl von 1 bis 6.": "Кинь число від 1 до 6.",
  "Wirf eine Münze: Kopf oder Zahl.": "Кинь монетку: Kopf або Zahl (орел або решка).",
  "Dreh das Glücksrad: 1 bis 10.": "Покрути колесо: від 1 до 10.",
- "Feld 1 ist der Hauptgewinn, sonst „Niete“.": "Поле 1 – головний приз, інакше „Niete“ (пусто).",
  "🏆 Alle Spiele laufen! Klick auf eine Zelle und drück Enter – dann wird neu gewürfelt.": "🏆 Усі ігри працюють! Клацни на клітинку й натисни Enter – тоді все кидається знову.",
  "Ganze Zahlen von 1 bis 6.": "Цілі числа від 1 до 6.",
  "Was macht F9?": "Що робить <kbd>F9</kbd>?",
@@ -47,5 +45,8 @@
  "60-mal": "60 разів",
  "Eine Zahl": "Число",
  "Calc kann würfeln, eine Münze werfen und ein Glücksrad drehen. Damit baust du kleine Spiele. Und du probierst aus: Kommt die 6 bei 60 Würfen wirklich zehnmal?": "Calc може кидати кубик, підкидати монету й крутити колесо фортуни. З цим ти створюєш маленькі ігри. І перевіряєш: чи справді 6 випаде десять разів із 60 кидків?",
- "🎲 Neu würfeln (F9)": "🎲 Neu würfeln (кинути знову, F9)"
+ "🎲 Neu würfeln (F9)": "🎲 Neu würfeln (кинути знову, F9)",
+ "Schau auf B3. Bei 1 soll Hauptgewinn dastehen, sonst Niete.": "Подивися на B3. При 1 має стояти <strong>Hauptgewinn</strong> (головний приз), інакше <strong>Niete</strong> (пусто).",
+ "Immer eine Kommazahl": "Завжди число з комою",
+ "Diesmal kam die 6 {}-mal. Würfle nochmal: Mal sind es mehr als 10, mal weniger, manchmal genau 10.": "Цього разу 6 випала <strong>{} разів</strong>. Кинь ще раз: іноді більше ніж 10, іноді менше, іноді рівно 10."
 }

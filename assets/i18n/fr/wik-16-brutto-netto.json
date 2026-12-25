@@ -116,7 +116,6 @@
  "Ohne /100! 9,3 % ist für Calc schon 0,093.": "Sans /100 ! Pour Calc, 9,3 % est déjà 0,093.",
  "In C5 steht =B2*B5. Du ziehst C5 nach unten. Was steht in C6?": "En C5, il y a <code>=B2*B5</code>. Tu tires C5 vers le bas. Qu'est-ce qu'il y a en C6 ?",
  "Ohne $ rutscht beides eine Zeile nach unten. Das Brutto ist weg.": "Sans $, les deux glissent d'une ligne vers le bas. Le Brutto a disparu.",
- "Das gibt es nur mit $ vor dem B und vor der 2.": "Ça n'existe qu'avec un $ devant le B et devant le 2.",
  "Alle Abzüge zusammen stehen in B9: 21,15 %. Das Brutto steht in B2. Welche Formel gibt direkt das Netto?": "Toutes les retenues ensemble sont en B9 : 21,15 %. Le Brutto est en B2. Quelle formule donne directement le Netto ?",
  "1 steht für 100 %. 100 % − 21,15 % = 78,85 % bleiben.": "1 veut dire 100 %. Il reste 100 % − 21,15 % = 78,85 %.",
  "Dann ziehst du nur 0,21 € ab. Rechne erst 1 − Satz, dann mal Brutto.": "Alors tu n'enlèves que 0,21 €. Calcule d'abord 1 − taux, puis multiplie par le Brutto.",
@@ -190,5 +189,6 @@
  "Ohne /100! 20 % ist für Calc schon 0,2.": "Sans /100 ! Pour Calc, 20 % est déjà 0,2.",
  "Lohnzettel {} von {}": "Fiche de paie {} sur {}",
  "Nächster Lohnzettel ▶": "Fiche de paie suivante ▶",
- "✔ Alles stimmt": "✔ Tout est juste"
+ "✔ Alles stimmt": "✔ Tout est juste",
+ "Auch B2 rutscht mit. Fest bleibt es nur mit $: =$B$2*B5.": "B2 glisse aussi. Elle reste fixe seulement avec $ : <code>=$B$2*B5</code>."
 }

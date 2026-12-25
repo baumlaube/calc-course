@@ -152,7 +152,6 @@
  "Nach dem Komma fehlt das Leerzeichen: \", \"": "The space after the comma is missing: <code>\", \"</code>",
  "Das Komma fehlt: \", \"": "The comma is missing: <code>\", \"</code>",
  "Kleb drei Teile zusammen: Nachname, Komma mit Leerzeichen, Vorname.": "Glue three parts together: last name, comma with space, first name.",
- "Das ist erst ein Buchstabe. Kleb den ersten Buchstaben vom Nachnamen dazu.": "That is only one letter. Glue on the first letter of the last name.",
  "Andersherum: zuerst der Buchstabe vom Vornamen.": "The other way round: first the letter of the first name.",
  "Nimm zweimal LINKS und kleb die Buchstaben zusammen: =LINKS(B1;1)&LINKS(…;1)": "Use LINKS twice and glue the letters together: <code>=LINKS(B1;1)&amp;LINKS(…;1)</code>",
  "Ein Teil ist noch groß geschrieben. Pack beide Namen in die Klammer von KLEIN.": "One part is still in capital letters. Put both names into the brackets of KLEIN.",
@@ -166,6 +165,7 @@
  "So bliebe es nur mit $.": "It would only stay like that with <code>$</code>.",
  "Rechne in B5 die Summe von B2 bis B4 mit einer Funktion.": "In B5, calculate the sum of B2 to B4 with a function.",
  "=SUMME(B2:B4) – Name der Funktion, dann die Klammer. So schreibst du heute auch LINKS und KLEIN.": "<code>=SUMME(B2:B4)</code> – name of the function, then the bracket. That is how you write LINKS and KLEIN today too.",
- "Mit genau 16 darf man auch helfen. Nimm >=.": "At exactly 16 you may help too. Use <code>&gt;=</code>.",
- "Schild": "Badge"
+ "Schild": "Badge",
+ "Das ist erst ein Buchstabe. Du brauchst zwei: vom Vornamen und vom Nachnamen.": "That is only one letter. You need two: one from the first name and one from the last name.",
+ "Mit genau 16 darf man auch helfen. Prüf dein Zeichen: Was passiert bei 16?": "At exactly 16 you may help too. Check your sign: what happens at 16?"
 }

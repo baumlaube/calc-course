@@ -19,7 +19,6 @@
  "Je öfter man würfelt, desto näher kommt jede Zahl an 1/6 ≈ 16,7 %.": "هر چه بیشتر بیندازی، هر عدد به 1/6 ≈ 16,7 % نزدیک‌تر می‌شود.",
  "So wäre es „gerecht“: jede Zahl 10-mal": "«منصفانه» این می‌شد: هر عدد 10 بار",
  "60 Würfe – Versuch {}": "60 پرتاب – تلاش {}",
- "Diesmal kam die 6 {}-mal. Würfle nochmal – es ist fast nie genau 10!": "این بار 6 <strong>{} بار</strong> آمد. دوباره بینداز – تقریباً هیچ‌وقت دقیقاً 10 نیست!",
  "=ZUFALLSBEREICH(1;6) – eine ganze Zahl von 1 bis 6.": "<code>=ZUFALLSBEREICH(1;6)</code> – یک عدد صحیح از 1 تا 6.",
  "=ZUFALLSZAHL() – eine Kommazahl zwischen 0 und 1.": "<code>=ZUFALLSZAHL()</code> – یک عدد اعشاری بین 0 و 1.",
  "=WENN(B3<0,5;\"Kopf\";\"Zahl\") – die Hälfte der Zahlen ist unter 0,5.": "<code>=WENN(B3&lt;0,5;\"Kopf\";\"Zahl\")</code> – نیمی از عددها زیر 0,5 هستند.",
@@ -28,7 +27,6 @@
  "Würfle eine Zahl von 1 bis 6.": "یک عدد از 1 تا 6 بینداز.",
  "Wirf eine Münze: Kopf oder Zahl.": "سکه بینداز: Kopf یا Zahl (شیر یا خط).",
  "Dreh das Glücksrad: 1 bis 10.": "گردونه را بچرخان: 1 تا 10.",
- "Feld 1 ist der Hauptgewinn, sonst „Niete“.": "خانهٔ 1 جایزهٔ اصلی است، وگرنه „Niete“ (پوچ).",
  "🏆 Alle Spiele laufen! Klick auf eine Zelle und drück Enter – dann wird neu gewürfelt.": "🏆 همهٔ بازی‌ها کار می‌کنند! روی یک خانه کلیک کن و Enter بزن – آن‌وقت همه چیز دوباره انداخته می‌شود.",
  "Ganze Zahlen von 1 bis 6.": "عددهای صحیح از 1 تا 6.",
  "Was macht F9?": "<kbd>F9</kbd> چه می‌کند؟",
@@ -47,5 +45,8 @@
  "60-mal": "60 بار",
  "Eine Zahl": "یک عدد",
  "Calc kann würfeln, eine Münze werfen und ein Glücksrad drehen. Damit baust du kleine Spiele. Und du probierst aus: Kommt die 6 bei 60 Würfen wirklich zehnmal?": "Calc می‌تواند تاس بیندازد، سکه بیندازد و گردونهٔ شانس را بچرخاند. با این بازی‌های کوچک می‌سازی. و امتحان می‌کنی: آیا در ۶۰ بار پرتاب، عدد ۶ واقعاً ده بار می‌آید؟",
- "🎲 Neu würfeln (F9)": "🎲 Neu würfeln (دوباره بینداز، F9)"
+ "🎲 Neu würfeln (F9)": "🎲 Neu würfeln (دوباره بینداز، F9)",
+ "Schau auf B3. Bei 1 soll Hauptgewinn dastehen, sonst Niete.": "به ‏B3 نگاه کن. با ‏1 باید <strong>Hauptgewinn</strong> (جایزهٔ اصلی) نوشته شود، وگرنه <strong>Niete</strong> (پوچ).",
+ "Immer eine Kommazahl": "همیشه یک عدد اعشاری",
+ "Diesmal kam die 6 {}-mal. Würfle nochmal: Mal sind es mehr als 10, mal weniger, manchmal genau 10.": "این بار ‏6 <strong>{} بار</strong> آمد. دوباره تاس بینداز: گاهی بیشتر از ‏10 است، گاهی کمتر، گاهی دقیقاً ‏10."
 }

@@ -17,7 +17,6 @@
  "🏁 Heute rechnest du aus, wie Geld wächst und was Raten wirklich kosten. Nach den Aufgaben in Calc wartet ein Minispiel auf dich.": "🏁 Сьогодні ти порахуєш, як ростуть гроші і скільки насправді коштує розстрочка. Після завдань у Calc на тебе чекає міні-гра.",
  "3 Jahr für Jahr mehr 10 Min": "<span class=\"step-no\">3</span> Щороку більше <span class=\"chip\">10 хв</span>",
  "Zinsen: =B4*$B$1Das neue Jahr startet mit dem alten Ende: =D4": "Відсотки: <code>=B4*$B$1</code><br/>Новий рік починається з кінця старого: <code>=D4</code>",
- "✘ Ab dem 2. Jahr gibt es 0 € Zinsen.": "✘ З 2-го року відсотки 0 €.",
  "Der Zinssatz ist beim Ziehen weggerutscht.": "Під час протягування відсоткова ставка з’їхала.",
  "Halt ihn fest: $B$1": "Закріпи її: <code>$B$1</code>",
  "✘ Die Zinsen sind jedes Jahr gleich.": "✘ Відсотки щороку однакові.",
@@ -87,7 +86,6 @@
  "Das neue Jahr startet mit dem alten Ende.": "Новий рік починається з кінця старого.",
  "In B4 steht der Anfang vom 1. Jahr. Die Zinsen würden fehlen.": "У B4 стоїть початок 1-го року. Відсотків не вистачало б.",
  "In C4 stehen nur die Zinsen.": "У C4 стоять лише відсотки.",
- "Der Zinssatz steht in B1. Welche Formel kannst du nach unten ziehen?": "Відсоткова ставка стоїть у B1. Яку формулу можна протягнути вниз?",
  "B1 bleibt fest. B4 wandert mit und wird zu B5, B6 und so weiter.": "B1 залишається закріпленою. B4 рухається разом і стає B5, B6 і так далі.",
  "B1 rutscht beim Ziehen weg.": "B1 під час протягування з’їжджає.",
  "So bleibt auch B4 fest. Dann sind die Zinsen jedes Jahr gleich.": "Так і B4 залишається закріпленою. Тоді відсотки щороку однакові.",
@@ -176,5 +174,7 @@
  "von Oma": "від бабусі",
  "Zinsen": "відсотки",
  "Zinseszins": "складні відсотки",
- "🧮 Die Mathe dahinter verstehen, im Mathekurs: Zinsen · Zinseszins": "🧮 Зрозумій математику, яка за цим стоїть, у курсі математики (німецькою): <a href=\"https://mathe.herrseibert.de/zinsen/\">Відсотки</a> · <a href=\"https://mathe.herrseibert.de/zinseszins/\">Складні відсотки</a>"
+ "🧮 Die Mathe dahinter verstehen, im Mathekurs: Zinsen · Zinseszins": "🧮 Зрозумій математику, яка за цим стоїть, у курсі математики (німецькою): <a href=\"https://mathe.herrseibert.de/zinsen/\">Відсотки</a> · <a href=\"https://mathe.herrseibert.de/zinseszins/\">Складні відсотки</a>",
+ "✘ Im 2. Jahr gibt es 0 € Zinsen. Darunter steht #WERT!": "✘ У 2-й рік відсотки 0 €. Під цим стоїть <code>#WERT!</code>",
+ "Der Zinssatz steht in B1. Du ziehst die Formel nach unten. Welche rechnet dann in jeder Zeile richtig?": "Відсоткова ставка стоїть у B1. Ти протягуєш формулу вниз. Яка тоді рахує правильно в кожному рядку?"
 }

@@ -19,7 +19,6 @@
  "Je öfter man würfelt, desto näher kommt jede Zahl an 1/6 ≈ 16,7 %.": "كلما رميت أكثر، اقترب كل رقم من 1/6 ≈ 16,7 %.",
  "So wäre es „gerecht“: jede Zahl 10-mal": "هكذا سيكون «عادلًا»: كل رقم 10 مرات",
  "60 Würfe – Versuch {}": "60 رمية – المحاولة {}",
- "Diesmal kam die 6 {}-mal. Würfle nochmal – es ist fast nie genau 10!": "هذه المرة ظهر الرقم 6 <strong>{} مرة</strong>. ارمِ مرة أخرى – نادرًا جدًا ما يكون 10 بالضبط!",
  "=ZUFALLSBEREICH(1;6) – eine ganze Zahl von 1 bis 6.": "<code>=ZUFALLSBEREICH(1;6)</code> – رقم صحيح من 1 إلى 6.",
  "=ZUFALLSZAHL() – eine Kommazahl zwischen 0 und 1.": "<code>=ZUFALLSZAHL()</code> – رقم عشري بين 0 و1.",
  "=WENN(B3<0,5;\"Kopf\";\"Zahl\") – die Hälfte der Zahlen ist unter 0,5.": "<code>=WENN(B3&lt;0,5;\"Kopf\";\"Zahl\")</code> – نصف الأرقام أقل من 0,5.",
@@ -28,7 +27,6 @@
  "Würfle eine Zahl von 1 bis 6.": "ارمِ رقمًا من 1 إلى 6.",
  "Wirf eine Münze: Kopf oder Zahl.": "اقلب عملة: Kopf أو Zahl (صورة أو كتابة).",
  "Dreh das Glücksrad: 1 bis 10.": "أدِر العجلة: من 1 إلى 10.",
- "Feld 1 ist der Hauptgewinn, sonst „Niete“.": "الخانة 1 هي الجائزة الكبرى، وإلا „Niete“ (لا شيء).",
  "🏆 Alle Spiele laufen! Klick auf eine Zelle und drück Enter – dann wird neu gewürfelt.": "🏆 كل الألعاب تعمل! انقر على خلية واضغط Enter – عندها يُرمى كل شيء من جديد.",
  "Ganze Zahlen von 1 bis 6.": "أرقام صحيحة من 1 إلى 6.",
  "Was macht F9?": "ماذا يفعل <kbd>F9</kbd>؟",
@@ -47,5 +45,8 @@
  "60-mal": "60 مرة",
  "Eine Zahl": "رقم",
  "Calc kann würfeln, eine Münze werfen und ein Glücksrad drehen. Damit baust du kleine Spiele. Und du probierst aus: Kommt die 6 bei 60 Würfen wirklich zehnmal?": "يستطيع Calc رمي النرد ورمي قطعة نقود وتدوير عجلة الحظ. بهذا تبني ألعابًا صغيرة. وتجرّب: هل يظهر الرقم 6 فعلًا عشر مرات في 60 رمية؟",
- "🎲 Neu würfeln (F9)": "🎲 Neu würfeln (ارمِ من جديد، F9)"
+ "🎲 Neu würfeln (F9)": "🎲 Neu würfeln (ارمِ من جديد، F9)",
+ "Schau auf B3. Bei 1 soll Hauptgewinn dastehen, sonst Niete.": "انظر إلى ‏B3. عند ‏1 يجب أن يظهر <strong>Hauptgewinn</strong> (الجائزة الكبرى)، وإلا <strong>Niete</strong> (لا شيء).",
+ "Immer eine Kommazahl": "دائمًا عدد عشري",
+ "Diesmal kam die 6 {}-mal. Würfle nochmal: Mal sind es mehr als 10, mal weniger, manchmal genau 10.": "هذه المرة ظهر الرقم ‏6 <strong>{} مرات</strong>. ارمِ مرة أخرى: أحيانًا أكثر من ‏10، وأحيانًا أقل، وأحيانًا ‏10 بالضبط."
 }

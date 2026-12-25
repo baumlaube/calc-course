@@ -79,14 +79,11 @@
  "In D3 steht =B3*C3. Schau auf die farbigen Rahmen: Calc hat die Zeilennummern um 1 erhöht.": "در D3 فرمول <code>=B3*C3</code> است. به قاب‌های رنگی نگاه کن: Calc <strong>شمارهٔ ردیف‌ها را 1 بالا برد</strong>.",
  "Darum rechnet D3 mit den Getränken: 2 × 8,00 € = 16,00 €. Klick auch D4 bis D6 an.": "برای همین D3 با نوشیدنی‌ها حساب می‌کند: 2 × 8,00 € = 16,00 €. روی D4 تا D6 هم کلیک کن.",
  "■ D2 nach unten ausfüllen (bis D6)": "■ D2 را به پایین پر کن (تا D6)",
- "In D7 hast du eine Zahl getippt. Lass Calc rechnen: =SUMME(D2:D6)": "در D7 یک عدد نوشتی. بگذار Calc حساب کند: <code>=SUMME(D2:D6)</code>",
  "✔ Summe stimmt! Bonus: Ändere die Anzahl Pizza in B4 auf 8. Was passiert?": "✔ جمع درست است! <strong>جایزه:</strong> تعداد پیتزاها در B4 را 8 کن. چه می‌شود؟",
  "Die Summe stimmt noch nicht. Tipp: =SUMME(D2:D6)": "جمع هنوز درست نیست. نکته: <code>=SUMME(D2:D6)</code>",
  "Tippe in D2 eine Formel.": "در D2 یک فرمول بنویس.",
  "In D2 steht der Fehler {}. Prüfe die Schreibweise.": "D2 خطای <strong>{}</strong> را نشان می‌دهد. ببین چطور نوشتی.",
  "D2 rechnet noch nicht richtig. Gesucht ist: Anzahl (B2) × Preis (C2).": "D2 هنوز درست حساب نمی‌کند. لازم است: تعداد (B2) × قیمت (C2).",
- "D2 zeigt 6,00 €. Jetzt füll aus: Zieh das kleine Quadrat unten rechts an D2 nach unten bis D6.": "D2 مقدار 6,00 € نشان می‌دهد. حالا پر کن: مربع کوچک پایین سمت راست D2 را به پایین تا D6 بکش.",
- "Überall steht 6,00 €! In deiner Formel stehen feste Zahlen. Die zählen beim Ausfüllen nicht mit. Nimm die Zellen: =B2*C2.": "هر ردیف 6,00 € نشان می‌دهد! فرمولت <strong>عددهای ثابت</strong> دارد. موقع پر کردن جلو نمی‌روند. از خانه‌ها استفاده کن: <code>=B2*C2</code>.",
  "Ein Stück zu weit gezogen: Jetzt steht auch in D7 eine Formel. Da soll aber die Summe hin. Klick D7 an und tipp dort =SUMME(D2:D6).": "کمی زیادی کشیدی: حالا در D7 هم فرمول هست. اما آنجا باید جمع بیاید. روی D7 کلیک کن و آنجا <code>=SUMME(D2:D6)</code> بنویس.",
  "Noch nicht ganz unten. Leer sind noch: {}. Zieh von D2 aus bis D6.": "هنوز تا پایین نرسیده. هنوز خالی: {}. از D2 تا D6 بکش.",
  "Du hast D2 geändert. Fülle noch einmal nach unten aus!": "D2 را تغییر دادی. دوباره به پایین پر کن!",
@@ -140,5 +137,9 @@
  "Handy": "Handy (موبایل)",
  "Kino": "Kino (سینما)",
  "Sparen": "Sparen (پس‌انداز)",
- "Summe": "Summe (جمع)"
+ "Summe": "Summe (جمع)",
+ "In {} steht keine Zahl. Damit kann Calc nicht rechnen. Tippe nur die Zahl, zum Beispiel 8.": "در ‏{} عددی نیست. ‏Calc با آن نمی‌تواند حساب کند. فقط عدد را بنویس، مثلاً ‏<code>8</code>.",
+ "In D7 steht noch keine Formel. Eine Formel beginnt mit =: =SUMME(D2:D6)": "در ‏D7 هنوز فرمولی نیست. فرمول با ‏<code>=</code> شروع می‌شود: ‏<code>=SUMME(D2:D6)</code>",
+ "D2 stimmt. Jetzt füll aus: Zieh das kleine Quadrat unten rechts an D2 nach unten bis D6.": "‏D2 درست است. حالا پر کن: مربع کوچک پایین سمت راست ‏D2 را به پایین تا ‏D6 بکش.",
+ "In deiner Formel steht eine feste Zahl. Die ändert sich beim Ausfüllen nicht. Nimm nur Zellen: =B2*C2.": "در فرمولت یک <strong>عدد ثابت</strong> هست. این عدد موقع پر کردن تغییر نمی‌کند. فقط از خانه‌ها استفاده کن: ‏<code>=B2*C2</code>."
 }

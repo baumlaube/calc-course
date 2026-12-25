@@ -88,7 +88,6 @@
  "In {} steht Text, keine Formel. Eine Formel beginnt mit =: ={}(B2:B6)": "در {} متن هست، نه فرمول. فرمول با <code>=</code> شروع می‌شود: <code>={}(B2:B6)</code>",
  "In {} steht eine getippte Zahl. Lass Calc rechnen: ={}(B2:B6)": "در {} یک عدد تایپ‌شده است. بگذار Calc حساب کند: <code>={}(B2:B6)</code>",
  "Das stimmt, aber es geht kürzer: =SUMME(B2:B6). Stell dir 365 Tage vor!": "درست است، ولی کوتاه‌تر هم می‌شود: <code>=SUMME(B2:B6)</code>. 365 روز را تصور کن!",
- "Mit ; nimmt Calc nur die einzelnen Zellen, also nur B2 und B6. Für „bis“ brauchst du den Doppelpunkt: B2:B6.": "با <code>;</code> Calc فقط خانه‌های تکی را می‌گیرد – فقط B2 و B6. برای «تا» دو نقطه لازم است: <code>B2:B6</code>.",
  "{} stimmt noch nicht. Hast du alle Tage von B2 bis B6 markiert?": "{} هنوز درست نیست. همهٔ روزها را از <strong>B2 تا B6</strong> انتخاب کردی؟",
  "✔ Alle vier richtig! Bonus: Am Mittwoch warst du doch fleißiger. Ändere B4 auf 9000. Was passiert?": "✔ هر چهار درست! <strong>جایزه:</strong> چهارشنبه بالاخره بیشتر راه رفتی. B4 را 9000 کن. چه می‌شود؟",
  "💡 Du kennst das schon: =B2+B3+B4+B5+B6 zählt fünf Tage zusammen. Aber was ist bei 365 Tagen? Dafür gibt es Funktionen.": "💡 <strong>این را بلدی:</strong> <code>=B2+B3+B4+B5+B6</code> پنج روز را جمع می‌زند. ولی 365 روز چه؟ برای همین <strong>تابع‌ها</strong> هستند.",
@@ -132,5 +131,9 @@
  "Calc zeigt #NAME?? Dann kennt Calc den Namen nicht – meist ein Tippfehler, z. B. =SUMM(…) statt =SUMME(…).": "Calc <code>#NAME?</code> نشان می‌دهد؟ پس Calc این نام را نمی‌شناسد – معمولاً اشتباه تایپی، مثلاً <code>=SUMM(…)</code> به جای <code>=SUMME(…)</code>.",
  "{} zeigt #NAME?: Diesen Namen kennt Calc nicht – ein Tippfehler. Die Funktion heißt {}.": "{} <strong>⁦#NAME?⁩</strong> نشان می‌دهد: Calc این نام را نمی‌شناسد – اشتباه تایپی. نام تابع <code>{}</code> است.",
  "ODS Üben: Wie ist die Probe ausgefallen?k8-03-funktionen-mehr-notenspiegel.ods": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>Üben: امتحان چطور شد؟</strong><small>k8-03-funktionen-mehr-notenspiegel.ods</small></span>",
- "Heute neu: Abschnitt ③ Funktionen. Jetzt ist dein Ratgeber komplett.": "<strong>امروز جدید: بخش ③ Funktionen (تابع‌ها).</strong> حالا راهنمای تو کامل است."
+ "Heute neu: Abschnitt ③ Funktionen. Jetzt ist dein Ratgeber komplett.": "<strong>امروز جدید: بخش ③ Funktionen (تابع‌ها).</strong> حالا راهنمای تو کامل است.",
+ "Das stimmt, aber es geht kürzer: mit dem Doppelpunkt. B2:B6 heißt: B2 bis B6.": "درست است، ولی کوتاه‌تر هم می‌شود: با دو نقطه. ‏<code>B2:B6</code> یعنی: ‏B2 تا ‏B6.",
+ "Mit ; nimmt Calc nur die Zellen, die du aufschreibst. Für „bis“ brauchst du den Doppelpunkt: B2:B6.": "با ‏<code>;</code> ‏Calc فقط خانه‌هایی را می‌گیرد که می‌نویسی. برای «bis» (تا) دو نقطه لازم داری: ‏<code>B2:B6</code>.",
+ "{} zeigt Fehler:522: Deine Formel zählt ihre eigene Zelle mit. Nimm nur B2 bis B6.": "‏{} <strong>⁦Fehler:522⁩</strong> نشان می‌دهد: فرمولت خانهٔ خودش را هم می‌شمارد. فقط ‏B2 تا ‏B6 را بگیر.",
+ "Das Ergebnis passt nur zufällig. Nimm in {} genau die fünf Tage: B2:B6.": "نتیجه فقط تصادفی درست درآمده. در ‏{} دقیقاً همان پنج روز را بگیر: ‏<code>B2:B6</code>."
 }

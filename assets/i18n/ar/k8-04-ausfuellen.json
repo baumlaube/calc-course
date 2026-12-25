@@ -79,14 +79,11 @@
  "In D3 steht =B3*C3. Schau auf die farbigen Rahmen: Calc hat die Zeilennummern um 1 erhöht.": "في D3 توجد <code>=B3*C3</code>. انظر إلى الإطارات الملوّنة: Calc <strong>زاد أرقام الصفوف بمقدار 1</strong>.",
  "Darum rechnet D3 mit den Getränken: 2 × 8,00 € = 16,00 €. Klick auch D4 bis D6 an.": "لذلك تحسب D3 بالمشروبات: 2 × 8,00 € = 16,00 €. انقر أيضًا على D4 إلى D6.",
  "■ D2 nach unten ausfüllen (bis D6)": "■ D2 nach unten ausfüllen (تعبئة D2 إلى الأسفل حتى D6)",
- "In D7 hast du eine Zahl getippt. Lass Calc rechnen: =SUMME(D2:D6)": "كتبت رقمًا في D7. دع Calc يحسب: <code>=SUMME(D2:D6)</code>",
  "✔ Summe stimmt! Bonus: Ändere die Anzahl Pizza in B4 auf 8. Was passiert?": "✔ المجموع صحيح! <strong>إضافة:</strong> غيّر عدد البيتزا في B4 إلى 8. ماذا يحدث؟",
  "Die Summe stimmt noch nicht. Tipp: =SUMME(D2:D6)": "المجموع ليس صحيحًا بعد. تلميح: <code>=SUMME(D2:D6)</code>",
  "Tippe in D2 eine Formel.": "اكتب صيغة في D2.",
  "In D2 steht der Fehler {}. Prüfe die Schreibweise.": "D2 تُظهر الخطأ <strong>{}</strong>. تحقّق من الكتابة.",
  "D2 rechnet noch nicht richtig. Gesucht ist: Anzahl (B2) × Preis (C2).": "D2 لا تحسب بشكل صحيح بعد. نحتاج: الكمية (B2) × السعر (C2).",
- "D2 zeigt 6,00 €. Jetzt füll aus: Zieh das kleine Quadrat unten rechts an D2 nach unten bis D6.": "D2 تُظهر 6,00 €. الآن قم بالتعبئة: اسحب المربّع الصغير أسفل يمين D2 إلى الأسفل حتى D6.",
- "Überall steht 6,00 €! In deiner Formel stehen feste Zahlen. Die zählen beim Ausfüllen nicht mit. Nimm die Zellen: =B2*C2.": "كل صف يُظهر 6,00 €! صيغتك فيها <strong>أرقام ثابتة</strong>. هذه لا تتغيّر معها عند التعبئة. استخدم الخلايا: <code>=B2*C2</code>.",
  "Ein Stück zu weit gezogen: Jetzt steht auch in D7 eine Formel. Da soll aber die Summe hin. Klick D7 an und tipp dort =SUMME(D2:D6).": "سحبتَ أبعد قليلًا من اللازم: الآن توجد صيغة في D7 أيضًا. لكن هناك يجب أن يكون المجموع. انقر على D7 واكتب هناك <code>=SUMME(D2:D6)</code>.",
  "Noch nicht ganz unten. Leer sind noch: {}. Zieh von D2 aus bis D6.": "لم تصل إلى الأسفل بعد. ما زالت فارغة: {}. اسحب من D2 حتى D6.",
  "Du hast D2 geändert. Fülle noch einmal nach unten aus!": "لقد غيّرت D2. عبّئها إلى الأسفل مرة أخرى!",
@@ -140,5 +137,9 @@
  "Handy": "Handy (الهاتف المحمول)",
  "Kino": "Kino (السينما)",
  "Sparen": "Sparen (الادخار)",
- "Summe": "Summe (المجموع)"
+ "Summe": "Summe (المجموع)",
+ "In {} steht keine Zahl. Damit kann Calc nicht rechnen. Tippe nur die Zahl, zum Beispiel 8.": "في {} لا يوجد رقم. لا يستطيع ‏Calc أن يحسب بذلك. اكتب الرقم فقط، مثلًا ‏<code>8</code>.",
+ "In D7 steht noch keine Formel. Eine Formel beginnt mit =: =SUMME(D2:D6)": "في ‏D7 لا توجد صيغة بعد. الصيغة تبدأ بـ ‏<code>=</code>: ‏<code>=SUMME(D2:D6)</code>",
+ "D2 stimmt. Jetzt füll aus: Zieh das kleine Quadrat unten rechts an D2 nach unten bis D6.": "‏D2 صحيحة. الآن قم بالتعبئة: اسحب المربّع الصغير أسفل يمين ‏D2 إلى الأسفل حتى ‏D6.",
+ "In deiner Formel steht eine feste Zahl. Die ändert sich beim Ausfüllen nicht. Nimm nur Zellen: =B2*C2.": "في صيغتك <strong>رقم ثابت</strong>. هذا لا يتغيّر عند التعبئة. استخدم الخلايا فقط: ‏<code>=B2*C2</code>."
 }

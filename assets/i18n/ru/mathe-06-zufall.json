@@ -178,7 +178,6 @@
  "✔ Richtig! 1 von 6 brauchst du heute oft: So groß ist die Chance auf eine 6.": "✔ Правильно! 1 из 6 тебе сегодня часто понадобится: такой шанс, что выпадет 6.",
  "In der Klasse sind 25 Jugendliche. 8 kommen mit dem Rad. Wie groß ist der Anteil? Schreib die Formel in B3.": "В классе 25 подростков. 8 приезжают на велосипеде. Какая доля? Напиши формулу в B3.",
  "8 geteilt durch 25 ist 0,32. Das sind 32 %. Der Teil steht vorn, das Ganze hinten.": "8, делённое на 25, – это 0,32. Это 32 %. Часть стоит впереди, целое – сзади.",
- "Welchen Anteil hat Rot? Schreib die Formel in C2 so, dass du sie nach unten ziehen kannst.": "Какая доля у красного? Напиши формулу в C2 так, чтобы её можно было <strong>протянуть вниз</strong>.",
  "B2 wandert beim Ziehen mit. Die Summe in $B$5 bleibt fest.": "B2 сдвигается при протягивании. Сумма в <code>$B$5</code> остаётся закреплённой.",
  "Das ist die Hälfte.": "Это половина.",
  "Das ist die Hälfte von der Hälfte.": "Это половина от половины.",
@@ -192,5 +191,6 @@
  "gewürfelte Zahl": "выпавшее число",
  "gezinkter Würfel": "шулерский кубик",
  "normaler Würfel": "обычный кубик",
- "🧮 Die Mathe dahinter verstehen, im Mathekurs: Wahrscheinlichkeit · Mehrmals ziehen": "🧮 Пойми математику, которая за этим стоит, в курсе математики (на немецком): <a href=\"https://mathe.herrseibert.de/wahrscheinlichkeit/\">Вероятность</a> · <a href=\"https://mathe.herrseibert.de/mehrmals-ziehen/\">Вытягивать несколько раз подряд</a>"
+ "🧮 Die Mathe dahinter verstehen, im Mathekurs: Wahrscheinlichkeit · Mehrmals ziehen": "🧮 Пойми математику, которая за этим стоит, в курсе математики (на немецком): <a href=\"https://mathe.herrseibert.de/wahrscheinlichkeit/\">Вероятность</a> · <a href=\"https://mathe.herrseibert.de/mehrmals-ziehen/\">Вытягивать несколько раз подряд</a>",
+ "Welchen Anteil hat Rot? Die Summe steht in B5. Schreib die Formel in C2 so, dass du sie nach unten ziehen kannst.": "Какая доля у красного? Сумма стоит в B5. Напиши формулу в C2 так, чтобы её можно было <strong>протянуть вниз</strong>."
 }

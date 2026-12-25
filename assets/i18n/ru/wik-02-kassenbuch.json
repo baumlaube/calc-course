@@ -133,7 +133,6 @@
  "ein Minus": "минус",
  "Leer lassen. Calc rechnet mit 0 weiter.": "Оставь пустым. Calc считает дальше с 0.",
  "Mit Text kann Calc nicht rechnen: #WERT!.": "С текстом Calc считать не может: #WERT!.",
- "Ein Minus wäre ein falscher Betrag.": "Минус был бы неправильной суммой.",
  "Mia hat den Bestand im Kopf gerechnet und als Zahl getippt. Was ist das Problem?": "Мия посчитала остаток в уме и напечатала его как число. В чём проблема?",
  "Ändert sich oben ein Betrag, bleibt die Zahl falsch.": "Если сверху изменится сумма, число останется неправильным.",
  "Calc kann getippte Zahlen nicht lesen.": "Calc не умеет читать напечатанные числа.",
@@ -161,5 +160,6 @@
  "In der Zelle steht 1234,5. Du klickst auf „Als Währung formatieren“. Was zeigt Calc?": "В ячейке стоит 1234,5. Ты нажимаешь „Als Währung formatieren“. Что показывает Calc?",
  "Zwei Nachkommastellen, Tausenderpunkt und € – mit einem Klick.": "Два знака после запятой, точка тысяч и € – одним щелчком.",
  "Die Währung bringt auch den Tausenderpunkt und zwei Nachkommastellen.": "Валюта даёт также точку тысяч и два знака после запятой.",
- "Geld bekommt zwei Nachkommastellen – gerundet wird nicht.": "Деньги получают два знака после запятой – ничего не округляется."
+ "Geld bekommt zwei Nachkommastellen – gerundet wird nicht.": "Деньги получают два знака после запятой – ничего не округляется.",
+ "Ein Minus allein ist für Calc Text. Dann zeigt der Bestand #WERT!.": "Один минус для Calc – это текст. Тогда остаток показывает #WERT!."
 }

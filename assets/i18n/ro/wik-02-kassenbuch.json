@@ -133,7 +133,6 @@
  "ein Minus": "un minus",
  "Leer lassen. Calc rechnet mit 0 weiter.": "Las-o goală. Calc calculează mai departe cu 0.",
  "Mit Text kann Calc nicht rechnen: #WERT!.": "Cu text Calc nu poate calcula: #WERT!.",
- "Ein Minus wäre ein falscher Betrag.": "Un minus ar fi o sumă greșită.",
  "Mia hat den Bestand im Kopf gerechnet und als Zahl getippt. Was ist das Problem?": "Mia a calculat soldul în cap și l-a scris ca număr. Care e problema?",
  "Ändert sich oben ein Betrag, bleibt die Zahl falsch.": "Dacă se schimbă o sumă mai sus, numărul rămâne greșit.",
  "Calc kann getippte Zahlen nicht lesen.": "Calc nu poate citi numere scrise.",
@@ -161,5 +160,6 @@
  "In der Zelle steht 1234,5. Du klickst auf „Als Währung formatieren“. Was zeigt Calc?": "În celulă scrie 1234,5. Dai clic pe „Als Währung formatieren“. Ce arată Calc?",
  "Zwei Nachkommastellen, Tausenderpunkt und € – mit einem Klick.": "Două zecimale, punct la mii și € – cu un clic.",
  "Die Währung bringt auch den Tausenderpunkt und zwei Nachkommastellen.": "Moneda aduce și punctul la mii și două zecimale.",
- "Geld bekommt zwei Nachkommastellen – gerundet wird nicht.": "Banii primesc două zecimale – nu se rotunjește nimic."
+ "Geld bekommt zwei Nachkommastellen – gerundet wird nicht.": "Banii primesc două zecimale – nu se rotunjește nimic.",
+ "Ein Minus allein ist für Calc Text. Dann zeigt der Bestand #WERT!.": "Un minus singur e text pentru Calc. Atunci soldul arată #WERT!."
 }

@@ -65,7 +65,6 @@
  "Kino: Wer unter 18 ist, zahlt 8 €. Alle anderen zahlen 10 €. Schreib die Formel in B2.": "Cinéma : qui a <strong>moins de 18</strong> ans paie 8 €. Tous les autres paient 10 €. Écris la formule en B2.",
  "Wer genau 18 ist, zahlt schon 10 €. „unter 18“ heißt <.": "Qui a exactement 18 ans paie déjà 10 €. « moins de 18 » veut dire <code>&lt;</code>.",
  "Zahlen stehen ohne Anführungszeichen.": "Les nombres s’écrivent sans guillemets.",
- "Die Grenze für „bestanden“ steht in B1. Welche Formel kannst du in C4 schreiben und nach unten ziehen?": "La limite pour « bestanden » (réussi) est en B1. Quelle formule peux-tu écrire en C4 et tirer vers le bas ?",
  "Die Grenze kommt aus B1. Das $ hält B1 beim Ziehen fest.": "La limite vient de B1. Le <code>$</code> bloque B1 quand tu tires.",
  "Die 15 steht fest in der Formel. Ändert sich die Grenze, musst du jede Formel ändern.": "Le 15 est écrit en dur dans la formule. Si la limite change, tu dois modifier chaque formule.",
  "Beim Ziehen rutscht B1 nach unten auf B2, B3 …": "Quand tu tires, B1 glisse vers le bas en B2, B3 …",
@@ -79,7 +78,6 @@
  "Das ist egal.": "Ça n’a pas d’importance.",
  "Calc nimmt die erste Regel, die passt. Die strengere Regel kommt nach oben.": "Calc prend la première règle qui correspond. La règle la plus stricte va en haut.",
  "Calc nimmt die erste Regel, die passt. Die Reihenfolge ist wichtig.": "Calc prend la première règle qui correspond. L’ordre compte.",
- "Lies dort das Merke und mach das Labor noch einmal. Dann komm hierher zurück.": "Relis là-bas le Merke (résumé) et refais le labo. Puis reviens ici.",
  "Den Farbeimer": "Le pot de peinture",
  "{}: Wer mindestens {} {} hat, hat „bestanden“, sonst „durchgefallen“.": "{} : Celui qui a <strong>au moins {} {}</strong> obtient « bestanden » (réussi), sinon « durchgefallen » (échoué).",
  "A3 kostet genau {} €. Das ist nicht weniger als {} € – also Nein. Nimm <, nicht <=.": "A3 coûte exactement {} €. Ce n'est pas moins de {} € – donc Nein. Prends <code>&lt;</code>, pas <code>&lt;=</code>.",
@@ -98,7 +96,6 @@
  "Die Farbe stimmt nicht. Prüfe die Vorlage.": "La couleur n'est pas bonne. Vérifie le style.",
  "Noch nicht ganz. Prüfe Bedingung und Zahl.": "Pas encore tout à fait. Vérifie la condition et le nombre.",
  "Das /100 ist zu viel. In B2 steht schon 0,2.": "Le /100 est en trop. B2 contient déjà 0,2.",
- "Plus rechnet 20 % dazu, nicht davon.": "Plus ajoute 20 %, il ne les enlève pas.",
  "Ja käme nur, wenn in A5 Hund stünde.": "Ja ne viendrait que si A5 contenait Hund.",
  "Die Formel ist richtig geschrieben. Text steht in Anführungszeichen.": "La formule est bien écrite. Le texte est entre guillemets.",
  "Bei > zählt 50 nicht mit. Wer genau 50 hat, fällt heraus.": "Avec &gt;, 50 ne compte pas. Celui qui a exactement 50 est exclu.",
@@ -157,5 +154,8 @@
  "Preis mal Prozentsatz: 50 € · 20 % = 10 €. Kein /100.": "Prix fois pourcentage : 50 € · 20 % = 10 €. Pas de /100.",
  "Tipp: =A2*{}%": "Astuce : <code>=A2*{}%</code>",
  "Rabatt in € = Preis mal Prozentsatz: =A2*{}%. Kein /100.": "Remise en € = prix fois pourcentage : <code>=A2*{}%</code>. Pas de /100.",
- "Auch für die Probe: Ratgeber Fehlerdetektiv · Ratgeber Prozentrechnung · Ratgeber Bedingte Formatierung": "Aussi pour le contrôle : <a href=\"fehler-ratgeber.pdf\">Ratgeber Fehlerdetektiv</a> · <a href=\"prozent-ratgeber.pdf\">Ratgeber Prozentrechnung</a> · <a href=\"bedingt-ratgeber.pdf\">Ratgeber Bedingte Formatierung</a>"
+ "Auch für die Probe: Ratgeber Fehlerdetektiv · Ratgeber Prozentrechnung · Ratgeber Bedingte Formatierung": "Aussi pour le contrôle : <a href=\"fehler-ratgeber.pdf\">Ratgeber Fehlerdetektiv</a> · <a href=\"prozent-ratgeber.pdf\">Ratgeber Prozentrechnung</a> · <a href=\"bedingt-ratgeber.pdf\">Ratgeber Bedingte Formatierung</a>",
+ "In B2 steht für Calc 0,2. Plus rechnet nur 0,2 dazu.": "Pour Calc, B2 contient 0,2. Plus ajoute seulement 0,2.",
+ "Die Grenze für „bestanden“ steht in B1. Sie kann sich ändern. Welche Formel in C4 stimmt nach dem Ziehen und auch nach einer neuen Grenze?": "La limite pour « bestanden » (réussi) est en B1. Elle peut changer. Quelle formule en C4 est juste après avoir tiré vers le bas et aussi avec une nouvelle limite ?",
+ "Öffne dort den Ratgeber und mach das Labor noch einmal. Dann komm hierher zurück.": "Ouvre là-bas la fiche-conseil et refais le labo. Puis reviens ici."
 }

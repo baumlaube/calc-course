@@ -94,8 +94,6 @@
  "Calc zählt die Tage. Darum kann man mit einem Datum rechnen.": "Calc liczy dni. Dlatego można liczyć z datą.",
  "Mit Text könnte Calc nicht rechnen.": "Z tekstem Calc nie mógłby liczyć.",
  "Eine Formel fängt immer mit = an.": "Formuła zawsze zaczyna się od =.",
- "In B1 steht =HEUTE(). Du öffnest die Datei morgen wieder. Was zeigt B1?": "W B1 jest <code>=HEUTE()</code>. Otwierasz plik znowu jutro. Co pokazuje B1?",
- "das Datum von morgen": "datę jutrzejszą",
  "das Datum von heute": "datę dzisiejszą",
  "nichts": "nic",
  "HEUTE() nimmt immer den Tag, an dem die Datei offen ist.": "HEUTE() zawsze bierze dzień, w którym plik jest otwarty.",
@@ -179,8 +177,12 @@
  "Mit = gehört die 12 selbst dazu. Ohne = beginnt es erst bei 13.": "Z = sama liczba 12 też się liczy. Bez = zaczyna się dopiero od 13.",
  "12 ist nicht größer als 12. Deniz müsste draußen bleiben.": "12 nie jest większe niż 12. Deniz musiałby zostać na zewnątrz.",
  "Das fragt nach allen, die jünger als 12 sind.": "To pyta o wszystkich, którzy są młodsi niż 12 lat.",
- "Bei genau 0 € ist das Konto noch nicht im Minus. Nimm < ohne =.": "Przy dokładnie 0 € konto nie jest jeszcze na minusie. Użyj <code>&lt;</code> bez =.",
  "letzter Tag": "ostatni dzień",
  "Kurzvideo: Mit Datum rechnen in Calc": "<strong>Krótki film:</strong> Liczenie z datami w Calc",
- "Im Video siehst du eine neuere Version von Calc. Dort heißt das Format „Dezimalzahl“. In der Schule heißt es „Zahl“.": "Na filmie widzisz nowszą wersję Calc. Tam format nazywa się „Dezimalzahl“ (liczba dziesiętna). W szkole nazywa się „Zahl“ (liczba)."
+ "Im Video siehst du eine neuere Version von Calc. Dort heißt das Format „Dezimalzahl“. In der Schule heißt es „Zahl“.": "Na filmie widzisz nowszą wersję Calc. Tam format nazywa się „Dezimalzahl“ (liczba dziesiętna). W szkole nazywa się „Zahl“ (liczba).",
+ "Am 10. Mai tippst du in B1 =HEUTE(). Am 11. Mai öffnest du die Datei wieder. Was zeigt B1?": "10 maja wpisujesz w B1 <code>=HEUTE()</code>. 11 maja znowu otwierasz plik. Co pokazuje B1?",
+ "den 11. Mai": "11 maja",
+ "den 10. Mai": "10 maja",
+ "Eine Zelle in deiner Formel enthält Text. Der Termin steht in Spalte B, heute steht in B1.": "Jedna komórka w twojej formule zawiera tekst. Termin jest w kolumnie B, dzisiejsza data w B1.",
+ "Bei genau 0 € ist das Konto noch nicht im Minus. Prüf dein Zeichen: Was passiert bei 0?": "Przy dokładnie 0 € konto nie jest jeszcze na minusie. Sprawdź swój znak: co się dzieje przy 0?"
 }

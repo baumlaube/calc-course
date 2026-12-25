@@ -17,7 +17,6 @@
  "🏁 Heute rechnest du aus, wie Geld wächst und was Raten wirklich kosten. Nach den Aufgaben in Calc wartet ein Minispiel auf dich.": "🏁 اليوم تحسب كيف ينمو المال وكم تكلّف الأقساط حقًا. بعد المهام في Calc تنتظرك لعبة صغيرة.",
  "3 Jahr für Jahr mehr 10 Min": "<span class=\"step-no\">3</span> كل سنة أكثر <span class=\"chip\">10 دقائق</span>",
  "Zinsen: =B4*$B$1Das neue Jahr startet mit dem alten Ende: =D4": "الفوائد: ‏<code>=B4*$B$1</code><br/>السنة الجديدة تبدأ بنهاية السنة القديمة: ‏<code>=D4</code>",
- "✘ Ab dem 2. Jahr gibt es 0 € Zinsen.": "✘ من السنة ‏2 فصاعدًا الفوائد ‏0 €‎.",
  "Der Zinssatz ist beim Ziehen weggerutscht.": "نسبة الفائدة انزلقت عند السحب.",
  "Halt ihn fest: $B$1": "ثبِّتها: ‏<code>$B$1</code>",
  "✘ Die Zinsen sind jedes Jahr gleich.": "✘ الفوائد متساوية كل سنة.",
@@ -87,7 +86,6 @@
  "Das neue Jahr startet mit dem alten Ende.": "السنة الجديدة تبدأ بالنهاية القديمة.",
  "In B4 steht der Anfang vom 1. Jahr. Die Zinsen würden fehlen.": "في ‏B4 بداية السنة الأولى. عندها ستنقص الفوائد.",
  "In C4 stehen nur die Zinsen.": "في ‏C4 الفوائد فقط.",
- "Der Zinssatz steht in B1. Welche Formel kannst du nach unten ziehen?": "نسبة الفائدة في ‏B1. أي صيغة تستطيع أن تسحبها إلى الأسفل؟",
  "B1 bleibt fest. B4 wandert mit und wird zu B5, B6 und so weiter.": "‏B1 تبقى ثابتة. ‏B4 تتحرّك معها وتصبح ‏B5 و‏B6 وهكذا.",
  "B1 rutscht beim Ziehen weg.": "‏B1 تنزلق عند السحب.",
  "So bleibt auch B4 fest. Dann sind die Zinsen jedes Jahr gleich.": "هكذا تبقى ‏B4 أيضًا ثابتة. عندها تكون الفوائد متساوية كل سنة.",
@@ -176,5 +174,7 @@
  "von Oma": "من الجدة",
  "Zinsen": "الفوائد",
  "Zinseszins": "الفائدة المركّبة",
- "🧮 Die Mathe dahinter verstehen, im Mathekurs: Zinsen · Zinseszins": "🧮 افهم الرياضيات التي وراء ذلك في دورة الرياضيات (بالألمانية): <a href=\"https://mathe.herrseibert.de/zinsen/\">الفائدة</a> · <a href=\"https://mathe.herrseibert.de/zinseszins/\">الفائدة المركّبة</a>"
+ "🧮 Die Mathe dahinter verstehen, im Mathekurs: Zinsen · Zinseszins": "🧮 افهم الرياضيات التي وراء ذلك في دورة الرياضيات (بالألمانية): <a href=\"https://mathe.herrseibert.de/zinsen/\">الفائدة</a> · <a href=\"https://mathe.herrseibert.de/zinseszins/\">الفائدة المركّبة</a>",
+ "✘ Im 2. Jahr gibt es 0 € Zinsen. Darunter steht #WERT!": "✘ في السنة الثانية الفوائد ‏0 €‎. تحتها يظهر ‏<code>#WERT!</code>",
+ "Der Zinssatz steht in B1. Du ziehst die Formel nach unten. Welche rechnet dann in jeder Zeile richtig?": "نسبة الفائدة في ‏B1. تسحب الصيغة إلى الأسفل. أيّها تحسب عندها بشكل صحيح في كل صف؟"
 }

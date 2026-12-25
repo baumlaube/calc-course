@@ -19,7 +19,6 @@
  "Je öfter man würfelt, desto näher kommt jede Zahl an 1/6 ≈ 16,7 %.": "Cu cât arunci mai des, cu atât fiecare număr se apropie de 1/6 ≈ 16,7 %.",
  "So wäre es „gerecht“: jede Zahl 10-mal": "Așa ar fi „corect”: fiecare număr de 10 ori",
  "60 Würfe – Versuch {}": "60 de aruncări – încercarea {}",
- "Diesmal kam die 6 {}-mal. Würfle nochmal – es ist fast nie genau 10!": "De data asta 6 a ieșit de <strong>{} ori</strong>. Aruncă din nou – aproape niciodată nu e exact 10!",
  "=ZUFALLSBEREICH(1;6) – eine ganze Zahl von 1 bis 6.": "<code>=ZUFALLSBEREICH(1;6)</code> – un număr întreg de la 1 la 6.",
  "=ZUFALLSZAHL() – eine Kommazahl zwischen 0 und 1.": "<code>=ZUFALLSZAHL()</code> – un număr zecimal între 0 și 1.",
  "=WENN(B3<0,5;\"Kopf\";\"Zahl\") – die Hälfte der Zahlen ist unter 0,5.": "<code>=WENN(B3&lt;0,5;\"Kopf\";\"Zahl\")</code> – jumătate din numere sunt sub 0,5.",
@@ -28,7 +27,6 @@
  "Würfle eine Zahl von 1 bis 6.": "Aruncă un număr de la 1 la 6.",
  "Wirf eine Münze: Kopf oder Zahl.": "Dă cu banul: Kopf sau Zahl (cap sau pajură).",
  "Dreh das Glücksrad: 1 bis 10.": "Învârte roata: 1 până la 10.",
- "Feld 1 ist der Hauptgewinn, sonst „Niete“.": "Câmpul 1 e premiul cel mare, altfel „Niete” (nimic).",
  "🏆 Alle Spiele laufen! Klick auf eine Zelle und drück Enter – dann wird neu gewürfelt.": "🏆 Toate jocurile merg! Dă clic pe o celulă și apasă Enter – atunci totul se aruncă din nou.",
  "Ganze Zahlen von 1 bis 6.": "Numere întregi de la 1 la 6.",
  "Was macht F9?": "Ce face <kbd>F9</kbd>?",
@@ -47,5 +45,8 @@
  "60-mal": "De 60 de ori",
  "Eine Zahl": "Un număr",
  "Calc kann würfeln, eine Münze werfen und ein Glücksrad drehen. Damit baust du kleine Spiele. Und du probierst aus: Kommt die 6 bei 60 Würfen wirklich zehnmal?": "Calc poate da cu zarul, arunca o monedă și învârti roata norocului. Cu asta construiești jocuri mici. Și încerci: chiar iese 6 de zece ori din 60 de aruncări?",
- "🎲 Neu würfeln (F9)": "🎲 Neu würfeln (aruncă din nou, F9)"
+ "🎲 Neu würfeln (F9)": "🎲 Neu würfeln (aruncă din nou, F9)",
+ "Schau auf B3. Bei 1 soll Hauptgewinn dastehen, sonst Niete.": "Uită-te la B3. La 1 trebuie să scrie <strong>Hauptgewinn</strong> (premiul cel mare), altfel <strong>Niete</strong> (nimic).",
+ "Immer eine Kommazahl": "Mereu un număr cu virgulă",
+ "Diesmal kam die 6 {}-mal. Würfle nochmal: Mal sind es mehr als 10, mal weniger, manchmal genau 10.": "De data asta 6 a ieșit <strong>de {} ori</strong>. Aruncă din nou: uneori sunt mai mult de 10, alteori mai puțin, uneori exact 10."
 }

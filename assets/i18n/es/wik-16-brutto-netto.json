@@ -116,7 +116,6 @@
  "Ohne /100! 9,3 % ist für Calc schon 0,093.": "¡Sin /100! Para Calc, 9,3 % ya es 0,093.",
  "In C5 steht =B2*B5. Du ziehst C5 nach unten. Was steht in C6?": "En C5 pone <code>=B2*B5</code>. Arrastras C5 hacia abajo. ¿Qué pone en C6?",
  "Ohne $ rutscht beides eine Zeile nach unten. Das Brutto ist weg.": "Sin $ las dos se deslizan una fila hacia abajo. El Brutto ya no está.",
- "Das gibt es nur mit $ vor dem B und vor der 2.": "Eso solo pasa con $ delante de la B y delante del 2.",
  "Alle Abzüge zusammen stehen in B9: 21,15 %. Das Brutto steht in B2. Welche Formel gibt direkt das Netto?": "Todas las deducciones juntas están en B9: 21,15 %. El Brutto está en B2. ¿Qué fórmula da directamente el Netto?",
  "1 steht für 100 %. 100 % − 21,15 % = 78,85 % bleiben.": "El 1 significa 100 %. Quedan 100 % − 21,15 % = 78,85 %.",
  "Dann ziehst du nur 0,21 € ab. Rechne erst 1 − Satz, dann mal Brutto.": "Así solo restas 0,21 €. Primero calcula 1 − tipo, luego multiplica por el Brutto.",
@@ -190,5 +189,6 @@
  "Ohne /100! 20 % ist für Calc schon 0,2.": "¡Sin /100! Para Calc, 20 % ya es 0,2.",
  "Lohnzettel {} von {}": "Nómina {} de {}",
  "Nächster Lohnzettel ▶": "Siguiente nómina ▶",
- "✔ Alles stimmt": "✔ Todo bien"
+ "✔ Alles stimmt": "✔ Todo bien",
+ "Auch B2 rutscht mit. Fest bleibt es nur mit $: =$B$2*B5.": "B2 también se mueve. Solo se queda fijo con $: <code>=$B$2*B5</code>."
 }

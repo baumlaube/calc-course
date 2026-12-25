@@ -103,10 +103,8 @@
  "Eine Zahl ohne Anführungszeichen und ohne €. Das € kommt über das Format.": "رقم بدون علامات تنصيص وبدون €. الـ € يأتي من التنسيق.",
  "In Anführungszeichen ist es Text – damit kann Calc nicht weiterrechnen.": "بين علامات التنصيص يكون نصًا – لا يستطيع Calc أن يكمل الحساب به.",
  "0 € gilt ab 150 € – das ist der Dann-Teil.": "0 € يسري من 150 € – هذا جزء Dann (عندها).",
- "Die 9d hat 5 € zu viel bezahlt: offen = −5 €. Welche Frage zeigt trotzdem „bezahlt“?": "الصف 9d دفع 5 € زيادة: غير مدفوع = −5 €. أي سؤال يُظهر رغم ذلك „bezahlt“؟",
  "0 oder weniger heißt: Es fehlt nichts mehr. Das ist <=.": "0 أو أقل يعني: لم يعد ينقص شيء. هذه <code>&lt;=</code>.",
  "−5 ist nicht gleich 0. Die 9d würde „offen“ zeigen.": "−5 لا تساوي 0. الصف 9d سيُظهر „offen“.",
- "Das fragt: Fehlt noch Geld? Dann wäre es umgekehrt.": "هذا يسأل: هل ما زال المال ناقصًا؟ عندها يكون العكس.",
  "D7 zeigt 0,00 €. In der Formel steht > – „mehr als 20“. Die 9b hat genau 20 und bekommt keinen Rabatt, obwohl es im Angebot steht.": "D7 تُظهر <strong>0,00 €</strong>. في المعادلة <code>&gt;</code> – „أكثر من 20“. الصف 9b لديه 20 بالضبط ولا يحصل على خصم، مع أنه مكتوب في العرض.",
  "Ein falsches Zeichen – 50 € und eine verärgerte Klasse. Darum prüfst du jetzt deine Werkzeuge.": "علامة خاطئة واحدة – 50 € وصف غاضب. لذلك تفحص الآن أدواتك.",
  "bezahlt?": "bezahlt? (مدفوع؟)",
@@ -172,5 +170,8 @@
  "🔍 Fehlerdetektiv": "🔍 محقّق الأخطاء",
  "% Prozent": "% النسبة المئوية",
  "🔀 WENN rechnet": "🔀 WENN تحسب",
- "📌 Grenze mit $": "📌 الحدّ مع $"
+ "📌 Grenze mit $": "📌 الحدّ مع $",
+ "Die 9d hat 5 € zu viel bezahlt. In D9 steht −5 €. Die Formel =WENN(…;\"bezahlt\";\"offen\") soll „bezahlt“ zeigen. Welche Frage kommt vorne hinein?": "الصف ‏9d دفع ‏5 €‎ زيادة. في ‏D9 يوجد ‏−5 €‎. الصيغة ‏<code>=WENN(…;\"bezahlt\";\"offen\")</code> يجب أن تُظهر „bezahlt“ (مدفوع). أيّ سؤال يأتي في البداية؟",
+ "−5 ist nicht größer als 0. Dann zeigt diese Formel „offen“.": "‏−5 ليس أكبر من ‏0. عندها تُظهر هذه الصيغة „offen“ (غير مدفوع).",
+ "Eine Grenze gibt es: 500. Aber der Auftrag will eine Farbe.": "يوجد حدّ: ‏500. لكن المهمة تريد لونًا."
 }

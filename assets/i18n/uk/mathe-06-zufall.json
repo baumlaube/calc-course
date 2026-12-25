@@ -178,7 +178,6 @@
  "✔ Richtig! 1 von 6 brauchst du heute oft: So groß ist die Chance auf eine 6.": "✔ Правильно! 1 з 6 тобі сьогодні часто знадобиться: такий шанс, що випаде 6.",
  "In der Klasse sind 25 Jugendliche. 8 kommen mit dem Rad. Wie groß ist der Anteil? Schreib die Formel in B3.": "У класі 25 учнів. 8 приїжджають на велосипеді. Яка частка? Напиши формулу в B3.",
  "8 geteilt durch 25 ist 0,32. Das sind 32 %. Der Teil steht vorn, das Ganze hinten.": "8 поділити на 25 – це 0,32. Це 32 %. Частина стоїть спереду, ціле – позаду.",
- "Welchen Anteil hat Rot? Schreib die Formel in C2 so, dass du sie nach unten ziehen kannst.": "Яка частка червоного? Напиши формулу в C2 так, щоб її можна було <strong>потягнути вниз</strong>.",
  "B2 wandert beim Ziehen mit. Die Summe in $B$5 bleibt fest.": "B2 зсувається, коли тягнеш. Сума в <code>$B$5</code> залишається закріпленою.",
  "Das ist die Hälfte.": "Це половина.",
  "Das ist die Hälfte von der Hälfte.": "Це половина від половини.",
@@ -192,5 +191,6 @@
  "gewürfelte Zahl": "Випале число",
  "gezinkter Würfel": "Підроблений кубик",
  "normaler Würfel": "Звичайний кубик",
- "🧮 Die Mathe dahinter verstehen, im Mathekurs: Wahrscheinlichkeit · Mehrmals ziehen": "🧮 Зрозумій математику, яка за цим стоїть, у курсі математики (німецькою): <a href=\"https://mathe.herrseibert.de/wahrscheinlichkeit/\">Ймовірність</a> · <a href=\"https://mathe.herrseibert.de/mehrmals-ziehen/\">Витягувати кілька разів поспіль</a>"
+ "🧮 Die Mathe dahinter verstehen, im Mathekurs: Wahrscheinlichkeit · Mehrmals ziehen": "🧮 Зрозумій математику, яка за цим стоїть, у курсі математики (німецькою): <a href=\"https://mathe.herrseibert.de/wahrscheinlichkeit/\">Ймовірність</a> · <a href=\"https://mathe.herrseibert.de/mehrmals-ziehen/\">Витягувати кілька разів поспіль</a>",
+ "Welchen Anteil hat Rot? Die Summe steht in B5. Schreib die Formel in C2 so, dass du sie nach unten ziehen kannst.": "Яка частка червоного? Сума стоїть у B5. Напиши формулу в C2 так, щоб її можна було <strong>потягнути вниз</strong>."
 }

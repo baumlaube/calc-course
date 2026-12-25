@@ -121,11 +121,8 @@
  "In welcher Reihenfolge trägst du die Zettel ein?": "رسیدها را به چه ترتیبی وارد می‌کنی؟",
  "zuerst alle Einnahmen, dann die Ausgaben": "اول همهٔ درآمدها، بعد هزینه‌ها",
  "Dann stimmt der Bestand zwischendurch nicht.": "آن وقت موجودی در این بین درست نیست.",
- "Du tippst 4.99 mit Punkt. Was passiert?": "‏<code>4.99</code> را با نقطه تایپ می‌کنی. چه می‌شود؟",
- "Calc macht Text daraus. Der Bestand zeigt #WERT!.": "Calc آن را متن می‌کند. موجودی ‎⁦#WERT!⁩ نشان می‌دهد.",
  "Calc rechnet mit 4,99 €.": "Calc با ‏4,99 € حساب می‌کند.",
  "Calc rundet auf 5 €.": "Calc آن را به ‏5 € گرد می‌کند.",
- "Im deutschen Calc kommt ein Komma: 4,99.": "در Calc آلمانی ویرگول می‌آید: ‏4,99.",
  "Mit Punkt erkennt das deutsche Calc keine Zahl.": "با نقطه، Calc آلمانی عدد را نمی‌شناسد.",
  "Gerundet wird nicht – es wird Text.": "چیزی گرد نمی‌شود – متن می‌شود.",
  "Döner, Bäckerei und Snacks sind Essen: 6,00 € + 2,80 € + 3,20 € = 12,00 €. Das ist mehr als die 10,00 € fürs Handy.": "دونر، نانوایی و تنقلات خوراک هستند: ‏6,00 € + 2,80 € + 3,20 € = 12,00 €. این بیشتر از ‏10,00 € برای موبایل است.",
@@ -152,5 +149,9 @@
  "Ein Kreis zeigt, wie sich ein Ganzes in Teile aufteilt.": "Kreis (دایره‌ای) نشان می‌دهد یک کل چطور به بخش‌ها تقسیم می‌شود.",
  "Eine Linie zeigt, wie sich etwas mit der Zeit ändert.": "Linie (خطی) نشان می‌دهد چیزی در طول زمان چطور تغییر می‌کند.",
  "Ein Bild zeigt die Aufteilung auf einen Blick.": "یک تصویر تقسیم را با یک نگاه نشان می‌دهد.",
- "Spalte wählen": "یک ستون انتخاب کن"
+ "Spalte wählen": "یک ستون انتخاب کن",
+ "✘ Text, steht links. Calc zieht den Betrag nicht ab – ohne Fehlermeldung.": "✘ متن است و چپ‌چین می‌شود. ‏Calc مبلغ را کم نمی‌کند – بدون پیام خطا.",
+ "Du tippst bei Essen 4.99 mit Punkt. Was passiert?": "برای ‏Essen (غذا) ‏<code>4.99</code> را با نقطه تایپ می‌کنی. چه می‌شود؟",
+ "Calc macht Text daraus und zieht den Betrag nicht ab.": "‏Calc آن را متن می‌کند و مبلغ را کم نمی‌کند.",
+ "SUMME übergeht Text. Der Bestand bleibt zu hoch, und Calc meldet keinen Fehler. Richtig ist das Komma: 4,99.": "‏SUMME از متن رد می‌شود. موجودی خیلی زیاد می‌ماند و ‏Calc هیچ خطایی نشان نمی‌دهد. درستش ویرگول است: ‏4,99."
 }

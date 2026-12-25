@@ -65,7 +65,6 @@
  "Kino: Wer unter 18 ist, zahlt 8 €. Alle anderen zahlen 10 €. Schreib die Formel in B2.": "Kino: kto ma <strong>mniej niż 18</strong> lat, płaci 8 €. Wszyscy inni płacą 10 €. Napisz formułę w B2.",
  "Wer genau 18 ist, zahlt schon 10 €. „unter 18“ heißt <.": "Kto ma dokładnie 18 lat, płaci już 10 €. „poniżej 18” znaczy <code>&lt;</code>.",
  "Zahlen stehen ohne Anführungszeichen.": "Liczby pisze się bez cudzysłowu.",
- "Die Grenze für „bestanden“ steht in B1. Welche Formel kannst du in C4 schreiben und nach unten ziehen?": "Próg dla „bestanden” (zdane) jest w B1. Jaką formułę możesz napisać w C4 i przeciągnąć w dół?",
  "Die Grenze kommt aus B1. Das $ hält B1 beim Ziehen fest.": "Próg pochodzi z B1. <code>$</code> trzyma B1 w miejscu przy przeciąganiu.",
  "Die 15 steht fest in der Formel. Ändert sich die Grenze, musst du jede Formel ändern.": "15 jest wpisane na stałe w formule. Gdy próg się zmieni, trzeba zmienić każdą formułę.",
  "Beim Ziehen rutscht B1 nach unten auf B2, B3 …": "Przy przeciąganiu B1 zjeżdża w dół na B2, B3 …",
@@ -79,7 +78,6 @@
  "Das ist egal.": "To bez znaczenia.",
  "Calc nimmt die erste Regel, die passt. Die strengere Regel kommt nach oben.": "Calc bierze pierwszą pasującą regułę. Ostrzejsza reguła idzie na górę.",
  "Calc nimmt die erste Regel, die passt. Die Reihenfolge ist wichtig.": "Calc bierze pierwszą pasującą regułę. Kolejność jest ważna.",
- "Lies dort das Merke und mach das Labor noch einmal. Dann komm hierher zurück.": "Przeczytaj tam Merke (podsumowanie) i zrób jeszcze raz laboratorium. Potem wróć tutaj.",
  "Den Farbeimer": "Wiaderko z farbą",
  "{}: Wer mindestens {} {} hat, hat „bestanden“, sonst „durchgefallen“.": "{}: Kto ma <strong>co najmniej {} {}</strong>, dostaje „bestanden” (zdane), w innym razie „durchgefallen” (niezdane).",
  "A3 kostet genau {} €. Das ist nicht weniger als {} € – also Nein. Nimm <, nicht <=.": "A3 kosztuje dokładnie {} €. To nie jest mniej niż {} € – więc Nein. Weź <code>&lt;</code>, nie <code>&lt;=</code>.",
@@ -98,7 +96,6 @@
  "Die Farbe stimmt nicht. Prüfe die Vorlage.": "Kolor się nie zgadza. Sprawdź styl.",
  "Noch nicht ganz. Prüfe Bedingung und Zahl.": "Jeszcze nie całkiem. Sprawdź warunek i liczbę.",
  "Das /100 ist zu viel. In B2 steht schon 0,2.": "/100 jest za dużo. W B2 jest już 0,2.",
- "Plus rechnet 20 % dazu, nicht davon.": "Plus dodaje 20 %, a nie odejmuje.",
  "Ja käme nur, wenn in A5 Hund stünde.": "Ja byłoby tylko wtedy, gdyby w A5 było Hund.",
  "Die Formel ist richtig geschrieben. Text steht in Anführungszeichen.": "Formuła jest dobrze napisana. Tekst jest w cudzysłowie.",
  "Bei > zählt 50 nicht mit. Wer genau 50 hat, fällt heraus.": "Przy &gt; 50 się nie liczy. Kto ma dokładnie 50, odpada.",
@@ -157,5 +154,8 @@
  "Preis mal Prozentsatz: 50 € · 20 % = 10 €. Kein /100.": "Cena razy procent: 50 € · 20 % = 10 €. Bez /100.",
  "Tipp: =A2*{}%": "Wskazówka: <code>=A2*{}%</code>",
  "Rabatt in € = Preis mal Prozentsatz: =A2*{}%. Kein /100.": "Rabat w € = cena razy procent: <code>=A2*{}%</code>. Bez /100.",
- "Auch für die Probe: Ratgeber Fehlerdetektiv · Ratgeber Prozentrechnung · Ratgeber Bedingte Formatierung": "Także na sprawdzian: <a href=\"fehler-ratgeber.pdf\">Ratgeber Fehlerdetektiv</a> · <a href=\"prozent-ratgeber.pdf\">Ratgeber Prozentrechnung</a> · <a href=\"bedingt-ratgeber.pdf\">Ratgeber Bedingte Formatierung</a>"
+ "Auch für die Probe: Ratgeber Fehlerdetektiv · Ratgeber Prozentrechnung · Ratgeber Bedingte Formatierung": "Także na sprawdzian: <a href=\"fehler-ratgeber.pdf\">Ratgeber Fehlerdetektiv</a> · <a href=\"prozent-ratgeber.pdf\">Ratgeber Prozentrechnung</a> · <a href=\"bedingt-ratgeber.pdf\">Ratgeber Bedingte Formatierung</a>",
+ "In B2 steht für Calc 0,2. Plus rechnet nur 0,2 dazu.": "W B2 jest dla Calc 0,2. Plus dodaje tylko 0,2.",
+ "Die Grenze für „bestanden“ steht in B1. Sie kann sich ändern. Welche Formel in C4 stimmt nach dem Ziehen und auch nach einer neuen Grenze?": "Próg dla „bestanden” (zdane) jest w B1. Może się zmienić. Która formuła w C4 jest dobra po przeciągnięciu i także po nowym progu?",
+ "Öffne dort den Ratgeber und mach das Labor noch einmal. Dann komm hierher zurück.": "Otwórz tam Ratgeber (poradnik) i zrób jeszcze raz laboratorium. Potem wróć tutaj."
 }

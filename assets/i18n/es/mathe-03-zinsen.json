@@ -17,7 +17,6 @@
  "🏁 Heute rechnest du aus, wie Geld wächst und was Raten wirklich kosten. Nach den Aufgaben in Calc wartet ein Minispiel auf dich.": "🏁 Hoy calculas cómo crece el dinero y cuánto cuestan de verdad las cuotas. Después de las tareas en Calc te espera un minijuego.",
  "3 Jahr für Jahr mehr 10 Min": "<span class=\"step-no\">3</span> Cada año, más <span class=\"chip\">10 min</span>",
  "Zinsen: =B4*$B$1Das neue Jahr startet mit dem alten Ende: =D4": "Intereses: <code>=B4*$B$1</code><br/>El año nuevo empieza con el final del año anterior: <code>=D4</code>",
- "✘ Ab dem 2. Jahr gibt es 0 € Zinsen.": "✘ A partir del 2.º año hay 0 € de intereses.",
  "Der Zinssatz ist beim Ziehen weggerutscht.": "El tipo de interés se ha movido al arrastrar.",
  "Halt ihn fest: $B$1": "Fíjalo: <code>$B$1</code>",
  "✘ Die Zinsen sind jedes Jahr gleich.": "✘ Los intereses son iguales cada año.",
@@ -87,7 +86,6 @@
  "Das neue Jahr startet mit dem alten Ende.": "El año nuevo empieza con el final del año anterior.",
  "In B4 steht der Anfang vom 1. Jahr. Die Zinsen würden fehlen.": "En B4 está el inicio del 1.er año. Faltarían los intereses.",
  "In C4 stehen nur die Zinsen.": "En C4 solo están los intereses.",
- "Der Zinssatz steht in B1. Welche Formel kannst du nach unten ziehen?": "El tipo de interés está en B1. ¿Qué fórmula puedes arrastrar hacia abajo?",
  "B1 bleibt fest. B4 wandert mit und wird zu B5, B6 und so weiter.": "B1 queda fijo. B4 se mueve y se convierte en B5, B6, etc.",
  "B1 rutscht beim Ziehen weg.": "B1 se mueve al arrastrar.",
  "So bleibt auch B4 fest. Dann sind die Zinsen jedes Jahr gleich.": "Así también B4 queda fijo. Entonces los intereses son iguales cada año.",
@@ -176,5 +174,7 @@
  "von Oma": "de la abuela",
  "Zinsen": "intereses",
  "Zinseszins": "interés compuesto",
- "🧮 Die Mathe dahinter verstehen, im Mathekurs: Zinsen · Zinseszins": "🧮 Entiende las mates que hay detrás, en el curso de mates (en alemán): <a href=\"https://mathe.herrseibert.de/zinsen/\">Intereses</a> · <a href=\"https://mathe.herrseibert.de/zinseszins/\">Interés compuesto</a>"
+ "🧮 Die Mathe dahinter verstehen, im Mathekurs: Zinsen · Zinseszins": "🧮 Entiende las mates que hay detrás, en el curso de mates (en alemán): <a href=\"https://mathe.herrseibert.de/zinsen/\">Intereses</a> · <a href=\"https://mathe.herrseibert.de/zinseszins/\">Interés compuesto</a>",
+ "✘ Im 2. Jahr gibt es 0 € Zinsen. Darunter steht #WERT!": "✘ En el 2.º año hay 0 € de intereses. Debajo pone <code>#WERT!</code>",
+ "Der Zinssatz steht in B1. Du ziehst die Formel nach unten. Welche rechnet dann in jeder Zeile richtig?": "El tipo de interés está en B1. Arrastras la fórmula hacia abajo. ¿Cuál calcula entonces bien en cada fila?"
 }

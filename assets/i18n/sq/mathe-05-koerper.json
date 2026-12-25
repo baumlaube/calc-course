@@ -143,12 +143,10 @@
  "Alle Maße brauchen die gleiche Einheit.": "Të gjitha masat duhet të kenë të njëjtën njësi.",
  "So mischst du m und cm. Das Ergebnis stimmt nicht.": "Kështu përzien m dhe cm. Rezultati nuk është i saktë.",
  "Das Becken ist nicht spitz.": "Pishina nuk ka majë.",
- "Ein Zelt sieht vorn und hinten wie das gleiche Dreieck aus. Was ist seine Grundfläche?": "Një çadër duket përpara dhe prapa si i njëjti trekëndësh. Cila është baza e saj?",
  "das Dreieck vorn": "trekëndëshi përpara",
  "der Boden, auf dem du liegst": "dyshemeja ku shtrihesh",
  "das ganze Dach": "gjithë çatia",
  "Das Zelt ist ein liegendes Prisma. Das Dreieck ist vorn und hinten gleich groß.": "Çadra është një prizëm i shtrirë. Trekëndëshi është përpara dhe prapa njësoj i madh.",
- "Nach oben wird das Zelt schmaler. Such die Fläche, die überall gleich bleibt.": "Lart çadra bëhet më e ngushtë. Kërko syprinën që mbetet kudo njësoj.",
  "Das Dach ist schräg und liegt außen herum.": "Çatia është e pjerrët dhe qëndron përreth nga jashtë.",
  "eine Konservendose": "një kanaçe konserve",
  "eine Eistüte, gerade voll": "një kaush akulloreje, plot deri në buzë",
@@ -172,7 +170,6 @@
  "Grundfläche mal Höhe, dann durch 3: =B6*B3/3": "Syprina e bazës herë lartësia, pastaj pjesëtuar me 3: <code>=B6*B3/3</code>",
  "Der Radius ist die halbe Breite: =C2/2": "Rrezja është gjysma e gjerësisë: <code>=C2/2</code>",
  "3,14 ist nur gerundet. Nimm PI(), das ist genauer.": "3,14 është vetëm i rrumbullakuar. Merr <code>PI()</code>, ai është më i saktë.",
- "Hoch 2 heißt: C5 mal C5, nicht mal 2.": "„Në fuqi të 2“ do të thotë: C5 herë C5, jo herë 2.",
  "Das ist 4-mal zu groß. Nimm den Radius aus C5, nicht die Breite.": "Kjo është 4 herë më e madhe nga ç'duhet. Merr rrezen nga C5, jo gjerësinë.",
  "Pi mal Radius hoch 2: =PI()*C5^2": "Pi herë rrezja në fuqi të 2: <code>=PI()*C5^2</code>",
  "Fast! So viel passt in eine Dose. Der Kegel ist spitz, da passt nur ein Drittel hinein.": "Pothuajse! Kaq hyn në një kanaçe. Koni ka majë, aty hyn vetëm një e treta.",
@@ -196,5 +193,9 @@
  "#NAME? heißt: Calc kennt ein Wort nicht. Schreib genau PI() mit Klammern.": "#NAME? do të thotë: Calc nuk e njeh një fjalë. Shkruaj saktësisht PI() me kllapa.",
  "eingefüllt (cm³)": "eingefüllt (e mbushur, cm³)",
  "volle Tüten": "volle Tüten (kaushë plot)",
- "🧮 Die Mathe dahinter verstehen, im Mathekurs: Prisma und Zylinder · Pyramide und Kegel": "🧮 Kupto matematikën që qëndron pas, në kursin e matematikës (në gjermanisht): <a href=\"https://mathe.herrseibert.de/zylinder/\">Prizmi dhe cilindri</a> · <a href=\"https://mathe.herrseibert.de/kegel/\">Piramida dhe koni</a>"
+ "🧮 Die Mathe dahinter verstehen, im Mathekurs: Prisma und Zylinder · Pyramide und Kegel": "🧮 Kupto matematikën që qëndron pas, në kursin e matematikës (në gjermanisht): <a href=\"https://mathe.herrseibert.de/zylinder/\">Prizmi dhe cilindri</a> · <a href=\"https://mathe.herrseibert.de/kegel/\">Piramida dhe koni</a>",
+ "die Fläche, auf der der Körper steht. Liegt ein Prisma, ist es die Fläche vorn und hinten.": "syprina mbi të cilën qëndron trupi. Kur prizmi është shtrirë, është syprina përpara dhe prapa.",
+ "Ein Zelt sieht vorn und hinten wie das gleiche Dreieck aus. Für das Volumen rechnest du Grundfläche mal Höhe. Welche Fläche nimmst du als Grundfläche?": "Një çadër duket përpara dhe prapa si i njëjti trekëndësh. Për vëllimin llogarit bazën herë lartësinë. Cilën syprinë merr si bazë?",
+ "Das Zelt steht darauf. Aber nach oben wird es schmaler. Such die Fläche, die überall gleich bleibt.": "Çadra qëndron mbi të. Por lart bëhet më e ngushtë. Kërko syprinën që mbetet kudo njësoj.",
+ "Das ist noch nicht die Fläche. Rechne Pi mal C5 mal C5.": "Kjo ende nuk është syprina. Llogarit Pi herë C5 herë C5."
 }

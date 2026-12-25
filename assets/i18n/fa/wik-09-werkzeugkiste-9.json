@@ -103,10 +103,8 @@
  "Eine Zahl ohne Anführungszeichen und ohne €. Das € kommt über das Format.": "یک عدد بدون گیومه و بدون €. علامت € از قالب می‌آید.",
  "In Anführungszeichen ist es Text – damit kann Calc nicht weiterrechnen.": "در گیومه متن است – Calc با آن نمی‌تواند ادامهٔ حساب را انجام دهد.",
  "0 € gilt ab 150 € – das ist der Dann-Teil.": "0 € از 150 € به بالا است – این بخش Dann (آن‌وقت) است.",
- "Die 9d hat 5 € zu viel bezahlt: offen = −5 €. Welche Frage zeigt trotzdem „bezahlt“?": "کلاس 9d پنج یورو بیشتر پرداخته: باز = −5 €. کدام سؤال باز هم „bezahlt“ نشان می‌دهد؟",
  "0 oder weniger heißt: Es fehlt nichts mehr. Das ist <=.": "0 یا کمتر یعنی: دیگر چیزی کم نیست. این <code>&lt;=</code> است.",
  "−5 ist nicht gleich 0. Die 9d würde „offen“ zeigen.": "−5 برابر 0 نیست. 9d „offen“ نشان می‌داد.",
- "Das fragt: Fehlt noch Geld? Dann wäre es umgekehrt.": "این می‌پرسد: هنوز پول کم است؟ آن‌وقت برعکس می‌شد.",
  "D7 zeigt 0,00 €. In der Formel steht > – „mehr als 20“. Die 9b hat genau 20 und bekommt keinen Rabatt, obwohl es im Angebot steht.": "D7 <strong>0,00 €</strong> نشان می‌دهد. در فرمول <code>&gt;</code> است – „بیشتر از 20“. کلاس 9b درست 20 دارد و تخفیف نمی‌گیرد، با اینکه در پیشنهاد نوشته شده.",
  "Ein falsches Zeichen – 50 € und eine verärgerte Klasse. Darum prüfst du jetzt deine Werkzeuge.": "یک علامت اشتباه – 50 € و یک کلاس عصبانی. برای همین حالا ابزارهایت را بررسی می‌کنی.",
  "bezahlt?": "bezahlt? (پرداخت‌شده؟)",
@@ -172,5 +170,8 @@
  "🔍 Fehlerdetektiv": "🔍 کارآگاه خطا",
  "% Prozent": "% درصد",
  "🔀 WENN rechnet": "🔀 WENN حساب می‌کند",
- "📌 Grenze mit $": "📌 مرز با $"
+ "📌 Grenze mit $": "📌 مرز با $",
+ "Die 9d hat 5 € zu viel bezahlt. In D9 steht −5 €. Die Formel =WENN(…;\"bezahlt\";\"offen\") soll „bezahlt“ zeigen. Welche Frage kommt vorne hinein?": "کلاس ‏9d مقدار ‏5 €‎ زیادی پرداخته است. در ‏D9 مقدار ‏−5 €‎ است. فرمول ‏<code>=WENN(…;\"bezahlt\";\"offen\")</code> باید „bezahlt“ (پرداخت‌شده) نشان دهد. کدام سؤال در اول آن می‌آید؟",
+ "−5 ist nicht größer als 0. Dann zeigt diese Formel „offen“.": "‏−5 بزرگ‌تر از ‏0 نیست. آن‌وقت این فرمول „offen“ (باز) نشان می‌دهد.",
+ "Eine Grenze gibt es: 500. Aber der Auftrag will eine Farbe.": "یک مرز هست: ‏500. ولی تمرین یک رنگ می‌خواهد."
 }

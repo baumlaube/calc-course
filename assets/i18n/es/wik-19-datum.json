@@ -94,8 +94,6 @@
  "Calc zählt die Tage. Darum kann man mit einem Datum rechnen.": "Calc cuenta los días. Por eso se puede calcular con una fecha.",
  "Mit Text könnte Calc nicht rechnen.": "Con texto, Calc no podría calcular.",
  "Eine Formel fängt immer mit = an.": "Una fórmula siempre empieza con =.",
- "In B1 steht =HEUTE(). Du öffnest die Datei morgen wieder. Was zeigt B1?": "En B1 está <code>=HEUTE()</code>. Mañana vuelves a abrir el archivo. ¿Qué muestra B1?",
- "das Datum von morgen": "la fecha de mañana",
  "das Datum von heute": "la fecha de hoy",
  "nichts": "nada",
  "HEUTE() nimmt immer den Tag, an dem die Datei offen ist.": "HEUTE() siempre toma el día en que el archivo está abierto.",
@@ -179,8 +177,12 @@
  "Mit = gehört die 12 selbst dazu. Ohne = beginnt es erst bei 13.": "Con =, el 12 también cuenta. Sin =, empieza en 13.",
  "12 ist nicht größer als 12. Deniz müsste draußen bleiben.": "12 no es mayor que 12. Deniz tendría que quedarse fuera.",
  "Das fragt nach allen, die jünger als 12 sind.": "Esto pregunta por todos los que tienen menos de 12.",
- "Bei genau 0 € ist das Konto noch nicht im Minus. Nimm < ohne =.": "Con 0 € justos la cuenta todavía no está en negativo. Usa <code>&lt;</code> sin =.",
  "letzter Tag": "último día",
  "Kurzvideo: Mit Datum rechnen in Calc": "<strong>Vídeo corto:</strong> Calcular con fechas en Calc",
- "Im Video siehst du eine neuere Version von Calc. Dort heißt das Format „Dezimalzahl“. In der Schule heißt es „Zahl“.": "En el vídeo ves una versión más nueva de Calc. Allí el formato se llama „Dezimalzahl“ (número decimal). En la escuela se llama „Zahl“ (número)."
+ "Im Video siehst du eine neuere Version von Calc. Dort heißt das Format „Dezimalzahl“. In der Schule heißt es „Zahl“.": "En el vídeo ves una versión más nueva de Calc. Allí el formato se llama „Dezimalzahl“ (número decimal). En la escuela se llama „Zahl“ (número).",
+ "Am 10. Mai tippst du in B1 =HEUTE(). Am 11. Mai öffnest du die Datei wieder. Was zeigt B1?": "El 10 de mayo escribes en B1 <code>=HEUTE()</code>. El 11 de mayo vuelves a abrir el archivo. ¿Qué muestra B1?",
+ "den 11. Mai": "el 11 de mayo",
+ "den 10. Mai": "el 10 de mayo",
+ "Eine Zelle in deiner Formel enthält Text. Der Termin steht in Spalte B, heute steht in B1.": "Una celda de tu fórmula contiene texto. La fecha está en la columna B, la de hoy está en B1.",
+ "Bei genau 0 € ist das Konto noch nicht im Minus. Prüf dein Zeichen: Was passiert bei 0?": "Con 0 € justos la cuenta todavía no está en negativo. Revisa tu signo: ¿qué pasa con 0?"
 }

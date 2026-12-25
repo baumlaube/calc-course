@@ -19,7 +19,6 @@
  "Je öfter man würfelt, desto näher kommt jede Zahl an 1/6 ≈ 16,7 %.": "Чем чаще бросаешь, тем ближе каждое число к 1/6 ≈ 16,7 %.",
  "So wäre es „gerecht“: jede Zahl 10-mal": "Так было бы «честно»: каждое число 10 раз",
  "60 Würfe – Versuch {}": "60 бросков – попытка {}",
- "Diesmal kam die 6 {}-mal. Würfle nochmal – es ist fast nie genau 10!": "В этот раз 6 выпала <strong>{} раз</strong>. Брось ещё раз – ровно 10 почти никогда не бывает!",
  "=ZUFALLSBEREICH(1;6) – eine ganze Zahl von 1 bis 6.": "<code>=ZUFALLSBEREICH(1;6)</code> – целое число от 1 до 6.",
  "=ZUFALLSZAHL() – eine Kommazahl zwischen 0 und 1.": "<code>=ZUFALLSZAHL()</code> – десятичная дробь между 0 и 1.",
  "=WENN(B3<0,5;\"Kopf\";\"Zahl\") – die Hälfte der Zahlen ist unter 0,5.": "<code>=WENN(B3&lt;0,5;\"Kopf\";\"Zahl\")</code> – половина чисел меньше 0,5.",
@@ -28,7 +27,6 @@
  "Würfle eine Zahl von 1 bis 6.": "Брось число от 1 до 6.",
  "Wirf eine Münze: Kopf oder Zahl.": "Брось монетку: Kopf или Zahl (орёл или решка).",
  "Dreh das Glücksrad: 1 bis 10.": "Покрути колесо: от 1 до 10.",
- "Feld 1 ist der Hauptgewinn, sonst „Niete“.": "Поле 1 – главный приз, иначе „Niete“ (пусто).",
  "🏆 Alle Spiele laufen! Klick auf eine Zelle und drück Enter – dann wird neu gewürfelt.": "🏆 Все игры работают! Щёлкни по ячейке и нажми Enter – тогда всё бросается снова.",
  "Ganze Zahlen von 1 bis 6.": "Целые числа от 1 до 6.",
  "Was macht F9?": "Что делает <kbd>F9</kbd>?",
@@ -47,5 +45,8 @@
  "60-mal": "60 раз",
  "Eine Zahl": "Число",
  "Calc kann würfeln, eine Münze werfen und ein Glücksrad drehen. Damit baust du kleine Spiele. Und du probierst aus: Kommt die 6 bei 60 Würfen wirklich zehnmal?": "Calc умеет бросать кубик, подбрасывать монету и крутить колесо фортуны. С этим ты создаёшь маленькие игры. И проверяешь: правда ли 6 выпадет десять раз из 60 бросков?",
- "🎲 Neu würfeln (F9)": "🎲 Neu würfeln (бросить снова, F9)"
+ "🎲 Neu würfeln (F9)": "🎲 Neu würfeln (бросить снова, F9)",
+ "Schau auf B3. Bei 1 soll Hauptgewinn dastehen, sonst Niete.": "Посмотри на B3. При 1 там должно стоять <strong>Hauptgewinn</strong> (главный приз), иначе <strong>Niete</strong> (пусто).",
+ "Immer eine Kommazahl": "Всегда дробное число",
+ "Diesmal kam die 6 {}-mal. Würfle nochmal: Mal sind es mehr als 10, mal weniger, manchmal genau 10.": "В этот раз 6 выпала <strong>{} раз</strong>. Брось ещё раз: то больше 10, то меньше, иногда ровно 10."
 }

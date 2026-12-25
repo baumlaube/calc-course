@@ -19,7 +19,6 @@
  "Je öfter man würfelt, desto näher kommt jede Zahl an 1/6 ≈ 16,7 %.": "Što češće bacaš, to je svaki broj bliži 1/6 ≈ 16,7 %.",
  "So wäre es „gerecht“: jede Zahl 10-mal": "Ovako bi bilo „pravedno“: svaki broj 10 puta",
  "60 Würfe – Versuch {}": "60 bacanja – pokušaj {}",
- "Diesmal kam die 6 {}-mal. Würfle nochmal – es ist fast nie genau 10!": "Ovaj put je 6 pala <strong>{} puta</strong>. Baci ponovo – skoro nikad nije tačno 10!",
  "=ZUFALLSBEREICH(1;6) – eine ganze Zahl von 1 bis 6.": "<code>=ZUFALLSBEREICH(1;6)</code> – cijeli broj od 1 do 6.",
  "=ZUFALLSZAHL() – eine Kommazahl zwischen 0 und 1.": "<code>=ZUFALLSZAHL()</code> – decimalni broj između 0 i 1.",
  "=WENN(B3<0,5;\"Kopf\";\"Zahl\") – die Hälfte der Zahlen ist unter 0,5.": "<code>=WENN(B3&lt;0,5;\"Kopf\";\"Zahl\")</code> – polovina brojeva je ispod 0,5.",
@@ -28,7 +27,6 @@
  "Würfle eine Zahl von 1 bis 6.": "Baci broj od 1 do 6.",
  "Wirf eine Münze: Kopf oder Zahl.": "Baci novčić: Kopf ili Zahl (glava ili pismo).",
  "Dreh das Glücksrad: 1 bis 10.": "Okreni točak sreće: 1 do 10.",
- "Feld 1 ist der Hauptgewinn, sonst „Niete“.": "Polje 1 je glavna nagrada, inače „Niete“ (ništa).",
  "🏆 Alle Spiele laufen! Klick auf eine Zelle und drück Enter – dann wird neu gewürfelt.": "🏆 Sve igre rade! Klikni na ćeliju i pritisni Enter – onda se ponovo baca.",
  "Ganze Zahlen von 1 bis 6.": "Cijeli brojevi od 1 do 6.",
  "Was macht F9?": "Šta radi <kbd>F9</kbd>?",
@@ -47,5 +45,8 @@
  "60-mal": "60 puta",
  "Eine Zahl": "Broj",
  "Calc kann würfeln, eine Münze werfen und ein Glücksrad drehen. Damit baust du kleine Spiele. Und du probierst aus: Kommt die 6 bei 60 Würfen wirklich zehnmal?": "Calc može bacati kocku, bacati novčić i okretati kolo sreće. Time praviš male igre. I isprobavaš: da li 6 zaista padne deset puta u 60 bacanja?",
- "🎲 Neu würfeln (F9)": "🎲 Neu würfeln (baci ponovo, F9)"
+ "🎲 Neu würfeln (F9)": "🎲 Neu würfeln (baci ponovo, F9)",
+ "Schau auf B3. Bei 1 soll Hauptgewinn dastehen, sonst Niete.": "Pogledaj B3. Kod 1 treba pisati <strong>Hauptgewinn</strong> (glavna nagrada), inače <strong>Niete</strong> (ništa).",
+ "Immer eine Kommazahl": "Uvijek decimalni broj",
+ "Diesmal kam die 6 {}-mal. Würfle nochmal: Mal sind es mehr als 10, mal weniger, manchmal genau 10.": "Ovaj put je 6 pala <strong>{} puta</strong>. Baci ponovo: nekad je više od 10, nekad manje, ponekad tačno 10."
 }

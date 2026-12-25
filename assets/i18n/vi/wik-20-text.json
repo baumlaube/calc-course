@@ -152,7 +152,6 @@
  "Nach dem Komma fehlt das Leerzeichen: \", \"": "Sau dấu phẩy còn thiếu dấu cách: <code>\", \"</code>",
  "Das Komma fehlt: \", \"": "Thiếu dấu phẩy: <code>\", \"</code>",
  "Kleb drei Teile zusammen: Nachname, Komma mit Leerzeichen, Vorname.": "Dán ba phần lại với nhau: họ, dấu phẩy với dấu cách, tên.",
- "Das ist erst ein Buchstabe. Kleb den ersten Buchstaben vom Nachnamen dazu.": "Đó mới chỉ là một chữ cái. Hãy dán thêm chữ cái đầu của họ.",
  "Andersherum: zuerst der Buchstabe vom Vornamen.": "Ngược lại: trước tiên là chữ cái của tên.",
  "Nimm zweimal LINKS und kleb die Buchstaben zusammen: =LINKS(B1;1)&LINKS(…;1)": "Dùng LINKS hai lần và dán các chữ cái lại với nhau: <code>=LINKS(B1;1)&amp;LINKS(…;1)</code>",
  "Ein Teil ist noch groß geschrieben. Pack beide Namen in die Klammer von KLEIN.": "Một phần vẫn còn viết hoa. Hãy đặt cả hai tên vào trong dấu ngoặc của KLEIN.",
@@ -166,6 +165,7 @@
  "So bliebe es nur mit $.": "Chỉ với <code>$</code> thì nó mới giữ nguyên như vậy.",
  "Rechne in B5 die Summe von B2 bis B4 mit einer Funktion.": "Ở ô B5, hãy tính tổng từ B2 đến B4 bằng một hàm.",
  "=SUMME(B2:B4) – Name der Funktion, dann die Klammer. So schreibst du heute auch LINKS und KLEIN.": "<code>=SUMME(B2:B4)</code> – tên hàm, sau đó là dấu ngoặc. Hôm nay bạn cũng viết LINKS và KLEIN như vậy.",
- "Mit genau 16 darf man auch helfen. Nimm >=.": "Đúng 16 tuổi cũng được giúp. Hãy dùng <code>&gt;=</code>.",
- "Schild": "Bảng tên"
+ "Schild": "Bảng tên",
+ "Das ist erst ein Buchstabe. Du brauchst zwei: vom Vornamen und vom Nachnamen.": "Đó mới chỉ là một chữ cái. Bạn cần hai chữ: một từ tên và một từ họ.",
+ "Mit genau 16 darf man auch helfen. Prüf dein Zeichen: Was passiert bei 16?": "Đúng 16 tuổi cũng được giúp. Hãy kiểm tra dấu so sánh của bạn: Điều gì xảy ra khi là 16?"
 }
