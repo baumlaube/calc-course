@@ -31,7 +31,7 @@
 <script src="../assets/spiel-schiffe.js?v=49bdb45bca" defer></script>
 <script src="../assets/spiel-sudoku.js?v=67fb0d6351" defer></script>
 <script src="../assets/spiel-verschmelzen.js?v=6cbed176fa" defer></script>
-<script src="../assets/minicalc.js?v=4098fea751" defer></script>
+<script src="../assets/minicalc.js?v=f93775b3f3" defer></script>
 </head>
 <body>
 
@@ -63,7 +63,7 @@
     <h1>Erste Schritte – Zellen, Eingeben, Formatieren</h1>
     <div class="meta">
       <span class="chip">Klasse 8 · Baustein 1</span>
-      <span class="chip">⏱ ca. 35 Minuten</span>
+      <span class="chip">⏱ ca. 40 Minuten</span>
       <span class="chip">Vorwissen: keins</span>
     </div>
   </section>
@@ -89,7 +89,7 @@
   <div id="lernen">
   <!-- 1 · Zellen-Jagd -->
   <section class="card" id="problem" data-tab="Start" data-wait>
-    <h2><span class="step-no">1</span> Zellen-Jagd <span class="chip">5 Min</span></h2>
+    <h2><span class="step-no">1</span> Zellen-Jagd <span class="chip">4 Min</span></h2>
     <div id="calc1"></div>
     <p class="lead">Eine Tabelle ist wie das Spielfeld bei „Schiffe versenken“: Jedes Kästchen hat eine Adresse. Findest du sie?</p>
     <p><strong class="t">Klick auf:</strong> <span class="target" id="target">C4</span> <span class="note t" id="round">Runde 1 von 6</span></p>
@@ -110,23 +110,23 @@
         <tr><th>1</th><td></td><td></td><td></td><td></td></tr>
         <tr><th>2</th><td></td><td></td><td></td><td></td></tr>
         <tr><th>3 <span class="mk">4</span></th><td></td><td></td><td></td><td></td></tr>
-        <tr><th>4</th><td></td><td></td><td class="sel">Brezel</td><td></td></tr>
+        <tr><th>4</th><td></td><td></td><td class="sel" style="text-align:start">Brezel</td><td></td></tr>
       </table>
       <div class="ui-tabs"><span>Tabelle1 <span class="mk">5</span></span><span>Tabelle2</span></div>
     </div>
     <ul class="legend">
-      <li><span class="mk">1</span><span><strong>Namenfeld:</strong> zeigt die Adresse der markierten Zelle.</span></li>
+      <li><span class="mk">1</span><span><strong>Namenfeld:</strong> zeigt die Adresse der Zelle mit dem dicken Rahmen.</span></li>
       <li><span class="mk">2</span><span><strong>Eingabezeile:</strong> zeigt, was in der Zelle steht.</span></li>
       <li><span class="mk">3</span><span><strong>Spaltenköpfe:</strong> A, B, C …</span></li>
       <li><span class="mk">4</span><span><strong>Zeilenköpfe:</strong> 1, 2, 3 …</span></li>
-      <li><span class="mk">5</span><span><strong>Tabellenreiter:</strong> Eine Datei kann mehrere Blätter haben.</span></li>
+      <li><span class="mk">5</span><span><strong>Tabellenreiter:</strong> Eine Datei kann mehrere Blätter haben. Hier wechselst du das Blatt.</span></li>
     </ul>
 
     <h3 class="sub">So gibst du etwas ein</h3>
     <ol class="howto">
-      <li>Zelle anklicken.</li>
+      <li>Zelle anklicken. Sie bekommt einen dicken Rahmen.</li>
       <li>Tippen.</li>
-      <li><kbd>Enter</kbd> → nach unten &nbsp;oder&nbsp; <kbd>Tab</kbd> → nach rechts.</li>
+      <li><kbd>Enter</kbd> drücken: Der Rahmen springt nach unten. Oder <kbd>Tab</kbd> drücken: Der Rahmen springt nach rechts.</li>
     </ol>
     <p class="note">Zahlen tippst du mit Komma und ohne €: <code>0,85</code></p>
 
@@ -134,8 +134,8 @@
 
   <!-- 3 · Wo sind die Cent? -->
   <section class="card" id="cent" data-tab="Cent" data-wait>
-    <h2><span class="step-no">3</span> Wo sind die Cent? <span class="chip">3 Min</span></h2>
-    <p>Manchmal zeigt eine Zelle <strong>1</strong>, obwohl du <code>0,85</code> getippt hast. Klick B2 an und schau in die Eingabezeile. Dann probier die Knöpfe aus.</p>
+    <h2><span class="step-no">3</span> Wo sind die Cent? <span class="chip">2 Min</span></h2>
+    <p>Manchmal zeigt eine Zelle <strong>1</strong>, obwohl du <code>0,85</code> getippt hast. Klick B2 an und schau in die Eingabezeile. Klick dann auf „Nachkommastelle hinzufügen“, bis du die Cent siehst.</p>
     <div id="calcDez"></div>
     <p class="fb" id="fbDez" aria-live="polite"></p>
     <p class="note">In Calc: Rechtsklick → Zellen formatieren … → <strong>Zahlen</strong> → Nachkommastellen. Oder die Knöpfe „Nachkommastelle hinzufügen / löschen“ in der Symbolleiste.</p>
@@ -143,7 +143,7 @@
 
   <!-- 4 · Wohin mit der Einheit? -->
   <section class="card" id="einheit" data-tab="Einheit" data-wait>
-    <h2><span class="step-no">4</span> Wohin mit der Einheit? <span class="chip">5 Min</span></h2>
+    <h2><span class="step-no">4</span> Wohin mit der Einheit? <span class="chip">4 Min</span></h2>
     <div class="rule">Eine Angabe pro Zelle. Die Einheit kommt in die <strong>Überschrift</strong>: <code>Höhe in m</code>.</div>
     <div id="calcAuf"></div>
     <div class="notes" aria-label="Notizzettel">
@@ -151,22 +151,22 @@
       <p>📝 Blitzschlange (Abenteuerland Nord) – 32 Meter hoch, 80 km/h schnell</p>
     </div>
     <p>Zwei Achterbahn-Notizen, total durcheinander. Bring sie in die Tabelle: <strong>eine Angabe pro Zelle</strong>.</p>
-    <p>Bei Höhe und Tempo tippst du <strong>nur die Zahl</strong>. Die Einheit kommt in die Überschrift: Ändere C1 in <code>Höhe in m</code> und D1 in <code>Tempo in km/h</code>.</p>
+    <p>Bei Höhe und Tempo tippst du <strong>nur die Zahl</strong>. Die Einheit kommt in die Überschrift: Klick C1 an und tipp <code>Höhe in m</code>. In D1 tippst du <code>Tempo in km/h</code>.</p>
     <p class="fb" id="fbAuf" aria-live="polite"></p>
   </section>
 
   <!-- 5 · Ausprobieren -->
   <section class="card" id="ausprobieren" data-tab="Training" data-wait>
-    <h2><span class="step-no">5</span> Selbst ausprobieren <span class="chip">5 Min</span></h2>
+    <h2><span class="step-no">5</span> Selbst ausprobieren <span class="chip">4 Min</span></h2>
     <div id="calc2"></div>
-    <p class="lead">Was gibt es beim Pausenverkauf? Klick auf eine gelbe Zelle und tipp oben ein: drei Artikel in Spalte A und ihre Preise in Spalte B. Mit <kbd>Enter</kbd> bestätigst du.</p>
-    <p><strong>Achte darauf:</strong> Wo landen die Wörter in der Zelle, wo die Preise? Probier auch mal <code>0.85</code> mit Punkt.</p>
+    <p class="lead">Was gibt es beim Pausenverkauf? Klick auf eine gelbe Zelle und tipp oben ein: drei Artikel in Spalte A und ihre Preise in Spalte B. Mit <kbd>Enter</kbd> bestätigst du. Im echten Calc kannst du direkt in die Zelle tippen.</p>
+    <p><strong>Achte darauf:</strong> Stehen die Wörter links oder rechts in der Zelle? Und die Preise? Probier auch mal <code>0.85</code> mit Punkt.</p>
     <p class="fb" id="fb2" aria-live="polite"></p>
     <details class="spicker" open>
       <summary><span class="t">📋 Spicker: So gibst du etwas ein</span></summary>
       <ul>
         <li><strong>Eingeben:</strong> Zelle anklicken, tippen, <kbd>Enter</kbd> (nach unten) oder <kbd>Tab</kbd> (nach rechts).</li>
-        <li><strong>Text steht links, Zahlen stehen rechts.</strong> Steht eine Zahl links, ist sie Text, und damit rechnet Calc nicht.</li>
+        <li><strong>Text steht links, Zahlen stehen rechts.</strong> Steht eine Zahl links, ist sie Text. Dann rechnet Calc oft falsch.</li>
         <li>Zahlen <strong>ohne €</strong> und mit <strong>Komma</strong> tippen: <code>1,49</code>. Das € kommt durch Formatieren.</li>
       </ul>
     </details>
@@ -286,7 +286,7 @@
       <ul>
         <li>Adresse, Formel und Funktion im Überblick</li>
         <li>① Zellen und Eingeben · ② Formeln · ③ Funktionen – je mit Tabelle und Ergebnis</li>
-        <li>Vorsicht beim Σ-Knopf, typische Fallen und Merke</li>
+        <li>Typische Fehler und Merksätze</li>
       </ul>
       <p>2 Seiten – doppelseitig drucken. Mit QR-Codes: Sie bringen dich vom Papier zurück zur passenden Lektion.</p>
       <div class="btn-row"><a class="btn" href="formeln-ratgeber.pdf">Ratgeber öffnen</a><a class="btn secondary" href="formeln-ratgeber.pdf" download>Herunterladen</a></div>
@@ -350,9 +350,9 @@ document.addEventListener("DOMContentLoaded", () => {
         run: async (h) => { h.flash(["C1", "C2", "C3", "C5", "C6", "C7"]); await h.wait(900); h.flash(["A4", "B4", "D4", "E4", "F4"]); await h.wait(900); } },
       { say: "Jetzt wird getippt. Was du tippst, steht auch oben in der <strong>Eingabezeile</strong>. Mit <kbd>Enter</kbd> ist es fertig.",
         run: async (h) => { await h.type("A2", "Brezel"); } },
-      { say: "Text steht in der Zelle <strong>links</strong>.",
+      { say: "Text steht in der Zelle am <strong>linken Rand</strong>.",
         run: async (h) => { h.flash(["A2"]); await h.wait(700); } },
-      { say: "Jetzt ein Preis in B2: nur die Zahl, mit <strong>Komma</strong> und ohne €. Zahlen stehen <strong>rechts</strong>. 🎉",
+      { say: "Jetzt ein Preis in B2: nur die Zahl, mit <strong>Komma</strong> und ohne €. Zahlen stehen am <strong>rechten Rand</strong> der Zelle. 🎉",
         run: async (h) => { await h.type("B2", "0,85"); } },
     ],
     onDone: () => Register.done("erklaerung"),
@@ -389,7 +389,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
   /* ---------- 3 · Wo sind die Cent? ---------- */
   const fbDez = document.getElementById("fbDez");
-  let dez = 0;
+  let dez = 0, geschaut = false;
   const calcDez = new MiniCalc(document.getElementById("calcDez"), {
     cols: 2, rows: 2, cells: { A1: "Artikel", B1: "Preis", A2: "Brezel", B2: 0.85 },
     styles: { A1: "head", B1: "head" }, formats: { B2: "dec0" }, select: "A2",
@@ -399,6 +399,7 @@ document.addEventListener("DOMContentLoaded", () => {
     ],
   });
   const setDez = (c, n) => {
+    if (!geschaut) { feedback(fbDez, "Klick zuerst B2 an und schau nach oben in die Eingabezeile. Was steht dort?", "hint"); return; }
     dez = n; c.o.formats.B2 = "dec" + n; c.render(); c.select("B2");
     if (n === 2) Register.done("cent");
     feedback(fbDez, n === 2 ? "✔ Jetzt siehst du die Cent: <strong>0,85</strong>. Für Preise passen 2 Nachkommastellen."
@@ -406,6 +407,7 @@ document.addEventListener("DOMContentLoaded", () => {
       : `Die Zelle zeigt jetzt <strong>${c.tds.B2.textContent}</strong>. Der gespeicherte Wert bleibt immer 0,85.`, n === 2 ? "ok" : "info");
   };
   calcDez.el.querySelector(".mc-grid").addEventListener("click", () => {
+    if (calcDez.sel === "B2") geschaut = true;
     if (calcDez.sel === "B2" && dez === 0) feedback(fbDez, "Siehst du? Oben steht <strong>0,85</strong>, in der Zelle aber <strong>1</strong>. Die Zelle rundet nur die Anzeige. Klick auf „Nachkommastelle hinzufügen“.", "info");
   });
 
@@ -414,15 +416,15 @@ document.addEventListener("DOMContentLoaded", () => {
     { q: "Die Zelle liegt in der 4. Spalte und in der 7. Zeile. Wie heißt sie?",
       options: ["<code>7D</code>", "<code>G4</code>", "<code>D7</code>"], right: 2,
       why: "Erst der Buchstabe der Spalte, dann die Zahl der Zeile.",
-      miss: ["Die Reihenfolge ist vertauscht.", "Du hast Spalte und Zeile vertauscht. Spalten haben Buchstaben, Zeilen haben Zahlen.", null] },
+      miss: ["Die Reihenfolge ist vertauscht: Der Buchstabe kommt zuerst.", "Du hast Spalte und Zeile vertauscht. Spalten haben Buchstaben, Zeilen haben Zahlen.", null] },
     { q: "Du willst den Preis 1,49 € eintippen. Was tippst du?",
       options: ["<code>1,49</code>", "<code>1.49</code>", "<code>1,49 Euro</code>"], right: 0,
       why: "Nur die Zahl mit Komma. Mit Punkt oder mit „Euro“ wird es Text. Das € kommt beim Formatieren dazu.",
       miss: [null, "Der Punkt ist englisch. Im deutschen Calc schreibst du ein Komma.", "Ein Wort in der Zelle macht alles zu Text."] },
     { q: "In einer Zelle steht <code>25</code> ganz <strong>links</strong>. Was heißt das?",
-      options: ["Nichts, Calc rechnet ganz normal damit", "Calc hat sie als Text gespeichert und rechnet nicht damit", "Die Zahl ist zu lang für die Spalte"], right: 1,
+      options: ["Nichts Besonderes, so stehen alle Zahlen", "Calc hat 25 als Text gespeichert", "Die Zahl ist zu lang für die Spalte"], right: 1,
       why: "Zahlen stehen rechts. Steht eine Zahl links, ist sie Text. Neu eintippen hilft.",
-      miss: ["Links oder rechts ist nicht nur Aussehen. Calc zeigt dir damit, was es erkannt hat.", null, "Ist eine Zahl zu lang, zeigt Calc <code>###</code>."] },
+      miss: ["Zahlen stehen rechts. Links oder rechts zeigt dir, was Calc erkannt hat.", null, "Für eine zu lange Zahl zeigt Calc nur <code>###</code>. Hier siehst du aber 25."] },
     { q: "Welche Taste bestätigt und springt nach <strong>rechts</strong>?",
       options: ["<kbd>Tab</kbd>", "<kbd>Enter</kbd>", "<kbd>Leertaste</kbd>"], right: 0,
       why: "Tab geht nach rechts, Enter nach unten.",
@@ -434,16 +436,20 @@ document.addEventListener("DOMContentLoaded", () => {
   const rettung = check.concat([
     { q: "Wo siehst du die Adresse der Zelle, die du gerade angeklickt hast?",
       options: ["Oben links im Namenfeld", "In der Eingabezeile", "Unten am Tabellenreiter"], right: 0,
-      why: "Das Namenfeld oben links zeigt immer die Adresse, z. B. C4." },
+      why: "Das Namenfeld oben links zeigt immer die Adresse, z. B. C4.",
+      miss: [null, "Dort steht, was in der Zelle ist, zum Beispiel Brezel.", "Dort wechselst du das Blatt."] },
     { q: "Du tippst <code>0.85</code> mit Punkt. Was passiert?",
       options: ["Calc speichert es als Text. Es steht links.", "Calc rechnet ganz normal damit.", "Calc zeigt <code>###</code>."], right: 0,
-      why: "Im deutschen Calc schreibst du ein Komma: <code>0,85</code>." },
-    { q: "Wohin gehört die Einheit km/h?",
-      options: ["In die Überschrift: <code>Tempo in km/h</code>", "In jede Zelle hinter die Zahl", "Nirgends, sie ist egal."], right: 0,
-      why: "In den Zellen stehen nur Zahlen. Dann kann Calc damit rechnen." },
+      why: "Im deutschen Calc schreibst du ein Komma: <code>0,85</code>.",
+      miss: [null, "Der Punkt ist englisch. Das deutsche Calc erkennt damit keine Zahl.", "<code>###</code> kommt nur, wenn die Spalte zu schmal für eine Zahl ist."] },
+    { q: "Eine Spalte zeigt das Tempo von Achterbahnen. Wohin schreibst du <strong>km/h</strong>?",
+      options: ["In die Überschrift: <code>Tempo in km/h</code>", "In jede Zelle hinter die Zahl", "In die Zelle unter der letzten Zahl"], right: 0,
+      why: "In den Zellen stehen nur Zahlen. Dann kann Calc damit rechnen.",
+      miss: [null, "So schreibst du es im Heft. In Calc wird <code>95 km/h</code> zu Text.", "Dann steht unter den Zahlen ein Wort. Die Einheit gilt für die ganze Spalte, also gehört sie nach oben."] },
     { q: "Die Zelle zeigt <strong>1</strong>, oben in der Eingabezeile steht <code>0,85</code>. Warum?",
-      options: ["Die Zelle zeigt keine Nachkommastelle. Gespeichert ist 0,85.", "Calc hat falsch gerechnet.", "In der Zelle steht wirklich 1."], right: 0,
-      why: "Die Zelle rundet nur die Anzeige. Mit „Nachkommastelle hinzufügen“ siehst du die Cent." },
+      options: ["Die Zelle rundet nur die Anzeige.", "Calc hat falsch gerechnet.", "Calc hat 1 gespeichert."], right: 0,
+      why: "Gespeichert ist 0,85. Mit „Nachkommastelle hinzufügen“ siehst du die Cent.",
+      miss: [null, "Hier wird nichts gerechnet. Der Preis steht nur anders da.", "Die Eingabezeile zeigt, was gespeichert ist. Dort steht 0,85."] },
   ]);
   // Kurz-Check: zufällige Runden aus allen Fragen (Kurz-Check + Rettungsfragen)
   kurzCheck(document.getElementById("quiz"), rettung, { onDone: () => Register.done("check") });
@@ -483,7 +489,7 @@ document.addEventListener("DOMContentLoaded", () => {
     }
     const kopf = /^höhe\s*(in\s*m(eter)?|\(m\))$/i.test(c.getRaw("C1").trim()) && /^tempo\s*(in\s*km\/h|\(km\/h\))$/i.test(c.getRaw("D1").trim());
     if (done === 2 && kopf) Register.done("einheit");
-    if (done === 2 && kopf) feedback(fbAuf, T("🏆 Aufgeräumt! Jetzt sind Höhe und Tempo echte Zahlen (rechtsbündig). Damit kann Calc rechnen, sortieren und Diagramme zeichnen."), "ok");
+    if (done === 2 && kopf) feedback(fbAuf, T("🏆 Aufgeräumt! Jetzt sind Höhe und Tempo echte Zahlen. Sie stehen rechts. Damit kann Calc rechnen, sortieren und Diagramme zeichnen."), "ok");
     else if (done === 2) feedback(fbAuf, T("Die Zeilen stimmen. <strong>Noch nicht fertig:</strong> Die Einheiten kommen in die Überschrift, also <code>Höhe in m</code> in C1 und <code>Tempo in km/h</code> in D1."), "info");
     else feedback(fbAuf, T(`${done} von 2 Zeilen fertig. Weiter so!`), "info");
   });
