@@ -510,7 +510,7 @@ document.addEventListener("DOMContentLoaded", () => {
       const v = c.get(a);
       if (!/^=(SUMME|SUM)\(/.test(raw)) { feedback(fbSigma, T(`${a}: Nimm die Funktion SUMME, am schnellsten mit dem Σ-Knopf.`), "hint"); return; }
       if (a === "B8" && near(v, want.B8 + 2024)) { feedback(fbSigma, T("Falle 1 zugeschnappt! In B8 ist die <strong>Jahreszahl 2024</strong> mitgezählt. Verbessere den Bereich: Er soll erst beim Januar anfangen."), "hint"); return; }
-      if (a === "C8" && near(v, 66 + 70 + 92)) { feedback(fbSigma, T("Falle 2 zugeschnappt! Calc hat in C8 nur <strong>bis zur Lücke</strong> im März markiert. Verbessere den Bereich: Er soll schon beim Januar anfangen."), "hint"); return; }
+      if (a === "C8" && near(v, 66 + 70 + 92)) { feedback(fbSigma, T("Falle 2 zugeschnappt! Calc markiert von unten nach oben und hört bei der <strong>Lücke im März</strong> auf. In C8 fehlen Januar und Februar. Verbessere den Bereich."), "hint"); return; }
       if (!near(v, want[a])) { feedback(fbSigma, T(`${a}: Prüf den Bereich. Alle sechs Monate, ohne Überschrift.`), "hint"); return; }
       ok++;
     }
