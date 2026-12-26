@@ -66,7 +66,7 @@
 
     const leg = o.type === "bar" && o.legend ? o.legend : "";
     const breit = Math.max(...(o.series || [o]).flatMap((s) => s.values.filter((v) => typeof v === "number")).map((v) => fmt(v).length), 0);
-    const L = o.yTitle && breit > 3 ? 52 + (breit - 3) * 7 : 52, R = leg ? 34 + leg.length * 7.5 : 14, T = o.series ? 58 : 38, B = 44;
+    const L = o.yTitle && breit > 3 ? 52 + (breit - 3) * 7 : 52, R = leg ? 34 + leg.length * 7.5 : 14, T = o.series ? 58 : 46, B = 44;
     if (leg) {   // Legende rechts, wie in Calc
       const lx = W - R + 12, ly = T + 40;
       el("rect", { x: lx, y: ly - 10, width: 12, height: 12, rx: 2, fill: (o.colors && o.colors[0]) || PALETTE[0] }, svg);
