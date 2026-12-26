@@ -199,7 +199,6 @@
  "Ohne $ rutscht C2 beim Ziehen nach C3 – dort steht keine Grenze. Halte sie fest: $C$2.": "Fără <code>$</code>, C2 alunecă la tragere în C3 – acolo nu e nicio limită. Fixeaz-o: <code>$C$2</code>.",
  "Calc kennt diese Funktion nicht (#NAME?). Sie heißt {}.": "Calc nu cunoaște această funcție (#NAME?). Ea se numește <code>{}</code>.",
  "Du kannst eine andere Antwort wählen oder weitergehen.": "Poți alege alt răspuns sau poți merge mai departe.",
- "Fang mit diesen drei an. Mach dort Schritt 2 und 3. Danach mach den Test hier noch einmal.": "Începe cu acestea trei. Fă acolo pașii 2 și 3. Apoi fă din nou testul de aici.",
  "Eine zu große Zahl zeigt Calc als ###.": "Un număr prea mare Calc îl arată ca <code>###</code>.",
  "Der Dann-Teil heißt A5+15. A5 gehört dazu.": "Partea Dann este A5+15. A5 face parte din ea.",
  "4 Kurz-Check 3 Min": "<span class=\"step-no\">4</span> Verificare rapidă <span class=\"chip\">3 min</span>",
@@ -677,5 +676,8 @@
  "Geschafft! Für jede Lektion gibt es 5 Minuten Spielzeit.": "Gata! Pentru fiecare lecție ai <strong>5 minute</strong> de joc.",
  "Super gemacht.": "Foarte bine lucrat.",
  "„Weiter“ erscheint hier, sobald du oben alles gemacht hast.": "„Mai departe” apare aici imediat ce ai făcut totul mai sus.",
- "⏱ ca. 40 Minuten": "⏱ cam 40 de minute"
+ "⏱ ca. 40 Minuten": "⏱ cam 40 de minute",
+ "Fang mit diesen drei an.": "Începe cu acestea trei.",
+ "Ich habe die Übungsprobe gemacht und gespeichert.": "Am făcut testul de exersare și l-am salvat.",
+ "Setz den Haken, wenn du fertig bist. Hast du auch den Kurz-Check geschafft? Dann geht unten das Minispiel auf.": "Bifează când ai terminat. Ai trecut și verificarea rapidă? Atunci se deschide jos minijocul."
 }

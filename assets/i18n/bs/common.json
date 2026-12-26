@@ -199,7 +199,6 @@
  "Ohne $ rutscht C2 beim Ziehen nach C3 – dort steht keine Grenze. Halte sie fest: $C$2.": "Bez <code>$</code> C2 pri povlačenju sklizne u C3 – tamo nema granice. Učvrsti je: <code>$C$2</code>.",
  "Calc kennt diese Funktion nicht (#NAME?). Sie heißt {}.": "Calc ne poznaje ovu funkciju (#NAME?). Ona se zove <code>{}</code>.",
  "Du kannst eine andere Antwort wählen oder weitergehen.": "Možeš izabrati drugi odgovor ili ići dalje.",
- "Fang mit diesen drei an. Mach dort Schritt 2 und 3. Danach mach den Test hier noch einmal.": "Počni sa ove tri. Uradi tamo korake 2 i 3. Onda ponovo uradi test ovdje.",
  "Eine zu große Zahl zeigt Calc als ###.": "Prevelik broj Calc pokazuje kao <code>###</code>.",
  "Der Dann-Teil heißt A5+15. A5 gehört dazu.": "Dio Dann je A5+15. I A5 pripada tome.",
  "4 Kurz-Check 3 Min": "<span class=\"step-no\">4</span> Kratka provjera <span class=\"chip\">3 min</span>",
@@ -677,5 +676,8 @@
  "Geschafft! Für jede Lektion gibt es 5 Minuten Spielzeit.": "Uspio si! Za svaku lekciju imaš <strong>5 minuta</strong> za igru.",
  "Super gemacht.": "Super urađeno.",
  "„Weiter“ erscheint hier, sobald du oben alles gemacht hast.": "„Dalje“ se pojavi ovdje čim gore sve uradiš.",
- "⏱ ca. 40 Minuten": "⏱ oko 40 minuta"
+ "⏱ ca. 40 Minuten": "⏱ oko 40 minuta",
+ "Fang mit diesen drei an.": "Počni sa ove tri.",
+ "Ich habe die Übungsprobe gemacht und gespeichert.": "Uradio/la sam probni test i sačuvao/la ga.",
+ "Setz den Haken, wenn du fertig bist. Hast du auch den Kurz-Check geschafft? Dann geht unten das Minispiel auf.": "Označi kvačicom kad završiš. Jesi li prošao/la i kratku provjeru? Onda se dolje otvara mini-igra."
 }

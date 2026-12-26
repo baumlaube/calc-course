@@ -199,7 +199,6 @@
  "Ohne $ rutscht C2 beim Ziehen nach C3 – dort steht keine Grenze. Halte sie fest: $C$2.": "Không có <code>$</code>, khi kéo C2 sẽ trượt xuống C3 – ở đó không có mức giới hạn. Hãy giữ cố định: <code>$C$2</code>.",
  "Calc kennt diese Funktion nicht (#NAME?). Sie heißt {}.": "Calc không biết hàm này (#NAME?). Hàm này tên là <code>{}</code>.",
  "Du kannst eine andere Antwort wählen oder weitergehen.": "Bạn có thể chọn đáp án khác hoặc đi tiếp.",
- "Fang mit diesen drei an. Mach dort Schritt 2 und 3. Danach mach den Test hier noch einmal.": "Hãy bắt đầu với ba phần này. Làm bước 2 và 3 ở đó. Sau đó làm lại bài kiểm tra ở đây.",
  "Eine zu große Zahl zeigt Calc als ###.": "Số quá lớn thì Calc hiện thành <code>###</code>.",
  "Der Dann-Teil heißt A5+15. A5 gehört dazu.": "Phần Dann là A5+15. A5 cũng thuộc về nó.",
  "4 Kurz-Check 3 Min": "<span class=\"step-no\">4</span> Kiểm tra nhanh <span class=\"chip\">3 phút</span>",
@@ -677,5 +676,8 @@
  "Geschafft! Für jede Lektion gibt es 5 Minuten Spielzeit.": "Xong rồi! Mỗi bài học có <strong>5 phút</strong> chơi.",
  "Super gemacht.": "Làm tốt lắm.",
  "„Weiter“ erscheint hier, sobald du oben alles gemacht hast.": "Nút „Tiếp“ sẽ hiện ra ở đây, ngay khi bạn đã làm xong mọi thứ ở trên.",
- "⏱ ca. 40 Minuten": "⏱ khoảng 40 phút"
+ "⏱ ca. 40 Minuten": "⏱ khoảng 40 phút",
+ "Fang mit diesen drei an.": "Hãy bắt đầu với ba phần này.",
+ "Ich habe die Übungsprobe gemacht und gespeichert.": "Mình đã làm bài kiểm tra thử và đã lưu lại.",
+ "Setz den Haken, wenn du fertig bist. Hast du auch den Kurz-Check geschafft? Dann geht unten das Minispiel auf.": "Làm xong thì đánh dấu. Bạn cũng đã qua bài kiểm tra nhanh chưa? Khi đó trò chơi nhỏ ở dưới sẽ mở."
 }

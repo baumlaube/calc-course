@@ -199,7 +199,6 @@
  "Ohne $ rutscht C2 beim Ziehen nach C3 – dort steht keine Grenze. Halte sie fest: $C$2.": "Sans <code>$</code>, C2 glisse vers C3 quand tu tires – là, il n'y a pas de limite. Fixe-la : <code>$C$2</code>.",
  "Calc kennt diese Funktion nicht (#NAME?). Sie heißt {}.": "Calc ne connaît pas cette fonction (#NAME?). Elle s'appelle <code>{}</code>.",
  "Du kannst eine andere Antwort wählen oder weitergehen.": "Tu peux choisir une autre réponse ou continuer.",
- "Fang mit diesen drei an. Mach dort Schritt 2 und 3. Danach mach den Test hier noch einmal.": "Commence par ces trois-là. Fais-y les étapes 2 et 3. Ensuite, refais le test ici.",
  "Eine zu große Zahl zeigt Calc als ###.": "Calc affiche un nombre trop grand sous la forme <code>###</code>.",
  "Der Dann-Teil heißt A5+15. A5 gehört dazu.": "La partie Dann, c'est A5+15. A5 en fait partie.",
  "4 Kurz-Check 3 Min": "<span class=\"step-no\">4</span> Vérification rapide <span class=\"chip\">3 min</span>",
@@ -677,5 +676,8 @@
  "Geschafft! Für jede Lektion gibt es 5 Minuten Spielzeit.": "Bravo ! Pour chaque leçon, tu as <strong>5 minutes</strong> de jeu.",
  "Super gemacht.": "Super, bien joué.",
  "„Weiter“ erscheint hier, sobald du oben alles gemacht hast.": "« Suivant » apparaît ici dès que tu as tout fait en haut.",
- "⏱ ca. 40 Minuten": "⏱ environ 40 minutes"
+ "⏱ ca. 40 Minuten": "⏱ environ 40 minutes",
+ "Fang mit diesen drei an.": "Commence par ces trois-là.",
+ "Ich habe die Übungsprobe gemacht und gespeichert.": "J'ai fait le contrôle d'entraînement et je l'ai enregistré.",
+ "Setz den Haken, wenn du fertig bist. Hast du auch den Kurz-Check geschafft? Dann geht unten das Minispiel auf.": "Coche quand tu as fini. As-tu aussi réussi le Kurz-Check ? Alors le mini-jeu s'ouvre en bas."
 }
