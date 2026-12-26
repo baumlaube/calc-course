@@ -27,7 +27,7 @@
 <script src="../assets/kurs.js?v=a328b4052c"></script>
 <script src="../assets/minicalc.js?v=a4a6b13063" defer></script>
 <script src="../assets/wdh.js?v=5737ccfce8" defer></script>
-<script src="../assets/minichart.js?v=28363586ed" defer></script>
+<script src="../assets/minichart.js?v=367af3ebe5" defer></script>
 <script src="../assets/register.js?v=a024714ac2" defer></script>
 <script src="../assets/anim.js?v=7348d88fa2" defer></script>
 <script src="../assets/spiel.js?v=fe2328845f" defer></script>
@@ -81,7 +81,7 @@
         <tr><th class="wort" lang="de">der Anteil <small>die Anteile</small></th><td>ein Teil vom Ganzen, z. B. 12 von 48</td></tr>
         <tr><th class="wort" lang="de">der Verlauf</th><td>wie sich etwas mit der Zeit ändert, z. B. die Temperatur</td></tr>
         <tr><th class="wort" lang="de">die Achse <small>die Achsen</small></th><td>die Linie unten und die Linie links am Diagramm</td></tr>
-        <tr><th class="wort" lang="de">beschriften</th><td>dazuschreiben, was man sieht, z. B. °C</td></tr>
+        <tr><th class="wort" lang="de">beschriften</th><td>dazuschreiben, was die Zahlen bedeuten, z. B. °C</td></tr>
         <tr><th class="wort" lang="de">der Titel</th><td>die Überschrift vom Diagramm</td></tr>
         <tr><th class="wort" lang="de">die Legende</th><td>der Kasten neben dem Diagramm: Er erklärt, was jede Farbe bedeutet.</td></tr>
         <tr><th class="wort" lang="de">die Datenbeschriftung</th><td>die Zahl direkt an der Säule oder am Kreisteil</td></tr>
@@ -100,11 +100,11 @@
       <div class="chart-box" id="chart1a"></div>
       <div class="chart-box" id="chart1b" hidden></div>
     </div>
-    <p><strong>Überleg:</strong> Was ist das Problem?</p>
+    <p><strong>Überleg:</strong> Warum hilft Emre dieses Diagramm nicht?</p>
     <div class="choices" id="predict">
-      <button type="button" class="choice" data-v="zahlen">Die Zahlen sind zu groß für ein Diagramm.</button>
-      <button type="button" class="choice" data-v="kreis">Ein Kreis zeigt Teile von einem Ganzen. Die Punkte von sieben Abenden sind aber kein Ganzes.</button>
-      <button type="button" class="choice" data-v="farben">Die Farben sind zu bunt.</button>
+      <button type="button" class="choice" data-v="zahlen">Die Zahlen sind zu groß. Diagramme gehen nur mit kleinen Zahlen.</button>
+      <button type="button" class="choice" data-v="kreis">Ein Kreis zeigt Teile vom Ganzen. Emre will sehen, ob er besser wird.</button>
+      <button type="button" class="choice" data-v="farben">Das Diagramm hat zu viele Farben. Emre soll nur eine Farbe nehmen.</button>
     </div>
     <p class="fb" id="fb1" aria-live="polite"></p>
     <p class="note">🏁 Heute lernst du, welches Diagramm passt: Säule, Kreis oder Linie. Nach den Aufgaben in Calc wartet ein Minispiel auf dich.</p>
@@ -140,8 +140,8 @@
     <ol class="howto">
       <li>Tabelle <strong>mit Überschriften</strong> markieren.</li>
       <li>Menü <strong>Einfügen → Diagramm …</strong></li>
-      <li>Diagrammtyp wählen → <strong>Weiter</strong>.</li>
-      <li>Bei „Diagrammelemente“ einen Titel eintippen → <strong>Fertigstellen</strong>.</li>
+      <li>Diagrammtyp wählen. Dann links auf den Eintrag <strong>„4. Diagrammelemente“</strong> klicken.</li>
+      <li>Einen Titel eintippen. Bei „Y-Achse“ (die Linie links) schreibst du, was die Zahlen bedeuten, z. B. Punkte. Zum Schluss auf <strong>Fertigstellen</strong> klicken.</li>
     </ol>
     <p class="note">Später ändern: Doppelklick auf das Diagramm.</p>
 
@@ -150,7 +150,7 @@
   <!-- 3 · Ausprobieren -->
   <section class="card" id="ausprobieren" data-tab="Ausprobieren" data-wait>
     <h2><span class="step-no">3</span> Selbst ausprobieren <span class="chip">5 Min</span></h2>
-    <p class="lead">Umfrage in der 8b: Wie kommst du zur Schule? Probier alle drei Diagrammarten aus. Welche passen, welche nicht?</p>
+    <p class="lead">Umfrage in der 8b: Welche Musik hörst du am liebsten? Jedes Kind hat eine Antwort gegeben. Klick nacheinander auf Säule, Kreis und Linie. Welche passen zur Umfrage, welche nicht? Ändere danach eine gelbe Zahl.</p>
     <div id="calc2"></div>
     <div class="seg" id="types2">
       <button type="button" class="btn secondary" data-t="bar">Säule</button>
@@ -282,7 +282,7 @@
     <ul>
       <li><strong>Säule</strong> vergleicht · <strong>Kreis</strong> zeigt Anteile vom Ganzen · <strong>Linie</strong> zeigt einen Verlauf über die Zeit.</li>
       <li>Erstellen: Tabelle mit Überschriften markieren → <strong>Einfügen → Diagramm …</strong></li>
-      <li>Jedes Diagramm braucht einen <strong>Titel</strong>. Achsen bekommen eine Beschriftung (z. B. °C).</li>
+      <li>Jedes Diagramm braucht einen <strong>Titel</strong>. Bei Säule und Linie beschriftest du auch die Achse links (z. B. °C).</li>
       <li>Ändern sich die Zahlen in der Tabelle, ändert sich das Diagramm mit.</li>
     </ul>
     <div class="btn-row"><button class="btn secondary" type="button" onclick="window.print()">🖨 Merke drucken</button></div>
@@ -323,9 +323,9 @@ document.addEventListener("DOMContentLoaded", () => {
     const box = document.getElementById("chart1b");
     box.hidden = false;
     C.render(box, { type: "line", title: T("Emres Punkte – besser so"), labels: tage, values: punkte, yTitle: T("Punkte") });
-    feedback(fb1, (b.dataset.v === "kreis" ? T("✔ Genau!") + " " : "") +
-      T("Was sollen „11 % Montag“ bedeuten? Emres Punkte ändern sich von Abend zu Abend. Das ist ein <strong>Verlauf</strong>, und dafür passt eine <strong>Linie</strong>.") + " " +
-      T("Rechts siehst du sofort: Emre wird fast jeden Abend besser."), b.dataset.v === "kreis" ? "ok" : "hint");
+    feedback(fb1, { kreis: T("✔ Genau!"), zahlen: T("Große Zahlen sind kein Problem."), farben: T("Die Farben stören nicht.") }[b.dataset.v] + " " +
+      T("Beim Montag steht 11 %. Das heißt: 11 % von allen Punkten der Woche. Das hilft Emre nicht. Seine Punkte ändern sich von Abend zu Abend. Das ist ein <strong>Verlauf</strong>, und dafür passt eine <strong>Linie</strong>.") + " " +
+      T("Das Diagramm mit der Linie zeigt sofort: Emre wird fast jeden Abend besser."), b.dataset.v === "kreis" ? "ok" : "hint");
     Register.done("problem");
   });
 
@@ -351,7 +351,7 @@ document.addEventListener("DOMContentLoaded", () => {
         run: async (h) => { animChart.innerHTML = ""; bereich(h, true); await h.wait(900); } },
       { say: "<strong>Einfügen → Diagramm …</strong> Zuerst probiert er eine <strong>Säule</strong>. Säulen vergleichen: Am Sonntag hat er die meisten Punkte.",
         run: async (h) => { zeichne(h, "bar"); await h.wait(600); } },
-      { say: "Jetzt ein <strong>Kreis</strong>. Ein Kreis zeigt Anteile von einem Ganzen. Aber die Punkte von sieben Abenden ergeben kein Ganzes. ✘",
+      { say: "Jetzt ein <strong>Kreis</strong>. Ein Kreis zeigt Anteile von einem Ganzen. Aber Emre will keine Anteile wissen. Er will sehen, ob er besser wird. ✘",
         run: async (h) => { zeichne(h, "pie"); await h.wait(600); } },
       { say: "Eine <strong>Linie</strong> zeigt einen Verlauf über die Zeit. Jetzt sieht Emre auf einen Blick: Er wird besser! ✔",
         run: async (h) => { zeichne(h, "line"); await h.wait(600); } },
@@ -373,20 +373,39 @@ document.addEventListener("DOMContentLoaded", () => {
   let fertig = false;
   const calc2 = new MiniCalc(document.getElementById("calc2"), {
     cols: 2, rows: 6,
-    cells: { A1: "Schulweg", B1: "Anzahl", A2: "Bus", B2: 9, A3: "Fahrrad", B3: 7, A4: "zu Fuß", B4: 5, A5: "Auto", B5: 3, A6: "Zug", B6: 2 },
+    cells: { A1: "Musik", B1: "Anzahl", A2: "Rap", B2: 8, A3: "Pop", B3: 10, A4: "Rock", B4: 4, A5: "Techno", B5: 3, A6: "Metal", B6: 1 },
     styles: { A1: "head", B1: "head" },
     editable: ["B2", "B3", "B4", "B5", "B6"], select: "B2",
   });
   const draw = () => {
     if (!type) return;
     const rows = [2, 3, 4, 5, 6];
-    C.render(chart2, { type, title: T("Wie kommst du zur Schule?"), labels: rows.map((r) => calc2.get("A" + r)),
+    C.render(chart2, { type, title: T("Welche Musik hörst du am liebsten?"), labels: rows.map((r) => calc2.get("A" + r)),
       values: rows.map((r) => Number(calc2.get("B" + r)) || 0), yTitle: T("Anzahl") });
   };
   const msg = {
-    bar: "<strong>Säule</strong> passt: Du kannst die Schulwege gut miteinander vergleichen.",
+    bar: "<strong>Säule</strong> passt: Du siehst sofort, welche Musik die meisten Stimmen hat.",
     pie: "<strong>Kreis</strong> passt auch: Alle Kinder zusammen sind das Ganze. Jedes Stück zeigt einen Anteil davon.",
-    line: "<strong>Linie</strong> passt nicht. Eine Linie verbindet Punkte und zeigt einen Verlauf. Aber zwischen „Bus“ und „Fahrrad“ verläuft nichts!",
+    line: "<strong>Linie</strong> passt nicht. Eine Linie verbindet Punkte und zeigt einen Verlauf. Aber zwischen „Rap“ und „Pop“ verläuft nichts!",
+  };
+  const zellen = ["B2", "B3", "B4", "B5", "B6"];
+  const anfang = zellen.map((x) => calc2.get(x));
+  // Fertig: alle drei Arten angesehen und eine Zahl geändert – die Reihenfolge ist egal
+  const melde = (nachAenderung) => {
+    const text = zellen.find((x) => { const v = calc2.get(x); return v !== null && typeof v !== "number"; });
+    if (text) { feedback(fb2, `In ${text} steht Text. Das Diagramm kann nur Zahlen zeichnen. Tippe eine Zahl.`, "hint"); return; }
+    const falsch = zellen.find((x) => { const v = Number(calc2.get(x)); return v < 0 || v > 30 || v % 1 !== 0; });
+    if (falsch) { feedback(fb2, `Schau auf ${falsch}: So viele Kinder kann es in einer Klasse nicht geben. Tippe eine ganze Zahl von 0 bis 30.`, "hint"); return; }
+    if (!type) return;
+    const all = tried.size === 3;
+    const anders = zellen.some((x, i) => calc2.get(x) !== anfang[i]);
+    const neu = T("🎉 Das Diagramm hat sich sofort angepasst. So ist es in Calc auch: Tabelle ändern, Diagramm zieht mit.");
+    if (all && anders && !fertig) { fertig = true; Register.done("ausprobieren"); feedback(fb2, (nachAenderung ? "" : T(msg[type]) + "<br>") + neu, type === "line" && !nachAenderung ? "hint" : "ok"); return; }
+    if (fertig) { feedback(fb2, nachAenderung ? neu : T(msg[type]), type === "line" && !nachAenderung ? "hint" : "ok"); return; }
+    if (nachAenderung && !anders) { feedback(fb2, "Die Zahlen sind noch dieselben. Tippe eine andere Zahl.", "info"); return; }
+    feedback(fb2, (nachAenderung ? T("Das Diagramm hat sich sofort angepasst.") : T(msg[type])) + "<br>" +
+      (all ? T("<strong>Noch nicht fertig:</strong> Ändere eine Zahl in der Tabelle. Was macht das Diagramm?")
+        : T("<strong>Noch nicht fertig:</strong> Probier alle drei Diagrammarten aus.")), type === "line" && !nachAenderung ? "hint" : "info");
   };
   document.getElementById("types2").addEventListener("click", (ev) => {
     const b = ev.target.closest("button[data-t]");
@@ -395,27 +414,11 @@ document.addEventListener("DOMContentLoaded", () => {
     document.querySelectorAll("#types2 button").forEach((x) => x.classList.toggle("on", x === b));
     tried.add(type);
     draw();
-    const all = tried.has("bar") && tried.has("pie") && tried.has("line");
-    if (fertig) { feedback(fb2, msg[type], type === "line" ? "hint" : "ok"); return; }
-    feedback(fb2, T(msg[type]) + "<br>" + (all ? T("<strong>Noch nicht fertig:</strong> Ändere eine Zahl in der Tabelle. Was macht das Diagramm?")
-      : T("<strong>Noch nicht fertig:</strong> Probier alle drei Diagrammarten aus.")), type === "line" ? "hint" : "info");
+    melde(false);
   });
-  const werte = () => JSON.stringify(["B2", "B3", "B4", "B5", "B6"].map((x) => calc2.get(x)));
-  let vorher = werte();
   calc2.on((c, src) => {
-    if (src === "reset") { vorher = werte(); return; }
     draw();
-    const text = ["B2", "B3", "B4", "B5", "B6"].find((x) => { const v = c.get(x); return v !== null && typeof v !== "number"; });
-    if (text) { feedback(fb2, `In ${text} steht Text. Das Diagramm kann nur Zahlen zeichnen. Tippe eine Zahl.`, "hint"); return; }
-    const gleich = werte() === vorher;
-    vorher = werte();
-    if (!type) return;
-    if (gleich) { feedback(fb2, "Die Zahlen sind noch dieselben. Tippe eine andere Zahl.", "info"); return; }
-    const all = tried.has("bar") && tried.has("pie") && tried.has("line");
-    if (!all) { feedback(fb2, "Das Diagramm hat sich sofort angepasst. <strong>Noch nicht fertig:</strong> Probier alle drei Diagrammarten aus.", "info"); return; }
-    feedback(fb2, "🎉 Das Diagramm hat sich sofort angepasst. So ist es in Calc auch: Tabelle ändern, Diagramm zieht mit.", "ok");
-    fertig = true;
-    Register.done("ausprobieren");
+    if (src !== "reset") melde(true);
   });
 
   /* ---------- 4 · Quiz ---------- */
@@ -423,19 +426,19 @@ document.addEventListener("DOMContentLoaded", () => {
     { q: "Du misst 6 Wochen lang, wie groß deine Pflanze ist. Welches Diagramm passt?",
       options: ["Kreis", "Linie", "gar keins"], right: 1,
       why: "Die Größe ändert sich über die Zeit. Das ist ein Verlauf, also eine Linie.",
-      miss: ["Ein Kreis zeigt Teile von einem Ganzen. Die Größen der Pflanze ergeben kein Ganzes.", null, "Ein Diagramm zeigt hier auf einen Blick, wie schnell die Pflanze wächst."] },
+      miss: ["Ein Kreis zeigt Teile von einem Ganzen. Die Größen der Pflanze ergeben kein Ganzes.", null, "Doch, ein Diagramm passt gut. Überleg: Die Größe ändert sich von Woche zu Woche. Welches Diagramm zeigt einen Verlauf?"] },
     { q: "Welches Diagramm zeigt, wie viele in der Klasse ein Haustier haben und wie viele nicht?",
       options: ["Kreis", "Linie", "gar keins"], right: 0,
       why: "Ja und Nein ergeben zusammen die ganze Klasse. Anteile vom Ganzen zeigt der Kreis.",
       miss: [null, "Eine Linie zeigt einen Verlauf über die Zeit. Hier gibt es keine Zeit.", "Mit einem Kreis sieht man sofort, ob es mehr oder weniger als die Hälfte ist."] },
     { q: "Wie startest du in Calc ein Diagramm?",
-      options: ["Format → Diagramm", "Ansicht → Diagramm", "Einfügen → Diagramm …"], right: 2,
+      options: ["Format → Diagramm …", "Ansicht → Diagramm …", "Einfügen → Diagramm …"], right: 2,
       why: "Ein Diagramm ist etwas Neues. Neues holst du über Einfügen → Diagramm …",
       miss: ["Ein Diagramm ist etwas Neues. Neues holst du über Einfügen.", "Ein Diagramm ist etwas Neues. Neues holst du über Einfügen.", null] },
     { q: "Was markierst du, bevor du ein Diagramm erstellst?",
-      options: ["Die Tabelle mit den Überschriften", "Nur die Zahlen", "Gar nichts"], right: 0,
-      why: "Aus den Überschriften macht Calc die Beschriftungen, z. B. Bus, Fahrrad …",
-      miss: [null, "Ohne Überschriften fehlen im Diagramm die Beschriftungen.", "Dann muss Calc raten, welche Daten du meinst. Das geht oft schief."] },
+      options: ["Die Tabelle mit den Überschriften", "Nur die Spalte mit den Zahlen", "Gar nichts, Calc findet alles allein"], right: 0,
+      why: "Calc braucht die Zahlen und die Wörter dazu. Sonst weiß man nicht, welche Säule was bedeutet.",
+      miss: [null, "Dann steht unter den Säulen nur 1, 2, 3 … Niemand weiß, was sie bedeuten.", "Manchmal findet Calc die Tabelle allein. Sicher klappt es nur, wenn du sie markierst."] },
   ];
 
   /* ---------- ★ · Minispiel als Belohnung ---------- */
@@ -443,16 +446,20 @@ document.addEventListener("DOMContentLoaded", () => {
   const rettung = check.concat([
     { q: "Emre will sehen, ob er von Abend zu Abend besser wird. Welches Diagramm passt?",
       options: ["Linie", "Kreis", "gar keins"], right: 0,
-      why: "Die Punkte ändern sich über die Zeit. Einen Verlauf zeigt die Linie." },
+      why: "Die Punkte ändern sich über die Zeit. Einen Verlauf zeigt die Linie.",
+      miss: [null, "Ein Kreis zeigt Anteile. Ob Emre besser wird, sieht man daran nicht.", "Doch, ein Diagramm hilft hier: Man sieht auf einen Blick, ob es nach oben geht."] },
     { q: "Was zeigt ein Kreisdiagramm?",
       options: ["Anteile von einem Ganzen", "einen Verlauf über die Zeit", "nur ganze Zahlen"], right: 0,
-      why: "Alle Stücke zusammen sind das Ganze, zum Beispiel die ganze Klasse." },
+      why: "Alle Stücke zusammen sind das Ganze, zum Beispiel die ganze Klasse.",
+      miss: [null, "Einen Verlauf über die Zeit zeigt die Linie.", "Ein Kreis geht auch mit Kommazahlen. Wichtig ist: Alle Stücke gehören zusammen."] },
     { q: "Welche Schulfächer mag die Klasse am liebsten? Du willst die Stimmen vergleichen. Was passt gut?",
       options: ["Säule", "Linie", "gar keins"], right: 0,
-      why: "Säulen vergleichen Werte nebeneinander. Zwischen Mathe und Sport gibt es keinen Verlauf." },
+      why: "Säulen vergleichen Werte nebeneinander. Zwischen Mathe und Sport gibt es keinen Verlauf.",
+      miss: [null, "Eine Linie zeigt einen Verlauf über die Zeit. Mathe und Sport sind keine Zeitpunkte.", "Doch, Stimmen kann man gut zeichnen. Überleg: Womit vergleicht man Werte?"] },
     { q: "Du änderst eine Zahl in der Tabelle. Was passiert mit dem Diagramm?",
       options: ["Es ändert sich mit.", "Nichts – du musst es neu machen.", "Es wird gelöscht."], right: 0,
-      why: "Das Diagramm holt seine Zahlen aus der Tabelle. Tabelle ändern – Diagramm zieht mit." },
+      why: "Das Diagramm holt seine Zahlen aus der Tabelle. Tabelle ändern – Diagramm zieht mit.",
+      miss: [null, "Das Diagramm holt seine Zahlen aus der Tabelle. Du musst nichts neu machen.", "Das Diagramm bleibt da. Es holt seine Zahlen aus der Tabelle."] },
   ]);
   // Kurz-Check: zufällige Runden aus allen Fragen (Kurz-Check + Rettungsfragen)
   kurzCheck(document.getElementById("quiz"), rettung, { onDone: () => Register.done("check") });
