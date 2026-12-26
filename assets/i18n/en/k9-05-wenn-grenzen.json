@@ -90,7 +90,7 @@
  "Klick C5 an, danach C6. Lies jedes Mal, wie Calc rechnet.": "<strong>Click C5, then C6.</strong> Each time, read how Calc calculates.",
  "Überleg: Das Kino ändert die Grenze in B1 von 14 auf 16. Tom ist 15. Was zahlt er dann?": "<strong>Think:</strong> The cinema changes the limit in B1 from 14 to <strong>16</strong>. Tom is 15. How much does he pay then?",
  "9 €, so wie vorher": "9 €, the same as before",
- "Das geht erst, wenn man die Formel ändert.": "That only works once you change the formula.",
+ "Der Preis ändert sich erst, wenn man die Formel ändert.": "That only works once you change the formula.",
  "📋 Spicker: Vergleichszeichen": "📋 Cheat sheet: comparison signs",
  "Ist der Akku unter der Grenze in B1, soll in Spalte C laden! stehen (mit Ausrufezeichen), sonst ok. Schreib die Formel in C3. Zieh sie dann nach unten bis C6.": "If the battery is under the limit in B1, column C should show <strong>laden!</strong> (charge!) – with an exclamation mark – otherwise <strong>ok</strong>. Write the formula in C3. Then drag it down to C6.",
  "Sag zuerst den Satz: Wenn …, dann …, sonst … Danach baust du die Formel: =WENN(Frage;Dann;Sonst)": "First say the sentence: <strong>If</strong> …, <strong>then</strong> …, <strong>else</strong> … Then build the formula: <code>=WENN(Frage;Dann;Sonst)</code> (question; then; else)",

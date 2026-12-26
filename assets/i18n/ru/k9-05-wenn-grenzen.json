@@ -90,7 +90,7 @@
  "Klick C5 an, danach C6. Lies jedes Mal, wie Calc rechnet.": "<strong>Щёлкни по C5, потом по C6.</strong> Каждый раз читай, как считает Calc.",
  "Überleg: Das Kino ändert die Grenze in B1 von 14 auf 16. Tom ist 15. Was zahlt er dann?": "<strong>Подумай:</strong> Кинотеатр меняет границу в B1 с 14 на <strong>16</strong>. Тому 15 лет. Сколько он тогда заплатит?",
  "9 €, so wie vorher": "9 €, как и раньше",
- "Das geht erst, wenn man die Formel ändert.": "Это сработает, только если изменить формулу.",
+ "Der Preis ändert sich erst, wenn man die Formel ändert.": "Это сработает, только если изменить формулу.",
  "📋 Spicker: Vergleichszeichen": "📋 Шпаргалка: знаки сравнения",
  "Ist der Akku unter der Grenze in B1, soll in Spalte C laden! stehen (mit Ausrufezeichen), sonst ok. Schreib die Formel in C3. Zieh sie dann nach unten bis C6.": "Если заряд ниже границы в B1, в столбце C должно стоять <strong>laden!</strong> (зарядить!) – с восклицательным знаком, иначе <strong>ok</strong>. Напиши формулу в C3. Потом протяни её вниз до C6.",
  "Sag zuerst den Satz: Wenn …, dann …, sonst … Danach baust du die Formel: =WENN(Frage;Dann;Sonst)": "Сначала скажи предложение: <strong>Если</strong> …, <strong>тогда</strong> …, <strong>иначе</strong> … Потом построй формулу: <code>=WENN(Frage;Dann;Sonst)</code> (вопрос; тогда; иначе)",
