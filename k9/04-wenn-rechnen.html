@@ -340,7 +340,7 @@ document.addEventListener("DOMContentLoaded", () => {
     gesehen.add(r);
     if (gesehen.size === 2) document.getElementById("bspFrage").hidden = false;   // B2 und B3 angeschaut → Vorhersage auf der Grenze
     const f = (x) => c.format("B2", x);
-    feedback(fbBsp, `<code class="long">=WENN(A${r}&lt;29;A${r}+4,95;A${r})</code><br>` + (w < 29
+    feedback(fbBsp, '<code class="long">' + c.getRaw("B" + r).replace(/</g, "&lt;") + "</code><br>" + (w < 29
       ? T(`Frage: Ist ${f(w)} unter 29 €? <strong>Ja</strong> → Dann-Teil: A${r}+4,95 = ${f(w)} + 4,95 € = <strong>${f(w + 4.95)}</strong>`)
       : T(`Frage: Ist ${f(w)} unter 29 €? <strong>Nein</strong> → Sonst-Teil: A${r} = <strong>${f(w)}</strong> (der Versand kostet nichts)`)), "info");
   };
@@ -398,8 +398,8 @@ document.addEventListener("DOMContentLoaded", () => {
   const check = [
     { q: "In A5 stehen 34,90 €. Was zeigt <code>=WENN(A5&gt;=29;0;4,95)</code>?",
       options: ["Ja", "0", "4,95"], right: 1,
-      why: "34,90 € ist mindestens 29 €. Die Frage stimmt, also kommt der Dann-Teil: 0.",
-      miss: ["WENN zeigt, was im Dann-Teil steht. Hier ist das 0, nicht Ja.", null, "4,95 ist der Sonst-Teil. Er kommt nur, wenn die Frage nicht stimmt."] },
+      why: "34,90 € ist mindestens 29 €. Die Antwort auf die Frage ist Ja, also kommt der Dann-Teil: 0.",
+      miss: ["WENN zeigt, was im Dann-Teil steht. Hier ist das 0, nicht Ja.", null, "4,95 ist der Sonst-Teil. Er kommt nur, wenn die Antwort auf die Frage Nein ist."] },
     { q: "Der Versand kostet ab 29 € nichts, sonst 4,95 €. Calc soll damit weiterrechnen. Was ist an <code>=WENN(A5&gt;=29;\"0\";\"4,95\")</code> falsch?",
       options: ["Vor A5 fehlt ein Dollarzeichen", "Statt &gt;= muss dort &gt; stehen", "0 und 4,95 sind hier Text"], right: 2,
       why: "In Anführungszeichen ist alles Text, auch \"4,95\". Zahlen schreibst du ohne.",

@@ -380,7 +380,7 @@ document.addEventListener("DOMContentLoaded", () => {
     { q: "In A5 stehen 3 €. Was zeigt <code>=WENN(A5&lt;5;A5+15;A5)</code>?",
       options: ["3 €", "15 €", "18 €"], right: 2,
       why: "3 ist kleiner als 5 → Dann-Teil: 3 + 15 = 18.",
-      miss: ["3 € wäre der Sonst-Teil. Aber 3 ist kleiner als 5, die Frage stimmt.", "Der Dann-Teil heißt A5+15. A5 gehört dazu.", null] },
+      miss: ["3 € wäre der Sonst-Teil. Aber 3 ist kleiner als 5, die Antwort auf die Frage ist Ja.", "Der Dann-Teil heißt A5+15. A5 gehört dazu.", null] },
     { q: "Warum schreibt man die Grenze in eine eigene Zelle mit <code>$</code>?",
       options: ["Damit man sie an einer Stelle für alle Formeln ändern kann", "Weil WENN sonst nicht geht", "Damit die Zelle blau wird"], right: 0,
       why: "Eine Zelle ändern – alles rechnet neu. Das $ hält den Bezug beim Ausfüllen fest.",

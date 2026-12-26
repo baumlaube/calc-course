@@ -505,7 +505,7 @@ document.addEventListener("DOMContentLoaded", () => {
     { q: "In B5 steht 10. Was zeigt <code>=WENN(B5&gt;10;\"viel\";\"wenig\")</code>?",
       options: ["viel", "wenig", "eine Fehlermeldung"], right: 1,
       why: "10 ist nicht größer als 10. Die Prüfung stimmt nicht, also kommt der Sonst-Teil.",
-      miss: ["Bei <code>&gt;</code> gehört die Grenze nicht dazu.", null, "Die Formel ist richtig geschrieben. Calc prüft nur, ob die Frage stimmt."] },
+      miss: ["Bei <code>&gt;</code> gehört die Grenze nicht dazu.", null, "Die Formel ist richtig geschrieben. Calc prüft nur, ob die Antwort auf die Frage Ja ist."] },
     { q: "Welche Prüfung passt zu „ab 18 Jahren“?",
       options: ["<code>B5&gt;=18</code>", "<code>B5&gt;18</code>", "<code>B5=18</code>"], right: 0,
       why: "„Ab 18“ heißt: 18 zählt schon mit. Darum mindestens: >=.",
