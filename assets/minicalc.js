@@ -783,6 +783,8 @@
       if (!this.editable.has(this.sel)) return;
       let v = this.input.value.trim();
       if (v.startsWith("=")) v = fixFormula(v);
+      // Wie Calc 24.2 (nachgemessen): Hat die Zelle schon das %-Format, wird aus getippten 40 gleich „40%“.
+      else if (this.numRe.test(v) && /^pct/.test(this.o.formats[this.sel] || this.o.formats[this.sel[0]] || "")) v += " %";
       if (this.numRe.test(v)) v = this.toNum(v);
       this.raw[this.sel] = v;
       this.render();

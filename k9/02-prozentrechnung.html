@@ -22,10 +22,12 @@
 <link rel="icon" href="../favicon.ico" sizes="any">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/bausteine.css?v=1f42610f18">
 <link rel="stylesheet" href="../assets/kurs.css?v=7da50f7d07">
 <script src="../assets/i18n.js?v=86a573a20b" data-page="k9-02-prozentrechnung" data-langs="de,en,uk,ar,ru,tr,fa,ro,sq,pl,vi,fr,es,bs"></script>
 <script src="../assets/kurs.js?v=a328b4052c"></script>
-<script src="../assets/minicalc.js?v=a4a6b13063" defer></script>
+<script src="../assets/bausteine.js?v=0591025c46"></script>
+<script src="../assets/minicalc.js?v=9fd3e8f4d0" defer></script>
 <script src="../assets/register.js?v=a024714ac2" defer></script>
 <script src="../assets/anim.js?v=7348d88fa2" defer></script>
 <script src="../assets/spiel.js?v=fe2328845f" defer></script>
@@ -33,6 +35,12 @@
 <script src="../assets/spiel-sudoku.js?v=67fb0d6351" defer></script>
 <script src="../assets/spiel-verschmelzen.js?v=6cbed176fa" defer></script>
 <script src="../assets/wdh.js?v=27e5acf105" defer></script>
+<style>
+  /* Handy: Tabellen ohne seitliches Schieben */
+  @media (max-width: 520px) {
+    #lernen .mc th, #lernen .mc td, #bildBsp th, #bildBsp td { padding-left: 3px; padding-right: 3px; font-size: 13px; }
+  }
+</style>
 </head>
 <body>
 
@@ -64,7 +72,7 @@
     <div class="meta">
       <span class="chip">Klasse 9 · Baustein 2</span>
       <span class="chip">⏱ ca. 37 Minuten</span>
-      <span class="chip">Vorwissen: Prozente aus Mathe, $-Anker</span>
+      <span class="chip">Vorwissen: Prozente aus Mathe, $-Zeichen</span>
     </div>
   </section>
 
@@ -79,7 +87,7 @@
         <tr><th class="wort" lang="de">der Rabatt <small>die Rabatte</small></th><td>der Preis wird kleiner, z. B. 20 % weniger</td></tr>
         <tr><th class="wort" lang="de">der Anteil <small>die Anteile</small></th><td>ein Teil vom Ganzen, z. B. 12 von 48</td></tr>
         <tr><th class="wort" lang="de">das Ganze</th><td>alles zusammen. Das sind 100 %.</td></tr>
-        <tr><th class="wort" lang="de">die Mehrwertsteuer</th><td>Geld für den Staat. Es kommt auf den Preis oben drauf.</td></tr>
+        <tr><th class="wort" lang="de">die Mehrwertsteuer</th><td>Geld für den Staat. Es kommt zum Netto-Preis dazu.</td></tr>
         <tr><th class="wort" lang="de">netto · brutto</th><td>netto: der Preis ohne Steuer · brutto: der Preis mit Steuer</td></tr>
       </tbody>
     </table>
@@ -93,7 +101,7 @@
     <p class="lead">👟 Sale im Sportladen: Alles <strong>20 %</strong> billiger! Aus Mathe kennst du: 20 % von 50 € = 50 € · 20 : 100 = 10 €. Die Kasse rechnet mit Calc. In B2 steht der Rabatt. Du musst nichts eintippen.</p>
     <div class="bild-wrap" id="bild1"></div>
     <div id="calc1" hidden></div>
-    <p><strong>Überleg:</strong> Welche Zahl steht für Calc wirklich in B2?</p>
+    <p><strong>Überleg:</strong> Welche Zahl speichert Calc in B2?</p>
     <div class="choices" id="predict">
       <button type="button" class="choice" data-v="20">20</button>
       <button type="button" class="choice" data-v="0.2">0,2</button>
@@ -118,35 +126,36 @@
 
   </section>
 
-  <!-- 3 · Beispiel -->
-  <section class="card" id="beispiel" data-tab="Beispiel" data-wait>
-    <h2><span class="step-no">3</span> Beispiel: Rabatt <span class="chip">2 Min</span></h2>
-    <div id="calcBsp"></div>
-    <p><strong>Klick C5 und D5 an.</strong> Hier unter der Tabelle steht dann, was Calc rechnet.</p>
-    <p class="fb" id="fbBsp" aria-live="polite"></p>
+  <!-- 3 · Vorhersagen: erst selbst rechnen, dann vergleichen -->
+  <section class="card" id="beispiel" data-tab="Vorhersage" data-wait>
+    <h2><span class="step-no">3</span> Was wird Calc zeigen? <span class="chip">3 Min</span></h2>
+    <p class="lead">Neuer Artikel, neuer Rabatt. In C5 und D5 siehst du die Formeln. Rechne im Kopf aus, was Calc dort zeigt.</p>
+    <div class="bild-wrap" id="bildBsp"></div>
+    <div id="vorher"></div>
   </section>
 
   <!-- 3 · %-Knopf -->
   <section class="card" id="pct" data-tab="%-Knopf" data-wait>
     <h2><span class="step-no">4</span> Anteil und der %-Knopf <span class="chip">3 Min</span></h2>
+    <p class="lead">10 von 25 Kindern fahren mit dem Bus. Wie viel Prozent sind das? In C2 steht schon die Formel: Teil geteilt durch das Ganze.</p>
     <div id="calcPct"></div>
-    <p><strong>Klick auf % Als Prozent formatieren.</strong> In Calc: Symbolleiste <strong>%</strong> oder <kbd>Strg</kbd> + <kbd>Umschalt</kbd> + <kbd>5</kbd>.</p>
     <p class="fb" id="fbPct" aria-live="polite"></p>
+    <p class="note">In LibreOffice Calc klickst du in der Symbolleiste auf <strong>%</strong> oder drückst <kbd>Strg</kbd> + <kbd>Umschalt</kbd> + <kbd>5</kbd>. Die Zelle zeigt dann 40,00 %. Das ist dieselbe Zahl wie 40 %.</p>
   </section>
 
   <!-- 3 · Ausprobieren -->
   <section class="card" id="ausprobieren" data-tab="Sale-Labor" data-wait>
-    <h2><span class="step-no">5</span> Sale-Labor <span class="chip">5 Min</span></h2>
+    <h2><span class="step-no">5</span> Sale-Labor <span class="chip">4 Min</span></h2>
+    <p class="lead">Sale im Elektroladen, alles <strong>30 %</strong> billiger! Schreib in <strong>C4</strong> den Rabatt in € und in <strong>D4</strong> den neuen Preis. Dann markier C4 und D4 zusammen und zieh beide am Ausfüllkästchen nach unten bis Zeile 6.</p>
     <div id="calc2"></div>
-    <p class="lead">Alles 20 % billiger! Schreib in <strong>C5</strong> den Rabatt in € und in <strong>D5</strong> den neuen Preis. Dann markier C5 und D5 zusammen und zieh beide am Ausfüllkästchen nach unten bis Zeile 7.</p>
     <p class="fb" id="fb2" aria-live="polite"></p>
     <details class="spicker" open>
-      <summary><span class="t">📋 Spicker: So rechnest du mit Prozent</span></summary>
+      <summary><span class="t">📋 Spicker: So war es bei der Jacke</span></summary>
       <ul>
-        <li><strong>20 % ist für Calc die Zahl 0,2.</strong> Prozente immer mit %-Zeichen eintippen: <code>20%</code></li>
-        <li><strong>Schritt 1 – Rabatt in € (C5):</strong> Preis mal Prozentsatz: <code>=B5*$B$2</code>. Kein <code>/100</code>.</li>
-        <li><strong>Schritt 2 – neuer Preis (D5):</strong> Preis minus Rabatt: <code>=B5-C5</code></li>
-        <li>Das <code>$</code> hält B2 fest, wenn du nach unten ziehst.</li>
+        <li>Dort stand der Rabatt in B2 und der Preis in B5. <strong>Hier stehen sie in anderen Zellen!</strong></li>
+        <li><strong>Schritt 1 – Rabatt in €:</strong> Preis mal Prozentsatz, <code>=B5*$B$2</code>. Kein <code>/100</code>.</li>
+        <li><strong>Schritt 2 – neuer Preis:</strong> Preis minus Rabatt, <code>=B5-C5</code></li>
+        <li>Das <code>$</code> hält die Zelle mit dem Rabatt fest, wenn du nach unten ziehst.</li>
       </ul>
     </details>
   </section>
@@ -281,8 +290,8 @@ document.addEventListener("DOMContentLoaded", () => {
     calc1.set("C2", "=B2");
     calc1.select("C2");
     feedback(fb1, (b.dataset.v === "0.2" ? T("✔ Genau!") + " " : "") +
-      T("C2 zeigt dieselbe Zahl ohne %-Format: <strong>0,2</strong>. Das %-Format zeigt die Zahl nur mal 100 an und hängt ein % an.") + " " +
-      T("Darum rechnest du in Calc einfach <code>=B5*B2</code>. Das /100 steckt schon im Prozent."), b.dataset.v === "0.2" ? "ok" : "hint");
+      T("C2 zeigt dieselbe Zahl ohne %-Format: <strong>0,2</strong>. Das %-Format zeigt sie nur als 20 % an.") + " " +
+      T("Darum rechnest du in Calc einfach Preis mal B2. Durch 100 teilst du nicht mehr."), b.dataset.v === "0.2" ? "ok" : "hint");
     Register.done("problem");
   });
 
@@ -296,7 +305,7 @@ document.addEventListener("DOMContentLoaded", () => {
     steps: [
       { say: "Rabatt in €: Preis mal Prozentsatz. Das <code>$</code> hält B2 fest, falls du später nach unten ziehst.",
         run: async (h) => { await h.type("C5", "=B5*$B$2"); } },
-      { say: "Kein <code>/100</code>! Für Calc ist 20 % schon die Zahl 0,2. Was passiert mit <code>/100</code>? Schau auf C5: noch 10,00 €.", knopf: "✎ Ändern ▶",
+      { say: "Kein <code>/100</code>! Für Calc ist 20 % schon die Zahl 0,2. Was passiert, wenn du trotzdem <code>/100</code> dazuschreibst? Merk dir C5: Jetzt stehen dort 10,00 €.", knopf: "✎ Ändern ▶",
         run: async (h) => { h.select("C5"); h.mark(["C5"]); } },
       { say: "Mit <code>/100</code> teilst du zweimal durch 100. Nur noch 0,10 € Rabatt – viel zu wenig!",
         run: async (h) => { await h.wait(500); await h.type("C5", "=B5*$B$2/100"); await h.wait(600); } },
@@ -304,76 +313,75 @@ document.addEventListener("DOMContentLoaded", () => {
         run: async (h) => { await h.type("C5", "=B5*$B$2"); } },
       { say: "Neuer Preis: Preis minus Rabatt.",
         run: async (h) => { await h.type("D5", "=B5-C5"); } },
-      { say: "Jetzt wird der Rabatt größer. Schau auf C5 und D5: 10,00 € und 40,00 €.", knopf: "✎ Ändern ▶",
+      { say: "Gleich wird der Rabatt größer. Merk dir C5 und D5: Jetzt stehen dort 10,00 € und 40,00 €.", knopf: "✎ Ändern ▶",
         run: async (h) => { h.select("B2"); h.mark(["B2", "C5", "D5"]); } },
-      { say: "B2 auf 30 % – Calc rechnet alles neu. Darum steht der Rabatt in einer eigenen Zelle. Tipp ihn mit %-Zeichen: <code>30%</code>.",
+      { say: "Der Rabatt steht in einer eigenen Zelle. So änderst du nur B2, und Calc rechnet alles neu. Prozente tippst du mit %-Zeichen: <code>30%</code>.",
         run: async (h) => { await h.wait(500); await h.type("B2", "30%"); h.flash(["C5", "D5"]); await h.wait(900); } },
     ],
     onDone: () => Register.done("erklaerung"),
   });
 
-  /* ---------- 2 · Beispiel Rabatt ---------- */
-  const fbBsp = document.getElementById("fbBsp");
-  const gesehen = new Set();
-  const explain = (c, a) => {
-    const f = (x) => c.format(x, c.get(x));
-    const p = f("B2"), b5 = f("B5"), c5 = f("C5"), d5 = f("D5");
-    const text = {
-      B2: T(`B2 zeigt <strong>${p}</strong>. Für Calc ist das die Zahl ${Number(c.get("B2")).toLocaleString("de-DE")}. Ändere B2 ruhig, z. B. auf <code>30%</code>.`),
-      B5: T(`B5 ist der Preis: <strong>${b5}</strong>.`),
-      C5: T(`<code>=B5*$B$2</code> → ${b5} · ${p} = <strong>${c5}</strong> Rabatt.<br>Das <code>$</code> hält B2 fest, wenn du nach unten ausfüllst.`),
-      D5: T(`<code>=B5-C5</code> → ${b5} − ${c5} = <strong>${d5}</strong>.<br>Neuer Preis = Preis minus Rabatt.`),
-    }[a];
-    if (text) feedback(fbBsp, text, "info");
-    if (a === "C5" || a === "D5") { gesehen.add(a); if (gesehen.size === 2) Register.done("beispiel"); }   // C5 und D5 angeschaut
-  };
-  const calcBsp = new MiniCalc(document.getElementById("calcBsp"), {
-    cols: 4, rows: 5, decimal: "comma",
-    cells: { A2: "Rabatt:", B2: "20 %", A4: "Artikel", B4: "Preis", C4: "Rabatt (€)", D4: "Neuer Preis",
-             A5: "Jacke", B5: 50, C5: "=B5*$B$2", D5: "=B5-C5" },
-    styles: { A2: "label", B2: "fix", A4: "head", B4: "head", C4: "head", D4: "head" },
-    formats: { B: "eur", C: "eur", D: "eur", B2: "pct" }, editable: ["B2"], select: "C5",
-    onSelect: explain,
-  });
-  calcBsp.on((c, src) => { if (src !== "reset") explain(c, c.sel); });
-  explain(calcBsp, "C5");
+  /* ---------- 2 · Vorhersage: erst selbst rechnen, dann vergleichen ---------- */
+  Kurs.bild(document.getElementById("bildBsp"), { cols: 4, rows: 5,
+    cells: { A2: "Rabatt:", B2: "25 %", A4: "Artikel", B4: "Preis", C4: "Rabatt (€)", D4: "Neuer Preis",
+             A5: "Rucksack", B5: "40,00 €", C5: "=B5*$B$2", D5: "=B5-C5" },
+    styles: { A2: "label", B2: "num", A4: "head", B4: "head", C4: "head", D4: "head", B5: "num" } });
+  const S = window.Bausteine.schaetzen;
+  window.Bausteine.folge(document.getElementById("vorher"), [
+    (el) => S(el, { frage: "Welche Zahl zeigt <strong>C5</strong>?", richtig: 10, einheit: "€",
+      warum: "C5 ist der Rabatt: 40 € · 25 % = 10 €." }),
+    (el) => S(el, { frage: "Welche Zahl zeigt <strong>D5</strong>?", richtig: 30, einheit: "€",
+      warum: "D5 ist der neue Preis: 40 € − 10 € = 30 €." }),
+    (el) => S(el, { frage: "Du tippst in B2 jetzt <code>50%</code>. Welche Zahl zeigt <strong>D5</strong> dann?", richtig: 20, einheit: "€",
+      warum: "50 % von 40 € sind 20 € Rabatt. 40 € − 20 € = 20 €. Du musst keine Formel ändern." }),
+    (el) => S(el, { frage: "Neue Aufgabe: Ein Handy kostet 100 € netto, also ohne Steuer. Dazu kommen 19 % Mehrwertsteuer. Wie viel bezahlst du?", richtig: 119, einheit: "€",
+      warum: "Die Steuer ist 100 € · 19 % = 19 €. Sie kommt dazu: 100 € + 19 € = 119 €. Das ist der Brutto-Preis. Merke: Rabatt minus, Steuer plus.",
+      onDone: () => Register.done("beispiel") }),
+  ]);
 
   /* ---------- 2 · %-Knopf ---------- */
   const fbPct = document.getElementById("fbPct");
-  let pctOn = false, tried40 = false;
+  let pctOn = false, tried40 = false, zurueck = false;
   const calcPct = new MiniCalc(document.getElementById("calcPct"), {
     cols: 3, rows: 3, decimal: "comma",
-    cells: { A1: "Schulweg", B1: "Stimmen", C1: "Anteil", A2: "Bus", B2: 10, C2: "=B2/B3", A3: "alle", B3: 25 },
+    cells: { A1: "Schulweg", B1: "Kinder", C1: "Anteil", A2: "Bus", B2: 10, C2: "=B2/B3", A3: "alle", B3: 25 },
     styles: { A1: "head", B1: "head", C1: "head", A3: "label" }, editable: ["C2"], select: "C2",
     actions: [
-      { label: "% Als Prozent formatieren", onClick: (c) => { pctOn = !pctOn; c.setFormat("C2", pctOn ? "pct" : null); c.emit("format"); } },
-      { label: "↺ Zurücksetzen", secondary: true, onClick: (c) => { pctOn = false; c.setFormat("C2", null); c.reset(); } },
+      { label: "% Als Prozent formatieren", onClick: (c) => {
+          if (c.sel !== "C2") { feedback(fbPct, T("Klick zuerst <strong>C2</strong> an. Calc ändert immer die Zelle, die markiert ist."), "hint"); return; }
+          pctOn = !pctOn; c.setFormat("C2", pctOn ? "pct" : null); c.emit("format"); } },
+      { label: "↺ Zurücksetzen", secondary: true, onClick: (c) => { pctOn = false; zurueck = true; c.setFormat("C2", null); c.reset(); } },
     ],
   });
   const pctFb = (c, src) => {
     const v = c.get("C2");
     if (typeof v !== "number") { feedback(fbPct, T("Tippe in C2 eine Zahl oder die Formel <code>=B2/B3</code>."), "info"); return; }
     if (!pctOn && !c.getRaw("C2").trim().startsWith("=")) { feedback(fbPct, T(`In C2 steht jetzt <strong>${c.format("C2", v)}</strong>. Klick auf <strong>% Als Prozent formatieren</strong>.`), "info"); return; }
-    if (!pctOn) { feedback(fbPct, T(`<code>=B2/B3</code> → 10 von 25 = <strong>${c.format("C2", v)}</strong>. Klick jetzt auf <strong>% Als Prozent formatieren</strong>.`), "info"); return; }
+    if (!pctOn && zurueck && !tried40) { feedback(fbPct, T("Tipp jetzt in C2 die Zahl <code>40</code> und klick danach auf <strong>% Als Prozent formatieren</strong>."), "info"); return; }
+    if (!pctOn) { feedback(fbPct, T(`<code>=B2/B3</code> → 10 : 25 = <strong>${c.format("C2", v)}</strong>. Klick jetzt auf <strong>% Als Prozent formatieren</strong>.`), "info"); return; }
     const zahl = String(v).replace(".", ",");
     if (v > 1) {
       tried40 = true;
-      feedback(fbPct, T(`Aha! Aus ${zahl} wird <strong>${c.format("C2", v)}</strong>, weil Calc ${zahl} · 100 rechnet. Merke: <strong>Erst rechnen, dann formatieren</strong> – oder gleich <code>${zahl}%</code> mit Zeichen tippen.`), "hint");
+      feedback(fbPct, T(`Aha! Aus ${zahl} wird <strong>${c.format("C2", v)}</strong>, weil das %-Format jede Zahl mal 100 zeigt. <strong>Mach es richtig:</strong> Tipp in C2 <code>40%</code> mit Zeichen.`), "hint");
       return;
     }
     if (tried40 && /%\s*$/.test(c.getRaw("C2"))) {
-      feedback(fbPct, T(`🏆 Genau! <code>${c.getRaw("C2").trim()}</code> mit Zeichen ist für Calc ${zahl} – angezeigt als ${c.format("C2", v)}. Experiment geschafft.`), "ok");
+      feedback(fbPct, T(`🏆 Genau! <code>${c.getRaw("C2").trim()}</code> ist für Calc die Zahl ${zahl}. Merke: Prozente gleich mit %-Zeichen tippen. Rechnest du mit einer Formel, klickst du danach auf %.`), "ok");
       Register.done("pct");
       return;
     }
     if (tried40 && near(v, 0.4) && c.getRaw("C2").trim().startsWith("=")) {
-      feedback(fbPct, T("🏆 Genau! Erst rechnen, dann formatieren: Aus 0,4 wird 40 %. Experiment geschafft."), "ok");
+      feedback(fbPct, T("🏆 Genau! Erst rechnen, dann auf % klicken: Aus 0,4 wird 40 %."), "ok");
       Register.done("pct");
+      return;
+    }
+    if (!c.getRaw("C2").trim().startsWith("=") && near(v, 0.4)) {   // 40 in eine Zelle getippt, die schon das %-Format hat
+      feedback(fbPct, T("C2 hat schon das %-Format. Darum macht Calc aus deiner Zahl gleich 40 %. Klick für das Experiment <strong>zuerst</strong> auf <strong>↺ Zurücksetzen</strong>, dann tipp <code>40</code>."), "info");
       return;
     }
     if (near(v, 0.4)) {
       feedback(fbPct, T("Aus 0,4 wird <strong>40 %</strong>. Die Zahl bleibt gleich, nur die Anzeige ändert sich.") + " " +
-        T("<strong>Noch nicht fertig:</strong> Jetzt ein Experiment: Tipp in C2 einfach <code>40</code> ein."), "info");
+        T("<strong>Jetzt ein Experiment:</strong> Klick auf <strong>↺ Zurücksetzen</strong>. Tipp in C2 die Zahl <code>40</code> ohne Zeichen. Klick erst danach auf %."), "info");
       return;
     }
     feedback(fbPct, T("Das %-Format zeigt jede Zahl mal 100 an."), "info");
@@ -381,71 +389,72 @@ document.addEventListener("DOMContentLoaded", () => {
   calcPct.on(pctFb);
   pctFb(calcPct, "start");
 
-  /* ---------- 3 · Sale-Labor ---------- */
+  /* ---------- 3 · Sale-Labor (andere Zellen als Film, Video und Datei: Rabatt in B1, erste Zeile 4) ---------- */
   const fb2 = document.getElementById("fb2");
-  const rows = ["6", "7"];
+  const rows = ["5", "6"];
   let filled = false, solved = false;
   const calc2 = new MiniCalc(document.getElementById("calc2"), {
-    cols: 4, rows: 7, decimal: "comma",
-    cells: { A2: "Rabatt:", B2: "20 %",
-             A4: "Artikel", B4: "Preis", C4: "Rabatt (€)", D4: "Neuer Preis",
-             A5: "Sneaker", B5: 89.9, A6: "Trikot", B6: 59.95, A7: "Fußball", B7: 24.99 },
-    styles: { A2: "label", B2: "fix", A4: "head", B4: "head", C4: "head", D4: "head" },
-    formats: { B: "eur", C: "eur", D: "eur", B2: "pct" },
-    editable: ["C5", "D5", "B2"], fillable: ["C6:D7"], select: "C5", drag: true,
+    cols: 4, rows: 6, decimal: "comma",
+    cells: { A1: "Rabatt:", B1: "30 %",
+             A3: "Artikel", B3: "Preis", C3: "Rabatt (€)", D3: "Neuer Preis",
+             A4: "Kopfhörer", B4: 35, A5: "Lautsprecher", B5: 60, A6: "Handyhülle", B6: 15 },
+    styles: { A1: "label", B1: "fix", A3: "head", B3: "head", C3: "head", D3: "head" },
+    formats: { B: "eur", C: "eur", D: "eur", B1: "pct" },
+    editable: ["C4", "D4", "B1"], fillable: ["C5:D6"], select: "C4", drag: true,
     actions: [
-      { label: "■ C5 und D5 nach unten ausfüllen (bis Zeile 7)", touch: true, onClick: (c) => {
-          if (!c.getRaw("C5") || !c.getRaw("D5")) { feedback(fb2, T("Erst Formeln in C5 und D5 eintippen!"), "hint"); return; }
-          c.fillBy("down", 2, false, "button", { c1: 3, r1: 5, c2: 4, r2: 5 });
+      { label: "■ C4 und D4 nach unten ausfüllen (bis Zeile 6)", touch: true, onClick: (c) => {
+          if (!c.getRaw("C4") || !c.getRaw("D4")) { feedback(fb2, T("Erst Formeln in C4 und D4 eintippen!"), "hint"); return; }
+          c.fillBy("down", 2, false, "button", { c1: 3, r1: 4, c2: 4, r2: 4 });
         } },
-      { label: "↺ Zurücksetzen", secondary: true, onClick: (c) => { filled = false; solved = false; c.reset(); fb2.className = "fb"; } },
+      { label: "↺ Zurücksetzen", secondary: true, onClick: (c) => { filled = false; solved = false; c.reset(); sale(c, "start"); } },
     ],
   });
   const sale = (c, src) => {
     if (src === "reset") return;
-    if (src === "fill") filled = ["C6", "C7", "D6", "D7"].every((a) => c.getRaw(a));
-    const p = c.get("B2");
-    if (typeof p === "number" && p > 1) {
-      feedback(fb2, T(`B2 zeigt jetzt ${c.format("B2", p)}. Tipp den Rabatt mit %-Zeichen ein, z. B. <code>30%</code>.`), "hint");
+    if (src === "fill") filled = ["C5", "C6", "D5", "D6"].every((a) => c.getRaw(a));
+    const p = c.get("B1");
+    if (typeof p !== "number" || p < 0 || p > 1) {
+      feedback(fb2, T("In B1 gehört ein Rabatt zwischen 0 % und 100 %, z. B. <code>30%</code>."), "hint");
       return;
     }
-    if (solved && c.sel === "B2" && /B\$?2/i.test(clean(c.getRaw("C5"))) && /C\$?5/i.test(clean(c.getRaw("D5")))) {
-      feedback(fb2, T(`🎉 Alles rechnet neu! Bei ${c.format("B2", p)} kosten die Sneaker nur noch ${c.format("D5", c.get("D5"))}. Genau dafür steht der Rabatt in einer eigenen Zelle.`), "ok");
+    const rc = clean(c.getRaw("C4")), rd = clean(c.getRaw("D4"));
+    if (src === "edit" && c.sel !== "B1") solved = false;   // Zeile 4 geändert: erst wieder prüfen
+    if (solved && src === "edit" && c.sel === "B1") {
+      feedback(fb2, T(`🎉 Alles rechnet neu! Bei ${c.format("B1", p)} Rabatt kosten die Kopfhörer jetzt ${c.format("D4", c.get("D4"))}. Genau dafür steht der Rabatt in einer eigenen Zelle.`), "ok");
       return;
     }
-    const rc = clean(c.getRaw("C5")), rd = clean(c.getRaw("D5"));
-    if (!rc) { feedback(fb2, T("Tippe in C5 eine Formel für den Rabatt in €."), "info"); return; }
-    if (!rc.startsWith("=")) { feedback(fb2, T("Eine Formel beginnt <strong>immer</strong> mit <code>=</code>. Lass Calc rechnen!"), "hint"); return; }
-    if (isErr(c.get("C5"))) { feedback(fb2, T(`C5 zeigt ${c.get("C5").code}. Prüfe die Schreibweise.`), "hint"); return; }
-    if (/\/100/.test(rc)) { feedback(fb2, T("Das <code>/100</code> ist zu viel! B2 enthält schon 0,2. Rechne einfach Preis · B2."), "hint"); return; }
-    if (hasNumber(rc)) { feedback(fb2, T("In der Formel steht eine Zahl. Nimm die Zelle <code>B2</code> – dann kannst du den Rabatt später ändern."), "hint"); return; }
-    if (!near(c.get("C5"), c.get("B5") * p)) { feedback(fb2, T("C5 stimmt noch nicht. Rabatt = Preis (B5) · Prozentsatz (B2)."), "hint"); return; }
-    if (!rd) { feedback(fb2, T("C5 stimmt. <strong>Noch nicht fertig:</strong> Jetzt D5: neuer Preis = Preis − Rabatt."), "info"); return; }
-    if (!rd.startsWith("=") || isErr(c.get("D5")) || !near(c.get("D5"), c.get("B5") * (1 - p))) {
-      feedback(fb2, T("D5 stimmt noch nicht. Neuer Preis = <code>=B5-C5</code>."), "hint"); return;
+    if (!rc) { feedback(fb2, T("Tipp in C4 eine Formel für den Rabatt in €."), "info"); return; }
+    if (!rc.startsWith("=")) { feedback(fb2, T("C4: Eine Formel beginnt <strong>immer</strong> mit <code>=</code>. Lass Calc rechnen!"), "hint"); return; }
+    if (isErr(c.get("C4"))) { feedback(fb2, T(`C4 zeigt ${c.get("C4").code}. Prüfe die Schreibweise.`), "hint"); return; }
+    if (/\/100/.test(rc)) { feedback(fb2, T("C4: Das <code>/100</code> ist zu viel! 30 % ist für Calc schon 0,3."), "hint"); return; }
+    if (hasNumber(rc)) { feedback(fb2, T("In C4 steht eine Zahl in der Formel. Nimm die Zelle mit dem Rabatt. Dann kannst du ihn später ändern."), "hint"); return; }
+    if (!near(c.get("C4"), c.get("B4") * p)) { feedback(fb2, T("C4 stimmt noch nicht. Rabatt = Preis mal Prozentsatz. In welchen Zellen stehen die beiden hier?"), "hint"); return; }
+    if (!rd) { feedback(fb2, T("C4 stimmt. <strong>Jetzt D4:</strong> Wie viel kosten die Kopfhörer noch?"), "info"); return; }
+    if (rd.startsWith("=") && hasNumber(rd) && !/B\$?1(?!\d)/.test(rd)) { feedback(fb2, T("In D4 steht eine Zahl in der Formel. Nimm die Zellen."), "hint"); return; }
+    if (!rd.startsWith("=") || isErr(c.get("D4")) || !near(c.get("D4"), c.get("B4") * (1 - p))) {
+      feedback(fb2, T("D4 stimmt noch nicht. Der Rabatt wird vom Preis abgezogen. Schreib das als Formel."), "hint"); return;
     }
     if (!filled) {
       feedback(fb2, src === "fill"
-        ? T("Noch nicht alles ausgefüllt. Markier C5 und D5 <strong>zusammen</strong> und zieh am Ausfüllkästchen nach unten bis Zeile 7.")
-        : T("Zeile 5 stimmt. <strong>Noch nicht fertig:</strong> Markier C5 und D5 zusammen und zieh beide am Ausfüllkästchen nach unten bis Zeile 7."), "info");
+        ? T("Noch nicht alles ausgefüllt. Markier C4 und D4 <strong>zusammen</strong> und zieh am Ausfüllkästchen nach unten bis Zeile 6.")
+        : T("Zeile 4 stimmt. <strong>Weiter:</strong> Markier C4 und D4 zusammen und zieh beide am Ausfüllkästchen nach unten bis Zeile 6."), "info");
       return;
     }
-    if (src === "edit" && (c.getRaw("C6").replace(/\s/g, "") !== MiniCalc.shiftFormula(c.getRaw("C5"), 1, 0).replace(/\s/g, "") ||
-        c.getRaw("D6").replace(/\s/g, "") !== MiniCalc.shiftFormula(c.getRaw("D5"), 1, 0).replace(/\s/g, ""))) {
-      feedback(fb2, T("Du hast Zeile 5 geändert. Fülle noch einmal nach unten aus!"), "info"); return;
+    if (src === "edit" && ["C", "D"].some((s) => clean(c.getRaw(s + "5")) !== clean(MiniCalc.shiftFormula(c.getRaw(s + "4"), 1, 0)))) {
+      feedback(fb2, T("Du hast Zeile 4 geändert. Zieh noch einmal nach unten!"), "info"); return;
     }
-    const ok = ["5", ...rows].every((r) => near(c.get("C" + r), c.get("B" + r) * p) && near(c.get("D" + r), c.get("B" + r) * (1 - p)));
-    if (!ok && rows.every((r) => near(c.get("C" + r), c.get("B" + r) * p))) {
-      feedback(fb2, T("Spalte C stimmt. Klick D6 an: Preis und Rabatt müssen aus Zeile 6 kommen. Schreib in D5 <code>=B5-C5</code> und füll noch einmal aus."), "hint");
+    const cOk = rows.every((r) => near(c.get("C" + r), c.get("B" + r) * p));
+    if (!cOk) {
+      feedback(fb2, T("Zeile 5 und 6 stimmen nicht. Klick C5 an: Beim Ziehen ist aus B1 die leere Zelle B2 geworden. Halte B1 in der Formel in C4 mit <code>$</code> fest und zieh noch einmal."), "hint");
       return;
     }
-    if (!ok) {
-      feedback(fb2, T("In Zeile 6 und 7 kommt kein Rabatt heraus. Klick C6 an: Aus B2 wurde B3 – und B3 ist leer. Setz in C5 den Anker: <code>=B5*$B$2</code>"), "hint");
+    if (!rows.every((r) => near(c.get("D" + r), c.get("B" + r) * (1 - p)))) {
+      feedback(fb2, T("Spalte C stimmt, Spalte D noch nicht. Klick D5 an: Preis und Rabatt müssen beide aus Zeile 5 kommen. Ändere D4 und zieh noch einmal."), "hint");
       return;
     }
     solved = true;
     Register.done("ausprobieren");
-    feedback(fb2, T("✔ Perfekt! Alle Preise stimmen.") + " " + T("<strong>Bonus:</strong> Klick B2 an und tippe <code>30%</code>. Was passiert?"), "ok");
+    feedback(fb2, T("✔ Perfekt! Alle Preise stimmen.") + " " + T("<strong>Bonus:</strong> Klick B1 an und tipp <code>50%</code>. Was passiert?"), "ok");
   };
   calc2.on(sale);
   sale(calc2, "start");
@@ -455,19 +464,19 @@ document.addEventListener("DOMContentLoaded", () => {
     { q: "In B2 steht 25 %. Welche Formel berechnet 25 % vom Preis in B5?",
       options: ["<code>=B5*25</code>", "<code>=B5*B2/100</code>", "<code>=B5*B2</code>"], right: 2,
       why: "25 % ist für Calc schon 0,25. Ein /100 wäre zu viel.",
-      miss: ["Mal 25 heißt 2500 %. Und ändert sich B2, rechnet die Formel nicht mit.", "Du teilst zweimal durch 100.", null] },
+      miss: ["Mal 25 macht den Preis 25-mal so groß. 25 % ist für Calc die Zahl 0,25.", "Du teilst zweimal durch 100.", null] },
     { q: "Du tippst <code>15</code> in eine Zelle und klickst dann auf %. Was zeigt Calc?",
-      options: ["0,15 %", "15 %", "1.500 %"], right: 2,
-      why: "Das %-Format zeigt die Zahl mal 100 an. Tipp lieber gleich 15% mit Zeichen.",
-      miss: ["Calc teilt nicht durch 100.", "Das %-Format hängt nicht nur das Zeichen an.", null] },
-    { q: "Netto in B5: 50 €. Steuersatz in C5: 19 %. In D5 steht die Steuer <code>=B5*C5</code> → 9,50 €. Welche Formel ergibt in E5 den Brutto-Preis?",
-      options: ["<code>=B5+D5</code>", "<code>=B5*C5</code>", "<code>=B5+C5</code>"], right: 0,
+      options: ["0,15 %", "15 %", "1500 %"], right: 2,
+      why: "Das %-Format zeigt die Zahl mal 100 an. Tipp lieber gleich <code>15%</code> mit Zeichen.",
+      miss: ["Calc teilt die 15 nicht durch 100. Es ist umgekehrt.", "Dafür musst du das Zeichen selbst tippen: <code>15%</code>. Der Knopf zeigt die Zahl 15 mal 100.", null] },
+    { q: "Netto in B2: 50 €. Mehrwertsteuer in C2: 19 %. In D2 steht die Steuer <code>=B2*C2</code> → 9,50 €. Welche Formel ergibt in E2 den Brutto-Preis?",
+      options: ["<code>=B2+D2</code>", "<code>=B2*C2</code>", "<code>=B2+C2</code>"], right: 0,
       why: "Brutto = Netto plus Steuer: 50 € + 9,50 € = 59,50 €.",
-      miss: [null, "Das ist nur die Steuer: 9,50 €. Der Netto-Preis fehlt noch.", "C5 ist 19 % = 0,19. Du addierst also nur 0,19 €."] },
-    { q: "In B5 steht 10, in B10 steht 25. Was zeigt <code>=B5/B10</code> im %-Format?",
-      options: ["0,4 %", "40 %", "250 %"], right: 1,
-      why: "10 : 25 = 0,4. Im %-Format wird daraus 40 %.",
-      miss: ["Das %-Format zeigt die Zahl mal 100.", null, "Das wäre falsch herum: 25 : 10. Die Formel teilt B5 durch B10."] },
+      miss: [null, "Das ist nur die Steuer: 9,50 €. Der Netto-Preis fehlt noch.", "C2 ist 19 %, also die Zahl 0,19. Du addierst nur 0,19 €."] },
+    { q: "5 von 20 Kindern haben ein Haustier. In B2 steht 5, in B7 steht 20. Was zeigt <code>=B2/B7</code> im %-Format?",
+      options: ["0,25 %", "25 %", "400 %"], right: 1,
+      why: "5 : 20 = 0,25. Im %-Format wird daraus 25 %.",
+      miss: ["0,25 ist das Ergebnis ohne %-Format. Das %-Format zeigt die Zahl mal 100.", null, "Das wäre 20 : 5. Die Formel teilt B2 durch B7."] },
   ];
 
   /* ---------- ★ · Minispiel als Belohnung ---------- */
@@ -475,16 +484,20 @@ document.addEventListener("DOMContentLoaded", () => {
   const rettung = check.concat([
     { q: "In B2 steht 20 %. Welche Zahl ist das für Calc?",
       options: ["20", "0,2", "2"], right: 1,
-      why: "20 % = 20 : 100 = 0,2. Das %-Format zeigt nur 20 % an." },
-    { q: "Die Jacke kostet 50 €, Rabatt 20 %. Was zeigt <code>=B5*$B$2/100</code>?",
+      why: "20 % = 20 : 100 = 0,2. Das %-Format zeigt nur 20 % an.",
+      miss: ["20 siehst du nur. Gespeichert ist eine kleinere Zahl.", null, "2 wäre schon 200 %."] },
+    { q: "In B5 steht der Preis 50 €, in B2 der Rabatt 20 %. Was zeigt <code>=B5*$B$2/100</code>?",
       options: ["10,00 €", "0,10 €", "40,00 €"], right: 1,
-      why: "Das /100 ist zu viel: 50 · 0,2 : 100 = 0,10 €." },
+      why: "Das /100 ist zu viel: 50 · 0,2 : 100 = 0,10 €.",
+      miss: ["10,00 € kommt ohne <code>/100</code> heraus. Hier wird noch einmal geteilt.", null, "40,00 € ist der neue Preis. Diese Formel zieht nichts ab."] },
     { q: "Der Rabatt in € steht in C5, der Preis in B5. Welche Formel ergibt den neuen Preis?",
       options: ["<code>=B5-C5</code>", "<code>=B5+C5</code>", "<code>=C5-B5</code>"], right: 0,
-      why: "Neuer Preis = Preis minus Rabatt." },
-    { q: "Wie tippst du 30 % richtig in eine Zelle?",
-      options: ["<code>30%</code>", "<code>30</code>", "<code>0,3 Prozent</code>"], right: 0,
-      why: "Mit %-Zeichen ist es für Calc die Zahl 0,3. Ein Wort macht alles zu Text." },
+      why: "Neuer Preis = Preis minus Rabatt.",
+      miss: [null, "Mit Plus wird der Preis größer. Rabatt macht ihn kleiner.", "Falsch herum: So kommt eine Zahl unter 0 heraus."] },
+    { q: "Eine Zelle ist neu und leer. Sie soll 30 % enthalten. Was tippst du?",
+      options: ["<code>30%</code>", "<code>30</code>", "<code>30 Prozent</code>"], right: 0,
+      why: "Mit %-Zeichen ist es für Calc die Zahl 0,3.",
+      miss: [null, "Ohne Zeichen ist es die Zahl 30, also 3000 %.", "Mit einem Wort dahinter ist alles nur Text. Damit kann Calc nicht rechnen."] },
   ]);
   // Kurz-Check: zufällige Runden aus allen Fragen (Kurz-Check + Rettungsfragen)
   kurzCheck(document.getElementById("quiz"), rettung, { onDone: () => Register.done("check") });
@@ -497,9 +510,9 @@ document.addEventListener("DOMContentLoaded", () => {
   Wdh(document.getElementById("wdh-box"), [
     { type: "wahl", from: "aus Baustein 1", href: "01-fehlerdetektiv.html",
       q: "Eine Zelle zeigt <code>#NAME?</code>. Was ist passiert?",
-      options: ["In der Formel steht Text statt einer Zahl", "Calc kennt ein Wort nicht, zum Beispiel wegen einem Tippfehler", "Die Spalte ist zu schmal"], right: 1,
-      why: "Bei <code>#NAME?</code> kennt Calc ein Wort in der Formel nicht.",
-      miss: ["Text in einer Rechnung meldet Calc mit <code>#WERT!</code>.", null, "Bei einer zu schmalen Spalte zeigt Calc <code>###</code>."] },
+      options: ["Calc soll mit einer Zelle rechnen, in der Text steht", "Calc kennt ein Wort in der Formel nicht", "Die Spalte ist zu schmal"], right: 1,
+      why: "Bei <code>#NAME?</code> ist oft ein Funktionsname falsch geschrieben.",
+      miss: ["Dann zeigt Calc <code>#WERT!</code>.", null, "Bei einer zu schmalen Spalte zeigt Calc <code>###</code>."] },
     { type: "tippen", from: "aus Klasse 8", href: "../k8/05-absolute-bezuege.html",
       q: "Was kostet das Buch mit Versand? Schreib die Formel in C4 so, dass du sie <strong>nach unten ziehen</strong> kannst.",
       table: { cols: 3, rows: 6, cells: { A1: "Versand", B1: 4, A3: "Artikel", B3: "Preis", C3: "mit Versand", A4: "Buch", B4: 12, A5: "Spiel", B5: 25, A6: "Ball", B6: 9 }, styles: { A1: "label", A3: "head", B3: "head", C3: "head" }, formats: { B: "eur", C: "eur" } },
