@@ -121,7 +121,7 @@
  "„ab 15“ → >=15": "„ab 15“ (ابتداءً من 15) ← <code>&gt;=15</code>",
  "„bis 10“ → <=10": "„bis 10“ (حتى 10) ← <code>&lt;=10</code>",
  "„unter 14“ → <14": "„unter 14“ (أقل من 14) ← <code>&lt;14</code>",
- "„gleich ja“ → =\"ja\"": "„gleich ja“ (يساوي ja) → <code>=\"ja\"</code>",
+ "„gleich ja“ → =\"ja\"": "„gleich ja“ (يساوي ja) ← <code>=\"ja\"</code>",
  "Sag zuerst den Satz: Wenn der Akku in B3 unter der Grenze in B1 ist, dann „laden!“, sonst „ok“.": "قل الجملة أولًا: <strong>Wenn</strong> (إذا) كانت البطارية في B3 أقل من الحد في B1، <strong>dann</strong> (عندها) „laden!“، <strong>sonst</strong> (وإلا) „ok“.",
  "Sag zuerst den Satz: Wenn der Akku in B3 unter der Grenze in B1 ist, dann „laden!“, sonst nichts.": "قل الجملة أولًا: <strong>Wenn</strong> (إذا) كانت البطارية في B3 أقل من الحد في B1، <strong>dann</strong> (عندها) „laden!“، <strong>sonst</strong> (وإلا) لا شيء.",
  "Dann die Formel bauen: =WENN(Frage; Dann; Sonst)": "ثم ركّب الصيغة: <code>=WENN(Frage; Dann; Sonst)</code> (سؤال؛ عندها؛ وإلا)",

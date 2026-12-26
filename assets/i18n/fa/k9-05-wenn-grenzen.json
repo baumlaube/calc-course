@@ -121,7 +121,7 @@
  "„ab 15“ → >=15": "„ab 15“ (از 15) ← <code>&gt;=15</code>",
  "„bis 10“ → <=10": "„bis 10“ (تا 10) ← <code>&lt;=10</code>",
  "„unter 14“ → <14": "„unter 14“ (کمتر از 14) ← <code>&lt;14</code>",
- "„gleich ja“ → =\"ja\"": "„gleich ja“ (برابر با ja) → <code>=\"ja\"</code>",
+ "„gleich ja“ → =\"ja\"": "„gleich ja“ (برابر با ja) ← <code>=\"ja\"</code>",
  "Sag zuerst den Satz: Wenn der Akku in B3 unter der Grenze in B1 ist, dann „laden!“, sonst „ok“.": "اول جمله را بگو: <strong>Wenn</strong> (اگر) شارژ در B3 کمتر از مرز در B1 باشد، <strong>dann</strong> (آنگاه) „laden!“، <strong>sonst</strong> (وگرنه) „ok“.",
  "Sag zuerst den Satz: Wenn der Akku in B3 unter der Grenze in B1 ist, dann „laden!“, sonst nichts.": "اول جمله را بگو: <strong>Wenn</strong> (اگر) شارژ در B3 کمتر از مرز در B1 باشد، <strong>dann</strong> (آنگاه) „laden!“، <strong>sonst</strong> (وگرنه) هیچ چیز.",
  "Dann die Formel bauen: =WENN(Frage; Dann; Sonst)": "بعد فرمول را بساز: <code>=WENN(Frage; Dann; Sonst)</code> (سؤال؛ آنگاه؛ وگرنه)",
