@@ -23,16 +23,29 @@
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="stylesheet" href="../assets/kurs.css?v=7da50f7d07">
+<link rel="stylesheet" href="../assets/bausteine.css?v=1f42610f18">
 <script src="../assets/i18n.js?v=86a573a20b" data-page="k9-01-fehlerdetektiv" data-langs="de,en,uk,ar,ru,tr,fa,ro,sq,pl,vi,fr,es,bs"></script>
 <script src="../assets/kurs.js?v=a328b4052c"></script>
 <script src="../assets/minicalc.js?v=a4a6b13063" defer></script>
 <script src="../assets/wdh.js?v=27e5acf105" defer></script>
 <script src="../assets/register.js?v=a024714ac2" defer></script>
+<script src="../assets/bausteine.js?v=0591025c46" defer></script>
 <script src="../assets/anim.js?v=7348d88fa2" defer></script>
 <script src="../assets/spiel.js?v=fe2328845f" defer></script>
 <script src="../assets/spiel-schiffe.js?v=49bdb45bca" defer></script>
 <script src="../assets/spiel-sudoku.js?v=67fb0d6351" defer></script>
 <script src="../assets/spiel-verschmelzen.js?v=6cbed176fa" defer></script>
+<style>
+  #still-suche td code { background: transparent; color: inherit; }   /* sonst ist die Formel in einer angeklickten Zelle nicht lesbar */
+  /* Handy: Steckbriefe und „Jetzt du“ ohne seitliches Schieben */
+  @media (max-width: 520px) {
+    #erklaerung table.plain th, #erklaerung table.plain td { padding: 7px 5px; font-size: 14px; }
+    #erklaerung table.plain code { font-size: 12.5px; padding: 1px 3px; }
+    #anim1 .mc th, #anim1 .mc td { padding-left: 3px; padding-right: 3px; }
+    #still-suche th, #still-suche td { padding-left: 4px; padding-right: 4px; font-size: 14px; }
+    #still-suche code { font-size: 12px; padding: 1px 2px; }
+  }
+</style>
 </head>
 <body>
 
@@ -74,10 +87,11 @@
     <p class="note">Die Wörter links bleiben deutsch. So stehen sie in Calc und in den Aufgaben.</p>
     <table class="plain">
       <tbody>
-        <tr><th class="wort" lang="de">die Fehlermeldung <small>die Fehlermeldungen</small></th><td>Calc zeigt einen Fehler an, z. B. <code>#WERT!</code></td></tr>
+        <tr><th class="wort" lang="de">die Fehler&shy;meldung <small>die Fehler&shy;meldungen</small></th><td>Calc zeigt einen Fehler an, z. B. <code>#WERT!</code></td></tr>
         <tr><th class="wort" lang="de">der laute Fehler <small>die lauten Fehler</small></th><td>ein Fehler, den Calc anzeigt</td></tr>
         <tr><th class="wort" lang="de">der stille Fehler <small>die stillen Fehler</small></th><td>ein Fehler ohne Fehlermeldung. Das Ergebnis ist trotzdem falsch.</td></tr>
         <tr><th class="wort" lang="de">der Tippfehler <small>die Tippfehler</small></th><td>falsch getippt, z. B. <code>SUMNE</code> statt <code>SUMME</code></td></tr>
+        <tr><th class="wort" lang="de">pro Kopf</th><td>für jede einzelne Person. Man teilt durch die Anzahl der Personen.</td></tr>
         <tr><th class="wort" lang="de">schmal</th><td>nicht breit. <code>###</code> heißt: Die Spalte ist zu schmal.</td></tr>
         <tr><th class="wort" lang="de">deuten</th><td>verstehen, was etwas bedeutet</td></tr>
         <tr><th class="wort" lang="de">beheben</th><td>einen Fehler wieder richtig machen</td></tr>
@@ -96,7 +110,7 @@
     <p><strong>Überleg:</strong> Warum zeigt D4 <code>#DIV/0!</code>?</p>
     <div class="choices" id="predict">
       <button type="button" class="choice" data-v="hoch">Die Punktzahl ist zu hoch.</button>
-      <button type="button" class="choice" data-v="leer">B4 ist leer – Calc teilt durch 0.</button>
+      <button type="button" class="choice" data-v="leer">B4 ist leer.</button>
       <button type="button" class="choice" data-v="tipp">Die Formel ist falsch geschrieben.</button>
     </div>
     <p class="fb" id="fb1" aria-live="polite"></p>
@@ -133,13 +147,13 @@
   </section>
 
   <!-- 3 · Stille Fehler -->
-  <section class="card" id="still" data-tab="Stille Fehler">
+  <section class="card" id="still" data-tab="Stille Fehler" data-wait>
     <h2><span class="step-no">3</span> Stille Fehler <span class="chip">3 Min</span></h2>
     <p class="lead">Bei stillen Fehlern zeigt Calc keine Fehlermeldung. Die Zahl sieht richtig aus, ist aber falsch.</p>
     <h3 class="sub">Detektiv-Tricks für stille Fehler</h3>
     <ol class="howto">
       <li>Zelle anklicken und die Formel lesen.</li>
-      <li>Einen Wert testweise ändern. Rechnet alles mit?</li>
+      <li>Zum Test eine Zahl ändern. Ändern sich auch die Ergebnisse?</li>
       <li><strong>Ansicht → Formel anzeigen</strong> zeigt alle Formeln auf einmal.</li>
     </ol>
 
@@ -161,13 +175,16 @@
     <p>Nach unten gezogen wird daraus <code>=B6*B3</code>. Aber B3 ist leer. Darum zeigt C6 <strong>0,00&nbsp;€</strong>. Calc zeigt keine Fehlermeldung – ein stiller Fehler.</p>
     <p>In C7 steht <code>=B7*B4</code>. In B4 steht das Wort <strong>Stunden</strong>. Jetzt meldet Calc <code>#WERT!</code>.</p>
     <p><strong>✔ In C5: <code>=B5*$B$2</code>, dann nach unten ziehen → 66,00&nbsp;€ und 55,00&nbsp;€</strong></p>
+
+    <h3 class="sub">Jetzt du</h3>
+    <div id="still-suche"></div>
   </section>
 
   <!-- 3 · Ausprobieren -->
   <section class="card" id="ausprobieren" data-tab="Fehler-Labor" data-wait>
     <h2><span class="step-no">4</span> Das Fehler-Labor <span class="chip">5 Min</span></h2>
+    <p class="lead">Abrechnung vom Kiosk: Verkauft wurde an <strong>2 Tagen</strong>. In den gelben Zellen stecken <strong>4 Fehler</strong>. Finde und repariere sie.</p>
     <div id="calc2"></div>
-    <p class="lead">Die Kiosk-Abrechnung ist voller Fehler. Repariere die gelben Zellen, bis nichts mehr rot leuchtet. Verkauft wurde an <strong>2 Tagen</strong>.</p>
     <p class="fb" id="fb2" aria-live="polite"></p>
   </section>
 
@@ -331,13 +348,13 @@ document.addEventListener("DOMContentLoaded", () => {
     steps: [
       { say: "D4 meldet <code>#DIV/0!</code>. Der Fehler steckt aber nicht in D4: Schau auf B4. Die Zelle ist leer.", knopf: "✎ Reparieren ▶",
         run: async (h) => { h.select("D4"); h.mark(["B4", "D4"]); } },
-      { say: "Die 8c hatte 27 Teilnehmer. Die Zahl in B4 – und D4 rechnet wieder.",
+      { say: "Die 8c hatte 27 Teilnehmer. Die Zahl kommt in B4. Dann rechnet D4 wieder.",
         run: async (h) => { await h.wait(500); await h.type("B4", "27"); h.flash(["D4"]); await h.wait(600); } },
-      { say: "Jetzt tippt jemand in B3 „22 Schüler“. Schau auf D3: noch steht dort 75.", knopf: "✎ Ändern ▶",
+      { say: "Gleich tippt jemand in B3 „22 Schüler“. Schau auf D3: Noch steht dort 75.", knopf: "✎ Ändern ▶",
         run: async (h) => { h.select("B3"); h.mark(["B3", "D3"]); } },
       { say: "D3 meldet <code>#WERT!</code>: Mit dem Text „22 Schüler“ kann Calc nicht rechnen.", knopf: "✎ Reparieren ▶",
         run: async (h) => { await h.wait(500); await h.type("B3", "22 Schüler"); h.flash(["D3"]); await h.wait(600); } },
-      { say: "Nur die Zahl in die Zelle. Das Wort „Schüler“ steht schon oben in der Spalte.",
+      { say: "In die Zelle kommt nur die Zahl. Was gezählt wird, steht schon oben: Teilnehmer.",
         run: async (h) => { await h.type("B3", "22"); h.flash(["D3"]); await h.wait(600); } },
       { say: "In C5 soll die Summe aller Punkte stehen. Schau genau, was getippt wird.",
         run: async (h) => { await h.type("C5", "=SUMM(C2:C4)"); } },
@@ -364,6 +381,19 @@ document.addEventListener("DOMContentLoaded", () => {
              A5: "Montag", B5: 4, C5: "44,00 €", A6: "Dienstag", B6: 6, C6: "0,00 € ✘", A7: "Mittwoch", B7: 5, C7: "#WERT!" },
     styles: { A2: "label", A4: "head", B4: "head", C4: "head", B2: "num", C5: "num", C6: "num", C7: "num" }, mark: "C6" });
 
+  Bausteine.anklicken(document.getElementById("still-suche"), {
+    aufgabe: "Getränkeverkauf beim Schulfest. „Formel anzeigen“ ist an: Du siehst die Formeln statt der Ergebnisse. Klick die <strong>zwei Zellen</strong> an, in denen ein stiller Fehler steckt.",
+    art: "zellen", kopf: ["A", "B", "C", "D"], zeilennummern: true,
+    zeilen: [["Getränk", "Preis", "Stück", "Einnahmen"],
+             ["Saft", "1,50 €", "12", "<code>=B2*C2</code>"],
+             ["Tee", "1,00 €", "20", "20,00 €"],
+             ["Cola", "1,80 €", "15", "<code>=B4*C4</code>"],
+             ["Summe", "", "", "<code>=SUMME(D2:D3)</code>"]],
+    richtig: ["2,3", "4,3"],
+    ok: "✔ Richtig! In D3 wurde das Ergebnis getippt. In D5 ist der Bereich zu kurz: Die Cola in Zeile 4 fehlt.",
+    onDone: () => Register.done("still"),
+  });
+
   /* ---------- 3 · Fehler-Labor ---------- */
   const fb2 = document.getElementById("fb2");
   const calc2 = new MiniCalc(document.getElementById("calc2"), {
@@ -374,56 +404,58 @@ document.addEventListener("DOMContentLoaded", () => {
              A4: "Muffin", B4: 1.5, C4: 18, D4: "=B4C4",
              A5: "Apfel", B5: 0.5, C5: 30, D5: "=B5*C5",
              A6: "Summe", D6: "=SUMM(D2:D5)",
-             A7: "Verkaufstage", A8: "pro Tag", D8: "=D6/B7" },
+             A7: "Tage", A8: "pro Tag", D8: "=D6/B7" },
     styles: { A1: "head", B1: "head", C1: "head", D1: "head", A6: "label", A7: "label", A8: "label" },
     formats: { B: "eur", D: "eur", B7: "num" },
-    editable: ["C3", "D4", "D6", "B7", "D8"], select: "C3",
+    editable: ["C3", "D4", "D6", "B7"], select: "C3",
     actions: [{ label: "↺ Zurücksetzen", secondary: true, onClick: (c) => { c.reset(); fb2.className = "fb"; } }],
   });
   const lab = (c, src) => {
-    if (src === "reset") return;
-    // Hinweise aus dem aktuellen Zustand, nicht fest pro Zelle: Der Schüler soll lesen, was er wirklich sieht.
+    if (src === "start" || src === "reset") { feedback(fb2, T("Klick eine gelbe Zelle an und lies oben in der Eingabezeile, was darin steht."), "info"); return; }
+    // Hinweise aus dem aktuellen Zustand und nur zu der Zelle, die gerade geändert wurde.
     const raw = (a) => c.getRaw(a).replace(/\s/g, "");
-    const isErr = (v) => v instanceof MiniCalc.CalcError;
-    const d3 = () => {
+    const c3 = () => {
       const v = c.get("C3");
-      if (typeof v === "string") return T(`D3 zeigt #WERT!: In C3 steht „${c.getRaw("C3")}“. Das ist Text. Tippe nur die Zahl.`);
-      if (v !== 25) return T("Prüfe C3: Es wurden 25 Kakao verkauft. Tippe nur die Zahl 25.");
-      return T("Prüfe D3: Dort soll =B3*C3 stehen.");
+      if (typeof v === "string") return T(`In C3 steht „${c.getRaw("C3")}“. Das ist Text. Tippe nur die Zahl.`);
+      return T("Prüfe C3: Es wurden 25 Kakao verkauft.");
     };
     const d4 = () => {
       const r = raw("D4"), v = c.get("D4");
-      if (/^=B4C4$/i.test(r)) return T("D4 zeigt #NAME?: Zwischen B4 und C4 fehlt das Rechenzeichen. Schreib =B4*C4.");
-      if (!r.startsWith("=")) return T("In D4 steht keine Formel. Lass Calc rechnen: =B4*C4.");
-      if (isErr(v)) return T(`D4 zeigt ${v.code}. Gesucht ist Preis mal Anzahl: =B4*C4.`);
-      return T("D4 rechnet noch nicht richtig. Gesucht ist Preis mal Anzahl: =B4*C4.");
+      if (/^=B4C4$/i.test(r)) return T("D4 zeigt #NAME?: Vergleiche die Formel mit D2. Was fehlt?");
+      if (!r.startsWith("=")) return T("In D4 steht keine Formel. Lass Calc rechnen: Preis mal Anzahl.");
+      if (isErr(v)) return T(`D4 zeigt ${v.code}. Gesucht ist Preis mal Anzahl. Vergleiche mit D2.`);
+      return T("D4 rechnet noch nicht richtig. Gesucht ist Preis mal Anzahl. Vergleiche mit D2.");
     };
+    const summe = () => ["D2", "D3", "D4", "D5"].reduce((s, a) => s + (Number(c.get(a)) || 0), 0);
+    const d6ok = () => /^=(SUMME|SUM)\(/i.test(raw("D6")) && MiniCalc.deckt(c, raw("D6"), "D2:D5") && (isErr(c.get("D6")) || near(c.get("D6"), summe()));
     const d6 = () => {
       const r = raw("D6").toUpperCase(), v = c.get("D6");
-      const soll = ["D2", "D3", "D4", "D5"].reduce((s, a) => s + (Number(c.get(a)) || 0), 0);
-      if (/^=SUMM\(/.test(r)) return T("D6 zeigt #NAME?: Die Funktion heißt SUMME, nicht SUMM.");
-      if (isErr(v)) return T(`D6 zeigt ${v.code}. Prüfe die Schreibweise: =SUMME(D2:D5).`);
-      if (/^=(SUMME|SUM)\(/.test(r) && typeof v === "number" && !near(v, soll))
-        return T("D6 zeigt eine Zahl, aber sie ist falsch: Der Bereich ist zu kurz oder zu lang. Das ist ein <strong>stiller Fehler</strong>! Nimm D2:D5.");
-      return T("D6: Zähl alle Einnahmen mit SUMME zusammen: =SUMME(D2:D5).");
+      if (/^=SUMM\(/.test(r)) return T("D6 zeigt #NAME?: Lies den Namen der Funktion genau. Fehlt ein Buchstabe?");
+      if (/^=(SUMME|SUM)\(/.test(r) && isErr(v) && !MiniCalc.deckt(c, r, "D2:D5")) return T("D6: Der Bereich ist noch nicht richtig. Welche Zellen gehören dazu?");
+      if (/^=(SUMME|SUM)\(/.test(r) && typeof v === "number")
+        return T("D6 zeigt eine Zahl, aber sie ist falsch: Der Bereich ist zu kurz oder zu lang. Das ist ein <strong>stiller Fehler</strong>! Welche Zellen gehören dazu?");
+      if (isErr(v)) return T(`D6 zeigt ${v.code}. Prüfe den Namen der Funktion, die Klammern und den Bereich.`);
+      return T("D6: Zähl alle Einnahmen mit SUMME zusammen.");
     };
-    const d8 = () => {
+    const b7 = () => {
       const b = c.get("B7");
-      if (!/^=\$?D\$?6\/\$?B\$?7$/i.test(raw("D8"))) return T("D8 soll die Summe durch die Tage teilen: =D6/B7.");
-      if (b === null) return T("D8 zeigt #DIV/0!: B7 ist leer. Wie viele Verkaufstage waren es? Steht oben im Text.");
-      if (typeof b === "string") return T("D8 zeigt #WERT!: In B7 steht Text. Tippe nur die Zahl der Verkaufstage.");
-      if (b !== 2) return T("Prüfe B7: Wie viele Verkaufstage waren es? Steht oben im Text.");
-      return T("D8 soll die Summe durch die Tage teilen: =D6/B7.");
+      if (b === null || b === "") return T("D8 teilt durch B7, und B7 ist leer. An wie vielen Tagen wurde verkauft? Das steht im Text über der Tabelle.");
+      if (typeof b === "string") return T(`In B7 steht „${c.getRaw("B7")}“. Das ist Text. Tippe nur die Zahl.`);
+      return T("Prüfe B7: An wie vielen Tagen wurde verkauft? Das steht im Text über der Tabelle.");
     };
     const checks = [
-      { ok: near(c.get("D3"), 30), hint: d3 },
-      { ok: near(c.get("D4"), 27) && /^=(\$?B\$?4\*\$?C\$?4|\$?C\$?4\*\$?B\$?4)$/i.test(raw("D4")), hint: d4 },
-      { ok: near(c.get("D6"), 34 + 30 + 27 + 15) && MiniCalc.deckt(c, raw("D6"), "D2:D5") && /^=(SUMME|SUM)\(/i.test(raw("D6")), hint: d6 },
-      { ok: c.get("B7") === 2 && near(c.get("D8"), (34 + 30 + 27 + 15) / 2) && /^=\$?D\$?6\/\$?B\$?7$/i.test(raw("D8")), hint: d8 },
+      { zellen: ["C3"], ok: c.get("C3") === 25, hint: c3 },
+      { zellen: ["D4"], ok: /^=(\$?B\$?4\*\$?C\$?4|\$?C\$?4\*\$?B\$?4)$/i.test(raw("D4")), hint: d4 },
+      { zellen: ["D6"], ok: d6ok(), hint: d6 },
+      { zellen: ["B7"], ok: c.get("B7") === 2, hint: b7 },
     ];
-    const open = checks.filter((x) => !x.ok);
-    if (!open.length) { feedback(fb2, T("🏆 Alle vier Fehler repariert! Der Kiosk hat 106,00 € eingenommen, also 53,00 € pro Tag."), "ok"); if (src !== "start") Register.done("ausprobieren"); return; }
-    feedback(fb2, `${T(`Noch ${open.length} von 4 Fehlern.`)} ${open[0].hint()}`, open.length === 4 ? "info" : "hint");
+    const offen = checks.filter((x) => !x.ok).length;
+    if (!offen) { feedback(fb2, T("🏆 Alle vier Fehler repariert! Der Kiosk hat 106,00 € eingenommen, also 53,00 € pro Tag."), "ok"); Register.done("ausprobieren"); return; }
+    const hier = checks.find((x) => x.zellen.includes(c.sel));
+    if (hier && !hier.ok) { feedback(fb2, `${hier.hint()} ${T(`Noch ${offen} Fehler.`)}`, "hint"); return; }
+    let text = T(`✔ ${c.sel} stimmt.`);
+    if (hier && ["D4", "D6"].includes(c.sel) && isErr(c.get(c.sel))) text += " " + T("Die Zelle zeigt noch einen Fehler, weil eine andere Zelle noch nicht stimmt.");
+    feedback(fb2, `${text} ${T(`Noch ${offen} Fehler.`)}`, "info");
   };
   calc2.on(lab);
   lab(calc2, "start");
@@ -453,16 +485,20 @@ document.addEventListener("DOMContentLoaded", () => {
   const rettung = check.concat([
     { q: "In B3 steht „22 Schüler“. D3 rechnet <code>=C3/B3</code>. Was zeigt D3?",
       options: ["<code>#WERT!</code>", "<code>#DIV/0!</code>", "22"], right: 0,
-      why: "„22 Schüler“ ist Text. Mit Text kann Calc nicht rechnen: #WERT!." },
+      why: "„22 Schüler“ ist Text. Mit Text kann Calc nicht rechnen: #WERT!.",
+      miss: [null, "<code>#DIV/0!</code> kommt bei einer leeren Zelle oder 0. In B3 steht aber etwas.", "Calc sucht sich die Zahl nicht aus dem Text heraus."] },
     { q: "D4 zeigt <code>#DIV/0!</code>. Wo steckt der Fehler meistens?",
-      options: ["In der Zelle, durch die geteilt wird", "Immer in D4 selbst", "In der Spaltenbreite"], right: 0,
-      why: "Die Formel ist oft richtig. Die Zelle, durch die geteilt wird, ist leer oder 0." },
-    { q: "Der Lohn steht in B2. In C5 steht <code>=B5*B2</code>. Du ziehst nach unten. Was fehlt?",
-      options: ["Ein <code>$</code>: <code>=B5*$B$2</code>", "Eine Klammer", "Nichts, das passt"], right: 0,
-      why: "Ohne $ wandert B2 mit nach unten: B3, B4 … Dort steht kein Lohn. Das ist ein stiller Fehler." },
-    { q: "Welcher Trick zeigt alle Formeln auf einmal?",
+      options: ["In der Zelle, durch die geteilt wird", "In D4 selbst", "In der Spaltenbreite"], right: 0,
+      why: "Die Formel ist oft richtig. Die Zelle, durch die geteilt wird, ist leer oder 0.",
+      miss: [null, "In D4 siehst du die Meldung. Der Grund steckt oft in einer anderen Zelle.", "Ist die Spalte zu schmal, zeigt Calc <code>###</code>."] },
+    { q: "Der Stundenlohn steht in B2. In C5 steht <code>=B5*B2</code>. Du willst die Formel nach unten ziehen. Was fehlt?",
+      options: ["Die <code>$</code>-Zeichen: <code>=B5*$B$2</code>", "Eine Klammer", "Nichts, das passt"], right: 0,
+      why: "Ohne $ wandert B2 mit nach unten: B3, B4 … Dort steht kein Lohn. Das ist ein stiller Fehler.",
+      miss: [null, "Eine Klammer hilft hier nicht. Überleg: Was wird beim Ziehen aus B2?", "Die erste Zeile stimmt. Aber was wird beim Ziehen aus B2?"] },
+    { q: "Du willst in allen Zellen auf einmal sehen, was wirklich darin steht. Was hilft?",
       options: ["Ansicht → Formel anzeigen", "Spalte breiter machen", "Strg + Z"], right: 0,
-      why: "Ansicht → Formel anzeigen: Statt der Ergebnisse siehst du alle Formeln." },
+      why: "Ansicht → Formel anzeigen: Statt der Ergebnisse siehst du alle Formeln.",
+      miss: [null, "Eine breite Spalte hilft nur bei <code>###</code>.", "Strg + Z macht den letzten Schritt rückgängig."] },
   ]);
   // Kurz-Check: zufällige Runden aus allen Fragen (Kurz-Check + Rettungsfragen)
   kurzCheck(document.getElementById("quiz"), rettung, { onDone: () => Register.done("check") });
@@ -491,7 +527,7 @@ document.addEventListener("DOMContentLoaded", () => {
       cell: "D2", solution: "=B2*C2", check: Wdh.checks.formel({ refs: ["B2", "C2"], value: 3.0 }),
       why: "Menge mal Preis. Ändert sich eine Zahl, rechnet Calc neu." },
     { type: "tippen", href: "../k8/03-funktionen.html", title: "Baustein 3 · Funktionen",
-      q: "Berechne in B6 den <strong>Durchschnitt</strong> der vier Noten. Nimm eine Funktion.",
+      q: "Berechne in B6 den <strong>Durchschnitt</strong> der vier Noten. Nimm die Funktion dafür.",
       table: { cols: 2, rows: 6, cells: { A1: "Fach", B1: "Note", A2: "Mathe", B2: 3, A3: "Deutsch", B3: 2, A4: "Englisch", B4: 4, A5: "Sport", B5: 1, A6: "Durchschnitt" },
         styles: { A1: "head", B1: "head", A6: "label" } },
       cell: "B6", solution: "=MITTELWERT(B2:B5)",
@@ -512,7 +548,7 @@ document.addEventListener("DOMContentLoaded", () => {
       options: ["Liniendiagramm", "Kreisdiagramm", "Säulendiagramm"], right: 1,
       why: "Ein Kreis zeigt Teile von einem Ganzen.",
       miss: ["Eine Linie zeigt einen Verlauf über die Zeit. Hier gibt es keine Zeit.", null, "Säulen vergleichen Werte. Den Anteil am Ganzen sieht man im Kreis besser."] }
-  ], { mode: "diagnose", key: "k9-start", allGood: "🏆 Klasse 8 sitzt. Weiter zu den lauten Fehlern!",
+  ], { mode: "diagnose", key: "k9-start", allGood: "🏆 Du kannst den Stoff aus Klasse 8. Weiter zu den lauten Fehlern!",
        onDone: () => setTimeout(() => Register.done("wdh"), 0) });
 });
 </script>
