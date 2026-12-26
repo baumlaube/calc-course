@@ -232,6 +232,9 @@
    *   baustein: { q, bau:(box, onDone)=>Bausteine.sortieren(box, { …, onDone }) }
    *   diagnose zusätzlich je Aufgabe: { title } (Name des Bausteins) und href (Link dorthin)
    */
+  /** Nach „Weiter“ ist die neue Aufgabe oft kürzer als die alte. Steht ihr Anfang dann über dem Fenster, dorthin rollen. */
+  const zeigeAnfang = (box) => { if (box.getBoundingClientRect().top < 0) box.scrollIntoView({ block: "start", behavior: "instant" }); };
+
   function Wdh(box, items, opts = {}) {
     const store = window.Kurs.store;
     const mem = window.Kurs.sitzung("wdh:" + (box.id || opts.key || "1"));
@@ -256,7 +259,7 @@
         const next = el("button", "btn", T("Weiter →"));
         next.type = "button";
         next.hidden = true;
-        next.addEventListener("click", () => show(i + 1));
+        next.addEventListener("click", () => { show(i + 1); zeigeAnfang(box); });
         renderItem(items[i], box, false, () => {
           if (i + 1 < n) { next.hidden = false; return; }
           // Im Register zeigt schon der Knopf „Weiter“ den nächsten Schritt
@@ -285,7 +288,7 @@
         first.forEach((i) => ul.appendChild(el("li", "", `<a href="${items[i].href}">${T(items[i].title)}</a>`)));
         box.appendChild(ul);
         box.appendChild(el("p", "", wrong.length > 3
-          ? T("Fang mit diesen drei an. Mach dort Schritt 2 und 3. Danach mach den Test hier noch einmal.")
+          ? T("Fang mit diesen drei an.") + " " + T(opts.tip || "Mach dort Schritt 2 und 3. Dann komm hierher zurück.")
           : T(opts.tip || "Mach dort Schritt 2 und 3. Dann komm hierher zurück.")));
       }
       if (good && wrong.length) {
@@ -308,9 +311,10 @@
       let answered = false;
       next.addEventListener("click", () => {
         if (!answered) wrong.push(i);   // ohne Antwort weiter = nicht gekonnt
-        if (i + 1 < n) { step(i + 1, wrong); return; }
+        if (i + 1 < n) { step(i + 1, wrong); zeigeAnfang(box); return; }
         store.set(key, JSON.stringify(wrong));
         result(wrong);
+        zeigeAnfang(box);
       });
       renderItem(items[i], box, true, (ok) => { answered = true; if (!ok) wrong.push(i); next.hidden = false; });
       row.appendChild(next);

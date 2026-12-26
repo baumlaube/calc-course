@@ -14,6 +14,7 @@
    * opts: { cols, rows, cells, styles, formats, decimal, select, drag (true = Ausfüllkästchen zum Ziehen),
    *         tasks: [{ cell, q (HTML), want:(calc)=>Wert, fn: /REGEX/ (Funktion im Rohtext), fnName, hint:(calc, v)=>HTML,
    *                bereich: "B4:B7" (diese Zellen muss die Funktion benutzen), nurZellen: true (keine getippte Zahl in der Formel),
+   *                pruefe:(calc, ROH)=>HTML oder null (Ergebnis stimmt, aber die Formel noch nicht, z. B. $ fehlt),
    *                fehler:(calc, code)=>HTML oder null (eigener Hinweis bei #NV, #NAME? …) }],
    *         done (HTML), onDone }
    */
@@ -56,7 +57,8 @@
       if (t.fn && !t.fn.test(raw)) return T(`Nimm die Funktion <strong>${t.fnName}</strong>.`);
       if (t.nurZellen && MiniCalc.getippteZahl(raw)) return T("Tippe keine Zahlen in die Formel. Nimm die Zellen, dann rechnet Calc neu.");
       if (!same(v, t.want(c)) || (t.bereich && !MiniCalc.deckt(c, raw, t.bereich))) return t.hint ? t.hint(c, v) : T("Das Ergebnis stimmt noch nicht.");
-      return true;
+      const noch = t.pruefe && t.pruefe(c, raw);
+      return noch || true;
     }
     calc.on((c, src) => {
       if (src === "reset") return;

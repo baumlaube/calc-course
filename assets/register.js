@@ -164,7 +164,10 @@
         const name = link.getAttribute("href").split("/").pop();
         const label = document.createElement("label");
         label.className = "erledigt";
-        label.innerHTML = `<input type="checkbox"><span class="er-text">${T("In meiner Datei steht <strong>✔ FERTIG!</strong>")}</span>` +
+        // Übungsproben zählen Punkte und zeigen kein „FERTIG!“: <div class="dl" data-haken="probe">
+        const hakenText = e.dataset.haken === "probe" ? T("Ich habe die Übungsprobe gemacht und gespeichert.")
+          : T("In meiner Datei steht <strong>✔ FERTIG!</strong>");
+        label.innerHTML = `<input type="checkbox"><span class="er-text">${hakenText}</span>` +
           `<span class="er-zu">${T("Öffne zuerst die Aufgabe.")}</span>`;
         const box = label.querySelector("input");
         const a = { name, box, label };
@@ -177,7 +180,9 @@
       }
       const info = document.createElement("p");
       info.className = "note";
-      info.textContent = T("Setz bei jeder Aufgabe den Haken, wenn du fertig bist. Hast du auch den Kurz-Check geschafft? Dann geht unten das Minispiel auf.");
+      info.textContent = aufgaben.length === 1
+        ? T("Setz den Haken, wenn du fertig bist. Hast du auch den Kurz-Check geschafft? Dann geht unten das Minispiel auf.")
+        : T("Setz bei jeder Aufgabe den Haken, wenn du fertig bist. Hast du auch den Kurz-Check geschafft? Dann geht unten das Minispiel auf.");
       kopf.after(info);
       const stand = document.createElement("div");
       stand.className = "pflicht-stand";

@@ -27,9 +27,9 @@
 <script src="../assets/i18n.js?v=86a573a20b" data-page="k8-09-fit-fuer-die-probe" data-langs="de,en,uk,ar,ru,tr,fa,ro,sq,pl,vi,fr,es,bs"></script>
 <script src="../assets/kurs.js?v=a328b4052c"></script>
 <script src="../assets/minicalc.js?v=a4a6b13063" defer></script>
-<script src="../assets/wdh.js?v=c00317caf8" defer></script>
-<script src="../assets/register.js?v=62909d8a0b" defer></script>
-<script src="../assets/fragen.js?v=f8c6ba8d3f" defer></script>
+<script src="../assets/wdh.js?v=5737ccfce8" defer></script>
+<script src="../assets/register.js?v=a024714ac2" defer></script>
+<script src="../assets/fragen.js?v=d54b70038b" defer></script>
 <script src="../assets/bausteine.js?v=0591025c46" defer></script>
 <script src="../assets/spiel.js?v=fe2328845f" defer></script>
 <script src="../assets/spiel-schiffe.js?v=49bdb45bca" defer></script>
@@ -79,12 +79,12 @@
       <tbody>
         <tr><th class="wort" lang="de">die Probe <small>die Proben</small></th><td>ein Test in der Schule mit Note</td></tr>
         <tr><th class="wort" lang="de">die Übungsprobe</th><td>ein Test nur zum Üben, ohne Note</td></tr>
-        <tr><th class="wort" lang="de">der Punkt <small>die Punkte</small></th><td>Für jede richtige Antwort gibt es einen Punkt.</td></tr>
+        <tr><th class="wort" lang="de">der Punkt <small>die Punkte</small></th><td>Punkte gibt es für richtige Antworten. In der Übungsprobe: ein Punkt für jede Aufgabe.</td></tr>
         <tr><th class="wort" lang="de">der Spickzettel</th><td>ein Zettel mit dem Wichtigsten zum Lernen</td></tr>
         <tr><th class="wort" lang="de">berechnen</th><td>mit einer Formel ausrechnen, nicht im Kopf</td></tr>
         <tr><th class="wort" lang="de">ergänzen</th><td>etwas dazuschreiben, das noch fehlt</td></tr>
         <tr><th class="wort" lang="de">der Durchschnitt</th><td>alles zusammenzählen und gerecht verteilen. In Calc: <code>MITTELWERT</code></td></tr>
-        <tr><th class="wort" lang="de">die Kopfzeile</th><td>die oberste Zeile einer Tabelle mit den Überschriften</td></tr>
+        <tr><th class="wort" lang="de">die Kopfzeile</th><td>die Zeile mit den Überschriften</td></tr>
       </tbody>
     </table>
   </details>
@@ -98,7 +98,7 @@
     <ol class="level-liste">
       <li>Erste Schritte</li><li>Erste Formeln</li><li>Funktionen</li><li>Ausfüllen</li><li>Absolute Bezüge</li>
     </ol>
-    <p><strong>Überleg:</strong> Wie viele von diesen fünf Themen sitzen bei dir noch sicher?</p>
+    <p><strong>Überleg:</strong> Wie viele von diesen fünf Themen kannst du noch sicher?</p>
     <div class="choices" id="predict">
       <button type="button" class="choice" data-v="0-1">0 oder 1</button>
       <button type="button" class="choice" data-v="2-3">2 oder 3</button>
@@ -142,7 +142,7 @@
   <!-- 5 · Große Wiederholung -->
   <section class="card" id="check" data-tab="Wiederholung" data-wait>
     <h2><span class="step-no">5</span> Große Wiederholung <span class="chip">4 Min</span></h2>
-    <p class="lead">Sechs Fragen quer durch Baustein 1 bis 5. Hast du es geschafft? Dann geht es in Calc weiter.</p>
+    <p class="lead">Das ist dein Kurz-Check: sechs Fragen quer durch Baustein 1 bis 5. Hast du es geschafft? Dann geht es in Calc weiter.</p>
     <div id="quiz"></div>
   </section>
 
@@ -151,9 +151,9 @@
   <!-- Übungsprobe in Calc -->
   <section class="card calc-block" id="ueben">
     <h2><span class="step-no">6</span> Übungsprobe in Calc <span class="chip">25 Min</span></h2>
-    <p class="lead">Arbeite wie in einer echten Probe: allein und ohne Merkzettel. Jedes ✔ ist ein Punkt. Auf dem Startblatt siehst du deine Punkte und was du noch üben kannst.</p>
+    <p class="lead">Arbeite wie in einer echten Probe: allein und ohne Spickzettel. Jedes ✔ ist ein Punkt. Auf dem Startblatt siehst du deine Punkte und was du noch üben kannst.</p>
     <h3 class="sub"><span class="badge basis">Pflicht</span> Das machen alle</h3>
-    <div class="dl">
+    <div class="dl" data-haken="probe">
       <a href="../downloads/k8-09-uebungsprobe.ods" download>
         <span class="ico" aria-hidden="true">ODS</span>
         <span><strong>Übungsprobe · Jugendtreff</strong><small>k8-09-uebungsprobe.ods</small></span>
@@ -191,12 +191,12 @@
   <section class="card merke print-keep" id="merke">
     <h2>Spickzettel zum Lernen</h2>
     <ul>
-      <li><strong>Eingeben:</strong> erst der Buchstabe, dann die Zahl: <code>B5</code> · Zahlen ohne „Euro“ oder „Stück“ tippen, sonst wird es Text</li>
+      <li><strong>Zellen:</strong> Im Namen kommt erst der Buchstabe, dann die Zahl: <code>B5</code> · Zahlen ohne „Euro“ oder „Stück“ tippen, sonst wird es Text</li>
       <li><strong>Formatieren:</strong> markieren → Rechtsklick → Zellen formatieren … → Zahlen (Währung), Schrift (fett), Umrandung (Rahmen)</li>
-      <li><strong>Formeln:</strong> beginnen mit <code>=</code> · mal ist <code>*</code>, geteilt ist <code>/</code> · Zellen anklicken, keine Zahlen abtippen: <code>=B5*C5</code></li>
-      <li><strong>Funktionen:</strong> <code>=SUMME(B5:B9)</code> · genauso <code>MITTELWERT</code>, <code>MIN</code> und <code>MAX</code> · Doppelpunkt heißt „bis“</li>
+      <li><strong>Formeln:</strong> beginnen mit <code>=</code> · mal ist <code>*</code>, geteilt ist <code>/</code> · Zellen anklicken, keine Zahlen abtippen: <code>=B2*C2</code></li>
+      <li><strong>Funktionen:</strong> <code>=SUMME(C2:C9)</code> · genauso <code>MITTELWERT</code>, <code>MIN</code> und <code>MAX</code> · Doppelpunkt heißt „bis“</li>
       <li><strong>Ausfüllen:</strong> am kleinen Quadrat unten rechts ziehen, nach unten oder nach rechts · <code>Montag</code> wird zu Dienstag, Mittwoch …</li>
-      <li><strong>Anker:</strong> Eine Zelle gilt für alle Zeilen? Dann mit <code>$</code> festhalten: <code>=B7*$B$3</code> (<kbd>F4</kbd>)</li>
+      <li><strong>Anker:</strong> Eine Zelle gilt für alle Zeilen? Dann mit <code>$</code> festhalten: <code>=B6*$E$1</code> (Taste <kbd>F4</kbd>)</li>
       <li><strong>In der Probe:</strong> zuerst speichern · mit den leichten Aufgaben anfangen · am Ende jede Formel noch einmal anklicken und prüfen</li>
     </ul>
     <div class="btn-row"><button class="btn secondary" type="button" onclick="window.print()">🖨 Spickzettel drucken</button></div>
@@ -208,7 +208,7 @@
     <div>
       <h2>📄 Deine zwei Ratgeber für die Probe</h2>
       <p class="lead">Darin steht alles aus Baustein 1 bis 5.</p>
-      <p class="mb-heute"><strong>Vor der Probe:</strong> Geh die Abschnitte durch. Wo noch kein Haken ist, scann den QR-Code und üb die Lektion noch einmal.</p>
+      <p class="mb-heute"><strong>Vor der Probe:</strong> Geh die Abschnitte durch und hak auf dem Blatt ab, was du kannst. Wo kein Haken ist, scann den QR-Code und üb die Lektion noch einmal.</p>
       <ul>
         <li><a href="formeln-ratgeber.pdf">Ratgeber Zellen, Formeln, Funktionen</a> (Baustein 1 bis 3)</li>
         <li><a href="bezuege-ratgeber.pdf">Ratgeber Ausfüllen und $</a> (Baustein 4 und 5)</li>
@@ -259,9 +259,9 @@ document.addEventListener("DOMContentLoaded", () => {
   Wdh($("dash"), [
     { type: "wahl", href: "01-erste-schritte.html", title: "1 · Erste Schritte",
       q: "In C4 steht <code>3,20 Euro</code>. Calc kann damit nicht rechnen. Was machst du?",
-      options: ["Ich mache die Spalte breiter.", "Ich tippe nur 3,20 und stelle das Format auf Währung.", "Ich mache die Zelle fett."], right: 1,
+      options: ["Ich lösche das Leerzeichen vor „Euro“.", "Ich tippe nur 3,20 und stelle das Format auf Währung.", "Ich klicke die Zelle an und mache die Schrift fett."], right: 1,
       why: "Mit dem Wort „Euro“ ist der Inhalt Text. Tippe nur die Zahl. Das € kommt vom Format.",
-      miss: ["Die Breite ändert nichts. In C4 steht Text, keine Zahl.", null, "Fett ändert nur das Aussehen. In C4 steht immer noch Text."] },
+      miss: ["Das Wort „Euro“ steht dann immer noch da. In C4 bleibt Text.", null, "Fett ändert nur das Aussehen. In C4 steht immer noch Text."] },
     { type: "tippen", href: "02-erste-formeln.html", title: "2 · Erste Formeln",
       q: "Was kosten alle Hefte zusammen? Schreib die Formel in <strong>D2</strong>.",
       table: { cols: 4, rows: 2, cells: { A1: "Was?", B1: "Stück", C1: "Preis", D1: "Gesamt", A2: "Heft", B2: 6, C2: 1.5 },
@@ -281,7 +281,7 @@ document.addEventListener("DOMContentLoaded", () => {
       why: "Beim Ziehen nach unten zählt Calc die Zeilen mit: 2, 3, 4.",
       miss: [null, "So wäre es nur mit <code>$</code>. Ohne <code>$</code> zählt die Zeile mit.", "Die Buchstaben ändern sich nur, wenn du nach rechts ziehst."] },
     { type: "tippen", href: "05-absolute-bezuege.html", title: "5 · Absolute Bezüge",
-      q: "Ein Los kostet immer 2 €. Schreib in <strong>C4</strong> eine Formel, die du nach unten ziehen kannst.",
+      q: "Der Preis für ein Los steht in B1. Schreib in <strong>C4</strong> eine Formel, die du nach unten ziehen kannst.",
       table: { cols: 3, rows: 6, cells: { A1: "Preis pro Los", B1: 2, A3: "Name", B3: "Lose", C3: "Kosten", A4: "Ayla", B4: 5, A5: "Tim", B5: 3, A6: "Mo", B6: 8 },
         styles: { A1: "label", B1: "fix", A3: "head", B3: "head", C3: "head" }, formats: { B1: "eur", C: "eur" } },
       cell: "C4", solution: "=B4*$B$1", check: Wdh.checks.dollar({ fix: "B1", move: "B4", value: 10 }),
@@ -298,9 +298,9 @@ document.addEventListener("DOMContentLoaded", () => {
   // Die Formel zählt ihre eigene Zelle mit (Fehler:522)
   const selbst = (c, code) => (code === "Fehler:522" ? T("Calc zeigt Fehler:522: Deine Formel zählt ihre eigene Zelle mit. Nimm nur die Zellen darüber.") : null);
   const FN = [
-    { label: "Durchschnitt", fn: /(MITTELWERT|AVERAGE)\(/, fnName: "MITTELWERT", q: "Wie viele waren es im Durchschnitt pro Tag?", wert: (n) => summe(n) / n.length },
-    { label: "Größter Wert", fn: /MAX\(/, fnName: "MAX", q: "Wie viele waren es am besten Tag?", wert: (n) => Math.max(...n) },
-    { label: "Kleinster Wert", fn: /MIN\(/, fnName: "MIN", q: "Wie viele waren es am schwächsten Tag?", wert: (n) => Math.min(...n) },
+    { label: "Durchschnitt", fn: /(MITTELWERT|AVERAGE)\(/, fnName: "MITTELWERT", q: "Wie viele Stück waren es im Durchschnitt pro Tag?", wert: (n) => summe(n) / n.length },
+    { label: "Größter Wert", fn: /MAX\(/, fnName: "MAX", q: "Wie viele Stück waren es am besten Tag?", wert: (n) => Math.max(...n) },
+    { label: "Kleinster Wert", fn: /MIN\(/, fnName: "MIN", q: "Wie viele Stück waren es am schwächsten Tag?", wert: (n) => Math.min(...n) },
   ];
   function tabelle1() {
     $("calc2").innerHTML = ""; $("fb2").className = "fb";
@@ -308,17 +308,21 @@ document.addEventListener("DOMContentLoaded", () => {
     const zeile = (r, q) => ({ cell: "C" + r, q, nurZellen: true, want: (c) => c.get("B" + r) * p,
       hint: (c) => {
         const raw = c.getRaw("C" + r).replace(/[\s$]/g, "").toUpperCase();
-        if (r > 4 && !/B1(?!\d)/.test(raw)) return T("B1 ist mitgerutscht. Schreib in C4 <code>=B4*$B$1</code> und zieh noch einmal.");
+        if (r > 4 && !/B1(?!\d)/.test(raw)) return T("B1 ist mitgerutscht. Halte B1 in C4 mit <code>$</code> fest und zieh noch einmal.");
         return T("Stück mal Preis. Die Stück stehen in derselben Zeile, der Preis steht in B1.");
       } });
+    // Ohne $ stimmt C4 zwar, aber beim Ziehen geht es schief
+    const c4 = Object.assign(zeile(4, "Geld am Montag. Der Preis steht in B1. Die Formel soll sich gut ziehen lassen."), { pruefe: (c, raw) => (
+      !/B\$1(?!\d)/.test(raw) ? c.getRaw("C5") ? T("B1 ist mitgerutscht. Halte B1 in C4 mit <code>$</code> fest und zieh noch einmal.") : T("Das Ergebnis stimmt. Aber beim Ziehen rutscht B1 nach unten. Halte B1 mit <code>$</code> fest.")
+        : /B\$4/.test(raw) ? T("B4 soll beim Ziehen mitwandern. Nur B1 bekommt <code>$</code>.") : null) });
     Fragen($("calc2"), $("fb2"), {
       cols: 3, rows: 9, drag: true,
       cells: { A1: T("Preis pro Stück"), B1: p, A3: T("Tag"), B3: T("Stück"), C3: T("Geld"), A4: T("Montag"), B4: n[0], A5: T("Dienstag"), B5: n[1],
         A6: T("Mittwoch"), B6: n[2], A7: T("Donnerstag"), B7: n[3], A8: T("Summe"), A9: T(F.label) },
       styles: { A1: "label", B1: "fix", A3: "head", B3: "head", C3: "head", A8: "label", A9: "label" }, formats: { B1: "eur", C: "eur" },
-      tasks: [zeile(4, "Geld am Montag. Die Formel soll sich gut ziehen lassen."), zeile(5, "C4 nach unten ziehen"), zeile(6, "weiter ziehen"), zeile(7, "bis hierher ziehen"),
+      tasks: [c4, zeile(5, "C4 nach unten ziehen"), zeile(6, "weiter ziehen"), zeile(7, "bis hierher ziehen"),
         { cell: "B8", q: "alle Stück zusammen", fn: /(SUMME|SUM)\(/, fnName: "SUMME", bereich: "B4:B7", want: () => summe(n), fehler: selbst, hint: () => T(NUR_REST) },
-        { cell: "B9", q: F.q, fn: F.fn, fnName: F.fnName, bereich: "B4:B7", want: () => F.wert(n), hint: () => T("Der Bereich stimmt noch nicht. Die Summe in B8 gehört nicht dazu.") }],
+        { cell: "B9", q: F.q, fn: F.fn, fnName: F.fnName, bereich: "B4:B7", want: () => F.wert(n), hint: () => T("Der Bereich stimmt noch nicht. Nimm nur B4 bis B7, ohne die Summe in B8.") }],
       done: "✔ Tabelle 1 ist fertig! Weiter mit Tabelle 2 ↓",
       onDone: () => { const t = $("teil2"); if (t.hidden) { t.hidden = false; t.scrollIntoView({ behavior: "smooth", block: "start" }); } },
     });
@@ -347,7 +351,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
   /* ---------- 4 · Punkte-Fallen ---------- */
   Bausteine.sortieren($("bau1"), {
-    aufgabe: "So haben Schüler Aufgaben gelöst. Gibt das den vollen Punkt? Zieh die Karten an ihren Platz. Oder klick zuerst die Karte an, dann den Platz.",
+    aufgabe: "So haben Schüler Aufgaben gelöst. Beim Rechnen war eine Formel verlangt. Gibt das den vollen Punkt? Zieh die Karten an ihren Platz. Oder klick zuerst die Karte an, dann den Platz.",
     koerbe: ["✔ Voller Punkt", "⚠ Punkte-Falle"],
     karten: [
       { text: "Stück (B2) mal Preis (C2):<br><code>=B2*C2</code>", korb: 0, tipp: "Rechnet die Formel mit den Zellen?" },
@@ -359,7 +363,7 @@ document.addEventListener("DOMContentLoaded", () => {
       { text: "Preis steht in B1, Formel zum Ziehen:<br><code>=B4*$B$1</code>", korb: 0, tipp: "Welche Zelle bleibt fest?" },
       { text: "Preis eintragen:<br><code>2,50 Euro</code>", korb: 1, tipp: "Ist das für Calc eine Zahl oder Text?" },
     ],
-    ok: "✔ Alle Fallen gefunden! Merk dir: immer eine Formel, immer mit Zellen, immer den ganzen Bereich.",
+    ok: "✔ Alle Fallen gefunden! Merk dir: Rechne immer mit einer Formel und mit Zellen. Nimm genau den richtigen Bereich. Tippe Zahlen ohne „Euro“.",
     onDone: () => Register.done("fallen"),
   });
 
@@ -370,7 +374,7 @@ document.addEventListener("DOMContentLoaded", () => {
       why: "Erst der Buchstabe der Spalte, dann die Zahl der Zeile.",
       miss: [null, "Verdreht! Der Buchstabe kommt immer zuerst.", "Der Doppelpunkt heißt „bis“ und steht zwischen zwei Zellen."] },
     { q: "Ein Preis steht <strong>links</strong> in der Zelle, alle anderen stehen rechts. Was heißt das?",
-      options: ["Calc hat ihn als Text erkannt.", "Er ist der kleinste Preis.", "Die Spalte ist zu schmal."], right: 0,
+      options: ["Calc hat ihn als Text erkannt.", "Er ist der kleinste Preis in der Spalte.", "Die Spalte ist zu schmal."], right: 0,
       why: "Text steht links, Zahlen stehen rechts. Mit Text kann Calc nicht rechnen.",
       miss: [null, "Die Größe der Zahl ändert den Platz nicht.", "Bei einer zu schmalen Spalte zeigt Calc <code>###</code>."] },
     { q: "Du willst bei den Preisen ein € sehen. Was ist richtig?",
@@ -409,16 +413,16 @@ document.addEventListener("DOMContentLoaded", () => {
       options: ["<code>=SUMME(D3:D7)</code>", "<code>=SUMME(B5:B9)</code>", "<code>=SUMME(B3:B7)</code>"], right: 0,
       why: "Nach rechts zählen die Buchstaben weiter: B, C, D.",
       miss: [null, "Die Zahlen ändern sich nur, wenn du nach unten ziehst.", "Ohne <code>$</code> wandert der Bereich mit."] },
-    { q: "Die Leihgebühr für alle Fahrräder steht in E1. In B5 stehen die Tage. Welche Formel rechnet nach dem Ziehen in jeder Zeile richtig?",
+    { q: "In E1 steht, was ein Fahrrad pro Tag kostet. Das gilt für alle Fahrräder. In B5 stehen die Tage. Welche Formel rechnet nach dem Ziehen in jeder Zeile richtig?",
       options: ["<code>=B5*$E$1</code>", "<code>=B5*E1</code>", "<code>=$B$5*E1</code>"], right: 0,
       why: "E1 gilt für alle Zeilen, also mit $. B5 soll mitwandern.",
       miss: [null, "Beim Ziehen rutscht E1 zu E2, E3 …", "Genau verkehrt: B5 soll wandern und E1 soll fest bleiben."] },
-    { q: "Du hast die Formel gezogen. Ab der zweiten Zeile steht überall 0,00 €. Woran liegt das meistens?",
-      options: ["Das <code>$</code> fehlt.", "Calc ist kaputt.", "Die Spalte ist zu schmal."], right: 0,
+    { q: "Du hast die Formel gezogen. In der zweiten Zeile steht plötzlich 0,00 €. Woran liegt das meistens?",
+      options: ["Das <code>$</code> fehlt.", "Calc hat sich verrechnet.", "Die Spalte ist zu schmal."], right: 0,
       why: "Ohne $ rutscht die feste Zelle mit nach unten. Dort ist oft nichts drin.",
       miss: [null, "Calc rechnet genau das, was in der Formel steht. Klick die Zelle an und lies sie.", "Bei einer zu schmalen Spalte zeigt Calc <code>###</code>."] },
     { q: "Du kommst in der Probe bei einer Aufgabe nicht weiter. Was ist klug?",
-      options: ["Erst die nächste Aufgabe machen und später zurückkommen.", "So lange probieren, bis es klappt.", "Sofort abgeben."], right: 0,
+      options: ["Erst die nächste Aufgabe machen und später zurückkommen.", "So lange an dieser Aufgabe bleiben, bis sie klappt.", "Sofort abgeben, dann bist du als Erster fertig."], right: 0,
       why: "So holst du zuerst die sicheren Punkte.",
       miss: [null, "Dann fehlt dir vielleicht die Zeit für leichte Aufgaben.", "Schade um die Punkte, die du noch holen kannst!"] },
   ];
