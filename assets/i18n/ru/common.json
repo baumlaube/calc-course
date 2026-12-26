@@ -434,7 +434,7 @@
  "Fehlerdetektiv": "Детектив ошибок",
  "WENN mit Text": "WENN с текстом",
  "Prozent": "Проценты",
- "Format → Bedingte Formatierung → Bedingung … → Weitere Regeln …": "Format → Bedingte Formatierung → Bedingung … → Weitere Regeln … (Формат → Условное → Условие)",
+ "Format → Bedingte Formatierung → Bedingung … → Weitere Regeln …": "Format → Bedingte Formatierung → Bedingung … → Weitere Regeln … (Формат → Условное форматирование → Условие … → Другие правила …)",
  "Wenn …": "Если …",
  "Werkzeugkiste": "Инструменты",
  "Rechtsklick → Zellen formatieren … → Währung": "правый щелчок → <strong>Zellen formatieren …</strong> (формат ячеек) → <strong>Währung</strong> (валюта)",
@@ -464,7 +464,7 @@
  "Eine Fehlermeldung": "Сообщение об ошибке",
  "Montag": "Montag (понедельник)",
  "Die Ergebnisse im Kopf rechnen und eintippen": "Посчитать результаты в уме и ввести",
- "Säule": "Säule (гистограмма)",
+ "Säule": "Säule (столбчатая)",
  "Kreis": "Kreis (круговая)",
  "Linie": "Linie (линейная)",
  "gar keins": "никакая",
@@ -574,7 +574,7 @@
  "Deine Schätzung": "Твоя прикидка",
  "Zahlenstrahl": "Числовая прямая",
  "Festlegen": "Готово",
- "Menü Format → Bedingte Formatierung": "Menü Format → Bedingte Formatierung (меню Формат → Условное)",
+ "Menü Format → Bedingte Formatierung": "Menü Format → Bedingte Formatierung (меню Формат → Условное форматирование)",
  "Bedingte Formatierung verwalten": "Bedingte Formatierung verwalten (управлять условным форматированием)",
  "Zellwert": "Zellwert (значение ячейки)",
  "Bereich": "Bereich (диапазон)",
@@ -686,5 +686,9 @@
  "B2 zeigt #NAME?: In der Formel steht ein Wort, das Calc nicht kennt. Hier brauchst du nur Zellen und Zahlen.": "B2 показывает #NAME?: в формуле есть слово, которого Calc не знает. Здесь нужны только ячейки и числа.",
  "Hier soll eine Zahl herauskommen, aber in der Antwort steht Text. Zahlen, Zellen und Rechnungen schreibst du ohne Anführungszeichen.": "Здесь должно получиться число, но в ответе стоит текст. Числа, ячейки и вычисления пиши <strong>без</strong> кавычек.",
  "Deine Frage stimmt. Aber die zwei Antworten sind vertauscht: Zuerst kommt der Dann-Teil (Antwort Ja), danach der Sonst-Teil (Antwort Nein).": "Вопрос в твоей формуле правильный. Но два ответа переставлены местами: сначала идёт часть Dann (ответ «да»), потом часть Sonst (ответ «нет»).",
- "Du hast B2 geändert, B3 zeigt noch die alte Formel. Zieh B2 noch einmal nach unten bis B3!": "Ты изменил B2, а B3 ещё показывает старую формулу. Протяни B2 вниз до B3 ещё раз!"
+ "Du hast B2 geändert, B3 zeigt noch die alte Formel. Zieh B2 noch einmal nach unten bis B3!": "Ты изменил B2, а B3 ещё показывает старую формулу. Протяни B2 вниз до B3 ещё раз!",
+ "Ein Feld ist noch leer. Trag dort die Zahl ein.": "Одно поле ещё пустое. Впиши туда число.",
+ "Bei „Vorlage anwenden“ steht noch Akzent. Akzent macht die Zahlen nur fett. Wähl dort die passende Vorlage.": "В „Vorlage anwenden“ (применить стиль) ещё стоит <strong>Akzent</strong> (акцент). Akzent делает числа только жирными. Выбери там подходящий стиль.",
+ "Ansicht → Formel": "Ansicht → Formel (Вид → Формула)",
+ "Akzent": "Akzent (акцент)"
 }

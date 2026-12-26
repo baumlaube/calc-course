@@ -434,7 +434,7 @@
  "Fehlerdetektiv": "Hata dedektifi",
  "WENN mit Text": "Metinli WENN",
  "Prozent": "Yüzde",
- "Format → Bedingte Formatierung → Bedingung … → Weitere Regeln …": "Format → Bedingte Formatierung → Bedingung … → Weitere Regeln … (Biçim → Koşullu → Koşul)",
+ "Format → Bedingte Formatierung → Bedingung … → Weitere Regeln …": "Format → Bedingte Formatierung → Bedingung … → Weitere Regeln … (Biçim → Koşullu biçimlendirme → Koşul … → Diğer kurallar …)",
  "Wenn …": "Eğer …",
  "Werkzeugkiste": "Alet çantası",
  "Rechtsklick → Zellen formatieren … → Währung": "sağ tık → <strong>Zellen formatieren …</strong> (hücreleri biçimlendir) → <strong>Währung</strong> (para birimi)",
@@ -574,7 +574,7 @@
  "Deine Schätzung": "Tahminin",
  "Zahlenstrahl": "Sayı doğrusu",
  "Festlegen": "Onayla",
- "Menü Format → Bedingte Formatierung": "Menü Format → Bedingte Formatierung (Biçim menüsü → Koşullu)",
+ "Menü Format → Bedingte Formatierung": "Menü Format → Bedingte Formatierung (Biçim menüsü → Koşullu biçimlendirme)",
  "Bedingte Formatierung verwalten": "Bedingte Formatierung verwalten (koşullu biçimlendirmeyi yönet)",
  "Zellwert": "Zellwert (hücre değeri)",
  "Bereich": "Bereich (aralık)",
@@ -686,5 +686,9 @@
  "B2 zeigt #NAME?: In der Formel steht ein Wort, das Calc nicht kennt. Hier brauchst du nur Zellen und Zahlen.": "B2, #NAME? gösteriyor: Formülde Calc'ın tanımadığı bir kelime var. Burada sadece hücrelere ve sayılara ihtiyacın var.",
  "Hier soll eine Zahl herauskommen, aber in der Antwort steht Text. Zahlen, Zellen und Rechnungen schreibst du ohne Anführungszeichen.": "Burada bir sayı çıkmalı, ama cevapta metin var. Sayıları, hücreleri ve hesapları tırnak <strong>olmadan</strong> yaz.",
  "Deine Frage stimmt. Aber die zwei Antworten sind vertauscht: Zuerst kommt der Dann-Teil (Antwort Ja), danach der Sonst-Teil (Antwort Nein).": "Formülündeki soru doğru yazılmış. Ama iki cevap yer değiştirmiş: Önce Dann kısmı gelir (cevap evet), sonra Sonst kısmı (cevap hayır).",
- "Du hast B2 geändert, B3 zeigt noch die alte Formel. Zieh B2 noch einmal nach unten bis B3!": "B2'yi değiştirdin, B3 hâlâ eski formülü gösteriyor. B2'yi bir kez daha B3'e kadar aşağı çek!"
+ "Du hast B2 geändert, B3 zeigt noch die alte Formel. Zieh B2 noch einmal nach unten bis B3!": "B2'yi değiştirdin, B3 hâlâ eski formülü gösteriyor. B2'yi bir kez daha B3'e kadar aşağı çek!",
+ "Ein Feld ist noch leer. Trag dort die Zahl ein.": "Bir kutu hâlâ boş. Oraya sayıyı yaz.",
+ "Bei „Vorlage anwenden“ steht noch Akzent. Akzent macht die Zahlen nur fett. Wähl dort die passende Vorlage.": "„Vorlage anwenden“ (stil uygula) kısmında hâlâ <strong>Akzent</strong> (vurgu) yazıyor. Akzent sayıları sadece kalın yapar. Orada uygun stili seç.",
+ "Ansicht → Formel": "Ansicht → Formel (Görünüm → Formül)",
+ "Akzent": "Akzent (vurgu)"
 }

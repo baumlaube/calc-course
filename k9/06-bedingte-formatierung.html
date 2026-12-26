@@ -447,7 +447,7 @@ document.addEventListener("DOMContentLoaded", () => {
     { text: "Aufgabe 2: Die 5er und 6er bleiben rot. Färbe zusätzlich die <strong>1er grün</strong> (Vorlage <strong>Gut</strong>). Tipp: <strong>Hinzufügen</strong>.",
       target: (v) => (v >= 5 ? "bad" : v === 1 ? "good" : null),
       hint: (res, c, rules) => {
-        if (rules.length < 2 && cells2.some((a) => c.get(a) >= 5 && res[a] !== "bad")) return T("Du hast Bedingung 1 geändert. Jetzt sind die 5er und 6er nicht mehr rot. Stell Bedingung 1 wieder ein. Klick dann auf <strong>Hinzufügen</strong>.");
+        if (rules.length < 2 && cells2.some((a) => c.get(a) >= 5 && res[a] !== "bad")) return T("Du hast Bedingung 1 geändert. Jetzt sind die 5er und 6er nicht mehr rot. Mach Bedingung 1 wieder richtig: Die 5er und 6er sollen rot sein. Klick dann auf <strong>Hinzufügen</strong>.");
         if (rules.length < 2) return T("Klick auf <strong>Hinzufügen</strong>. Dann kommt eine Bedingung 2 dazu. Bedingung 1 bleibt.");
         if (cells2.some((a) => c.get(a) >= 5 && res[a] !== "bad")) return T("Die 5er und 6er sind nicht mehr rot. Prüfe Bedingung 1.");
         if (cells2.every((a) => !!res[a] === (c.get(a) >= 5 || c.get(a) === 1))) return T("Bedingung 2 trifft die 1er. Aber die Farbe stimmt nicht: Nimm die Vorlage <strong>Gut</strong> (grün).");

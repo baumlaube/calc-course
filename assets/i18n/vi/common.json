@@ -434,7 +434,7 @@
  "Fehlerdetektiv": "Thám tử tìm lỗi",
  "WENN mit Text": "WENN với chữ",
  "Prozent": "Phần trăm",
- "Format → Bedingte Formatierung → Bedingung … → Weitere Regeln …": "Format → Bedingte Formatierung → Bedingung … → Weitere Regeln … (định dạng → có điều kiện → điều kiện)",
+ "Format → Bedingte Formatierung → Bedingung … → Weitere Regeln …": "Format → Bedingte Formatierung → Bedingung … → Weitere Regeln … (định dạng → định dạng có điều kiện → điều kiện … → quy tắc khác …)",
  "Wenn …": "Nếu …",
  "Werkzeugkiste": "Hộp đồ nghề",
  "Rechtsklick → Zellen formatieren … → Währung": "bấm chuột phải → <strong>Zellen formatieren …</strong> (định dạng ô) → <strong>Währung</strong> (tiền tệ)",
@@ -574,7 +574,7 @@
  "Deine Schätzung": "Số bạn ước lượng",
  "Zahlenstrahl": "Trục số",
  "Festlegen": "Chốt",
- "Menü Format → Bedingte Formatierung": "Menü Format → Bedingte Formatierung (menu Định dạng → Có điều kiện)",
+ "Menü Format → Bedingte Formatierung": "Menü Format → Bedingte Formatierung (menu Định dạng → định dạng có điều kiện)",
  "Bedingte Formatierung verwalten": "Bedingte Formatierung verwalten (quản lý định dạng có điều kiện)",
  "Zellwert": "Zellwert (giá trị ô)",
  "Bereich": "Bereich (vùng)",
@@ -686,5 +686,9 @@
  "B2 zeigt #NAME?: In der Formel steht ein Wort, das Calc nicht kennt. Hier brauchst du nur Zellen und Zahlen.": "B2 hiện #NAME?: Trong công thức có một từ mà Calc không biết. Ở đây bạn chỉ cần các ô và các số.",
  "Hier soll eine Zahl herauskommen, aber in der Antwort steht Text. Zahlen, Zellen und Rechnungen schreibst du ohne Anführungszeichen.": "Ở đây kết quả phải là một số, nhưng trong câu trả lời lại có chữ. Số, ô và phép tính thì bạn viết <strong>không có</strong> dấu ngoặc kép.",
  "Deine Frage stimmt. Aber die zwei Antworten sind vertauscht: Zuerst kommt der Dann-Teil (Antwort Ja), danach der Sonst-Teil (Antwort Nein).": "Câu hỏi trong công thức của bạn viết đúng rồi. Nhưng hai câu trả lời bị đổi chỗ: Trước tiên là phần Dann (khi câu trả lời là có), sau đó là phần Sonst (khi câu trả lời là không).",
- "Du hast B2 geändert, B3 zeigt noch die alte Formel. Zieh B2 noch einmal nach unten bis B3!": "Bạn đã thay đổi B2, nhưng B3 vẫn hiện công thức cũ. Hãy kéo B2 xuống dưới một lần nữa, đến B3!"
+ "Du hast B2 geändert, B3 zeigt noch die alte Formel. Zieh B2 noch einmal nach unten bis B3!": "Bạn đã thay đổi B2, nhưng B3 vẫn hiện công thức cũ. Hãy kéo B2 xuống dưới một lần nữa, đến B3!",
+ "Ein Feld ist noch leer. Trag dort die Zahl ein.": "Còn một ô nhập đang trống. Hãy nhập con số vào đó.",
+ "Bei „Vorlage anwenden“ steht noch Akzent. Akzent macht die Zahlen nur fett. Wähl dort die passende Vorlage.": "Ở „Vorlage anwenden“ (áp dụng kiểu mẫu) vẫn còn là <strong>Akzent</strong> (nhấn mạnh). Akzent chỉ làm các con số đậm lên. Hãy chọn kiểu mẫu phù hợp ở đó.",
+ "Ansicht → Formel": "Ansicht → Formel (Xem → Công thức)",
+ "Akzent": "Akzent (nhấn mạnh)"
 }

@@ -434,7 +434,7 @@
  "Fehlerdetektiv": "کارآگاه خطا",
  "WENN mit Text": "WENN با متن",
  "Prozent": "درصد",
- "Format → Bedingte Formatierung → Bedingung … → Weitere Regeln …": "Format → Bedingte Formatierung → Bedingung … → Weitere Regeln … (قالب ← شرطی ← شرط)",
+ "Format → Bedingte Formatierung → Bedingung … → Weitere Regeln …": "Format → Bedingte Formatierung → Bedingung … → Weitere Regeln … (قالب ← قالب‌بندی شرطی ← شرط … ← قانون‌های بیشتر …)",
  "Wenn …": "اگر …",
  "Werkzeugkiste": "جعبه‌ابزار",
  "Rechtsklick → Zellen formatieren … → Währung": "کلیک راست ← <strong>Zellen formatieren …</strong> (قالب‌بندی خانه‌ها) ← <strong>Währung</strong> (واحد پول)",
@@ -574,7 +574,7 @@
  "Deine Schätzung": "تخمین تو",
  "Zahlenstrahl": "محور اعداد",
  "Festlegen": "ثبت",
- "Menü Format → Bedingte Formatierung": "Menü Format → Bedingte Formatierung (منوی قالب ← شرطی)",
+ "Menü Format → Bedingte Formatierung": "Menü Format → Bedingte Formatierung (منوی قالب ← قالب‌بندی شرطی)",
  "Bedingte Formatierung verwalten": "Bedingte Formatierung verwalten (مدیریت قالب‌بندی شرطی)",
  "Zellwert": "Zellwert (مقدار خانه)",
  "Bereich": "Bereich (محدوده)",
@@ -686,5 +686,9 @@
  "B2 zeigt #NAME?: In der Formel steht ein Wort, das Calc nicht kennt. Hier brauchst du nur Zellen und Zahlen.": "‏B2 خطای ⁦#NAME?⁩ نشان می‌دهد: در فرمول کلمه‌ای هست که ‏Calc نمی‌شناسد. اینجا فقط خانه و عدد لازم داری.",
  "Hier soll eine Zahl herauskommen, aber in der Antwort steht Text. Zahlen, Zellen und Rechnungen schreibst du ohne Anführungszeichen.": "اینجا باید یک عدد به دست بیاید، ولی در جواب متن هست. عددها، خانه‌ها و حساب‌ها را <strong>بدون</strong> گیومه بنویس.",
  "Deine Frage stimmt. Aber die zwei Antworten sind vertauscht: Zuerst kommt der Dann-Teil (Antwort Ja), danach der Sonst-Teil (Antwort Nein).": "سؤال در فرمولت درست است. ولی دو جواب جابه‌جا شده‌اند: اول بخش ‏Dann می‌آید (جواب بله)، بعد بخش ‏Sonst (جواب نه).",
- "Du hast B2 geändert, B3 zeigt noch die alte Formel. Zieh B2 noch einmal nach unten bis B3!": "‏B2 را تغییر دادی، ولی ‏B3 هنوز فرمول قدیمی را نشان می‌دهد. ‏B2 را یک بار دیگر به پایین تا ‏B3 بکش!"
+ "Du hast B2 geändert, B3 zeigt noch die alte Formel. Zieh B2 noch einmal nach unten bis B3!": "‏B2 را تغییر دادی، ولی ‏B3 هنوز فرمول قدیمی را نشان می‌دهد. ‏B2 را یک بار دیگر به پایین تا ‏B3 بکش!",
+ "Ein Feld ist noch leer. Trag dort die Zahl ein.": "یک کادر هنوز خالی است. عدد را آنجا بنویس.",
+ "Bei „Vorlage anwenden“ steht noch Akzent. Akzent macht die Zahlen nur fett. Wähl dort die passende Vorlage.": "در ‏„Vorlage anwenden“ (اعمال سبک) هنوز ‏<strong>Akzent</strong> (تأکید) نوشته شده. ‏Akzent عددها را فقط پررنگ می‌کند. آنجا سبک مناسب را انتخاب کن.",
+ "Ansicht → Formel": "Ansicht → Formel (نما ← فرمول)",
+ "Akzent": "Akzent (تأکید)"
 }

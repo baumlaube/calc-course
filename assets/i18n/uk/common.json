@@ -434,7 +434,7 @@
  "Fehlerdetektiv": "Детектив помилок",
  "WENN mit Text": "WENN з текстом",
  "Prozent": "Відсотки",
- "Format → Bedingte Formatierung → Bedingung … → Weitere Regeln …": "Format → Bedingte Formatierung → Bedingung … → Weitere Regeln … (Формат → Умовне → Умова)",
+ "Format → Bedingte Formatierung → Bedingung … → Weitere Regeln …": "Format → Bedingte Formatierung → Bedingung … → Weitere Regeln … (Формат → Умовне форматування → Умова … → Інші правила …)",
  "Wenn …": "Якщо …",
  "Werkzeugkiste": "Інструменти",
  "Rechtsklick → Zellen formatieren … → Währung": "правий клік → <strong>Zellen formatieren …</strong> (формат клітинок) → <strong>Währung</strong> (валюта)",
@@ -574,7 +574,7 @@
  "Deine Schätzung": "Твоя оцінка",
  "Zahlenstrahl": "Числова пряма",
  "Festlegen": "Готово",
- "Menü Format → Bedingte Formatierung": "Menü Format → Bedingte Formatierung (меню Формат → Умовне)",
+ "Menü Format → Bedingte Formatierung": "Menü Format → Bedingte Formatierung (меню Формат → Умовне форматування)",
  "Bedingte Formatierung verwalten": "Bedingte Formatierung verwalten (керувати умовним форматуванням)",
  "Zellwert": "Zellwert (значення клітинки)",
  "Bereich": "Bereich (діапазон)",
@@ -686,5 +686,9 @@
  "B2 zeigt #NAME?: In der Formel steht ein Wort, das Calc nicht kennt. Hier brauchst du nur Zellen und Zahlen.": "B2 показує #NAME?: у формулі є слово, якого Calc не знає. Тут потрібні лише клітинки й числа.",
  "Hier soll eine Zahl herauskommen, aber in der Antwort steht Text. Zahlen, Zellen und Rechnungen schreibst du ohne Anführungszeichen.": "Тут має вийти число, але у відповіді стоїть текст. Числа, клітинки й обчислення пиши <strong>без</strong> лапок.",
  "Deine Frage stimmt. Aber die zwei Antworten sind vertauscht: Zuerst kommt der Dann-Teil (Antwort Ja), danach der Sonst-Teil (Antwort Nein).": "Запитання у твоїй формулі правильне. Але дві відповіді переставлені місцями: спочатку йде частина Dann (відповідь «так»), потім частина Sonst (відповідь «ні»).",
- "Du hast B2 geändert, B3 zeigt noch die alte Formel. Zieh B2 noch einmal nach unten bis B3!": "Ти змінив B2, а B3 ще показує стару формулу. Протягни B2 вниз до B3 ще раз!"
+ "Du hast B2 geändert, B3 zeigt noch die alte Formel. Zieh B2 noch einmal nach unten bis B3!": "Ти змінив B2, а B3 ще показує стару формулу. Протягни B2 вниз до B3 ще раз!",
+ "Ein Feld ist noch leer. Trag dort die Zahl ein.": "Одне поле ще порожнє. Впиши туди число.",
+ "Bei „Vorlage anwenden“ steht noch Akzent. Akzent macht die Zahlen nur fett. Wähl dort die passende Vorlage.": "У „Vorlage anwenden“ (застосувати стиль) ще стоїть <strong>Akzent</strong> (акцент). Akzent робить числа лише жирними. Вибери там потрібний стиль.",
+ "Ansicht → Formel": "Ansicht → Formel (Вигляд → Формула)",
+ "Akzent": "Akzent (акцент)"
 }

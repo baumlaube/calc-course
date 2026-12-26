@@ -434,7 +434,7 @@
  "Fehlerdetektiv": "Detektyw błędów",
  "WENN mit Text": "WENN z tekstem",
  "Prozent": "Procenty",
- "Format → Bedingte Formatierung → Bedingung … → Weitere Regeln …": "Format → Bedingte Formatierung → Bedingung … → Weitere Regeln … (Format → Warunkowe → Warunek)",
+ "Format → Bedingte Formatierung → Bedingung … → Weitere Regeln …": "Format → Bedingte Formatierung → Bedingung … → Weitere Regeln … (Format → Formatowanie warunkowe → Warunek … → Więcej reguł …)",
  "Wenn …": "Jeśli …",
  "Werkzeugkiste": "Narzędzia",
  "Rechtsklick → Zellen formatieren … → Währung": "prawy przycisk → <strong>Zellen formatieren …</strong> (formatuj komórki) → <strong>Währung</strong> (waluta)",
@@ -574,7 +574,7 @@
  "Deine Schätzung": "Twoja ocena",
  "Zahlenstrahl": "Oś liczbowa",
  "Festlegen": "Gotowe",
- "Menü Format → Bedingte Formatierung": "Menü Format → Bedingte Formatierung (menu Format → Warunkowe)",
+ "Menü Format → Bedingte Formatierung": "Menü Format → Bedingte Formatierung (menu Format → Formatowanie warunkowe)",
  "Bedingte Formatierung verwalten": "Bedingte Formatierung verwalten (zarządzaj formatowaniem warunkowym)",
  "Zellwert": "Zellwert (wartość komórki)",
  "Bereich": "Bereich (zakres)",
@@ -686,5 +686,9 @@
  "B2 zeigt #NAME?: In der Formel steht ein Wort, das Calc nicht kennt. Hier brauchst du nur Zellen und Zahlen.": "B2 pokazuje #NAME?: W formule jest słowo, którego Calc nie zna. Tu potrzebujesz tylko komórek i liczb.",
  "Hier soll eine Zahl herauskommen, aber in der Antwort steht Text. Zahlen, Zellen und Rechnungen schreibst du ohne Anführungszeichen.": "Tu ma wyjść liczba, ale w odpowiedzi jest tekst. Liczby, komórki i obliczenia pisz <strong>bez</strong> cudzysłowu.",
  "Deine Frage stimmt. Aber die zwei Antworten sind vertauscht: Zuerst kommt der Dann-Teil (Antwort Ja), danach der Sonst-Teil (Antwort Nein).": "Pytanie w twojej formule jest poprawne. Ale dwie odpowiedzi są zamienione miejscami: najpierw jest część Dann (odpowiedź „tak”), potem część Sonst (odpowiedź „nie”).",
- "Du hast B2 geändert, B3 zeigt noch die alte Formel. Zieh B2 noch einmal nach unten bis B3!": "B2 jest zmienione, a B3 pokazuje jeszcze starą formułę. Przeciągnij B2 jeszcze raz w dół do B3!"
+ "Du hast B2 geändert, B3 zeigt noch die alte Formel. Zieh B2 noch einmal nach unten bis B3!": "B2 jest zmienione, a B3 pokazuje jeszcze starą formułę. Przeciągnij B2 jeszcze raz w dół do B3!",
+ "Ein Feld ist noch leer. Trag dort die Zahl ein.": "Jedno pole jest jeszcze puste. Wpisz tam liczbę.",
+ "Bei „Vorlage anwenden“ steht noch Akzent. Akzent macht die Zahlen nur fett. Wähl dort die passende Vorlage.": "Przy „Vorlage anwenden“ (zastosuj styl) jest jeszcze <strong>Akzent</strong> (akcent). Akzent tylko pogrubia liczby. Wybierz tam odpowiedni styl.",
+ "Ansicht → Formel": "Ansicht → Formel (Widok → Formuła)",
+ "Akzent": "Akzent (akcent)"
 }

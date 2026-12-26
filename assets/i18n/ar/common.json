@@ -434,7 +434,7 @@
  "Fehlerdetektiv": "محقّق الأخطاء",
  "WENN mit Text": "WENN مع نص",
  "Prozent": "النسبة المئوية",
- "Format → Bedingte Formatierung → Bedingung … → Weitere Regeln …": "Format → Bedingte Formatierung → Bedingung … → Weitere Regeln … (تنسيق ← شرطي ← شرط)",
+ "Format → Bedingte Formatierung → Bedingung … → Weitere Regeln …": "Format → Bedingte Formatierung → Bedingung … → Weitere Regeln … (تنسيق ← التنسيق الشرطي ← شرط … ← قواعد أخرى …)",
  "Wenn …": "إذا …",
  "Werkzeugkiste": "صندوق الأدوات",
  "Rechtsklick → Zellen formatieren … → Währung": "نقر يمين ← <strong>Zellen formatieren …</strong> (تنسيق الخلايا) ← <strong>Währung</strong> (العملة)",
@@ -574,7 +574,7 @@
  "Deine Schätzung": "تقديرك",
  "Zahlenstrahl": "خط الأعداد",
  "Festlegen": "تأكيد",
- "Menü Format → Bedingte Formatierung": "Menü Format → Bedingte Formatierung (قائمة تنسيق ← شرطي)",
+ "Menü Format → Bedingte Formatierung": "Menü Format → Bedingte Formatierung (قائمة تنسيق ← التنسيق الشرطي)",
  "Bedingte Formatierung verwalten": "Bedingte Formatierung verwalten (إدارة التنسيق الشرطي)",
  "Zellwert": "Zellwert (قيمة الخلية)",
  "Bereich": "Bereich (النطاق)",
@@ -686,5 +686,9 @@
  "B2 zeigt #NAME?: In der Formel steht ein Wort, das Calc nicht kennt. Hier brauchst du nur Zellen und Zahlen.": "‏B2 تُظهر ⁦#NAME?⁩: في الصيغة كلمة لا يعرفها ‏Calc. هنا تحتاج فقط إلى خلايا وأرقام.",
  "Hier soll eine Zahl herauskommen, aber in der Antwort steht Text. Zahlen, Zellen und Rechnungen schreibst du ohne Anführungszeichen.": "هنا يجب أن ينتج رقم، لكن في الجواب يوجد نص. اكتب الأرقام والخلايا والعمليات الحسابية <strong>بدون</strong> علامات تنصيص.",
  "Deine Frage stimmt. Aber die zwei Antworten sind vertauscht: Zuerst kommt der Dann-Teil (Antwort Ja), danach der Sonst-Teil (Antwort Nein).": "السؤال في صيغتك صحيح. لكن الجوابين معكوسان: أولًا يأتي جزء ‏Dann (الجواب نعم)، وبعده جزء ‏Sonst (الجواب لا).",
- "Du hast B2 geändert, B3 zeigt noch die alte Formel. Zieh B2 noch einmal nach unten bis B3!": "لقد غيّرت ‏B2، لكن ‏B3 ما زالت تُظهر الصيغة القديمة. اسحب ‏B2 مرة أخرى إلى الأسفل حتى ‏B3!"
+ "Du hast B2 geändert, B3 zeigt noch die alte Formel. Zieh B2 noch einmal nach unten bis B3!": "لقد غيّرت ‏B2، لكن ‏B3 ما زالت تُظهر الصيغة القديمة. اسحب ‏B2 مرة أخرى إلى الأسفل حتى ‏B3!",
+ "Ein Feld ist noch leer. Trag dort die Zahl ein.": "ما زال أحد الحقول فارغًا. اكتب الرقم هناك.",
+ "Bei „Vorlage anwenden“ steht noch Akzent. Akzent macht die Zahlen nur fett. Wähl dort die passende Vorlage.": "عند ‏„Vorlage anwenden“ (تطبيق النمط) ما زال مكتوبًا ‏<strong>Akzent</strong> (تمييز). ‏Akzent يجعل الأرقام عريضة فقط. اختر هناك النمط المناسب.",
+ "Ansicht → Formel": "Ansicht → Formel (عرض ← صيغة)",
+ "Akzent": "Akzent (تمييز)"
 }
