@@ -287,6 +287,8 @@
         const first = wrong.slice().sort((a, b) => a - b).slice(0, 3);   // höchstens drei, in Kurs-Reihenfolge
         first.forEach((i) => ul.appendChild(el("li", "", `<a href="${items[i].href}">${T(items[i].title)}</a>`)));
         box.appendChild(ul);
+        const rest = wrong.slice().sort((a, b) => a - b).slice(3);
+        if (rest.length) box.appendChild(el("p", "", T("Danach noch:") + " " + rest.map((i) => T(items[i].title)).join(", ")));
         box.appendChild(el("p", "", wrong.length > 3
           ? T("Fang mit diesen drei an.") + " " + T(opts.tip || "Mach dort Schritt 2 und 3. Dann komm hierher zurück.")
           : T(opts.tip || "Mach dort Schritt 2 und 3. Dann komm hierher zurück.")));

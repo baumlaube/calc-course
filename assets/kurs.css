@@ -620,7 +620,7 @@ details.woerter td { text-align: start; }
 .rubrik td.waehlbar { cursor: pointer; border-radius: 6px; transition: background .15s; }
 .rubrik td.waehlbar:hover { background: var(--surface-2); }
 .rubrik td.waehlbar:focus-visible { outline: 3px solid var(--accent); outline-offset: -3px; }
-.rubrik td.on { background: var(--accent); color: #fff; font-weight: 600; }
+.rubrik td.on, .rubrik td.waehlbar.on:hover { background: var(--accent); color: #fff; font-weight: 600; }
 .rubrik td.on code { color: inherit; background: transparent; }
 
 /* Belohnungs-Minispiel (spiel.js) */
