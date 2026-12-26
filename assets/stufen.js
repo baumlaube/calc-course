@@ -46,11 +46,14 @@
         feedback(fbEl, T("Im deutschen Calc schreibst du Kommazahlen mit <strong>Komma</strong>, z. B. <code>4,95</code>."), "hint"); return;
       }
       if (raw.includes("€")) {
-        feedback(fbEl, T("In der Formel steht kein €. Schreib nur die Zahl: <code>4,95</code>."), "hint"); return;
+        feedback(fbEl, T("In der Formel steht kein €. Schreib nur die Zahl, z. B. <code>4,95</code>."), "hint"); return;
       }
       const v = c.get("B2");
       if (v instanceof MiniCalc.CalcError) {
-        feedback(fbEl, v.code === "#NAME?"
+        if (/",|,"/.test(raw)) { feedback(fbEl, T("Zwischen den drei Teilen steht ein Semikolon <code>;</code> und kein Komma."), "hint"); return; }
+        feedback(fbEl, v.code === "#NAME?" && /^=(WENN|IF)\(/.test(raw)
+          ? T("B2 zeigt #NAME?: Text steht immer in Anführungszeichen – auch die Antworten, z. B. <code>\"Ja\"</code>.")
+          : v.code === "#NAME?"
           ? T("B2 zeigt #NAME?: Text steht immer in Anführungszeichen – auch die Antworten, z. B. <code>\"Ja\"</code>. Und die Funktion heißt WENN.")
           : T(`B2 zeigt ${v.code}. Prüfe: Text in Anführungszeichen, zwei Semikolons, Klammer zu am Ende.`), "hint");
         return;
@@ -63,7 +66,7 @@
         feedback(fbEl, T("In deiner Formel steht eine Zahl. Nimm die Grenze aus <code>C2</code> – dann kannst du sie später ändern."), "hint"); return;
       }
       if (/[<>=]"-?\d/.test(raw)) {
-        feedback(fbEl, T("Die Zahl in der Frage steht <strong>ohne</strong> Anführungszeichen, z. B. <code>A2&gt;=50</code>. Mit Anführungszeichen ist sie für Calc Text."), "hint"); return;
+        feedback(fbEl, T("Die Zahl in der Frage steht <strong>ohne</strong> Anführungszeichen, z. B. <code>A2&gt;7</code>. Mit Anführungszeichen ist sie für Calc Text."), "hint"); return;
       }
       // Vergleich schon richtig? Dann liegt es an Dann und Sonst, nicht am Zeichen.
       const zeichenOk = !!L.zeichen && L.zeichen.test(raw);
@@ -80,6 +83,7 @@
         feedback(fbEl, T("Du hast B2 geändert. Fülle noch einmal nach unten aus!"), "info"); return;
       }
       if (L.limit && !/C\$2/.test(raw)) { feedback(fbEl, T("Ohne <code>$</code> rutscht C2 beim Ziehen nach C3 – dort steht keine Grenze. Halte sie fest: <code>$C$2</code>."), "hint"); return; }
+      if (/A\$2/.test(raw) && !same(c.get("B3"), L.want(c.get("A3")))) { feedback(fbEl, T("Das <code>$</code> hält A2 fest. Darum schaut auch B3 in A2 nach und nicht in A3. Schreib A2 ohne <code>$</code>."), "hint"); return; }
       if (!same(c.get("B3"), L.want(c.get("A3")))) { feedback(fbEl, zeichenOk ? ANTWORTEN : L.hint3 ? L.hint3(c) : T("Zeile 3 stimmt noch nicht."), "hint"); return; }
       const p = (L.probe || []).find((x) => !same(MiniCalc.probe(c, { A2: x }, "B2"), L.want(x)));
       if (p !== undefined) {
@@ -112,6 +116,7 @@
               await c.fill("B2", ["B3"], 250);
             } },
           ...(i < levels.length - 1 ? [{ label: T("Nächste Stufe →"), onClick: () => {   // auf der letzten Stufe kein Weiter-Knopf
+              if (!solved && calc.getRaw("B2")) { check(calc, "weiter"); return; }   // genaue Meldung stehen lassen: Was fehlt noch?
               if (!solved) { feedback(fbEl, T("Erst diese Stufe schaffen – dann geht es weiter."), "hint"); return; }
               load(i + 1);
             } }] : []),
