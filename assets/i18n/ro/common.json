@@ -194,7 +194,6 @@
  "Stimmt der Name? Ist die Klammer zu?": "E corect numele? E închisă paranteza?",
  "In deiner Formel steht eine Zahl. Nimm die Grenze aus C2 – dann kannst du sie später ändern.": "În formula ta e un număr. Ia limita din <code>C2</code> – atunci o poți schimba mai târziu.",
  "Im deutschen Calc schreibst du Kommazahlen mit Komma, z. B. 4,95.": "În Calc-ul german scrii numerele zecimale cu <strong>virgulă</strong>, de ex. <code>4,95</code>.",
- "Die Zahl in der Frage steht ohne Anführungszeichen, z. B. A2>=50. Mit Anführungszeichen ist sie für Calc Text.": "Numărul din întrebare se scrie <strong>fără</strong> ghilimele, de ex. <code>A2&gt;=50</code>. Cu ghilimele, pentru Calc e text.",
  "Ohne $ rutscht C2 beim Ziehen nach C3 – dort steht keine Grenze. Halte sie fest: $C$2.": "Fără <code>$</code>, C2 alunecă la tragere în C3 – acolo nu e nicio limită. Fixeaz-o: <code>$C$2</code>.",
  "Calc kennt diese Funktion nicht (#NAME?). Sie heißt {}.": "Calc nu cunoaște această funcție (#NAME?). Ea se numește <code>{}</code>.",
  "Du kannst eine andere Antwort wählen oder weitergehen.": "Poți alege alt răspuns sau poți merge mai departe.",
@@ -656,7 +655,6 @@
  "Super gemacht. Noch Zeit? Oben warten weitere Aufgaben in Calc.": "Bravo. Mai ai timp? Sus te așteaptă alte teme în Calc.",
  "Zu den weiteren Aufgaben ↑": "La celelalte teme ↑",
  "Schau in den Reitern davor noch einmal nach. In der neuen Runde sind die Fragen neu gemischt. Manche kommen wieder.": "Mai uită-te o dată în filele de dinainte. În runda nouă întrebările sunt amestecate din nou. Unele vin iar.",
- "In der Formel steht kein €. Schreib nur die Zahl: 4,95.": "În formulă nu se scrie €. Scrie doar numărul: <code>4,95</code>.",
  "Dein Vergleich stimmt. Prüfe die Antworten: Was soll beim Dann-Teil herauskommen, was beim Sonst-Teil?": "Comparația ta e corectă. Verifică răspunsurile: ce trebuie să iasă la partea Dann (atunci), ce la partea Sonst (altfel)?",
  "Dein Vergleich stimmt. Prüfe die Antworten: Was kommt zuerst, was danach? Sind die Wörter richtig geschrieben?": "Comparația ta e corectă. Verifică răspunsurile: ce vine întâi, ce după aceea? Sunt cuvintele scrise corect?",
  "Für diese zwei Zeilen passt es. Aber wenn in A2 {} steht, stimmt das Ergebnis nicht. Prüfe deine Frage und die Antworten.": "Pentru aceste două rânduri se potrivește. Dar când în A2 este <strong>{}</strong>, rezultatul nu e corect. Verifică întrebarea și răspunsurile.",
@@ -680,5 +678,10 @@
  "Ich habe die Übungsprobe gemacht und gespeichert.": "Am făcut testul de exersare și l-am salvat.",
  "Setz den Haken, wenn du fertig bist. Hast du auch den Kurz-Check geschafft? Dann geht unten das Minispiel auf.": "Bifează când ai terminat. Ai trecut și verificarea rapidă? Atunci se deschide jos minijocul.",
  "Danach noch:": "După aceea și:",
- "Kreis mit Titel": "circulară cu titlu"
+ "Kreis mit Titel": "circulară cu titlu",
+ "In der Formel steht kein €. Schreib nur die Zahl, z. B. 4,95.": "În formulă nu se scrie €. Scrie doar numărul, de ex. <code>4,95</code>.",
+ "Zwischen den drei Teilen steht ein Semikolon ; und kein Komma.": "Între cele trei părți stă un punct și virgulă <code>;</code>, nu o virgulă.",
+ "B2 zeigt #NAME?: Text steht immer in Anführungszeichen – auch die Antworten, z. B. \"Ja\".": "B2 arată #NAME?: Textul stă mereu între ghilimele – și răspunsurile, de ex. <code>\"Ja\"</code>.",
+ "Die Zahl in der Frage steht ohne Anführungszeichen, z. B. A2>7. Mit Anführungszeichen ist sie für Calc Text.": "Numărul din întrebare se scrie <strong>fără</strong> ghilimele, de ex. <code>A2&gt;7</code>. Cu ghilimele, pentru Calc e text.",
+ "Das $ hält A2 fest. Darum schaut auch B3 in A2 nach und nicht in A3. Schreib A2 ohne $.": "Semnul <code>$</code> ține A2 pe loc. De aceea și B3 se uită în A2, nu în A3. Scrie A2 fără <code>$</code>."
 }

@@ -194,7 +194,6 @@
  "Stimmt der Name? Ist die Klammer zu?": "Je li naziv tačan? Je li zagrada zatvorena?",
  "In deiner Formel steht eine Zahl. Nimm die Grenze aus C2 – dann kannst du sie später ändern.": "U tvojoj formuli je broj. Uzmi granicu iz <code>C2</code> – onda je kasnije možeš promijeniti.",
  "Im deutschen Calc schreibst du Kommazahlen mit Komma, z. B. 4,95.": "U njemačkom Calcu decimalne brojeve pišeš sa <strong>zarezom</strong>, npr. <code>4,95</code>.",
- "Die Zahl in der Frage steht ohne Anführungszeichen, z. B. A2>=50. Mit Anführungszeichen ist sie für Calc Text.": "Broj u pitanju piše se <strong>bez</strong> navodnika, npr. <code>A2&gt;=50</code>. Sa navodnicima je za Calc tekst.",
  "Ohne $ rutscht C2 beim Ziehen nach C3 – dort steht keine Grenze. Halte sie fest: $C$2.": "Bez <code>$</code> C2 pri povlačenju sklizne u C3 – tamo nema granice. Učvrsti je: <code>$C$2</code>.",
  "Calc kennt diese Funktion nicht (#NAME?). Sie heißt {}.": "Calc ne poznaje ovu funkciju (#NAME?). Ona se zove <code>{}</code>.",
  "Du kannst eine andere Antwort wählen oder weitergehen.": "Možeš izabrati drugi odgovor ili ići dalje.",
@@ -656,7 +655,6 @@
  "Super gemacht. Noch Zeit? Oben warten weitere Aufgaben in Calc.": "Bravo. Još imaš vremena? Gore te čekaju drugi zadaci u Calcu.",
  "Zu den weiteren Aufgaben ↑": "Na druge zadatke ↑",
  "Schau in den Reitern davor noch einmal nach. In der neuen Runde sind die Fragen neu gemischt. Manche kommen wieder.": "Pogledaj još jednom u prethodnim karticama. U novoj rundi su pitanja ponovo izmiješana. Neka se ponavljaju.",
- "In der Formel steht kein €. Schreib nur die Zahl: 4,95.": "U formuli nema znaka €. Napiši samo broj: <code>4,95</code>.",
  "Dein Vergleich stimmt. Prüfe die Antworten: Was soll beim Dann-Teil herauskommen, was beim Sonst-Teil?": "Tvoje poređenje je tačno. Provjeri odgovore: šta treba izaći u dijelu Dann, a šta u dijelu Sonst?",
  "Dein Vergleich stimmt. Prüfe die Antworten: Was kommt zuerst, was danach? Sind die Wörter richtig geschrieben?": "Tvoje poređenje je tačno. Provjeri odgovore: šta dolazi prvo, a šta poslije? Jesu li riječi tačno napisane?",
  "Für diese zwei Zeilen passt es. Aber wenn in A2 {} steht, stimmt das Ergebnis nicht. Prüfe deine Frage und die Antworten.": "Za ova dva reda odgovara. Ali ako u A2 stoji <strong>{}</strong>, rezultat nije tačan. Provjeri svoje pitanje i odgovore.",
@@ -680,5 +678,10 @@
  "Ich habe die Übungsprobe gemacht und gespeichert.": "Uradio/la sam probni test i sačuvao/la ga.",
  "Setz den Haken, wenn du fertig bist. Hast du auch den Kurz-Check geschafft? Dann geht unten das Minispiel auf.": "Označi kvačicom kad završiš. Jesi li prošao/la i kratku provjeru? Onda se dolje otvara mini-igra.",
  "Danach noch:": "Poslije toga još:",
- "Kreis mit Titel": "kružni s naslovom"
+ "Kreis mit Titel": "kružni s naslovom",
+ "In der Formel steht kein €. Schreib nur die Zahl, z. B. 4,95.": "U formuli nema znaka €. Napiši samo broj, npr. <code>4,95</code>.",
+ "Zwischen den drei Teilen steht ein Semikolon ; und kein Komma.": "Između tri dijela stoji tačka-zarez <code>;</code>, a ne zarez.",
+ "B2 zeigt #NAME?: Text steht immer in Anführungszeichen – auch die Antworten, z. B. \"Ja\".": "B2 pokazuje #NAME?: tekst uvijek stoji pod navodnicima – i odgovori, npr. <code>\"Ja\"</code>.",
+ "Die Zahl in der Frage steht ohne Anführungszeichen, z. B. A2>7. Mit Anführungszeichen ist sie für Calc Text.": "Broj u pitanju piše se <strong>bez</strong> navodnika, npr. <code>A2&gt;7</code>. Sa navodnicima je za Calc tekst.",
+ "Das $ hält A2 fest. Darum schaut auch B3 in A2 nach und nicht in A3. Schreib A2 ohne $.": "Znak <code>$</code> drži A2 fiksno. Zato i B3 gleda u A2, a ne u A3. Napiši A2 bez <code>$</code>."
 }

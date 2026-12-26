@@ -194,7 +194,6 @@
  "Stimmt der Name? Ist die Klammer zu?": "A është emri i saktë? A është kllapa e mbyllur?",
  "In deiner Formel steht eine Zahl. Nimm die Grenze aus C2 – dann kannst du sie später ändern.": "Në formulën tënde ka një numër. Merr kufirin nga <code>C2</code> – atëherë mund ta ndryshosh më vonë.",
  "Im deutschen Calc schreibst du Kommazahlen mit Komma, z. B. 4,95.": "Në Calc-un gjerman numrat dhjetorë i shkruan me <strong>presje</strong>, p.sh. <code>4,95</code>.",
- "Die Zahl in der Frage steht ohne Anführungszeichen, z. B. A2>=50. Mit Anführungszeichen ist sie für Calc Text.": "Numri në pyetje shkruhet <strong>pa</strong> thonjëza, p.sh. <code>A2&gt;=50</code>. Me thonjëza për Calc është tekst.",
  "Ohne $ rutscht C2 beim Ziehen nach C3 – dort steht keine Grenze. Halte sie fest: $C$2.": "Pa <code>$</code>, C2 rrëshqet gjatë tërheqjes te C3 – aty nuk ka kufi. Fiksoje: <code>$C$2</code>.",
  "Calc kennt diese Funktion nicht (#NAME?). Sie heißt {}.": "Calc nuk e njeh këtë funksion (#NAME?). Ai quhet <code>{}</code>.",
  "Du kannst eine andere Antwort wählen oder weitergehen.": "Mund të zgjedhësh një përgjigje tjetër ose të vazhdosh.",
@@ -656,7 +655,6 @@
  "Super gemacht. Noch Zeit? Oben warten weitere Aufgaben in Calc.": "Të lumtë. Ke ende kohë? Lart të presin detyra të tjera në Calc.",
  "Zu den weiteren Aufgaben ↑": "Te detyrat e tjera ↑",
  "Schau in den Reitern davor noch einmal nach. In der neuen Runde sind die Fragen neu gemischt. Manche kommen wieder.": "Shiko edhe një herë te skedat më parë. Në raundin e ri pyetjet janë përzier përsëri. Disa vijnë përsëri.",
- "In der Formel steht kein €. Schreib nur die Zahl: 4,95.": "Në formulë nuk shkruhet €. Shkruaj vetëm numrin: <code>4,95</code>.",
  "Dein Vergleich stimmt. Prüfe die Antworten: Was soll beim Dann-Teil herauskommen, was beim Sonst-Teil?": "Krahasimi yt është i saktë. Kontrollo përgjigjet: Çfarë duhet të dalë te pjesa Dann (atëherë), çfarë te pjesa Sonst (përndryshe)?",
  "Dein Vergleich stimmt. Prüfe die Antworten: Was kommt zuerst, was danach? Sind die Wörter richtig geschrieben?": "Krahasimi yt është i saktë. Kontrollo përgjigjet: Çfarë vjen e para, çfarë pas saj? A janë fjalët të shkruara saktë?",
  "Für diese zwei Zeilen passt es. Aber wenn in A2 {} steht, stimmt das Ergebnis nicht. Prüfe deine Frage und die Antworten.": "Për këto dy rreshta përshtatet. Por kur në A2 është <strong>{}</strong>, rezultati nuk është i saktë. Kontrollo pyetjen tënde dhe përgjigjet.",
@@ -680,5 +678,10 @@
  "Ich habe die Übungsprobe gemacht und gespeichert.": "E bëra provimin prove dhe e ruajta.",
  "Setz den Haken, wenn du fertig bist. Hast du auch den Kurz-Check geschafft? Dann geht unten das Minispiel auf.": "Vër shenjën kur ta kesh mbaruar. A e ke kaluar edhe kontrollin e shpejtë? Atëherë poshtë hapet miniloja.",
  "Danach noch:": "Pas kësaj edhe:",
- "Kreis mit Titel": "rrethor me titull"
+ "Kreis mit Titel": "rrethor me titull",
+ "In der Formel steht kein €. Schreib nur die Zahl, z. B. 4,95.": "Në formulë nuk shkruhet €. Shkruaj vetëm numrin, p.sh. <code>4,95</code>.",
+ "Zwischen den drei Teilen steht ein Semikolon ; und kein Komma.": "Midis tri pjesëve ka një pikëpresje <code>;</code> dhe jo presje.",
+ "B2 zeigt #NAME?: Text steht immer in Anführungszeichen – auch die Antworten, z. B. \"Ja\".": "B2 tregon #NAME?: Teksti shkon gjithmonë në thonjëza – edhe përgjigjet, p.sh. <code>\"Ja\"</code>.",
+ "Die Zahl in der Frage steht ohne Anführungszeichen, z. B. A2>7. Mit Anführungszeichen ist sie für Calc Text.": "Numri në pyetje shkruhet <strong>pa</strong> thonjëza, p.sh. <code>A2&gt;7</code>. Me thonjëza për Calc është tekst.",
+ "Das $ hält A2 fest. Darum schaut auch B3 in A2 nach und nicht in A3. Schreib A2 ohne $.": "Shenja <code>$</code> e mban A2 të fiksuar. Prandaj edhe B3 shikon te A2 dhe jo te A3. Shkruaje A2 pa <code>$</code>."
 }

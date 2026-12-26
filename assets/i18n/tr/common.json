@@ -194,7 +194,6 @@
  "Stimmt der Name? Ist die Klammer zu?": "İsim doğru mu? Parantez kapalı mı?",
  "In deiner Formel steht eine Zahl. Nimm die Grenze aus C2 – dann kannst du sie später ändern.": "Formülünde bir sayı var. Sınırı <code>C2</code>'den al – o zaman onu sonra değiştirebilirsin.",
  "Im deutschen Calc schreibst du Kommazahlen mit Komma, z. B. 4,95.": "Almanca Calc'ta ondalık sayıları <strong>virgülle</strong> yazarsın, örneğin <code>4,95</code>.",
- "Die Zahl in der Frage steht ohne Anführungszeichen, z. B. A2>=50. Mit Anführungszeichen ist sie für Calc Text.": "Sorudaki sayı tırnak işareti <strong>olmadan</strong> yazılır, örneğin <code>A2&gt;=50</code>. Tırnak işaretiyle Calc için metindir.",
  "Ohne $ rutscht C2 beim Ziehen nach C3 – dort steht keine Grenze. Halte sie fest: $C$2.": "<code>$</code> olmadan C2 sürüklerken C3'e kayar – orada sınır yok. Onu sabitle: <code>$C$2</code>.",
  "Calc kennt diese Funktion nicht (#NAME?). Sie heißt {}.": "Calc bu fonksiyonu tanımıyor (#NAME?). Adı <code>{}</code>.",
  "Du kannst eine andere Antwort wählen oder weitergehen.": "Başka bir cevap seçebilir ya da devam edebilirsin.",
@@ -656,7 +655,6 @@
  "Super gemacht. Noch Zeit? Oben warten weitere Aufgaben in Calc.": "Harika iş çıkardın. Hâlâ vaktin var mı? Yukarıda Calc'ta başka görevler bekliyor.",
  "Zu den weiteren Aufgaben ↑": "Diğer görevlere ↑",
  "Schau in den Reitern davor noch einmal nach. In der neuen Runde sind die Fragen neu gemischt. Manche kommen wieder.": "Önceki sekmelere bir daha bak. Yeni turda sorular yeniden karıştırıldı. Bazıları tekrar gelir.",
- "In der Formel steht kein €. Schreib nur die Zahl: 4,95.": "Formülde € yok. Sadece sayıyı yaz: <code>4,95</code>.",
  "Dein Vergleich stimmt. Prüfe die Antworten: Was soll beim Dann-Teil herauskommen, was beim Sonst-Teil?": "Karşılaştırman doğru. Cevapları kontrol et: Dann (o zaman) kısmında ne çıkmalı, Sonst (yoksa) kısmında ne?",
  "Dein Vergleich stimmt. Prüfe die Antworten: Was kommt zuerst, was danach? Sind die Wörter richtig geschrieben?": "Karşılaştırman doğru. Cevapları kontrol et: Önce ne geliyor, sonra ne? Kelimeler doğru yazılmış mı?",
  "Für diese zwei Zeilen passt es. Aber wenn in A2 {} steht, stimmt das Ergebnis nicht. Prüfe deine Frage und die Antworten.": "Bu iki satır için uyuyor. Ama A2'de <strong>{}</strong> olursa sonuç doğru olmaz. Soruyu ve cevapları kontrol et.",
@@ -680,5 +678,10 @@
  "Ich habe die Übungsprobe gemacht und gespeichert.": "Deneme sınavını yaptım ve kaydettim.",
  "Setz den Haken, wenn du fertig bist. Hast du auch den Kurz-Check geschafft? Dann geht unten das Minispiel auf.": "Bitirince tik koy. Kısa kontrolü de geçtin mi? O zaman aşağıda mini oyun açılır.",
  "Danach noch:": "Ondan sonra ayrıca:",
- "Kreis mit Titel": "başlıklı daire"
+ "Kreis mit Titel": "başlıklı daire",
+ "In der Formel steht kein €. Schreib nur die Zahl, z. B. 4,95.": "Formülde € yok. Sadece sayıyı yaz, örneğin <code>4,95</code>.",
+ "Zwischen den drei Teilen steht ein Semikolon ; und kein Komma.": "Üç kısmın arasında noktalı virgül <code>;</code> durur, virgül değil.",
+ "B2 zeigt #NAME?: Text steht immer in Anführungszeichen – auch die Antworten, z. B. \"Ja\".": "B2 #NAME? gösteriyor: Metin her zaman tırnak içine yazılır – cevaplar da, örneğin <code>\"Ja\"</code>.",
+ "Die Zahl in der Frage steht ohne Anführungszeichen, z. B. A2>7. Mit Anführungszeichen ist sie für Calc Text.": "Sorudaki sayı tırnak işareti <strong>olmadan</strong> yazılır, örneğin <code>A2&gt;7</code>. Tırnak işaretiyle Calc için metindir.",
+ "Das $ hält A2 fest. Darum schaut auch B3 in A2 nach und nicht in A3. Schreib A2 ohne $.": "<code>$</code> A2'yi sabitler. Bu yüzden B3 de A2'ye bakar, A3'e değil. A2'yi <code>$</code> olmadan yaz."
 }

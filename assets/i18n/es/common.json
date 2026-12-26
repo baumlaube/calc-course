@@ -194,7 +194,6 @@
  "Stimmt der Name? Ist die Klammer zu?": "¿Está bien el nombre? ¿Está cerrado el paréntesis?",
  "In deiner Formel steht eine Zahl. Nimm die Grenze aus C2 – dann kannst du sie später ändern.": "En tu fórmula hay un número. Toma el límite de <code>C2</code>; así podrás cambiarlo más tarde.",
  "Im deutschen Calc schreibst du Kommazahlen mit Komma, z. B. 4,95.": "En el Calc alemán escribes los decimales con <strong>coma</strong>, p. ej. <code>4,95</code>.",
- "Die Zahl in der Frage steht ohne Anführungszeichen, z. B. A2>=50. Mit Anführungszeichen ist sie für Calc Text.": "El número de la pregunta va <strong>sin</strong> comillas, p. ej. <code>A2&gt;=50</code>. Con comillas, para Calc es texto.",
  "Ohne $ rutscht C2 beim Ziehen nach C3 – dort steht keine Grenze. Halte sie fest: $C$2.": "Sin <code>$</code>, C2 se desliza a C3 al arrastrar, y ahí no hay límite. Fíjalo: <code>$C$2</code>.",
  "Calc kennt diese Funktion nicht (#NAME?). Sie heißt {}.": "Calc no conoce esta función (#NAME?). Se llama <code>{}</code>.",
  "Du kannst eine andere Antwort wählen oder weitergehen.": "Puedes elegir otra respuesta o seguir.",
@@ -656,7 +655,6 @@
  "Super gemacht. Noch Zeit? Oben warten weitere Aufgaben in Calc.": "¡Muy bien! ¿Todavía tienes tiempo? Arriba te esperan más tareas en Calc.",
  "Zu den weiteren Aufgaben ↑": "A las demás tareas ↑",
  "Schau in den Reitern davor noch einmal nach. In der neuen Runde sind die Fragen neu gemischt. Manche kommen wieder.": "Vuelve a mirar en las pestañas anteriores. En la nueva ronda las preguntas se mezclan otra vez. Algunas vuelven a salir.",
- "In der Formel steht kein €. Schreib nur die Zahl: 4,95.": "En la fórmula no va el €. Escribe solo el número: <code>4,95</code>.",
  "Dein Vergleich stimmt. Prüfe die Antworten: Was soll beim Dann-Teil herauskommen, was beim Sonst-Teil?": "Tu comparación está bien. Revisa las respuestas: ¿qué debe salir en la parte Dann y qué en la parte Sonst?",
  "Dein Vergleich stimmt. Prüfe die Antworten: Was kommt zuerst, was danach? Sind die Wörter richtig geschrieben?": "Tu comparación está bien. Revisa las respuestas: ¿qué va primero y qué va después? ¿Están bien escritas las palabras?",
  "Für diese zwei Zeilen passt es. Aber wenn in A2 {} steht, stimmt das Ergebnis nicht. Prüfe deine Frage und die Antworten.": "Para estas dos filas funciona. Pero si en A2 hay <strong>{}</strong>, el resultado no está bien. Revisa tu pregunta y las respuestas.",
@@ -680,5 +678,10 @@
  "Ich habe die Übungsprobe gemacht und gespeichert.": "He hecho el examen de práctica y lo he guardado.",
  "Setz den Haken, wenn du fertig bist. Hast du auch den Kurz-Check geschafft? Dann geht unten das Minispiel auf.": "Marca la casilla cuando termines. ¿Has superado también la comprobación rápida? Entonces se abre abajo el minijuego.",
  "Danach noch:": "Después, además:",
- "Kreis mit Titel": "circular con título"
+ "Kreis mit Titel": "circular con título",
+ "In der Formel steht kein €. Schreib nur die Zahl, z. B. 4,95.": "En la fórmula no va el €. Escribe solo el número, p. ej. <code>4,95</code>.",
+ "Zwischen den drei Teilen steht ein Semikolon ; und kein Komma.": "Entre las tres partes va un punto y coma <code>;</code> y no una coma.",
+ "B2 zeigt #NAME?: Text steht immer in Anführungszeichen – auch die Antworten, z. B. \"Ja\".": "B2 muestra #NAME?: el texto va siempre entre comillas, también las respuestas, p. ej. <code>\"Ja\"</code>.",
+ "Die Zahl in der Frage steht ohne Anführungszeichen, z. B. A2>7. Mit Anführungszeichen ist sie für Calc Text.": "El número de la pregunta va <strong>sin</strong> comillas, p. ej. <code>A2&gt;7</code>. Con comillas, para Calc es texto.",
+ "Das $ hält A2 fest. Darum schaut auch B3 in A2 nach und nicht in A3. Schreib A2 ohne $.": "El <code>$</code> mantiene fija A2. Por eso B3 también mira en A2 y no en A3. Escribe A2 sin <code>$</code>."
 }

@@ -194,7 +194,6 @@
  "Stimmt der Name? Ist die Klammer zu?": "نام درست است؟ پرانتز بسته است؟",
  "In deiner Formel steht eine Zahl. Nimm die Grenze aus C2 – dann kannst du sie später ändern.": "در فرمولت یک عدد هست. حد را از <code>C2</code> بگیر – آن‌وقت بعداً می‌توانی آن را عوض کنی.",
  "Im deutschen Calc schreibst du Kommazahlen mit Komma, z. B. 4,95.": "در Calc آلمانی عددهای اعشاری را با <strong>ویرگول</strong> می‌نویسی، مثلاً <code>4,95</code>.",
- "Die Zahl in der Frage steht ohne Anführungszeichen, z. B. A2>=50. Mit Anführungszeichen ist sie für Calc Text.": "عدد در سؤال <strong>بدون</strong> گیومه نوشته می‌شود، مثلاً <code>A2&gt;=50</code>. با گیومه برای Calc متن است.",
  "Ohne $ rutscht C2 beim Ziehen nach C3 – dort steht keine Grenze. Halte sie fest: $C$2.": "بدون <code>$</code>، C2 هنگام کشیدن به C3 می‌لغزد – آنجا حدی نیست. آن را ثابت کن: <code>$C$2</code>.",
  "Calc kennt diese Funktion nicht (#NAME?). Sie heißt {}.": "Calc این تابع را نمی‌شناسد (⁦#NAME?⁩). اسمش <code>{}</code> است.",
  "Du kannst eine andere Antwort wählen oder weitergehen.": "می‌توانی جواب دیگری انتخاب کنی یا ادامه بدهی.",
@@ -656,7 +655,6 @@
  "Super gemacht. Noch Zeit? Oben warten weitere Aufgaben in Calc.": "آفرین. هنوز وقت داری؟ بالا تمرین‌های دیگری در Calc منتظر توست.",
  "Zu den weiteren Aufgaben ↑": "برو به تمرین‌های دیگر ↑",
  "Schau in den Reitern davor noch einmal nach. In der neuen Runde sind die Fragen neu gemischt. Manche kommen wieder.": "دوباره در زبانه‌های قبلی نگاه کن. در دور جدید سؤال‌ها از نو مخلوط شده‌اند. بعضی‌ها دوباره می‌آیند.",
- "In der Formel steht kein €. Schreib nur die Zahl: 4,95.": "در فرمول علامت €‎ نیست. فقط عدد را بنویس: ‏<code>4,95</code>.",
  "Dein Vergleich stimmt. Prüfe die Antworten: Was soll beim Dann-Teil herauskommen, was beim Sonst-Teil?": "مقایسه‌ات درست است. جواب‌ها را بررسی کن: در بخش ‏Dann (آن‌وقت) چه باید بیاید و در بخش ‏Sonst (وگرنه) چه؟",
  "Dein Vergleich stimmt. Prüfe die Antworten: Was kommt zuerst, was danach? Sind die Wörter richtig geschrieben?": "مقایسه‌ات درست است. جواب‌ها را بررسی کن: کدام اول می‌آید و کدام بعد؟ آیا کلمه‌ها درست نوشته شده‌اند؟",
  "Für diese zwei Zeilen passt es. Aber wenn in A2 {} steht, stimmt das Ergebnis nicht. Prüfe deine Frage und die Antworten.": "برای این دو ردیف درست است. ولی اگر در ‏A2 <strong>{}</strong> باشد، نتیجه درست نیست. سؤال و جواب‌هایت را بررسی کن.",
@@ -680,5 +678,10 @@
  "Ich habe die Übungsprobe gemacht und gespeichert.": "امتحان آزمایشی را انجام دادم و ذخیره کردم.",
  "Setz den Haken, wenn du fertig bist. Hast du auch den Kurz-Check geschafft? Dann geht unten das Minispiel auf.": "وقتی کارت تمام شد، تیک بزن. بررسی کوتاه را هم با موفقیت انجام دادی؟ آن‌وقت پایین بازی کوچک باز می‌شود.",
  "Danach noch:": "بعد از آن هم:",
- "Kreis mit Titel": "دایره‌ای با عنوان"
+ "Kreis mit Titel": "دایره‌ای با عنوان",
+ "In der Formel steht kein €. Schreib nur die Zahl, z. B. 4,95.": "در فرمول علامت €‎ نیست. فقط عدد را بنویس، مثلاً ‏<code>4,95</code>.",
+ "Zwischen den drei Teilen steht ein Semikolon ; und kein Komma.": "بین سه بخش یک نقطه‌ویرگول ‏<code>;</code> می‌آید، نه ویرگول.",
+ "B2 zeigt #NAME?: Text steht immer in Anführungszeichen – auch die Antworten, z. B. \"Ja\".": "‏B2 خطای ⁦#NAME?⁩ را نشان می‌دهد: متن همیشه داخل گیومه است – جواب‌ها هم، مثلاً ‏<code>\"Ja\"</code>.",
+ "Die Zahl in der Frage steht ohne Anführungszeichen, z. B. A2>7. Mit Anführungszeichen ist sie für Calc Text.": "عدد در سؤال <strong>بدون</strong> گیومه نوشته می‌شود، مثلاً ‏<code>A2&gt;7</code>. با گیومه برای ‏Calc متن است.",
+ "Das $ hält A2 fest. Darum schaut auch B3 in A2 nach und nicht in A3. Schreib A2 ohne $.": "علامت ‏<code>$</code> خانهٔ ‏A2 را ثابت نگه می‌دارد. برای همین ‏B3 هم در ‏A2 نگاه می‌کند، نه در ‏A3. ‏A2 را بدون ‏<code>$</code> بنویس."
 }

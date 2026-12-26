@@ -133,5 +133,6 @@
  "in keiner": "ni u jednoj",
  "Viele „ok“ machen die Liste unübersichtlich. Ab 20 % soll in Spalte C gar nichts stehen – nur „laden!“ fällt auf. Für „nichts“ schreibst du zwei Anführungszeichen ohne etwas dazwischen: \"\". Schreib die Formel in C3 und füll sie nach unten aus.": "Mnogo „ok“ čini listu nepreglednom. Od 20 % naviše u koloni C ne treba stajati <strong>ništa</strong> – upada u oči samo „laden!“ (napuni!). Za „ništa“ pišeš dva navodnika bez ičega između: <code>\"\"</code>. Upiši formulu u C3 i popuni prema dolje.",
  "Die Altersgrenze steht in B2. Sie kann sich ändern. Welche Formel in C5 stimmt nach dem Ziehen und auch nach einer neuen Grenze?": "Starosna granica stoji u B2. Može se promijeniti. Koja formula u C5 je tačna nakon povlačenja i nakon nove granice?",
- "✔ Genau – in allen drei!": "✔ Tako je – u sve tri!"
+ "✔ Genau – in allen drei!": "✔ Tako je – u sve tri!",
+ "Nimm die Funktion WENN: =WENN(Prüfung;Dann;Sonst).": "Uzmi funkciju WENN (AKO): <code>=WENN(Prüfung;Dann;Sonst)</code>."
 }

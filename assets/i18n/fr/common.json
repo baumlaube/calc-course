@@ -194,7 +194,6 @@
  "Stimmt der Name? Ist die Klammer zu?": "Le nom est-il juste ? La parenthèse est-elle fermée ?",
  "In deiner Formel steht eine Zahl. Nimm die Grenze aus C2 – dann kannst du sie später ändern.": "Dans ta formule, il y a un nombre. Prends la limite dans <code>C2</code> – comme ça, tu pourras la changer plus tard.",
  "Im deutschen Calc schreibst du Kommazahlen mit Komma, z. B. 4,95.": "Dans Calc en allemand, tu écris les nombres décimaux avec une <strong>virgule</strong>, par ex. <code>4,95</code>.",
- "Die Zahl in der Frage steht ohne Anführungszeichen, z. B. A2>=50. Mit Anführungszeichen ist sie für Calc Text.": "Le nombre dans la question s'écrit <strong>sans</strong> guillemets, par ex. <code>A2&gt;=50</code>. Avec des guillemets, c'est du texte pour Calc.",
  "Ohne $ rutscht C2 beim Ziehen nach C3 – dort steht keine Grenze. Halte sie fest: $C$2.": "Sans <code>$</code>, C2 glisse vers C3 quand tu tires – là, il n'y a pas de limite. Fixe-la : <code>$C$2</code>.",
  "Calc kennt diese Funktion nicht (#NAME?). Sie heißt {}.": "Calc ne connaît pas cette fonction (#NAME?). Elle s'appelle <code>{}</code>.",
  "Du kannst eine andere Antwort wählen oder weitergehen.": "Tu peux choisir une autre réponse ou continuer.",
@@ -656,7 +655,6 @@
  "Super gemacht. Noch Zeit? Oben warten weitere Aufgaben in Calc.": "Bien joué. Encore du temps ? D'autres exercices dans Calc t'attendent plus haut.",
  "Zu den weiteren Aufgaben ↑": "Vers les autres exercices ↑",
  "Schau in den Reitern davor noch einmal nach. In der neuen Runde sind die Fragen neu gemischt. Manche kommen wieder.": "Regarde encore une fois dans les onglets d'avant. Dans la nouvelle manche, les questions sont mélangées à nouveau. Certaines reviennent.",
- "In der Formel steht kein €. Schreib nur die Zahl: 4,95.": "Dans la formule, il n'y a pas de €. Écris seulement le nombre : <code>4,95</code>.",
  "Dein Vergleich stimmt. Prüfe die Antworten: Was soll beim Dann-Teil herauskommen, was beim Sonst-Teil?": "Ta comparaison est juste. Vérifie les réponses : que doit donner le Dann-Teil (partie « alors »), et le Sonst-Teil (partie « sinon ») ?",
  "Dein Vergleich stimmt. Prüfe die Antworten: Was kommt zuerst, was danach? Sind die Wörter richtig geschrieben?": "Ta comparaison est juste. Vérifie les réponses : qu'est-ce qui vient d'abord, qu'est-ce qui vient après ? Les mots sont-ils bien écrits ?",
  "Für diese zwei Zeilen passt es. Aber wenn in A2 {} steht, stimmt das Ergebnis nicht. Prüfe deine Frage und die Antworten.": "Pour ces deux lignes, ça marche. Mais si A2 contient <strong>{}</strong>, le résultat n'est pas juste. Vérifie ta question et les réponses.",
@@ -680,5 +678,10 @@
  "Ich habe die Übungsprobe gemacht und gespeichert.": "J'ai fait le contrôle d'entraînement et je l'ai enregistré.",
  "Setz den Haken, wenn du fertig bist. Hast du auch den Kurz-Check geschafft? Dann geht unten das Minispiel auf.": "Coche quand tu as fini. As-tu aussi réussi le Kurz-Check ? Alors le mini-jeu s'ouvre en bas.",
  "Danach noch:": "Ensuite, encore :",
- "Kreis mit Titel": "secteurs avec titre"
+ "Kreis mit Titel": "secteurs avec titre",
+ "In der Formel steht kein €. Schreib nur die Zahl, z. B. 4,95.": "Dans la formule, il n'y a pas de €. Écris seulement le nombre, p. ex. <code>4,95</code>.",
+ "Zwischen den drei Teilen steht ein Semikolon ; und kein Komma.": "Entre les trois parties, il y a un point-virgule <code>;</code> et pas une virgule.",
+ "B2 zeigt #NAME?: Text steht immer in Anführungszeichen – auch die Antworten, z. B. \"Ja\".": "B2 affiche #NAME? : le texte se met toujours entre guillemets – les réponses aussi, p. ex. <code>\"Ja\"</code>.",
+ "Die Zahl in der Frage steht ohne Anführungszeichen, z. B. A2>7. Mit Anführungszeichen ist sie für Calc Text.": "Le nombre dans la question s'écrit <strong>sans</strong> guillemets, p. ex. <code>A2&gt;7</code>. Avec des guillemets, c'est du texte pour Calc.",
+ "Das $ hält A2 fest. Darum schaut auch B3 in A2 nach und nicht in A3. Schreib A2 ohne $.": "Le <code>$</code> garde A2 fixe. C'est pourquoi B3 regarde aussi dans A2 et pas dans A3. Écris A2 sans <code>$</code>."
 }
