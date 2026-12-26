@@ -150,5 +150,6 @@
  "Der Sonst-Teil fehlt noch. Auch für „nichts“ musst du etwas schreiben: zwei Anführungszeichen \"\". Sonst zeigt Calc in den anderen Zeilen FALSCH oder 0.": "بخش ‏Sonst هنوز کم است. برای «هیچ چیز» هم باید چیزی بنویسی: دو علامت نقل‌قول ‏<code>\"\"</code>. وگرنه ‏Calc در ردیف‌های دیگر ‏FALSCH (نادرست) یا ‏0 نشان می‌دهد.",
  "Klick C4 an: Aus B1 wurde B2. Halte B1 mit $ fest: $B$1": "روی ‏C4 کلیک کن: ‏B1 شد ‏B2. ‏B1 را با ‏<code>$</code> ثابت کن: ‏<code>$B$1</code>",
  "Bei einer Bestellung ab 20 € ist die Lieferung kostenlos: 0 €. Sonst kostet die Lieferung 2,50 €. Schreib die Formel in B2.": "برای سفارش <strong>از ⁦20 €‎⁩ به بالا</strong> ارسال رایگان است: ⁦0 €‎⁩. وگرنه هزینهٔ ارسال ⁦2,50 €‎⁩ است. فرمول را در ‏B2 بنویس.",
- "„Ab 20 €“ heißt: Auch 20 € zählt. Nimm >=.": "«از ⁦20 €‎⁩ به بالا» یعنی: خود ⁦20 €‎⁩ هم حساب می‌شود. ‏<code>&gt;=</code> را بگیر."
+ "„Ab 20 €“ heißt: Auch 20 € zählt. Nimm >=.": "«از ⁦20 €‎⁩ به بالا» یعنی: خود ⁦20 €‎⁩ هم حساب می‌شود. ‏<code>&gt;=</code> را بگیر.",
+ "Klick C4 an: Dort steht immer noch B3. B3 soll beim Ziehen mitwandern. Nur B1 bekommt $.": "روی ‏C4 کلیک کن: آنجا هنوز ‏B3 نوشته شده. ‏B3 باید موقع کشیدن جابه‌جا شود. فقط ‏B1 علامت ‏<code>$</code> می‌گیرد."
 }

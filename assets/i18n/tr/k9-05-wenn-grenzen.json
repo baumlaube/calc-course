@@ -90,7 +90,7 @@
  "Klick C5 an, danach C6. Lies jedes Mal, wie Calc rechnet.": "<strong>Önce C5'e, sonra C6'ya tıkla.</strong> Her seferinde Calc'ın nasıl hesapladığını oku.",
  "Überleg: Das Kino ändert die Grenze in B1 von 14 auf 16. Tom ist 15. Was zahlt er dann?": "<strong>Düşün:</strong> Sinema, B1'deki sınırı 14'ten <strong>16</strong>'ya çıkarıyor. Tom 15 yaşında. O zaman ne kadar öder?",
  "9 €, so wie vorher": "9 €, önceki gibi",
- "Der Preis ändert sich erst, wenn man die Formel ändert.": "Bu ancak formül değiştirilirse olur.",
+ "Der Preis ändert sich erst, wenn man die Formel ändert.": "Fiyat ancak formül değiştirilirse değişir.",
  "📋 Spicker: Vergleichszeichen": "📋 Kopya kâğıdı: karşılaştırma işaretleri",
  "Ist der Akku unter der Grenze in B1, soll in Spalte C laden! stehen (mit Ausrufezeichen), sonst ok. Schreib die Formel in C3. Zieh sie dann nach unten bis C6.": "Şarj B1'deki sınırın altındaysa C sütununda <strong>laden!</strong> (şarj et!) yazmalı – ünlem işaretiyle, değilse <strong>ok</strong>. Formülü C3'e yaz. Sonra onu aşağı C6'ya kadar sürükle.",
  "Sag zuerst den Satz: Wenn …, dann …, sonst … Danach baust du die Formel: =WENN(Frage;Dann;Sonst)": "Önce cümleyi söyle: <strong>Eğer</strong> …, <strong>o zaman</strong> …, <strong>değilse</strong> … Sonra formülü kurarsın: <code>=WENN(Frage;Dann;Sonst)</code> (soru; o zaman; değilse)",
@@ -150,5 +150,6 @@
  "Der Sonst-Teil fehlt noch. Auch für „nichts“ musst du etwas schreiben: zwei Anführungszeichen \"\". Sonst zeigt Calc in den anderen Zeilen FALSCH oder 0.": "Sonst kısmı hâlâ eksik. “Hiçbir şey” için de bir şey yazman gerekir: iki tırnak işareti <code>\"\"</code>. Yoksa Calc diğer satırlarda FALSCH (yanlış) veya 0 gösterir.",
  "Klick C4 an: Aus B1 wurde B2. Halte B1 mit $ fest: $B$1": "C4'e tıkla: B1, B2 olmuş. B1'i <code>$</code> ile sabitle: <code>$B$1</code>",
  "Bei einer Bestellung ab 20 € ist die Lieferung kostenlos: 0 €. Sonst kostet die Lieferung 2,50 €. Schreib die Formel in B2.": "<strong>20 €'dan itibaren</strong> siparişlerde teslimat ücretsiz: 0 €. Değilse teslimat 2,50 € tutar. Formülü B2'ye yaz.",
- "„Ab 20 €“ heißt: Auch 20 € zählt. Nimm >=.": "“20 €'dan itibaren” demek: 20 € da sayılır. <code>&gt;=</code> kullan."
+ "„Ab 20 €“ heißt: Auch 20 € zählt. Nimm >=.": "“20 €'dan itibaren” demek: 20 € da sayılır. <code>&gt;=</code> kullan.",
+ "Klick C4 an: Dort steht immer noch B3. B3 soll beim Ziehen mitwandern. Nur B1 bekommt $.": "C4'e tıkla: Orada hâlâ B3 yazıyor. B3 çekerken kaymalı. Sadece B1 <code>$</code> alır."
 }

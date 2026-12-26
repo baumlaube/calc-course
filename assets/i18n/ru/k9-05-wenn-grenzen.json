@@ -90,7 +90,7 @@
  "Klick C5 an, danach C6. Lies jedes Mal, wie Calc rechnet.": "<strong>Щёлкни по C5, потом по C6.</strong> Каждый раз читай, как считает Calc.",
  "Überleg: Das Kino ändert die Grenze in B1 von 14 auf 16. Tom ist 15. Was zahlt er dann?": "<strong>Подумай:</strong> Кинотеатр меняет границу в B1 с 14 на <strong>16</strong>. Тому 15 лет. Сколько он тогда заплатит?",
  "9 €, so wie vorher": "9 €, как и раньше",
- "Der Preis ändert sich erst, wenn man die Formel ändert.": "Это сработает, только если изменить формулу.",
+ "Der Preis ändert sich erst, wenn man die Formel ändert.": "Цена изменится, только если изменить формулу.",
  "📋 Spicker: Vergleichszeichen": "📋 Шпаргалка: знаки сравнения",
  "Ist der Akku unter der Grenze in B1, soll in Spalte C laden! stehen (mit Ausrufezeichen), sonst ok. Schreib die Formel in C3. Zieh sie dann nach unten bis C6.": "Если заряд ниже границы в B1, в столбце C должно стоять <strong>laden!</strong> (зарядить!) – с восклицательным знаком, иначе <strong>ok</strong>. Напиши формулу в C3. Потом протяни её вниз до C6.",
  "Sag zuerst den Satz: Wenn …, dann …, sonst … Danach baust du die Formel: =WENN(Frage;Dann;Sonst)": "Сначала скажи предложение: <strong>Если</strong> …, <strong>тогда</strong> …, <strong>иначе</strong> … Потом построй формулу: <code>=WENN(Frage;Dann;Sonst)</code> (вопрос; тогда; иначе)",
@@ -150,5 +150,6 @@
  "Der Sonst-Teil fehlt noch. Auch für „nichts“ musst du etwas schreiben: zwei Anführungszeichen \"\". Sonst zeigt Calc in den anderen Zeilen FALSCH oder 0.": "Ещё не хватает части Sonst. Даже для «ничего» нужно что-то написать: две кавычки <code>\"\"</code>. Иначе Calc покажет в других строках FALSCH (ложь) или 0.",
  "Klick C4 an: Aus B1 wurde B2. Halte B1 mit $ fest: $B$1": "Щёлкни по C4: B1 стала B2. Закрепи B1 с помощью <code>$</code>: <code>$B$1</code>",
  "Bei einer Bestellung ab 20 € ist die Lieferung kostenlos: 0 €. Sonst kostet die Lieferung 2,50 €. Schreib die Formel in B2.": "При заказе <strong>от 20 €</strong> доставка бесплатная: 0 €. Иначе доставка стоит 2,50 €. Напиши формулу в B2.",
- "„Ab 20 €“ heißt: Auch 20 € zählt. Nimm >=.": "«От 20 €» значит: 20 € тоже считается. Возьми <code>&gt;=</code>."
+ "„Ab 20 €“ heißt: Auch 20 € zählt. Nimm >=.": "«От 20 €» значит: 20 € тоже считается. Возьми <code>&gt;=</code>.",
+ "Klick C4 an: Dort steht immer noch B3. B3 soll beim Ziehen mitwandern. Nur B1 bekommt $.": "Щёлкни по C4: там всё ещё стоит B3. B3 должна сдвигаться при протягивании. Знак <code>$</code> получает только B1."
 }

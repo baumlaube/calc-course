@@ -150,5 +150,6 @@
  "Der Sonst-Teil fehlt noch. Auch für „nichts“ musst du etwas schreiben: zwei Anführungszeichen \"\". Sonst zeigt Calc in den anderen Zeilen FALSCH oder 0.": "جزء ‏Sonst ما زال ناقصًا. حتى من أجل «لا شيء» يجب أن تكتب شيئًا: علامتَي تنصيص ‏<code>\"\"</code>. وإلا يُظهر ‏Calc في الصفوف الأخرى ‏FALSCH (خطأ) أو ‏0.",
  "Klick C4 an: Aus B1 wurde B2. Halte B1 mit $ fest: $B$1": "انقر على ‏C4: صارت ‏B1 هي ‏B2. ثبّت ‏B1 بـ ‏<code>$</code>: ‏<code>$B$1</code>",
  "Bei einer Bestellung ab 20 € ist die Lieferung kostenlos: 0 €. Sonst kostet die Lieferung 2,50 €. Schreib die Formel in B2.": "عند الطلب <strong>ابتداءً من ⁦20 €‎⁩</strong> يكون التوصيل مجانيًا: ⁦0 €‎⁩. وإلا يكلّف التوصيل ⁦2,50 €‎⁩. اكتب الصيغة في ‏B2.",
- "„Ab 20 €“ heißt: Auch 20 € zählt. Nimm >=.": "«ابتداءً من ⁦20 €‎⁩» تعني: ⁦20 €‎⁩ تُحسب أيضًا. استخدم ‏<code>&gt;=</code>."
+ "„Ab 20 €“ heißt: Auch 20 € zählt. Nimm >=.": "«ابتداءً من ⁦20 €‎⁩» تعني: ⁦20 €‎⁩ تُحسب أيضًا. استخدم ‏<code>&gt;=</code>.",
+ "Klick C4 an: Dort steht immer noch B3. B3 soll beim Ziehen mitwandern. Nur B1 bekommt $.": "انقر على ‏C4: ما زالت ‏B3 مكتوبة هناك. يجب أن تتحرك ‏B3 عند السحب. فقط ‏B1 تأخذ ‏<code>$</code>."
 }

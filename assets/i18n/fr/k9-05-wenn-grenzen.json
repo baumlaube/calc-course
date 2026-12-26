@@ -90,7 +90,7 @@
  "Klick C5 an, danach C6. Lies jedes Mal, wie Calc rechnet.": "<strong>Clique sur C5, puis sur C6.</strong> Lis à chaque fois comment Calc calcule.",
  "Überleg: Das Kino ändert die Grenze in B1 von 14 auf 16. Tom ist 15. Was zahlt er dann?": "<strong>Réfléchis :</strong> Le cinéma change la limite en B1 de 14 à <strong>16</strong>. Tom a 15 ans. Combien paie-t-il alors ?",
  "9 €, so wie vorher": "9 €, comme avant",
- "Der Preis ändert sich erst, wenn man die Formel ändert.": "Ça marche seulement si on change la formule.",
+ "Der Preis ändert sich erst, wenn man die Formel ändert.": "Le prix change seulement si on change la formule.",
  "📋 Spicker: Vergleichszeichen": "📋 Antisèche : les signes de comparaison",
  "Ist der Akku unter der Grenze in B1, soll in Spalte C laden! stehen (mit Ausrufezeichen), sonst ok. Schreib die Formel in C3. Zieh sie dann nach unten bis C6.": "Si la batterie est sous la limite en B1, la colonne C doit afficher <strong>laden!</strong> (charger !), avec le point d'exclamation, sinon <strong>ok</strong>. Écris la formule dans C3. Ensuite, tire-la vers le bas jusqu'à C6.",
  "Sag zuerst den Satz: Wenn …, dann …, sonst … Danach baust du die Formel: =WENN(Frage;Dann;Sonst)": "Dis d'abord la phrase : <strong>Si</strong> …, <strong>alors</strong> …, <strong>sinon</strong> … Ensuite, tu construis la formule : <code>=WENN(Frage;Dann;Sonst)</code> (question ; alors ; sinon)",
@@ -150,5 +150,6 @@
  "Der Sonst-Teil fehlt noch. Auch für „nichts“ musst du etwas schreiben: zwei Anführungszeichen \"\". Sonst zeigt Calc in den anderen Zeilen FALSCH oder 0.": "Il manque encore la partie Sonst. Même pour « rien », tu dois écrire quelque chose : deux guillemets <code>\"\"</code>. Sinon, Calc affiche FALSCH (faux) ou 0 dans les autres lignes.",
  "Klick C4 an: Aus B1 wurde B2. Halte B1 mit $ fest: $B$1": "Clique sur C4 : B1 est devenu B2. Bloque B1 avec <code>$</code> : <code>$B$1</code>",
  "Bei einer Bestellung ab 20 € ist die Lieferung kostenlos: 0 €. Sonst kostet die Lieferung 2,50 €. Schreib die Formel in B2.": "Pour une commande <strong>à partir de 20 €</strong>, la livraison est gratuite : 0 €. Sinon, la livraison coûte 2,50 €. Écris la formule en B2.",
- "„Ab 20 €“ heißt: Auch 20 € zählt. Nimm >=.": "« À partir de 20 € » veut dire : 20 € compte aussi. Prends <code>&gt;=</code>."
+ "„Ab 20 €“ heißt: Auch 20 € zählt. Nimm >=.": "« À partir de 20 € » veut dire : 20 € compte aussi. Prends <code>&gt;=</code>.",
+ "Klick C4 an: Dort steht immer noch B3. B3 soll beim Ziehen mitwandern. Nur B1 bekommt $.": "Clique sur C4 : il y a toujours B3. B3 doit se déplacer quand on tire. Seul B1 reçoit <code>$</code>."
 }

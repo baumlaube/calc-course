@@ -150,5 +150,6 @@
  "Der Sonst-Teil fehlt noch. Auch für „nichts“ musst du etwas schreiben: zwei Anführungszeichen \"\". Sonst zeigt Calc in den anderen Zeilen FALSCH oder 0.": "Còn thiếu phần Sonst. Để có „không có gì“ bạn cũng phải viết một thứ: hai dấu ngoặc kép <code>\"\"</code>. Nếu không, Calc hiện FALSCH (sai) hoặc 0 ở các hàng khác.",
  "Klick C4 an: Aus B1 wurde B2. Halte B1 mit $ fest: $B$1": "Bấm vào C4: B1 đã thành B2. Giữ cố định B1 bằng <code>$</code>: <code>$B$1</code>",
  "Bei einer Bestellung ab 20 € ist die Lieferung kostenlos: 0 €. Sonst kostet die Lieferung 2,50 €. Schreib die Formel in B2.": "Với đơn hàng <strong>từ 20 € trở lên</strong> thì giao hàng miễn phí: 0 €. Nếu không thì giao hàng giá 2,50 €. Viết công thức vào B2.",
- "„Ab 20 €“ heißt: Auch 20 € zählt. Nimm >=.": "„Từ 20 € trở lên“ nghĩa là: 20 € cũng được tính. Hãy dùng <code>&gt;=</code>."
+ "„Ab 20 €“ heißt: Auch 20 € zählt. Nimm >=.": "„Từ 20 € trở lên“ nghĩa là: 20 € cũng được tính. Hãy dùng <code>&gt;=</code>.",
+ "Klick C4 an: Dort steht immer noch B3. B3 soll beim Ziehen mitwandern. Nur B1 bekommt $.": "Bấm vào C4: ở đó vẫn là B3. B3 phải di chuyển theo khi kéo. Chỉ B1 có <code>$</code>."
 }

@@ -90,7 +90,7 @@
  "Klick C5 an, danach C6. Lies jedes Mal, wie Calc rechnet.": "<strong>Haz clic en C5 y después en C6.</strong> Lee cada vez cómo calcula Calc.",
  "Überleg: Das Kino ändert die Grenze in B1 von 14 auf 16. Tom ist 15. Was zahlt er dann?": "<strong>Piensa:</strong> El cine cambia el límite en B1 de 14 a <strong>16</strong>. Tom tiene 15 años. ¿Cuánto paga entonces?",
  "9 €, so wie vorher": "9 €, igual que antes",
- "Der Preis ändert sich erst, wenn man die Formel ändert.": "Eso solo funciona si se cambia la fórmula.",
+ "Der Preis ändert sich erst, wenn man die Formel ändert.": "El precio solo cambia si se cambia la fórmula.",
  "📋 Spicker: Vergleichszeichen": "📋 Chuleta: los signos de comparación",
  "Ist der Akku unter der Grenze in B1, soll in Spalte C laden! stehen (mit Ausrufezeichen), sonst ok. Schreib die Formel in C3. Zieh sie dann nach unten bis C6.": "Si la batería está por debajo del límite en B1, la columna C debe mostrar <strong>laden!</strong> (¡cargar!), con signo de exclamación; si no, <strong>ok</strong>. Escribe la fórmula en C3. Después arrástrala hacia abajo hasta C6.",
  "Sag zuerst den Satz: Wenn …, dann …, sonst … Danach baust du die Formel: =WENN(Frage;Dann;Sonst)": "Di primero la frase: <strong>Si</strong> …, <strong>entonces</strong> …, <strong>si no</strong> … Después construyes la fórmula: <code>=WENN(Frage;Dann;Sonst)</code> (pregunta; entonces; si no)",
@@ -150,5 +150,6 @@
  "Der Sonst-Teil fehlt noch. Auch für „nichts“ musst du etwas schreiben: zwei Anführungszeichen \"\". Sonst zeigt Calc in den anderen Zeilen FALSCH oder 0.": "Todavía falta la parte Sonst. También para «nada» tienes que escribir algo: dos comillas <code>\"\"</code>. Si no, Calc muestra FALSCH (falso) o 0 en las otras filas.",
  "Klick C4 an: Aus B1 wurde B2. Halte B1 mit $ fest: $B$1": "Haz clic en C4: B1 se ha convertido en B2. Fija B1 con <code>$</code>: <code>$B$1</code>",
  "Bei einer Bestellung ab 20 € ist die Lieferung kostenlos: 0 €. Sonst kostet die Lieferung 2,50 €. Schreib die Formel in B2.": "En un pedido <strong>a partir de 20 €</strong>, la entrega es gratis: 0 €. Si no, la entrega cuesta 2,50 €. Escribe la fórmula en B2.",
- "„Ab 20 €“ heißt: Auch 20 € zählt. Nimm >=.": "«A partir de 20 €» significa: 20 € también cuenta. Usa <code>&gt;=</code>."
+ "„Ab 20 €“ heißt: Auch 20 € zählt. Nimm >=.": "«A partir de 20 €» significa: 20 € también cuenta. Usa <code>&gt;=</code>.",
+ "Klick C4 an: Dort steht immer noch B3. B3 soll beim Ziehen mitwandern. Nur B1 bekommt $.": "Haz clic en C4: ahí sigue poniendo B3. B3 debe moverse al arrastrar. Solo B1 lleva <code>$</code>."
 }

@@ -90,7 +90,7 @@
  "Klick C5 an, danach C6. Lies jedes Mal, wie Calc rechnet.": "<strong>Клацни на C5, потім на C6.</strong> Щоразу читай, як рахує Calc.",
  "Überleg: Das Kino ändert die Grenze in B1 von 14 auf 16. Tom ist 15. Was zahlt er dann?": "<strong>Подумай:</strong> Кінотеатр змінює межу в B1 з 14 на <strong>16</strong>. Том має 15 років. Скільки він тоді заплатить?",
  "9 €, so wie vorher": "9 €, як і раніше",
- "Der Preis ändert sich erst, wenn man die Formel ändert.": "Це спрацює, лише якщо змінити формулу.",
+ "Der Preis ändert sich erst, wenn man die Formel ändert.": "Ціна зміниться, лише якщо змінити формулу.",
  "📋 Spicker: Vergleichszeichen": "📋 Шпаргалка: знаки порівняння",
  "Ist der Akku unter der Grenze in B1, soll in Spalte C laden! stehen (mit Ausrufezeichen), sonst ok. Schreib die Formel in C3. Zieh sie dann nach unten bis C6.": "Якщо заряд нижчий за межу в B1, у стовпці C має стояти <strong>laden!</strong> (зарядити!) – зі знаком оклику, інакше <strong>ok</strong>. Напиши формулу в C3. Потім протягни її вниз до C6.",
  "Sag zuerst den Satz: Wenn …, dann …, sonst … Danach baust du die Formel: =WENN(Frage;Dann;Sonst)": "Спочатку скажи речення: <strong>Якщо</strong> …, <strong>тоді</strong> …, <strong>інакше</strong> … Потім склади формулу: <code>=WENN(Frage;Dann;Sonst)</code> (запитання; тоді; інакше)",
@@ -150,5 +150,6 @@
  "Der Sonst-Teil fehlt noch. Auch für „nichts“ musst du etwas schreiben: zwei Anführungszeichen \"\". Sonst zeigt Calc in den anderen Zeilen FALSCH oder 0.": "Ще бракує частини Sonst. Навіть для «нічого» треба щось написати: дві лапки <code>\"\"</code>. Інакше Calc покаже в інших рядках FALSCH (неправда) або 0.",
  "Klick C4 an: Aus B1 wurde B2. Halte B1 mit $ fest: $B$1": "Клацни на C4: B1 стало B2. Закріпи B1 за допомогою <code>$</code>: <code>$B$1</code>",
  "Bei einer Bestellung ab 20 € ist die Lieferung kostenlos: 0 €. Sonst kostet die Lieferung 2,50 €. Schreib die Formel in B2.": "При замовленні <strong>від 20 €</strong> доставка безкоштовна: 0 €. Інакше доставка коштує 2,50 €. Напиши формулу в B2.",
- "„Ab 20 €“ heißt: Auch 20 € zählt. Nimm >=.": "«Від 20 €» означає: 20 € теж рахується. Візьми <code>&gt;=</code>."
+ "„Ab 20 €“ heißt: Auch 20 € zählt. Nimm >=.": "«Від 20 €» означає: 20 € теж рахується. Візьми <code>&gt;=</code>.",
+ "Klick C4 an: Dort steht immer noch B3. B3 soll beim Ziehen mitwandern. Nur B1 bekommt $.": "Клацни на C4: там досі стоїть B3. B3 має зсуватися під час протягування. Знак <code>$</code> отримує тільки B1."
 }

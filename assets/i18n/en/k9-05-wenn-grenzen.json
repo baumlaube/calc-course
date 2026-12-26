@@ -90,7 +90,7 @@
  "Klick C5 an, danach C6. Lies jedes Mal, wie Calc rechnet.": "<strong>Click C5, then C6.</strong> Each time, read how Calc calculates.",
  "Überleg: Das Kino ändert die Grenze in B1 von 14 auf 16. Tom ist 15. Was zahlt er dann?": "<strong>Think:</strong> The cinema changes the limit in B1 from 14 to <strong>16</strong>. Tom is 15. How much does he pay then?",
  "9 €, so wie vorher": "9 €, the same as before",
- "Der Preis ändert sich erst, wenn man die Formel ändert.": "That only works once you change the formula.",
+ "Der Preis ändert sich erst, wenn man die Formel ändert.": "The price only changes once you change the formula.",
  "📋 Spicker: Vergleichszeichen": "📋 Cheat sheet: comparison signs",
  "Ist der Akku unter der Grenze in B1, soll in Spalte C laden! stehen (mit Ausrufezeichen), sonst ok. Schreib die Formel in C3. Zieh sie dann nach unten bis C6.": "If the battery is under the limit in B1, column C should show <strong>laden!</strong> (charge!) – with an exclamation mark – otherwise <strong>ok</strong>. Write the formula in C3. Then drag it down to C6.",
  "Sag zuerst den Satz: Wenn …, dann …, sonst … Danach baust du die Formel: =WENN(Frage;Dann;Sonst)": "First say the sentence: <strong>If</strong> …, <strong>then</strong> …, <strong>else</strong> … Then build the formula: <code>=WENN(Frage;Dann;Sonst)</code> (question; then; else)",
@@ -150,5 +150,6 @@
  "Der Sonst-Teil fehlt noch. Auch für „nichts“ musst du etwas schreiben: zwei Anführungszeichen \"\". Sonst zeigt Calc in den anderen Zeilen FALSCH oder 0.": "The Sonst part is still missing. Even for “nothing” you have to write something: two quotation marks <code>\"\"</code>. Otherwise Calc shows FALSCH (false) or 0 in the other rows.",
  "Klick C4 an: Aus B1 wurde B2. Halte B1 mit $ fest: $B$1": "Click C4: B1 became B2. Fix B1 with <code>$</code>: <code>$B$1</code>",
  "Bei einer Bestellung ab 20 € ist die Lieferung kostenlos: 0 €. Sonst kostet die Lieferung 2,50 €. Schreib die Formel in B2.": "For an order <strong>from 20 €</strong>, delivery is free: 0 €. Otherwise delivery costs 2,50 €. Write the formula in B2.",
- "„Ab 20 €“ heißt: Auch 20 € zählt. Nimm >=.": "“From 20 €” means: 20 € counts too. Use <code>&gt;=</code>."
+ "„Ab 20 €“ heißt: Auch 20 € zählt. Nimm >=.": "“From 20 €” means: 20 € counts too. Use <code>&gt;=</code>.",
+ "Klick C4 an: Dort steht immer noch B3. B3 soll beim Ziehen mitwandern. Nur B1 bekommt $.": "Click C4: It still contains B3. B3 should move along when you drag. Only B1 gets <code>$</code>."
 }
