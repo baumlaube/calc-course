@@ -4,7 +4,7 @@
  "Klasse 8 · Baustein 5": "الصف 8 · الوحدة 5",
  "Vorwissen: Formeln ausfüllen": "المعرفة المسبقة: تعبئة الصيغ",
  "⚓ Das $ ist ein Anker.$B$2 bleibt beim Ausfüllen immer B2.": "⚓ الـ <code>$</code> هي <strong>مرساة</strong>.<br/><code>$B$2</code> تبقى دائمًا <code>B2</code> عند التعبئة.",
- "💡 Du kennst das schon: Ziehst du eine Formel nach unten, zählt Calc die Zeilennummern mit: 5 → 6 → 7.Für die Stunden passt das. Für den Lohn in B2 passt es nicht.": "💡 <strong>أنت تعرف هذا:</strong> عندما تسحب صيغة إلى الأسفل، يغيّر Calc أرقام الصفوف معها: 5 → 6 → 7.<br/>هذا صحيح للساعات. أما للأجر في <strong>B2</strong> فـ<strong>لا</strong>.",
+ "💡 Du kennst das schon: Ziehst du eine Formel nach unten, zählt Calc die Zeilennummern mit: 5 → 6 → 7.Für die Stunden passt das. Für den Lohn in B2 passt es nicht.": "💡 <strong>أنت تعرف هذا:</strong> عندما تسحب صيغة إلى الأسفل، يغيّر Calc أرقام الصفوف معها: 5 ← 6 ← 7.<br/>هذا صحيح للساعات. أما للأجر في <strong>B2</strong> فـ<strong>لا</strong>.",
  "Ohne $ ✘": "بدون $ <span class=\"bad\">✘</span>",
  "C5Montag=B5*B2 4 Std × 11 € = 44 €": "<span class=\"cell\">C5</span><span class=\"day\">الإثنين</span><code>=B5*<span class=\"ref-move\">B2</span></code> <span class=\"calc\">4 س × <b>11 €</b> = 44 €</span>",
  "C6Dienstag=B6*B3 6 Std × B3 ist leer = 0 €": "<span class=\"cell\">C6</span><span class=\"day\">الثلاثاء</span><code>=B6*<span class=\"ref-move\">B3</span></code> <span class=\"calc\">6 س × <b>B3 فارغة</b> = <span class=\"bad\">0 €</span></span>",

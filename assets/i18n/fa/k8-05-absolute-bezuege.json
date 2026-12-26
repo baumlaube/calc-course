@@ -4,7 +4,7 @@
  "Klasse 8 · Baustein 5": "کلاس 8 · واحد 5",
  "Vorwissen: Formeln ausfüllen": "پیش‌نیاز: پر کردن فرمول‌ها",
  "⚓ Das $ ist ein Anker.$B$2 bleibt beim Ausfüllen immer B2.": "⚓ <code>$</code> یک <strong>لنگر</strong> است.<br/><code>$B$2</code> موقع پر کردن همیشه <code>B2</code> می‌ماند.",
- "💡 Du kennst das schon: Ziehst du eine Formel nach unten, zählt Calc die Zeilennummern mit: 5 → 6 → 7.Für die Stunden passt das. Für den Lohn in B2 passt es nicht.": "💡 <strong>این را بلدی:</strong> وقتی فرمولی را به پایین می‌کشی، Calc شمارهٔ ردیف‌ها را جلو می‌برد: 5 → 6 → 7.<br/>برای ساعت‌ها درست است. برای مزد در <strong>B2</strong> <strong>نه</strong>.",
+ "💡 Du kennst das schon: Ziehst du eine Formel nach unten, zählt Calc die Zeilennummern mit: 5 → 6 → 7.Für die Stunden passt das. Für den Lohn in B2 passt es nicht.": "💡 <strong>این را بلدی:</strong> وقتی فرمولی را به پایین می‌کشی، Calc شمارهٔ ردیف‌ها را جلو می‌برد: 5 ← 6 ← 7.<br/>برای ساعت‌ها درست است. برای مزد در <strong>B2</strong> <strong>نه</strong>.",
  "Ohne $ ✘": "بدون $ <span class=\"bad\">✘</span>",
  "C5Montag=B5*B2 4 Std × 11 € = 44 €": "<span class=\"cell\">C5</span><span class=\"day\">دوشنبه</span><code>=B5*<span class=\"ref-move\">B2</span></code> <span class=\"calc\">4 ساعت × <b>11 €</b> = 44 €</span>",
  "C6Dienstag=B6*B3 6 Std × B3 ist leer = 0 €": "<span class=\"cell\">C6</span><span class=\"day\">سه‌شنبه</span><code>=B6*<span class=\"ref-move\">B3</span></code> <span class=\"calc\">6 ساعت × <b>B3 خالی است</b> = <span class=\"bad\">0 €</span></span>",

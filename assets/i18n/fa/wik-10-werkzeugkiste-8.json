@@ -186,7 +186,7 @@
  "Wie viel hat der beste Tag gebracht? Lass Calc in B5 suchen. Nimm eine Funktion.": "بهترین روز چقدر آورد؟ بگذار Calc در B5 پیدا کند. از یک <strong>تابع</strong> استفاده کن.",
  "=MAX(B2:B4) findet den größten Wert: 97,45 € am Dienstag.": "‏<code>=MAX(B2:B4)</code> بزرگ‌ترین مقدار را پیدا می‌کند: 97,45 € در سه‌شنبه.",
  "In E4 steht =C4*D4. Du ziehst nach unten bis E8. Was steht in E6?": "در E4 نوشته ‏<code>=C4*D4</code>. تا E8 به پایین می‌کشی. در E6 چه نوشته است؟",
- "Zwei Zeilen tiefer → beide Zeilennummern zählen um 2 weiter: 4 → 6.": "دو ردیف پایین‌تر → هر دو شمارهٔ ردیف 2 تا بیشتر می‌شوند: 4 → 6.",
+ "Zwei Zeilen tiefer → beide Zeilennummern zählen um 2 weiter: 4 → 6.": "دو ردیف پایین‌تر ← هر دو شمارهٔ ردیف 2 تا بیشتر می‌شوند: 4 ← 6.",
  "E8 ist die letzte Zelle. E6 ist zwei Zeilen unter E4.": "E8 آخرین خانه است. E6 دو ردیف زیر E4 است.",
  "Die Schultage stehen in B1. Rechne in C3: pro Woche = pro Tag · Schultage. Die Formel soll man nach unten ziehen können.": "روزهای مدرسه در B1 هستند. در C3 حساب کن: در هفته = در روز · روزهای مدرسه. باید بشود فرمول را به پایین کشید.",
  "=B3*$B$1 – B3 wandert beim Ziehen mit, B1 bleibt fest.": "‏<code>=B3*$B$1</code> – B3 موقع کشیدن جابه‌جا می‌شود، B1 ثابت می‌ماند.",

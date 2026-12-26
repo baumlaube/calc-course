@@ -186,7 +186,7 @@
  "Wie viel hat der beste Tag gebracht? Lass Calc in B5 suchen. Nimm eine Funktion.": "كم جلب أفضل يوم؟ دع Calc يبحث في B5. استخدم <strong>دالة</strong>.",
  "=MAX(B2:B4) findet den größten Wert: 97,45 € am Dienstag.": "‏<code>=MAX(B2:B4)</code> تجد أكبر قيمة: 97,45 € يوم الثلاثاء.",
  "In E4 steht =C4*D4. Du ziehst nach unten bis E8. Was steht in E6?": "في E4 توجد ‏<code>=C4*D4</code>. تسحب إلى الأسفل حتى E8. ماذا يوجد في E6؟",
- "Zwei Zeilen tiefer → beide Zeilennummern zählen um 2 weiter: 4 → 6.": "صفان إلى الأسفل → يزيد رقما الصفين بمقدار 2: 4 → 6.",
+ "Zwei Zeilen tiefer → beide Zeilennummern zählen um 2 weiter: 4 → 6.": "صفان إلى الأسفل ← يزيد رقما الصفين بمقدار 2: 4 ← 6.",
  "E8 ist die letzte Zelle. E6 ist zwei Zeilen unter E4.": "E8 هي الخلية الأخيرة. E6 تقع صفين تحت E4.",
  "Die Schultage stehen in B1. Rechne in C3: pro Woche = pro Tag · Schultage. Die Formel soll man nach unten ziehen können.": "الأيام الدراسية في B1. احسب في C3: في الأسبوع = في اليوم · الأيام الدراسية. يجب أن يمكن سحب الصيغة إلى الأسفل.",
  "=B3*$B$1 – B3 wandert beim Ziehen mit, B1 bleibt fest.": "‏<code>=B3*$B$1</code> – تنتقل B3 عند السحب، وتبقى B1 ثابتة.",
