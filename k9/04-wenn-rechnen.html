@@ -33,7 +33,7 @@
 <script src="../assets/spiel-schiffe.js?v=49bdb45bca" defer></script>
 <script src="../assets/spiel-sudoku.js?v=67fb0d6351" defer></script>
 <script src="../assets/spiel-verschmelzen.js?v=6cbed176fa" defer></script>
-<script src="../assets/stufen.js?v=91be02d69d" defer></script>
+<script src="../assets/stufen.js?v=454c28ca0b" defer></script>
 </head>
 <body>
 
@@ -101,7 +101,7 @@
       <button type="button" class="choice" data-v="10">10</button>
     </div>
     <p class="fb" id="fb1" aria-live="polite"></p>
-    <p class="note">🏁 Heute lässt du <code>WENN</code> Preise ausgeben und sogar rechnen. Nach den Aufgaben in Calc wartet ein Minispiel auf dich.</p>
+    <p class="note">🏁 Heute zeigt <code>WENN</code> Preise an und rechnet sogar. Nach den Aufgaben in Calc wartet ein Minispiel auf dich.</p>
   </section>
 
   <!-- 0 · Weißt du noch? -->
@@ -122,9 +122,19 @@
   <!-- 3 · Beispiel -->
   <section class="card" id="beispiel" data-tab="Online-Shop" data-wait>
     <h2><span class="step-no">3</span> Beispiel: Gesamtpreis im Online-Shop <span class="chip">3 Min</span></h2>
+    <p class="lead">Unter <strong>29 €</strong> Warenwert kostet der Versand <strong>4,95 €</strong>. Ab 29 € kostet der Versand nichts. Spalte B rechnet beides zusammen.</p>
     <div id="calcBsp"></div>
-    <p><strong>Klick B2 und B3 an.</strong> Ändere auch mal einen Warenwert in Spalte A.</p>
+    <p><strong>Klick B2 an, danach B3.</strong> Lies jedes Mal, wie Calc rechnet.</p>
     <p class="fb" id="fbBsp" aria-live="polite"></p>
+    <div id="bspFrage" hidden>
+      <p><strong>Überleg:</strong> Stell dir vor, die Ware in A2 kostet genau <strong>29 €</strong>. Was zeigt B2 dann?</p>
+      <div class="choices" id="bspWahl">
+        <button type="button" class="choice" data-v="33">33,95 €</button>
+        <button type="button" class="choice" data-v="29">29,00 €</button>
+        <button type="button" class="choice" data-v="4">4,95 €</button>
+      </div>
+      <p class="fb" id="fbBsp2" aria-live="polite"></p>
+    </div>
     <p class="note">⚠ <code>"4,95"</code> in Anführungszeichen wäre Text. Damit kann Calc nicht weiterrechnen.</p>
 
   </section>
@@ -140,8 +150,8 @@
         <li>Statt <code>"Ja"</code> und <code>"Nein"</code> darf eine Zahl oder eine Rechnung stehen.</li>
         <li>Zahl als Antwort: <code class="long">=WENN(A2&gt;=29;0;4,95)</code><br>Als Satz: Wenn der Warenwert in A2 mindestens 29 € ist, dann 0 €, sonst 4,95 €.</li>
         <li>Rechnung als Antwort: <code class="long">=WENN(A2&lt;29;A2+4,95;A2)</code><br>Als Satz: Wenn der Warenwert in A2 unter 29 € ist, dann A2 + 4,95 €, sonst nur A2. Beispiel: 12,50 € → 17,45 €.</li>
-        <li>Text in <code>"Anführungszeichen"</code> – Zahlen und Rechnungen ohne!</li>
-              </ul>
+        <li>Text steht in <code>"Anführungszeichen"</code>, Zahlen und Rechnungen nicht. Vor einer Rechnung im Dann-Teil oder Sonst-Teil steht kein <code>=</code>.</li>
+      </ul>
     </details>
   </section>
 
@@ -299,7 +309,7 @@ document.addEventListener("DOMContentLoaded", () => {
   Anim(document.getElementById("anim1"), {
     calc: { cols: 3, rows: 4, decimal: "comma", cells: Object.assign({ A4: "zusammen" }, cells1),
             styles: Object.assign({ A4: "label" }, styles1), formats: { C: "eur" }, select: "C2" },
-    intro: "Schau zu: So gibt WENN Preise statt Ja und Nein aus. Klick auf Start.",
+    intro: "Schau zu: So zeigt WENN Preise an statt Ja und Nein. Klick auf Start.",
     steps: [
       { say: "Aus WENN 1 kennst du das: Ist Lisa jünger als 18? Dann steht <strong>Ja</strong> in C2.",
         run: async (h) => { await h.type("C2", '=WENN(B2<18;"Ja";"Nein")'); } },
@@ -309,9 +319,9 @@ document.addEventListener("DOMContentLoaded", () => {
         run: async (h) => { await h.fill("C2", ["C3"]); h.select("C3"); await h.wait(600); } },
       { say: "Mit Zahlen kann Calc weiterrechnen: Zusammen zahlen beide 18 €.",
         run: async (h) => { await h.type("C4", "=SUMME(C2:C3)"); } },
-      { say: "Was passiert, wenn die Zahlen in <code>\"Anführungszeichen\"</code> stehen? Schau auf die Summe in C4: noch 18 €.", knopf: "✎ Ändern ▶",
+      { say: "Was passiert, wenn die Zahlen in <code>\"Anführungszeichen\"</code> stehen? Schau auf die Summe in C4. Jetzt stehen dort 18 €.", knopf: "✎ Ändern ▶",
         run: async (h) => { h.select("C2"); h.mark(["C2", "C4"]); } },
-      { say: "Mit Anführungszeichen wird die 8 zu <strong>Text</strong>. Die Summe zählt Text nicht mit – jetzt stimmt sie nicht mehr!",
+      { say: "Wir ändern nur C2. Mit Anführungszeichen wird die 8 zu <strong>Text</strong>. Die Summe zählt Text nicht mit. C4 zeigt nur noch 10 €. Das ist falsch!",
         run: async (h) => { await h.wait(500); await h.type("C2", '=WENN(B2<18;"8";"10")'); h.flash(["C4"]); await h.wait(900); } },
       { say: "Ohne Anführungszeichen stimmt die Summe wieder. WENN kann sogar <strong>rechnen</strong> – das zeigt das nächste Beispiel.",
         run: async (h) => { await h.type("C2", "=WENN(B2<18;8;10)"); h.flash(["C4"]); await h.wait(600); } },
@@ -328,11 +338,11 @@ document.addEventListener("DOMContentLoaded", () => {
     const r = m[2], w = c.get("A" + r);
     if (typeof w !== "number") { feedback(fbBsp, T(`In A${r} steht kein Warenwert.`), "info"); return; }
     gesehen.add(r);
-    if (gesehen.size === 2) Register.done("beispiel");   // B2 und B3 angeschaut
+    if (gesehen.size === 2) document.getElementById("bspFrage").hidden = false;   // B2 und B3 angeschaut → Vorhersage auf der Grenze
     const f = (x) => c.format("B2", x);
     feedback(fbBsp, `<code class="long">=WENN(A${r}&lt;29;A${r}+4,95;A${r})</code><br>` + (w < 29
       ? T(`Frage: Ist ${f(w)} unter 29 €? <strong>Ja</strong> → Dann-Teil: A${r}+4,95 = ${f(w)} + 4,95 € = <strong>${f(w + 4.95)}</strong>`)
-      : T(`Frage: Ist ${f(w)} unter 29 €? <strong>Nein</strong> → Sonst-Teil: A${r} = <strong>${f(w)}</strong> (versandkostenfrei)`)), "info");
+      : T(`Frage: Ist ${f(w)} unter 29 €? <strong>Nein</strong> → Sonst-Teil: A${r} = <strong>${f(w)}</strong> (der Versand kostet nichts)`)), "info");
   };
   const calcBsp = new MiniCalc(document.getElementById("calcBsp"), {
     cols: 2, rows: 3, decimal: "comma",
@@ -342,26 +352,45 @@ document.addEventListener("DOMContentLoaded", () => {
   });
   calcBsp.on((c, src) => { if (src === "edit") explain(c, "B" + c.sel.slice(1)); });
   explain(calcBsp, "B2");
+  const bspWahl = document.getElementById("bspWahl");
+  bspWahl.addEventListener("click", (ev) => {
+    const b = ev.target.closest(".choice");
+    if (!b || b.disabled) return;
+    bspWahl.querySelectorAll(".choice").forEach((x) => { x.disabled = true; });
+    bspWahl.querySelector('[data-v="29"]').classList.add("right");
+    if (b.dataset.v !== "29") b.classList.add("wrong");
+    calcBsp.set("A2", 29);
+    calcBsp.select("B2");
+    feedback(document.getElementById("fbBsp2"), (b.dataset.v === "29" ? T("✔ Genau!") + " " : "") +
+      T("29 € sind nicht unter 29 €. Die Antwort ist also Nein. Calc nimmt den Sonst-Teil: B2 zeigt 29,00 €. Schau in die Tabelle."), b.dataset.v === "29" ? "ok" : "hint");
+    Register.done("beispiel");
+  });
 
   /* ---------- 3 · Rechen-Training ---------- */
   Stufen(document.getElementById("calc2"), document.getElementById("fb2"), [
-    { title: "Stufe 1 · Zahl statt Ja", head: "Warenwert", ansHead: "Versand", vals: [34.9, 12.5], probe: [29, 28], fmt: "eur", ansFmt: "eur", textOnly: false,
-      q: "Ab 29 € kostet der Versand <strong>0 €</strong>, sonst <strong>4,95 €</strong>. Schreib in B2: <code class=\"long\">=WENN(A2&gt;=29;0;4,95)</code>",
-      want: (v) => (v >= 29 ? 0 : 4.95),
-      hint2: () => T("34,90 € ist mindestens 29 € – also 0. Schreib die Zahlen ohne Anführungszeichen."),
-      hint3: () => T("12,50 € ist unter 29 € – also 4,95 €."),
-      done: T("✔ Stufe 1 geschafft! Statt „Ja“ steht 0, statt „Nein“ steht 4,95.") },
-    { title: "Stufe 2 · Rechnung im Dann-Teil", head: "Warenwert", ansHead: "Gesamtpreis", vals: [12.5, 34.9], probe: [29, 20], fmt: "eur", ansFmt: "eur", textOnly: false,
-      q: "Jetzt der <strong>Gesamtpreis</strong>: Unter 29 € kommen 4,95 € dazu, sonst bleibt der Warenwert. Tipp: Dann-Teil <code>A2+4,95</code>, Sonst-Teil <code>A2</code>.",
-      want: (v) => (v < 29 ? v + 4.95 : v),
-      hint2: () => T("12,50 € ist unter 29 €. Dann soll 12,50 € + 4,95 € = 17,45 € herauskommen: <code>A2+4,95</code>."),
-      hint3: () => T("34,90 € ist nicht unter 29 €. Im Sonst-Teil steht einfach <code>A2</code> – dann bleibt der Wert."),
+    { title: "Stufe 1 · Zahl statt Ja", head: "Alter", ansHead: "Eintritt", vals: [12, 14], probe: [13, 40], ansFmt: "eur", textOnly: false, zeichen: /A\$?2<14(?!\d)|14>\$?A\$?2/,
+      q: "Museum: Wer <strong>unter 14</strong> ist, zahlt <strong>3 €</strong>. Alle anderen zahlen <strong>7 €</strong>. Schreib die WENN-Formel in B2.",
+      want: (v) => (v < 14 ? 3 : 7),
+      hint2: () => T("12 ist unter 14. B2 soll also 3 € zeigen. Prüfe zuerst deine Frage: Welche Zelle, welches Zeichen, welche Zahl?"),
+      hint3: () => T("14 ist nicht unter 14. B3 soll also 7 € zeigen. Passt dein Zeichen?"),
+      dann2: "Deine Frage stimmt. Jetzt der Dann-Teil: Was zahlt jemand, der unter 14 ist?",
+      sonst3: "Deine Frage stimmt. Jetzt der Sonst-Teil: Was zahlen alle anderen?",
+      done: T("✔ Stufe 1 geschafft! Statt „Ja“ steht 3, statt „Nein“ steht 7.") },
+    { title: "Stufe 2 · Rechnung im Dann-Teil", head: "Bestellung", ansHead: "Gesamtpreis", vals: [9, 15], probe: [14.5, 20], fmt: "eur", ansFmt: "eur", textOnly: false, zeichen: /A\$?2<15(?!\d)|15>\$?A\$?2/,
+      q: "Pizza bestellen: <strong>Unter 15 €</strong> kommen <strong>2,50 €</strong> für die Lieferung dazu. Sonst bleibt der Preis gleich. Was kostet jede Bestellung mit Lieferung?",
+      want: (v) => (v < 15 ? v + 2.5 : v),
+      hint2: () => T("9 € sind unter 15 €. Dann kommen 2,50 € dazu: B2 soll 11,50 € zeigen. Prüfe zuerst deine Frage."),
+      hint3: () => T("15 € sind nicht unter 15 €. Der Preis bleibt gleich: B3 soll 15 € zeigen. Passt dein Zeichen?"),
+      dann2: "Deine Frage stimmt. Jetzt der Dann-Teil: Er soll den Preis aus A2 nehmen und 2,50 € dazurechnen. Bei 9 € kommen 11,50 € heraus.",
+      sonst3: "Deine Frage stimmt. Jetzt der Sonst-Teil: Der Preis bleibt gleich. In welcher Zelle steht er?",
       done: T("✔ Stufe 2 geschafft! WENN kann rechnen.") },
-    { title: "Stufe 3 · Ohne Vorlage", head: "Guthaben", ansHead: "neues Guthaben", vals: [3.2, 12], probe: [5, 4], fmt: "eur", ansFmt: "eur", textOnly: false,
-      q: "Handy-Guthaben: <strong>Unter 5 €</strong> werden <strong>15 € aufgeladen</strong>, sonst bleibt es gleich.",
-      want: (v) => (v < 5 ? v + 15 : v),
-      hint2: () => T("3,20 € ist unter 5 € – dann 3,20 € + 15 € = 18,20 €. Lies deine Formel als Satz: Wenn …, dann …, sonst …"),
-      hint3: () => T("12 € ist nicht unter 5 € – das Guthaben bleibt 12 €."),
+    { title: "Stufe 3 · Ganz allein", head: "Einkauf", ansHead: "zu zahlen", vals: [40, 32.5], probe: [39, 60], fmt: "eur", ansFmt: "eur", textOnly: false, zeichen: /A\$?2>=40(?!\d)|40<=\$?A\$?2/,
+      q: "Gutschein: <strong>Ab 40 €</strong> Einkauf zahlst du <strong>5 € weniger</strong>. Sonst zahlst du den ganzen Preis.",
+      want: (v) => (v >= 40 ? v - 5 : v),
+      hint2: () => T("„Ab 40 €“ heißt: 40 € zählen mit. B2 soll also 35 € zeigen. Prüfe zuerst deine Frage."),
+      hint3: () => T("32,50 € sind weniger als 40 €. Der Preis bleibt gleich: B3 soll 32,50 € zeigen."),
+      dann2: "Deine Frage stimmt. Jetzt der Dann-Teil: Bei 40 € sollen 35 € herauskommen. Welche Rechnung macht das?",
+      sonst3: "Deine Frage stimmt. Jetzt der Sonst-Teil: Der Preis bleibt gleich. In welcher Zelle steht er?",
       done: T("🏆 Alle 3 Stufen geschafft! Du kannst mit WENN rechnen.") },
   ], { onDone: () => Register.done("ausprobieren") });
 
@@ -371,35 +400,39 @@ document.addEventListener("DOMContentLoaded", () => {
       options: ["Ja", "0", "4,95"], right: 1,
       why: "34,90 € ist mindestens 29 €. Die Frage stimmt, also kommt der Dann-Teil: 0.",
       miss: ["WENN zeigt, was im Dann-Teil steht. Hier ist das 0, nicht Ja.", null, "4,95 ist der Sonst-Teil. Er kommt nur, wenn die Frage nicht stimmt."] },
-    { q: "Ab 29 € ist der Versand gratis. Was ist an <code>=WENN(A5&gt;=29;\"0\";\"4,95\")</code> ungünstig?",
-      options: ["Es fehlt ein $ vor A5", "Es muss &gt; statt &gt;= heißen", "Die Zahlen sind Text"], right: 2,
+    { q: "Der Versand kostet ab 29 € nichts, sonst 4,95 €. Calc soll damit weiterrechnen. Was ist an <code>=WENN(A5&gt;=29;\"0\";\"4,95\")</code> falsch?",
+      options: ["Vor A5 fehlt ein Dollarzeichen", "Statt &gt;= muss dort &gt; stehen", "0 und 4,95 sind hier Text"], right: 2,
       why: "In Anführungszeichen ist alles Text, auch \"4,95\". Zahlen schreibst du ohne.",
-      miss: ["A5 soll beim Ziehen mitwandern. Ein $ wäre hier falsch.", "„Ab 29 €“ heißt: 29 € gehört dazu. Also <code>&gt;=</code>.", null] },
-    { q: "In A5 stehen 3 €. Was zeigt <code>=WENN(A5&lt;5;A5+15;A5)</code>?",
-      options: ["3 €", "15 €", "18 €"], right: 2,
-      why: "3 € ist unter 5 €. Dann-Teil: A5+15 = 3 + 15 = 18.",
-      miss: ["3 € ist der Sonst-Teil. Aber 3 ist kleiner als 5, die Frage stimmt.", "Der Dann-Teil heißt A5+15. A5 gehört dazu.", null] },
-    { q: "WENN soll „gratis“ oder den Preis aus A5 zeigen. Welche Formel stimmt?",
+      miss: ["A5 soll beim Ziehen mitwandern. Ein $ brauchst du hier nicht.", "„Ab 29 €“ heißt: 29 € gehört dazu. Also stimmt <code>&gt;=</code>.", null] },
+    { q: "In A5 stehen 6 €. Was zeigt <code>=WENN(A5&lt;10;A5+2;A5)</code>?",
+      options: ["6 €", "2 €", "8 €"], right: 2,
+      why: "6 € sind unter 10 €. Calc nimmt den Dann-Teil: A5+2, also 6 + 2 = 8.",
+      miss: ["6 € wäre der Sonst-Teil. Aber 6 ist kleiner als 10, also kommt der Dann-Teil.", "Der Dann-Teil heißt A5+2. A5 gehört dazu.", null] },
+    { q: "Unter 1 € soll „gratis“ dastehen, sonst der Preis aus A5. Welche Formel stimmt?",
       options: ["<code>=WENN(A5&lt;1;gratis;\"A5\")</code>", "<code>=WENN(A5&lt;1;\"gratis\";A5)</code>", "<code>=WENN(A5&lt;1;\"gratis\";\"A5\")</code>"], right: 1,
       why: "Text in Anführungszeichen, Zellen ohne. \"A5\" wäre nur der Text A5.",
-      miss: ["Genau verdreht: Der Text braucht Anführungszeichen, die Zelle nicht.", null, "<code>\"A5\"</code> zeigt nur die Buchstaben A5, nicht den Preis."] },
+      miss: ["Hier ist es vertauscht: Der Text braucht Anführungszeichen, die Zelle nicht.", null, "<code>\"A5\"</code> zeigt nur die Buchstaben A5, nicht den Preis."] },
   ];
 
   /* ---------- ★ · Minispiel als Belohnung ---------- */
   // Rettungsfragen: der Kurz-Check plus neue Fragen zur Lektion
   const rettung = check.concat([
-    { q: "Lisa ist 16. In C2 steht <code>=WENN(B2&lt;18;8;10)</code>. Was zeigt C2?",
-      options: ["8", "10", "Ja"], right: 0,
-      why: "16 ist jünger als 18. Die Frage stimmt, also kommt der Dann-Teil: 8." },
+    { q: "In C4 steht 12. Was zeigt <code>=WENN(C4&lt;12;3;6)</code>?",
+      options: ["3", "6", "12"], right: 1,
+      why: "12 ist nicht kleiner als 12. Also kommt der Sonst-Teil: 6.",
+      miss: ["3 kommt nur, wenn in C4 weniger als 12 steht. Dort steht genau 12.", null, "Calc zeigt den Dann-Teil oder den Sonst-Teil. Das sind hier 3 und 6."] },
     { q: "In A2 stehen 20 €. Was zeigt <code>=WENN(A2&lt;29;A2+4,95;A2)</code>?",
       options: ["20,00 €", "24,95 €", "4,95 €"], right: 1,
-      why: "20 € ist unter 29 €. Dann-Teil: A2+4,95 = 20 + 4,95 = 24,95." },
+      why: "20 € sind unter 29 €. Dann-Teil: A2+4,95 = 20 + 4,95 = 24,95.",
+      miss: ["20,00 € wäre der Sonst-Teil. Aber 20 ist kleiner als 29.", null, "Der Dann-Teil heißt A2+4,95. A2 gehört dazu."] },
     { q: "Welcher Teil ist in <code>=WENN(A2&gt;=29;0;4,95)</code> der Sonst-Teil?",
       options: ["<code>A2&gt;=29</code>", "<code>0</code>", "<code>4,95</code>"], right: 2,
-      why: "Erst die Frage, dann der Dann-Teil, zuletzt der Sonst-Teil: 4,95." },
-    { q: "In C2 steht <code>=WENN(B2&lt;18;\"8\";\"10\")</code>. Was macht <code>=SUMME(C2:C3)</code> damit?",
-      options: ["Sie rechnet richtig", "Sie zählt die Texte nicht mit", "Sie zeigt Ja"], right: 1,
-      why: "\"8\" in Anführungszeichen ist Text. SUMME zählt nur Zahlen." },
+      why: "Erst die Frage, dann der Dann-Teil, zuletzt der Sonst-Teil: 4,95.",
+      miss: ["Das ist die Frage. Sie steht immer zuerst.", "0 ist der Dann-Teil. Er steht in der Mitte.", null] },
+    { q: "In C2 und C3 kommen die Preise als Text heraus: <code>\"8\"</code> und <code>\"10\"</code>. Was macht <code>=SUMME(C2:C3)</code>?",
+      options: ["Sie rechnet 18 aus", "Sie zählt beide nicht mit", "Sie zeigt den Fehler #NAME?"], right: 1,
+      why: "In Anführungszeichen ist \"8\" ein Text. SUMME zählt nur Zahlen. Darum zeigt sie 0.",
+      miss: ["Dafür müssten es Zahlen sein, also ohne Anführungszeichen.", null, "Calc meldet hier keinen Fehler. Das ist gefährlich: Das Ergebnis ist einfach falsch."] },
   ]);
   // Kurz-Check: zufällige Runden aus allen Fragen (Kurz-Check + Rettungsfragen)
   kurzCheck(document.getElementById("quiz"), rettung, { onDone: () => Register.done("check") });

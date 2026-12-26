@@ -14,6 +14,7 @@
    * box: Element für Stufenanzeige + Tabelle · fbEl: Rückmeldung · levels: [
    *   { title, q (HTML), head, ansHead, limit:{head,value} (Grenze in C2, muss mit $C$2 benutzt werden), vals:[a2,a3], fmt ("eur"|"pct"|…), want:(v)=>Ergebnis, ansFmt, tip (HTML), wenn (false = ohne WENN),
    *     probe: [Werte für A2, mit denen die Formel auch stimmen muss], zeichen: /A2>=50/ (Vergleich richtig → Hinweis zu Dann/Sonst statt zum Zeichen), rechnung,
+   *     dann2/sonst3: HTML statt des allgemeinen Hinweises, wenn der Vergleich stimmt, aber B2 bzw. B3 nicht,
    *     hint3: (c)=>HTML für den Fall, dass nur Zeile 3 nicht stimmt, done (HTML) } ]
    * opts.onDone: wird nach der letzten Stufe aufgerufen
    */
@@ -50,8 +51,11 @@
       }
       const v = c.get("B2");
       if (v instanceof MiniCalc.CalcError) {
-        if (/",|,"/.test(raw)) { feedback(fbEl, T("Zwischen den drei Teilen steht ein Semikolon <code>;</code> und kein Komma."), "hint"); return; }
-        feedback(fbEl, v.code === "#NAME?" && /^=(WENN|IF)\(/.test(raw)
+        if (/;=/.test(raw)) { feedback(fbEl, T("Das <code>=</code> steht nur einmal, ganz vorne. Im Dann-Teil und im Sonst-Teil schreibst du die Rechnung ohne <code>=</code>."), "hint"); return; }
+        if (/",|,"/.test(raw) || (raw.includes(",") && !raw.includes(";"))) { feedback(fbEl, T("Zwischen den drei Teilen steht ein Semikolon <code>;</code> und kein Komma."), "hint"); return; }
+        feedback(fbEl, v.code === "#NAME?" && L.textOnly === false && /^=(WENN|IF)\(/.test(raw)
+          ? T("B2 zeigt #NAME?: In der Formel steht ein Wort, das Calc nicht kennt. Hier brauchst du nur Zellen und Zahlen.")
+          : v.code === "#NAME?" && /^=(WENN|IF)\(/.test(raw)
           ? T("B2 zeigt #NAME?: Text steht immer in Anführungszeichen – auch die Antworten, z. B. <code>\"Ja\"</code>.")
           : v.code === "#NAME?"
           ? T("B2 zeigt #NAME?: Text steht immer in Anführungszeichen – auch die Antworten, z. B. <code>\"Ja\"</code>. Und die Funktion heißt WENN.")
@@ -59,9 +63,8 @@
         return;
       }
       if (L.wenn !== false && !/^=(WENN|IF)\(/.test(raw)) { feedback(fbEl, T("Fang mit <code>=WENN(</code> an."), "hint"); return; }
-      if (L.textOnly === false && typeof v === "string" && /^-?\d/.test(v)) {
-        feedback(fbEl, T("Da kommt Text heraus. Zahlen schreibst du <strong>ohne</strong> Anführungszeichen."), "hint"); return;
-      }
+      const TEXT = T("Hier soll eine Zahl herauskommen, aber in der Antwort steht Text. Zahlen, Zellen und Rechnungen schreibst du <strong>ohne</strong> Anführungszeichen.");
+      if (L.textOnly === false && typeof v === "string") { feedback(fbEl, TEXT, "hint"); return; }
       if (L.limit && /\d/.test(raw.replace(/\$?[A-Z]+\$?\d+/g, ""))) {
         feedback(fbEl, T("In deiner Formel steht eine Zahl. Nimm die Grenze aus <code>C2</code> – dann kannst du sie später ändern."), "hint"); return;
       }
@@ -73,18 +76,29 @@
       const ANTWORTEN = T(L.rechnung
         ? "Dein Vergleich stimmt. Prüfe die Antworten: Was soll beim Dann-Teil herauskommen, was beim Sonst-Teil?"
         : "Dein Vergleich stimmt. Prüfe die Antworten: Was kommt zuerst, was danach? Sind die Wörter richtig geschrieben?");
-      if (!same(v, L.want(c.get("A2")))) { feedback(fbEl, zeichenOk ? ANTWORTEN : L.hint2 ? L.hint2(c) : T("B2 passt noch nicht. Lies deine Formel als Frage."), "hint"); return; }
+      // Dann und Sonst vertauscht? Frage richtig, und mit getauschten Teilen würde alles stimmen.
+      const teile = /^(=(?:WENN|IF)\([^;]*);([^;]*);([^;]*)\)$/.exec(c.getRaw("B2").trim());
+      if (zeichenOk && teile) {
+        const t = `${teile[1]};${teile[3]};${teile[2]})`;
+        if (!same(v, L.want(c.get("A2"))) && [c.get("A2"), c.get("A3")].every((x) => same(MiniCalc.probe(c, { A2: x, B2: t }, "B2"), L.want(x)))) {
+          feedback(fbEl, T("Deine Frage stimmt. Aber die zwei Antworten sind vertauscht: Zuerst kommt der Dann-Teil (Antwort Ja), danach der Sonst-Teil (Antwort Nein)."), "hint"); return;
+        }
+      }
+      if (!same(v, L.want(c.get("A2")))) { feedback(fbEl, zeichenOk ? (L.dann2 ? T(L.dann2) : ANTWORTEN) : L.hint2 ? L.hint2(c) : T("B2 passt noch nicht. Lies deine Formel als Frage."), "hint"); return; }
       if (!filled) {   // B2 richtig – aber fertig ist die Stufe erst mit B3 (ausfüllen). Kein ✔, das sah nach „fertig“ aus.
         feedback(fbEl, T("B2 stimmt. <strong>Noch nicht fertig:</strong> Zieh jetzt das kleine Kästchen unten rechts an B2 nach unten bis B3."), "hint");
         if (c.handle) c.handle.classList.add("mc-pulse");
         return;
       }
-      if (src === "edit" && clean(c.getRaw("B3")) !== clean(MiniCalc.shiftFormula(c.getRaw("B2"), 1, 0))) {
-        feedback(fbEl, T("Du hast B2 geändert. Fülle noch einmal nach unten aus!"), "info"); return;
+      if (clean(c.getRaw("B3")) !== clean(MiniCalc.shiftFormula(c.getRaw("B2"), 1, 0))) {
+        feedback(fbEl, T("Du hast B2 geändert, B3 zeigt noch die alte Formel. Zieh B2 noch einmal nach unten bis B3!"), "info");
+        if (c.handle) c.handle.classList.add("mc-pulse");
+        return;
       }
       if (L.limit && !/C\$2/.test(raw)) { feedback(fbEl, T("Ohne <code>$</code> rutscht C2 beim Ziehen nach C3 – dort steht keine Grenze. Halte sie fest: <code>$C$2</code>."), "hint"); return; }
       if (/A\$2/.test(raw) && !same(c.get("B3"), L.want(c.get("A3")))) { feedback(fbEl, T("Das <code>$</code> hält A2 fest. Darum schaut auch B3 in A2 nach und nicht in A3. Schreib A2 ohne <code>$</code>."), "hint"); return; }
-      if (!same(c.get("B3"), L.want(c.get("A3")))) { feedback(fbEl, zeichenOk ? ANTWORTEN : L.hint3 ? L.hint3(c) : T("Zeile 3 stimmt noch nicht."), "hint"); return; }
+      if (L.textOnly === false && typeof c.get("B3") === "string") { feedback(fbEl, TEXT, "hint"); return; }
+      if (!same(c.get("B3"), L.want(c.get("A3")))) { feedback(fbEl, zeichenOk ? (L.sonst3 ? T(L.sonst3) : ANTWORTEN) : L.hint3 ? L.hint3(c) : T("Zeile 3 stimmt noch nicht."), "hint"); return; }
       const p = (L.probe || []).find((x) => !same(MiniCalc.probe(c, { A2: x }, "B2"), L.want(x)));
       if (p !== undefined) {
         const wert = String(p).replace(".", ",");
