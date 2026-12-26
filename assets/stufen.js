@@ -100,7 +100,7 @@
       i = k; filled = false; solved = false;
       const L = levels[i];
       chips();
-      qEl.innerHTML = L.q + `<br><span class="stufen-zieh">${T("Danach: B2 am Kästchen unten rechts nach unten bis B3 ziehen.")}</span>`;
+      qEl.innerHTML = T(L.q) + `<br><span class="stufen-zieh">${T("Danach: B2 am Kästchen unten rechts nach unten bis B3 ziehen.")}</span>`;
       tblBox.innerHTML = "";
       const el = document.createElement("div");
       tblBox.appendChild(el);
