@@ -80,7 +80,7 @@
         <tr><th class="wort" lang="de">bis</th><td>„bis 10“: 10 zählt mit, also <code>&lt;=10</code></td></tr>
         <tr><th class="wort" lang="de">unter</th><td>„unter 14“: 14 zählt nicht mit, also <code>&lt;14</code></td></tr>
         <tr><th class="wort" lang="de">festhalten</th><td>dafür sorgen, dass etwas gleich bleibt. Das <code>$</code> hält eine Zelle fest.</td></tr>
-        <tr><th class="wort" lang="de">bestanden</th><td>geschafft, z. B. eine Prüfung</td></tr>
+        <tr><th class="wort" lang="de">der Aufpreis</th><td>Geld, das man zusätzlich bezahlt</td></tr>
       </tbody>
     </table>
   </details>
@@ -90,10 +90,10 @@
   <!-- 1 · Einstieg mit Vorhersage -->
   <section class="card" id="problem" data-tab="Start" data-wait>
     <h2><span class="step-no">1</span> Das Turnier <span class="chip">4 Min</span></h2>
-    <p class="lead">🎮 Eure Klasse spielt ein Turnier. Wer <strong>mindestens 15 Punkte</strong> hat, kommt ins Finale. Spalte C entscheidet mit <code>WENN</code>. Du musst nichts eintippen.</p>
+    <p class="lead">🎮 Eure Klasse spielt ein Turnier. Wer <strong>mindestens 15 Punkte</strong> hat, kommt ins Finale. Spalte C entscheidet mit <code>WENN</code>.</p>
     <div class="bild-wrap" id="bild1"></div>
     <div id="calc1" hidden></div>
-    <p><strong>Überleg:</strong> Die Spielleitung ändert die Regel: Finale erst ab <strong>16</strong> Punkten. In wie vielen Formeln steht noch die alte 15?</p>
+    <p><strong>Überleg:</strong> Die Spielleitung ändert die Regel: Finale erst ab <strong>16</strong> Punkten. In wie vielen Formeln muss man die 15 ändern?</p>
     <div class="choices" id="predict">
       <button type="button" class="choice" data-v="1">nur in einer</button>
       <button type="button" class="choice" data-v="3">in allen drei</button>
@@ -119,39 +119,49 @@
 
   <!-- 3 · Beispiel -->
   <section class="card" id="beispiel" data-tab="Kinokarte" data-wait>
-    <h2><span class="step-no">3</span> Beispiel: Kinokarte <span class="chip">3 Min</span></h2>
+    <h2><span class="step-no">3</span> Beispiel: Kinokarte <span class="chip">4 Min</span></h2>
+    <p class="lead">Wer jünger ist als die Grenze, zahlt weniger. Die Grenze und beide Preise stehen in <strong>eigenen Zellen</strong>: B1, B2 und B3.</p>
     <div id="calcBsp"></div>
-    <p><strong>Klick C4 und C5 an.</strong> Ändere auch mal ein Alter in Spalte B.</p>
+    <p><strong>Klick C5 an, danach C6.</strong> Lies jedes Mal, wie Calc rechnet.</p>
     <p class="fb" id="fbBsp" aria-live="polite"></p>
-
-    <h3 class="sub">Wiederholung: Vergleichen</h3>
-    <div class="tbl-scroll">
-      <table class="plain">
-        <thead><tr><th>Zeichen</th><th>heißt</th><th>Beispiel</th></tr></thead>
-        <tbody>
-          <tr><td><code>&gt;=</code></td><td>mindestens, ab</td><td>„ab 15“ → <code>&gt;=15</code></td></tr>
-          <tr><td><code>&lt;=</code></td><td>höchstens, bis</td><td>„bis 10“ → <code>&lt;=10</code></td></tr>
-          <tr><td><code>&gt;</code> / <code>&lt;</code></td><td>über / unter</td><td>„unter 14“ → <code>&lt;14</code></td></tr>
-          <tr><td><code>=</code> / <code>&lt;&gt;</code></td><td>gleich / ungleich</td><td>„gleich ja“ → <code>="ja"</code></td></tr>
-        </tbody>
-      </table>
+    <div id="bspFrage" hidden>
+      <p><strong>Überleg:</strong> Das Kino ändert die Grenze in B1 von 14 auf <strong>16</strong>. Tom ist 15. Was zahlt er dann?</p>
+      <div class="choices" id="bspWahl">
+        <button type="button" class="choice" data-v="9">9 €, so wie vorher</button>
+        <button type="button" class="choice" data-v="6">6 €</button>
+        <button type="button" class="choice" data-v="0">Das geht erst, wenn man die Formel ändert.</button>
+      </div>
+      <p class="fb" id="fbBsp2" aria-live="polite"></p>
     </div>
-    <p class="note">Text steht in <code>"Anführungszeichen"</code>. Zahlen und Zellen ohne.</p>
+    <details class="spicker">
+      <summary><span class="t">📋 Spicker: Vergleichszeichen</span></summary>
+      <div class="tbl-scroll">
+        <table class="plain">
+          <thead><tr><th>Zeichen</th><th>heißt</th><th>Beispiel</th></tr></thead>
+          <tbody>
+            <tr><td><code>&gt;=</code></td><td>mindestens, ab</td><td>„ab 15“ → <code>&gt;=15</code></td></tr>
+            <tr><td><code>&lt;=</code></td><td>höchstens, bis</td><td>„bis 10“ → <code>&lt;=10</code></td></tr>
+            <tr><td><code>&gt;</code> / <code>&lt;</code></td><td>über / unter</td><td>„unter 14“ → <code>&lt;14</code></td></tr>
+            <tr><td><code>=</code> / <code>&lt;&gt;</code></td><td>gleich / ungleich</td><td>„gleich ja“ → <code>="ja"</code></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </details>
   </section>
 
   <!-- 4 · Ausprobieren -->
   <section class="card" id="ausprobieren" data-tab="Akku-Check" data-wait>
     <h2><span class="step-no">4</span> Akku-Check <span class="chip">4 Min</span></h2>
+    <p class="lead">Ist der Akku unter der Grenze in B1, soll in Spalte C <strong>laden!</strong> stehen (mit Ausrufezeichen), sonst <strong>ok</strong>. Schreib die Formel in C3. Zieh sie dann nach unten bis C6.</p>
     <div id="calc2"></div>
-    <p class="lead">Unter 20 % soll in Spalte C <strong>laden!</strong> stehen, sonst <strong>ok</strong>. Schreib die Formel in C3 und füll sie nach unten aus.</p>
     <p class="fb" id="fb2" aria-live="polite"></p>
     <details class="spicker" open>
       <summary><span class="t">📋 Spicker: WENN mit Grenze</span></summary>
       <ul>
-        <li>Sag zuerst den Satz: <strong>Wenn</strong> der Akku in B3 unter der Grenze in B1 ist, <strong>dann</strong> „laden!“, <strong>sonst</strong> „ok“.</li>
-        <li>Dann die Formel bauen: <code>=WENN(Frage; Dann; Sonst)</code></li>
-        <li>„unter 20 %“ heißt <code>&lt;</code>. Mia hat genau 20 % – sie ist nicht unter 20 %, also „ok“.</li>
-        <li>Die Grenze in B1 mit <code>$</code> festhalten: <code>$B$1</code>. Sonst wandert sie beim Ziehen mit nach unten.</li>
+        <li>Sag zuerst den Satz: <strong>Wenn</strong> …, <strong>dann</strong> …, <strong>sonst</strong> … Danach baust du die Formel: <code>=WENN(Frage;Dann;Sonst)</code></li>
+        <li>Beispiel Turnier: <code class="long">=WENN(B2&gt;=$E$2;"ja";"nein")</code><br>Als Satz: Wenn die Punkte in B2 mindestens so hoch sind wie die Grenze in E2, dann „ja“, sonst „nein“.</li>
+        <li>Halte die Grenze mit <code>$</code> fest. Sonst wandert sie beim Ziehen mit nach unten.</li>
+        <li>Bei „ab“, „bis“, „mindestens“ und „höchstens“ zählt die Grenze mit. Bei „über“ und „unter“ zählt sie nicht mit.</li>
         <li>Text steht in <code>"Anführungszeichen"</code>. Zahlen und Zellen ohne.</li>
       </ul>
     </details>
@@ -160,18 +170,18 @@
   <!-- 5 · Akku-Check 2 -->
   <section class="card" id="wichtig" data-tab="Akku-Check 2" data-wait>
     <h2><span class="step-no">5</span> Nur das Wichtige zeigen <span class="chip">3 Min</span></h2>
+    <p class="lead">Viele „ok“ machen die Liste unübersichtlich. Jetzt soll nur noch <strong>laden!</strong> dastehen, wenn der Akku unter der Grenze in B1 ist. Bei allen anderen bleibt die Zelle leer. Für „nichts“ schreibst du zwei Anführungszeichen direkt hintereinander: <code>""</code>. Schreib die Formel in C3 und zieh sie bis C6.</p>
     <div id="calc3"></div>
-    <p class="lead">Viele „ok“ machen die Liste unübersichtlich. Ab 20 % soll in Spalte C <strong>gar nichts</strong> stehen – nur „laden!“ fällt auf. Für „nichts“ schreibst du zwei Anführungszeichen ohne etwas dazwischen: <code>""</code>. Schreib die Formel in C3 und füll sie nach unten aus.</p>
     <p class="fb" id="fb3" aria-live="polite"></p>
     <details class="spicker" open>
       <summary><span class="t">📋 Spicker: WENN mit Grenze</span></summary>
       <ul>
-        <li>Sag zuerst den Satz: <strong>Wenn</strong> der Akku in B3 unter der Grenze in B1 ist, <strong>dann</strong> „laden!“, <strong>sonst</strong> nichts.</li>
-        <li>Dann die Formel bauen: <code>=WENN(Frage; Dann; Sonst)</code></li>
-        <li>„unter 20 %“ heißt <code>&lt;</code>. Mia hat genau 20 % – sie ist nicht unter 20 %, also steht bei ihr nichts.</li>
-        <li>Die Grenze in B1 mit <code>$</code> festhalten: <code>$B$1</code>. Sonst wandert sie beim Ziehen mit nach unten.</li>
+        <li>Sag zuerst den Satz: <strong>Wenn</strong> …, <strong>dann</strong> …, <strong>sonst</strong> … Danach baust du die Formel: <code>=WENN(Frage;Dann;Sonst)</code></li>
+        <li>Beispiel Turnier: <code class="long">=WENN(B2&gt;=$E$2;"ja";"nein")</code><br>Als Satz: Wenn die Punkte in B2 mindestens so hoch sind wie die Grenze in E2, dann „ja“, sonst „nein“.</li>
+        <li><code>""</code> heißt: <strong>nichts anzeigen</strong>. Im Turnier wäre das <code class="long">=WENN(B2&gt;=$E$2;"ja";"")</code>. Dann steht nur bei denen etwas, die ins Finale kommen.</li>
+        <li>Halte die Grenze mit <code>$</code> fest. Sonst wandert sie beim Ziehen mit nach unten.</li>
+        <li>Bei „ab“, „bis“, „mindestens“ und „höchstens“ zählt die Grenze mit. Bei „über“ und „unter“ zählt sie nicht mit.</li>
         <li>Text steht in <code>"Anführungszeichen"</code>. Zahlen und Zellen ohne.</li>
-        <li><code>""</code> – zwei Anführungszeichen, nichts dazwischen – heißt: <strong>nichts anzeigen</strong>. Zum Beispiel <code class="long">=WENN(B3&lt;$B$1;"laden!";"")</code></li>
       </ul>
     </details>
   </section>
@@ -194,11 +204,12 @@
       <video controls playsinline muted preload="metadata" src="../videos/k9-05-wenn-grenzen.mp4"></video>
       <figcaption><strong>Kurzvideo:</strong> Grenzen mit $ festhalten</figcaption>
     </figure>
+    <p class="note">Im Video stehen nur die Preise in eigenen Zellen. Die Grenze 14 steht noch in der Formel. In deinen Aufgaben steht auch die Grenze in einer eigenen Zelle.</p>
     <h3 class="sub"><span class="badge basis">Pflicht</span> Das machen alle</h3>
     <div class="dl">
       <a href="../downloads/k9-05-wenn-grenzen-1.ods" download>
         <span class="ico" aria-hidden="true">ODS</span>
-        <span><strong>Aufgabe 1 · Bestanden?</strong><small>k9-05-wenn-grenzen-1.ods</small></span>
+        <span><strong>Aufgabe 1 · Achterbahn</strong><small>k9-05-wenn-grenzen-1.ods</small></span>
       </a>
       <a class="sol" href="../downloads/k9-05-wenn-grenzen-1-LOESUNG.ods" download>
         <span class="ico" aria-hidden="true">ODS</span>
@@ -208,7 +219,7 @@
     <div class="dl">
       <a href="../downloads/k9-05-wenn-grenzen-2.ods" download>
         <span class="ico" aria-hidden="true">ODS</span>
-        <span><strong>Aufgabe 2 · Versandkosten</strong><small>k9-05-wenn-grenzen-2.ods</small></span>
+        <span><strong>Aufgabe 2 · Fahrradverleih</strong><small>k9-05-wenn-grenzen-2.ods</small></span>
       </a>
       <a class="sol" href="../downloads/k9-05-wenn-grenzen-2-LOESUNG.ods" download>
         <span class="ico" aria-hidden="true">ODS</span>
@@ -242,7 +253,7 @@
       <div class="dl frei">
         <a href="../downloads/k9-05-wenn-grenzen-expedition.ods" download>
           <span class="ico" aria-hidden="true">ODS</span>
-          <span><strong>★ Expedition: UND</strong><small>k9-05-wenn-grenzen-expedition.ods</small></span>
+          <span><strong>★ Expedition: Notenrechner mit UND</strong><small>k9-05-wenn-grenzen-expedition.ods</small></span>
         </a>
         <a class="sol" href="../downloads/k9-05-wenn-grenzen-expedition-LOESUNG.ods" download>
           <span class="ico" aria-hidden="true">ODS</span>
@@ -289,6 +300,10 @@ document.addEventListener("DOMContentLoaded", () => {
   const { feedback, quiz, kurzCheck } = window.Kurs;
   const T = (x) => (window.T ? window.T(x) : x);
   const isErr = (v) => v instanceof MiniCalc.CalcError;
+  // „fehlt“: nur Frage und Dann, „leer“: zweites Semikolon, aber nichts dahinter
+  const sonst = (raw) => { const s = raw.replace(/"[^"]*"/g, "x"); return (s.match(/;/g) || []).length < 2 ? "fehlt" : /;\)$/.test(s) ? "leer" : ""; };
+  const komma = (raw) => { const s = raw.replace(/"[^"]*"/g, "x"); return s.includes(",") && (s.match(/;/g) || []).length < 2; };
+  const falscheZellen = (raw) => { const s = raw.replace(/"[^"]*"/g, "").replace(/\$/g, ""); return !/B3(?!\d)/.test(s) || !/B1(?!\d)/.test(s); };
   const clean = (s) => s.replace(/\s/g, "").toUpperCase();
   // Zahlen außerhalb von Zellbezügen und "Text"
   const hasNumber = (raw) => /\d/.test(raw.replace(/"[^"]*"/g, "").replace(/\$?[A-Z]\$?\d+/gi, ""));
@@ -319,13 +334,13 @@ document.addEventListener("DOMContentLoaded", () => {
     calc1.on((c, src) => {
       if (src === "edit" && c.sel === "E2") {
         const n = rows1.filter((r) => c.get("C" + r) === "ja").length;
-        feedback(fb1, T(`🎉 Eine Zelle geändert – alles rechnet neu. Bei Grenze ${c.format("E2", c.get("E2"))} kommen ${n} von 3 ins Finale.`), "ok");
+        feedback(fb1, T(`🎉 Eine Zelle geändert – Calc rechnet alles neu. Bei Grenze ${c.format("E2", c.get("E2"))} kommen ${n} von 3 ins Finale.`), "ok");
       }
     });
     Register.done("problem");
     feedback(fb1, (b.dataset.v === "3" ? T("✔ Genau – in allen drei!") + " " : "") +
-      T("Die 15 steckt in <strong>jeder</strong> Formel. Bei 30 Spielern wären es 30 Änderungen.") + "<br>" +
-      T("<strong>Besser:</strong> Die Grenze steht jetzt in <strong>E2</strong>, die Formeln benutzen <code>$E$2</code>. Klick E2 an und ändere die Grenze – alle Ergebnisse ändern sich auf einmal."),
+      T("Die 15 stand in <strong>jeder</strong> Formel. Bei jeder neuen Regel müsste man alle Formeln neu machen.") + "<br>" +
+      T("<strong>Besser:</strong> Die Grenze steht jetzt in <strong>E2</strong>. Klick C2 an: In der Formel steht <code>$E$2</code>. Probier es aus: Klick E2 an, tippe <strong>12</strong> und drück Enter."),
       b.dataset.v === "3" ? "ok" : "hint");
   });
 
@@ -336,9 +351,9 @@ document.addEventListener("DOMContentLoaded", () => {
     steps: [
       { say: "Die Grenze 15 steht in <strong>jeder</strong> Formel in Spalte C.",
         run: async (h) => { h.select("C2"); h.flash(["C2", "C3", "C4"]); await h.wait(900); } },
-      { say: "Neue Regel: Finale ab 16. Ohne eigene Zelle musst du jede Formel einzeln ändern …",
-        run: async (h) => { for (const r of rows1) await h.type("C" + r, `=WENN(B${r}>=16;"ja";"nein")`); } },
-      { say: "Bei 30 Spielern wären das 30 Änderungen. Besser: Die Grenze bekommt eine <strong>eigene Zelle</strong>.",
+      { say: "Neue Regel: Finale ab 16. Man muss die Formel ändern und noch einmal nach unten ausfüllen.",
+        run: async (h) => { await h.type("C2", '=WENN(B2>=16;"ja";"nein")'); await h.fill("C2", ["C3", "C4"]); } },
+      { say: "Das müsste man bei jeder neuen Regel wieder tun. Besser: Die Grenze bekommt eine <strong>eigene Zelle</strong>.",
         run: async (h) => { await h.type("E1", "Finale ab:"); await h.type("E2", "16"); } },
       { say: "In C2 steht jetzt <code>$E$2</code> statt der Zahl. Das <code>$</code> hält E2 fest.",
         run: async (h) => { await h.type("C2", '=WENN(B2>=$E$2;"ja";"nein")'); } },
@@ -346,41 +361,60 @@ document.addEventListener("DOMContentLoaded", () => {
         run: async (h) => { await h.fill("C2", ["C3", "C4"]); h.select("C4"); await h.wait(600); } },
       { say: "Jetzt ändert die Spielleitung die Regel noch einmal: Finale ab 12. Clara hat 12 Punkte – noch steht bei ihr nein. Du änderst nur <strong>eine</strong> Zelle: E2.", knopf: "✎ Ändern ▶",
         run: async (h) => { h.select("E2"); h.mark(["E2", "C3"]); } },
-      { say: "Alle Ergebnisse ändern sich auf einmal. Clara hat 12 Punkte – jetzt ist sie auch im Finale. 🎉",
+      { say: "Calc rechnet alle Ergebnisse sofort neu. Clara hat 12 Punkte – jetzt ist sie auch im Finale. 🎉",
         run: async (h) => { await h.wait(500); await h.type("E2", "12"); h.flash(["C2", "C3", "C4"]); h.select("C3"); await h.wait(600); } },
     ],
     onDone: () => Register.done("erklaerung"),
   });
 
-  /* ---------- 2 · Beispiel Kino ---------- */
-  const fbBsp = document.getElementById("fbBsp");
+  /* ---------- 3 · Beispiel Kino: Grenze und Preise in eigenen Zellen, danach Vorhersage zur neuen Grenze ---------- */
+  const fbBsp = document.getElementById("fbBsp"), fbBsp2 = document.getElementById("fbBsp2");
+  const bspWahl = document.getElementById("bspWahl");
   const gesehen = new Set();
+  let tipp = null;   // Antwort auf die Vorhersage
+  const code = (c, a) => "<code class=\"long\">" + c.getRaw(a).replace(/</g, "&lt;") + "</code><br>";
   const explain = (c, a) => {
-    const m = /^C([45])$/.exec(a);
-    if (!m) {
-      if (/^B[45]$/.test(a)) feedback(fbBsp, T("Tippe ein anderes Alter ein und klick dann die Zelle in Spalte C daneben an."), "info");
-      return;
-    }
-    const r = m[1], alter = c.get("B" + r);
+    const m = /^C([56])$/.exec(a);
+    if (!m) return;
+    const r = m[1], alter = c.get("B" + r), grenze = c.get("B1");
     gesehen.add(r);
-    if (gesehen.size === 2) Register.done("beispiel");   // C4 und C5 angeschaut
-    if (typeof alter !== "number") { feedback(fbBsp, T(`In B${r} steht kein Alter.`), "info"); return; }
-    const ja = alter < 14;
-    feedback(fbBsp, T(`<code>=WENN(B${r}&lt;14;$B$1;$B$2)</code>`) + "<br>" +
-      (ja ? T(`Prüfung: ${alter} &lt; 14 <strong>stimmt</strong> → Dann-Teil: $B$1 = <strong>${c.format("B1", c.get("B1"))}</strong>`)
-          : T(`Prüfung: ${alter} &lt; 14 <strong>stimmt nicht</strong> → Sonst-Teil: $B$2 = <strong>${c.format("B2", c.get("B2"))}</strong>`)),
+    if (gesehen.size === 2) document.getElementById("bspFrage").hidden = false;   // C5 und C6 angeschaut
+    if (typeof grenze !== "number") { feedback(fbBsp, T("In B1 steht keine Zahl. Tippe dort eine Altersgrenze ein."), "hint"); return; }
+    feedback(fbBsp, code(c, a) +
+      (alter < grenze ? T(`Frage: Ist ${alter} unter ${grenze}? <strong>Ja</strong> → Dann-Teil: $B$2 = <strong>${c.format("B2", c.get("B2"))}</strong>`)
+                      : T(`Frage: Ist ${alter} unter ${grenze}? <strong>Nein</strong> → Sonst-Teil: $B$3 = <strong>${c.format("B3", c.get("B3"))}</strong>`)),
       "info");
   };
   const calcBsp = new MiniCalc(document.getElementById("calcBsp"), {
-    cols: 3, rows: 5, decimal: "comma",
-    cells: { A1: "unter 14:", B1: 6, A2: "sonst:", B2: 9, A3: "Name", B3: "Alter", C3: "Preis",
-             A4: "Lea", B4: 12, C4: "=WENN(B4<14;$B$1;$B$2)", A5: "Tom", B5: 15, C5: "=WENN(B5<14;$B$1;$B$2)" },
-    styles: { A1: "label", A2: "label", B1: "fix", B2: "fix", A3: "head", B3: "head", C3: "head" },
-    formats: { B1: "eur", B2: "eur", C: "eur" }, editable: ["B4", "B5"], select: "C4",
+    cols: 3, rows: 6, decimal: "comma",
+    cells: { A1: "Grenze (Alter):", B1: 14, A2: "unter der Grenze:", B2: 6, A3: "sonst:", B3: 9, A4: "Name", B4: "Alter", C4: "Preis",
+             A5: "Lea", B5: 12, C5: "=WENN(B5<$B$1;$B$2;$B$3)", A6: "Tom", B6: 15, C6: "=WENN(B6<$B$1;$B$2;$B$3)" },
+    styles: { A1: "label", A2: "label", A3: "label", B1: "fix", B2: "fix", B3: "fix", A4: "head", B4: "head", C4: "head" },
+    formats: { B2: "eur", B3: "eur", C: "eur" }, editable: ["B1"], select: "C5",
     onSelect: explain,
   });
-  calcBsp.on((c, src) => { if (src === "edit") explain(c, "C" + c.sel.slice(1)); });
-  explain(calcBsp, "C4");
+  calcBsp.on((c, src) => {
+    if (src !== "edit") return;
+    explain(c, "C6");
+    if (tipp === null) return;
+    if (c.get("B1") !== 16) { feedback(fbBsp2, T("Tippe in B1 die neue Grenze <strong>16</strong> ein und drück Enter."), "hint"); return; }
+    feedback(fbBsp2, (tipp === "6" ? T("✔ Genau!") + " " : "") +
+      T("Tom ist 15, also jünger als 16. Er zahlt jetzt 6 €. Du hast <strong>eine Zelle</strong> geändert und keine einzige Formel."), tipp === "6" ? "ok" : "hint");
+    bspWahl.querySelector('[data-v="6"]').classList.add("right");
+    if (tipp !== "6") bspWahl.querySelector(`[data-v="${tipp}"]`).classList.add("wrong");
+    Register.done("beispiel");
+  });
+  bspWahl.addEventListener("click", (ev) => {
+    const b = ev.target.closest(".choice");
+    if (!b || b.disabled) return;
+    tipp = b.dataset.v;
+    bspWahl.querySelectorAll(".choice").forEach((x) => { x.disabled = true; });
+    b.classList.add("picked");
+    calcBsp.set("B1", 14);
+    calcBsp.select("B1");
+    feedback(fbBsp2, T("Prüf es selbst: Klick in der Tabelle B1 an. Tippe oben in der Eingabezeile <strong>16</strong> und drück Enter. Schau dann auf C6."), "info");
+  });
+  explain(calcBsp, "C5");
 
   /* ---------- 3 · Akku-Check ---------- */
   const fb2 = document.getElementById("fb2");
@@ -406,30 +440,31 @@ document.addEventListener("DOMContentLoaded", () => {
     if (src === "reset") return;
     if (src === "fill") filled = true;
     const g = c.get("B1");
-    if (typeof g === "number" && g > 1) {
-      feedback(fb2, T(`B1 zeigt jetzt ${c.format("B1", g)}. Tipp die Grenze mit %-Zeichen ein, z. B. <code>30%</code>.`), "hint");
-      return;
-    }
+    if (typeof g !== "number") { feedback(fb2, T("In B1 steht keine Zahl. Tippe dort eine Grenze ein, z. B. <code>20%</code>."), "hint"); return; }
+    if (!solved && Math.abs(g - 0.2) > 1e-9) { feedback(fb2, T("Du hast die Grenze in B1 geändert. Tippe dort wieder <code>20%</code>. Schreib dann die Formel in C3."), "hint"); return; }
     if (solved && c.sel === "B1") {
       const n = ["3", ...rows].filter((r) => gleich(c.get("C" + r), "laden!")).length;
       feedback(fb2, T(`🎉 Alles entscheidet neu! Bei ${c.format("B1", c.get("B1"))} müssen ${n} Handys an die Steckdose.`), "ok");
       return;
     }
     const raw = clean(c.getRaw("C3"));
-    if (!raw) { feedback(fb2, T("Tippe in C3 eine WENN-Formel. Tipp: <code>=WENN(B3&lt;$B$1;…;…)</code>"), "info"); return; }
+    if (!raw) { feedback(fb2, T("Schreib in C3 eine WENN-Formel. Frag: Ist Leas Akku in B3 unter der Grenze in B1?"), "info"); return; }
     if (!raw.startsWith("=")) { feedback(fb2, T("Eine Formel beginnt <strong>immer</strong> mit <code>=</code>. Lass WENN entscheiden!"), "hint"); return; }
+    if (komma(raw)) { feedback(fb2, T("Zwischen Frage, Dann und Sonst steht ein Semikolon <code>;</code> und kein Komma."), "hint"); return; }
     const v = c.get("C3");
     if (isErr(v)) {
       feedback(fb2, v.code === "#NAME?"
         ? T("C3 zeigt #NAME?: Text steht in Anführungszeichen: <code>\"laden!\"</code> und <code>\"ok\"</code>. Und die Funktion heißt WENN.")
-        : T(`C3 zeigt ${v.code}. Prüfe: Text in Anführungszeichen (<code>"laden!"</code>), Klammern und Semikolons: <code>=WENN(Prüfung;Dann;Sonst)</code>.`), "hint");
+        : T(`C3 zeigt ${v.code}. Prüfe: Text in Anführungszeichen (<code>"laden!"</code>), Klammern und Semikolons: <code>=WENN(Frage;Dann;Sonst)</code>.`), "hint");
       return;
     }
-    if (!/^=(WENN|IF)\(/.test(raw)) { feedback(fb2, T("Nimm die Funktion WENN: <code>=WENN(Prüfung;Dann;Sonst)</code>."), "hint"); return; }
+    if (!/^=(WENN|IF)\(/.test(raw)) { feedback(fb2, T("Nimm die Funktion WENN: <code>=WENN(Frage;Dann;Sonst)</code>."), "hint"); return; }
     if (hasNumber(raw)) { feedback(fb2, T("In der Formel steht eine Zahl. Nimm die Grenze aus <code>$B$1</code> – dann kannst du sie später ändern."), "hint"); return; }
+    if (falscheZellen(raw)) { feedback(fb2, T("Prüf die Zellen in deiner Frage: Leas Akku steht in B3, die Grenze steht in B1."), "hint"); return; }
+    if (sonst(raw)) { feedback(fb2, T("Der Sonst-Teil fehlt noch. Was soll dastehen, wenn der Akku nicht unter der Grenze ist?"), "hint"); return; }
     if (typeof v === "string" && /^laden$/i.test(v.trim())) { feedback(fb2, T("Fast! Schreib die Antwort genau wie vorgegeben: <code>\"laden!\"</code> mit Ausrufezeichen."), "hint"); return; }
     if (!gleich(v, want(c, "3"))) { feedback(fb2, T("Lea hat 15 %. Das ist unter 20 %, also soll „laden!“ erscheinen. Prüfe Vergleichszeichen und Reihenfolge von Dann und Sonst."), "hint"); return; }
-    if (!filled) { feedback(fb2, T("<strong>Noch nicht fertig:</strong> C3 stimmt. Jetzt zieh am Ausfüllkästchen von C3 nach unten bis C6."), "info"); return; }
+    if (!filled) { feedback(fb2, T("<strong>Noch nicht fertig:</strong> Bei Lea steht das Richtige. Jetzt zieh am Ausfüllkästchen von C3 nach unten bis C6."), "info"); return; }
     const leer = rows.map((r) => "C" + r).filter((a) => !c.getRaw(a));
     if (leer.length) { feedback(fb2, T(`Noch nicht ganz unten. Leer sind noch: ${leer.join(", ")}. Zieh von C3 aus bis C6.`), "info"); return; }
     if (src === "edit" && clean(c.getRaw("C4")) !== clean(MiniCalc.shiftFormula(c.getRaw("C3"), 1, 0))) {
@@ -437,8 +472,9 @@ document.addEventListener("DOMContentLoaded", () => {
     }
     const wrong = rows.find((r) => !gleich(c.get("C" + r), want(c, r)));
     if (wrong) {
-      if (!/\$B\$1/.test(raw)) { feedback(fb2, T("Klick C4 an: Aus B1 wurde B2 – und in B2 steht keine Grenze. Setz den Anker: <code>$B$1</code>"), "hint"); return; }
-      if (wrong === "5") { feedback(fb2, T("Mia hat genau 20 %. „Unter 20 %“ heißt <code>&lt;</code>, nicht <code>&lt;=</code>. Mia ist also ok."), "hint"); return; }
+      if (/B\$3/.test(raw)) { feedback(fb2, T("Klick C4 an: Dort steht immer noch B3. B3 soll beim Ziehen mitwandern. Nur B1 bekommt <code>$</code>."), "hint"); return; }
+      if (!/\$B\$1/.test(raw)) { feedback(fb2, T("Klick C4 an: Aus B1 wurde B2 – und in B2 steht keine Grenze. Halte B1 mit <code>$</code> fest: <code>$B$1</code>"), "hint"); return; }
+      if (wrong === "5") { feedback(fb2, T("Mia hat genau 20 %. Ist das „unter 20 %“? Prüfe dein Vergleichszeichen."), "hint"); return; }
       feedback(fb2, T(`Zeile ${wrong} stimmt noch nicht. Lies die Formel als Satz.`), "hint"); return;
     }
     solved = true;
@@ -477,22 +513,27 @@ document.addEventListener("DOMContentLoaded", () => {
     if (src === "reset") return;
     if (src === "fill") filled3 = true;
     const roh = c.getRaw("C3"), raw = clean(roh);
-    if (!raw) { feedback(fb3, T("Tippe in C3 die Formel. Tipp: <code>=WENN(B3&lt;$B$1;\"laden!\";…)</code> – und für „nichts“ zwei Anführungszeichen."), "info"); return; }
+    if (!raw) { feedback(fb3, T("Schreib die Formel in C3. Frage und Dann-Teil sind wie eben. Nur der Sonst-Teil ist neu."), "info"); return; }
     if (!raw.startsWith("=")) { feedback(fb3, T("Eine Formel beginnt <strong>immer</strong> mit <code>=</code>. Lass WENN entscheiden!"), "hint"); return; }
+    if (komma(raw)) { feedback(fb3, T("Zwischen Frage, Dann und Sonst steht ein Semikolon <code>;</code> und kein Komma."), "hint"); return; }
     const v = c.get("C3");
-    if (isErr(v)) { feedback(fb3, T(`C3 zeigt ${v.code}. Prüfe Anführungszeichen, Klammern und Semikolons: <code>=WENN(B3&lt;$B$1;"laden!";"")</code>`), "hint"); return; }
+    if (isErr(v)) { feedback(fb3, T(`C3 zeigt ${v.code}. Prüfe Anführungszeichen, Klammern und Semikolons: <code>=WENN(Frage;Dann;Sonst)</code>`), "hint"); return; }
     if (/;\s*"\s+"\s*\)\s*$/.test(roh)) { feedback(fb3, T("Zwischen deinen Anführungszeichen steht ein Leerzeichen. Für „nichts“ schreibst du sie direkt hintereinander: <code>\"\"</code>"), "hint"); return; }
     if (/"OK"/.test(raw)) { feedback(fb3, T("Im Sonst-Teil steht noch „ok“. Ersetze es durch zwei Anführungszeichen ohne etwas dazwischen: <code>\"\"</code>"), "hint"); return; }
     if (hasNumber(raw)) { feedback(fb3, T("In der Formel steht eine Zahl. Nimm die Grenze aus <code>$B$1</code> – dann kannst du sie später ändern."), "hint"); return; }
+    if (falscheZellen(raw)) { feedback(fb3, T("Prüf die Zellen in deiner Frage: Leas Akku steht in B3, die Grenze steht in B1."), "hint"); return; }
+    if (sonst(raw)) { feedback(fb3, T("Der Sonst-Teil fehlt noch. Auch für „nichts“ musst du etwas schreiben: zwei Anführungszeichen <code>\"\"</code>. Sonst zeigt Calc in den anderen Zeilen FALSCH oder 0."), "hint"); return; }
     if (typeof v === "string" && /^laden$/i.test(v.trim())) { feedback(fb3, T("Fast! Schreib die Antwort genau wie vorgegeben: <code>\"laden!\"</code> mit Ausrufezeichen."), "hint"); return; }
     if (!gleich(v, want3(c, "3"))) { feedback(fb3, T("Lea hat 15 %. Bei ihr soll „laden!“ erscheinen. Prüfe Vergleichszeichen und Reihenfolge von Dann und Sonst."), "hint"); return; }
-    if (!filled3) { feedback(fb3, T("<strong>Noch nicht fertig:</strong> C3 stimmt. Jetzt zieh am Ausfüllkästchen von C3 nach unten bis C6."), "info"); return; }
+    if (!filled3) { feedback(fb3, T("<strong>Noch nicht fertig:</strong> Bei Lea steht das Richtige. Jetzt zieh am Ausfüllkästchen von C3 nach unten bis C6."), "info"); return; }
     if (src === "edit" && clean(c.getRaw("C4")) !== clean(MiniCalc.shiftFormula(roh, 1, 0))) {
       feedback(fb3, T("Du hast C3 geändert. Fülle noch einmal nach unten aus!"), "info"); return;
     }
     const wrong = rows.find((r) => { const x = c.get("C" + r), w = want3(c, r); return w === "" ? !leerWert(x) : !gleich(x, w); });
     if (wrong) {
-      if (!/\$B\$1/.test(raw)) { feedback(fb3, T("Klick C4 an: Aus B1 wurde B2. Setz den Anker: <code>$B$1</code>"), "hint"); return; }
+      if (/B\$3/.test(raw)) { feedback(fb3, T("Klick C4 an: Dort steht immer noch B3. B3 soll beim Ziehen mitwandern. Nur B1 bekommt <code>$</code>."), "hint"); return; }
+      if (!/\$B\$1/.test(raw)) { feedback(fb3, T("Klick C4 an: Aus B1 wurde B2. Halte B1 mit <code>$</code> fest: <code>$B$1</code>"), "hint"); return; }
+      if (wrong === "5") { feedback(fb3, T("Mia hat genau 20 %. Ist das „unter 20 %“? Prüfe dein Vergleichszeichen."), "hint"); return; }
       feedback(fb3, T(`Zeile ${wrong} stimmt noch nicht. Lies die Formel als Satz.`), "hint"); return;
     }
     if (!solved3) Register.done("wichtig");
@@ -504,37 +545,41 @@ document.addEventListener("DOMContentLoaded", () => {
   const check = [
     { q: "In B5 steht 10. Was zeigt <code>=WENN(B5&gt;10;\"viel\";\"wenig\")</code>?",
       options: ["viel", "wenig", "eine Fehlermeldung"], right: 1,
-      why: "10 ist nicht größer als 10. Die Prüfung stimmt nicht, also kommt der Sonst-Teil.",
+      why: "10 ist nicht größer als 10. Die Antwort auf die Frage ist Nein, also kommt der Sonst-Teil.",
       miss: ["Bei <code>&gt;</code> gehört die Grenze nicht dazu.", null, "Die Formel ist richtig geschrieben. Calc prüft nur, ob die Antwort auf die Frage Ja ist."] },
-    { q: "Welche Prüfung passt zu „ab 18 Jahren“?",
+    { q: "Welcher Vergleich passt zu „ab 18 Jahren“?",
       options: ["<code>B5&gt;=18</code>", "<code>B5&gt;18</code>", "<code>B5=18</code>"], right: 0,
       why: "„Ab 18“ heißt: 18 zählt schon mit. Darum mindestens: >=.",
       miss: [null, "Mit <code>&gt;</code> zählt 18 nicht mit. Wer genau 18 ist, wäre nicht dabei.", "<code>=</code> trifft nur genau 18. Wer 19 ist, wäre nicht dabei."] },
-    { q: "Die Altersgrenze steht in B2. Sie kann sich ändern. Welche Formel in C5 stimmt nach dem Ziehen und auch nach einer neuen Grenze?",
+    { q: "In B5 steht ein Alter, in B2 die Altersgrenze. Die Grenze kann sich ändern. Welche Formel in C5 stimmt nach dem Ziehen und auch nach einer neuen Grenze?",
       options: ["<code>=WENN(B5&gt;=18;\"ok\";\"zu jung\")</code>", "<code>=WENN(B5&gt;=B2;\"ok\";\"zu jung\")</code>", "<code>=WENN(B5&gt;=$B$2;\"ok\";\"zu jung\")</code>"], right: 2,
       why: "B5 soll mitwandern, die Grenze in B2 nicht. Darum $B$2 – wie in Klasse 8.",
       miss: ["Die 18 steht fest in der Formel. Ändert jemand B2, rechnet sie nicht mit.", "Ohne $ rutscht B2 beim Ziehen zu B3, B4 … Dort steht keine Grenze.", null] },
-    { q: "WENN soll 0 € oder den Betrag aus B3 ausgeben. Welche Formel ist richtig?",
-      options: ["<code>=WENN(B6&gt;=$B$2;\"0\";\"B3\")</code>", "<code>=WENN(B6&gt;=$B$2;0;B3)</code>", "<code>=WENN(B6&gt;=$B$2;0;\"B3\")</code>"], right: 1,
-      why: "Zahlen und Zellen stehen ohne Anführungszeichen. \"B3\" wäre nur der Text B3.",
-      miss: ["In Anführungszeichen wird alles Text, auch die 0.", null, "<code>\"B3\"</code> zeigt nur die Buchstaben B3, nicht den Betrag."] },
+    { q: "In B6 steht ein Einkauf. Ab der Grenze in B2 kostet der Versand 0 €, sonst kostet er den Betrag aus B3. Welche Formel ist richtig?",
+      options: ["<code>=WENN(B6&gt;=$B$2;\"0\";\"$B$3\")</code>", "<code>=WENN(B6&gt;=$B$2;0;$B$3)</code>", "<code>=WENN(B6&gt;=$B$2;0;\"$B$3\")</code>"], right: 1,
+      why: "Zahlen und Zellen stehen ohne Anführungszeichen. \"$B$3\" wäre nur Text.",
+      miss: ["In Anführungszeichen wird alles Text, auch die 0.", null, "<code>\"$B$3\"</code> zeigt nur die Zeichen $B$3, nicht den Betrag."] },
   ];
 
   /* ---------- ★ · Minispiel als Belohnung ---------- */
   // Rettungsfragen: der Kurz-Check plus neue Fragen zur Lektion
   const rettung = check.concat([
-    { q: "Im Kino steht in C4 <code>=WENN(B4&lt;14;$B$1;$B$2)</code>. In B4 steht 14. Was kommt heraus?",
-      options: ["6 € aus $B$1", "9 € aus $B$2", "eine Fehlermeldung"], right: 1,
-      why: "14 ist nicht kleiner als 14. Darum kommt der Sonst-Teil: $B$2." },
-    { q: "Welche Prüfung passt zu „höchstens 100“?",
+    { q: "Im Kino steht in B1 die Grenze 14, in B2 der Preis 6 € und in B3 der Preis 9 €. In C5 steht <code>=WENN(B5&lt;$B$1;$B$2;$B$3)</code>. Eva ist 14, das steht in B5. Was zeigt C5?",
+      options: ["6 €", "9 €", "eine Fehlermeldung"], right: 1,
+      why: "14 ist nicht kleiner als 14. Darum kommt der Sonst-Teil: $B$3.",
+      miss: ["6 € gibt es nur, wenn das Alter unter 14 ist. Eva ist genau 14.", null, "Die Formel ist richtig geschrieben. Frag wie Calc: Ist 14 kleiner als 14?"] },
+    { q: "Welcher Vergleich passt zu „höchstens 100“?",
       options: ["<code>B5&gt;100</code>", "<code>B5&lt;=100</code>", "<code>B5&lt;100</code>"], right: 1,
-      why: "„Höchstens 100“ heißt: 100 ist noch erlaubt. Darum <=." },
-    { q: "In C3 steht <code>=WENN(B3&lt;$B$1;\"laden!\";\"ok\")</code>. Du ziehst sie nach C4. Was steht dann in C4?",
+      why: "„Höchstens 100“ heißt: 100 ist noch erlaubt. Darum <=.",
+      miss: ["<code>&gt;</code> heißt „größer als“. „Höchstens 100“ heißt: 100 oder weniger.", null, "Mit <code>&lt;</code> zählt 100 nicht mit. „Höchstens 100“ erlaubt aber auch genau 100."] },
+    { q: "In C3 steht <code>=WENN(B3&lt;$B$1;\"laden!\";\"ok\")</code>. Du ziehst sie nach C4. Welche Formel steht dann in C4?",
       options: ["<code>=WENN(B4&lt;$B$1;\"laden!\";\"ok\")</code>", "<code>=WENN(B4&lt;$B$2;\"laden!\";\"ok\")</code>", "<code>=WENN(B3&lt;$B$1;\"laden!\";\"ok\")</code>"], right: 0,
-      why: "B3 wandert mit zu B4. $B$1 bleibt fest." },
+      why: "B3 wandert mit zu B4. $B$1 bleibt fest.",
+      miss: [null, "Das $ hält B1 fest. Aus $B$1 wird beim Ziehen nicht $B$2.", "B3 hat kein $. Beim Ziehen nach unten wird daraus B4."] },
     { q: "Alle Formeln rechnen mit <code>$E$2</code>. Du änderst die Grenze in E2 von 15 auf 16. Was musst du noch tun?",
-      options: ["Nichts. Alle Ergebnisse ändern sich sofort.", "Jede Formel neu schreiben.", "Die Formeln noch einmal nach unten ziehen."], right: 0,
-      why: "Die Formeln holen die Grenze aus E2. Ändert sich E2, rechnet Calc alles neu." },
+      options: ["Nichts. Calc rechnet sofort alles neu.", "Jede Formel neu schreiben, denn die Grenze ist anders.", "Die Formeln noch einmal nach unten ziehen."], right: 0,
+      why: "Die Formeln holen die Grenze aus E2. Ändert sich E2, rechnet Calc alles neu.",
+      miss: [null, "In den Formeln steht keine 15, sondern E2. Darum bleiben die Formeln gleich.", "Die Formeln stehen schon in jeder Zeile. Sie schauen alle in E2 nach."] },
   ]);
   // Kurz-Check: zufällige Runden aus allen Fragen (Kurz-Check + Rettungsfragen)
   kurzCheck(document.getElementById("quiz"), rettung, { onDone: () => Register.done("check") });
@@ -546,16 +591,16 @@ document.addEventListener("DOMContentLoaded", () => {
 document.addEventListener("DOMContentLoaded", () => {
   Wdh(document.getElementById("wdh-box"), [
     { type: "tippen", from: "aus Baustein 4", href: "04-wenn-rechnen.html",
-      q: "<strong>Ab 29 €</strong> kostet der Versand 0 €. Sonst kostet er 4,95 €. Schreib die Formel in B2.",
-      table: { cols: 2, rows: 2, cells: { A1: "Einkauf", B1: "Versand", A2: 35 }, styles: { A1: "head", B1: "head" }, formats: { A2: "eur", B2: "eur" } },
-      cell: "B2", solution: "=WENN(A2>=29;0;4,95)",
-      check: Wdh.checks.wenn({ cell: "A2", at: "B2", number: true, cases: [[35, 0], [10, 4.95], [29, 0]],
-        edge: [29, "„Ab 29 €“ heißt: Auch 29 € zählt. Nimm <code>&gt;=</code>."] }),
+      q: "Bei einer Bestellung <strong>ab 20 €</strong> ist die Lieferung kostenlos: 0 €. Sonst kostet die Lieferung 2,50 €. Schreib die Formel in B2.",
+      table: { cols: 2, rows: 2, cells: { A1: "Bestellung", B1: "Lieferung", A2: 26 }, styles: { A1: "head", B1: "head" }, formats: { A2: "eur", B2: "eur" } },
+      cell: "B2", solution: "=WENN(A2>=20;0;2,50)",
+      check: Wdh.checks.wenn({ cell: "A2", at: "B2", number: true, cases: [[26, 0], [10, 2.5], [20, 0]],
+        edge: [20, "„Ab 20 €“ heißt: Auch 20 € zählt. Nimm <code>&gt;=</code>."] }),
       why: "Zahlen stehen ohne Anführungszeichen. So kann Calc weiterrechnen." },
     { type: "tippen", from: "aus Klasse 8", href: "../k8/05-absolute-bezuege.html",
       q: "Was verdient Ali? Schreib die Formel in C4 so, dass du sie <strong>nach unten ziehen</strong> kannst.",
-      table: { cols: 3, rows: 6, cells: { A1: "Lohn pro Stunde", B1: 13, A3: "Name", B3: "Stunden", C3: "Lohn", A4: "Ali", B4: 6, A5: "Mia", B5: 4, A6: "Tom", B6: 9 }, styles: { A1: "label", A3: "head", B3: "head", C3: "head" }, formats: { B1: "eur", C: "eur" } },
-      cell: "C4", solution: "=B4*$B$1", check: Wdh.checks.dollar({ fix: "B1", move: "B4", value: 78 }),
+      table: { cols: 3, rows: 6, cells: { A1: "Lohn pro Stunde", B1: 15, A3: "Name", B3: "Stunden", C3: "Lohn", A4: "Ali", B4: 6, A5: "Mia", B5: 4, A6: "Tom", B6: 9 }, styles: { A1: "label", A3: "head", B3: "head", C3: "head" }, formats: { B1: "eur", C: "eur" } },
+      cell: "C4", solution: "=B4*$B$1", check: Wdh.checks.dollar({ fix: "B1", move: "B4", value: 90 }),
       why: "B4 wandert beim Ziehen mit. <code>$B$1</code> bleibt fest." }
   ], { onDone: () => Register.done("wdh") });
 });
