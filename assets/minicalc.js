@@ -946,7 +946,7 @@
       const raw = rawOverride !== undefined ? rawOverride : this.getRaw(this.sel);
       if (!raw.startsWith("=")) {
         this.refsEl.innerHTML = this.editable.has(this.sel)
-          ? `<span class="t">${T("Klick in die Eingabezeile oben und tippe.")}</span>`
+          ? `<span class="t">${T(this.o.leerHinweis || "Klick in die Eingabezeile oben und tippe.")}</span>`
           : Object.keys(this.o.cells || {}).length ? `<span class="t">${T("Klick eine Zelle an, um ihren Inhalt zu sehen.")}</span>` : "";
         return;
       }

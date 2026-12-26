@@ -25,7 +25,7 @@
 <link rel="stylesheet" href="../assets/kurs.css?v=5a2b64ae6e">
 <script src="../assets/i18n.js?v=86a573a20b" data-page="k8-03-funktionen" data-langs="de,en,uk,ar,ru,tr,fa,ro,sq,pl,vi,fr,es,bs"></script>
 <script src="../assets/kurs.js?v=a328b4052c"></script>
-<script src="../assets/minicalc.js?v=f93775b3f3" defer></script>
+<script src="../assets/minicalc.js?v=a4a6b13063" defer></script>
 <script src="../assets/register.js?v=62909d8a0b" defer></script>
 <script src="../assets/anim.js?v=7348d88fa2" defer></script>
 <script src="../assets/spiel.js?v=fe2328845f" defer></script>
@@ -64,7 +64,7 @@
     <h1>Funktionen – ganze Bereiche auf einmal</h1>
     <div class="meta">
       <span class="chip">Klasse 8 · Baustein 3</span>
-      <span class="chip">⏱ ca. 37 Minuten</span>
+      <span class="chip">⏱ ca. 40 Minuten</span>
       <span class="chip">Vorwissen: Formeln mit Zellen</span>
     </div>
   </section>
@@ -91,15 +91,15 @@
   <!-- 1 · Vorhersage -->
   <section class="card" id="problem" data-tab="Start" data-wait>
     <h2><span class="step-no">1</span> 👟 Schritte-Challenge <span class="chip">4 Min</span></h2>
-    <p class="lead">💡 <strong>Du kennst das schon:</strong> <code>=B2+B3+B4+B5+B6</code> zählt fünf Tage zusammen. Aber was ist bei 365 Tagen? Dafür gibt es <strong>Funktionen</strong>.</p>
-    <p>In B7 steht diese Formel. Du musst nichts eintippen.</p>
+    <p class="lead">💡 <strong>Du kennst das schon:</strong> <code>=B2+B3+B4+B5+B6</code> zählt fünf Tage zusammen. Bei 365 Tagen wäre das viel zu lang. Dafür gibt es <strong>Funktionen</strong>.</p>
+    <p>In dieser Tabelle steht in B7 eine Funktion. Du musst nichts eintippen.</p>
     <div class="bild-wrap" id="bild1"></div>
     <div id="calc1" hidden></div>
     <p class="note" id="note1" hidden>Der Punkt in 6.200 trennt nur die Tausender. So liest man große Zahlen leichter. Tippen musst du ihn nicht.</p>
     <p><strong>Überleg:</strong> Was bedeutet <code>B2:B6</code>?</p>
     <div class="choices" id="predict">
       <button type="button" class="choice" data-v="und">Nur B2 und B6</button>
-      <button type="button" class="choice" data-v="bis">B2 bis B6, also alle dazwischen</button>
+      <button type="button" class="choice" data-v="bis">Alle Zellen von B2 bis B6</button>
       <button type="button" class="choice" data-v="geteilt">B2 geteilt durch B6</button>
     </div>
     <p class="fb" id="fb1" aria-live="polite"></p>
@@ -123,7 +123,7 @@
       <div>
         <h3>Meine Schritte von Montag bis Freitag (B2 bis B6)</h3>
         <ol class="rows">
-          <li><span class="cell">B7</span><span class="day">ganze Woche</span><code>=SUMME(B2:B6)</code>
+          <li><span class="cell">B7</span><span class="day">zusammen</span><code>=SUMME(B2:B6)</code>
               <span class="calc">alle 5 Tage zusammen → 37.000</span></li>
           <li><span class="cell">B8</span><span class="day">Durchschnitt</span><code>=MITTELWERT(B2:B6)</code>
               <span class="calc">37.000 ÷ 5 Tage → 7.400</span></li>
@@ -139,9 +139,9 @@
     <ol class="howto">
       <li><code>=SUMME(</code> tippen.</li>
       <li>Mit gedrückter Maustaste von B2 bis B6 ziehen.</li>
-      <li><code>)</code> tippen und <kbd>Enter</kbd>.</li>
+      <li><code>)</code> tippen und <kbd>Enter</kbd> drücken.</li>
     </ol>
-    <p class="note"><strong>Lange Liste, z. B. 365 Tage?</strong> Nach <code>=SUMME(</code> die erste Zahl anklicken, dann <kbd>Strg</kbd> + <kbd>⇧</kbd> + <kbd>↓</kbd>: Alles bis zum Ende der Liste ist markiert.</p>
+    <p class="note"><strong>Lange Liste, z. B. 365 Tage?</strong> Nach <code>=SUMME(</code> die erste Zahl anklicken, dann <kbd>Strg</kbd> + <kbd>Umschalt ⇧</kbd> + <kbd>↓</kbd>: Alles bis zum Ende der Liste ist markiert. Vorsicht: Bei einer leeren Zelle hört die Markierung auf.</p>
     <p class="note">Abkürzung in Calc: der Knopf <strong>Σ</strong> links neben der Eingabezeile.</p>
 
   </section>
@@ -149,17 +149,18 @@
   <!-- 3 · Σ-Fallen -->
   <section class="card" id="sigma" data-tab="Σ-Fallen" data-wait>
     <h2><span class="step-no">3</span> Vorsicht: Σ rät nur <span class="chip">4 Min</span></h2>
-    <div id="calcSigma"></div>
     <p>Der Σ-Knopf <strong>rät</strong> den Bereich. Meistens stimmt er. Hier sind zwei Fallen versteckt!</p>
     <p>Klick B8 an und dann auf <strong>Σ Summe</strong>. Schau dir den farbigen Rahmen an, <strong>bevor</strong> du <kbd>Enter</kbd> drückst. Stimmt der Bereich nicht, verbessere ihn in der Eingabezeile. Dann dasselbe für C8.</p>
+    <div id="calcSigma"></div>
     <p class="fb" id="fbSigma" aria-live="polite"></p>
   </section>
 
   <!-- 4 · Ausprobieren -->
   <section class="card" id="ausprobieren" data-tab="Training" data-wait>
     <h2><span class="step-no">4</span> Selbst ausprobieren <span class="chip">5 Min</span></h2>
+    <p class="lead">Can hat sechs Tage lang seine Handyzeit gemessen, in Minuten. Fülle die vier gelben Zellen B8 bis B11: Welche Funktion passt wo?</p>
+    <p class="note">Nach der Klammer <code>(</code> kannst du hier mit gedrückter Maus über die Zellen ziehen, wie in Calc.</p>
     <div id="calc2"></div>
-    <p class="lead">Fülle die vier gelben Zellen B7 bis B10. Nach <code>=SUMME(</code> kannst du hier mit gedrückter Maus von B2 bis B6 ziehen, wie in Calc.</p>
     <p class="fb" id="fb2" aria-live="polite"></p>
     <details class="spicker" open>
       <summary><span class="t">📋 Spicker: So schreibst du eine Funktion</span></summary>
@@ -326,7 +327,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
   /* ---------- 1 · Vorhersage: erst ein Bild mit der Formel, nach der Wahl die echte Tabelle ---------- */
   const fb1 = document.getElementById("fb1");
-  const cells1 = Object.assign({ A7: "ganze Woche", B7: "=SUMME(B2:B6)" }, woche), styles1 = Object.assign({ A7: "label" }, wocheStyles);
+  const cells1 = Object.assign({ A7: "zusammen", B7: "=SUMME(B2:B6)" }, woche), styles1 = Object.assign({ A7: "label" }, wocheStyles);
   Kurs.bild(document.getElementById("bild1"), { cols: 2, rows: 7, cells: cells1, styles: styles1, mark: "B7" });
   const predict = document.getElementById("predict");
   predict.addEventListener("click", (ev) => {
@@ -343,31 +344,27 @@ document.addEventListener("DOMContentLoaded", () => {
     calc1.select("B7");
     Register.done("problem");
     feedback(fb1, (b.dataset.v === "bis" ? T("✔ Richtig!") + " " : "") +
-      T("Der Doppelpunkt heißt <strong>„bis“</strong>. Schau auf den farbigen Rahmen: <code>B2:B6</code> umfasst alle fünf Zellen von B2 bis B6.") + " " +
+      T("Der Doppelpunkt heißt <strong>„bis“</strong>. Schau auf die blauen Rahmen in der Tabelle: <code>B2:B6</code> sind alle fünf Zellen von B2 bis B6.") + " " +
       T("SUMME zählt sie zusammen: <strong>37.000</strong> Schritte. Egal ob 5 oder 365 Zellen, die Formel bleibt kurz."),
       b.dataset.v === "bis" ? "ok" : "hint");
   });
 
   /* ---------- 2 · Erklär-Animation an derselben Schritte-Tabelle ---------- */
   Anim(document.getElementById("anim1"), {
-    calc: { cols: 2, rows: 10, cells: Object.assign({ A7: "ganze Woche", A8: "Durchschnitt", A9: "wenigste", A10: "meiste" }, woche),
+    calc: { cols: 2, rows: 10, cells: Object.assign({ A7: "zusammen", A8: "Durchschnitt", A9: "wenigste", A10: "meiste" }, woche),
             styles: Object.assign({ A7: "label", A8: "label", A9: "label", A10: "label" }, wocheStyles), select: "A1" },
-    intro: "Schau zu: Vier Funktionen rechnen die ganze Woche auf einmal aus. Klick auf Start.",
+    intro: "Schau zu: Vier Funktionen, und jede rechnet mit allen fünf Tagen. Klick auf Start.",
     steps: [
       { say: "B7 anklicken und <code>=SUMME(</code> tippen.",
         run: async (h) => { h.select("B7"); await h.wait(300); h.c.input.classList.add("anim-typing"); h.c.input.value = "=SUMME("; await h.wait(700); } },
       { say: "Mit gedrückter Maus von B2 bis B6 ziehen. Calc schreibt <code>B2:B6</code>. Der Doppelpunkt heißt <strong>„bis“</strong>.",
         run: async (h) => { h.c.input.value = "=SUMME(B2:B6"; h.c.showRefs("=SUMME(B2:B6"); await h.wait(900); } },
-      { say: "<code>)</code> und <kbd>Enter</kbd>: 37.000 Schritte in der ganzen Woche.",
+      { say: "<code>)</code> tippen und <kbd>Enter</kbd> drücken: 37.000 Schritte an fünf Tagen.",
         run: async (h) => { h.c.input.classList.remove("anim-typing"); h.set("B7", "=SUMME(B2:B6)"); h.select("B7"); h.flash(["B7"]); await h.wait(700); } },
       { say: "<code>MITTELWERT</code> rechnet den Durchschnitt: 7.400 Schritte pro Tag.",
         run: async (h) => { await h.type("B8", "=MITTELWERT(B2:B6)"); } },
       { say: "<code>MIN</code> findet den kleinsten Wert, <code>MAX</code> den größten.",
         run: async (h) => { await h.type("B9", "=MIN(B2:B6)"); await h.type("B10", "=MAX(B2:B6)"); } },
-      { say: "Am Mittwoch läufst du noch eine Runde: 6.900 statt 4.900. Schau auf die vier Ergebnisse in B7 bis B10.", knopf: "✎ Ändern ▶",
-        run: async (h) => { h.select("B4"); h.mark(["B4", "B7", "B8", "B9", "B10"]); } },
-      { say: "B4 ist geändert. Alle vier Formeln rechnen von selbst neu. 🎉",
-        run: async (h) => { await h.wait(500); await h.type("B4", "6900"); h.flash(["B7", "B8", "B9", "B10"]); await h.wait(700); } },
     ],
     onDone: () => Register.done("erklaerung"),
   });
@@ -376,56 +373,57 @@ document.addEventListener("DOMContentLoaded", () => {
   const fb2 = document.getElementById("fb2");
   let done = false;
   const calc2 = new MiniCalc(document.getElementById("calc2"), {
-    cols: 2, rows: 10,
-    cells: Object.assign({ A7: "ganze Woche", A8: "Durchschnitt", A9: "wenigste", A10: "meiste" }, woche),
-    styles: Object.assign({ A7: "label", A8: "label", A9: "label", A10: "label" }, wocheStyles),
-    editable: ["B7", "B8", "B9", "B10"], select: "B7", decimal: "comma",
+    cols: 2, rows: 11,
+    cells: { A1: "Tag", B1: "Handyzeit (Minuten)",
+      A2: "Montag", B2: 95, A3: "Dienstag", B3: 150, A4: "Mittwoch", B4: 60, A5: "Donnerstag", B5: 115, A6: "Freitag", B6: 180, A7: "Samstag", B7: 240,
+      A8: "zusammen", A9: "Durchschnitt", A10: "kürzeste Zeit", A11: "längste Zeit" },
+    styles: { A1: "head", B1: "head", A8: "label", A9: "label", A10: "label", A11: "label" },
+    editable: ["B8", "B9", "B10", "B11"], select: "B8", decimal: "comma",
     actions: [{ label: "↺ Zurücksetzen", secondary: true, onClick: (c) => { done = false; c.editable.delete("B4"); c.tds.B4.classList.remove("input"); c.reset(); fb2.className = "fb"; } }],
   });
   const tasks = [
-    { cell: "B7", fn: /^=(SUMME|SUM)\(/, name: "SUMME", calc: (v) => v.reduce((a, b) => a + b, 0), what: "die ganze Woche" },
-    { cell: "B8", fn: /^=(MITTELWERT|AVERAGE)\(/, name: "MITTELWERT", calc: (v) => v.reduce((a, b) => a + b, 0) / v.length, what: "den Durchschnitt" },
-    { cell: "B9", fn: /^=MIN\(/, name: "MIN", calc: (v) => Math.min(...v), what: "den kleinsten Wert" },
-    { cell: "B10", fn: /^=MAX\(/, name: "MAX", calc: (v) => Math.max(...v), what: "den größten Wert" },
+    { cell: "B8", fn: /^=(SUMME|SUM)\(/, name: "SUMME", calc: (v) => v.reduce((a, b) => a + b, 0), frage: "Wie viele Minuten sind es zusammen?", what: "alle Minuten zusammen" },
+    { cell: "B9", fn: /^=(MITTELWERT|AVERAGE)\(/, name: "MITTELWERT", calc: (v) => v.reduce((a, b) => a + b, 0) / v.length, frage: "Wie viele Minuten sind es im Durchschnitt pro Tag?", what: "den Durchschnitt" },
+    { cell: "B10", fn: /^=MIN\(/, name: "MIN", calc: (v) => Math.min(...v), frage: "Was ist die kürzeste Zeit?", what: "den kleinsten Wert" },
+    { cell: "B11", fn: /^=MAX\(/, name: "MAX", calc: (v) => Math.max(...v), frage: "Was ist die längste Zeit?", what: "den größten Wert" },
   ];
   calc2.on((c, src) => {
     if (src === "reset") return;
-    const vals = ["B2", "B3", "B4", "B5", "B6"].map((a) => c.get(a));
+    const vals = ["B2", "B3", "B4", "B5", "B6", "B7"].map((a) => c.get(a));
     if (done && c.sel === "B4") {
-      if (typeof c.get("B4") !== "number") { feedback(fb2, "In B4 steht jetzt Text. Tippe nur die Zahl, zum Beispiel <code>9000</code>.", "hint"); return; }
-      feedback(fb2, `🎉 Alle vier Ergebnisse haben sich von selbst angepasst! Durchschnitt jetzt: <strong>${nf(c.get("B8"))}</strong> Schritte.`, "ok");
+      if (typeof c.get("B4") !== "number") { feedback(fb2, "In B4 steht jetzt Text. Tippe nur die Zahl, zum Beispiel <code>120</code>.", "hint"); return; }
+      feedback(fb2, `🎉 Alle Formeln haben von selbst neu gerechnet! Durchschnitt jetzt: <strong>${nf(c.get("B9"))}</strong> Minuten.`, "ok");
       return;
     }
     for (const t of tasks) {
       const raw = c.getRaw(t.cell).replace(/\s/g, "").toUpperCase();
-      if (!raw) { feedback(fb2, `Weiter mit <strong>${t.cell}</strong>: Berechne ${T(t.what)} mit <code>=${t.name}(</code>…<code>)</code>.`, "info"); return; }
+      if (!raw) { feedback(fb2, `Weiter mit <strong>${t.cell}</strong>: ${T(t.frage)} Welche Funktion passt?`, "info"); return; }
       if (!raw.startsWith("=")) {
         feedback(fb2, typeof c.get(t.cell) === "string"
-          ? `In ${t.cell} steht Text, keine Formel. Eine Formel beginnt mit <code>=</code>: <code>=${t.name}(B2:B6)</code>`
-          : `In ${t.cell} steht eine getippte Zahl. Lass Calc rechnen: <code>=${t.name}(B2:B6)</code>`, "hint");
+          ? `In ${t.cell} steht nur Text. Fehlt vorne das <code>=</code>?`
+          : `In ${t.cell} steht eine getippte Zahl. Lass Calc rechnen, mit einer Funktion: <code>=NAME(Bereich)</code>`, "hint");
         return;
       }
-      if (t.cell === "B7" && /^=B2\+B3\+B4\+B5\+B6$/.test(raw)) { feedback(fb2, `Das stimmt, aber es geht kürzer: <code>=SUMME(B2:B6)</code>. Stell dir 365 Tage vor!`, "hint"); return; }
-      if (/;/.test(raw) && !/:/.test(raw)) {
-        feedback(fb2, t.fn.test(raw) && MiniCalc.deckt(c, raw, "B2:B6")
-          ? `Das stimmt, aber es geht kürzer: mit dem Doppelpunkt. <code>B2:B6</code> heißt: B2 bis B6.`
-          : `Mit <code>;</code> nimmt Calc nur die Zellen, die du aufschreibst. Für „bis“ brauchst du den Doppelpunkt: <code>B2:B6</code>.`, "hint");
-        return;
-      }
+      if (t.cell === "B8" && /^=B2\+B3\+B4\+B5\+B6\+B7$/.test(raw)) { feedback(fb2, `Das stimmt, aber mit der Funktion SUMME geht es kürzer. Stell dir 365 Tage vor!`, "hint"); return; }
       if (/^=[A-ZÄÖÜ]+\(/.test(raw) && c.get(t.cell) instanceof MiniCalc.CalcError && c.get(t.cell).code === "#NAME?") {
         feedback(fb2, `${t.cell} zeigt <strong>#NAME?</strong>: Diesen Namen kennt Calc nicht – ein Tippfehler. Die Funktion heißt <code>${t.name}</code>.`, "hint"); return;
       }
+      if (/;/.test(raw) && !/:/.test(raw)) {
+        feedback(fb2, t.fn.test(raw) && MiniCalc.deckt(c, raw, "B2:B7")
+          ? `Das stimmt, aber mit dem Doppelpunkt geht es kürzer. Er heißt „bis“.`
+          : `Mit <code>;</code> nimmt Calc nur die Zellen, die du aufschreibst. Für „bis“ brauchst du den Doppelpunkt <code>:</code>.`, "hint");
+        return;
+      }
       if (!t.fn.test(raw)) { feedback(fb2, `Für ${T(t.what)} in ${t.cell} brauchst du die Funktion <strong>${t.name}</strong>.`, "hint"); return; }
       const v = c.get(t.cell);
-      if (v instanceof MiniCalc.CalcError && v.code === "Fehler:522") { feedback(fb2, `${t.cell} zeigt <strong>Fehler:522</strong>: Deine Formel zählt ihre eigene Zelle mit. Nimm nur B2 bis B6.`, "hint"); return; }
+      if (v instanceof MiniCalc.CalcError && v.code === "Fehler:522") { feedback(fb2, `${t.cell} zeigt <strong>Fehler:522</strong>: Deine Formel zählt ihre eigene Zelle mit. Nimm nur die sechs Tage.`, "hint"); return; }
       if (v instanceof MiniCalc.CalcError) { feedback(fb2, `In ${t.cell} steht der Fehler <strong>${v.code}</strong>. Fehlt eine Klammer?`, "hint"); return; }
-      if (near(v, t.calc(vals)) && !MiniCalc.deckt(c, raw, "B2:B6")) { feedback(fb2, `Das Ergebnis passt nur zufällig. Nimm in ${t.cell} genau die fünf Tage: <code>B2:B6</code>.`, "hint"); return; }
-      if (!near(v, t.calc(vals))) { feedback(fb2, `${t.cell} stimmt noch nicht. Hast du alle Tage von <strong>B2 bis B6</strong> markiert?`, "hint"); return; }
+      if (!near(v, t.calc(vals)) || !MiniCalc.deckt(c, raw, "B2:B7")) { feedback(fb2, `${t.cell}: Prüf den Bereich. Er muss genau die sechs Tage umfassen, von Montag bis Samstag.`, "hint"); return; }
     }
     done = true;
     c.editable.add("B4"); c.tds.B4.classList.add("input");
     Register.done("ausprobieren");
-    feedback(fb2, "✔ Alle vier richtig! <strong>Bonus:</strong> Am Mittwoch warst du doch fleißiger. Ändere B4 auf 9000. Was passiert?", "ok");
+    feedback(fb2, "✔ Alle vier richtig! <strong>Bonus:</strong> Can hat sich vertan: Am Mittwoch waren es 120 Minuten. Ändere B4 auf 120. Was passiert?", "ok");
   });
 
   /* ---------- 5 · Quiz ---------- */
@@ -437,8 +435,8 @@ document.addEventListener("DOMContentLoaded", () => {
     { q: "Welche Funktion findet den <strong>weitesten Sprung</strong> beim Weitsprung?",
       options: ["MIN", "SUMME", "MAX"], right: 2,
       why: "Der weiteste Sprung ist der größte Wert, also MAX.",
-      miss: ["MIN findet den kleinsten Wert. Beim Laufen wäre das die Bestzeit, beim Springen nicht.", "SUMME zählt alle Sprünge zusammen. Gesucht ist nur der weiteste.", null] },
-    { q: "In B5 bis B9 stehen 1, 2, 3, 4 und 10. Was ergibt <code>=MITTELWERT(B5:B9)</code>?",
+      miss: ["MIN findet den kleinsten Wert. Das wäre der kürzeste Sprung.", "SUMME zählt alle Sprünge zusammen. Gesucht ist nur der weiteste.", null] },
+    { q: "In fünf Zellen stehen 1, 2, 3, 4 und 10. Was ergibt <code>MITTELWERT</code> von diesen Zellen?",
       options: ["3", "4", "5", "20"], right: 1,
       why: "1 + 2 + 3 + 4 + 10 = 20, geteilt durch 5 Zahlen = 4.",
       miss: ["3 ist nur die Zahl in der Mitte. MITTELWERT zählt alles zusammen und teilt dann.", null, "5 ist die Anzahl der Zahlen. Durch sie teilst du am Ende.", "20 ist die Summe. Du musst noch durch 5 teilen."] },
@@ -451,18 +449,22 @@ document.addEventListener("DOMContentLoaded", () => {
   /* ---------- ★ · Minispiel als Belohnung ---------- */
   // Rettungsfragen: der Kurz-Check plus neue Fragen zur Lektion
   const rettung = checkFragen.concat([
-    { q: "Was bedeutet der Doppelpunkt in <code>B2:B6</code>?",
-      options: ["„bis“: B2 bis B6", "„und“: nur B2 und B6", "„geteilt durch“"], right: 0,
-      why: "Ein Bereich: alle Zellen von B2 bis B6." },
-    { q: "Welche Funktion findet den <strong>größten</strong> Wert?",
-      options: ["<code>MAX</code>", "<code>MIN</code>", "<code>SUMME</code>"], right: 0,
-      why: "MAX = Maximum = der größte Wert. MIN ist der kleinste." },
+    { q: "Wie viele Zellen sind in <code>B2:B6</code>?",
+      options: ["5", "4", "2"], right: 0,
+      why: "B2, B3, B4, B5 und B6: Das sind fünf Zellen.",
+      miss: [null, "6 − 2 = 4, aber B2 zählt selbst auch mit. Zähl nach: B2, B3, B4, B5, B6.", "Der Doppelpunkt heißt „bis“. Die Zellen dazwischen zählen mit."] },
+    { q: "Fünf Schüler laufen 100 Meter. Welche Funktion findet die <strong>schnellste Zeit</strong>?",
+      options: ["MIN", "MAX", "MITTELWERT"], right: 0,
+      why: "Wer schnell ist, braucht wenig Zeit. Gesucht ist also der kleinste Wert: MIN.",
+      miss: [null, "MAX findet den größten Wert. Das ist hier die langsamste Zeit.", "MITTELWERT rechnet den Durchschnitt aller Zeiten."] },
     { q: "Was rechnet <code>=MITTELWERT(B2:B6)</code>?",
-      options: ["Den Durchschnitt der fünf Zellen", "Den Wert in der Mitte, also B4", "Die Summe geteilt durch 2"], right: 0,
-      why: "Alle Werte zusammen, geteilt durch ihre Anzahl." },
+      options: ["Den Durchschnitt aller Zellen", "Den Wert in der Mitte, also B4", "Die Summe geteilt durch 2"], right: 0,
+      why: "Alle Werte zusammen, geteilt durch ihre Anzahl.",
+      miss: [null, "B4 steht nur in der Mitte der Liste. MITTELWERT rechnet mit allen fünf Zellen.", "Geteilt wird durch die Anzahl der Zahlen. Das sind hier fünf."] },
     { q: "Du tippst <code>=SUMM(B2:B6)</code>. Was zeigt Calc?",
       options: ["<code>#NAME?</code>", "Die richtige Summe", "<code>###</code>"], right: 0,
-      why: "Den Namen SUMM kennt Calc nicht. Das heißt: Tippfehler im Funktionsnamen." },
+      why: "Den Namen SUMM kennt Calc nicht. Das heißt: Tippfehler im Funktionsnamen.",
+      miss: [null, "Der Name muss genau stimmen. Hier fehlt das E: SUMME.", "<code>###</code> heißt: Die Spalte ist zu schmal."] },
   ]);
   // Kurz-Check: zufällige Runden aus allen Fragen (Kurz-Check + Rettungsfragen)
   kurzCheck(document.getElementById("quiz"), rettung, { onDone: () => Register.done("check") });
@@ -480,7 +482,7 @@ document.addEventListener("DOMContentLoaded", () => {
   const calcSigma = new MiniCalc(document.getElementById("calcSigma"), {
     cols: 3, rows: 8, cells: sCells, styles: { A1: "head", B1: "head", C1: "head", A8: "label" },
     formats: { B1: "plain", C1: "plain" },
-    editable: ["B8", "C8"], select: "B8",
+    editable: ["B8", "C8"], select: "B8", leerHinweis: "Klick auf den Knopf „Σ Summe“ unter der Tabelle.",
     actions: [
       { label: "Σ Summe", onClick: (c) => {
         if (!c.editable.has(c.sel)) { feedback(fbSigma, T("Klick zuerst eine gelbe Zelle an."), "hint"); return; }
@@ -507,8 +509,8 @@ document.addEventListener("DOMContentLoaded", () => {
       if (!raw) continue;
       const v = c.get(a);
       if (!/^=(SUMME|SUM)\(/.test(raw)) { feedback(fbSigma, T(`${a}: Nimm die Funktion SUMME, am schnellsten mit dem Σ-Knopf.`), "hint"); return; }
-      if (a === "B8" && near(v, want.B8 + 2024)) { feedback(fbSigma, T("Falle 1 zugeschnappt! In B8 ist die <strong>Jahreszahl 2024</strong> mitgezählt. Richtig ist <code>=SUMME(B2:B7)</code>."), "hint"); return; }
-      if (a === "C8" && near(v, 66 + 70 + 92)) { feedback(fbSigma, T("Falle 2 zugeschnappt! Calc hat in C8 nur <strong>bis zur Lücke</strong> im März markiert. Richtig ist <code>=SUMME(C2:C7)</code>."), "hint"); return; }
+      if (a === "B8" && near(v, want.B8 + 2024)) { feedback(fbSigma, T("Falle 1 zugeschnappt! In B8 ist die <strong>Jahreszahl 2024</strong> mitgezählt. Verbessere den Bereich: Er soll erst beim Januar anfangen."), "hint"); return; }
+      if (a === "C8" && near(v, 66 + 70 + 92)) { feedback(fbSigma, T("Falle 2 zugeschnappt! Calc hat in C8 nur <strong>bis zur Lücke</strong> im März markiert. Verbessere den Bereich: Er soll schon beim Januar anfangen."), "hint"); return; }
       if (!near(v, want[a])) { feedback(fbSigma, T(`${a}: Prüf den Bereich. Alle sechs Monate, ohne Überschrift.`), "hint"); return; }
       ok++;
     }
@@ -524,7 +526,7 @@ document.addEventListener("DOMContentLoaded", () => {
 document.addEventListener("DOMContentLoaded", () => {
   Wdh(document.getElementById("wdh-box"), [
     { type: "tippen", from: "aus Baustein 2", href: "02-erste-formeln.html",
-      q: "4 Hefte: Was kosten sie zusammen? Lass Calc in D2 rechnen.",
+      q: "Ein Heft kostet 1,20 €. Was kosten 4 Hefte? Lass Calc in D2 rechnen.",
       table: { cols: 4, rows: 2, cells: { A1: "Was", B1: "Menge", C1: "Preis", D1: "Gesamt", A2: "Heft", B2: 4, C2: 1.2 },
         styles: { A1: "head", B1: "head", C1: "head", D1: "head" }, formats: { C: "eur", D: "eur" } },
       cell: "D2", solution: "=B2*C2", check: Wdh.checks.formel({ refs: ["B2", "C2"], value: 4.8 }),
