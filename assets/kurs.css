@@ -389,6 +389,7 @@ html:not(.mc-touch) .mc-touch-only { display: none !important; }
 .mc td.cf-good, .cf-good { background: #ccffcc; color: #006600; }
 .mc td.cf-bad, .cf-bad { background: #ffcccc; color: #cc0000; }
 .mc td.cf-neutral, .cf-neutral { background: #ffffcc; color: #996600; }
+.mc td.cf-accent, .cf-accent { font-weight: 800; }
 .mc td.paint-red { background: #ff8a80; }
 .dlg { border: 1px solid var(--line); border-radius: 10px; background: var(--surface-2); padding: 10px 12px; margin: 10px 0; font-size: 15px; }
 .dlg-title { font-weight: 600; margin-bottom: 8px; }

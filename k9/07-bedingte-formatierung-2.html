@@ -22,14 +22,14 @@
 <link rel="icon" href="../favicon.ico" sizes="any">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-<link rel="stylesheet" href="../assets/kurs.css?v=7da50f7d07">
+<link rel="stylesheet" href="../assets/kurs.css?v=b94ce60f50">
 <link rel="stylesheet" href="../assets/bausteine.css?v=1f42610f18">
 <script src="../assets/i18n.js?v=86a573a20b" data-page="k9-07-bedingte-formatierung-2" data-langs="de,en,uk,ar,ru,tr,fa,ro,sq,pl,vi,fr,es,bs"></script>
 <script src="../assets/kurs.js?v=a328b4052c"></script>
 <script src="../assets/minicalc.js?v=9fd3e8f4d0" defer></script>
 <script src="../assets/bausteine.js?v=0591025c46" defer></script>
 <script src="../assets/wdh.js?v=27e5acf105" defer></script>
-<script src="../assets/regeln.js?v=e797996e1d" defer></script>
+<script src="../assets/regeln.js?v=70e9eb07ac" defer></script>
 <script src="../assets/register.js?v=a024714ac2" defer></script>
 <script src="../assets/anim.js?v=7348d88fa2" defer></script>
 <script src="../assets/spiel.js?v=fe2328845f" defer></script>
@@ -127,7 +127,7 @@
     <div class="rule"><strong>①</strong> Calc nimmt die <strong>erste</strong> Bedingung, die passt. Darum: die strengste zuerst.</div>
     <div class="rule"><strong>②</strong> Text im Dialog in Anführungszeichen: <code>"fehlt"</code> – wie bei WENN.</div>
     <div class="rule"><strong>③</strong> Grenze aus einer Zelle: als Wert <code>$B$1</code> eintragen – mit <code>$</code>, wie bei WENN 3.</div>
-    <p class="note">Falsche Reihenfolge? <strong>Format → Bedingt → Verwalten … → Bearbeiten</strong>. Dort kannst du Bedingungen nach oben und unten schieben.</p>
+    <p class="note">Falsche Reihenfolge? <strong>Format → Bedingte Formatierung → Verwalten … → Bearbeiten</strong>. Dort kannst du Bedingungen nach oben und unten schieben.</p>
     </div>
   </section>
 
@@ -415,7 +415,7 @@ document.addEventListener("DOMContentLoaded", () => {
     const calc = new MiniCalc(el, { cols: k === 1 ? 4 : 2, rows: k === 1 ? 4 : 7, decimal: "comma", cells: S.cells, styles, formats: S.formats, editable: S.editable || [], select: S.list[0] });
     const judge = (rules, res, src) => {
       const ok = S.list.every((a) => (res[a] || null) === S.target(calc.get(a), calc)) && (!S.check || S.check(rules));
-      if (!ok) { if (src !== "edit") feedback(fb2, S.hint(res, calc, rules), "hint"); return; }
+      if (!ok) { if (src !== "edit") feedback(fb2, Regeln.vergessen(rules) || S.hint(res, calc, rules), "hint"); return; }
       if (k === 2 && src === "edit" && typeof calc.get("B1") !== "number") { feedback(fb2, T("In B1 steht keine Zahl. Tippe eine neue Grenze ein, zum Beispiel 18."), "hint"); return; }
       if (k === 2 && src === "edit" && calc.get("B1") !== 15) {
         Register.done("ausprobieren");
@@ -476,7 +476,7 @@ document.addEventListener("DOMContentLoaded", () => {
       options: ["20%", "20", "\"20\""], right: 0,
       why: "Ohne %-Zeichen ist 20 für Calc 2000 %." },
     { q: "Die Ampel zeigt falsche Farben. Wo änderst du die Reihenfolge der Bedingungen?",
-      options: ["Format → Bedingt → Verwalten …", "Daten → Sortieren", "Format → Zellen …"], right: 0,
+      options: ["Format → Bedingte Formatierung → Verwalten …", "Daten → Sortieren", "Format → Zellen …"], right: 0,
       why: "Unter Verwalten → Bearbeiten schiebst du Bedingungen nach oben oder unten." },
     { q: "Im Dialog steht <code>$B$1</code>. Du änderst die Grenze in B1. Was passiert?",
       options: ["Calc färbt alles neu.", "Nichts. Du musst die Regel neu anlegen.", "Calc meldet einen Fehler."], right: 0,

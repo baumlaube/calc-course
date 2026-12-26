@@ -1,5 +1,5 @@
 /* Regeln – bedingte Formatierung für MiniCalc, mit einem Dialog wie in LibreOffice Calc
-   (Format → Bedingt → Bedingung …). Die erste passende Bedingung gewinnt – wie in Calc.
+   (Format → Bedingte Formatierung → Bedingung … → Weitere Regeln …). Die erste passende Bedingung gewinnt – wie in Calc.
    Lizenz: CC BY-SA 4.0 · herrseibert.de · Erstellt von der KI Claude von Anthropic. */
 (function () {
   "use strict";
@@ -8,8 +8,9 @@
     ["=", "gleich"], ["<", "kleiner als"], [">", "größer als"], ["<=", "kleiner oder gleich"],
     [">=", "größer oder gleich"], ["<>", "ungleich"], ["between", "zwischen"],
   ];
-  const STYLES = [["bad", "Schlecht"], ["good", "Gut"], ["neutral", "Neutral"]];
-  const CLASSES = ["cf-good", "cf-bad", "cf-neutral"];
+  // Wie in Calc steht zuerst „gleich“ und „Akzent“ da (LibreOffice 24.2, geprüft 27.12.2026). Akzent macht nur fett.
+  const STYLES = [["accent", "Akzent"], ["good", "Gut"], ["neutral", "Neutral"], ["bad", "Schlecht"]];
+  const CLASSES = ["cf-good", "cf-bad", "cf-neutral", "cf-accent"];
 
   // „30“ → Zahl, „"nein"“ → Text (wie im Calc-Dialog: Text in Anführungszeichen)
   function parseVal(s) {
@@ -97,10 +98,10 @@
           <span class="dlg-prev" aria-hidden="true">123</span></div>`;
       list.appendChild(row);
       const op = row.querySelector(".dlg-op"), st = row.querySelector(".dlg-st"), prev = row.querySelector(".dlg-prev");
-      op.value = pre.op || ">";
+      op.value = pre.op || "=";
       row.querySelector(".dlg-a").value = pre.rawA ?? pre.a ?? "";
       row.querySelector(".dlg-b").value = pre.rawB ?? pre.b ?? "";
-      st.value = pre.style || "bad";
+      st.value = pre.style || "accent";
       const sync = () => {
         const bt = op.value === "between";
         row.querySelector(".dlg-b").hidden = !bt;
@@ -140,7 +141,7 @@
   }
 
   /**
-   * „Verwalten“ wie in Calc: erst das Menü Format → Bedingt (Bedingung … oder Verwalten …), dann die Liste aller
+   * „Verwalten“ wie in Calc: erst das Menü Format → Bedingte Formatierung (Bedingung … oder Verwalten …), dann die Liste aller
    * Bedingungen mit Hinzufügen …, Bearbeiten … und Entfernen. Erst OK in der Liste färbt neu – wie in Calc.
    * opts: { calc, eintraege: [{ range: "B2:B9", cells: […], rules: [{ op, a: "3", style }] }], onNeu(), onOk(eintraege, result), onSchritt("auf" | "geaendert" | "weg") }
    * onNeu: Jemand will wieder eine neue Bedingung machen, statt die falsche zu ändern.
@@ -164,7 +165,7 @@
     const knopf = (cls, text) => `<button type="button" class="btn secondary ${cls}">${T(text)}</button>`;
     function menue() {
       box.className = "dlg";
-      box.innerHTML = `<div class="dlg-title">${T("Menü Format → Bedingt")}</div><div class="dlg-btns">${knopf("vw-neu", "Bedingung …")}${knopf("vw-auf", "Verwalten …")}</div>`;
+      box.innerHTML = `<div class="dlg-title">${T("Menü Format → Bedingte Formatierung")}</div><div class="dlg-btns">${knopf("vw-neu", "Bedingung …")}${knopf("vw-auf", "Verwalten …")}</div>`;
       box.querySelector(".vw-neu").addEventListener("click", () => opts.onNeu());
       box.querySelector(".vw-auf").addEventListener("click", () => { arbeit = gilt.slice(); wahl = 0; liste(); schritt("auf"); });
     }
@@ -225,5 +226,12 @@
     });
   }
 
-  window.Regeln = { apply, dialog, verwalten, styleFor, parseVal, databar, colorscale };
+  /** Häufigster Anfängerfehler: Vorlage oder Zahl vergessen. Gibt einen Hinweis zurück oder "". */
+  function vergessen(rules) {
+    if (rules.some((r) => r.a === null || (r.op === "between" && r.b === null))) return T("Ein Feld ist noch leer. Trag dort die Zahl ein.");
+    if (rules.some((r) => r.style === "accent")) return T("Bei „Vorlage anwenden“ steht noch <strong>Akzent</strong>. Akzent macht die Zahlen nur fett. Wähl dort die passende Vorlage.");
+    return "";
+  }
+
+  window.Regeln = { apply, vergessen, dialog, verwalten, styleFor, parseVal, databar, colorscale };
 })();

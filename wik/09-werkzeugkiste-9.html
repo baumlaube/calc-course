@@ -22,14 +22,14 @@
 <link rel="icon" href="../favicon.ico" sizes="any">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-<link rel="stylesheet" href="../assets/kurs.css?v=7da50f7d07">
+<link rel="stylesheet" href="../assets/kurs.css?v=b94ce60f50">
 <script src="../assets/i18n.js?v=86a573a20b" data-page="wik-09-werkzeugkiste-9" data-langs="de,en,uk,ar,ru,tr,fa,ro,sq,pl,vi,fr,es,bs"></script>
 <script src="../assets/kurs.js?v=a328b4052c"></script>
 <script src="../assets/minicalc.js?v=9fd3e8f4d0" defer></script>
 <script src="../assets/wdh.js?v=27e5acf105" defer></script>
 <script src="../assets/register.js?v=a024714ac2" defer></script>
 <script src="../assets/anim.js?v=7348d88fa2" defer></script>
-<script src="../assets/regeln.js?v=e797996e1d" defer></script>
+<script src="../assets/regeln.js?v=70e9eb07ac" defer></script>
 <script src="../assets/spiel.js?v=fe2328845f" defer></script>
 <script src="../assets/spiel-schiffe.js?v=49bdb45bca" defer></script>
 <script src="../assets/spiel-sudoku.js?v=67fb0d6351" defer></script>
@@ -111,7 +111,7 @@
           <tr><td>Ja oder nein? Ein Wort als Antwort</td><td><a href="../k9/03-wenn.html">WENN mit Text</a></td><td><code>=WENN(F6="nein";"mahnen";"")</code></td></tr>
           <tr><td>Je nach Fall anders rechnen</td><td><a href="../k9/04-wenn-rechnen.html">WENN rechnet</a></td><td><code>=WENN(E6&gt;=150;0;6,9)</code></td></tr>
           <tr><td>Die Grenze kann sich ändern</td><td><a href="../k9/05-wenn-grenzen.html">Grenze in eigener Zelle, mit $</a></td><td><code>=WENN(B6&gt;=$B$1;…;…)</code></td></tr>
-          <tr><td>Soll auf einen Blick auffallen</td><td><a href="../k9/06-bedingte-formatierung.html">Calc färbt selbst</a></td><td>Format → Bedingt → Bedingung …</td></tr>
+          <tr><td>Soll auf einen Blick auffallen</td><td><a href="../k9/06-bedingte-formatierung.html">Calc färbt selbst</a></td><td>Format → Bedingte Formatierung → Bedingung … → Weitere Regeln …</td></tr>
           <tr><td>Mehrere Farben oder Text färben</td><td><a href="../k9/07-bedingte-formatierung-2.html">Ampel und Text</a></td><td>Zellwert ist · gleich · <code>"nein"</code></td></tr>
           <tr><td>Etwas stimmt nicht</td><td><a href="../k9/01-fehlerdetektiv.html">Fehlerdetektiv</a></td><td>Zelle anklicken, Formel lesen, Ursache suchen</td></tr>
         </tbody>
@@ -225,7 +225,7 @@
       <li>Einen Anteil ausrechnen: Prozent, z. B. <code>=C6*10%</code>.</li>
       <li>Zwei Fälle: WENN. Ein Wort als Antwort steht in <code>"Anführungszeichen"</code>, eine Zahl ohne.</li>
       <li>„ab 20“ heißt <code>&gt;=</code>. Die Grenze gehört in eine eigene Zelle und bekommt in der Formel ein <code>$</code>.</li>
-      <li>Auffallen lassen: Format → Bedingt → Bedingung … Text steht auch dort in Anführungszeichen.</li>
+      <li>Auffallen lassen: Format → Bedingte Formatierung → Bedingung … → Weitere Regeln … Text steht auch dort in Anführungszeichen.</li>
       <li>Fehlerwert wie <code>#WERT!</code>: Zelle anklicken, Formel lesen, Ursache suchen.</li>
     </ul>
     <div class="btn-row"><button class="btn secondary" type="button" onclick="window.print()">🖨 Merke drucken</button></div>
@@ -298,7 +298,7 @@ document.addEventListener("DOMContentLoaded", () => {
         run: async (h) => { await h.zeile("D6", "=WENN(B6>=$B$1;C6*$B$2;0)"); await h.enter("D6"); await h.fill("D6", ["D7", "D8", "D9"]); h.select("D7"); h.mark(["D7"]); } },
       { say: "zu zahlen = Betrag − Rabatt. Eintippen, runterziehen – fertig gerechnet.",
         run: async (h) => { await h.type("E6", "=C6-D6"); await h.fill("E6", ["E7", "E8", "E9"]); } },
-      { say: "In Spalte F trägt Paula ein, wer bezahlt hat. Alle „nein“ sollen rot werden: Format → Bedingt → Bedingung … Zellwert ist · gleich · <code>\"nein\"</code> → Schlecht.", knopf: "✎ OK ▶",
+      { say: "In Spalte F trägt Paula ein, wer bezahlt hat. Alle „nein“ sollen rot werden: Format → Bedingte Formatierung → Bedingung … → Weitere Regeln … Zellwert ist · gleich · <code>\"nein\"</code> → Schlecht.", knopf: "✎ OK ▶",
         run: async (h) => { h.mark(bezahlt); } },
       { say: "Calc färbt selbst. Text steht im Dialog in Anführungszeichen – wie bei WENN.",
         run: async (h) => { Regeln.apply(h.c, bezahlt, rot); h.flash(["F7", "F9"]); await h.wait(500); } },
@@ -337,7 +337,7 @@ document.addEventListener("DOMContentLoaded", () => {
       miss: { text: "WENN stimmt – aber steht die 20 in der Formel, musst du jede Formel ändern. Die Grenze gehört in eine eigene Zelle.",
         rechnen: "WENN stimmt – aber steht die 20 in der Formel, musst du jede Formel ändern. Die Grenze gehört in eine eigene Zelle." } },
     { text: "Alle Bestellungen über 500 € sollen grün werden – auch wenn sich eine Zahl ändert.", ok: ["farbe", "ampel"],
-      bsp: "Format → Bedingt → Bedingung …: Zellwert ist · größer als · 500 → Gut.",
+      bsp: "Format → Bedingte Formatierung → Bedingung … → Weitere Regeln …: Zellwert ist · größer als · 500 → Gut.",
       miss: { grenze: "Eine Grenze gibt es: 500. Aber der Auftrag will eine Farbe.", text: "WENN schreibt ein Ergebnis in die Zelle. Färben kann WENN nicht.", rechnen: "WENN schreibt ein Ergebnis in die Zelle. Färben kann WENN nicht." } },
     { text: "In E8 steht #WERT!. Paula weiß nicht, warum.", ok: ["fehler"],
       bsp: "E8 anklicken und die Formel lesen: Mit welchen Zellen rechnet sie? In einer steht Text, z. B. „17 Stück“.",
@@ -419,7 +419,7 @@ document.addEventListener("DOMContentLoaded", () => {
       why: "„17 Stück“ ist Text. Mit Text kann Calc nicht rechnen. Tipp nur die Zahl.",
       miss: [null, "Die Formel ist richtig. Die Ursache steckt in B8.", "Bei ### hilft breiter ziehen. #WERT! heißt: Text in der Rechnung."] },
     { q: "Bestellungen über 500 € sollen grün werden – auch wenn sich eine Zahl ändert. Was nimmst du?",
-      options: ["Format → Bedingt → Bedingung …", "Hintergrundfarbe von Hand", "<code>=WENN(C6&gt;500;\"grün\";\"\")</code>"], right: 0,
+      options: ["Format → Bedingte Formatierung → Bedingung … → Weitere Regeln …", "Hintergrundfarbe von Hand", "<code>=WENN(C6&gt;500;\"grün\";\"\")</code>"], right: 0,
       why: "Die bedingte Formatierung prüft jedes Mal neu und färbt selbst.",
       miss: [null, "Von Hand gefärbt bleibt grün, auch wenn der Betrag kleiner wird.", "WENN schreibt das Wort „grün“ in die Zelle – färben kann es nicht."] },
     { q: "Ampel im Lager: rot unter 10, gelb unter 30. Welche Bedingung steht oben?",
@@ -495,7 +495,7 @@ document.addEventListener("DOMContentLoaded", () => {
       why: "<code>=WENN(A3&gt;=$B$1;\"Rabatt\";\"kein Rabatt\")</code> – die Grenze mit $." },
     { type: "wahl", href: "../k9/06-bedingte-formatierung.html", title: "6 · Bedingte Formatierung 1",
       q: "Alle Bestellungen über 500 € sollen grün werden – auch wenn sich später eine Zahl ändert. Was nimmst du?",
-      options: ["Format → Bedingt → Bedingung …", "Hintergrundfarbe von Hand", "<code>=WENN(C6&gt;500;\"grün\";\"\")</code>"], right: 0,
+      options: ["Format → Bedingte Formatierung → Bedingung … → Weitere Regeln …", "Hintergrundfarbe von Hand", "<code>=WENN(C6&gt;500;\"grün\";\"\")</code>"], right: 0,
       why: "Die bedingte Formatierung prüft jedes Mal neu und färbt selbst.",
       miss: [null, "Von Hand gefärbt bleibt grün, auch wenn der Betrag kleiner wird.", "WENN schreibt das Wort „grün“ in die Zelle – färben kann es nicht."] },
     { type: "wahl", href: "../k9/07-bedingte-formatierung-2.html", title: "7 · Bedingte Formatierung 2",

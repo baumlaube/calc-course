@@ -22,14 +22,14 @@
 <link rel="icon" href="../favicon.ico" sizes="any">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-<link rel="stylesheet" href="../assets/kurs.css?v=7da50f7d07">
+<link rel="stylesheet" href="../assets/kurs.css?v=b94ce60f50">
 <link rel="stylesheet" href="../assets/bausteine.css?v=1f42610f18">
 <script src="../assets/i18n.js?v=86a573a20b" data-page="k9-06-bedingte-formatierung" data-langs="de,en,uk,ar,ru,tr,fa,ro,sq,pl,vi,fr,es,bs"></script>
 <script src="../assets/kurs.js?v=a328b4052c"></script>
 <script src="../assets/minicalc.js?v=9fd3e8f4d0" defer></script>
 <script src="../assets/bausteine.js?v=0591025c46" defer></script>
 <script src="../assets/wdh.js?v=27e5acf105" defer></script>
-<script src="../assets/regeln.js?v=e797996e1d" defer></script>
+<script src="../assets/regeln.js?v=70e9eb07ac" defer></script>
 <script src="../assets/register.js?v=a024714ac2" defer></script>
 <script src="../assets/anim.js?v=7348d88fa2" defer></script>
 <script src="../assets/spiel.js?v=fe2328845f" defer></script>
@@ -81,7 +81,7 @@
         <tr><th class="wort" lang="de">bedingt</th><td>nur, wenn eine Bedingung stimmt</td></tr>
         <tr><th class="wort" lang="de">färben</th><td>eine Farbe geben</td></tr>
         <tr><th class="wort" lang="de">der Zellwert</th><td>das, was in der Zelle steht</td></tr>
-        <tr><th class="wort" lang="de">die Vorlage <small>die Vorlagen</small></th><td>ein fertiges Aussehen mit Namen: Gut ist grün, Schlecht ist rot</td></tr>
+        <tr><th class="wort" lang="de">die Vorlage <small>die Vorlagen</small></th><td>ein fertiges Aussehen mit Namen: Gut ist grün, Neutral ist gelb, Schlecht ist rot</td></tr>
         <tr><th class="wort" lang="de">zwischen</th><td>von einer Zahl bis zu einer anderen. Beide Zahlen zählen mit.</td></tr>
         <tr><th class="wort" lang="de">größer als · kleiner als</th><td>größer als 30: <code>&gt;30</code> · kleiner als 30: <code>&lt;30</code>. Die 30 zählt nicht mit.</td></tr>
         <tr><th class="wort" lang="de">verwalten</th><td>ansehen, ändern und löschen</td></tr>
@@ -125,15 +125,15 @@
     <div class="rule"><strong>Bedingte Formatierung</strong> ist WENN für Farben:<br>Wenn der Zellwert größer als 100 ist, dann färbe die Zelle rot.</div>
     <ol class="howto">
       <li>Zellen markieren.</li>
-      <li>Menü <strong>Format → Bedingt → Bedingung …</strong></li>
+      <li>Menü <strong>Format → Bedingte Formatierung → Bedingung … → Weitere Regeln …</strong></li>
       <li>Im Dialog: <strong>Zellwert ist</strong> · <strong>größer als</strong> · <strong>100</strong></li>
-      <li>Bei <strong>Vorlage anwenden</strong> eine Farbe wählen → <strong>OK</strong>.</li>
+      <li>Bei <strong>Vorlage anwenden</strong> steht zuerst „Akzent“. Akzent macht nur fett. Wähl eine Farbe → <strong>OK</strong>.</li>
     </ol>
-    <p>Die drei wichtigsten Vorlagen:</p>
+    <p>Die drei Vorlagen mit Farbe:</p>
     <div class="vorlagen"><span class="cf-good">Gut</span><span class="cf-neutral">Neutral</span><span class="cf-bad">Schlecht</span></div>
-    <p class="note"><strong>zwischen</strong> braucht zwei Zahlen, z. B. zwischen 120 und 160. Beide Grenzen zählen mit: 120 und 160 werden auch gefärbt.</p>
+    <p class="note"><strong>zwischen</strong> braucht zwei Zahlen, zum Beispiel zwischen 120 und 160. Beide Grenzen zählen mit: 120 und 160 werden auch gefärbt.</p>
     <p class="note">Weitere Bedingungen für dieselben Zellen: im Dialog auf <strong>Hinzufügen</strong>.</p>
-    <p class="vw-hilfe">🔧 <strong>Falsche Farbe? Fang nicht neu an!</strong><br>Klick auf <strong>Format → Bedingt → Verwalten …</strong> Dort kannst du die Bedingung <strong>bearbeiten</strong> (korrigieren) oder <strong>entfernen</strong> (löschen).</p>
+    <p class="vw-hilfe">🔧 <strong>Falsche Farbe? Mach keine neue Bedingung!</strong><br>Klick auf <strong>Format → Bedingte Formatierung → Verwalten …</strong> Dort kannst du die Bedingung <strong>bearbeiten</strong> (korrigieren) oder <strong>entfernen</strong> (löschen).</p>
     </div>
   </section>
 
@@ -141,10 +141,11 @@
   <section class="card" id="ausprobieren" data-tab="Regel-Labor" data-wait>
     <h2><span class="step-no">3</span> Regel-Labor <span class="chip">8 Min</span></h2>
     <div id="labor-neu">
+      <p class="lead" id="task2"></p>
       <div id="calc2"></div>
       <div id="dlg2"></div>
-      <p class="lead" id="task2"></p>
       <p class="fb" id="fb2" aria-live="polite"></p>
+      <div class="btn-row" id="zu-zwei" hidden><button type="button" class="btn">Weiter mit Aufgabe 2</button></div>
       <div class="btn-row" id="zu-reparieren" hidden><button type="button" class="btn">🔧 Weiter mit Aufgabe 3</button></div>
     </div>
     <div id="labor-reparieren" hidden>
@@ -159,7 +160,8 @@
       <ul>
         <li>Im Dialog: Zellwert ist · größer als · 30 · Vorlage <strong>Schlecht</strong> (rot) → OK</li>
         <li>Vorlagen: <strong>Gut</strong> = grün · <strong>Neutral</strong> = gelb · <strong>Schlecht</strong> = rot</li>
-        <li>Falsche Farbe? <strong>Format → Bedingt → Verwalten …</strong> Dann Bearbeiten … oder Entfernen.</li>
+        <li>Zahlen nur fett? Dann steht bei der Vorlage noch „Akzent“.</li>
+        <li>Falsche Farbe? <strong>Format → Bedingte Formatierung → Verwalten …</strong> Dann Bearbeiten … oder Entfernen.</li>
       </ul>
     </details>
   </section>
@@ -177,7 +179,8 @@
   <section class="card calc-block" id="ueben">
     <h2><span class="step-no">5</span> Jetzt in LibreOffice Calc <span class="chip">12 Min</span></h2>
     <p class="lead">Jede Aufgabe ist eine eigene Datei. Oben in der Datei steht <strong>✔ FERTIG!</strong>, wenn alles stimmt. Zeig es deiner Lehrkraft.</p>
-    <p class="vw-hilfe">🔧 <strong>Falsche Farbe? Fang nicht neu an!</strong><br>Klick auf <strong>Format → Bedingt → Verwalten …</strong> Dort kannst du die Bedingung <strong>bearbeiten</strong> (korrigieren) oder <strong>entfernen</strong> (löschen).</p>
+    <p class="vw-hilfe">🔧 <strong>Falsche Farbe? Mach keine neue Bedingung!</strong><br>Klick auf <strong>Format → Bedingte Formatierung → Verwalten …</strong> Dort kannst du die Bedingung <strong>bearbeiten</strong> (korrigieren) oder <strong>entfernen</strong> (löschen).</p>
+    <p class="vw-hilfe">🅰️ <strong>Zahlen nur fett, aber nicht farbig?</strong><br>Dann steht bei „Vorlage anwenden“ noch „Akzent“. Öffne die Bedingung über Verwalten … → Bearbeiten … und wähl die richtige Vorlage.</p>
     <h3 class="sub">🎬 So geht es in Calc</h3>
     <figure class="video">
       <video controls playsinline muted preload="metadata" src="../videos/k9-06-bedingte-formatierung.mp4"></video>
@@ -187,12 +190,11 @@
       <video controls playsinline muted preload="metadata" src="../videos/k9-06-bedingung-reparieren.mp4"></video>
       <figcaption><strong>Kurzvideo:</strong> Bedingung reparieren in Calc</figcaption>
     </figure>
-    <p class="note">Im Video siehst du eine neuere Version von Calc. Dort heißt der Menüpunkt „Bedingte Formatierung“. In der Schule heißt er „Bedingt“.</p>
     <h3 class="sub"><span class="badge basis">Pflicht</span> Das machen alle</h3>
     <div class="dl">
       <a href="../downloads/k9-06-bedingte-formatierung-1.ods" download>
         <span class="ico" aria-hidden="true">ODS</span>
-        <span><strong>Aufgabe 1 · Notenliste</strong><small>k9-06-bedingte-formatierung-1.ods</small></span>
+        <span><strong>Aufgabe 1 · Handyzeit</strong><small>k9-06-bedingte-formatierung-1.ods</small></span>
       </a>
       <a class="sol" href="../downloads/k9-06-bedingte-formatierung-1-LOESUNG.ods" download>
         <span class="ico" aria-hidden="true">ODS</span>
@@ -213,7 +215,7 @@
     <div class="dl plus">
       <a href="../downloads/k9-06-bedingte-formatierung-3.ods" download>
         <span class="ico" aria-hidden="true">ODS</span>
-        <span><strong>Aufgabe 3 · Puls beim Sport</strong><small>k9-06-bedingte-formatierung-3.ods</small></span>
+        <span><strong>Aufgabe 3 · Schlaf-Tagebuch</strong><small>k9-06-bedingte-formatierung-3.ods</small></span>
       </a>
       <a class="sol" href="../downloads/k9-06-bedingte-formatierung-3-LOESUNG.ods" download>
         <span class="ico" aria-hidden="true">ODS</span>
@@ -246,7 +248,7 @@
       <div class="dl frei">
         <a href="../downloads/k9-06-bedingte-formatierung-expedition.ods" download>
           <span class="ico" aria-hidden="true">ODS</span>
-          <span><strong>★ Expedition: Balken und Farbskala</strong><small>k9-06-bedingte-formatierung-expedition.ods</small></span>
+          <span><strong>★ Expedition: Datenbalken und Farbbalken</strong><small>k9-06-bedingte-formatierung-expedition.ods</small></span>
         </a>
         <a class="sol" href="../downloads/k9-06-bedingte-formatierung-expedition-LOESUNG.ods" download>
           <span class="ico" aria-hidden="true">ODS</span>
@@ -325,7 +327,7 @@ document.addEventListener("DOMContentLoaded", () => {
     predict.querySelectorAll(".choice").forEach((x) => { x.disabled = true; });
     predict.querySelector('[data-v="bleibt"]').classList.add("right");
     if (b.dataset.v !== "bleibt") b.classList.add("wrong");
-    calc1.set("B4", 60);
+    calc1.set("B4", 60); calc1.select("B4", false, true);
     zauber.hidden = false;
     Register.done("problem");
     feedback(fb1, (b.dataset.v === "bleibt" ? T("✔ Genau!") + " " : "") +
@@ -353,6 +355,8 @@ document.addEventListener("DOMContentLoaded", () => {
   };
   const listeHtml = (zahl, an) => `<div class="t">${T("Bedingte Formatierung verwalten")}</div><div class="b"><div class="vw-an">B2:B6 · ${T("Zellwert")} &gt; ${zahl}</div>` +
     `<div><span class="vw-kn${an}">${T("Bearbeiten …")}</span><span class="vw-kn${an}">${T("Entfernen")}</span></div></div>`;
+  const dialogHtml = (op, zahl, vorlage, st) => `<div class="t">${T("Bedingte Formatierung für")} B2:B6</div><div class="b"><div>${T("Zellwert ist")} · <strong>${T(op)}</strong> · <strong>${zahl || "&nbsp;?&nbsp;"}</strong></div>` +
+    `<div>${T("Vorlage anwenden")}: <strong class="cf-${st}">&nbsp;${T(vorlage)}&nbsp;</strong></div></div>`;
   Anim(document.getElementById("anim1"), {
     calc: { cols: 2, rows: 6, cells: Object.assign({}, cells1, { B4: 60 }), styles: styles1, select: "B2" },
     intro: "Schau zu: So färbt Calc die Zellen selbst. Klick auf Start.",
@@ -360,10 +364,12 @@ document.addEventListener("DOMContentLoaded", () => {
       { say: "Besser: Calc soll selbst prüfen. Lea löscht die Farbe und markiert B2 bis B6.",
         run: async (h) => {
           ["B3", "B4"].forEach((a) => h.c.tds[a].classList.add("paint-red")); await h.wait(1200);
-          runden.forEach((a) => h.c.tds[a].classList.remove("paint-red")); h.flash(runden); await h.wait(800);
+          runden.forEach((a) => h.c.tds[a].classList.remove("paint-red")); h.flash(runden); h.c.setRange({ c: 2, r: 2 }, { c: 2, r: 6 }); await h.wait(800);
         } },
-      { say: "Menü <strong>Format → Bedingt → Bedingung …</strong><br>Zellwert ist · <strong>größer als</strong> · <strong>100</strong> · Vorlage <strong>Schlecht</strong> → OK",
-        run: async (h) => { await h.wait(1200); Regeln.apply(h.c, runden, regel); h.flash(["B3", "B6"]); await h.wait(600); } },
+      { say: "Lea klickt im Menü auf <strong>Format → Bedingte Formatierung → Bedingung … → Weitere Regeln …</strong> Ein Fenster geht auf. Dort stehen erst „gleich“ und „Akzent“.",
+        run: async (h) => { await h.wait(900); fenster(h, dialogHtml("gleich", "", "Akzent", "accent")); await h.wait(600); } },
+      { say: "Lea stellt drei Dinge ein: <strong>größer als</strong> · <strong>100</strong> · Vorlage <strong>Schlecht</strong>. Dann klickt sie auf OK.",
+        run: async (h) => { fenster(h, dialogHtml("größer als", "100", "Schlecht", "bad")); await h.wait(2600); fensterZu(h); Regeln.apply(h.c, runden, regel); h.flash(["B3", "B6"]); await h.wait(600); } },
       { say: "Calc färbt alle Zellen über 100. Auch Runde 5 – die hatte Lea übersehen.",
         run: async (h) => { h.select("B6"); h.flash(["B6"]); await h.wait(700); } },
       { say: "Jetzt ändern sich zwei Zahlen: Runde 1 bekommt 140, Runde 5 bekommt 90. Schau auf die Farben!", knopf: "✎ Ändern ▶",
@@ -374,14 +380,14 @@ document.addEventListener("DOMContentLoaded", () => {
           await h.type("B2", "140"); Regeln.apply(h.c, runden, regel);
           await h.type("B6", "90"); Regeln.apply(h.c, runden, regel);
         } },
-      { say: "Noch eine Farbe? Im Dialog <strong>Hinzufügen</strong>: kleiner als 50 → Vorlage <strong>Gut</strong>. Runde 4 hat 40 → grün.",
+      { say: "Noch eine Farbe? Lea öffnet den Dialog wieder und klickt auf <strong>Hinzufügen</strong>: kleiner als 50 → Vorlage <strong>Gut</strong>. Runde 4 bekommt jetzt 40 → grün.",
         run: async (h) => {
           await h.type("B5", "40");
           Regeln.apply(h.c, runden, regel.concat(gruen)); h.flash(["B5"]); await h.wait(600);
         } },
       { say: "Vertippt! Lea wollte 100 schreiben. Im Dialog steht aber <strong>10</strong>. Jetzt ist alles rot.", knopf: "🔧 Reparieren ▶",
         run: async (h) => { Regeln.apply(h.c, runden, [{ op: ">", a: 10, style: "bad" }].concat(gruen)); h.flash(runden); await h.wait(700); } },
-      { say: "Fang nicht neu an! Sonst bleibt die falsche Bedingung stehen. <strong>Format → Bedingt → Verwalten …</strong> zeigt alle Bedingungen.",
+      { say: "Mach keine neue Bedingung! Sonst bleibt die falsche stehen. <strong>Format → Bedingte Formatierung → Verwalten …</strong> öffnet eine Liste. Dort findest du die falsche Bedingung.",
         run: async (h) => { await h.wait(500); fenster(h, listeHtml("10", "")); await h.wait(500); } },
       { say: "Klick die falsche Bedingung an. <strong>Bearbeiten …</strong> heißt: korrigieren. <strong>Entfernen</strong> heißt: löschen.",
         run: async (h) => { fenster(h, listeHtml("10", " an")); await h.wait(500); } },
@@ -398,10 +404,10 @@ document.addEventListener("DOMContentLoaded", () => {
   const puls = [95, 120, 138, 161, 160, 119, 145, 172];
   Bausteine.folge(uebung, [
     (box) => Bausteine.reihenfolge(box, {
-      aufgabe: "Jetzt du: Pings über 100 sollen rot werden. Was machst du zuerst, was danach?",
+      aufgabe: "Jetzt du: Pings über 100 sollen rot werden. Was kommt zuerst, was danach?",
       schritte: [
         "Die Zellen B2 bis B6 markieren",
-        "Menü <strong>Format → Bedingt → Bedingung …</strong> öffnen",
+        "Menü <strong>Format → Bedingte Formatierung → Bedingung … → Weitere Regeln …</strong> öffnen",
         "Im Dialog einstellen: größer als · 100 · Vorlage <strong>Schlecht</strong>",
         "Auf <strong>OK</strong> klicken",
         "Calc färbt alle Zellen über 100 rot.",
@@ -426,12 +432,13 @@ document.addEventListener("DOMContentLoaded", () => {
   const init = { A1: "Name", B1: "Note" };
   names.forEach((n, i) => { init["A" + (i + 2)] = n; init["B" + (i + 2)] = notes[i]; });
   const calc2 = new MiniCalc(document.getElementById("calc2"), {
-    cols: 2, rows: 9, cells: init, styles: { A1: "head", B1: "head" }, editable: cells2, select: "B2",
+    cols: 2, rows: 9, cells: init, styles: { A1: "head", B1: "head" }, select: "B2",   // nicht editierbar: gelbe Eingabefelder sähen aus wie „Neutral“
   });
   const tasks = [
     { text: "Aufgabe 1: Färbe alle Noten <strong>5 und 6</strong> rot (Vorlage <strong>Schlecht</strong>). Dann <strong>OK</strong>.",
       target: (v) => (v >= 5 ? "bad" : null),
-      hint: (res, c) => {
+      hint: (res, c, rules) => {
+        if (rules.length === 1 && rules[0].op === "=" && (rules[0].a === 5 || rules[0].a === 6)) return T("„gleich“ trifft nur eine einzige Note. Du brauchst aber die 5er und die 6er.");
         if (cells2.every((a) => !!res[a] === (c.get(a) >= 5))) return T("Die Bedingung stimmt, aber die Farbe nicht: Nimm die Vorlage <strong>Schlecht</strong> (rot).");
         const five = cells2.find((a) => c.get(a) === 5 && res[a] !== "bad");
         if (five) return T("Die 5er sind noch nicht rot. „5 und 6“ heißt: größer oder gleich 5 – oder größer als 4.");
@@ -439,7 +446,13 @@ document.addEventListener("DOMContentLoaded", () => {
       } },
     { text: "Aufgabe 2: Die 5er und 6er bleiben rot. Färbe zusätzlich die <strong>1er grün</strong> (Vorlage <strong>Gut</strong>). Tipp: <strong>Hinzufügen</strong>.",
       target: (v) => (v >= 5 ? "bad" : v === 1 ? "good" : null),
-      hint: () => T("Klick auf <strong>Hinzufügen</strong>. Bedingung 2: gleich 1 → Gut. Bedingung 1 bleibt.") },
+      hint: (res, c, rules) => {
+        if (rules.length < 2 && cells2.some((a) => c.get(a) >= 5 && res[a] !== "bad")) return T("Du hast Bedingung 1 geändert. Jetzt sind die 5er und 6er nicht mehr rot. Stell Bedingung 1 wieder ein. Klick dann auf <strong>Hinzufügen</strong>.");
+        if (rules.length < 2) return T("Klick auf <strong>Hinzufügen</strong>. Dann kommt eine Bedingung 2 dazu. Bedingung 1 bleibt.");
+        if (cells2.some((a) => c.get(a) >= 5 && res[a] !== "bad")) return T("Die 5er und 6er sind nicht mehr rot. Prüfe Bedingung 1.");
+        if (cells2.every((a) => !!res[a] === (c.get(a) >= 5 || c.get(a) === 1))) return T("Bedingung 2 trifft die 1er. Aber die Farbe stimmt nicht: Nimm die Vorlage <strong>Gut</strong> (grün).");
+        return T("Bedingung 2 passt noch nicht. Nur die 1er sollen grün werden. Welcher Vergleich trifft nur die 1?");
+      } },
   ];
   let t = 0;
   const showTask = () => { task2.innerHTML = T(tasks[t].text); };
@@ -447,11 +460,18 @@ document.addEventListener("DOMContentLoaded", () => {
     const L = tasks[t];
     const ok = cells2.every((a) => (res[a] || null) === L.target(calc2.get(a)));
     if (!rules.length) return;
-    if (!ok) { feedback(fb2, L.hint(res, calc2), "hint"); return; }
-    if (t === 0) { feedback(fb2, T("✔ Alle 5er und 6er sind rot. Weiter mit Aufgabe 2!"), "ok"); t = 1; showTask(); return; }
+    if (!zuZwei.hidden) { zuZwei.hidden = true; showTask(); }
+    if (!ok) { feedback(fb2, Regeln.vergessen(rules) || L.hint(res, calc2, rules), "hint"); return; }
+    if (t === 0) { feedback(fb2, T("✔ Alle 5er und 6er sind rot. Weiter mit Aufgabe 2!"), "ok"); t = 1; zuZwei.hidden = false; return; }
     feedback(fb2, T("✔ Rot und grün – die Lehrkraft sieht sofort, wer Hilfe braucht. Weiter mit Aufgabe 3!"), "ok");
     zuReparieren.hidden = false;
   };
+  // Der neue Auftrag steht oben über der Tabelle: Der Knopf bringt ihn ins Bild
+  const zuZwei = document.getElementById("zu-zwei");
+  zuZwei.querySelector("button").addEventListener("click", () => {
+    zuZwei.hidden = true; showTask(); feedback(fb2, "", "");
+    task2.scrollIntoView({ behavior: "smooth", block: "center" });
+  });
   Regeln.dialog(document.getElementById("dlg2"), { calc: calc2, cells: cells2, range: "B2:B9", max: 3,
     onOk: judge });
   showTask();
@@ -461,8 +481,9 @@ document.addEventListener("DOMContentLoaded", () => {
   const fb3 = document.getElementById("fb3"), task3 = document.getElementById("task3");
   const nurRot = (res) => notes.every((n, i) => (res[cells2[i]] || null) === (n >= 5 ? "bad" : null));
   const falsch3 = [{ range: "B2:B9", cells: cells2, rules: [{ op: ">", a: "3", style: "bad" }] }];
-  const falsch4 = [{ range: "B2:B8", cells: cells2.slice(0, 7), rules: [{ op: "<", a: "5", style: "bad" }] },
-    { range: "B2:B9", cells: cells2, rules: [{ op: ">", a: "4", style: "bad" }] }];
+  // Die richtige steht oben und ist vorausgewählt: Wer blind auf „Entfernen“ klickt, erwischt die falsche
+  const falsch4 = [{ range: "B2:B9", cells: cells2, rules: [{ op: ">", a: "4", style: "bad" }] },
+    { range: "B2:B8", cells: cells2.slice(0, 7), rules: [{ op: "<", a: "5", style: "bad" }] }];
   let vier = false, vw = null;
   const vonVorn = (text) => {
     vw.neu(vier ? falsch4 : falsch3);
@@ -477,6 +498,7 @@ document.addEventListener("DOMContentLoaded", () => {
       onNeu: () => feedback(fb3, T("Damit machst du noch eine neue Bedingung. Die falsche bleibt stehen und färbt weiter. Schau unter <strong>Verwalten …</strong>"), "hint"),
       onSchritt: (art) => {
         if (art === "auf") feedback(fb3, "", "");
+        else if (art === "weg") feedback(fb3, T("Entfernt. Klick jetzt in der Liste auf <strong>OK</strong>. Erst dann färbt Calc neu."), "info");
         else feedback(fb3, T("Geändert. Klick jetzt in der Liste auf <strong>OK</strong>. Erst dann färbt Calc neu."), "info");
       },
       onOk: (liste, res) => {
@@ -486,8 +508,8 @@ document.addEventListener("DOMContentLoaded", () => {
           Register.done("ausprobieren");
           return;
         }
-        if (!liste.length) { vonVorn(T("Jetzt ist keine Bedingung mehr da, und nichts ist rot.")); return; }
-        if (vier && liste.length === 1 && liste[0].range === "B2:B8") { vonVorn(T("Du hast die richtige Bedingung entfernt. Die falsche ist noch da.")); return; }
+        if (!liste.length) { vonVorn(T("Du hast die Bedingung gelöscht. Ohne Bedingung färbt Calc nichts rot.")); return; }
+        if (vier && liste.length === 1 && liste[0].range === "B2:B8") { vonVorn(T("Du hast die richtige Bedingung entfernt. Die falsche ist noch da: Sie färbt auch die guten Noten.")); return; }
         feedback(fb3, vier ? T("Noch nicht. Öffne <strong>Verwalten …</strong> Welche Bedingung färbt auch die guten Noten? Klick sie an und dann auf <strong>Entfernen</strong>.")
           : T("Noch nicht. Öffne <strong>Verwalten …</strong> und klick auf <strong>Bearbeiten …</strong> Welche Zahl passt, damit nur die 5er und 6er rot sind?"), "hint");
       } });
@@ -513,10 +535,10 @@ document.addEventListener("DOMContentLoaded", () => {
       options: ["Die Farbe verschwindet von selbst", "Die Farbe bleibt", "Calc meldet einen Fehler"], right: 0,
       why: "Bedingte Formatierung prüft bei jeder Änderung neu – wie WENN.",
       miss: [null, "Bedingte Formatierung ist keine feste Farbe.", "Calc meldet nichts. Es färbt einfach neu."] },
-    { q: "Wo findest du die bedingte Formatierung?",
-      options: ["Format → Zellen … → Hintergrund", "Format → Bedingt", "Daten → Sortieren"], right: 1,
-      why: "Format → Bedingt → Bedingung … öffnet den Dialog.",
-      miss: ["Dort färbst du von Hand. Die Farbe bleibt dann immer, egal welche Zahl drinsteht.", null, "Sortieren ändert die Reihenfolge, nicht die Farbe."] },
+    { q: "Du willst eine Bedingung für B2 bis B9 machen. Was tust du zuerst?",
+      options: ["Auf OK klicken", "B2 bis B9 markieren", "B2 bis B9 mit dem Farbeimer färben"], right: 1,
+      why: "Erst markieren, dann das Menü öffnen. So weiß Calc, für welche Zellen die Bedingung gilt.",
+      miss: ["OK kommt ganz am Schluss.", null, "Der Farbeimer färbt fest. Calc prüft dann nichts."] },
     { q: "Grün ist „zwischen 120 und 160“. Welche Pulswerte werden grün?",
       options: ["121 bis 159", "120 bis 159", "120 bis 160"], right: 2,
       why: "Bei „zwischen“ gehören beide Grenzen dazu.",
@@ -528,19 +550,28 @@ document.addEventListener("DOMContentLoaded", () => {
   const rettung = check.concat([
     { q: "Ping über 100 soll rot werden. Welche Bedingung passt?",
       options: ["größer als 100", "kleiner als 100", "gleich 100"], right: 0,
-      why: "„Über 100“ heißt: größer als 100." },
+      why: "„Über 100“ heißt: größer als 100.",
+      miss: [null, "Dann werden die niedrigen Pings rot, zum Beispiel 45.", "Dann wird nur ein Ping von genau 100 rot."] },
     { q: "Lea hat B4 mit dem Farbeimer rot gefärbt. Dann ändert sie die Zahl in B4. Was passiert mit der Farbe?",
       options: ["Sie bleibt.", "Sie verschwindet von selbst.", "Calc meldet einen Fehler."], right: 0,
-      why: "Die Farbe vom Farbeimer ist fest. Nur die bedingte Formatierung prüft bei jeder Änderung neu." },
+      why: "Die Farbe vom Farbeimer ist fest. Nur die bedingte Formatierung prüft bei jeder Änderung neu.",
+      miss: [null, "Das macht nur die bedingte Formatierung. Lea hat aber den Farbeimer benutzt.", "Eine Farbe macht nie einen Fehler."] },
     { q: "Welche Vorlage färbt die Zelle grün?",
       options: ["Gut", "Neutral", "Schlecht"], right: 0,
-      why: "Gut = grün · Neutral = gelb · Schlecht = rot" },
+      why: "Gut = grün · Neutral = gelb · Schlecht = rot",
+      miss: [null, "Neutral ist gelb.", "Schlecht ist rot."] },
+    { q: "Du hast eine Bedingung gemacht. Die Zahlen sind jetzt fett, aber nicht rot. Was ist los?",
+      options: ["Bei der Vorlage steht noch „Akzent“.", "Die Zahlen sind zu klein für Rot.", "Calc kann nicht rot färben."], right: 0,
+      why: "Akzent macht nur fett. Wähl bei „Vorlage anwenden“ die Vorlage Schlecht.",
+      miss: [null, "Fett heißt: Die Bedingung passt schon. Nur die Farbe fehlt.", "Doch, mit der Vorlage Schlecht."] },
     { q: "Die 5er sind schon rot. Jetzt sollen die 1er zusätzlich grün werden. Was klickst du im Dialog?",
       options: ["Hinzufügen", "Löschen", "Abbrechen"], right: 0,
-      why: "Hinzufügen macht eine Bedingung 2. Bedingung 1 bleibt." },
+      why: "Hinzufügen macht eine Bedingung 2. Bedingung 1 bleibt.",
+      miss: [null, "Dann ist die Bedingung für die 5er weg.", "Dann geht das Fenster zu, und nichts ändert sich."] },
     { q: "Du hast dich vertippt: Calc färbt die falschen Zellen. Was machst du?",
       options: ["Verwalten … öffnen und die Bedingung bearbeiten", "noch eine neue Bedingung machen", "die Zellen mit dem Farbeimer weiß färben"], right: 0,
-      why: "Unter Format → Bedingt → Verwalten … kannst du Bedingungen bearbeiten oder entfernen. Bei einer neuen Bedingung bleibt die falsche stehen." },
+      why: "Unter Format → Bedingte Formatierung → Verwalten … kannst du Bedingungen bearbeiten oder entfernen. Bei einer neuen Bedingung bleibt die falsche stehen.",
+      miss: [null, "Die falsche Bedingung bleibt dann stehen und färbt weiter.", "Die Farbe der Bedingung liegt über dem Farbeimer. Die Zellen bleiben falsch gefärbt."] },
   ]);
   // Kurz-Check: zufällige Runden aus allen Fragen (Kurz-Check + Rettungsfragen)
   kurzCheck(document.getElementById("quiz"), rettung, { onDone: () => Register.done("check") });

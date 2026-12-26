@@ -22,7 +22,7 @@
 <link rel="icon" href="../favicon.ico" sizes="any">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-<link rel="stylesheet" href="../assets/kurs.css?v=7da50f7d07">
+<link rel="stylesheet" href="../assets/kurs.css?v=b94ce60f50">
 <link rel="stylesheet" href="../assets/bausteine.css?v=1f42610f18">
 <script src="../assets/i18n.js?v=86a573a20b" data-page="k9-01-fehlerdetektiv" data-langs="de,en,uk,ar,ru,tr,fa,ro,sq,pl,vi,fr,es,bs"></script>
 <script src="../assets/kurs.js?v=a328b4052c"></script>
@@ -154,7 +154,7 @@
     <ol class="howto">
       <li>Zelle anklicken und die Formel lesen.</li>
       <li>Zum Test eine Zahl ändern. Ändern sich auch die Ergebnisse?</li>
-      <li><strong>Ansicht → Formel anzeigen</strong> zeigt alle Formeln auf einmal.</li>
+      <li><strong>Ansicht → Formel</strong> zeigt alle Formeln auf einmal.</li>
     </ol>
 
     <h3 class="sub">a) Der Bereich ist zu kurz</h3>
@@ -382,7 +382,7 @@ document.addEventListener("DOMContentLoaded", () => {
     styles: { A2: "label", A4: "head", B4: "head", C4: "head", B2: "num", C5: "num", C6: "num", C7: "num" }, mark: "C6" });
 
   Bausteine.anklicken(document.getElementById("still-suche"), {
-    aufgabe: "Getränkeverkauf beim Schulfest. „Formel anzeigen“ ist an: Du siehst die Formeln statt der Ergebnisse. Klick die <strong>zwei Zellen</strong> an, in denen ein stiller Fehler steckt.",
+    aufgabe: "Getränkeverkauf beim Schulfest. „Ansicht → Formel“ ist an: Du siehst die Formeln statt der Ergebnisse. Klick die <strong>zwei Zellen</strong> an, in denen ein stiller Fehler steckt.",
     art: "zellen", kopf: ["A", "B", "C", "D"], zeilennummern: true,
     zeilen: [["Getränk", "Preis", "Stück", "Einnahmen"],
              ["Saft", "1,50 €", "12", "<code>=B2*C2</code>"],
@@ -496,8 +496,8 @@ document.addEventListener("DOMContentLoaded", () => {
       why: "Ohne $ wandert B2 mit nach unten: B3, B4 … Dort steht kein Lohn. Das ist ein stiller Fehler.",
       miss: [null, "Eine Klammer hilft hier nicht. Überleg: Was wird beim Ziehen aus B2?", "Die erste Zeile stimmt. Aber was wird beim Ziehen aus B2?"] },
     { q: "Du willst in allen Zellen auf einmal sehen, was wirklich darin steht. Was hilft?",
-      options: ["Ansicht → Formel anzeigen", "Spalte breiter machen", "Strg + Z"], right: 0,
-      why: "Ansicht → Formel anzeigen: Statt der Ergebnisse siehst du alle Formeln.",
+      options: ["Ansicht → Formel", "Spalte breiter machen", "Strg + Z"], right: 0,
+      why: "Ansicht → Formel: Statt der Ergebnisse siehst du alle Formeln.",
       miss: [null, "Eine breite Spalte hilft nur bei <code>###</code>.", "Strg + Z macht den letzten Schritt rückgängig."] },
   ]);
   // Kurz-Check: zufällige Runden aus allen Fragen (Kurz-Check + Rettungsfragen)
