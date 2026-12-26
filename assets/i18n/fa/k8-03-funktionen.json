@@ -103,7 +103,7 @@
  "💡 Du kennst das schon: =B2+B3+B4+B5+B6 zählt fünf Tage zusammen. Bei 365 Tagen wäre das viel zu lang. Dafür gibt es Funktionen.": "💡 <strong>این را بلدی:</strong> ‏<code>=B2+B3+B4+B5+B6</code> پنج روز را جمع می‌زند. برای ‏365 روز این خیلی طولانی می‌شد. برای همین <strong>تابع‌ها</strong> هستند.",
  "In dieser Tabelle steht in B7 eine Funktion. Du musst nichts eintippen.": "در این جدول، در ‏B7 یک تابع هست. لازم نیست چیزی تایپ کنی.",
  "Alle Zellen von B2 bis B6": "همهٔ خانه‌ها از ‏B2 تا ‏B6",
- "B7zusammen=SUMME(B2:B6) alle 5 Tage zusammen → 37.000": "<span class=\"cell\">B7</span><span class=\"day\">روی هم</span><code>=SUMME(B2:B6)</code> <span class=\"calc\">جمع هر ‏5 روز ⁦→ 37.000⁩</span>",
+ "B7zusammen=SUMME(B2:B6) alle 5 Tage zusammen → 37.000": "<span class=\"cell\">B7</span><span class=\"day\">روی هم</span><code>=SUMME(B2:B6)</code> <span class=\"calc\">جمع هر ‏5 روز → ⁦37.000⁩</span>",
  ") tippen und Enter drücken.": "‏<code>)</code> را بنویس و ‏<kbd>Enter</kbd> را بزن.",
  "Lange Liste, z. B. 365 Tage? Nach =SUMME( die erste Zahl anklicken, dann Strg + Umschalt ⇧ + ↓: Alles bis zum Ende der Liste ist markiert. Vorsicht: Bei einer leeren Zelle hört die Markierung auf.": "<strong>فهرست بلند، مثلاً ‏365 روز؟</strong> بعد از ‏<code>=SUMME(</code> روی اولین عدد کلیک کن، بعد ‏<kbd>Strg</kbd> + ‏<kbd>Umschalt ⇧</kbd> + ‏<kbd>↓</kbd>: همه چیز تا آخر فهرست انتخاب می‌شود. مراقب باش: در یک خانهٔ خالی انتخاب متوقف می‌شود.",
  "Can hat sechs Tage lang seine Handyzeit gemessen, in Minuten. Fülle die vier gelben Zellen B8 bis B11: Welche Funktion passt wo?": "‏Can شش روز زمان استفاده از گوشی‌اش را اندازه گرفته، به دقیقه. چهار خانهٔ زرد ‏B8 تا ‏B11 را پر کن: کدام تابع کجا مناسب است؟",

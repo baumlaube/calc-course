@@ -103,7 +103,7 @@
  "💡 Du kennst das schon: =B2+B3+B4+B5+B6 zählt fünf Tage zusammen. Bei 365 Tagen wäre das viel zu lang. Dafür gibt es Funktionen.": "💡 <strong>أنت تعرف هذا:</strong> ‏<code>=B2+B3+B4+B5+B6</code> تجمع خمسة أيام. مع ‏365 يومًا سيكون هذا طويلًا جدًا. لهذا توجد <strong>الدوال</strong>.",
  "In dieser Tabelle steht in B7 eine Funktion. Du musst nichts eintippen.": "في هذا الجدول توجد دالة في ‏B7. لا تحتاج إلى كتابة أي شيء.",
  "Alle Zellen von B2 bis B6": "كل الخلايا من ‏B2 إلى ‏B6",
- "B7zusammen=SUMME(B2:B6) alle 5 Tage zusammen → 37.000": "<span class=\"cell\">B7</span><span class=\"day\">المجموع</span><code>=SUMME(B2:B6)</code> <span class=\"calc\">الأيام الـ‏5 كلها معًا ⁦→ 37.000⁩</span>",
+ "B7zusammen=SUMME(B2:B6) alle 5 Tage zusammen → 37.000": "<span class=\"cell\">B7</span><span class=\"day\">المجموع</span><code>=SUMME(B2:B6)</code> <span class=\"calc\">الأيام الـ‏5 كلها معًا → ⁦37.000⁩</span>",
  ") tippen und Enter drücken.": "اكتب ‏<code>)</code> واضغط ‏<kbd>Enter</kbd>.",
  "Lange Liste, z. B. 365 Tage? Nach =SUMME( die erste Zahl anklicken, dann Strg + Umschalt ⇧ + ↓: Alles bis zum Ende der Liste ist markiert. Vorsicht: Bei einer leeren Zelle hört die Markierung auf.": "<strong>قائمة طويلة، مثل ‏365 يومًا؟</strong> بعد ‏<code>=SUMME(</code> انقر أول رقم، ثم ‏<kbd>Strg</kbd> + ‏<kbd>Umschalt ⇧</kbd> + ‏<kbd>↓</kbd>: يتم تحديد كل شيء حتى نهاية القائمة. انتبه: عند خلية فارغة يتوقف التحديد.",
  "Can hat sechs Tage lang seine Handyzeit gemessen, in Minuten. Fülle die vier gelben Zellen B8 bis B11: Welche Funktion passt wo?": "قاس ‏Can وقته على الهاتف ستة أيام، بالدقائق. املأ الخلايا الصفراء الأربع من ‏B8 إلى ‏B11: أيّ دالة تناسب أين؟",
