@@ -29,9 +29,7 @@
  "Eine Formel beginnt immer mit =. Lass WENN die Antwort finden!": "A formula <strong>always</strong> starts with <code>=</code>. Let WENN (IF) find the answer!",
  "B2 zeigt {}. Prüfe: Text in Anführungszeichen, zwei Semikolons, Klammer zu am Ende.": "B2 shows {}. Check: text in quotation marks, two semicolons, closing bracket at the end.",
  "Fang mit =WENN( an.": "Start with <code>=WENN(</code>.",
- "Da kommt Text heraus. Zahlen schreibst du ohne Anführungszeichen.": "That gives text. Write numbers <strong>without</strong> quotation marks.",
  "B2 passt noch nicht. Lies deine Formel als Frage.": "B2 is not right yet. Read your formula as a question.",
- "Du hast B2 geändert. Fülle noch einmal nach unten aus!": "You changed B2. Fill down again!",
  "Zeile 3 stimmt noch nicht.": "Row 3 is not right yet.",
  "✔ Stufe geschafft!": "✔ Level done!",
  "Weiter mit Nächste Stufe →.": "Go on with <strong>Nächste Stufe →</strong> (next level).",
@@ -683,5 +681,10 @@
  "Zwischen den drei Teilen steht ein Semikolon ; und kein Komma.": "Between the three parts there is a semicolon <code>;</code> and not a comma.",
  "B2 zeigt #NAME?: Text steht immer in Anführungszeichen – auch die Antworten, z. B. \"Ja\".": "B2 shows #NAME?: Text always goes in quotation marks – the answers too, e.g. <code>\"Ja\"</code>.",
  "Die Zahl in der Frage steht ohne Anführungszeichen, z. B. A2>7. Mit Anführungszeichen ist sie für Calc Text.": "The number in the question is <strong>without</strong> quotation marks, e.g. <code>A2&gt;7</code>. With quotation marks it is text for Calc.",
- "Das $ hält A2 fest. Darum schaut auch B3 in A2 nach und nicht in A3. Schreib A2 ohne $.": "The <code>$</code> keeps A2 fixed. That is why B3 also looks in A2 and not in A3. Write A2 without <code>$</code>."
+ "Das $ hält A2 fest. Darum schaut auch B3 in A2 nach und nicht in A3. Schreib A2 ohne $.": "The <code>$</code> keeps A2 fixed. That is why B3 also looks in A2 and not in A3. Write A2 without <code>$</code>.",
+ "Das = steht nur einmal, ganz vorne. Im Dann-Teil und im Sonst-Teil schreibst du die Rechnung ohne =.": "The <code>=</code> appears only once, right at the start. In the Dann part and in the Sonst part, you write the calculation without <code>=</code>.",
+ "B2 zeigt #NAME?: In der Formel steht ein Wort, das Calc nicht kennt. Hier brauchst du nur Zellen und Zahlen.": "B2 shows #NAME?: The formula contains a word that Calc does not know. Here you only need cells and numbers.",
+ "Hier soll eine Zahl herauskommen, aber in der Antwort steht Text. Zahlen, Zellen und Rechnungen schreibst du ohne Anführungszeichen.": "A number should come out here, but the answer contains text. Write numbers, cells and calculations <strong>without</strong> quotation marks.",
+ "Deine Frage stimmt. Aber die zwei Antworten sind vertauscht: Zuerst kommt der Dann-Teil (Antwort Ja), danach der Sonst-Teil (Antwort Nein).": "The question in your formula is correct. But the two answers are swapped: First comes the Dann part (answer yes), then the Sonst part (answer no).",
+ "Du hast B2 geändert, B3 zeigt noch die alte Formel. Zieh B2 noch einmal nach unten bis B3!": "You changed B2, but B3 still shows the old formula. Drag B2 down to B3 again!"
 }

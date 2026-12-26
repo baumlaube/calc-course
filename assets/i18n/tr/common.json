@@ -16,9 +16,7 @@
  "B2 zeigt #NAME?: Text steht immer in Anführungszeichen – auch die Antworten, z. B. \"Ja\". Und die Funktion heißt WENN.": "B2 #NAME? gösteriyor: Metin her zaman tırnak içine yazılır – cevaplar da, örneğin <code>\"Ja\"</code>. Fonksiyonun adı da WENN.",
  "B2 zeigt {}. Prüfe: Text in Anführungszeichen, zwei Semikolons, Klammer zu am Ende.": "B2 {} gösteriyor. Kontrol et: metin tırnak içinde mi, iki noktalı virgül var mı, sonda kapanan parantez var mı?",
  "Fang mit =WENN( an.": "<code>=WENN(</code> ile başla.",
- "Da kommt Text heraus. Zahlen schreibst du ohne Anführungszeichen.": "Bu metin olur. Sayıları tırnak <strong>olmadan</strong> yaz.",
  "B2 passt noch nicht. Lies deine Formel als Frage.": "B2 henüz doğru değil. Formülünü bir soru gibi oku.",
- "Du hast B2 geändert. Fülle noch einmal nach unten aus!": "B2'yi değiştirdin. Tekrar aşağı doldur!",
  "Zeile 3 stimmt noch nicht.": "3. satır henüz doğru değil.",
  "✔ Stufe geschafft!": "✔ Seviye tamam!",
  "Weiter mit Nächste Stufe →.": "<strong>Nächste Stufe →</strong> (sonraki seviye) ile devam et.",
@@ -683,5 +681,10 @@
  "Zwischen den drei Teilen steht ein Semikolon ; und kein Komma.": "Üç kısmın arasında noktalı virgül <code>;</code> durur, virgül değil.",
  "B2 zeigt #NAME?: Text steht immer in Anführungszeichen – auch die Antworten, z. B. \"Ja\".": "B2 #NAME? gösteriyor: Metin her zaman tırnak içine yazılır – cevaplar da, örneğin <code>\"Ja\"</code>.",
  "Die Zahl in der Frage steht ohne Anführungszeichen, z. B. A2>7. Mit Anführungszeichen ist sie für Calc Text.": "Sorudaki sayı tırnak işareti <strong>olmadan</strong> yazılır, örneğin <code>A2&gt;7</code>. Tırnak işaretiyle Calc için metindir.",
- "Das $ hält A2 fest. Darum schaut auch B3 in A2 nach und nicht in A3. Schreib A2 ohne $.": "<code>$</code> A2'yi sabitler. Bu yüzden B3 de A2'ye bakar, A3'e değil. A2'yi <code>$</code> olmadan yaz."
+ "Das $ hält A2 fest. Darum schaut auch B3 in A2 nach und nicht in A3. Schreib A2 ohne $.": "<code>$</code> A2'yi sabitler. Bu yüzden B3 de A2'ye bakar, A3'e değil. A2'yi <code>$</code> olmadan yaz.",
+ "Das = steht nur einmal, ganz vorne. Im Dann-Teil und im Sonst-Teil schreibst du die Rechnung ohne =.": "<code>=</code> işareti sadece bir kez, en başta yazılır. Dann kısmında ve Sonst kısmında hesabı <code>=</code> olmadan yazarsın.",
+ "B2 zeigt #NAME?: In der Formel steht ein Wort, das Calc nicht kennt. Hier brauchst du nur Zellen und Zahlen.": "B2, #NAME? gösteriyor: Formülde Calc'ın tanımadığı bir kelime var. Burada sadece hücrelere ve sayılara ihtiyacın var.",
+ "Hier soll eine Zahl herauskommen, aber in der Antwort steht Text. Zahlen, Zellen und Rechnungen schreibst du ohne Anführungszeichen.": "Burada bir sayı çıkmalı, ama cevapta metin var. Sayıları, hücreleri ve hesapları tırnak <strong>olmadan</strong> yaz.",
+ "Deine Frage stimmt. Aber die zwei Antworten sind vertauscht: Zuerst kommt der Dann-Teil (Antwort Ja), danach der Sonst-Teil (Antwort Nein).": "Formülündeki soru doğru yazılmış. Ama iki cevap yer değiştirmiş: Önce Dann kısmı gelir (cevap evet), sonra Sonst kısmı (cevap hayır).",
+ "Du hast B2 geändert, B3 zeigt noch die alte Formel. Zieh B2 noch einmal nach unten bis B3!": "B2'yi değiştirdin, B3 hâlâ eski formülü gösteriyor. B2'yi bir kez daha B3'e kadar aşağı çek!"
 }

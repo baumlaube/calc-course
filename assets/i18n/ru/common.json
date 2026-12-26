@@ -13,9 +13,7 @@
  "B2 zeigt #NAME?: Text steht immer in Anführungszeichen – auch die Antworten, z. B. \"Ja\". Und die Funktion heißt WENN.": "B2 показывает #NAME?: текст всегда пишут в кавычках – ответы тоже, напр. <code>\"Ja\"</code>. А функция называется WENN.",
  "B2 zeigt {}. Prüfe: Text in Anführungszeichen, zwei Semikolons, Klammer zu am Ende.": "B2 показывает {}. Проверь: текст в кавычках, две точки с запятой, скобка закрыта в конце.",
  "Fang mit =WENN( an.": "Начни с <code>=WENN(</code>.",
- "Da kommt Text heraus. Zahlen schreibst du ohne Anführungszeichen.": "Так получается текст. Числа пиши <strong>без</strong> кавычек.",
  "B2 passt noch nicht. Lies deine Formel als Frage.": "B2 ещё не правильно. Прочитай свою формулу как вопрос.",
- "Du hast B2 geändert. Fülle noch einmal nach unten aus!": "Ты изменил(а) B2. Заполни вниз ещё раз!",
  "Zeile 3 stimmt noch nicht.": "Строка 3 ещё не правильная.",
  "✔ Stufe geschafft!": "✔ Уровень пройден!",
  "Weiter mit Nächste Stufe →.": "Дальше – <strong>Nächste Stufe →</strong> (следующий уровень).",
@@ -683,5 +681,10 @@
  "Zwischen den drei Teilen steht ein Semikolon ; und kein Komma.": "Между тремя частями стоит точка с запятой <code>;</code>, а не запятая.",
  "B2 zeigt #NAME?: Text steht immer in Anführungszeichen – auch die Antworten, z. B. \"Ja\".": "B2 показывает #NAME?: текст всегда пишут в кавычках – ответы тоже, напр. <code>\"Ja\"</code>.",
  "Die Zahl in der Frage steht ohne Anführungszeichen, z. B. A2>7. Mit Anführungszeichen ist sie für Calc Text.": "Число в вопросе пишется <strong>без</strong> кавычек, напр. <code>A2&gt;7</code>. С кавычками для Calc это текст.",
- "Das $ hält A2 fest. Darum schaut auch B3 in A2 nach und nicht in A3. Schreib A2 ohne $.": "Знак <code>$</code> закрепляет A2. Поэтому B3 тоже смотрит в A2, а не в A3. Напиши A2 без <code>$</code>."
+ "Das $ hält A2 fest. Darum schaut auch B3 in A2 nach und nicht in A3. Schreib A2 ohne $.": "Знак <code>$</code> закрепляет A2. Поэтому B3 тоже смотрит в A2, а не в A3. Напиши A2 без <code>$</code>.",
+ "Das = steht nur einmal, ganz vorne. Im Dann-Teil und im Sonst-Teil schreibst du die Rechnung ohne =.": "Знак <code>=</code> стоит только один раз, в самом начале. В части Dann и в части Sonst пиши вычисление без <code>=</code>.",
+ "B2 zeigt #NAME?: In der Formel steht ein Wort, das Calc nicht kennt. Hier brauchst du nur Zellen und Zahlen.": "B2 показывает #NAME?: в формуле есть слово, которого Calc не знает. Здесь нужны только ячейки и числа.",
+ "Hier soll eine Zahl herauskommen, aber in der Antwort steht Text. Zahlen, Zellen und Rechnungen schreibst du ohne Anführungszeichen.": "Здесь должно получиться число, но в ответе стоит текст. Числа, ячейки и вычисления пиши <strong>без</strong> кавычек.",
+ "Deine Frage stimmt. Aber die zwei Antworten sind vertauscht: Zuerst kommt der Dann-Teil (Antwort Ja), danach der Sonst-Teil (Antwort Nein).": "Вопрос в твоей формуле правильный. Но два ответа переставлены местами: сначала идёт часть Dann (ответ «да»), потом часть Sonst (ответ «нет»).",
+ "Du hast B2 geändert, B3 zeigt noch die alte Formel. Zieh B2 noch einmal nach unten bis B3!": "Ты изменил B2, а B3 ещё показывает старую формулу. Протяни B2 вниз до B3 ещё раз!"
 }

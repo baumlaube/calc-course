@@ -15,9 +15,7 @@
  "B2 zeigt #NAME?: Text steht immer in Anführungszeichen – auch die Antworten, z. B. \"Ja\". Und die Funktion heißt WENN.": "B2 hiện #NAME?: Chữ luôn nằm trong dấu ngoặc kép – cả câu trả lời cũng vậy, ví dụ <code>\"Ja\"</code>. Và hàm tên là WENN.",
  "B2 zeigt {}. Prüfe: Text in Anführungszeichen, zwei Semikolons, Klammer zu am Ende.": "B2 hiện {}. Kiểm tra: chữ trong dấu ngoặc kép, hai dấu chấm phẩy, dấu đóng ngoặc ở cuối.",
  "Fang mit =WENN( an.": "Bắt đầu bằng <code>=WENN(</code>.",
- "Da kommt Text heraus. Zahlen schreibst du ohne Anführungszeichen.": "Kết quả ra chữ. Số thì bạn viết <strong>không có</strong> dấu ngoặc kép.",
  "B2 passt noch nicht. Lies deine Formel als Frage.": "B2 chưa đúng. Hãy đọc công thức của bạn như một câu hỏi.",
- "Du hast B2 geändert. Fülle noch einmal nach unten aus!": "Bạn đã thay đổi B2. Hãy điền xuống dưới một lần nữa!",
  "Zeile 3 stimmt noch nicht.": "Hàng 3 chưa đúng.",
  "✔ Stufe geschafft!": "✔ Xong cấp này rồi!",
  "Weiter mit Nächste Stufe →.": "Tiếp tục với <strong>Nächste Stufe →</strong> (cấp tiếp theo).",
@@ -683,5 +681,10 @@
  "Zwischen den drei Teilen steht ein Semikolon ; und kein Komma.": "Giữa ba phần là dấu chấm phẩy <code>;</code> chứ không phải dấu phẩy.",
  "B2 zeigt #NAME?: Text steht immer in Anführungszeichen – auch die Antworten, z. B. \"Ja\".": "B2 hiện #NAME?: Chữ luôn nằm trong dấu ngoặc kép – cả câu trả lời cũng vậy, ví dụ <code>\"Ja\"</code>.",
  "Die Zahl in der Frage steht ohne Anführungszeichen, z. B. A2>7. Mit Anführungszeichen ist sie für Calc Text.": "Con số trong câu hỏi viết <strong>không có</strong> dấu ngoặc kép, ví dụ <code>A2&gt;7</code>. Có dấu ngoặc kép thì với Calc nó là chữ.",
- "Das $ hält A2 fest. Darum schaut auch B3 in A2 nach und nicht in A3. Schreib A2 ohne $.": "Dấu <code>$</code> giữ cố định A2. Vì vậy B3 cũng nhìn vào A2 chứ không nhìn vào A3. Hãy viết A2 không có <code>$</code>."
+ "Das $ hält A2 fest. Darum schaut auch B3 in A2 nach und nicht in A3. Schreib A2 ohne $.": "Dấu <code>$</code> giữ cố định A2. Vì vậy B3 cũng nhìn vào A2 chứ không nhìn vào A3. Hãy viết A2 không có <code>$</code>.",
+ "Das = steht nur einmal, ganz vorne. Im Dann-Teil und im Sonst-Teil schreibst du die Rechnung ohne =.": "Dấu <code>=</code> chỉ có một lần, ở ngay đầu. Trong phần Dann và phần Sonst, bạn viết phép tính không có <code>=</code>.",
+ "B2 zeigt #NAME?: In der Formel steht ein Wort, das Calc nicht kennt. Hier brauchst du nur Zellen und Zahlen.": "B2 hiện #NAME?: Trong công thức có một từ mà Calc không biết. Ở đây bạn chỉ cần các ô và các số.",
+ "Hier soll eine Zahl herauskommen, aber in der Antwort steht Text. Zahlen, Zellen und Rechnungen schreibst du ohne Anführungszeichen.": "Ở đây kết quả phải là một số, nhưng trong câu trả lời lại có chữ. Số, ô và phép tính thì bạn viết <strong>không có</strong> dấu ngoặc kép.",
+ "Deine Frage stimmt. Aber die zwei Antworten sind vertauscht: Zuerst kommt der Dann-Teil (Antwort Ja), danach der Sonst-Teil (Antwort Nein).": "Câu hỏi trong công thức của bạn viết đúng rồi. Nhưng hai câu trả lời bị đổi chỗ: Trước tiên là phần Dann (khi câu trả lời là có), sau đó là phần Sonst (khi câu trả lời là không).",
+ "Du hast B2 geändert, B3 zeigt noch die alte Formel. Zieh B2 noch einmal nach unten bis B3!": "Bạn đã thay đổi B2, nhưng B3 vẫn hiện công thức cũ. Hãy kéo B2 xuống dưới một lần nữa, đến B3!"
 }

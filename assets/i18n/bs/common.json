@@ -16,9 +16,7 @@
  "B2 zeigt #NAME?: Text steht immer in Anführungszeichen – auch die Antworten, z. B. \"Ja\". Und die Funktion heißt WENN.": "B2 pokazuje #NAME?: tekst uvijek stoji pod navodnicima – i odgovori, npr. <code>\"Ja\"</code>. I funkcija se zove WENN.",
  "B2 zeigt {}. Prüfe: Text in Anführungszeichen, zwei Semikolons, Klammer zu am Ende.": "B2 pokazuje {}. Provjeri: tekst pod navodnicima, dva tačka-zareza, zagrada zatvorena na kraju.",
  "Fang mit =WENN( an.": "Počni sa <code>=WENN(</code>.",
- "Da kommt Text heraus. Zahlen schreibst du ohne Anführungszeichen.": "Ovdje izlazi tekst. Brojeve pišeš <strong>bez</strong> navodnika.",
  "B2 passt noch nicht. Lies deine Formel als Frage.": "B2 još ne odgovara. Pročitaj svoju formulu kao pitanje.",
- "Du hast B2 geändert. Fülle noch einmal nach unten aus!": "Promijenio/la si B2. Popuni još jednom nadolje!",
  "Zeile 3 stimmt noch nicht.": "Red 3 još nije tačan.",
  "✔ Stufe geschafft!": "✔ Nivo završen!",
  "Weiter mit Nächste Stufe →.": "Dalje sa <strong>Nächste Stufe →</strong> (sljedeći nivo).",
@@ -683,5 +681,10 @@
  "Zwischen den drei Teilen steht ein Semikolon ; und kein Komma.": "Između tri dijela stoji tačka-zarez <code>;</code>, a ne zarez.",
  "B2 zeigt #NAME?: Text steht immer in Anführungszeichen – auch die Antworten, z. B. \"Ja\".": "B2 pokazuje #NAME?: tekst uvijek stoji pod navodnicima – i odgovori, npr. <code>\"Ja\"</code>.",
  "Die Zahl in der Frage steht ohne Anführungszeichen, z. B. A2>7. Mit Anführungszeichen ist sie für Calc Text.": "Broj u pitanju piše se <strong>bez</strong> navodnika, npr. <code>A2&gt;7</code>. Sa navodnicima je za Calc tekst.",
- "Das $ hält A2 fest. Darum schaut auch B3 in A2 nach und nicht in A3. Schreib A2 ohne $.": "Znak <code>$</code> drži A2 fiksno. Zato i B3 gleda u A2, a ne u A3. Napiši A2 bez <code>$</code>."
+ "Das $ hält A2 fest. Darum schaut auch B3 in A2 nach und nicht in A3. Schreib A2 ohne $.": "Znak <code>$</code> drži A2 fiksno. Zato i B3 gleda u A2, a ne u A3. Napiši A2 bez <code>$</code>.",
+ "Das = steht nur einmal, ganz vorne. Im Dann-Teil und im Sonst-Teil schreibst du die Rechnung ohne =.": "Znak <code>=</code> stoji samo jednom, sasvim na početku. U dijelu Dann i u dijelu Sonst račun pišeš bez <code>=</code>.",
+ "B2 zeigt #NAME?: In der Formel steht ein Wort, das Calc nicht kennt. Hier brauchst du nur Zellen und Zahlen.": "B2 pokazuje #NAME?: U formuli stoji riječ koju Calc ne poznaje. Ovdje ti trebaju samo ćelije i brojevi.",
+ "Hier soll eine Zahl herauskommen, aber in der Antwort steht Text. Zahlen, Zellen und Rechnungen schreibst du ohne Anführungszeichen.": "Ovdje treba izaći broj, ali u odgovoru stoji tekst. Brojeve, ćelije i račune pišeš <strong>bez</strong> navodnika.",
+ "Deine Frage stimmt. Aber die zwei Antworten sind vertauscht: Zuerst kommt der Dann-Teil (Antwort Ja), danach der Sonst-Teil (Antwort Nein).": "Pitanje u tvojoj formuli je dobro napisano. Ali dva odgovora su zamijenjena: Prvo dolazi dio Dann (ako je odgovor da), a poslije dio Sonst (ako je odgovor ne).",
+ "Du hast B2 geändert, B3 zeigt noch die alte Formel. Zieh B2 noch einmal nach unten bis B3!": "Promijenio/la si B2, a B3 još pokazuje staru formulu. Povuci B2 još jednom nadolje do B3!"
 }

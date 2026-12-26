@@ -13,9 +13,7 @@
  "B2 zeigt #NAME?: Text steht immer in Anführungszeichen – auch die Antworten, z. B. \"Ja\". Und die Funktion heißt WENN.": "B2 affiche #NAME? : le texte se met toujours entre guillemets – les réponses aussi, p. ex. <code>\"Ja\"</code>. Et la fonction s'appelle WENN.",
  "B2 zeigt {}. Prüfe: Text in Anführungszeichen, zwei Semikolons, Klammer zu am Ende.": "B2 affiche {}. Vérifie : texte entre guillemets, deux points-virgules, parenthèse fermée à la fin.",
  "Fang mit =WENN( an.": "Commence par <code>=WENN(</code>.",
- "Da kommt Text heraus. Zahlen schreibst du ohne Anführungszeichen.": "Ça donne du texte. Écris les nombres <strong>sans</strong> guillemets.",
  "B2 passt noch nicht. Lies deine Formel als Frage.": "B2 n'est pas encore juste. Lis ta formule comme une question.",
- "Du hast B2 geändert. Fülle noch einmal nach unten aus!": "Tu as modifié B2. Recopie encore une fois vers le bas !",
  "Zeile 3 stimmt noch nicht.": "La ligne 3 n'est pas encore juste.",
  "✔ Stufe geschafft!": "✔ Niveau réussi !",
  "Weiter mit Nächste Stufe →.": "Continue avec <strong>Nächste Stufe →</strong> (niveau suivant).",
@@ -683,5 +681,10 @@
  "Zwischen den drei Teilen steht ein Semikolon ; und kein Komma.": "Entre les trois parties, il y a un point-virgule <code>;</code> et pas une virgule.",
  "B2 zeigt #NAME?: Text steht immer in Anführungszeichen – auch die Antworten, z. B. \"Ja\".": "B2 affiche #NAME? : le texte se met toujours entre guillemets – les réponses aussi, p. ex. <code>\"Ja\"</code>.",
  "Die Zahl in der Frage steht ohne Anführungszeichen, z. B. A2>7. Mit Anführungszeichen ist sie für Calc Text.": "Le nombre dans la question s'écrit <strong>sans</strong> guillemets, p. ex. <code>A2&gt;7</code>. Avec des guillemets, c'est du texte pour Calc.",
- "Das $ hält A2 fest. Darum schaut auch B3 in A2 nach und nicht in A3. Schreib A2 ohne $.": "Le <code>$</code> garde A2 fixe. C'est pourquoi B3 regarde aussi dans A2 et pas dans A3. Écris A2 sans <code>$</code>."
+ "Das $ hält A2 fest. Darum schaut auch B3 in A2 nach und nicht in A3. Schreib A2 ohne $.": "Le <code>$</code> garde A2 fixe. C'est pourquoi B3 regarde aussi dans A2 et pas dans A3. Écris A2 sans <code>$</code>.",
+ "Das = steht nur einmal, ganz vorne. Im Dann-Teil und im Sonst-Teil schreibst du die Rechnung ohne =.": "Le <code>=</code> n'apparaît qu'une seule fois, tout au début. Dans la partie Dann et dans la partie Sonst, écris le calcul sans <code>=</code>.",
+ "B2 zeigt #NAME?: In der Formel steht ein Wort, das Calc nicht kennt. Hier brauchst du nur Zellen und Zahlen.": "B2 affiche #NAME? : dans la formule, il y a un mot que Calc ne connaît pas. Ici, tu as seulement besoin de cellules et de nombres.",
+ "Hier soll eine Zahl herauskommen, aber in der Antwort steht Text. Zahlen, Zellen und Rechnungen schreibst du ohne Anführungszeichen.": "Ici, le résultat doit être un nombre, mais la réponse contient du texte. Écris les nombres, les cellules et les calculs <strong>sans</strong> guillemets.",
+ "Deine Frage stimmt. Aber die zwei Antworten sind vertauscht: Zuerst kommt der Dann-Teil (Antwort Ja), danach der Sonst-Teil (Antwort Nein).": "La question dans ta formule est bien écrite. Mais les deux réponses sont inversées : d'abord vient la partie Dann (si la réponse est oui), ensuite la partie Sonst (si la réponse est non).",
+ "Du hast B2 geändert, B3 zeigt noch die alte Formel. Zieh B2 noch einmal nach unten bis B3!": "Tu as modifié B2, mais B3 affiche encore l'ancienne formule. Tire B2 encore une fois vers le bas jusqu'à B3 !"
 }

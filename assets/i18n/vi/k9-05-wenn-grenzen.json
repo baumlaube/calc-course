@@ -30,7 +30,7 @@
  "In B5 steht 10. Was zeigt =WENN(B5>10;\"viel\";\"wenig\")?": "Trong B5 có 10. <code>=WENN(B5&gt;10;\"viel\";\"wenig\")</code> hiện gì?",
  "10 ist nicht größer als 10. Die Prüfung stimmt nicht, also kommt der Sonst-Teil.": "10 không lớn hơn 10. Phép kiểm tra không đúng, vậy ra phần Sonst.",
  "Bei > gehört die Grenze nicht dazu.": "Với <code>&gt;</code> thì mốc không được tính.",
- "Die Formel ist richtig geschrieben. Calc prüft nur, ob die Frage stimmt.": "Công thức được viết đúng. Calc chỉ kiểm tra xem câu hỏi có đúng không.",
+ "Die Formel ist richtig geschrieben. Calc prüft nur, ob die Frage stimmt.": "Công thức được viết đúng. Calc chỉ kiểm tra xem câu trả lời có phải là „có“ không.",
  "Welche Prüfung passt zu „ab 18 Jahren“?": "Phép kiểm tra nào hợp với „từ 18 tuổi“?",
  "„Ab 18“ heißt: 18 zählt schon mit. Darum mindestens: >=.": "„Từ 18“ nghĩa là: 18 cũng được tính. Vì vậy là ít nhất: >=.",
  "Mit > zählt 18 nicht mit. Wer genau 18 ist, wäre nicht dabei.": "Với <code>&gt;</code> thì 18 không được tính. Ai đúng 18 tuổi sẽ không có trong đó.",

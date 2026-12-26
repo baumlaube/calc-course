@@ -13,9 +13,7 @@
  "B2 zeigt #NAME?: Text steht immer in Anführungszeichen – auch die Antworten, z. B. \"Ja\". Und die Funktion heißt WENN.": "B2 tregon #NAME?: Teksti shkon gjithmonë në thonjëza – edhe përgjigjet, p.sh. <code>\"Ja\"</code>. Dhe funksioni quhet WENN.",
  "B2 zeigt {}. Prüfe: Text in Anführungszeichen, zwei Semikolons, Klammer zu am Ende.": "B2 tregon {}. Kontrollo: tekst në thonjëza, dy pikëpresje, kllapë mbyllëse në fund.",
  "Fang mit =WENN( an.": "Fillo me <code>=WENN(</code>.",
- "Da kommt Text heraus. Zahlen schreibst du ohne Anführungszeichen.": "Kjo jep tekst. Numrat shkruaji <strong>pa</strong> thonjëza.",
  "B2 passt noch nicht. Lies deine Formel als Frage.": "B2 nuk është ende saktë. Lexoje formulën si pyetje.",
- "Du hast B2 geändert. Fülle noch einmal nach unten aus!": "E ndryshove B2. Plotëso përsëri poshtë!",
  "Zeile 3 stimmt noch nicht.": "Rreshti 3 nuk është ende saktë.",
  "✔ Stufe geschafft!": "✔ Niveli përfundoi!",
  "Weiter mit Nächste Stufe →.": "Vazhdo me <strong>Nächste Stufe →</strong> (niveli tjetër).",
@@ -683,5 +681,10 @@
  "Zwischen den drei Teilen steht ein Semikolon ; und kein Komma.": "Midis tri pjesëve ka një pikëpresje <code>;</code> dhe jo presje.",
  "B2 zeigt #NAME?: Text steht immer in Anführungszeichen – auch die Antworten, z. B. \"Ja\".": "B2 tregon #NAME?: Teksti shkon gjithmonë në thonjëza – edhe përgjigjet, p.sh. <code>\"Ja\"</code>.",
  "Die Zahl in der Frage steht ohne Anführungszeichen, z. B. A2>7. Mit Anführungszeichen ist sie für Calc Text.": "Numri në pyetje shkruhet <strong>pa</strong> thonjëza, p.sh. <code>A2&gt;7</code>. Me thonjëza për Calc është tekst.",
- "Das $ hält A2 fest. Darum schaut auch B3 in A2 nach und nicht in A3. Schreib A2 ohne $.": "Shenja <code>$</code> e mban A2 të fiksuar. Prandaj edhe B3 shikon te A2 dhe jo te A3. Shkruaje A2 pa <code>$</code>."
+ "Das $ hält A2 fest. Darum schaut auch B3 in A2 nach und nicht in A3. Schreib A2 ohne $.": "Shenja <code>$</code> e mban A2 të fiksuar. Prandaj edhe B3 shikon te A2 dhe jo te A3. Shkruaje A2 pa <code>$</code>.",
+ "Das = steht nur einmal, ganz vorne. Im Dann-Teil und im Sonst-Teil schreibst du die Rechnung ohne =.": "Shenja <code>=</code> shkruhet vetëm një herë, krejt në fillim. Në pjesën Dann dhe në pjesën Sonst e shkruan llogaritjen pa <code>=</code>.",
+ "B2 zeigt #NAME?: In der Formel steht ein Wort, das Calc nicht kennt. Hier brauchst du nur Zellen und Zahlen.": "B2 tregon #NAME?: Në formulë është një fjalë që Calc nuk e njeh. Këtu të duhen vetëm qeliza dhe numra.",
+ "Hier soll eine Zahl herauskommen, aber in der Antwort steht Text. Zahlen, Zellen und Rechnungen schreibst du ohne Anführungszeichen.": "Këtu duhet të dalë një numër, por në përgjigje ka tekst. Numrat, qelizat dhe llogaritjet shkruaji <strong>pa</strong> thonjëza.",
+ "Deine Frage stimmt. Aber die zwei Antworten sind vertauscht: Zuerst kommt der Dann-Teil (Antwort Ja), danach der Sonst-Teil (Antwort Nein).": "Pyetja në formulën tënde është e saktë. Por dy përgjigjet janë ndërruar: Së pari vjen pjesa Dann (përgjigjja po), pastaj pjesa Sonst (përgjigjja jo).",
+ "Du hast B2 geändert, B3 zeigt noch die alte Formel. Zieh B2 noch einmal nach unten bis B3!": "E ndryshove B2, por B3 tregon ende formulën e vjetër. Tërhiqe B2 edhe një herë poshtë deri te B3!"
 }
