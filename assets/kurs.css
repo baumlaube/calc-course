@@ -394,6 +394,7 @@ html:not(.mc-touch) .mc-touch-only { display: none !important; }
 .dlg { border: 1px solid var(--line); border-radius: 10px; background: var(--surface-2); padding: 10px 12px; margin: 10px 0; font-size: 15px; }
 .dlg-title { font-weight: 600; margin-bottom: 8px; }
 .dlg-rule { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 8px 10px; margin: 0 0 8px; }
+.dlg-rule.an { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent); }
 .dlg-n { font-weight: 700; font-size: 14px; color: var(--muted); margin-bottom: 4px; }
 .dlg-line { display: flex; gap: 6px; align-items: center; flex-wrap: wrap; margin: 4px 0; }
 .dlg-fix { min-width: 9.5em; }

@@ -19,7 +19,7 @@
     if (m) return m[1];
     if (/^=?\$?[A-Za-z]\$?\d+$/.test(s)) return { ref: s.replace("=", "").toUpperCase() };   // Zelle wie $B$2
     if (/^-?\d+(?:,\d+)?\s*%$/.test(s)) return parseFloat(s.replace(",", ".")) / 100;
-    if (/^-?\d+(?:[.,]\d+)?$/.test(s)) return parseFloat(s.replace(",", "."));
+    if (/^-?\d+(?:,\d+)?$/.test(s)) return parseFloat(s.replace(",", "."));   // „0.2“ mit Punkt versteht Calc nicht (geprüft in 24.2)
     return s === "" ? null : { bad: s };   // Text ohne Anführungszeichen
   }
   function cmp(v, op, a, b) {
@@ -68,6 +68,7 @@
 
   /**
    * Dialog wie in Calc. opts: { calc, cells:[…], range:"B2:B9", max: 3, onOk(rules, result) }
+   * schieben: true zeigt „Nach oben“ und „Nach unten“ wie in Calc. Sie wirken auf die angeklickte Bedingung, „Löschen“ auch.
    * Für „Bearbeiten …“ (verwalten): start: [{ op, a: "3", style }] füllt die Felder vor, nurLesen: true färbt nicht selbst.
    */
   function dialog(box, opts) {
@@ -78,9 +79,27 @@
       <div class="dlg-rules"></div>
       <div class="dlg-btns"><button type="button" class="btn secondary dlg-add">${T("Hinzufügen")}</button>
       <button type="button" class="btn secondary dlg-del">${T("Löschen")}</button>
+      ${opts.schieben ? `<button type="button" class="btn secondary dlg-hoch">${T("Nach oben")}</button>
+      <button type="button" class="btn secondary dlg-runter">${T("Nach unten")}</button>` : ""}
       <button type="button" class="btn dlg-ok">OK</button></div>`;
     const list = box.querySelector(".dlg-rules");
     const opHtml = OPS.map(([v, t]) => `<option value="${v}">${T(t)}</option>`).join("");
+    // Die angeklickte Bedingung (nur mit schieben): „Nach oben“, „Nach unten“ und „Löschen“ gelten für sie
+    let aktiv = null;
+    const nummern = () => [...list.children].forEach((r, i) => { r.querySelector(".dlg-n").textContent = `${T("Bedingung")} ${i + 1}`; });
+    const waehlen = (row) => {
+      if (!opts.schieben) return;
+      aktiv = row;
+      [...list.children].forEach((r) => r.classList.toggle("an", r === row));
+      box.querySelector(".dlg-hoch").disabled = !row || !row.previousElementSibling;
+      box.querySelector(".dlg-runter").disabled = !row || !row.nextElementSibling;
+    };
+    const schiebe = (hoch) => {
+      const ziel = hoch ? aktiv.previousElementSibling : aktiv.nextElementSibling;
+      if (!ziel) return;
+      if (hoch) ziel.before(aktiv); else ziel.after(aktiv);
+      nummern(); waehlen(aktiv);
+    };
     const stHtml = STYLES.map(([v, t]) => `<option value="${v}">${T(t)}</option>`).join("");
     function addRow(pre = {}) {
       if (list.children.length >= (opts.max || 3)) return;
@@ -111,6 +130,8 @@
       op.addEventListener("change", sync);
       st.addEventListener("change", sync);
       sync();
+      ["click", "focusin"].forEach((ev) => row.addEventListener(ev, () => waehlen(row)));
+      waehlen(row);
     }
     function read() {
       return [...list.children].map((row) => ({
@@ -123,7 +144,15 @@
       }));
     }
     box.querySelector(".dlg-add").addEventListener("click", () => addRow());
-    box.querySelector(".dlg-del").addEventListener("click", () => { if (list.children.length > 1) list.lastChild.remove(); });
+    box.querySelector(".dlg-del").addEventListener("click", () => { 
+      if (list.children.length < 2) return;
+      (aktiv || list.lastChild).remove();
+      nummern(); waehlen(list.lastChild);
+    });
+    if (opts.schieben) {
+      box.querySelector(".dlg-hoch").addEventListener("click", () => schiebe(true));
+      box.querySelector(".dlg-runter").addEventListener("click", () => schiebe(false));
+    }
     box.querySelector(".dlg-ok").addEventListener("click", () => {
       applied = read();
       if (opts.nurLesen) { opts.onOk(applied, null); return; }
@@ -228,7 +257,8 @@
 
   /** Häufigster Anfängerfehler: Vorlage oder Zahl vergessen. Gibt einen Hinweis zurück oder "". */
   function vergessen(rules) {
-    if (rules.some((r) => r.a === null || (r.op === "between" && r.b === null))) return T("Ein Feld ist noch leer. Trag dort die Zahl ein.");
+    if (rules.some((r) => r.a === null || (r.op === "between" && r.b === null))) return T("Ein Feld ist noch leer. Trag dort den Wert ein.");
+    if (rules.some((r) => [r.a, r.b].some((x) => x && x.bad !== undefined && /^-?\d+\.\d+\s*%?$/.test(x.bad)))) return T("Schreib Kommazahlen mit Komma, nicht mit Punkt.");
     if (rules.some((r) => r.style === "accent")) return T("Bei „Vorlage anwenden“ steht noch <strong>Akzent</strong>. Akzent macht die Zahlen nur fett. Wähl dort die passende Vorlage.");
     return "";
   }
