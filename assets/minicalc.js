@@ -746,6 +746,7 @@
           ev.preventDefault();
           if (this.input.value !== this.getRaw(this.sel) || ev.key === "Enter") this.commit();
           if (this.bleib && ev.key === "Enter") this.select(this.sel, true, true);   // Formel falsch (Fragen): hier verbessern, nicht weiterspringen
+          else if (this.weiter && ev.key === "Enter" && !ev.shiftKey) this.select(this.weiter, true, true);   // Formel richtig (Fragen): zur nächsten Frage
           else if (go) this.select(next, true, true);
           return;
         }

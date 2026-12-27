@@ -24,6 +24,7 @@
     const list = document.createElement("ol");
     list.className = "fragen";
     box.append(el, fbEl, list);   // Meldung direkt unter der Tabelle, sonst liegt sie oft außerhalb des Bildschirms
+    fbEl.style.scrollMarginBottom = "14px";
     const tasks = opts.tasks;
     const solved = new Set();
     list.innerHTML = tasks.map((t, i) => `<li data-i="${i}"><span class="fr-st">○</span> <code>${t.cell}</code>: <span class="t">${T(t.q)}</span></li>`).join("");
@@ -66,12 +67,19 @@
       return noch || true;
     }
     calc.on((c, src) => {
+      c.weiter = null;
       if (src === "reset") return;
       // Ein gemeinsamer Rechendurchgang für alle Prüfungen – wichtig bei Zufallszahlen
       const keep = c._memo;
       c._memo = new Map();
       try { check(c, src); } finally { c._memo = keep; }
+      setTimeout(zeigen, 60);   // erst nach dem Sprung in die nächste Zelle, sonst bricht er das Rollen ab
     });
+    /** Meldung ins Bild holen, wenn sie unter dem Rand liegt – aber nur, wenn Tabelle und Meldung zusammen hineinpassen. */
+    function zeigen() {
+      const a = el.getBoundingClientRect(), b = fbEl.getBoundingClientRect();
+      if (b.height && b.bottom > innerHeight && b.bottom - a.top < innerHeight) fbEl.scrollIntoView({ block: "nearest", behavior: "smooth" });
+    }
     const check = (c, src) => {
       tasks.forEach((t, i) => { if (judge(t, c) === true) solved.add(i); else solved.delete(i); });
       paint();
@@ -89,6 +97,7 @@
         const falsch = src === "fill" && tasks.find((t, i) => !solved.has(i) && c.getRaw(t.cell));
         if (falsch) { feedback(fbEl, `<code>${falsch.cell}</code>: ` + judge(falsch, c), "hint"); return; }
         const next = tasks.find((t, i) => !solved.has(i));
+        if (next && !opts.drag) c.weiter = next.cell;   // Enter springt dorthin, wo es laut Meldung weitergeht
         feedback(fbEl, T(`✔ ${cur.cell} stimmt!`) + (next ? " " + T(`Weiter mit <code>${next.cell}</code>.`) : ""), "ok");
       } else if (r) feedback(fbEl, sag(r), "hint");
       else feedback(fbEl, T(`Klick <code>${cur.cell}</code> an und tippe deine Formel.`), "info");

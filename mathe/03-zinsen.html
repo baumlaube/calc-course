@@ -26,8 +26,8 @@
 <link rel="stylesheet" href="../assets/bausteine.css?v=1f42610f18">
 <script src="../assets/i18n.js?v=86a573a20b" data-page="mathe-03-zinsen" data-langs="de,en,uk,ar,ru,tr,fa,ro,sq,pl,vi,fr,es,bs"></script>
 <script src="../assets/kurs.js?v=a328b4052c"></script>
-<script src="../assets/minicalc.js?v=debce5a98d" defer></script>
-<script src="../assets/fragen.js?v=040a9a01d3" defer></script>
+<script src="../assets/minicalc.js?v=0d5e33b8c2" defer></script>
+<script src="../assets/fragen.js?v=ebe521d816" defer></script>
 <script src="../assets/wdh.js?v=27e5acf105" defer></script>
 <script src="../assets/bausteine.js?v=0591025c46" defer></script>
 <script src="../assets/register.js?v=a024714ac2" defer></script>
@@ -88,11 +88,11 @@
   <section class="card" id="problem" data-tab="Start" data-wait>
     <h2><span class="step-no">1</span> Oma hat gespart <span class="chip">3 Min</span></h2>
     <p class="lead">👵 Oma hat vor 20 Jahren 1.000 € zur Bank gebracht. Dafür gibt es 5 % Zinsen im Jahr. Im ersten Jahr waren das 50 €. Oma hat nie etwas abgehoben, auch die Zinsen nicht.</p>
-    <p><strong>Überleg:</strong> 20 Jahre mal 50 € sind 1.000 € Zinsen. Wie viel Geld liegt heute auf dem Konto?</p>
+    <p><strong>Überleg:</strong> Alex rechnet: „20 mal 50 € sind 1.000 € Zinsen. Also liegen heute 2.000 € auf dem Konto.“ Stimmt das?</p>
     <div class="choices" id="predict">
-      <button type="button" class="choice" data-v="weniger">weniger als 2.000 €</button>
-      <button type="button" class="choice" data-v="genau">genau 2.000 €</button>
-      <button type="button" class="choice" data-v="mehr">mehr als 2.000 €</button>
+      <button type="button" class="choice" data-v="weniger">Nein, es ist weniger.</button>
+      <button type="button" class="choice" data-v="genau">Ja, genau 2.000 €.</button>
+      <button type="button" class="choice" data-v="mehr">Nein, es ist mehr.</button>
     </div>
     <p class="fb" id="fb1" aria-live="polite"></p>
     <div id="nachher" hidden>
@@ -115,7 +115,7 @@
   <section class="card" id="erklaerung" data-tab="So geht's" data-wait>
     <h2><span class="step-no">3</span> Jahr für Jahr mehr <span class="chip">10 Min</span></h2>
     <div id="anim1"></div>
-    <div class="rule">Zinsen: <code>=B4*$B$1</code><br>Das neue Jahr startet mit dem alten Ende: <code>=D4</code></div>
+    <div class="rule">Zinsen in C4: <code>=B4*$B$1</code><br>Das neue Jahr startet mit dem alten Ende. In B5 steht: <code>=D4</code></div>
     <h3 class="sub">Fallen</h3>
     <div class="tbl-scroll">
       <table class="plain">
@@ -134,7 +134,7 @@
         <li>In Mathe heißt der Betrag auf dem Konto auch Kapital.</li>
         <li>Bei Schulden geht es genauso, nur gegen dich: Zahlst du nichts zurück, wachsen sie jedes Jahr schneller.</li>
         <li>Auch die Preise steigen. Steigen sie schneller als dein Geld, kannst du dir am Ende weniger davon kaufen.</li>
-        <li>Für Profis: Das 4. Jahr geht auch in einem Schritt: <code>=B4*(1+B1)^4</code></li>
+        <li>Für Profis: Das Ende vom 4. Jahr geht auch in einem Schritt: <code>=B4*(1+B1)^4</code></li>
       </ul>
     </div>
   </section>
@@ -143,7 +143,7 @@
   <section class="card" id="training" data-tab="Training" data-wait>
     <h2><span class="step-no">4</span> Training <span class="chip">10 Min</span></h2>
     <h3 class="sub">Teil 1: Sparen und Raten</h3>
-    <p class="lead">🐷 Ben legt 800 € für 2 Jahre an.<br>🛴 Lina will einen E-Scooter. Bar kostet er 480 €. Oder sie zahlt 60 € an und danach 12 Monate lang 39 €.</p>
+    <p class="lead">🐷 Ben bringt 800 € für 2 Jahre zur Bank.<br>🎸 Lina will eine E-Gitarre. Bar kostet sie 480 €. Oder sie zahlt 60 € an und danach 12 Monate lang 39 €.</p>
     <div id="calc2"></div>
     <p class="fb" id="fb2" aria-live="polite"></p>
     <div id="teil2" hidden>
@@ -223,9 +223,9 @@
   <section class="card merke print-keep" id="merke">
     <h2>Merke (Hefteintrag)</h2>
     <ul>
-      <li>Zinsen für ein Jahr = Betrag mal Zinssatz: <code>=B4*$B$1</code></li>
-      <li>Das neue Jahr startet mit dem Ende vom alten Jahr: <code>=D4</code></li>
-      <li>Zinseszins heißt: Auch die Zinsen bringen neue Zinsen. Darum wächst das Geld jedes Jahr schneller.</li>
+      <li>Zinsen für ein Jahr = Betrag mal Zinssatz: <code>=B4*$B$1</code> (B4: Anfang, B1: Zinssatz)</li>
+      <li>Das neue Jahr startet mit dem Ende vom alten Jahr: <code>=D4</code> (D4: Ende vom 1. Jahr)</li>
+      <li>Zinseszins heißt: Auch die Zinsen bringen neue Zinsen. Lässt du alles auf dem Konto, wächst das Geld jedes Jahr schneller.</li>
       <li>Bei Schulden wächst genauso, was du zahlen musst.</li>
       <li>Ratenkauf: Anzahlung plus Rate mal Monate. Vergleiche das mit dem Barpreis, nicht nur die kleine Rate.</li>
     </ul>
@@ -262,7 +262,7 @@ document.addEventListener("DOMContentLoaded", () => {
     c.on(() => { if (c.get("B3") === 40 && Math.abs(c.get("B2") - 0.05) < 1e-9) feedback(fb1, T("✔ Super! Nach 40 Jahren sind es über 7.000 €. Doppelt so lange bringt viel mehr als das Doppelte."), "ok"); });
     Register.done("problem");
     feedback(fb1, (ok ? T("✔ Genau!") + " " : v === "genau" ? T("Das wäre so, wenn es jedes Jahr nur 50 € gäbe.") + " " : T("Oma hat nichts abgehoben. Das Geld wird jedes Jahr mehr.") + " ") +
-      T("Es sind rund 2.653 €. Auch die Zinsen bekommen Zinsen. Im 2. Jahr gab es schon 52,50 €. Das heißt Zinseszins.") + " " +
+      T("Es sind rund 2.653 €. Auch die Zinsen bekommen Zinsen. Im 2. Jahr gab es schon 5 % von 1.050 €, das sind 52,50 €. Die 2,50 € mehr sind der Zinseszins.") + " " +
       T("Probier es aus: Was wird nach 40 Jahren daraus? Tipp in B3 eine 40 und drück Enter."), ok ? "ok" : "hint");
   });
 
@@ -284,15 +284,15 @@ document.addEventListener("DOMContentLoaded", () => {
         run: async (h) => { await h.fill("C4", ["C5"]); h.select("C5"); h.mark(["C5"]); await h.wait(500); } },
       { say: "Beim Ziehen ist B1 zu B2 geworden. Dort steht nichts. Mit <strong>$</strong> bleibt der Zinssatz fest.",
         run: async (h) => { await h.type("C4", "=B4*$B$1"); h.select("C4"); h.zeileMark("$B$1"); await h.wait(500); await h.fill("C4", ["C5"]); h.mark(["C5"]); } },
-      { say: "Im 2. Jahr gibt es 20,80 €. Das sind 80 Cent mehr als im 1. Jahr. Woher kommen sie? Es sind die Zinsen für die 20 € Zinsen. Das ist der <strong>Zinseszins</strong>.",
-        run: async (h) => { h.mark(["C4", "C5"]); await h.wait(500); await h.fill("D4", ["D5"]); } },
+      { say: "Im 2. Jahr gibt es 20,80 €. Das sind 80 Cent mehr als im 1. Jahr. Woher kommen sie? Auch auf die 20 € Zinsen gibt es 4 %. Das sind 80 Cent. Das ist der <strong>Zinseszins</strong>.",
+        run: async (h) => { h.mark(["C4", "C5"]); await h.wait(500); await h.fill("D4", ["D5"]); h.select("C5"); h.mark(["C4", "C5"]); } },
       { say: "Ab jetzt ist jede Zeile gleich gebaut. Darum ziehen wir die ganze Zeile nach unten.",
         run: async (h) => { await h.fill("B5", ["B6"]); await h.fill("C5", ["C6"]); await h.fill("D5", ["D6"]); await h.fill("B6", ["B7"]); await h.fill("C6", ["C7"]); await h.fill("D6", ["D7"]); h.select("D7"); } },
       { say: "Nach 4 Jahren hat Nia 584,93 €. Schau auf die Zinsen: Sie werden jedes Jahr ein bisschen mehr.",
         run: async (h) => { h.mark(["C4", "C5", "C6", "C7", "D7"]); await h.wait(500); } },
-      { say: "Gleich gibt es doppelt so viel Prozent: 8 % statt 4 %. Bis jetzt waren es 84,93 € Zinsen. Überleg: Bekommt Nia dann genau doppelt so viel?", knopf: "✎ Ändern ▶",
+      { say: "Gleich gibt es doppelt so viel Prozent: 8 % statt 4 %. Bis jetzt waren es 84,93 € Zinsen. Überleg: Bekommt Nia dann genau doppelt so viele Zinsen?", knopf: "✎ Ändern ▶",
         run: async (h) => { h.mark(["B1", "D7"]); await h.wait(500); } },
-      { say: "Sie bekommt sogar mehr als das Doppelte: 180,24 € Zinsen. Du hast nur eine Zelle geändert, Calc hat alles neu gerechnet. 🎉",
+      { say: "Am Ende hat sie 680,24 €. Davon sind 180,24 € Zinsen. Das ist mehr als das Doppelte. Du hast nur eine Zelle geändert, Calc hat alles neu gerechnet. 🎉",
         run: async (h) => { await h.wait(500); await h.type("B1", "8%"); h.flash(["D7"]); h.mark(["B1", "D7"]); } },
     ],
     onDone: () => Register.done("erklaerung"),
@@ -305,36 +305,42 @@ document.addEventListener("DOMContentLoaded", () => {
   const ZELLEN = "Tipp keine Zahlen in die Formel. Klick die Zellen in Spalte B an.";
   const nah = (a, b) => typeof a === "number" && Math.abs(a - b) < 0.005;
   const mitZellen = (cell, wert) => (c) => (getippt(c, cell) ? NaN : wert(c));
-  const zins1 = (c) => w(c, "B1") * w(c, "B2"), ende1 = (c) => w(c, "B1") + zins1(c), zins2 = (c) => ende1(c) * w(c, "B2");
-  const raten = (c) => w(c, "B8") + w(c, "B9") * w(c, "B10");
+  const zins1 = (c) => w(c, "B2") * w(c, "B3"), ende1 = (c) => w(c, "B2") + zins1(c), zins2 = (c) => ende1(c) * w(c, "B3");
+  const raten = (c) => w(c, "B9") + w(c, "B10") * w(c, "B11");
   Fragen(document.getElementById("calc2"), document.getElementById("fb2"), {
-    cols: 2, rows: 12, select: "B3",
-    cells: { A1: "Betrag", B1: 800, A2: "Zinssatz", B2: "3 %", A3: "Zinsen 1", A4: "Ende 1", A5: "Zinsen 2",
-      A7: "Barpreis", B7: 480, A8: "Anzahlung", B8: 60, A9: "Rate", B9: 39, A10: "Monate", B10: 12, A11: "in Raten", A12: "teurer" },
-    styles: { A1: "label", A2: "label", A3: "label", A4: "label", A5: "label", A7: "label", A8: "label", A9: "label", A10: "label", A11: "label", A12: "label",
-      B1: "fix", B2: "fix", B7: "fix", B8: "fix", B9: "fix", B10: "fix" },
-    formats: { B1: "eur", B2: "pct", B3: "eur", B4: "eur", B5: "eur", B7: "eur", B8: "eur", B9: "eur", B11: "eur", B12: "eur" },
+    cols: 2, rows: 13, select: "B4",
+    cells: { A1: "Ben spart", A2: "Betrag", B2: 800, A3: "Zinssatz", B3: "3 %", A4: "Zinsen 1. Jahr", A5: "Ende 1. Jahr", A6: "Zinsen 2. Jahr",
+      A7: "E-Gitarre", A8: "Barpreis", B8: 480, A9: "Anzahlung", B9: 60, A10: "Rate", B10: 39, A11: "Monate", B11: 12, A12: "in Raten", A13: "teurer" },
+    styles: { A1: "head", B1: "head", A7: "head", B7: "head", A2: "label", A3: "label", A4: "label", A5: "label", A6: "label", A8: "label", A9: "label", A10: "label", A11: "label", A12: "label", A13: "label",
+      B2: "fix", B3: "fix", B8: "fix", B9: "fix", B10: "fix", B11: "fix" },
+    formats: { B2: "eur", B3: "pct", B4: "eur", B5: "eur", B6: "eur", B8: "eur", B9: "eur", B10: "eur", B12: "eur", B13: "eur" },
     tasks: [
-      { cell: "B3", q: "Wie viel Zinsen bekommt Ben im 1. Jahr?", want: mitZellen("B3", zins1),
-        hint: (c, x) => (/\/100/.test(c.getRaw("B3").replace(/\s/g, "")) ? T("Das Zeichen % teilt schon durch 100. Lass <code>/100</code> weg.")
-          : getippt(c, "B3") ? T(ZELLEN)
+      { cell: "B4", q: "Wie viel Zinsen bekommt Ben im 1. Jahr?", want: mitZellen("B4", zins1),
+        hint: (c, x) => (/\/100/.test(c.getRaw("B4").replace(/\s/g, "")) ? T("Das Zeichen % teilt schon durch 100. Lass <code>/100</code> weg.")
+          : getippt(c, "B4") ? T(ZELLEN)
           : nah(x, ende1(c)) ? T("Das ist schon das ganze Geld am Ende. Hier sollen nur die Zinsen stehen.")
-          : T("Betrag mal Zinssatz: <code>=B1*B2</code>")) },
-      { cell: "B4", q: "Wie viel Geld hat Ben am Ende vom 1. Jahr?", want: mitZellen("B4", ende1),
-        hint: (c) => (getippt(c, "B4") ? T(ZELLEN) : T("Betrag plus Zinsen: <code>=B1+B3</code>")) },
-      { cell: "B5", q: "Wie viel Zinsen bekommt er im 2. Jahr?", want: mitZellen("B5", zins2),
+          : nah(x, w(c, "B2") / w(c, "B3")) ? T("Mehr Zinsen als Geld auf dem Konto? Du hast geteilt. Zinsen rechnest du mit mal.")
+          : T("Die Zinsen sind ein Teil vom Betrag. Nimm den Betrag mal den Zinssatz.")) },
+      { cell: "B5", q: "Wie viel Geld hat Ben am Ende vom 1. Jahr?", want: mitZellen("B5", ende1),
         hint: (c, x) => (getippt(c, "B5") ? T(ZELLEN)
+          : nah(x, w(c, "B2") + w(c, "B3")) ? T("Du hast den Zinssatz dazugezählt. Dazu kommen aber die Zinsen in Euro.")
+          : T("Am Ende liegt der Betrag auf dem Konto und dazu die Zinsen.")) },
+      { cell: "B6", q: "Ben lässt alles liegen. Wie viel Zinsen bekommt er im 2. Jahr?", want: mitZellen("B6", zins2),
+        hint: (c, x) => (getippt(c, "B6") ? T(ZELLEN)
           : nah(x, zins1(c)) ? T("So viel war es im 1. Jahr. Jetzt liegt aber mehr auf dem Konto. Nimm das Ende vom 1. Jahr.")
-          : T("Das 2. Jahr startet mit B4: <code>=B4*B2</code>")) },
-      { cell: "B11", q: "Was zahlt Lina in Raten zusammen? Denk an die Anzahlung.", want: mitZellen("B11", raten),
-        hint: (c, x) => (getippt(c, "B11") ? T(ZELLEN)
-          : nah(x, w(c, "B9") * w(c, "B10")) ? T("Fast! Es fehlt noch die Anzahlung.")
-          : nah(x, (w(c, "B8") + w(c, "B9")) * w(c, "B10")) ? T("Die Anzahlung zahlt sie nur einmal. Lass die Klammer weg.")
-          : T("Anzahlung plus Rate mal Monate: <code>=B8+B9*B10</code>")) },
-      { cell: "B12", q: "Wie viel Euro teurer ist das als bar?", want: mitZellen("B12", (c) => raten(c) - w(c, "B7")),
+          : nah(x, zins1(c) + zins2(c)) ? T("Das sind die Zinsen aus beiden Jahren zusammen. Gefragt ist nur das 2. Jahr.")
+          : nah(x, ende1(c) + zins2(c)) ? T("Das ist schon das ganze Geld am Ende. Hier sollen nur die Zinsen stehen.")
+          : T("Womit startet das 2. Jahr? Nimm das mal den Zinssatz.")) },
+      { cell: "B12", q: "Was zahlt Lina in Raten zusammen? Denk an die Anzahlung.", want: mitZellen("B12", raten),
         hint: (c, x) => (getippt(c, "B12") ? T(ZELLEN)
-          : nah(x, w(c, "B7") - raten(c)) ? T("Andersherum! Die Raten sind mehr, sie stehen vorn.")
-          : T("Raten minus Barpreis: <code>=B11-B7</code>")) },
+          : nah(x, w(c, "B10") * w(c, "B11")) ? T("Fast! Es fehlt noch die Anzahlung.")
+          : nah(x, (w(c, "B9") + w(c, "B10")) * w(c, "B11")) ? T("Die Anzahlung zahlt sie nur einmal. Lass die Klammer weg.")
+          : nah(x, w(c, "B9") + w(c, "B10")) ? T("Das ist nur eine Rate. Lina zahlt sie jeden Monat.")
+          : T("Rechne alle Raten zusammen. Dazu kommt einmal die Anzahlung.")) },
+      { cell: "B13", q: "Wie viel Euro teurer ist das als bar?", want: mitZellen("B13", (c) => raten(c) - w(c, "B8")),
+        hint: (c, x) => (getippt(c, "B13") ? T(ZELLEN)
+          : nah(x, w(c, "B8") - raten(c)) ? T("Andersherum! Die Raten sind mehr, sie stehen vorn.")
+          : T("Gesucht ist der Unterschied zwischen den Raten und dem Barpreis.")) },
     ],
     done: "🏆 Ben bekommt im 2. Jahr 72 Cent mehr Zinsen als im 1. Jahr. Lina zahlt in Raten 48 € mehr. Weiter mit Teil 2 ↓",
     onDone: () => {
@@ -351,7 +357,7 @@ document.addEventListener("DOMContentLoaded", () => {
       { text: "Uhr: bar 300 €. Oder 12 Raten mit 30 €.", korb: 0, tipp: "Rechne 12 mal 30." },
       { text: "Kamera: bar 500 €. Oder 100 € Anzahlung und 10 Raten mit 45 €.", korb: 0, tipp: "Rechne zuerst 10 mal 45. Dann kommt die Anzahlung dazu." },
       { text: "„Nur 8 € im Monat!“ Die Lampe kostet bar 90 €. Es sind 12 Raten.", korb: 0, tipp: "Rechne 12 mal 8." },
-      { text: "Fahrrad: bar 600 €. Oder 24 Raten mit 25 €. Dazu kommen 30 € Gebühr.", korb: 0, tipp: "24 mal 25 ist 600. Was kommt noch dazu?" },
+      { text: "Fahrrad: bar 600 €. Oder 24 Raten mit 25 €. Dazu kommt einmal eine Gebühr: 30 € extra.", korb: 0, tipp: "24 mal 25 ist 600. Was kommt noch dazu?" },
       { text: "Drucker: bar 240 €. Oder 12 Raten mit 20 €.", korb: 1, tipp: "Rechne 12 mal 20." },
       { text: "Sofa: bar 700 €. Oder 100 € Anzahlung und 20 Raten mit 30 €.", korb: 1, tipp: "Rechne zuerst 20 mal 30. Dann kommt die Anzahlung dazu." },
     ],
@@ -369,11 +375,11 @@ document.addEventListener("DOMContentLoaded", () => {
       options: ["Auch die Zinsen vom letzten Jahr bringen neue Zinsen.", "Die Bank zahlt die Zinsen zweimal aus.", "Der Zinssatz wird jedes Jahr höher."], right: 0,
       why: "Die Zinsen bleiben auf dem Konto. Im nächsten Jahr gibt es darauf auch Zinsen.",
       miss: [null, "Es gibt sie nur einmal. Aber sie bleiben auf dem Konto liegen.", "Der Zinssatz bleibt gleich. Es liegt nur mehr Geld auf dem Konto."] },
-    { q: "In D4 steht das Geld am Ende vom 1. Jahr. Womit startet das 2. Jahr?",
+    { q: "Das 1. Jahr steht in Zeile 4: Anfang in B4, Zinsen in C4, Ende in D4. Niemand hebt Geld ab. Womit startet das 2. Jahr?",
       options: ["<code>=D4</code>", "<code>=B4</code>", "<code>=C4</code>"], right: 0,
       why: "Das neue Jahr startet mit dem alten Ende.",
       miss: [null, "In B4 steht der Anfang vom 1. Jahr. Die Zinsen würden fehlen.", "In C4 stehen nur die Zinsen."] },
-    { q: "Der Zinssatz steht in B1. Du ziehst die Formel nach unten. Welche rechnet dann in jeder Zeile richtig?",
+    { q: "In B1 steht der Zinssatz, in B4 der Anfang vom 1. Jahr. Du ziehst die Formel für die Zinsen nach unten. Welche rechnet dann in jeder Zeile richtig?",
       options: ["<code>=B4*$B$1</code>", "<code>=B4*B1</code>", "<code>=$B$4*$B$1</code>"], right: 0,
       why: "B1 bleibt fest. B4 wandert mit und wird zu B5, B6 und so weiter.",
       miss: [null, "B1 rutscht beim Ziehen weg.", "So bleibt auch B4 fest. Dann sind die Zinsen jedes Jahr gleich."] },
@@ -397,18 +403,18 @@ document.addEventListener("DOMContentLoaded", () => {
       options: ["Eva", "Tim", "beide gleich viel"], right: 0,
       why: "Bei Eva bringen auch die Zinsen neue Zinsen.",
       miss: [null, "Auf dem Konto von Tim liegt immer nur der gleiche Betrag.", "Das stimmt nur im 1. Jahr."] },
-    { q: "Du leihst dir 100 € für 10 % Zinsen im Jahr und zahlst 2 Jahre nichts zurück. Wie viel Schulden hast du dann?",
+    { q: "Du leihst dir 100 € für 10 % Zinsen im Jahr und zahlst 2 Jahre nichts zurück. Die Zinsen kommen jedes Jahr zu den Schulden dazu. Wie viel Schulden hast du dann?",
       options: ["121 €", "120 €", "110 €"], right: 0,
       why: "Nach 1 Jahr sind es 110 €. Im 2. Jahr kommen 10 % von 110 € dazu, also 11 €.",
       miss: [null, "Auch bei Schulden gibt es Zinsen auf Zinsen.", "So viel ist es nach 1 Jahr."] },
-    { q: "Eine Zinstabelle zeigt im 1. Jahr 20 € Zinsen und danach immer 0 €. Was ist passiert?",
-      options: ["Der Zinssatz ist beim Ziehen weggerutscht.", "Die Bank zahlt nur im 1. Jahr.", "Die Spalte ist zu schmal."], right: 0,
+    { q: "Du ziehst die Formel für die Zinsen nach unten. Im 1. Jahr stehen 20 € Zinsen, im 2. Jahr 0 €. Was ist passiert?",
+      options: ["Der Zinssatz ist beim Ziehen weggerutscht.", "Das Geld ist nach dem 1. Jahr weg.", "Die Spalte ist zu schmal."], right: 0,
       why: "Ohne $ rechnet Calc mit der leeren Zelle darunter.",
-      miss: [null, "Schau auf die Formel: Mit welcher Zelle rechnet sie?", "Dann würdest du ### sehen."] },
-    { q: "In der Werbung steht: „Nur 15 € im Monat!“ Was musst du noch wissen, damit du den ganzen Preis kennst?",
-      options: ["Wie viele Monate du zahlst und ob es eine Anzahlung gibt.", "Welche Farbe das Gerät hat.", "Nichts, es kostet 15 €."], right: 0,
-      why: "Erst dann kannst du mit dem Barpreis vergleichen.",
-      miss: [null, "Das ändert den Preis nicht.", "15 € zahlst du jeden Monat."] },
+      miss: [null, "Das Geld liegt noch auf dem Konto. Schau auf die Formel: Mit welcher Zelle rechnet sie?", "Dann würdest du ### sehen."] },
+    { q: "In der Werbung steht: „Nur 15 € im Monat!“ Was musst du noch wissen, damit du ausrechnen kannst, was du zusammen zahlst?",
+      options: ["Wie viele Monate du zahlst und ob es eine Anzahlung gibt.", "Wie viel das Gerät kostet, wenn du es bar bezahlst.", "Nichts mehr. Das Gerät kostet zusammen nur 15 €."], right: 0,
+      why: "Rate mal Monate plus Anzahlung. Danach vergleichst du mit dem Barpreis.",
+      miss: [null, "Den Barpreis brauchst du erst danach, zum Vergleichen.", "15 € zahlst du jeden Monat, nicht nur einmal."] },
   ];
   kurzCheck(document.getElementById("quiz"), fragen, { onDone: () => Register.done("check") });
   Spiel(document.getElementById("spiel1"), { key: "m03", minuten: 5, nachfuellen: "check", after: "ueben", fragen });
