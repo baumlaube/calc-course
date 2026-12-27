@@ -369,6 +369,9 @@ html:not(.mc-touch) .mc-touch-only { display: none !important; }
 /* Arabisch: Seite von rechts nach links – Tabellen, Formeln und Diagramme bleiben links nach rechts wie in Calc */
 [dir="rtl"] .mc, [dir="rtl"] table.mc-grid, [dir="rtl"] table.bild, [dir="rtl"] .ui, [dir="rtl"] .chart-box, [dir="rtl"] code, [dir="rtl"] kbd,
 [dir="rtl"] .compare code, [dir="rtl"] .slider input { direction: ltr; unicode-bidi: isolate; }
+/* Nachgebauter Dialog: Eingaben wie $D$2 oder >= nie umdrehen; ein nur gezeigter (deutscher) Dialog steht ganz von links nach rechts */
+[dir="rtl"] .dlg-a { direction: ltr; text-align: left; }
+[dir="rtl"] .dlg[aria-label] { direction: ltr; text-align: left; }
 [dir="rtl"] .merke ul { padding: 0 20px 0 0; }
 [dir="rtl"] .lang-menu ul { right: auto; left: 0; }
 [dir="rtl"] .choice { text-align: right; }

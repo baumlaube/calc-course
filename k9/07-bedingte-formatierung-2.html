@@ -22,7 +22,7 @@
 <link rel="icon" href="../favicon.ico" sizes="any">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-<link rel="stylesheet" href="../assets/kurs.css?v=048059a538">
+<link rel="stylesheet" href="../assets/kurs.css?v=1587deb06a">
 <link rel="stylesheet" href="../assets/bausteine.css?v=1f42610f18">
 <script src="../assets/i18n.js?v=86a573a20b" data-page="k9-07-bedingte-formatierung-2" data-langs="de,en,uk,ar,ru,tr,fa,ro,sq,pl,vi,fr,es,bs"></script>
 <script src="../assets/kurs.js?v=a328b4052c"></script>
@@ -341,11 +341,11 @@ document.addEventListener("DOMContentLoaded", () => {
         run: async (h) => { h.select("B3"); h.flash(["B3"]); await h.wait(800); } },
       { say: "<strong>Trick ①:</strong> Die strengste Bedingung kommt nach oben. Hier ist es „kleiner als 20%“. Im Dialog anklicken, dann <strong>Nach oben</strong>, dann OK. So wird der Ritter rot.",
         run: async (h) => { fenster(h, zweiHtml(G50, R20, 2)); await h.wait(1800); fenster(h, zweiHtml(R20, G50, 1)); await h.wait(1500); fensterZu(h); Regeln.apply(h.c, akku2, [rotZahl, gelb]); h.flash(["B3"]); await h.wait(600); } },
-      { say: "<strong>Trick ②:</strong> Text färben. Wo ein Schild fehlt, soll es rot werden. Im Dialog steht: gleich · <code>\"fehlt\"</code>. Text braucht Anführungszeichen.",
+      { say: "<strong>Trick ②:</strong> Text färben. Wo ein Schild fehlt, soll die Zelle rot werden. Im Dialog steht: gleich · <code>\"fehlt\"</code>. Text braucht Anführungszeichen.",
         run: async (h) => { h.c.setRange({ c: 3, r: 3 }, { c: 3, r: 5 }); h.flash(kabel); await h.wait(700); fenster(h, einHtml("C3:C5", "gleich", "\"fehlt\"")); await h.wait(2200); fensterZu(h); Regeln.apply(h.c, kabel, fehlt); h.select("C4"); await h.wait(500); } },
       { say: "<strong>Trick ③:</strong> Die Grenze für Rot steht in B1. Unter dieser Zahl braucht die Figur einen Heiltrank. Im Dialog steht dann <code>$B$1</code> statt 20%.",
         run: async (h) => { h.select("B1"); h.flash(["B1"]); await h.wait(900); fenster(h, zweiHtml(RB1, G50)); await h.wait(2200); fensterZu(h); Regeln.apply(h.c, akku2, [rotZelle, gelb]); await h.wait(400); } },
-      { say: "Neue Regel im Game: Heiltrank gibt es schon unter 40 %. Die Hexe hat 35 %. Noch ist sie gelb. Dafür muss man nur B1 ändern.", knopf: "✎ Ändern ▶",
+      { say: "Neue Regel im Game: Heiltrank gibt es schon unter 40 %. Die Hexe hat 35 %. Noch ist sie gelb. Für die neue Regel muss man nur B1 ändern.", knopf: "✎ Ändern ▶",
         run: async (h) => { h.select("B1"); h.mark(["B1", "B4"]); } },
       { say: "In B1 stehen jetzt 40 %. Die Hexe wird auch rot. Ändert sich die Grenze, prüft Calc alle Zellen neu. 🎉",
         run: async (h) => { await h.wait(500); await h.type("B1", "40 %"); Regeln.apply(h.c, akku2, [rotZelle, gelb]); h.flash(["B4"]); await h.wait(600); } },
