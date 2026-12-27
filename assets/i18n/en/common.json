@@ -694,5 +694,6 @@
  "Ein Feld ist noch leer. Trag dort den Wert ein.": "One box is still empty. Type the value there.",
  "Schreib Kommazahlen mit Komma, nicht mit Punkt.": "Write decimal numbers with a comma, not with a point.",
  "Nach unten": "Nach unten (move down)",
- "keine Farbe": "no colour"
+ "keine Farbe": "no colour",
+ "Zuerst muss {} stimmen. Deine Formel rechnet damit weiter.": "First <code>{}</code> must be right. Your formula uses it to go on calculating."
 }
