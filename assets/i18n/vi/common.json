@@ -687,8 +687,11 @@
  "Hier soll eine Zahl herauskommen, aber in der Antwort steht Text. Zahlen, Zellen und Rechnungen schreibst du ohne Anführungszeichen.": "Ở đây kết quả phải là một số, nhưng trong câu trả lời lại có chữ. Số, ô và phép tính thì bạn viết <strong>không có</strong> dấu ngoặc kép.",
  "Deine Frage stimmt. Aber die zwei Antworten sind vertauscht: Zuerst kommt der Dann-Teil (Antwort Ja), danach der Sonst-Teil (Antwort Nein).": "Câu hỏi trong công thức của bạn viết đúng rồi. Nhưng hai câu trả lời bị đổi chỗ: Trước tiên là phần Dann (khi câu trả lời là có), sau đó là phần Sonst (khi câu trả lời là không).",
  "Du hast B2 geändert, B3 zeigt noch die alte Formel. Zieh B2 noch einmal nach unten bis B3!": "Bạn đã thay đổi B2, nhưng B3 vẫn hiện công thức cũ. Hãy kéo B2 xuống dưới một lần nữa, đến B3!",
- "Ein Feld ist noch leer. Trag dort die Zahl ein.": "Còn một ô nhập đang trống. Hãy nhập con số vào đó.",
  "Bei „Vorlage anwenden“ steht noch Akzent. Akzent macht die Zahlen nur fett. Wähl dort die passende Vorlage.": "Ở „Vorlage anwenden“ (áp dụng kiểu mẫu) vẫn còn là <strong>Akzent</strong> (nhấn mạnh). Akzent chỉ làm các con số đậm lên. Hãy chọn kiểu mẫu phù hợp ở đó.",
  "Ansicht → Formel": "Ansicht → Formel (Xem → Công thức)",
- "Akzent": "Akzent (nhấn mạnh)"
+ "Akzent": "Akzent (nhấn mạnh)",
+ "Nach oben": "Nach oben (lên trên)",
+ "Ein Feld ist noch leer. Trag dort den Wert ein.": "Còn một ô nhập đang trống. Hãy nhập giá trị vào đó.",
+ "Schreib Kommazahlen mit Komma, nicht mit Punkt.": "Hãy viết số thập phân bằng dấu phẩy, không dùng dấu chấm.",
+ "Nach unten": "Nach unten (xuống dưới)"
 }

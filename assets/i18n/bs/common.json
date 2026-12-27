@@ -687,8 +687,11 @@
  "Hier soll eine Zahl herauskommen, aber in der Antwort steht Text. Zahlen, Zellen und Rechnungen schreibst du ohne Anführungszeichen.": "Ovdje treba izaći broj, ali u odgovoru stoji tekst. Brojeve, ćelije i račune pišeš <strong>bez</strong> navodnika.",
  "Deine Frage stimmt. Aber die zwei Antworten sind vertauscht: Zuerst kommt der Dann-Teil (Antwort Ja), danach der Sonst-Teil (Antwort Nein).": "Pitanje u tvojoj formuli je dobro napisano. Ali dva odgovora su zamijenjena: Prvo dolazi dio Dann (ako je odgovor da), a poslije dio Sonst (ako je odgovor ne).",
  "Du hast B2 geändert, B3 zeigt noch die alte Formel. Zieh B2 noch einmal nach unten bis B3!": "Promijenio/la si B2, a B3 još pokazuje staru formulu. Povuci B2 još jednom nadolje do B3!",
- "Ein Feld ist noch leer. Trag dort die Zahl ein.": "Jedno polje je još prazno. Upiši tamo broj.",
  "Bei „Vorlage anwenden“ steht noch Akzent. Akzent macht die Zahlen nur fett. Wähl dort die passende Vorlage.": "Kod „Vorlage anwenden“ (primijeni stil) još stoji <strong>Akzent</strong> (isticanje). Akzent samo podeblja brojeve. Izaberi tamo odgovarajući stil.",
  "Ansicht → Formel": "Ansicht → Formel (Prikaz → Formula)",
- "Akzent": "Akzent (isticanje)"
+ "Akzent": "Akzent (isticanje)",
+ "Nach oben": "Nach oben (prema gore)",
+ "Ein Feld ist noch leer. Trag dort den Wert ein.": "Jedno polje je još prazno. Upiši tamo vrijednost.",
+ "Schreib Kommazahlen mit Komma, nicht mit Punkt.": "Decimalne brojeve piši sa zarezom, ne sa tačkom.",
+ "Nach unten": "Nach unten (prema dolje)"
 }

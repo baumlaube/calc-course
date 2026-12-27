@@ -687,8 +687,11 @@
  "Hier soll eine Zahl herauskommen, aber in der Antwort steht Text. Zahlen, Zellen und Rechnungen schreibst du ohne Anführungszeichen.": "Aici trebuie să iasă un număr, dar în răspuns e text. Numerele, celulele și calculele le scrii <strong>fără</strong> ghilimele.",
  "Deine Frage stimmt. Aber die zwei Antworten sind vertauscht: Zuerst kommt der Dann-Teil (Antwort Ja), danach der Sonst-Teil (Antwort Nein).": "Întrebarea din formula ta e corectă. Dar cele două răspunsuri sunt inversate: întâi vine partea Dann (răspunsul da), apoi partea Sonst (răspunsul nu).",
  "Du hast B2 geändert, B3 zeigt noch die alte Formel. Zieh B2 noch einmal nach unten bis B3!": "Ai schimbat B2, dar B3 arată încă formula veche. Trage B2 încă o dată în jos până la B3!",
- "Ein Feld ist noch leer. Trag dort die Zahl ein.": "Un câmp e încă gol. Scrie acolo numărul.",
  "Bei „Vorlage anwenden“ steht noch Akzent. Akzent macht die Zahlen nur fett. Wähl dort die passende Vorlage.": "La „Vorlage anwenden” (aplică stilul) scrie încă <strong>Akzent</strong> (evidențiere). Akzent doar îngroașă numerele. Alege acolo stilul potrivit.",
  "Ansicht → Formel": "Ansicht → Formel (Vizualizare → Formulă)",
- "Akzent": "Akzent (evidențiere)"
+ "Akzent": "Akzent (evidențiere)",
+ "Nach oben": "Nach oben (mută în sus)",
+ "Ein Feld ist noch leer. Trag dort den Wert ein.": "Un câmp e încă gol. Scrie acolo valoarea.",
+ "Schreib Kommazahlen mit Komma, nicht mit Punkt.": "Scrie numerele zecimale cu virgulă, nu cu punct.",
+ "Nach unten": "Nach unten (mută în jos)"
 }

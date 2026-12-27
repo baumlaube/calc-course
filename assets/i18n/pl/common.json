@@ -687,8 +687,11 @@
  "Hier soll eine Zahl herauskommen, aber in der Antwort steht Text. Zahlen, Zellen und Rechnungen schreibst du ohne Anführungszeichen.": "Tu ma wyjść liczba, ale w odpowiedzi jest tekst. Liczby, komórki i obliczenia pisz <strong>bez</strong> cudzysłowu.",
  "Deine Frage stimmt. Aber die zwei Antworten sind vertauscht: Zuerst kommt der Dann-Teil (Antwort Ja), danach der Sonst-Teil (Antwort Nein).": "Pytanie w twojej formule jest poprawne. Ale dwie odpowiedzi są zamienione miejscami: najpierw jest część Dann (odpowiedź „tak”), potem część Sonst (odpowiedź „nie”).",
  "Du hast B2 geändert, B3 zeigt noch die alte Formel. Zieh B2 noch einmal nach unten bis B3!": "B2 jest zmienione, a B3 pokazuje jeszcze starą formułę. Przeciągnij B2 jeszcze raz w dół do B3!",
- "Ein Feld ist noch leer. Trag dort die Zahl ein.": "Jedno pole jest jeszcze puste. Wpisz tam liczbę.",
  "Bei „Vorlage anwenden“ steht noch Akzent. Akzent macht die Zahlen nur fett. Wähl dort die passende Vorlage.": "Przy „Vorlage anwenden“ (zastosuj styl) jest jeszcze <strong>Akzent</strong> (akcent). Akzent tylko pogrubia liczby. Wybierz tam odpowiedni styl.",
  "Ansicht → Formel": "Ansicht → Formel (Widok → Formuła)",
- "Akzent": "Akzent (akcent)"
+ "Akzent": "Akzent (akcent)",
+ "Nach oben": "Nach oben (przesuń w górę)",
+ "Ein Feld ist noch leer. Trag dort den Wert ein.": "Jedno pole jest jeszcze puste. Wpisz tam wartość.",
+ "Schreib Kommazahlen mit Komma, nicht mit Punkt.": "Liczby dziesiętne pisz z przecinkiem, nie z kropką.",
+ "Nach unten": "Nach unten (przesuń w dół)"
 }

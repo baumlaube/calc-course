@@ -687,8 +687,11 @@
  "Hier soll eine Zahl herauskommen, aber in der Antwort steht Text. Zahlen, Zellen und Rechnungen schreibst du ohne Anführungszeichen.": "Burada bir sayı çıkmalı, ama cevapta metin var. Sayıları, hücreleri ve hesapları tırnak <strong>olmadan</strong> yaz.",
  "Deine Frage stimmt. Aber die zwei Antworten sind vertauscht: Zuerst kommt der Dann-Teil (Antwort Ja), danach der Sonst-Teil (Antwort Nein).": "Formülündeki soru doğru yazılmış. Ama iki cevap yer değiştirmiş: Önce Dann kısmı gelir (cevap evet), sonra Sonst kısmı (cevap hayır).",
  "Du hast B2 geändert, B3 zeigt noch die alte Formel. Zieh B2 noch einmal nach unten bis B3!": "B2'yi değiştirdin, B3 hâlâ eski formülü gösteriyor. B2'yi bir kez daha B3'e kadar aşağı çek!",
- "Ein Feld ist noch leer. Trag dort die Zahl ein.": "Bir kutu hâlâ boş. Oraya sayıyı yaz.",
  "Bei „Vorlage anwenden“ steht noch Akzent. Akzent macht die Zahlen nur fett. Wähl dort die passende Vorlage.": "„Vorlage anwenden“ (stil uygula) kısmında hâlâ <strong>Akzent</strong> (vurgu) yazıyor. Akzent sayıları sadece kalın yapar. Orada uygun stili seç.",
  "Ansicht → Formel": "Ansicht → Formel (Görünüm → Formül)",
- "Akzent": "Akzent (vurgu)"
+ "Akzent": "Akzent (vurgu)",
+ "Nach oben": "Nach oben (yukarı taşı)",
+ "Ein Feld ist noch leer. Trag dort den Wert ein.": "Bir kutu hâlâ boş. Oraya değeri yaz.",
+ "Schreib Kommazahlen mit Komma, nicht mit Punkt.": "Ondalık sayıları noktayla değil, virgülle yaz.",
+ "Nach unten": "Nach unten (aşağı taşı)"
 }

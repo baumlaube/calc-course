@@ -687,8 +687,11 @@
  "Hier soll eine Zahl herauskommen, aber in der Antwort steht Text. Zahlen, Zellen und Rechnungen schreibst du ohne Anführungszeichen.": "Тут має вийти число, але у відповіді стоїть текст. Числа, клітинки й обчислення пиши <strong>без</strong> лапок.",
  "Deine Frage stimmt. Aber die zwei Antworten sind vertauscht: Zuerst kommt der Dann-Teil (Antwort Ja), danach der Sonst-Teil (Antwort Nein).": "Запитання у твоїй формулі правильне. Але дві відповіді переставлені місцями: спочатку йде частина Dann (відповідь «так»), потім частина Sonst (відповідь «ні»).",
  "Du hast B2 geändert, B3 zeigt noch die alte Formel. Zieh B2 noch einmal nach unten bis B3!": "Ти змінив B2, а B3 ще показує стару формулу. Протягни B2 вниз до B3 ще раз!",
- "Ein Feld ist noch leer. Trag dort die Zahl ein.": "Одне поле ще порожнє. Впиши туди число.",
  "Bei „Vorlage anwenden“ steht noch Akzent. Akzent macht die Zahlen nur fett. Wähl dort die passende Vorlage.": "У „Vorlage anwenden“ (застосувати стиль) ще стоїть <strong>Akzent</strong> (акцент). Akzent робить числа лише жирними. Вибери там потрібний стиль.",
  "Ansicht → Formel": "Ansicht → Formel (Вигляд → Формула)",
- "Akzent": "Akzent (акцент)"
+ "Akzent": "Akzent (акцент)",
+ "Nach oben": "Nach oben (перемістити вгору)",
+ "Ein Feld ist noch leer. Trag dort den Wert ein.": "Одне поле ще порожнє. Впиши туди значення.",
+ "Schreib Kommazahlen mit Komma, nicht mit Punkt.": "Пиши десяткові числа з комою, а не з крапкою.",
+ "Nach unten": "Nach unten (перемістити вниз)"
 }

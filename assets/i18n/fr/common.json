@@ -687,8 +687,11 @@
  "Hier soll eine Zahl herauskommen, aber in der Antwort steht Text. Zahlen, Zellen und Rechnungen schreibst du ohne Anführungszeichen.": "Ici, le résultat doit être un nombre, mais la réponse contient du texte. Écris les nombres, les cellules et les calculs <strong>sans</strong> guillemets.",
  "Deine Frage stimmt. Aber die zwei Antworten sind vertauscht: Zuerst kommt der Dann-Teil (Antwort Ja), danach der Sonst-Teil (Antwort Nein).": "La question dans ta formule est bien écrite. Mais les deux réponses sont inversées : d'abord vient la partie Dann (si la réponse est oui), ensuite la partie Sonst (si la réponse est non).",
  "Du hast B2 geändert, B3 zeigt noch die alte Formel. Zieh B2 noch einmal nach unten bis B3!": "Tu as modifié B2, mais B3 affiche encore l'ancienne formule. Tire B2 encore une fois vers le bas jusqu'à B3 !",
- "Ein Feld ist noch leer. Trag dort die Zahl ein.": "Un champ est encore vide. Écris le nombre dedans.",
  "Bei „Vorlage anwenden“ steht noch Akzent. Akzent macht die Zahlen nur fett. Wähl dort die passende Vorlage.": "Dans „Vorlage anwenden“ (appliquer le style), il y a encore <strong>Akzent</strong> (mise en évidence). Akzent met seulement les nombres en gras. Choisis là le style qui convient.",
  "Ansicht → Formel": "Ansicht → Formel (Affichage → Formule)",
- "Akzent": "Akzent (mise en évidence)"
+ "Akzent": "Akzent (mise en évidence)",
+ "Nach oben": "Nach oben (monter)",
+ "Ein Feld ist noch leer. Trag dort den Wert ein.": "Un champ est encore vide. Écris la valeur dedans.",
+ "Schreib Kommazahlen mit Komma, nicht mit Punkt.": "Écris les nombres décimaux avec une virgule, pas avec un point.",
+ "Nach unten": "Nach unten (descendre)"
 }

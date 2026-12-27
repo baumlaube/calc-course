@@ -687,8 +687,11 @@
  "Hier soll eine Zahl herauskommen, aber in der Antwort steht Text. Zahlen, Zellen und Rechnungen schreibst du ohne Anführungszeichen.": "A number should come out here, but the answer contains text. Write numbers, cells and calculations <strong>without</strong> quotation marks.",
  "Deine Frage stimmt. Aber die zwei Antworten sind vertauscht: Zuerst kommt der Dann-Teil (Antwort Ja), danach der Sonst-Teil (Antwort Nein).": "The question in your formula is correct. But the two answers are swapped: First comes the Dann part (answer yes), then the Sonst part (answer no).",
  "Du hast B2 geändert, B3 zeigt noch die alte Formel. Zieh B2 noch einmal nach unten bis B3!": "You changed B2, but B3 still shows the old formula. Drag B2 down to B3 again!",
- "Ein Feld ist noch leer. Trag dort die Zahl ein.": "One box is still empty. Type the number there.",
  "Bei „Vorlage anwenden“ steht noch Akzent. Akzent macht die Zahlen nur fett. Wähl dort die passende Vorlage.": "At „Vorlage anwenden“ (apply style) it still says <strong>Akzent</strong> (accent). Akzent only makes the numbers bold. Choose the right style there.",
  "Ansicht → Formel": "Ansicht → Formel (View → Formula)",
- "Akzent": "Akzent (accent)"
+ "Akzent": "Akzent (accent)",
+ "Nach oben": "Nach oben (move up)",
+ "Ein Feld ist noch leer. Trag dort den Wert ein.": "One box is still empty. Type the value there.",
+ "Schreib Kommazahlen mit Komma, nicht mit Punkt.": "Write decimal numbers with a comma, not with a point.",
+ "Nach unten": "Nach unten (move down)"
 }

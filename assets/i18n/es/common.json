@@ -687,8 +687,11 @@
  "Hier soll eine Zahl herauskommen, aber in der Antwort steht Text. Zahlen, Zellen und Rechnungen schreibst du ohne Anführungszeichen.": "Aquí debe salir un número, pero en la respuesta hay texto. Escribe los números, las celdas y los cálculos <strong>sin</strong> comillas.",
  "Deine Frage stimmt. Aber die zwei Antworten sind vertauscht: Zuerst kommt der Dann-Teil (Antwort Ja), danach der Sonst-Teil (Antwort Nein).": "La pregunta de tu fórmula está bien escrita. Pero las dos respuestas están cambiadas: primero viene la parte Dann (si la respuesta es sí), después la parte Sonst (si la respuesta es no).",
  "Du hast B2 geändert, B3 zeigt noch die alte Formel. Zieh B2 noch einmal nach unten bis B3!": "Has cambiado B2, pero B3 todavía muestra la fórmula antigua. ¡Arrastra B2 otra vez hacia abajo hasta B3!",
- "Ein Feld ist noch leer. Trag dort die Zahl ein.": "Un campo todavía está vacío. Escribe ahí el número.",
  "Bei „Vorlage anwenden“ steht noch Akzent. Akzent macht die Zahlen nur fett. Wähl dort die passende Vorlage.": "En „Vorlage anwenden“ (aplicar estilo) todavía pone <strong>Akzent</strong> (énfasis). Akzent solo pone los números en negrita. Elige ahí el estilo adecuado.",
  "Ansicht → Formel": "Ansicht → Formel (Ver → Fórmula)",
- "Akzent": "Akzent (énfasis)"
+ "Akzent": "Akzent (énfasis)",
+ "Nach oben": "Nach oben (subir)",
+ "Ein Feld ist noch leer. Trag dort den Wert ein.": "Un campo todavía está vacío. Escribe ahí el valor.",
+ "Schreib Kommazahlen mit Komma, nicht mit Punkt.": "Escribe los decimales con coma, no con punto.",
+ "Nach unten": "Nach unten (bajar)"
 }
