@@ -397,7 +397,7 @@ document.addEventListener("DOMContentLoaded", () => {
     { q: "Bedingung 1: kleiner als 30 → gelb. Bedingung 2: kleiner als 10 → rot. Welche Farbe bekommt eine Zelle mit 5?",
       options: ["gelb", "rot", "keine Farbe"], right: 0,
       why: "Die erste passende Bedingung gewinnt. Darum gehört die strengste nach oben.",
-      miss: [null, "5 passt zu beiden. Aber Bedingung 1 kommt zuerst und gewinnt.", "5 ist kleiner als 30. Also passt eine Bedingung."] },
+      miss: [null, "5 passt zu beiden. Aber Bedingung 1 kommt zuerst und gewinnt.", "5 ist kleiner als 30. Also passt mindestens eine Bedingung."] },
   ];
 
   /* ---------- ★ · Minispiel als Belohnung ---------- */
@@ -406,11 +406,11 @@ document.addEventListener("DOMContentLoaded", () => {
     { q: "Eine Zelle zeigt <code>###</code>. Was hilft?",
       options: ["Die Spalte breiter machen.", "Die Formel löschen.", "Durch 0 teilen."], right: 0,
       why: "### heißt: Die Zahl passt nicht in die Spalte.",
-      miss: [null, "Die Formel ist richtig. Nur der Platz fehlt.", "Durch 0 teilen macht einen neuen Fehler: <code>#DIV/0!</code>."] },
+      miss: [null, "Die Formel ist richtig. Nur die Spalte ist zu schmal.", "Durch 0 teilen macht einen neuen Fehler: <code>#DIV/0!</code>."] },
     { q: "In B5 steht der alte Preis 60 €, in C5 der Rabatt 9 €. Welche Formel berechnet den neuen Preis?",
       options: ["<code>=B5-C5</code>", "<code>=C5-B5</code>", "<code>=B5*C5</code>"], right: 0,
       why: "Alter Preis minus Rabatt: 60 € − 9 € = 51 €.",
-      miss: [null, "Hier ist die Reihenfolge vertauscht. Das gibt −51 €.", "Mal brauchst du für den Rabatt in €. Der steht hier schon in C5."] },
+      miss: [null, "Hier ist die Reihenfolge vertauscht. Das gibt −51 €.", "Malnehmen brauchst du für den Rabatt in €. Der steht hier schon in C5."] },
     { q: "In B5 steht 12, in B1 auch 12. Was zeigt <code>=WENN(B5&gt;=$B$1;\"ja\";\"nein\")</code>?",
       options: ["ja", "nein", "<code>#NAME?</code>"], right: 0,
       why: "&gt;= heißt größer oder gleich. 12 ist gleich 12.",
