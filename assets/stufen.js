@@ -138,6 +138,10 @@
         ],
       });
       calc.on(check);
+      // „Nächste Stufe →“ wird erst kräftig, wenn die Stufe gelöst ist
+      const kn = el.querySelectorAll(".mc-actions .btn"), weiter = i < levels.length - 1 ? kn[kn.length - 2] : null;
+      const zeigeWeiter = () => { if (weiter) weiter.classList.toggle("secondary", !solved); };
+      calc.on(zeigeWeiter); zeigeWeiter();
       calc.on((c) => mem.set({ i, b2: c.getRaw("B2"), b3: c.getRaw("B3") }));
       mem.set({ i, b2: "", b3: "" });
       check(calc, "start");
