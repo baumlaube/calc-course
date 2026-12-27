@@ -26,8 +26,8 @@
 <link rel="stylesheet" href="../assets/bausteine.css?v=1f42610f18">
 <script src="../assets/i18n.js?v=86a573a20b" data-page="mathe-01-flaechen" data-langs="de,en,uk,ar,ru,tr,fa,ro,sq,pl,vi,fr,es,bs"></script>
 <script src="../assets/kurs.js?v=a328b4052c"></script>
-<script src="../assets/minicalc.js?v=9fd3e8f4d0" defer></script>
-<script src="../assets/fragen.js?v=d54b70038b" defer></script>
+<script src="../assets/minicalc.js?v=debce5a98d" defer></script>
+<script src="../assets/fragen.js?v=040a9a01d3" defer></script>
 <script src="../assets/wdh.js?v=27e5acf105" defer></script>
 <script src="../assets/bausteine.js?v=0591025c46" defer></script>
 <script src="../assets/register.js?v=a024714ac2" defer></script>
@@ -72,10 +72,10 @@
     <table class="plain">
       <tbody>
         <tr><th class="wort" lang="de">PRODUKT</th><td>nimmt alle Zahlen in einem Bereich mal</td></tr>
-        <tr><th class="wort" lang="de">RUNDEN</th><td>rundet wie in Mathe: 2,3 wird 2 und 2,7 wird 3</td></tr>
-        <tr><th class="wort" lang="de">AUFRUNDEN</th><td>rundet immer nach oben: 2,3 wird 3</td></tr>
-        <tr><th class="wort" lang="de">ABRUNDEN</th><td>rundet immer nach unten: 2,7 wird 2</td></tr>
-        <tr><th class="wort" lang="de">die Fläche</th><td>So groß ist etwas von oben oder von vorn. Man misst sie in m² (Quadratmeter).</td></tr>
+        <tr><th class="wort" lang="de">RUNDEN</th><td>rundet wie in Mathe: 6,2 wird 6 und 6,8 wird 7</td></tr>
+        <tr><th class="wort" lang="de">AUFRUNDEN</th><td>rundet immer nach oben: 6,2 wird 7</td></tr>
+        <tr><th class="wort" lang="de">ABRUNDEN</th><td>rundet immer nach unten: 6,8 wird 6</td></tr>
+        <tr><th class="wort" lang="de">die Fläche</th><td>So groß ist ein Boden oder eine Wand. Man misst sie in m² (Quadratmeter).</td></tr>
         <tr><th class="wort" lang="de">zerlegen</th><td>eine Figur in einfache Teile teilen, z. B. in Rechtecke</td></tr>
         <tr><th class="wort" lang="de">der Verschnitt</th><td>Reste, die beim Zuschneiden übrig bleiben</td></tr>
       </tbody>
@@ -110,15 +110,15 @@
   <section class="card" id="erklaerung" data-tab="So geht's" data-wait>
     <h2><span class="step-no">3</span> Ein Zimmer streichen <span class="chip">10 Min</span></h2>
     <div id="anim1"></div>
-    <div class="rule"><code>=PRODUKT(B2:D2)</code> nimmt alle Zahlen von B2 bis D2 mal.<br>Muss es reichen? Dann <code>=AUFRUNDEN(E8;0)</code></div>
+    <div class="rule"><code>=PRODUKT(B2:D2)</code> nimmt alle Zahlen von B2 bis D2 mal.<br>Muss die Farbe reichen? Dann <code>=AUFRUNDEN(E8;0)</code></div>
     <h3 class="sub">Dreimal runden</h3>
     <div class="tbl-scroll">
       <table class="plain">
         <thead><tr><th>Formel</th><th>E8 ist 2,43. Es wird:</th><th>Dafür ist es gut</th></tr></thead>
         <tbody>
           <tr><td><code>=AUFRUNDEN(E8;0)</code></td><td><strong>3</strong></td><td>Es muss reichen: Eimer, Pakete, Busse</td></tr>
-          <tr><td><code>=ABRUNDEN(E8;0)</code></td><td><strong>2</strong></td><td>Nur Ganzes zählt: Wie viele Bretter bekomme ich aus der Latte?</td></tr>
-          <tr><td><code>=RUNDEN(E8;0)</code></td><td><strong>2</strong></td><td>Möglichst genau: Preise und Messwerte</td></tr>
+          <tr><td><code>=ABRUNDEN(E8;0)</code></td><td><strong>2</strong></td><td>Nur ganze Stücke zählen: Wie viele Stücke kann ich von einer Latte absägen?</td></tr>
+          <tr><td><code>=RUNDEN(E8;0)</code></td><td><strong>2</strong></td><td>Nur ungefähr: „Das sind rund 2 Eimer.“</td></tr>
           <tr><td><code>=RUNDEN(E8;1)</code></td><td><strong>2,4</strong></td><td>Die 1 heißt: eine Stelle nach dem Komma</td></tr>
         </tbody>
       </table>
@@ -128,9 +128,9 @@
       <table class="plain">
         <thead><tr><th>Das siehst du</th><th>Das ist passiert</th><th>So wird es richtig</th></tr></thead>
         <tbody>
-          <tr><td>✘ zu wenig Eimer</td><td>RUNDEN hat 2,43 auf 2 gerundet. Dann bleibt ein Stück Wand ohne Farbe.</td><td><code>=AUFRUNDEN(E8;0)</code></td></tr>
+          <tr><td>✘ zu wenig Eimer</td><td>RUNDEN hat 2,43 auf 2 gerundet. Dann bleibt ein Stück Wand ohne Farbe.</td><td>Nimm AUFRUNDEN.</td></tr>
           <tr><td>✘ zu viel Fläche</td><td>Fenster und Tür sind dazugezählt. Sie bekommen aber keine Farbe.</td><td>Zieh sie ab: Wände minus Fenster minus Tür.</td></tr>
-          <tr><td>✘ Die Zelle zeigt 2, aber die Kosten passen nicht zu 2 Eimern.</td><td>Du hast nur die Kommastellen ausgeblendet. Calc rechnet weiter mit 2,43.</td><td>Runde mit einer Formel. Dann rechnet Calc auch mit der ganzen Zahl.</td></tr>
+          <tr><td>✘ Die Zelle zeigt 2, aber Calc rechnet mit 2,43 weiter.</td><td>Du hast die Zahl nicht gerundet, nur die Stellen nach dem Komma ausgeblendet.</td><td>Runde mit einer Formel. Dann rechnet Calc auch mit der ganzen Zahl.</td></tr>
         </tbody>
       </table>
     </div>
@@ -149,10 +149,10 @@
     <h2><span class="step-no">4</span> Training <span class="chip">10 Min</span></h2>
     <h3 class="sub">Teil 1: Die Wand mit dem spitzen Dach</h3>
     <p class="lead">🏠 Die Wand der Werkstatt bekommt Farbe. Für so eine Figur gibt es keine fertige Formel. Zerlege sie: unten ein Rechteck, oben ein Dreieck. Das Tor wird nicht gestrichen.</p>
-    <svg class="figur" viewBox="0 0 330 205" role="img" aria-label="Hauswand: unten ein Rechteck, 8 m breit und 3 m hoch. Darüber ein Dreieck, 8 m breit und 2 m hoch. Unten in der Mitte ist ein Tor.">
-      <path d="M60 85 160 35 260 85z" class="f2"/><rect x="60" y="85" width="200" height="75" class="f1"/><rect x="125" y="108" width="70" height="52" class="f0"/>
-      <path d="M160 37v46M60 178h200M60 173v10M260 173v10M280 85v75M275 85h10M275 160h10M280 35v50M275 35h10" class="m"/>
-      <text x="160" y="198" text-anchor="middle">8 m</text><text x="290" y="128">3 m</text><text x="290" y="65">2 m</text>
+    <svg class="figur" viewBox="0 0 330 217" role="img" aria-label="Hauswand: unten ein Rechteck, 8 m breit und 3 m hoch. Darüber ein Dreieck, 8 m breit und 2,5 m hoch. Unten in der Mitte ist ein Tor.">
+      <path d="M60 97 160 35 260 97z" class="f2"/><rect x="60" y="97" width="200" height="75" class="f1"/><rect x="120" y="102" width="80" height="70" class="f0"/>
+      <path d="M160 37v58M60 190h200M60 185v10M260 185v10M280 97v75M275 97h10M275 172h10M280 35v62M275 35h10" class="m"/>
+      <text x="160" y="142" text-anchor="middle">Tor</text><text x="160" y="210" text-anchor="middle">8 m</text><text x="290" y="140">3 m</text><text x="290" y="71">2,5 m</text>
     </svg>
     <p class="note">Rechteck: Breite mal Höhe. Dreieck: Breite mal Höhe, dann geteilt durch 2.</p>
     <div id="calc2"></div>
@@ -238,7 +238,7 @@
       <li><code>=PRODUKT(B2:D2)</code> nimmt alle Zahlen im Bereich mal.</li>
       <li>Schwierige Figuren zerlegst du in einfache Teile. Löcher wie Fenster ziehst du ab.</li>
       <li><code>=AUFRUNDEN(2,43;0)</code> ergibt 3. So rundest du, wenn es reichen muss, z. B. bei Eimern oder Paketen.</li>
-      <li><code>=ABRUNDEN(2,43;0)</code> ergibt 2. So rundest du, wenn nur ganze Stücke zählen.</li>
+      <li><code>=ABRUNDEN(2,43;0)</code> ergibt 2. So rundest du, wenn nur fertige Stücke zählen, z. B. Stücke aus einer Latte.</li>
       <li>Die Zahl nach dem Semikolon sagt, wie viele Stellen nach dem Komma bleiben.</li>
     </ul>
     <div class="btn-row"><button class="btn secondary" type="button" onclick="window.print()">🖨 Merke drucken</button></div>
@@ -283,8 +283,8 @@ document.addEventListener("DOMContentLoaded", () => {
     calc: { cols: 5, rows: 9, decimal: "comma", select: "E2",
       cells: { A1: "Fläche", B1: "Länge", C1: "Höhe", D1: "Stück", E1: "m²", A2: "Wand 1", B2: 4.5, C2: 2.5, D2: 2, A3: "Wand 2", B3: 3.5, C3: 2.5, D3: 2,
         A4: "Fenster", B4: 1.5, C4: 1.2, D4: 1, A5: "Tür", B5: 0.9, C5: 2, D5: 1, A6: "streichen", A7: "1 Eimer", E7: 15, A8: "genau", A9: "im Laden" },
-      styles: { A1: "head", B1: "head", C1: "head", D1: "head", E1: "head", A6: "label", A7: "label", A8: "label", A9: "label", E7: "fix" } },
-    intro: "Ein Zimmer hat vier Wände. Immer zwei sind gleich groß. Dazu kommen ein Fenster und eine Tür. Alle Maße sind in Metern. Wie viele Eimer Farbe braucht man? Klick auf Start.",
+      styles: { A1: "head", B1: "head", C1: "head", D1: "head", E1: "head", A6: "label", A7: "label", A8: "label", A9: "label", E7: "fix" }, formats: { E8: "dec2" } },
+    intro: "Ein Zimmer hat vier Wände. Immer zwei sind gleich groß. In den Wänden sind ein Fenster und eine Tür. Alle Maße sind in Metern. Wie viele Eimer Farbe braucht man? Klick auf Start.",
     steps: [
       { say: "Zuerst Wand 1: <strong>Länge mal Höhe mal Stück</strong>. Es gibt zwei solche Wände.",
         run: async (h) => { h.mark(["B2", "C2", "D2"]); await h.wait(500); } },
@@ -298,7 +298,7 @@ document.addEventListener("DOMContentLoaded", () => {
         run: async (h) => { h.mark(["E4", "E5"]); await h.wait(500); } },
       { say: "<strong>Wände plus, Fenster und Tür minus:</strong> <code>=E2+E3-E4-E5</code>. Es bleiben 36,4 m².",
         run: async (h) => { await h.type("E6", "=E2+E3-E4-E5"); h.mark(["E6"]); } },
-      { say: "Ein Eimer reicht für 15 m². Das steht in E7. Also teilt man: <code>=E6/E7</code>. Calc zeigt 2,426667. Das sind rund 2,43 Eimer.",
+      { say: "Ein Eimer reicht für 15 m². Das steht in E7. Also teilt man: <code>=E6/E7</code>. Das sind rund 2,43 Eimer.",
         run: async (h) => { await h.type("E8", "=E6/E7"); h.mark(["E7", "E8"]); } },
       { say: "Im Laden gibt es nur ganze Eimer. Mit <strong>RUNDEN</strong> kommt 2 heraus. 2 Eimer reichen aber nur für 30 m². Es fehlt Farbe!", knopf: "✎ Reparieren ▶",
         run: async (h) => { await h.type("E9", "=RUNDEN(E8;0)"); h.mark(["E9"]); } },
@@ -321,10 +321,13 @@ document.addEventListener("DOMContentLoaded", () => {
   const nah = (a, b) => typeof a === "number" && Math.abs(a - b) < 0.005;
   const rechteck = (c) => w(c, "B1") * w(c, "B2"), dreieck = (c) => w(c, "B1") * w(c, "B3") / 2;
   const farbe = (c) => rechteck(c) + dreieck(c) - w(c, "B4");
-  const mitZellen = (cell, erlaubt, wert) => (c) => (getippt(c, cell, erlaubt) ? NaN : wert(c));
+  // Mit anderen Maßen nachrechnen: Falsche Zellen treffen das Ergebnis sonst manchmal zufällig
+  const ANDERS = { B1: 7, B2: 4, B3: 3, B4: 5, B5: 4 }, anders = { get: (a) => ANDERS[a] };
+  const mitZellen = (cell, erlaubt, wert) => (c) => (getippt(c, cell, erlaubt) || Math.abs(Wdh.probe(c, ANDERS, cell) - wert(anders)) > 0.005 ? NaN : wert(c));
+  const eimer = (c) => Math.ceil(farbe(c) / w(c, "B5") - 1e-9);
   Fragen(document.getElementById("calc2"), document.getElementById("fb2"), {
     cols: 2, rows: 10, select: "B7",
-    cells: { A1: "Breite", B1: 8, A2: "Höhe Rechteck", B2: 3, A3: "Höhe Dreieck", B3: 2, A4: "Tor (m²)", B4: 9, A5: "1 Eimer für", B5: 10,
+    cells: { A1: "Breite", B1: 8, A2: "Höhe Rechteck", B2: 3, A3: "Höhe Dreieck", B3: 2.5, A4: "Tor (m²)", B4: 9, A5: "1 Eimer für (m²)", B5: 6,
       A7: "Rechteck", A8: "Dreieck", A9: "streichen", A10: "Eimer" },
     styles: { A1: "label", A2: "label", A3: "label", A4: "label", A5: "label", A7: "label", A8: "label", A9: "label", A10: "label",
       B1: "fix", B2: "fix", B3: "fix", B4: "fix", B5: "fix" },
@@ -342,16 +345,16 @@ document.addEventListener("DOMContentLoaded", () => {
           : nah(x, farbe(c) + w(c, "B4")) ? T("Das Tor ist noch dabei. Zieh B4 ab.")
           : nah(x, farbe(c) + 2 * w(c, "B4")) ? T("Das Tor bekommt keine Farbe. Du brauchst minus statt plus.")
           : T("Rechteck plus Dreieck minus Tor.")) },
-      { cell: "B10", q: "Wie viele Eimer muss man kaufen?", fn: /(AUFRUNDEN|ROUNDUP)\(/, fnName: "AUFRUNDEN",
-        // auch mit einem größeren Eimer testen: Falsche Zellen ergeben sonst zufällig auch 3
-        want: mitZellen("B10", /;0\)|\)$/, (c) => (Wdh.probe(c, { B5: 20 }, "B10") === Math.ceil(farbe(c) / 20 - 1e-9) ? Math.ceil(farbe(c) / w(c, "B5") - 1e-9) : NaN)),
+      { cell: "B10", q: "Wie viele Eimer muss man kaufen?", fn: /(RUNDEN|ROUND|ROUNDUP|ROUNDDOWN)\(/, fnName: "AUFRUNDEN",
+        want: (c) => (/(AUFRUNDEN|ROUNDUP)\(/i.test(c.getRaw("B10")) ? mitZellen("B10", /;0\)|\)$/, eimer)(c) : NaN),
         fehler: (c, code) => (code === "#NAME?" ? T("#NAME? heißt: Calc kennt ein Wort nicht. Schreib genau AUFRUNDEN.") : null),
-        hint: (c, x) => (/;[1-9]\d*\)$/.test(c.getRaw("B10").replace(/\s/g, "")) ? T("Du brauchst ganze Eimer. Am Ende steht <code>;0</code>")
+        hint: (c, x) => (!/(AUFRUNDEN|ROUNDUP)\(/i.test(c.getRaw("B10")) ? (x * w(c, "B5") < farbe(c) ? T("So reicht die Farbe nicht. Welche Funktion rundet immer nach oben?") : T("Nimm die Funktion <strong>AUFRUNDEN</strong>."))
+          : /;[1-9]\d*\)$/.test(c.getRaw("B10").replace(/\s/g, "")) ? T("Du brauchst ganze Eimer. Am Ende steht <code>;0</code>")
           : nah(x, Math.ceil(w(c, "B5") / farbe(c))) ? T("Andersherum teilen: zuerst die Fläche, dann der Eimer.")
           : getippt(c, "B10", /;0\)|\)$/) ? T(ZELLEN)
-          : T("Teile die Fläche durch das, was ein Eimer schafft: <code>=AUFRUNDEN(B9/B5;0)</code>")) },
+          : T("Teile die Fläche zum Streichen durch das, was ein Eimer schafft. Das Teilen steht in der Klammer von AUFRUNDEN, am Ende <code>;0</code>")) },
     ],
-    done: "🏆 Die Wand ist fertig geplant: 23 m² und 3 Eimer. Weiter mit Teil 2 ↓",
+    done: "🏆 Die Wand ist fertig geplant: 25 m² und 5 Eimer. Weiter mit Teil 2 ↓",
     onDone: () => {
       const t2 = document.getElementById("teil2");
       if (t2.hidden) { t2.hidden = false; t2.scrollIntoView({ behavior: "smooth", block: "start" }); }
@@ -367,7 +370,7 @@ document.addEventListener("DOMContentLoaded", () => {
       { text: "Du brauchst 25 m² Fliesen. Ein Paket reicht für 2 m². Wie viele Pakete? <code>12,5</code>", korb: 0, tipp: "Der ganze Boden soll Fliesen bekommen." },
       { text: "Ein Zaun ist 17 m lang. Eine Rolle hat 5 m. Wie viele Rollen? <code>3,4</code>", korb: 0, tipp: "Am Ende darf kein Loch im Zaun sein." },
       { text: "Du hast 20 €. Ein Döner kostet 7 €. Wie viele kannst du kaufen? <code>2,86</code>", korb: 1, tipp: "Reicht das Geld für den dritten?" },
-      { text: "Eine Latte ist 250 cm lang. Ein Brett braucht 40 cm. Wie viele Bretter? <code>6,25</code>", korb: 1, tipp: "Ein kurzer Rest ist kein ganzes Brett." },
+      { text: "Eine Latte ist 250 cm lang. Du sägst Stücke von 40 cm ab. Wie viele Stücke? <code>6,25</code>", korb: 1, tipp: "Der kurze Rest ist kein ganzes Stück." },
       { text: "Ein Film dauert 95 Minuten. Du hast 240 Minuten Zeit. Wie viele Filme schaffst du ganz? <code>2,53</code>", korb: 1, tipp: "Ein halber Film zählt nicht." },
     ],
     ok: "✔ Richtig! Muss es reichen? Aufrunden. Zählt nur, was ganz ist? Abrunden.",
@@ -376,7 +379,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
   /* ---------- 5 · Kurz-Check ---------- */
   const fragen = [
-    { q: "Du brauchst genau 4,2 Eimer Farbe. Welche Formel passt? Die 4,2 steht in B5.",
+    { q: "Du brauchst genau 4,2 Eimer Farbe. Die 4,2 steht in B5. Welche Formel zeigt, wie viele Eimer du kaufen musst?",
       options: ["<code>=AUFRUNDEN(B5;0)</code>", "<code>=RUNDEN(B5;0)</code>", "<code>=ABRUNDEN(B5;0)</code>"], right: 0,
       why: "Es muss reichen. Du kaufst 5 Eimer.",
       miss: [null, "Dann kommt 4 heraus. Es fehlt Farbe.", "Dann kommt 4 heraus. Es fehlt Farbe."] },
@@ -409,18 +412,18 @@ document.addEventListener("DOMContentLoaded", () => {
       why: "Für die vierte Tasche reicht der Stoff nicht. Hier rundest du ab.",
       miss: [null, "Für die vierte Tasche fehlt Stoff.", "Eine Tasche ist entweder fertig oder nicht."] },
     { q: "Ein Boden hat die Form von einem L. Wie bekommst du die Fläche?",
-      options: ["Ich teile das L in zwei Rechtecke und zähle sie zusammen.", "Ich nehme die längste Seite mal die kürzeste Seite.", "Ich zähle alle Seiten zusammen."], right: 0,
+      options: ["Ich teile es in zwei Rechtecke und zähle beide zusammen.", "Ich nehme die längste Seite mal die kürzeste Seite.", "Ich messe alle Seiten vom L und zähle sie zusammen."], right: 0,
       why: "Schwierige Figuren zerlegst du in einfache Teile.",
       miss: [null, "Dann fehlt ein Stück oder es ist zu viel dabei.", "Das ist der Umfang, nicht die Fläche."] },
     { q: "Zwei gleiche Wände sind je 4 m lang und 2,5 m hoch. Wie viel m² sind das zusammen?",
       options: ["20 m²", "10 m²", "13 m²"], right: 0,
       why: "4 mal 2,5 mal 2.",
       miss: [null, "Das ist nur eine Wand.", "Hier ist etwas mit plus gerechnet. Du brauchst nur mal."] },
-    { q: "Ein Boden hat 20 m². Du kaufst 10 % mehr, weil Reste übrig bleiben. Wie viel m² brauchst du?",
+    { q: "Ein Boden hat 20 m². Du kaufst 10 % mehr, weil Reste übrig bleiben. Wie viel m² kaufst du?",
       options: ["22 m²", "30 m²", "2 m²"], right: 0,
       why: "10 % von 20 sind 2. Dazu kommen die 20.",
       miss: [null, "Du hast 10 dazugezählt, nicht 10 %.", "Das ist nur das, was dazukommt."] },
-    { q: "Die Zelle zeigt 3, aber darin steht 2,6. Du hast nur die Kommastellen ausgeblendet. Womit rechnet Calc weiter?",
+    { q: "In einer Zelle steht 2,6. Du blendest die Stelle nach dem Komma aus. Jetzt zeigt die Zelle 3. Womit rechnet Calc weiter?",
       options: ["mit 2,6", "mit 3", "mit 0"], right: 0,
       why: "Das Format ändert nur das Aussehen. Zum Runden brauchst du eine Formel.",
       miss: [null, "Das sieht nur so aus. In der Zelle steht weiter 2,6.", "Der Wert in der Zelle bleibt erhalten."] },
@@ -438,13 +441,13 @@ document.addEventListener("DOMContentLoaded", () => {
         aufgabe: "<span class='bs-wie'>Zieh jede Karte an ihren Platz. Oder klick zuerst die Karte an, dann den Platz.</span>",
         paare: [
           ["Fläche vom Rechteck", "Länge mal Breite", "Stell dir Kästchen vor: Wie viele in einer Reihe, wie viele Reihen?"],
-          ["Fläche vom Quadrat", "Seite mal Seite", "Beim Quadrat sind alle Seiten gleich lang."],
+          ["Fläche vom Quadrat", "Seite mal gleich lange Seite", "Beim Quadrat sind alle Seiten gleich lang."],
           ["Fläche vom Dreieck", "Breite mal Höhe, dann durch 2", "Es ist halb so groß wie das Rechteck."],
           ["Umfang vom Rechteck", "alle vier Seiten zusammenzählen", "Der Umfang ist der Weg einmal rundherum."],
         ],
         ok: "✔ Richtig! Heute brauchst du vor allem Rechteck und Dreieck.", onDone }) },
     { type: "tippen", from: "aus Klasse 8", href: "../k8/02-erste-formeln.html",
-      q: "Ein Teppich ist 3 m lang und 2 m breit. Rechne in B3 die Fläche. Nimm die Zellen.",
+      q: "Ein Teppich ist 3 m lang und 2 m breit. Rechne in B3 die Fläche aus. Nimm die Zellen B1 und B2, nicht die Zahlen.",
       table: { cols: 2, rows: 3, cells: { A1: "Länge", B1: 3, A2: "Breite", B2: 2, A3: "Fläche" }, styles: { A1: "label", A2: "label", A3: "label", B1: "fix", B2: "fix" } },
       cell: "B3", solution: "=B1*B2", check: Wdh.checks.formel({ refs: ["B1", "B2"], value: 6 }),
       why: "<code>=B1*B2</code> – mal ist in Calc das Sternchen." },

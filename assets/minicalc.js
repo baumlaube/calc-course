@@ -745,7 +745,8 @@
           if (ev.key === "Tab" && !go) { this.commitPending(); return; }   // sonst verlässt Tab die Tabelle wie gewohnt
           ev.preventDefault();
           if (this.input.value !== this.getRaw(this.sel) || ev.key === "Enter") this.commit();
-          if (go) this.select(next, true, true);
+          if (this.bleib && ev.key === "Enter") this.select(this.sel, true, true);   // Formel falsch (Fragen): hier verbessern, nicht weiterspringen
+          else if (go) this.select(next, true, true);
           return;
         }
         if (ev.key === "F4" && !ev.ctrlKey && !ev.altKey && !ev.metaKey && !this.input.readOnly) { ev.preventDefault(); this.cycleRef(); return; }
