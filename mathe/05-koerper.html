@@ -74,7 +74,7 @@
     <table class="plain">
       <tbody>
         <tr><th class="wort" lang="de">das Volumen</th><td>so viel passt in einen Körper hinein, zum Beispiel in cm³, m³ oder Liter</td></tr>
-        <tr><th class="wort" lang="de">die Grundfläche</th><td>die Fläche, auf der der Körper steht. Liegt ein Prisma, ist es die Fläche vorn und hinten.</td></tr>
+        <tr><th class="wort" lang="de">die Grundfläche</th><td>die Fläche, auf der der Körper steht. Bei der Eistüte ist sie oben, bei einem Zelt vorn.</td></tr>
         <tr><th class="wort" lang="de">der Radius</th><td>die halbe Breite eines Kreises, von der Mitte bis zum Rand</td></tr>
         <tr><th class="wort" lang="de">das Prisma, der Zylinder</th><td>Körper, die unten und oben gleich groß sind: Schachtel, Dose</td></tr>
         <tr><th class="wort" lang="de">die Pyramide, der Kegel</th><td>Körper, die spitz zulaufen: Turmdach, Eistüte</td></tr>
@@ -138,14 +138,14 @@
         <p>Pyramide und Kegel: Grundfläche mal Höhe, <strong>dann durch 3</strong></p>
       </div>
     </div>
-    <div class="rule">Kreis als Grundfläche: <code>=PI()*B5^2</code><br>Unten und oben gleich: <code>=B6*B3</code><br>Läuft spitz zu: <code>=C6*C3/3</code></div>
+    <div class="rule">Fläche vom Kreis, in B6: <code>=PI()*B5^2</code><br>Unten und oben gleich, in B7: <code>=B6*B3</code><br>Läuft spitz zu, in C7: <code>=C6*C3/3</code></div>
     <h3 class="sub">Fallen</h3>
     <div class="tbl-scroll">
       <table class="plain">
         <thead><tr><th>Das siehst du</th><th>Das ist passiert</th><th>So wird es richtig</th></tr></thead>
         <tbody>
-          <tr><td>✘ Das Volumen ist 4-mal zu groß.</td><td>Du hast die ganze Breite genommen, nicht den Radius.</td><td>Teil die Breite zuerst durch 2.</td></tr>
-          <tr><td>✘ In der Tüte ist so viel wie im Becher.</td><td>Du hast das Drittel vergessen.</td><td>Am Ende noch <code>/3</code></td></tr>
+          <tr><td>✘ In B7 steht 6283,19 statt 1570,80.</td><td>Du hast die ganze Breite genommen, nicht den Radius.</td><td>Teil die Breite zuerst durch 2.</td></tr>
+          <tr><td>✘ In C7 steht genauso viel wie in B7.</td><td>Du hast das Drittel vergessen.</td><td>Am Ende noch <code>/3</code></td></tr>
           <tr><td>✘ <code>#NAME?</code></td><td>Nach PI fehlen die Klammern.</td><td>Schreib <code>PI()</code></td></tr>
           <tr><td>✘ Eine Dose hat angeblich 400 Liter.</td><td>Du hast cm³ und Liter verwechselt.</td><td>Teil cm³ durch 1000.</td></tr>
         </tbody>
@@ -154,7 +154,7 @@
     <div class="wissen" id="gut-zu-wissen">
       <h3 class="sub">💡 Gut zu wissen</h3>
       <ul>
-        <li>So tippst du die kleine 2: Taste ^ drücken, dann die Leertaste, dann die 2. Oder nimm <code>B5*B5</code>.</li>
+        <li>So tippst du <code>^2</code> (hoch 2): Taste ^ drücken, dann die Leertaste, dann die 2. Oder nimm <code>B5*B5</code>.</li>
         <li>1000 cm³ sind 1 Liter. 1 m³ sind 1000 Liter. 1 cm³ ist 1 ml.</li>
         <li>Nimm immer die gleiche Einheit: alles in cm oder alles in m.</li>
         <li>Die Grundfläche kann auch oben sein, wie bei der Eistüte. Das ändert nichts.</li>
@@ -172,8 +172,8 @@
       <path d="M25 122 80 18 92 142z" class="f1"/><path d="M92 142 80 18 140 116z" class="f1"/>
       <path d="M225 122 270 12 315 122a45 13 0 0 1-90 0z" class="f2"/><path d="M225 122a45 13 0 0 1 90 0" class="m" stroke-dasharray="4 4"/>
       <path d="M80 18v110M270 12v110" class="m" stroke-dasharray="4 4"/><path d="M225 150h90M225 145v10M315 145v10" class="m"/>
-      <text x="48" y="156" text-anchor="middle">9 cm</text><text x="128" y="152" text-anchor="middle">9 cm</text><text x="122" y="66">14 cm</text>
-      <text x="270" y="173" text-anchor="middle">8 cm</text><text x="222" y="60" text-anchor="end">15 cm</text>
+      <text x="48" y="156" text-anchor="middle">9 cm</text><text x="128" y="152" text-anchor="middle">9 cm</text><text x="98" y="34">Höhe 14 cm</text>
+      <text x="270" y="173" text-anchor="middle">8 cm</text><text x="234" y="84" text-anchor="end">Höhe 15 cm</text>
     </svg>
     <div id="calc2"></div>
     <p class="fb" id="fb2" aria-live="polite"></p>
@@ -255,9 +255,9 @@
     <h2>Merke (Hefteintrag)</h2>
     <ul>
       <li>Das Volumen sagt, wie viel in einen Körper hineinpasst.</li>
-      <li>Kreis: Der Radius ist die halbe Breite. Die Fläche ist <code>=PI()*B5^2</code></li>
-      <li>Prisma und Zylinder: Grundfläche mal Höhe: <code>=B6*B3</code></li>
-      <li>Pyramide und Kegel laufen spitz zu: Grundfläche mal Höhe, dann durch 3: <code>=C6*C3/3</code></li>
+      <li>Kreis: Der Radius ist die halbe Breite. Die Fläche ist <code>=PI()*B5^2</code> (B5: Radius)</li>
+      <li>Prisma und Zylinder: Grundfläche mal Höhe: <code>=B6*B3</code> (B6: Grundfläche, B3: Höhe)</li>
+      <li>Pyramide und Kegel laufen spitz zu: Grundfläche mal Höhe, dann durch 3: <code>=C6*C3/3</code> (C6: Grundfläche, C3: Höhe)</li>
       <li>1000 cm³ sind 1 Liter. 1 m³ sind 1000 Liter.</li>
     </ul>
     <div class="btn-row"><button class="btn secondary" type="button" onclick="window.print()">🖨 Merke drucken</button></div>
@@ -300,8 +300,8 @@ document.addEventListener("DOMContentLoaded", () => {
     });
     Register.done("problem");
     feedback(fb1, (ok ? T("✔ Genau!") : v === "tuete" ? T("Die Tüte sieht groß aus, aber unten ist sie ganz schmal.") : T("Doppelter Preis heißt hier nicht doppelt so viel Popcorn.")) + " " +
-      T("In den Becher passt viel mehr als doppelt so viel.") + " " +
-      T("Probier es aus: Schütte volle Tüten in den Becher. Tipp in B1: Wie viele passen genau hinein?"), ok ? "ok" : "hint");
+      T("Der Becher kostet doppelt so viel. Es passt aber viel mehr als doppelt so viel hinein.") + " " +
+      T("Probier es aus: Wie viele volle Tüten passen genau in den Becher? Schreib die Zahl in B1."), ok ? "ok" : "hint");
   });
 
   /* ---------- 3 · Erklär-Animation: Becher und Tüte ---------- */
@@ -315,7 +315,7 @@ document.addEventListener("DOMContentLoaded", () => {
     steps: [
       { say: "Zuerst der Becher. Er ist rund. Für einen Kreis brauchst du den <strong>Radius</strong>. Das ist die halbe Breite.",
         run: async (h) => { h.mark(["B2"]); await h.wait(500); await h.type("B5", "=B2/2"); h.select("B5"); } },
-      { say: "Jetzt die <strong>Grundfläche</strong>, also der Boden: Pi mal Radius hoch 2. In Calc heißt Pi <code>PI()</code>. Die Klammern bleiben leer.",
+      { say: "Jetzt die <strong>Grundfläche</strong>, hier ist das der Boden: Pi mal Radius hoch 2. In Calc heißt Pi <code>PI()</code>. Die Klammern bleiben leer.",
         run: async (h) => { h.mark(["B5"]); await h.wait(500); await h.type("B6", "=PI()*B5^2"); h.select("B6"); } },
       { say: "Stell dir vor, du stapelst den Boden bis nach oben. Darum: <strong>Grundfläche mal Höhe</strong>. Das ist das Volumen in cm³.",
         run: async (h) => { h.mark(["B6", "B3"]); await h.wait(500); await h.type("B7", "=B6*B3"); h.select("B7"); } },
@@ -327,59 +327,75 @@ document.addEventListener("DOMContentLoaded", () => {
         run: async (h) => { h.mark(["C6", "C3"]); await h.wait(500); } },
       { say: "Es waren 3. In die Tüte passt also nur ein Drittel. Darum rechnen wir am Ende noch <strong>durch 3</strong>.",
         run: async (h) => { await h.type("C7", "=C6*C3/3"); await h.wait(500); await h.fill("B8", ["C8"]); h.select("C7"); h.mark(["B8", "C8"]); } },
-      { say: "Gleich wird der Becher doppelt so breit: 20 cm statt 10 cm. Überleg: Passt dann doppelt so viel hinein?", knopf: "✎ Ändern ▶",
+      { say: "Im nächsten Schritt machen wir den Becher doppelt so breit: 20 cm statt 10 cm. Überleg: Passt dann doppelt so viel hinein?", knopf: "✎ Ändern ▶",
         run: async (h) => { h.mark(["B2", "B8"]); await h.wait(500); } },
-      { say: "Nein, 4-mal so viel! Der Boden wird breiter <strong>und</strong> länger: 2 mal 2 ist 4. Aus 1,57 Litern werden 6,28 Liter. 🎉",
+      { say: "Nein, 4-mal so viel! Der Boden wird in <strong>beide</strong> Richtungen doppelt so groß: 2 mal 2 ist 4. Aus 1,57 Litern werden 6,28 Liter. 🎉",
         run: async (h) => { await h.wait(500); await h.type("B2", "20"); h.flash(["B6", "B7", "B8"]); h.mark(["B2", "B8"]); } },
     ],
     onDone: () => Register.done("erklaerung"),
   });
 
   /* ---------- 4 · Training, Teil 1: Kerzen ---------- */
+  // Höhe und Breite stehen andersherum als im Merkkasten: Abschreiben allein reicht nicht
   const w = (c, a) => c.get(a);
-  // getippte Maße statt Zellen? ^2, /2, /3, *1/3 und /1000 sind erlaubt
+  // getippte Maße statt Zellen? ^2, /2, 0,5, /3, 1/3 und /1000 sind erlaubt
   const rest = (c, cell) => c.getRaw(cell).toUpperCase().replace(/\s/g, "").replace(/\$?[A-Z]+\$?\d+/g, "Z");
-  const getippt = (c, cell) => /\d/.test(rest(c, cell).replace(/\^2(?!\d)|\/2(?!\d)|\/3(?!\d)|1\/3(?!\d)|\/1000(?!\d)/g, ""));
+  const getippt = (c, cell) => /\d/.test(rest(c, cell).replace(/\^2(?!\d)|\/2(?!\d)|0,5(?!\d)|\/3(?!\d)|1\/3(?!\d)|\/1000(?!\d)/g, ""));
   const pi314 = (c, cell) => /3[.,]1/.test(rest(c, cell));
-  const ZELLEN = "Tipp keine Maße in die Formel. Klick die Zellen an.";
+  const ZELLEN = "Tipp keine Zahlen ab, die schon in einer Zelle stehen. Klick die Zellen an.";
+  const PI314 = "3,14 ist nur gerundet. Nimm <code>PI()</code>, das ist genauer.";
   const nah = (a, b) => typeof a === "number" && Math.abs(a - b) < 0.005;
   const mitZellen = (cell, wert) => (c) => (getippt(c, cell) ? NaN : wert(c));
-  const quadrat = (c) => w(c, "B2") * w(c, "B2"), kreis = (c) => Math.PI * w(c, "C2") * w(c, "C2") / 4;
-  const pyramide = (c) => quadrat(c) * w(c, "B3") / 3, kegel = (c) => kreis(c) * w(c, "C3") / 3;
+  const quadrat = (c) => w(c, "B3") * w(c, "B3"), kreis = (c) => Math.PI * w(c, "C3") * w(c, "C3") / 4;
+  const pyramide = (c) => quadrat(c) * w(c, "B2") / 3, kegel = (c) => kreis(c) * w(c, "C2") / 3;
   const wort = (c, code) => (code === "#NAME?" ? T("#NAME? heißt: Calc kennt ein Wort nicht. Schreib genau PI() mit Klammern.") : null);
   Fragen(document.getElementById("calc2"), document.getElementById("fb2"), {
     cols: 3, rows: 9, select: "B6",
-    cells: { B1: "Pyramide", C1: "Kegel", A2: "Breite", B2: 9, C2: 8, A3: "Höhe", B3: 14, C3: 15,
-      A5: "Radius", A6: "Grundfläche", A7: "Volumen", A9: "Liter" },
+    cells: { B1: "Pyramide", C1: "Kegel", A2: "Höhe", B2: 14, C2: 15, A3: "Breite", B3: 9, C3: 8,
+      A5: "Radius", A6: "Grundfläche", A7: "Volumen", A9: "Liter zusammen" },
     styles: { B1: "head", C1: "head", A2: "label", A3: "label", B2: "fix", C2: "fix", B3: "fix", C3: "fix", A5: "label", A6: "label", A7: "label", A9: "label" },
     formats: { B6: "dec2", C6: "dec2", B7: "dec2", C7: "dec2", B9: "dec2" },
     tasks: [
       { cell: "B6", q: "Die Pyramide steht auf einem Quadrat. Wie groß ist die Grundfläche?", want: mitZellen("B6", quadrat), fehler: wort,
-        hint: (c, x) => (getippt(c, "B6") ? T(ZELLEN)
+        hint: (c, x) => (nah(x, w(c, "B3") * 2) ? T("Das ist 9 mal 2. Das Quadrat ist aber 9 cm breit und 9 cm lang.")
+          : getippt(c, "B6") ? T(ZELLEN)
           : nah(x, w(c, "B2") * w(c, "B3")) ? T("Die Höhe kommt erst später. Das Quadrat ist unten 9 cm breit und 9 cm lang.")
-          : T("Quadrat: Breite mal Breite: <code>=B2*B2</code>")) },
+          : nah(x, w(c, "B2") * w(c, "B2")) ? T("In B2 steht die Höhe. Für den Boden brauchst du die Breite.")
+          : T("Unten ist ein Quadrat. Nimm Breite mal Breite.")) },
       { cell: "B7", q: "Wie viel cm³ Wachs braucht die Pyramide? Sie läuft spitz zu.", want: mitZellen("B7", pyramide), fehler: wort,
         hint: (c, x) => (getippt(c, "B7") ? T(ZELLEN)
-          : nah(x, quadrat(c) * w(c, "B3")) ? T("Fast! So viel passt in eine Schachtel. Die Pyramide ist spitz, da passt nur ein Drittel hinein.")
-          : T("Grundfläche mal Höhe, dann durch 3: <code>=B6*B3/3</code>")) },
-      { cell: "C5", q: "Der Kegel ist unten rund. Wie groß ist der Radius?", want: mitZellen("C5", (c) => w(c, "C2") / 2), fehler: wort,
-        hint: (c) => (getippt(c, "C5") ? T(ZELLEN) : T("Der Radius ist die halbe Breite: <code>=C2/2</code>")) },
+          : nah(x, quadrat(c) * w(c, "B2")) ? T("Fast! So viel passt in eine Schachtel. Die Pyramide ist spitz, da passt nur ein Drittel hinein.")
+          : nah(x, quadrat(c) * w(c, "B3")) || nah(x, quadrat(c) * w(c, "B3") / 3) ? T("In B3 steht hier die Breite. Such die Höhe.")
+          : T("Nimm die Grundfläche mal die Höhe. Am Ende noch durch 3.")) },
+      { cell: "C5", q: "Der Kegel ist unten rund. Wie groß ist der Radius?", want: mitZellen("C5", (c) => w(c, "C3") / 2), fehler: wort,
+        hint: (c, x) => (nah(x, w(c, "C3") * 2) ? T("Der Radius ist kleiner als die Breite, nicht größer.")
+          : getippt(c, "C5") ? T(ZELLEN)
+          : nah(x, w(c, "C3")) ? T("Das ist die ganze Breite. Der Radius ist nur halb so groß.")
+          : nah(x, w(c, "C2") / 2) ? T("In C2 steht hier die Höhe. Such die Breite.")
+          : T("Der Radius ist die halbe Breite. Wo steht die Breite vom Kegel?")) },
       { cell: "C6", q: "Wie groß ist die Grundfläche vom Kegel?", want: mitZellen("C6", kreis), fehler: wort,
-        hint: (c, x) => (pi314(c, "C6") ? T("3,14 ist nur gerundet. Nimm <code>PI()</code>, das ist genauer.")
-          : nah(x, Math.PI * w(c, "C2")) ? T("Das ist noch nicht die Fläche. Rechne Pi mal C5 mal C5.")
+        hint: (c, x) => (pi314(c, "C6") ? T(PI314)
+          : nah(x, Math.PI * w(c, "C3")) ? T("Das ist noch nicht die Fläche. Hoch 2 heißt: Radius mal Radius, nicht mal 2.")
           : getippt(c, "C6") ? T(ZELLEN)
-          : nah(x, kreis(c) * 4) ? T("Das ist 4-mal zu groß. Nimm den Radius aus C5, nicht die Breite.")
-          : T("Pi mal Radius hoch 2: <code>=PI()*C5^2</code>")) },
+          : nah(x, kreis(c) * 4) ? T("Das ist 4-mal zu groß. Nimm den Radius, nicht die ganze Breite.")
+          : nah(x, kreis(c) / Math.PI) ? T("Hier fehlt noch Pi. In Calc heißt es <code>PI()</code>.")
+          : nah(x, 0) ? T("0? Du hast eine leere Zelle genommen. Der Radius vom Kegel steht in Spalte C.")
+          : T("Der Kegel steht auf einem Kreis. Nimm Pi mal Radius hoch 2.")) },
       { cell: "C7", q: "Wie viel cm³ Wachs braucht der Kegel?", want: mitZellen("C7", kegel), fehler: wort,
-        hint: (c, x) => (pi314(c, "C7") ? T("3,14 ist nur gerundet. Nimm <code>PI()</code>, das ist genauer.")
+        hint: (c, x) => (pi314(c, "C7") ? T(PI314)
           : getippt(c, "C7") ? T(ZELLEN)
-          : nah(x, kreis(c) * w(c, "C3")) ? T("Fast! So viel passt in eine Dose. Der Kegel ist spitz, da passt nur ein Drittel hinein.")
-          : T("Grundfläche mal Höhe, dann durch 3: <code>=C6*C3/3</code>")) },
+          : nah(x, kreis(c) * w(c, "C2")) ? T("Fast! So viel passt in eine Dose. Der Kegel ist spitz, da passt nur ein Drittel hinein.")
+          : nah(x, kreis(c) * w(c, "C3")) || nah(x, kreis(c) * w(c, "C3") / 3) ? T("In C3 steht hier die Breite. Such die Höhe.")
+          : nah(x, w(c, "C5") * w(c, "C2") / 3) || nah(x, w(c, "C5") * w(c, "C2")) ? T("In C5 steht der Radius. Nimm die Grundfläche.")
+          : T("Nimm die Grundfläche mal die Höhe. Am Ende noch durch 3.")) },
       { cell: "B9", q: "Wie viele Liter Wachs sind das zusammen?", want: mitZellen("B9", (c) => (pyramide(c) + kegel(c)) / 1000), fehler: wort,
-        hint: (c, x) => (getippt(c, "B9") ? T(ZELLEN)
-          : nah(x, pyramide(c) + kegel(c)) ? T("Das sind noch cm³. Teile durch 1000. Denk an die Klammer.")
-          : nah(x, pyramide(c) + kegel(c) / 1000) ? T("Punkt vor Strich! Setz eine Klammer um das Plus: <code>=(B7+C7)/1000</code>")
-          : T("Beide zusammen, dann durch 1000: <code>=(B7+C7)/1000</code>")) },
+        hint: (c, x) => (nah(x, (pyramide(c) + kegel(c)) * 1000) ? T("Andersherum! Liter sind größer als cm³. Die Zahl wird kleiner.")
+          : [10, 100].some((n) => nah(x, (pyramide(c) + kegel(c)) / n)) ? T("Fast! 1000 cm³ sind 1 Liter. Prüf die Zahl hinter dem Geteilt-Zeichen.")
+          : getippt(c, "B9") ? T(ZELLEN)
+          : nah(x, pyramide(c) + kegel(c)) ? T("Das sind noch cm³. 1000 cm³ sind 1 Liter.")
+          : nah(x, pyramide(c) + kegel(c) / 1000) ? T("Punkt vor Strich! Das Plus gehört in eine Klammer.")
+          : nah(x, pyramide(c) / 1000) || nah(x, kegel(c) / 1000) ? T("Das ist nur eine Kerze. Samira gießt zwei.")
+          : T("Zähl zuerst beide Volumen zusammen. Rechne das dann in Liter um.")) },
     ],
     done: "🏆 Samira braucht rund 0,63 Liter Wachs. Ein Topf mit 1 Liter reicht also. Weiter mit Teil 2 ↓",
     onDone: () => {
@@ -394,13 +410,13 @@ document.addEventListener("DOMContentLoaded", () => {
     koerbe: ["Grundfläche mal Höhe", "Grundfläche mal Höhe, durch 3"],
     karten: [
       { text: "eine Konservendose", korb: 0, tipp: "Vergleiche Boden und Deckel." },
-      { text: "eine Eistüte, gerade voll", korb: 1, tipp: "Wie sieht sie ganz unten aus?" },
+      { text: "eine Eistüte, voll bis zum Rand", korb: 1, tipp: "Wie sieht sie ganz unten aus?" },
       { text: "ein Turmdach mit einer Spitze", korb: 1, tipp: "Wie viel Platz ist ganz oben?" },
       { text: "ein Schuhkarton", korb: 0, tipp: "Vergleiche Boden und Deckel." },
       { text: "ein Zelt: vorn und hinten das gleiche Dreieck", korb: 0, tipp: "Stell es im Kopf auf das Dreieck. Ist es dann oben spitz?" },
       { text: "die Pyramiden in Ägypten", korb: 1, tipp: "Wie viel Platz ist ganz oben?" },
     ],
-    ok: "✔ Richtig! Achtung beim Zelt: Seine Grundfläche ist das Dreieck vorn. Hinten ist es genauso groß, also ohne „durch 3“.",
+    ok: "✔ Richtig! Achtung beim Zelt: Seine Grundfläche ist das Dreieck vorn. Hinten ist es genauso groß, also ohne „durch 3“. Die Höhe ist dann die Länge vom Zelt.",
     onDone: () => Register.done("training"),
   });
 
@@ -410,11 +426,11 @@ document.addEventListener("DOMContentLoaded", () => {
       options: ["3", "2", "4"], right: 0,
       why: "In einen spitzen Körper passt nur ein Drittel.",
       miss: [null, "Es ist mehr: Unten ist die Tüte sehr schmal.", "So viel passt nicht hinein. Denk an „durch 3“."] },
-    { q: "Eine Schachtel ist unten 20 cm² groß und 5 cm hoch. Wie groß ist das Volumen?",
+    { q: "Die Grundfläche einer Schachtel ist 20 cm² groß. Die Schachtel ist 5 cm hoch. Wie groß ist das Volumen?",
       options: ["100 cm³", "25 cm³", "rund 33 cm³"], right: 0,
       why: "Grundfläche mal Höhe: 20 mal 5 ist 100.",
-      miss: [null, "Hier wird mal genommen, nicht plus gerechnet.", "Durch 3 rechnest du nur bei spitzen Körpern."] },
-    { q: "Eine Pyramide hat unten 60 m² und ist 10 m hoch. Wie groß ist das Volumen?",
+      miss: [null, "Grundfläche und Höhe nimmst du mal, nicht plus.", "Durch 3 rechnest du nur bei spitzen Körpern."] },
+    { q: "Die Grundfläche einer Pyramide ist 60 m² groß. Die Pyramide ist 10 m hoch. Wie groß ist das Volumen?",
       options: ["200 m³", "600 m³", "300 m³"], right: 0,
       why: "60 mal 10 ist 600. Geteilt durch 3 ist das 200.",
       miss: [null, "Hier fehlt noch das Drittel.", "Geteilt wird durch 3, nicht durch 2."] },
@@ -444,15 +460,15 @@ document.addEventListener("DOMContentLoaded", () => {
       miss: [null, "4-mal so viel wäre es, wenn sie doppelt so breit wird.", "Höher heißt: Es passt mehr hinein."] },
     { q: "Eine Dose wird doppelt so breit, aber nicht höher. Wie viel passt jetzt hinein?",
       options: ["4-mal so viel", "2-mal so viel", "3-mal so viel"], right: 0,
-      why: "Der Boden wird breiter und länger. 2 mal 2 ist 4.",
+      why: "Der Boden wird in beide Richtungen doppelt so groß. 2 mal 2 ist 4.",
       miss: [null, "Der Radius steht hoch 2 in der Formel. Darum wächst es schneller.", "Die 3 gehört zu spitzen Körpern."] },
     { q: "Ein Becken ist 2 m lang, 1 m breit und 50 cm hoch. Was musst du zuerst tun?",
       options: ["50 cm in 0,5 m umrechnen", "2 mal 1 mal 50 rechnen", "alles durch 3 teilen"], right: 0,
       why: "Alle Maße brauchen die gleiche Einheit.",
       miss: [null, "So mischst du m und cm. Das Ergebnis stimmt nicht.", "Das Becken ist nicht spitz."] },
     { q: "Ein Zelt sieht vorn und hinten wie das gleiche Dreieck aus. Für das Volumen rechnest du Grundfläche mal Höhe. Welche Fläche nimmst du als Grundfläche?",
-      options: ["das Dreieck vorn", "der Boden, auf dem du liegst", "das ganze Dach"], right: 0,
-      why: "Das Zelt ist ein liegendes Prisma. Das Dreieck ist vorn und hinten gleich groß.",
+      options: ["das Dreieck vorn", "den Boden, auf dem du liegst", "das ganze Dach"], right: 0,
+      why: "Das Dreieck ist vorn und hinten gleich groß. Die Höhe ist dann die Länge vom Zelt.",
       miss: [null, "Das Zelt steht darauf. Aber nach oben wird es schmaler. Such die Fläche, die überall gleich bleibt.", "Das Dach ist schräg und liegt außen herum."] },
   ];
   kurzCheck(document.getElementById("quiz"), fragen, { onDone: () => Register.done("check") });
