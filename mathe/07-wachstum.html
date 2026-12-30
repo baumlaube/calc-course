@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Wachstum – immer mal die gleiche Zahl · Calc-Kurs Mathe</title>
+<title>Wachstum – plus oder mal? · Calc-Kurs Mathe</title>
 <meta name="description" content="Mathe mit LibreOffice Calc, Klasse 10: exponentielles Wachstum, Wachstumsfaktor, Zunahme und Abnahme, Halbwertszeit, Vergleich mit linearem Wachstum im Diagramm.">
 <link rel="canonical" href="https://calc.herrseibert.de/mathe/07-wachstum.html">
 <!-- vorschau -->
@@ -11,7 +11,7 @@
 <meta property="og:site_name" content="Calc-Kurs">
 <meta property="og:locale" content="de_DE">
 <meta property="og:url" content="https://calc.herrseibert.de/mathe/07-wachstum.html">
-<meta property="og:title" content="Wachstum – immer mal die gleiche Zahl · Calc-Kurs Mathe">
+<meta property="og:title" content="Wachstum – plus oder mal? · Calc-Kurs Mathe">
 <meta property="og:description" content="Mathe mit LibreOffice Calc, Klasse 10: exponentielles Wachstum, Wachstumsfaktor, Zunahme und Abnahme, Halbwertszeit, Vergleich mit linearem Wachstum im Diagramm.">
 <meta property="og:image" content="https://calc.herrseibert.de/vorschau.png">
 <meta property="og:image:width" content="1200">
@@ -50,7 +50,7 @@
 
 <main class="wrap">
   <section class="hero">
-    <h1>Wachstum – immer mal die gleiche Zahl</h1>
+    <h1>Wachstum – plus oder mal?</h1>
     <div class="meta">
       <span class="chip">Mathe mit Calc · Klasse 10</span>
       <span class="chip">⏱ eine Doppelstunde</span>
@@ -109,6 +109,7 @@
     <h2><span class="step-no">3</span> Algen im Badesee <span class="chip">10 Min</span></h2>
     <div id="anim1"></div>
     <div class="rule">Wachstumsfaktor bei 20 % mehr: <code>=1+B2</code><br>Schritt für Schritt: <code>=B6*$B$3</code><br>In einem Schritt: <code>=$B$1*$B$3^A6</code></div>
+    <p class="note">In der Tabelle oben: B1 ist der Start, B2 die Prozentzahl, B3 der Faktor. B6 ist die Fläche aus der Woche davor, A6 die Zahl der Wochen.</p>
     <h3 class="sub">Fallen</h3>
     <div class="tbl-scroll">
       <table class="plain">
@@ -197,7 +198,7 @@
     <div class="dl frei">
       <a href="../downloads/m07-wachstum-expedition.ods" download>
         <span class="ico" aria-hidden="true">ODS</span>
-        <span><strong>★ Expedition · Falten bis zum Mond</strong><small>m07-wachstum-expedition.ods · Wie oft musst du Papier falten, bis es so hoch ist wie die Zugspitze?</small></span>
+        <span><strong>★ Expedition · Falten bis zum Mond</strong><small>m07-wachstum-expedition.ods · Wie oft musst du Papier falten, bis es bis zur Zugspitze reicht? Und bis zum Mond?</small></span>
       </a>
       <a class="sol" href="../downloads/m07-wachstum-expedition-LOESUNG.ods" download>
         <span class="ico" aria-hidden="true">ODS</span>
@@ -219,10 +220,10 @@
     <h2>Merke (Hefteintrag)</h2>
     <ul>
       <li>Linear: In jedem Schritt kommt gleich viel dazu. Du rechnest plus. Im Diagramm ist es eine gerade Linie.</li>
-      <li>Exponentiell: In jedem Schritt nimmst du mal die gleiche Zahl. Im Diagramm ist es eine Kurve.</li>
+      <li>Exponentiell: In jedem Schritt nimmst du mit der gleichen Zahl mal. Im Diagramm ist es eine Kurve.</li>
       <li>20 % mehr: Faktor <code>=1+20%</code>, das ist 1,2. Und 20 % weniger: Faktor <code>=1-20%</code>, das ist 0,8.</li>
-      <li>Schritt für Schritt: <code>=B6*$B$3</code></li>
-      <li>In einem Schritt: Start mal Faktor hoch Anzahl der Schritte: <code>=$B$1*$B$3^A6</code></li>
+      <li>Schritt für Schritt: der Wert davor mal Faktor, zum Beispiel <code>=B6*$B$3</code> (B6: der Wert davor, B3: der Faktor)</li>
+      <li>In einem Schritt: Start mal Faktor hoch Zahl der Schritte, zum Beispiel <code>=$B$1*$B$3^A6</code> (B1: der Start, A6: die Zahl der Schritte)</li>
     </ul>
     <div class="btn-row"><button class="btn secondary" type="button" onclick="window.print()">🖨 Merke drucken</button></div>
   </section>
@@ -291,17 +292,17 @@ document.addEventListener("DOMContentLoaded", () => {
         run: async (h) => { h.mark(["B3"]); await h.type("B6", "=B1"); await h.wait(400); await h.type("B7", "=B6*$B$3"); h.select("B7"); } },
       { say: "Jetzt ziehen wir nach unten. Schau: Erst kommen 20 m² dazu, dann 24, dann fast 29. Es wird jede Woche mehr.",
         run: async (h) => { await h.fill("B7", ["B8", "B9", "B10"]); h.mark(["B7", "B8", "B9"]); } },
-      { say: "Es geht auch in einem Schritt: Start mal Faktor <strong>hoch</strong> Wochen. Hoch schreibst du in Calc mit <strong>^</strong>.",
+      { say: "Es geht auch in einem Schritt: Start mal Faktor <strong>hoch</strong> Wochen. Hoch gilt nur für den Faktor. Hoch schreibst du in Calc mit <strong>^</strong>.",
         run: async (h) => { h.mark(["B1", "B3", "A6"]); await h.wait(500); await h.type("C6", "=$B$1*$B$3^A6"); h.select("C6"); } },
       { say: "Hoch 0 ergibt immer 1, darum steht in Woche 0 der Start. Nach unten gezogen kommt überall das Gleiche heraus wie links.",
         run: async (h) => { await h.fill("C6", ["C7", "C8", "C9", "C10"]); h.mark(["B10", "C10"]); } },
-      { say: "Der Vorteil: Du kannst springen. Wir wollen gleich zu Woche 20. Überleg: Sind es dann 500, 1.000 oder mehr als 3.000 m²?", knopf: "✎ Woche 20 ▶",
+      { say: "Der Vorteil: Du kannst jede Woche sofort ausrechnen, ohne die Wochen davor. Wir wollen gleich zu Woche 20. Überleg: Sind es dann 500, 1.000 oder mehr als 3.000 m²?", knopf: "✎ Woche 20 ▶",
         run: async (h) => { h.mark(["C10"]); await h.wait(400); } },
       { say: "Fast 4.000 m²! Aus einem kleinen Fleck ist mehr als ein halbes Fußballfeld geworden.",
-        run: async (h) => { await h.type("A11", "20"); await h.fill("C10", ["C11"]); h.flash(["C11"]); h.mark(["C11"]); } },
+        run: async (h) => { await h.type("A11", "20"); await h.fill("C10", ["C11"]); h.select("C11"); h.flash(["C11"]); h.mark(["C11"]); } },
       { say: "Im Diagramm siehst du den Unterschied. Kommen jede Woche nur 20 m² dazu, ist es eine <strong>gerade Linie</strong>. Bei 20 % ist es eine <strong>Kurve</strong>, die immer steiler wird.",
         run: async (h) => { zeichne(); await h.wait(400); } },
-      { say: "Dann kommt der Herbst: Jede Woche werden es 20 % <strong>weniger</strong>. Überleg: Wie heißt dann der Faktor?", knopf: "✎ Ändern ▶",
+      { say: "Dann kommt der Herbst: Jede Woche werden es 20 % <strong>weniger</strong>. Überleg: Wie groß ist dann der Faktor?", knopf: "✎ Ändern ▶",
         run: async (h) => { h.mark(["B3"]); await h.wait(400); } },
       { say: "100 % minus 20 % sind 80 %, also 0,8. Alles andere bleibt gleich. Ist der Faktor <strong>kleiner als 1</strong>, wird es weniger. 🎉",
         run: async (h) => { animChart.innerHTML = ""; await h.wait(400); await h.type("B3", "=1-B2"); h.flash(["B10", "C10"]); h.mark(["B3", "B10", "C10"]); } },
@@ -316,12 +317,13 @@ document.addEventListener("DOMContentLoaded", () => {
   // getippte Zahl statt Zelle? 1 und 100 % sind erlaubt
   const getippt = (c, cell) => /\d/.test(c.getRaw(cell).replace(/\s/g, "").toUpperCase().replace(/\$?[A-Z]+\$?\d+/g, "").replace(/(^|[^\d,.])(100%|1)(?![\d,.])/g, "$1"));
   const ZELLEN = "Tipp keine Zahlen in die Formel. Klick die Zellen an.";
+  const HUNDERT = "100 % ist in Calc die Zahl 1, nicht 100.";
   const nah = (a, b) => typeof a === "number" && Math.abs(a - b) < 0.0005;
   const mitZellen = (cell, wert) => (c) => (getippt(c, cell) ? NaN : wert(c));
   const nf = (c) => 1 + w(c, "B3"), af = (c) => 1 - w(c, "C4");
-  const zehn = (sp, f, rest) => (c, x) => (getippt(c, sp + "9") ? T(ZELLEN)
-    : nah(x, w(c, sp + "2") * f(c) * w(c, "A9")) ? T("Mal 10 reicht nicht. Der Faktor kommt 10-mal dran: Nimm hoch.")
+  const zehn = (sp, f, rest) => (c, x) => (nah(x, w(c, sp + "2") * f(c) * w(c, "A9")) ? T("Mal 10 reicht nicht. Der Faktor kommt 10-mal dran: Nimm hoch.")
     : nah(x, Math.pow(w(c, sp + "2") * f(c), w(c, "A9"))) ? T("Hoch gilt nur für den Faktor. Lass die Klammer weg.")
+    : getippt(c, sp + "9") ? T(ZELLEN)
     : T(rest));
   Fragen(document.getElementById("calc2"), document.getElementById("fb2"), {
     cols: 3, rows: 11, select: "B5",
@@ -330,24 +332,26 @@ document.addEventListener("DOMContentLoaded", () => {
     styles: { B1: "head", C1: "head", A2: "label", A3: "label", A4: "label", A5: "label", B2: "fix", C2: "fix", B3: "fix", C4: "fix", A7: "head", B7: "head", C7: "head", A11: "label" },
     formats: { B2: "dec0", C2: "dec0", B3: "pct", C4: "pct", B5: "dec2", C5: "dec2", B8: "dec0", B9: "dec0", C9: "dec0", B11: "pct1" },
     tasks: [
-      { cell: "B5", q: "In Neudorf werden es jedes Jahr 3 % mehr. Wie heißt der Wachstumsfaktor?", want: mitZellen("B5", nf),
-        hint: (c, x) => (getippt(c, "B5") ? T(ZELLEN) : nah(x, w(c, "B3")) ? T("Das sind nur die Neuen. Es fehlt die 1 für alle, die schon da sind.")
-          : T("100 % sind da, das ist 1. Dazu kommen 3 %: <code>=1+B3</code>")) },
-      { cell: "C5", q: "In Altdorf werden es jedes Jahr 4 % weniger. Wie heißt der Faktor?", want: mitZellen("C5", af),
-        hint: (c, x) => (getippt(c, "C5") ? T(ZELLEN) : nah(x, 1 + w(c, "C4")) ? T("So werden es mehr. In Altdorf werden es aber weniger.")
-          : T("Von 100 % gehen 4 % weg: <code>=1-C4</code>")) },
+      { cell: "B5", q: "In Neudorf werden es jedes Jahr 3 % mehr. Wie groß ist der Wachstumsfaktor?", want: mitZellen("B5", nf),
+        hint: (c, x) => (nah(x, 100 + w(c, "B3")) ? T(HUNDERT) : getippt(c, "B5") ? T(ZELLEN) : nah(x, 1 - w(c, "B3")) ? T("So werden es weniger. In Neudorf werden es aber mehr.") : nah(x, w(c, "B3")) ? T("Das sind nur die Neuen. Es fehlt die 1 für alle, die schon da sind.")
+          : T("100 % sind schon da, das ist die Zahl 1. Dazu kommt die Zahl aus B3.")) },
+      { cell: "C5", q: "In Altdorf werden es jedes Jahr 4 % weniger. Wie groß ist der Faktor?", want: mitZellen("C5", af),
+        hint: (c, x) => (nah(x, 100 - w(c, "C4")) ? T(HUNDERT) : getippt(c, "C5") ? T(ZELLEN) : nah(x, w(c, "C4")) ? T("Das ist nur der Teil, der weggeht. Gefragt ist, was bleibt.") : nah(x, 1 + w(c, "C4")) ? T("So werden es mehr. In Altdorf werden es aber weniger.")
+          : T("100 % sind da, das ist die Zahl 1. Davon geht die Zahl aus C4 weg.")) },
       { cell: "B8", q: "Wie viele Einwohner hat Neudorf nach 1 Jahr?", want: mitZellen("B8", (c) => w(c, "B2") * nf(c)),
-        hint: (c) => (getippt(c, "B8") ? T(ZELLEN) : T("Einwohner mal Faktor: <code>=B2*B5</code>")) },
+        hint: (c, x) => (getippt(c, "B8") ? T(ZELLEN) : nah(x, w(c, "B2") * w(c, "B3")) ? T("Das sind nur die Neuen. Nimm den Faktor aus B5.") : T("Rechne Einwohner mal Faktor. Den Faktor hast du in Zeile 5 ausgerechnet.")) },
       { cell: "B9", q: "Und nach 10 Jahren? Rechne in einem Schritt, mit hoch. Runden musst du nicht.", want: mitZellen("B9", (c) => w(c, "B2") * Math.pow(nf(c), w(c, "A9"))),
-        hint: zehn("B", nf, "Einwohner mal Faktor hoch Jahre: <code>=B2*B5^A9</code>") },
+        hint: zehn("B", nf, "Rechne Einwohner mal Faktor hoch Jahre. Die Jahre stehen in Spalte A.") },
       { cell: "C9", q: "Wie viele Einwohner hat Altdorf nach 10 Jahren?", want: mitZellen("C9", (c) => w(c, "C2") * Math.pow(af(c), w(c, "A9"))),
-        hint: zehn("C", af, "Einwohner mal Faktor hoch Jahre: <code>=C2*C5^A9</code>") },
-      { cell: "B11", q: "Um wie viel Prozent ist Neudorf in den 10 Jahren gewachsen? Teile neu durch alt und zieh 1 ab.",
+        hint: zehn("C", af, "Rechne Einwohner mal Faktor hoch Jahre. Altdorf steht in Spalte C, die Jahre in Spalte A.") },
+      { cell: "B11", q: "Um wie viel Prozent ist Neudorf in den 10 Jahren gewachsen? Teile die Einwohner nach 10 Jahren durch die vom Anfang und zieh 1 ab.",
         want: mitZellen("B11", (c) => Math.pow(nf(c), w(c, "A9")) - 1),
-        hint: (c, x) => (getippt(c, "B11") ? T(ZELLEN) : nah(x, Math.pow(nf(c), w(c, "A9"))) ? T("Fast! Hier stecken die 100 % vom Anfang noch drin. Zieh 1 ab.")
-          : T("Neu geteilt durch alt, minus 1: <code>=B9/B2-1</code>")) },
+        hint: (c, x) => (getippt(c, "B11") ? T(ZELLEN) : nah(x, w(c, "B9") - w(c, "B2")) ? T("So viele Einwohner sind es mehr. Gefragt ist aber, wie viel Prozent. Teile neu durch alt.")
+          : nah(x, w(c, "B3") * w(c, "A9")) ? T("10-mal 3 % passt nicht. Auch das Neue wächst mit. Teile neu durch alt.")
+          : nah(x, Math.pow(nf(c), w(c, "A9"))) ? T("Fast! Hier stecken die 100 % vom Anfang noch drin. Zieh 1 ab.")
+          : T("Neu steht in B9, alt steht in B2. Teile neu durch alt und zieh 1 ab.")) },
     ],
-    done: "🏆 10-mal 3 % sind also nicht 30 %, sondern 34,4 %. Schau aufs Diagramm: Nach 6 Jahren hat Neudorf mehr Einwohner als Altdorf. Danach kommt Teil 2 ↓",
+    done: "🏆 10-mal 3 % mehr sind zusammen also nicht 30 %, sondern 34,4 %. Schau aufs Diagramm: Nach 6 Jahren hat Neudorf mehr Einwohner als Altdorf. Die Linien sehen fast gerade aus, denn 3 % und 4 % sind wenig. Danach kommt Teil 2 ↓",
     onDone: () => {
       const t2 = document.getElementById("teil2");
       if (!t2.hidden) return;
@@ -362,26 +366,26 @@ document.addEventListener("DOMContentLoaded", () => {
   /* ---------- 4 · Training, Teil 2: linear oder exponentiell ---------- */
   Bausteine.sortieren(document.getElementById("bau1"), {
     aufgabe: "Was passiert in jedem Schritt? <span class='bs-wie'>Zieh jede Karte an ihren Platz. Oder klick zuerst die Karte an, dann den Platz.</span>",
-    koerbe: ["immer gleich viel (plus oder minus)", "immer mal die gleiche Zahl"],
+    koerbe: ["immer gleich viel (plus oder minus)", "immer mit der gleichen Zahl malnehmen"],
     karten: [
       { text: "Mia spart jede Woche 10 €.", korb: 0, tipp: "Wie viel kommt in der 1. Woche dazu, wie viel in der 5. Woche?" },
       { text: "Ein Auto verliert jedes Jahr 15 % von seinem Wert.", korb: 1, tipp: "15 % vom neuen Auto sind mehr als 15 % vom alten Auto." },
       { text: "Eine Kerze wird jede Stunde 2 cm kürzer.", korb: 0, tipp: "Ist die Kerze am Anfang schneller als am Ende?" },
       { text: "Geld auf dem Konto: 3 % Zinsen im Jahr, alles bleibt liegen.", korb: 1, tipp: "Bekommst du im 2. Jahr genau so viel Zinsen wie im 1. Jahr?" },
-      { text: "Jeder schickt eine Nachricht an 3 Freunde weiter.", korb: 1, tipp: "Rechne: 3, dann 9 … Was kommt danach?" },
+      { text: "Eine Nachricht geht herum: Wer sie bekommt, schickt sie an 3 neue Leute.", korb: 1, tipp: "Rechne: 3, dann 9 … Was kommt danach?" },
       { text: "Der Wasserhahn füllt jede Minute 8 Liter in die Wanne.", korb: 0, tipp: "Wie viel kommt in der 1. Minute dazu, wie viel in der 10. Minute?" },
     ],
-    ok: "✔ Richtig! Gleich viel heißt linear, eine gerade Linie. Mal die gleiche Zahl heißt exponentiell, eine Kurve.",
+    ok: "✔ Richtig! Gleich viel heißt linear, eine gerade Linie. Mit der gleichen Zahl malnehmen heißt exponentiell, eine Kurve.",
     onDone: () => Register.done("training"),
   });
 
   /* ---------- 5 · Kurz-Check ---------- */
   const fragen = [
-    { q: "Etwas wird jedes Jahr 5 % mehr. Wie heißt der Wachstumsfaktor?",
+    { q: "Etwas wird jedes Jahr 5 % mehr. Wie groß ist der Wachstumsfaktor?",
       options: ["1,05", "0,05", "1,5"], right: 0,
       why: "100 % plus 5 % sind 105 %, also 1,05.",
       miss: [null, "Das ist nur der Teil, der dazukommt.", "Das wären 50 % mehr."] },
-    { q: "Etwas wird jedes Jahr 30 % weniger. Wie heißt der Faktor?",
+    { q: "Etwas wird jedes Jahr 30 % weniger. Wie groß ist der Faktor?",
       options: ["0,7", "0,3", "1,3"], right: 0,
       why: "100 % minus 30 % sind 70 %, also 0,7.",
       miss: [null, "Das ist der Teil, der weggeht. Gefragt ist, was bleibt.", "So würde es mehr werden."] },
@@ -397,7 +401,7 @@ document.addEventListener("DOMContentLoaded", () => {
       options: ["eine gerade Linie", "eine Kurve, die immer steiler wird", "eine Kurve, die immer flacher wird"], right: 0,
       why: "Es kommt immer gleich viel dazu. Das ist linear.",
       miss: [null, "Steiler wird sie nur, wenn jede Woche mehr dazukommt als davor.", "Flacher wird sie nur, wenn jede Woche weniger dazukommt als davor."] },
-    { q: "Ein Handy kostet neu 400 €. Jedes Jahr verliert es die Hälfte von seinem Wert. Was ist es nach 2 Jahren noch wert?",
+    { q: "Ein Handy kostet neu 400 €. Es ist jedes Jahr nur noch halb so viel wert wie im Jahr davor. Was ist es nach 2 Jahren noch wert?",
       options: ["100 €", "0 €", "200 €"], right: 0,
       why: "Nach 1 Jahr sind es 200 €, nach 2 Jahren die Hälfte davon: 100 €.",
       miss: [null, "Im 2. Jahr geht nur die Hälfte vom Rest weg.", "Das ist der Wert nach 1 Jahr."] },
@@ -421,7 +425,7 @@ document.addEventListener("DOMContentLoaded", () => {
       options: ["21 %", "20 %", "100 %"], right: 0,
       why: "1,1 mal 1,1 sind 1,21. Beim zweiten Mal steigt auch das Neue mit.",
       miss: [null, "Fast. Beim zweiten Mal sind es 10 % vom höheren Preis.", "Dann wäre der Preis doppelt so hoch."] },
-    { q: "Koffein hat eine Halbwertszeit von ungefähr 5 Stunden. Wie viel ist nach 10 Stunden noch im Körper?",
+    { q: "Koffein hat eine Halbwertszeit von 5 Stunden: Dann ist nur noch die Hälfte da. Wie viel ist nach 10 Stunden noch im Körper?",
       options: ["ein Viertel", "nichts mehr", "die Hälfte"], right: 0,
       why: "Nach 5 Stunden ist noch die Hälfte da, nach 10 Stunden die Hälfte davon.",
       miss: [null, "In den zweiten 5 Stunden geht nur die Hälfte vom Rest weg.", "Das gilt nach 5 Stunden."] },
