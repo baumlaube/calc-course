@@ -517,7 +517,8 @@
     /**
      * opts: { cols, rows, cells:{A1:"Text"|5|"=B5*B2"}, styles:{A4:"head"|"input"|"fix"|"label"},
      *         formats:{C:"eur", B2:"eur"}, editable:["C5"], select:"C5", actions:[{label, onClick, touch}], onChange,
-     *         drag: true (Ausfüllkästchen ziehen, Strg+D/Strg+R), fillable:["D6:D9"] (zusätzliche Zielzellen) }
+     *         drag: true (Ausfüllkästchen ziehen, Strg+D/Strg+R), fillable:["D6:D9"] (zusätzliche Zielzellen),
+     *         leerOk: true (kein „← leer!“, wenn eine leere Zelle in der Formel richtig ist) }
      * Ausfüllen geht nur in Zellen aus editable oder fillable. actions mit touch: true sieht man nur auf Touch-Geräten.
      * Mehrere Blätter wie in Calc: sheets:[{name, cells, styles, formats, editable}], sheet:"Januar" (Start) – dann gelten
      * cells/styles/formats/editable je Blatt, unten erscheinen Reiter. Bezüge wie $Januar.B8; tippt man eine Formel und
@@ -969,7 +970,7 @@
           if (td) { td.setAttribute("data-ref", ""); td.style.setProperty("--refc", color); }
         });
         const empty = ref.cells.length === 1 && si >= 0 && this.get(ref.cells[0], si) === null && this.tds[ref.cells[0]];
-        if (empty) {
+        if (empty && !this.o.leerOk) {
           const s = document.createElement("span");
           s.textContent = T("← leer!");
           s.style.color = color;

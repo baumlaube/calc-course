@@ -100,6 +100,19 @@
     },
   };
 
+  /** Reihenfolge der Antworten: gemischt, aber für dieselbe Frage immer gleich (F5, Sprachwechsel, „Zurück“). */
+  const reihenfolge = (item) => {
+    let h = 7;
+    for (const z of item.q + item.options.join("|")) h = (Math.imul(h, 31) + z.codePointAt(0)) >>> 0;
+    const ids = item.options.map((_, i) => i);
+    for (let i = ids.length - 1; i > 0; i--) {
+      h = (Math.imul(h ^ (h >>> 15), 2246822519) + 12345) >>> 0;
+      const j = (h >>> 8) % (i + 1);
+      [ids[i], ids[j]] = [ids[j], ids[i]];
+    }
+    return ids;
+  };
+
   /* ---------- eine Aufgabe zeichnen ---------- */
   function renderItem(item, host, diag, onResult, mem) {
     const rec = (ev) => { if (mem) mem.save(ev); };
@@ -129,8 +142,9 @@
           decimal: "comma", editable: [], select: t.select || "A1" });
       }
       const box = el("div", "choices");
-      item.options.forEach((opt, oi) => {
-        const b = el("button", "choice", T(opt));
+      const knoepfe = [];   // nach der Nummer in item.options, nicht nach dem Platz auf der Seite
+      reihenfolge(item).forEach((oi) => {
+        const b = knoepfe[oi] = el("button", "choice", T(item.options[oi]));
         b.type = "button";
         b.addEventListener("click", () => {
           rec({ k: "wahl", oi });
@@ -143,7 +157,7 @@
             finish(false);
             return;
           }
-          box.querySelectorAll("button").forEach((x, xi) => { x.disabled = true; if (xi === item.right) x.classList.add("right"); });
+          knoepfe.forEach((x, xi) => { x.disabled = true; if (xi === item.right) x.classList.add("right"); });
           if (!ok) b.classList.add("wrong");
           const miss = !ok && item.miss && item.miss[oi] ? T(item.miss[oi]) + " " : "";
           feedback(fb, T(ok ? "✔ Richtig!" : "✘ Nicht ganz.") + " " + miss + T(item.why) + (ok ? "" : more()), ok ? "ok" : "hint");
@@ -153,7 +167,7 @@
       });
       wrap.append(box, fb);
       host.appendChild(wrap);
-      if (mem && mem.ev && mem.ev.k === "wahl") { const b = box.querySelectorAll("button")[mem.ev.oi]; if (b) b.click(); }
+      if (mem && mem.ev && mem.ev.k === "wahl") { const b = knoepfe[mem.ev.oi]; if (b) b.click(); }
       return;
     }
 

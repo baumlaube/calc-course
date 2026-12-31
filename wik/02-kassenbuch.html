@@ -22,11 +22,11 @@
 <link rel="icon" href="../favicon.ico" sizes="any">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-<link rel="stylesheet" href="../assets/kurs.css?v=f31ad7acc2">
+<link rel="stylesheet" href="../assets/kurs.css?v=57c075b15b">
 <script src="../assets/i18n.js?v=86a573a20b" data-page="wik-02-kassenbuch" data-langs="de,en,uk,ar,ru,tr,fa,ro,sq,pl,vi,fr,es,bs"></script>
 <script src="../assets/kurs.js?v=a328b4052c"></script>
-<script src="../assets/minicalc.js?v=0d5e33b8c2" defer></script>
-<script src="../assets/wdh.js?v=27e5acf105" defer></script>
+<script src="../assets/minicalc.js?v=310b83a286" defer></script>
+<script src="../assets/wdh.js?v=e9e8225ef1" defer></script>
 <script src="../assets/register.js?v=a024714ac2" defer></script>
 <script src="../assets/anim.js?v=7348d88fa2" defer></script>
 <script src="../assets/spiel.js?v=fe2328845f" defer></script>
@@ -63,10 +63,12 @@
         <tr><th class="wort" lang="de">die Kasse</th><td>die Box mit dem Bargeld, z. B. am Kiosk</td></tr>
         <tr><th class="wort" lang="de">das Kassenbuch</th><td>eine Liste: Welches Geld kam in die Kasse, welches ging raus – und wie viel ist jetzt drin?</td></tr>
         <tr><th class="wort" lang="de">der Beleg</th><td>ein Zettel, der eine Zahlung beweist: z. B. ein Kassenbon vom Einkauf oder eine Quittung</td></tr>
+        <tr><th class="wort" lang="de">buchen</th><td>einen Beleg ins Kassenbuch eintragen</td></tr>
         <tr><th class="wort" lang="de">die Einnahme</th><td>Geld, das in die Kasse kommt, z. B. vom Verkauf</td></tr>
         <tr><th class="wort" lang="de">die Ausgabe</th><td>Geld, das aus der Kasse geht, z. B. für einen Einkauf</td></tr>
         <tr><th class="wort" lang="de">der Bestand</th><td>so viel Geld muss gerade in der Kasse sein</td></tr>
         <tr><th class="wort" lang="de">der Anfangsbestand</th><td>das Geld, das am Anfang schon in der Kasse ist</td></tr>
+        <tr><th class="wort" lang="de">die Spende</th><td>Geld, das jemand schenkt, z. B. die Eltern dem Kiosk</td></tr>
         <tr><th class="wort" lang="de">chronologisch</th><td>nach der Zeit geordnet: das Älteste zuerst</td></tr>
         <tr><th class="wort" lang="de">negativ</th><td>kleiner als null, mit Minus: −12,00 €</td></tr>
         <tr><th class="wort" lang="de">der Kassensturz</th><td>das Geld in der Kasse zählen und mit dem Bestand vergleichen</td></tr>
@@ -83,8 +85,8 @@
     <div id="calc1"></div>
     <p><strong>Überleg:</strong> Calc zeigt in F3 aber −27,00 €. Was ist falsch?</p>
     <div class="choices" id="predict">
-      <button type="button" class="choice" data-v="alt">Die Formel vergisst den alten Bestand aus F2.</button>
       <button type="button" class="choice" data-v="spalte">Die 27,00 € gehören in die Spalte Einnahme.</button>
+      <button type="button" class="choice" data-v="alt">Die Formel vergisst den alten Bestand aus F2.</button>
       <button type="button" class="choice" data-v="calc">Calc kann nicht mit Minus rechnen.</button>
     </div>
     <p class="fb" id="fb1" aria-live="polite"></p>
@@ -107,11 +109,11 @@
       <table class="plain">
         <thead><tr><th>Du willst …</th><th>So geht es in Calc</th></tr></thead>
         <tbody>
-          <tr><td>ein Kassenbuch anlegen</td><td>Kopfzeile: <strong>Nr. · Datum · Text · Einnahme · Ausgabe · Bestand</strong>. Die erste Zeile ist der Anfangsbestand.</td></tr>
+          <tr><td>ein Kassenbuch anlegen</td><td>Kopfzeile: <strong>Nr. · Datum · Text · Einnahme · Ausgabe · Bestand</strong>. In der Zeile darunter steht der Anfangsbestand.</td></tr>
           <tr><td>einen Beleg eintragen</td><td>Nach Datum, der älteste zuerst. Nummern der Reihe nach: 1, 2, 3 … Der Betrag kommt in <strong>Einnahme oder Ausgabe</strong> – nie in beide.</td></tr>
-          <tr><td>das Datum tippen</td><td>Mit Punkten und Jahr: <code>8.3.2027</code>. Calc zeigt 08.03.27. Mit vier Stellen: Zellen formatieren … → Zahlen → Kategorie Datum → <strong>31.12.1999</strong></td></tr>
+          <tr><td>das Datum tippen</td><td>Mit Punkten und Jahr: <code>8.3.2027</code>. Ohne Jahr nimmt Calc das Jahr von heute. Calc zeigt 08.03.27. Du willst 2027 sehen? Format → Zellen … → Zahlen → Datum, dort das Muster <strong>31.12.1999</strong> anklicken.</td></tr>
           <tr><td>den Bestand rechnen</td><td><code>=F4+D5-E5</code>, dann das Ausfüllkästchen nach unten ziehen. Eine leere Zelle zählt als 0.</td></tr>
-          <tr><td>Beträge wie im Büro</td><td>D:F markieren → Knopf <strong>Als Währung formatieren</strong>: 1.234,56 €</td></tr>
+          <tr><td>Beträge wie im Büro</td><td>Spalten D bis F markieren → Knopf <strong>Als Währung formatieren</strong>: 1.234,56 €</td></tr>
           <tr><td>prüfen, ob alles stimmt</td><td><strong>Kassensturz:</strong> das Geld in der Kasse zählen. Es muss genau so viel sein wie der letzte Bestand.</td></tr>
         </tbody>
       </table>
@@ -124,19 +126,19 @@
           <tr><td>du einen Verkauf bei Ausgabe einträgst</td><td>✘ Der Bestand wird zu klein – oft sogar negativ.</td><td>Geld kommt rein → Einnahme. Geld geht raus → Ausgabe.</td></tr>
           <tr><td>du <code>=D5-E5</code> ohne alten Bestand rechnest</td><td>✘ Jede Zeile fängt bei 0 an.</td><td><code>=F4+D5-E5</code> – der Bestand von oben gehört dazu</td></tr>
           <tr><td>du den Bestand im Kopf rechnest und tippst</td><td>✘ Ändert sich ein Betrag, bleibt die Zahl falsch stehen.</td><td>immer eine Formel</td></tr>
-          <tr><td>du <code>8.3.</code> ohne Jahr tippst</td><td>✘ Calc nimmt das Jahr von heute.</td><td>mit Jahr: <code>8.3.2027</code></td></tr>
+          <tr><td>du einen Betrag mit der Maus oder mit Strg+X in die andere Spalte schiebst</td><td>✘ Calc ändert auch die Formel. Der Bestand stimmt dann nicht.</td><td>in der richtigen Spalte neu tippen, die falsche Zelle mit Entf leeren</td></tr>
           <tr><td>du <code>44.10</code> mit Punkt tippst</td><td>✘ Text, steht links. Der Bestand zeigt #WERT!.</td><td><code>44,10</code> mit Komma</td></tr>
-          <tr><td>du die Belege so einträgst, wie sie auf dem Tisch liegen</td><td>✘ Der Bestand stimmt an keinem Tag.</td><td>erst nach Datum ordnen, dann eintragen</td></tr>
+          <tr><td>du die Belege so einträgst, wie sie auf dem Tisch liegen</td><td>✘ Der Bestand stimmt an manchen Tagen nicht.</td><td>erst nach Datum ordnen, dann eintragen</td></tr>
         </tbody>
       </table>
     </div>
     <div class="wissen" id="gut-zu-wissen">
       <h3 class="sub">💡 Gut zu wissen: So ist es im Betrieb</h3>
       <ul>
-        <li><strong>Keine Buchung ohne Beleg.</strong> Auf den Beleg kommt die Nummer aus dem Kassenbuch. Dann wird er abgeheftet.</li>
+        <li><strong>Keine Buchung ohne Beleg:</strong> Ohne Beleg wird nichts eingetragen. Auf den Beleg kommt die Nummer aus dem Kassenbuch. Dann wird er abgeheftet und viele Jahre aufgehoben.</li>
         <li>Einnahmen und Ausgaben jeden Tag eintragen. Am Abend: Kassensturz.</li>
         <li>Geld, das zur Bank gebracht wird, ist für die Kasse eine Ausgabe. Weg ist es nicht – es liegt jetzt auf dem Konto.</li>
-        <li>Im Kassenbuch eines Betriebs darf man nichts unkenntlich machen. Ein Fehler wird mit einer neuen Zeile berichtigt. Dein Kassenbuch in Calc ist zum Üben und für die Schülerfirma.</li>
+        <li>Im Kassenbuch eines Betriebs darf man nichts löschen oder überschreiben. Einen Fehler korrigiert man mit einer neuen Zeile. Dein Kassenbuch in Calc ist zum Üben und für die Schülerfirma.</li>
         <li>Viele Beträge tippen? Mit dem Ziffernblock rechts auf der Tastatur geht es schneller. Das übt die ★ Expedition.</li>
       </ul>
     </div>
@@ -145,7 +147,7 @@
   <!-- 4 · Training -->
   <section class="card" id="training" data-tab="Training" data-wait>
     <h2><span class="step-no">4</span> Training: Belege buchen <span class="chip">7 Min</span></h2>
-    <p class="lead">💪 Drei Wochen am Kiosk. Klick den <strong>ältesten Beleg</strong> an. Dann entscheide: <strong>Einnahme</strong> oder <strong>Ausgabe</strong>?</p>
+    <p class="lead">💪 Drei Wochen am Kiosk. Klick den <strong>ältesten Beleg</strong> an. Dann entscheide: <strong>Einnahme</strong> oder <strong>Ausgabe</strong>? Sind in Woche 1 alle Belege eingetragen, tippst du die Formel für den Bestand.</p>
     <div id="buchen"></div>
     <p class="fb" id="fb2" aria-live="polite"></p>
   </section>
@@ -163,7 +165,7 @@
   <section class="card calc-block" id="ueben">
     <h2><span class="step-no">6</span> Jetzt in LibreOffice Calc <span class="chip">45 Min</span></h2>
     <p class="lead">Jede Aufgabe ist eine eigene Datei. Oben in der Datei steht <strong>✔ FERTIG!</strong>, wenn alles stimmt. Zeig es deiner Lehrkraft.</p>
-    <p class="note">Aufgabe 1: Die Kontrolle für die Währung rechnet erst, wenn du Frage A tippst. Zeigt sie ✘, obwohl du es verbessert hast: Tipp Frage A einfach noch einmal. Aufgabe 2: Die Kontrolle in Spalte G zeigt erst etwas, wenn du Frage A gelöst hast – erst selbst suchen!</p>
+    <p class="note">Aufgabe 1: Die Kontrolle für die Währung rechnet erst, wenn du in der Datei die Antwort zu Frage A tippst. Zeigt sie ✘, obwohl du es verbessert hast? Dann tipp die Antwort noch einmal. Aufgabe 2: Die Kontrolle in Spalte G zeigt erst etwas, wenn du Frage A gelöst hast – erst selbst suchen!</p>
     <h3 class="sub"><span class="badge basis">Pflicht</span> Das machen alle</h3>
     <div class="dl">
       <a href="../downloads/w02-kassenbuch-1.ods" download>
@@ -249,7 +251,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
   /* ---------- 1 · Start: Wo ist das Geld? ---------- */
   const c1 = new MiniCalc(document.getElementById("calc1"), {
-    cols: 6, rows: 3, editable: [], decimal: "comma", select: "F3",
+    cols: 6, rows: 3, editable: [], decimal: "comma", leerOk: true, select: "F3",
     cells: { A1: "Nr.", B1: "Datum", C1: "Text", D1: "Einnahme", E1: "Ausgabe", F1: "Bestand",
       B2: tag(1, 3), C2: "Anfangsbestand", F2: 50,
       A3: 1, B3: tag(1, 3), C3: "Einkauf Brezeln", E3: 27, F3: "=D3-E3" },
@@ -265,15 +267,17 @@ document.addEventListener("DOMContentLoaded", () => {
     if (!ok) b.classList.add("wrong");
     c1.tds.F3.classList.add("problem");
     Register.done("problem");
-    feedback(fb1, (ok ? T("✔ Genau!") + " " : "") +
-      T("<code>=D3-E3</code> rechnet nur diese Zeile: 0 − 27 = −27. Die 50,00 € vom Anfang fehlen.") + " " +
-      T("Ein Minus in der Kasse gibt es nicht – sie kann nicht weniger als leer sein.") + " " +
-      T("Gleich rechnet Jonas: alter Bestand + Einnahme − Ausgabe …"), ok ? "ok" : "hint");
+    const warum = (ok ? T("✔ Genau!") : b.dataset.v === "spalte" ? T("✘ Die Spalte stimmt: Jonas hat bezahlt, also ist es eine Ausgabe.")
+      : T("✘ Calc rechnet richtig. Aber in der Formel fehlt etwas.")) + " " +
+      T("In F3 stand <code>=D3-E3</code>. Die leere Zelle D3 zählt als 0, also 0 − 27 = −27. Die 50,00 € vom Anfang fehlen.") + " " +
+      T("Ein Minus in der Kasse gibt es nicht – sie kann nicht weniger als leer sein.") + " ";
+    feedback(fb1, warum + T("Gleich rechnet Jonas neu …"), ok ? "ok" : "hint");
     setTimeout(() => {
       c1.tds.F3.classList.remove("problem");
       c1.set("F3", "=F2+D3-E3");
       c1.select("F3", false);
       c1.tds.F3.classList.remove("flash"); void c1.tds.F3.offsetWidth; c1.tds.F3.classList.add("flash");
+      feedback(fb1, warum + T("Jetzt rechnet F3 richtig: alter Bestand + Einnahme − Ausgabe = 23,00 €."), ok ? "ok" : "hint");
     }, 2400);
   });
 
@@ -293,10 +297,10 @@ document.addEventListener("DOMContentLoaded", () => {
   };
   Anim(animEl, {
     calc: { cols: 6, rows: 9, cells: ROH, styles: { C1: "f-titel", A3: "head", B3: "head", C3: "head", D3: "head", E3: "head", F3: "head" },
-      formats: { ...KB_FORMATE }, select: "F4", decimal: "comma" },
+      formats: { ...KB_FORMATE }, select: "F4", decimal: "comma", leerOk: true },
     intro: "So sieht das Kassenbuch vom Kiosk am 1. März aus. Klick auf Start.",
     steps: [
-      { say: "Jede Zeile ist ein Beleg: Nummer, Datum, Text, Einnahme oder Ausgabe. Ganz rechts der <strong>Bestand</strong> – so viel Geld muss in der Kasse sein. Am Anfang: <strong>50,00 €</strong> Wechselgeld.",
+      { say: "Für jeden Beleg gibt es eine Zeile: Nummer, Datum, Text, Einnahme oder Ausgabe. Ganz rechts der <strong>Bestand</strong> – so viel Geld muss in der Kasse sein. Am Anfang: <strong>50,00 €</strong> Wechselgeld.",
         run: async (h) => { h.mark(["F4"]); await h.wait(300); } },
       { say: "Beleg 1: Kassenbon der Bäckerei, 27,00 € für Brezeln. Das Geld geht aus der Kasse → Spalte <strong>Ausgabe</strong>.",
         run: async (h) => {
@@ -304,20 +308,20 @@ document.addEventListener("DOMContentLoaded", () => {
         } },
       { say: "Der neue Bestand: <strong>alter Bestand + Einnahme − Ausgabe</strong>. In F5: <code>=F4+D5-E5</code>. Die leere Einnahme zählt als 0.",
         run: async (h) => { await h.zeile("F5", "=F4+D5-E5"); await h.enter("F5"); } },
-      { say: "Beleg 2: Verkauf am Dienstag, 46,95 €. Jonas tippt den Betrag aus Versehen bei Ausgabe ein und zieht F5 nach unten. Stopp! <strong>−23,95 €</strong> – das kann nicht sein. In einer Kasse liegt nie weniger als 0 €.", knopf: "✎ Reparieren ▶",
+      { say: "Beleg 2: Verkauf am Dienstag, 46,95 €. Jonas tippt den Betrag aus Versehen bei Ausgabe ein und zieht F5 nach unten. Stopp! In F6 steht <strong>−23,95 €</strong> – das kann nicht sein. In einer Kasse liegt nie weniger als 0 €.", knopf: "✎ Reparieren ▶",
         run: async (h) => {
           await h.type("A6", "2"); await h.type("B6", "2.3.2027"); await h.type("C6", "Verkauf Dienstag"); await h.type("E6", "46,95");
           await h.fill("F5", ["F6"]); h.mark(["F6"]);
         } },
-      { say: "Ein Verkauf bringt Geld <strong>in</strong> die Kasse → Einnahme. Jonas schiebt den Betrag nach D6. Jetzt stimmt der Bestand: 69,95 €.",
-        run: async (h) => { h.set("E6", ""); h.set("D6", 46.95); h.flash(["D6", "E6", "F6"]); await h.wait(400); } },
-      { say: "Die nächsten Belege – immer nach Datum, der älteste zuerst. Einnahme oder Ausgabe?",
+      { say: "Ein Verkauf bringt Geld <strong>in</strong> die Kasse → Einnahme. Jonas tippt 46,95 in D6 und löscht E6 mit Entf. Jetzt stimmt der Bestand: 69,95 €.",
+        run: async (h) => { await h.type("D6", "46,95"); h.set("E6", ""); h.flash(["D6", "E6", "F6"]); await h.wait(400); } },
+      { say: "Die nächsten Belege – immer nach Datum, der älteste zuerst. Verkauf → Einnahme, Einkauf → Ausgabe.",
         run: async (h) => {
           zeile(h, 7, 3, 3, "Verkauf Mittwoch", 52.4, true); await h.wait(500);
           zeile(h, 8, 4, 4, "Einkauf Getränke", 64.8, false); await h.wait(500);
           zeile(h, 9, 5, 5, "Verkauf Freitag", 38.15, true); await h.wait(300);
         } },
-      { say: "F6 nach unten ziehen. Calc passt jede Zeile an: In F7 steht <code>=F6+D7-E7</code>.",
+      { say: "F6 nach unten ziehen. Calc passt die Formel in jeder Zeile an: In F7 steht <code>=F6+D7-E7</code>.",
         run: async (h) => { await h.fill("F6", ["F7", "F8", "F9"]); h.select("F7"); await h.wait(300); } },
       { say: "Kassensturz am Freitag: Jonas zählt das Geld in der Kasse – <strong>95,70 €</strong>. Genau wie in F9. ✔ Das Kassenbuch stimmt.",
         run: async (h) => {
@@ -354,13 +358,20 @@ document.addEventListener("DOMContentLoaded", () => {
       { d: [24, 6], art: "Kassenzettel", von: "Kiosk 8b", was: "Verkauf Donnerstag", betrag: 41.75, ein: true, warum: W.verkauf },
       { d: [23, 6], art: "Kassenbon", von: "Papier-Paul", was: "Servietten", betrag: 4.49, ein: false, warum: W.einkauf } ] },
   ];
-  const eur = (x) => x.toLocaleString("de-DE", { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + " €";
+  const eur = (x) => x.toLocaleString("de-DE", { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + "\u00a0€";
   const dat = ([d, m]) => `${String(d).padStart(2, "0")}.${String(m).padStart(2, "0")}.2027`;
   const wert = ([d, m]) => m * 100 + d;
   const bu = document.getElementById("buchen");
   const fb2 = document.getElementById("fb2");
   let runde = 0, gebucht = [], gewaehlt = null, fertig = false;
+  const MIT_FORMEL = 0;   // In dieser Woche bleibt der Bestand leer, bis die Formel getippt ist
 
+  /** Nächste Woche: Steht der Anfang vom Training über dem Fenster, dorthin rollen. */
+  function naechste() {
+    runde++; fb2.classList.remove("show"); neu();
+    const t = document.getElementById("training");
+    if (t.getBoundingClientRect().top < 0) t.scrollIntoView({ block: "start", behavior: "instant" });
+  }
   function neu() { gebucht = []; gewaehlt = null; zeige(); }
   function bestand() { return gebucht.reduce((s, b) => Math.round((s + (b.ein ? b.betrag : -b.betrag)) * 100) / 100, RUNDEN[runde].start); }
   function zeige(neueZeile) {
@@ -371,8 +382,8 @@ document.addEventListener("DOMContentLoaded", () => {
       html += `<div class="kb-stapel" role="group" aria-label="Belegstapel">` + R.belege.map((b, i) => gebucht.includes(b) ? "" :
         `<button type="button" class="beleg" data-i="${i}" aria-pressed="${gewaehlt === b}"><span class="b-art">${b.art}</span>` +
         `<span>${b.von}</span><span>${dat(b.d)}</span><span>${b.was}</span><strong class="b-betrag">${eur(b.betrag)}</strong></button>`).join("") +
-        `</div><div class="kb-knoepfe"><button type="button" class="btn" data-k="ein"${gewaehlt ? "" : " disabled"}>＋ ${T("Einnahme")}</button>` +
-        `<button type="button" class="btn" data-k="aus"${gewaehlt ? "" : " disabled"}>− ${T("Ausgabe")}</button></div>`;
+        `</div><div class="kb-knoepfe"><button type="button" class="btn" data-k="ein"${gewaehlt ? "" : ' aria-disabled="true"'}>＋ ${T("Einnahme")}</button>` +
+        `<button type="button" class="btn" data-k="aus"${gewaehlt ? "" : ' aria-disabled="true"'}>− ${T("Ausgabe")}</button></div>`;
     }
     html += `<div class="tbl-scroll"><table class="mc-grid kb-grid"><thead><tr><th></th>` +
       ["A", "B", "C", "D", "E", "F"].map((c) => `<th scope="col">${c}</th>`).join("") + `</tr></thead><tbody>` +
@@ -385,20 +396,56 @@ document.addEventListener("DOMContentLoaded", () => {
       const nc = neueZeile === n ? " neu" : "";
       html += `<tr><th scope="row">${n + 3}</th><td class="num${nc}">${n + 1}</td><td class="num${nc}">${dat(b.d)}</td><td class="${nc.trim()}">${b.art === "Kassenbon" ? "Einkauf " + b.was : b.was}</td>` +
         `<td class="num${nc}">${b.ein ? eur(b.betrag) : ""}</td><td class="num${nc}">${b.ein ? "" : eur(b.betrag)}</td>` +
-        `<td class="num${nc}${s < 0 ? " minus" : ""}">${eur(s)}</td></tr>`;
+        `<td class="num${nc}${s < 0 ? " minus" : ""}">${runde === MIT_FORMEL ? "" : eur(s)}</td></tr>`;
     });
     html += `</tbody></table></div>`;
     if (!offen.length) html += `<div class="btn-row"><button type="button" class="btn" id="kbWeiter"${runde < RUNDEN.length - 1 ? "" : " hidden"}>${T("Nächste Woche ▶")}</button></div>`;
     bu.innerHTML = html;
     const w = bu.querySelector("#kbWeiter");
-    if (w) w.addEventListener("click", () => { runde++; fb2.classList.remove("show"); neu(); });
+    if (w) w.addEventListener("click", () => { naechste(); });
+  }
+  /** Nach Woche 1: Bestand in F3 selbst tippen, dann füllt Calc die Zeilen darunter. */
+  function formelTippen() {
+    const zellen = { A1: "Nr.", B1: "Datum", C1: "Text", D1: "Einnahme", E1: "Ausgabe", F1: "Bestand", C2: "Anfangsbestand", F2: RUNDEN[runde].start };
+    gebucht.forEach((b, n) => {
+      const r = n + 3;
+      Object.assign(zellen, { ["A" + r]: n + 1, ["B" + r]: tag(...b.d), ["C" + r]: b.art === "Kassenbon" ? "Einkauf " + b.was : b.was, [(b.ein ? "D" : "E") + r]: b.betrag });
+    });
+    bu.innerHTML = `<p class="wdh-step">${T(`Woche ${runde + 1} von ${RUNDEN.length}`)} · ${T("Bestand rechnen")}</p><div></div>` +
+      `<div class="btn-row"><button type="button" class="btn" id="kbWeiter" hidden>${T("Nächste Woche ▶")}</button></div>`;
+    const c = new MiniCalc(bu.querySelector("div"), { cols: 6, rows: gebucht.length + 2, cells: zellen, editable: ["F3"], select: "F3", decimal: "comma", leerOk: true,
+      styles: { A1: "head", B1: "head", C1: "head", D1: "head", E1: "head", F1: "head", F3: "input" }, formats: { ...KB_FORMATE } });
+    const w = bu.querySelector("#kbWeiter");
+    w.addEventListener("click", () => { naechste(); });
+    let versuche = 0, geloest = false;
+    c.on((_, src) => {
+      if (src !== "edit" || geloest) return;
+      const raw = String(c.raw.F3 ?? "").replace(/[\s$]/g, "").toUpperCase(), v = c.get("F3");
+      if (!raw) return;
+      const nimmt = (a) => new RegExp(a + "(?!\\d)").test(raw);
+      const hinweis = !raw.startsWith("=") ? "✘ F3: Tipp eine Formel. Sie beginnt mit <code>=</code>."
+        : !nimmt("F2") ? "✘ F3: Der alte Bestand fehlt. Er steht in der Zeile darüber."
+        : MiniCalc.getippteZahl(raw) ? "✘ F3: Keine getippte Zahl. Nimm die Zellen."
+        : !nimmt("D3") || !nimmt("E3") ? "✘ F3: Nimm Einnahme und Ausgabe. Auch die leere Zelle gehört dazu. Dann passt die Formel in jeder Zeile."
+        : !(typeof v === "number" && Math.abs(v - 6.5) < 0.005) ? "✘ F3: Prüf die Rechenzeichen. Eine Einnahme kommt dazu, eine Ausgabe geht weg." : "";
+      if (hinweis) {
+        feedback(fb2, T(hinweis) + (++versuche > 2 ? " " + T("Die Regel steht im blauen Kasten. Klick oben auf „So geht's“.") : ""), "hint");
+        return;
+      }
+      geloest = true;
+      for (let r = 4; r < gebucht.length + 3; r++) c.set("F" + r, `=F${r - 1}+D${r}-E${r}`);
+      feedback(fb2, T("✔ Richtig! F3 wurde für dich nach unten gezogen. Klick F4 an: Dort steht jetzt <code>=F3+D4-E4</code>.") + " " +
+        T(`Kassensturz: In der Kasse liegen ${eur(bestand())} – genau wie im Kassenbuch.`), "ok");
+      w.hidden = false;
+    });
   }
   bu.addEventListener("click", (ev) => {
     const R = RUNDEN[runde];
     const karte = ev.target.closest(".beleg");
     if (karte) { const b = R.belege[+karte.dataset.i]; gewaehlt = gewaehlt === b ? null : b; zeige(); return; }
     const k = ev.target.closest(".kb-knoepfe button");
-    if (!k || k.disabled) return;
+    if (!k) return;
+    if (!gewaehlt) { feedback(fb2, T("Klick zuerst einen Beleg an."), "hint"); return; }
     const b = gewaehlt;
     const offen = R.belege.filter((x) => !gebucht.includes(x));
     const aelter = offen.filter((x) => wert(x.d) < wert(b.d)).sort((x, y) => wert(x.d) - wert(y.d))[0];
@@ -407,8 +454,14 @@ document.addEventListener("DOMContentLoaded", () => {
     gebucht.push(b); gewaehlt = null;
     zeige(gebucht.length - 1);
     const rest = R.belege.length - gebucht.length;
+    if (runde === MIT_FORMEL) {
+      if (rest) { feedback(fb2, T(`✔ Beleg ${gebucht.length} gebucht.`), "ok"); return; }
+      formelTippen();
+      feedback(fb2, T("✔ Alle Belege gebucht. Jetzt fehlt der Bestand. Tipp in F3 eine Formel: alter Bestand, Einnahme und Ausgabe."), "info");
+      return;
+    }
     if (rest) { feedback(fb2, T(`✔ Beleg ${gebucht.length} gebucht. Bestand jetzt: ${eur(bestand())}`), "ok"); return; }
-    let msg = T(`✔ Alle Belege gebucht. Kassensturz: In der Kasse liegen ${eur(bestand())} – genau wie im Kassenbuch.`);
+    let msg = T("✔ Alle Belege gebucht.") + " " + T(`Kassensturz: In der Kasse liegen ${eur(bestand())} – genau wie im Kassenbuch.`);
     if (runde < RUNDEN.length - 1) { feedback(fb2, msg, "ok"); bu.querySelector("#kbWeiter").focus(); }
     else {
       feedback(fb2, msg + "<br>" + T("🏆 Drei Wochen gebucht! Du weißt: nach Datum, und Geld rein = Einnahme, Geld raus = Ausgabe."), "ok");
@@ -420,13 +473,13 @@ document.addEventListener("DOMContentLoaded", () => {
   /* ---------- 5 · Kurz-Check ---------- */
   const fragen = [
     { q: "Welche Spalten hat ein Kassenbuch?",
-      options: ["Nr. · Datum · Text · Einnahme · Ausgabe · Bestand", "nur Einnahme und Ausgabe", "Artikel · Menge · Preis"], right: 0,
+      options: ["Nr. · Datum · Text · Einnahme · Ausgabe · Bestand", "Nr. · Datum · Text · Einnahme · Ausgabe", "Nr. · Artikel · Menge · Preis · Gesamt"], right: 0,
       why: "Mit Nummer und Datum findet man jeden Beleg. Der Bestand zeigt, wie viel Geld in der Kasse sein muss.",
-      miss: [null, "Dann weiß man nie, wie viel Geld gerade in der Kasse ist.", "Das ist eine Preisliste, kein Kassenbuch."] },
+      miss: [null, "Da fehlt der Bestand. Dann weiß man nie, wie viel Geld gerade in der Kasse ist.", "Das ist eine Preisliste, kein Kassenbuch."] },
     { q: "Der alte Bestand steht in F5, Einnahme in D6, Ausgabe in E6. Was steht in F6?",
       options: ["<code>=F5+D6-E6</code>", "<code>=D6-E6</code>", "<code>=F5+D6+E6</code>"], right: 0,
       why: "Alter Bestand + Einnahme − Ausgabe.",
-      miss: [null, "Da fehlt der alte Bestand – jede Zeile finge bei 0 an.", "Eine Ausgabe nimmt Geld weg: Minus."] },
+      miss: [null, "Da fehlt der alte Bestand. Jede Zeile würde wieder bei 0 anfangen.", "Eine Ausgabe nimmt Geld weg: Minus."] },
     { q: "In F6 steht <code>=F5+D6-E6</code>. Du ziehst F6 nach unten. Was steht in F7?",
       options: ["<code>=F6+D7-E7</code>", "<code>=F5+D6-E6</code>", "<code>=F5+D7-E7</code>"], right: 0,
       why: "Alle Bezüge rutschen eine Zeile nach unten. So nimmt jede Zeile den Bestand von oben.",
@@ -434,8 +487,8 @@ document.addEventListener("DOMContentLoaded", () => {
     { q: "In welcher Reihenfolge trägst du die Belege ein?",
       options: ["nach Datum, der älteste zuerst", "der größte Betrag zuerst", "so, wie sie auf dem Tisch liegen"], right: 0,
       why: "Chronologisch: So stimmt der Bestand an jedem Tag.",
-      miss: [null, "Dann stimmt der Bestand an keinem Tag.", "Erst nach Datum ordnen, dann eintragen."] },
-    { q: "Ein Kassenbon vom Einkauf beim Bäcker: 13,50 €. Wohin?",
+      miss: [null, "Dann stimmt der Bestand an manchen Tagen nicht.", "Erst nach Datum ordnen, dann eintragen."] },
+    { q: "Ein Kassenbon vom Einkauf beim Bäcker: 13,50 €. In welche Spalte kommt der Betrag?",
       options: ["Ausgabe", "Einnahme", "Bestand"], right: 0,
       why: "Der Kiosk bezahlt – das Geld geht aus der Kasse.",
       miss: [null, "Beim Einkauf kommt kein Geld rein – es geht raus.", "Der Bestand wird gerechnet, nicht getippt."] },
@@ -443,7 +496,7 @@ document.addEventListener("DOMContentLoaded", () => {
       options: ["eine Ausgabe von 120,00 €", "eine Einnahme von 120,00 €", "nichts – das Geld gehört ja noch dem Kiosk"], right: 0,
       why: "Für die Kasse ist es eine Ausgabe: Das Geld liegt nicht mehr drin.",
       miss: [null, "In die Kasse kommt nichts – es geht raus.", "Dann stimmt der Kassensturz nicht mehr: 120 € fehlen in der Kasse."] },
-    { q: "Der Bestand zeigt −12,40 €. Was bedeutet das?",
+    { q: "Im Kassenbuch zeigt der Bestand −12,40 €. Was bedeutet das?",
       options: ["Im Kassenbuch ist ein Fehler.", "Der Kiosk hat Schulden.", "Calc hat sich verrechnet."], right: 0,
       why: "In einer Kasse liegt nie weniger als 0 €. Ein Betrag steht falsch oder ein Beleg fehlt.",
       miss: [null, "Die Kasse kann nicht weniger als leer sein. Such den Fehler.", "Calc rechnet richtig – mit dem, was eingetragen ist."] },
@@ -455,16 +508,16 @@ document.addEventListener("DOMContentLoaded", () => {
       options: ["Es nimmt das Jahr von heute.", "Es zeigt einen Fehler.", "Es macht Text daraus."], right: 0,
       why: "Darum mit Jahr tippen: 8.3.2027.",
       miss: [null, "Kein Fehler – aber vielleicht das falsche Jahr.", "Mit zwei Punkten erkennt Calc ein Datum."] },
-    { q: "Wie steht ein Betrag wie im Büro da?",
+    { q: "Welcher Betrag ist geschrieben wie im Büro?",
       options: ["1.234,56 €", "1234,56", "1.234,6 €"], right: 0,
       why: "Tausenderpunkt, zwei Nachkommastellen, €: Knopf Als Währung formatieren.",
       miss: [null, "Ohne Tausenderpunkt und € liest man es schlecht.", "Geld immer mit zwei Nachkommastellen."] },
-    { q: "Bei Beleg 3 gibt es keine Einnahme. Was steht in D?",
-      options: ["nichts – die leere Zelle zählt als 0", "das Wort keine", "ein Minus"], right: 0,
-      why: "Leer lassen. Calc rechnet mit 0 weiter.",
-      miss: [null, "Mit Text kann Calc nicht rechnen: #WERT!.", "Ein Minus allein ist für Calc Text. Dann zeigt der Bestand #WERT!."] },
+    { q: "Du trägst einen Einkauf ein. Was kommt in die Spalte Einnahme?",
+      options: ["nichts, die Zelle bleibt leer", "das Wort keine", "noch einmal der Betrag"], right: 0,
+      why: "Die leere Zelle zählt als 0. Calc rechnet einfach weiter.",
+      miss: [null, "Mit Text kann Calc nicht rechnen: #WERT!.", "Nur eine Spalte! Sonst kommt der Betrag dazu und geht gleich wieder weg."] },
     { q: "Mia hat den Bestand im Kopf gerechnet und als Zahl getippt. Was ist das Problem?",
-      options: ["Ändert sich oben ein Betrag, bleibt die Zahl falsch.", "Calc kann getippte Zahlen nicht lesen.", "Es gibt kein Problem."], right: 0,
+      options: ["Ändert sich oben ein Betrag, bleibt die alte Zahl stehen.", "Calc kann getippte Zahlen nicht lesen.", "Es gibt kein Problem."], right: 0,
       why: "Nur eine Formel rechnet neu. Darum: immer =F…+D…-E…",
       miss: [null, "Lesen kann Calc sie – aber nicht neu rechnen.", "Doch: Der Fehler fällt erst beim Kassensturz auf."] },
   ];
