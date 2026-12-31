@@ -79,7 +79,7 @@
       if ((m = /^\d+(?:,\d+)?/.exec(rest))) { out.push({ t: "num", v: parseFloat(m[0].replace(",", ".")) }); i += m[0].length; continue; }
       if ((m = /^(<=|>=|<>|<|>|=)/.exec(rest))) { out.push({ t: "op", v: m[0] }); i += m[0].length; continue; }
       if ("+-*/^();%&".includes(rest[0])) { out.push({ t: "op", v: rest[0] }); i++; continue; }
-      if ((m = /^[A-Za-zÄÖÜäöü_][A-Za-zÄÖÜäöü_\d]*/.exec(rest))) { out.push({ t: "name", v: m[0] }); i += m[0].length; continue; }
+      if ((m = /^(?:\$?[A-Za-zÄÖÜäöü_][A-Za-zÄÖÜäöü_\d]*|\$?'[^']+'(?=!))/.exec(rest))) { out.push({ t: "name", v: m[0] }); i += m[0].length; continue; }
       throw E.SYN;
     }
     return out;
@@ -375,7 +375,7 @@
   function formulaRefs(f) {
     const refs = [];
     // optional mit Blatt davor: $Januar.B8 → sheet "Januar"
-    const re = /(?<![A-Za-zÄÖÜäöü_\d.'$])(?:\$?(?:'([^']+)'|([A-Za-zÄÖÜäöü_][A-Za-zÄÖÜäöü_\d]*))\.)?\$?([A-Za-z])\$?(\d+)(?::\$?([A-Za-z])\$?(\d+))?(?![\d(])/g;
+    const re = /(?<![A-Za-zÄÖÜäöü_\d.'$!])(?:\$?(?:'([^']+)'|([A-Za-zÄÖÜäöü_][A-Za-zÄÖÜäöü_\d]*))\.)?\$?([A-Za-z])\$?(\d+)(?::\$?([A-Za-z])\$?(\d+))?(?![\d(])/g;
     let m;
     while ((m = re.exec(f))) {
       const sheet = m[1] || m[2] || null;
@@ -575,6 +575,7 @@
         let v;
         if (raw === undefined || raw === null || raw === "") v = null;
         else if (typeof raw === "number") v = raw;
+        else if (typeof raw === "string" && raw.trim() === "=") v = "=";   // wie Calc: nur = und Enter bleibt als Text stehen
         else if (typeof raw === "string" && raw.startsWith("=")) {
           if (stack.has(key)) return E.CIRC;
           stack.add(key);
