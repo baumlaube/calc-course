@@ -519,7 +519,7 @@
  "Einnahme": "Einnahme (primitak)",
  "code:TT.MM.JJJJ": "code:TT.MM.JJJJ",
  "aus Lektion 4": "iz lekcije 4",
- "Geld, das du bekommst, z. B. Taschengeld": "novac koji dobiješ, npr. džeparac",
+ "Geld, das du bekommst, z. B. Taschengeld": "<strong>prihod, primanje</strong> – novac koji dobiješ, npr. džeparac",
  "Woche {} von {}": "Sedmica {} od {}",
  "Nächste Woche ▶": "Sljedeća sedmica ▶",
  "Anfangsbestand": "Anfangsbestand (početno stanje)",
@@ -695,5 +695,7 @@
  "Schreib Kommazahlen mit Komma, nicht mit Punkt.": "Decimalne brojeve piši sa zarezom, ne sa tačkom.",
  "Nach unten": "Nach unten (prema dolje)",
  "keine Farbe": "bez boje",
- "Zuerst muss {} stimmen. Deine Formel rechnet damit weiter.": "Prvo mora biti tačno <code>{}</code>. Tvoja formula dalje računa s tim."
+ "Zuerst muss {} stimmen. Deine Formel rechnet damit weiter.": "Prvo mora biti tačno <code>{}</code>. Tvoja formula dalje računa s tim.",
+ "Auf OK klicken": "Kliknuti na <strong>OK</strong>",
+ "Enter drücken": "Pritisnuti Enter"
 }

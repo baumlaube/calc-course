@@ -519,7 +519,7 @@
  "Einnahme": "Einnahme (hyrje)",
  "code:TT.MM.JJJJ": "code:TT.MM.JJJJ",
  "aus Lektion 4": "nga mësimi 4",
- "Geld, das du bekommst, z. B. Taschengeld": "para që merr, p.sh. paratë e xhepit",
+ "Geld, das du bekommst, z. B. Taschengeld": "<strong>e ardhura, hyrja</strong> – para që merr, p.sh. paratë e xhepit",
  "Woche {} von {}": "Java {} nga {}",
  "Nächste Woche ▶": "Java tjetër ▶",
  "Anfangsbestand": "Anfangsbestand (gjendja fillestare)",
@@ -695,5 +695,7 @@
  "Schreib Kommazahlen mit Komma, nicht mit Punkt.": "Shkruaji numrat dhjetorë me presje, jo me pikë.",
  "Nach unten": "Nach unten (lëviz poshtë)",
  "keine Farbe": "pa ngjyrë",
- "Zuerst muss {} stimmen. Deine Formel rechnet damit weiter.": "Së pari duhet të jetë e saktë <code>{}</code>. Formula jote vazhdon të llogarisë me të."
+ "Zuerst muss {} stimmen. Deine Formel rechnet damit weiter.": "Së pari duhet të jetë e saktë <code>{}</code>. Formula jote vazhdon të llogarisë me të.",
+ "Auf OK klicken": "Kliko te <strong>OK</strong>",
+ "Enter drücken": "Shtyp Enter"
 }

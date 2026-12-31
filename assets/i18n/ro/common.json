@@ -519,7 +519,7 @@
  "Einnahme": "Einnahme (încasare)",
  "code:TT.MM.JJJJ": "code:TT.MM.JJJJ",
  "aus Lektion 4": "din lecția 4",
- "Geld, das du bekommst, z. B. Taschengeld": "bani pe care îi primești, de ex. banii de buzunar",
+ "Geld, das du bekommst, z. B. Taschengeld": "<strong>venitul, încasarea</strong> – bani pe care îi primești, de ex. banii de buzunar",
  "Woche {} von {}": "Săptămâna {} din {}",
  "Nächste Woche ▶": "Săptămâna următoare ▶",
  "Anfangsbestand": "Anfangsbestand (sold inițial)",
@@ -695,5 +695,7 @@
  "Schreib Kommazahlen mit Komma, nicht mit Punkt.": "Scrie numerele zecimale cu virgulă, nu cu punct.",
  "Nach unten": "Nach unten (mută în jos)",
  "keine Farbe": "nicio culoare",
- "Zuerst muss {} stimmen. Deine Formel rechnet damit weiter.": "Mai întâi trebuie să fie corect <code>{}</code>. Formula ta calculează mai departe cu el."
+ "Zuerst muss {} stimmen. Deine Formel rechnet damit weiter.": "Mai întâi trebuie să fie corect <code>{}</code>. Formula ta calculează mai departe cu el.",
+ "Auf OK klicken": "Dă clic pe <strong>OK</strong>",
+ "Enter drücken": "Apasă Enter"
 }

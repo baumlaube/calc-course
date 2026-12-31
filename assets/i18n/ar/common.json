@@ -519,7 +519,7 @@
  "Einnahme": "Einnahme (إيراد)",
  "code:TT.MM.JJJJ": "code:TT.MM.JJJJ",
  "aus Lektion 4": "من الدرس 4",
- "Geld, das du bekommst, z. B. Taschengeld": "مال تحصل عليه، مثلًا المصروف",
+ "Geld, das du bekommst, z. B. Taschengeld": "<strong>الدخل</strong> – مال تحصل عليه، مثلًا المصروف",
  "Woche {} von {}": "الأسبوع {} من {}",
  "Nächste Woche ▶": "الأسبوع التالي ▶",
  "Anfangsbestand": "Anfangsbestand (الرصيد الافتتاحي)",
@@ -695,5 +695,7 @@
  "Schreib Kommazahlen mit Komma, nicht mit Punkt.": "اكتب الأعداد العشرية بفاصلة، لا بنقطة.",
  "Nach unten": "Nach unten (نقل إلى الأسفل)",
  "keine Farbe": "بلا لون",
- "Zuerst muss {} stimmen. Deine Formel rechnet damit weiter.": "أولًا يجب أن تكون ‏<code>{}</code> صحيحة. صيغتك تتابع الحساب بها."
+ "Zuerst muss {} stimmen. Deine Formel rechnet damit weiter.": "أولًا يجب أن تكون ‏<code>{}</code> صحيحة. صيغتك تتابع الحساب بها.",
+ "Auf OK klicken": "النقر على <strong>OK</strong>",
+ "Enter drücken": "الضغط على ‏Enter"
 }

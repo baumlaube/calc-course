@@ -519,7 +519,7 @@
  "Einnahme": "Einnahme (wpływ)",
  "code:TT.MM.JJJJ": "code:TT.MM.JJJJ",
  "aus Lektion 4": "z lekcji 4",
- "Geld, das du bekommst, z. B. Taschengeld": "pieniądze, które dostajesz, np. kieszonkowe",
+ "Geld, das du bekommst, z. B. Taschengeld": "<strong>dochód, wpływ</strong> – pieniądze, które dostajesz, np. kieszonkowe",
  "Woche {} von {}": "Tydzień {} z {}",
  "Nächste Woche ▶": "Następny tydzień ▶",
  "Anfangsbestand": "Anfangsbestand (stan początkowy)",
@@ -695,5 +695,7 @@
  "Schreib Kommazahlen mit Komma, nicht mit Punkt.": "Liczby dziesiętne pisz z przecinkiem, nie z kropką.",
  "Nach unten": "Nach unten (przesuń w dół)",
  "keine Farbe": "bez koloru",
- "Zuerst muss {} stimmen. Deine Formel rechnet damit weiter.": "Najpierw <code>{}</code> musi być dobrze. Twoja formuła liczy z tym dalej."
+ "Zuerst muss {} stimmen. Deine Formel rechnet damit weiter.": "Najpierw <code>{}</code> musi być dobrze. Twoja formuła liczy z tym dalej.",
+ "Auf OK klicken": "Kliknąć <strong>OK</strong>",
+ "Enter drücken": "Nacisnąć Enter"
 }

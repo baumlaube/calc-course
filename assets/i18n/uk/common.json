@@ -519,7 +519,7 @@
  "Einnahme": "Einnahme (надходження)",
  "code:TT.MM.JJJJ": "code:TT.MM.JJJJ",
  "aus Lektion 4": "з уроку 4",
- "Geld, das du bekommst, z. B. Taschengeld": "гроші, які ти отримуєш, напр. кишенькові гроші",
+ "Geld, das du bekommst, z. B. Taschengeld": "<strong>дохід, надходження</strong> – гроші, які ти отримуєш, напр. кишенькові гроші",
  "Woche {} von {}": "Тиждень {} з {}",
  "Nächste Woche ▶": "Наступний тиждень ▶",
  "Anfangsbestand": "Anfangsbestand (початковий залишок)",
@@ -695,5 +695,7 @@
  "Schreib Kommazahlen mit Komma, nicht mit Punkt.": "Пиши десяткові числа з комою, а не з крапкою.",
  "Nach unten": "Nach unten (перемістити вниз)",
  "keine Farbe": "без кольору",
- "Zuerst muss {} stimmen. Deine Formel rechnet damit weiter.": "Спочатку має бути правильною <code>{}</code>. Твоя формула рахує з нею далі."
+ "Zuerst muss {} stimmen. Deine Formel rechnet damit weiter.": "Спочатку має бути правильною <code>{}</code>. Твоя формула рахує з нею далі.",
+ "Auf OK klicken": "Клацнути на <strong>OK</strong>",
+ "Enter drücken": "Натиснути Enter"
 }

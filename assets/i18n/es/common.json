@@ -519,7 +519,7 @@
  "Einnahme": "Einnahme (ingreso)",
  "code:TT.MM.JJJJ": "code:TT.MM.JJJJ",
  "aus Lektion 4": "de la lección 4",
- "Geld, das du bekommst, z. B. Taschengeld": "dinero que recibes, p. ej. la paga",
+ "Geld, das du bekommst, z. B. Taschengeld": "<strong>el ingreso</strong> – dinero que recibes, p. ej. la paga",
  "Woche {} von {}": "Semana {} de {}",
  "Nächste Woche ▶": "Semana siguiente ▶",
  "Anfangsbestand": "Anfangsbestand (saldo inicial)",
@@ -695,5 +695,7 @@
  "Schreib Kommazahlen mit Komma, nicht mit Punkt.": "Escribe los decimales con coma, no con punto.",
  "Nach unten": "Nach unten (bajar)",
  "keine Farbe": "sin color",
- "Zuerst muss {} stimmen. Deine Formel rechnet damit weiter.": "Primero tiene que estar bien <code>{}</code>. Tu fórmula sigue calculando con esa celda."
+ "Zuerst muss {} stimmen. Deine Formel rechnet damit weiter.": "Primero tiene que estar bien <code>{}</code>. Tu fórmula sigue calculando con esa celda.",
+ "Auf OK klicken": "Hacer clic en <strong>OK</strong>",
+ "Enter drücken": "Pulsar Enter"
 }

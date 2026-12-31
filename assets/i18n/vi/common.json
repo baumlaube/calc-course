@@ -519,7 +519,7 @@
  "Einnahme": "Einnahme (thu)",
  "code:TT.MM.JJJJ": "code:TT.MM.JJJJ",
  "aus Lektion 4": "từ bài 4",
- "Geld, das du bekommst, z. B. Taschengeld": "tiền bạn nhận được, ví dụ tiền tiêu vặt",
+ "Geld, das du bekommst, z. B. Taschengeld": "<strong>khoản thu</strong> – tiền bạn nhận được, ví dụ tiền tiêu vặt",
  "Woche {} von {}": "Tuần {} / {}",
  "Nächste Woche ▶": "Tuần sau ▶",
  "Anfangsbestand": "Anfangsbestand (số dư đầu kỳ)",
@@ -695,5 +695,7 @@
  "Schreib Kommazahlen mit Komma, nicht mit Punkt.": "Hãy viết số thập phân bằng dấu phẩy, không dùng dấu chấm.",
  "Nach unten": "Nach unten (xuống dưới)",
  "keine Farbe": "không màu",
- "Zuerst muss {} stimmen. Deine Formel rechnet damit weiter.": "Trước hết <code>{}</code> phải đúng. Công thức của bạn dùng ô đó để tính tiếp."
+ "Zuerst muss {} stimmen. Deine Formel rechnet damit weiter.": "Trước hết <code>{}</code> phải đúng. Công thức của bạn dùng ô đó để tính tiếp.",
+ "Auf OK klicken": "Bấm vào <strong>OK</strong>",
+ "Enter drücken": "Nhấn Enter"
 }

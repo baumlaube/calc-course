@@ -519,7 +519,7 @@
  "Einnahme": "Einnahme (income)",
  "code:TT.MM.JJJJ": "code:TT.MM.JJJJ",
  "aus Lektion 4": "from lesson 4",
- "Geld, das du bekommst, z. B. Taschengeld": "money you get, e.g. pocket money",
+ "Geld, das du bekommst, z. B. Taschengeld": "<strong>income</strong> – money you get, e.g. pocket money",
  "Woche {} von {}": "Week {} of {}",
  "Nächste Woche ▶": "Next week ▶",
  "Anfangsbestand": "Anfangsbestand (opening balance)",
@@ -695,5 +695,7 @@
  "Schreib Kommazahlen mit Komma, nicht mit Punkt.": "Write decimal numbers with a comma, not with a point.",
  "Nach unten": "Nach unten (move down)",
  "keine Farbe": "no colour",
- "Zuerst muss {} stimmen. Deine Formel rechnet damit weiter.": "First <code>{}</code> must be right. Your formula uses it to go on calculating."
+ "Zuerst muss {} stimmen. Deine Formel rechnet damit weiter.": "First <code>{}</code> must be right. Your formula uses it to go on calculating.",
+ "Auf OK klicken": "Click <strong>OK</strong>",
+ "Enter drücken": "Press Enter"
 }

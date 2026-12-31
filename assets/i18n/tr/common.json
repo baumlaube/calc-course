@@ -519,7 +519,7 @@
  "Einnahme": "Einnahme (gelir)",
  "code:TT.MM.JJJJ": "code:TT.MM.JJJJ",
  "aus Lektion 4": "4. dersten",
- "Geld, das du bekommst, z. B. Taschengeld": "aldığın para, ör. harçlık",
+ "Geld, das du bekommst, z. B. Taschengeld": "<strong>gelir</strong> – aldığın para, ör. harçlık",
  "Woche {} von {}": "Hafta {} / {}",
  "Nächste Woche ▶": "Sonraki hafta ▶",
  "Anfangsbestand": "Anfangsbestand (açılış bakiyesi)",
@@ -695,5 +695,7 @@
  "Schreib Kommazahlen mit Komma, nicht mit Punkt.": "Ondalık sayıları noktayla değil, virgülle yaz.",
  "Nach unten": "Nach unten (aşağı taşı)",
  "keine Farbe": "renk yok",
- "Zuerst muss {} stimmen. Deine Formel rechnet damit weiter.": "Önce <code>{}</code> doğru olmalı. Formülün onunla hesaplamaya devam ediyor."
+ "Zuerst muss {} stimmen. Deine Formel rechnet damit weiter.": "Önce <code>{}</code> doğru olmalı. Formülün onunla hesaplamaya devam ediyor.",
+ "Auf OK klicken": "<strong>OK</strong> düğmesine tıklamak",
+ "Enter drücken": "Enter'a basmak"
 }

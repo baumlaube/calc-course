@@ -519,7 +519,7 @@
  "Einnahme": "Einnahme (поступление)",
  "code:TT.MM.JJJJ": "code:TT.MM.JJJJ",
  "aus Lektion 4": "из урока 4",
- "Geld, das du bekommst, z. B. Taschengeld": "деньги, которые ты получаешь, напр. карманные деньги",
+ "Geld, das du bekommst, z. B. Taschengeld": "<strong>доход, поступление</strong> – деньги, которые ты получаешь, напр. карманные деньги",
  "Woche {} von {}": "Неделя {} из {}",
  "Nächste Woche ▶": "Следующая неделя ▶",
  "Anfangsbestand": "Anfangsbestand (начальный остаток)",
@@ -695,5 +695,7 @@
  "Schreib Kommazahlen mit Komma, nicht mit Punkt.": "Пиши десятичные числа с запятой, а не с точкой.",
  "Nach unten": "Nach unten (переместить вниз)",
  "keine Farbe": "без цвета",
- "Zuerst muss {} stimmen. Deine Formel rechnet damit weiter.": "Сначала должна быть верной <code>{}</code>. Твоя формула считает с ней дальше."
+ "Zuerst muss {} stimmen. Deine Formel rechnet damit weiter.": "Сначала должна быть верной <code>{}</code>. Твоя формула считает с ней дальше.",
+ "Auf OK klicken": "Щёлкнуть по <strong>OK</strong>",
+ "Enter drücken": "Нажать Enter"
 }

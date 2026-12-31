@@ -519,7 +519,7 @@
  "Einnahme": "Einnahme (درآمد)",
  "code:TT.MM.JJJJ": "code:TT.MM.JJJJ",
  "aus Lektion 4": "از درس 4",
- "Geld, das du bekommst, z. B. Taschengeld": "پولی که می‌گیری، مثلاً پول توجیبی",
+ "Geld, das du bekommst, z. B. Taschengeld": "<strong>درآمد</strong> – پولی که می‌گیری، مثلاً پول توجیبی",
  "Woche {} von {}": "هفته {} از {}",
  "Nächste Woche ▶": "هفته بعد ▶",
  "Anfangsbestand": "Anfangsbestand (موجودی اول دوره)",
@@ -695,5 +695,7 @@
  "Schreib Kommazahlen mit Komma, nicht mit Punkt.": "عددهای اعشاری را با ویرگول بنویس، نه با نقطه.",
  "Nach unten": "Nach unten (بردن به پایین)",
  "keine Farbe": "بی‌رنگ",
- "Zuerst muss {} stimmen. Deine Formel rechnet damit weiter.": "اول باید ‏<code>{}</code> درست باشد. فرمول تو با آن ادامه‌ی حساب را انجام می‌دهد."
+ "Zuerst muss {} stimmen. Deine Formel rechnet damit weiter.": "اول باید ‏<code>{}</code> درست باشد. فرمول تو با آن ادامه‌ی حساب را انجام می‌دهد.",
+ "Auf OK klicken": "کلیک کردن روی <strong>OK</strong>",
+ "Enter drücken": "زدن ‏Enter"
 }
