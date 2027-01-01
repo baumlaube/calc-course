@@ -67,9 +67,13 @@
         <tr><th class="wort" lang="de">der Mengenrabatt</th><td>Wer viel kauft, zahlt weniger. Zum Beispiel ab 20 Stück 10 % billiger.</td></tr>
         <tr><th class="wort" lang="de">der Betrag</th><td>wie viel Geld es ist, z. B. 600 €</td></tr>
         <tr><th class="wort" lang="de">bezahlt · offen</th><td>bezahlt: Das Geld ist da. Offen: Das Geld fehlt noch.</td></tr>
+        <tr><th class="wort" lang="de">die Anzahlung</th><td>der Teil vom Preis, den man sofort bezahlt. Den Rest zahlt man später.</td></tr>
+        <tr><th class="wort" lang="de">der Versand</th><td>Etwas kommt mit der Post. Das kostet oft extra.</td></tr>
+        <tr><th class="wort" lang="de">der Aufdruck</th><td>das Bild oder die Schrift auf dem Hoodie</td></tr>
         <tr><th class="wort" lang="de">die Grenze</th><td>die Zahl, ab der sich etwas ändert, z. B. 20 Stück</td></tr>
         <tr><th class="wort" lang="de">die Bedingung</th><td>die Frage, die Calc prüft, z. B. „Sind es mindestens 20 Stück?“</td></tr>
-        <tr><th class="wort" lang="de">das Werkzeug</th><td>hier: eine Rechenart oder Funktion aus dem Kurs, z. B. Prozent oder WENN</td></tr>
+        <tr><th class="wort" lang="de">mahnen</th><td>jemandem schreiben: „Bitte bezahl jetzt, das Geld fehlt noch.“</td></tr>
+        <tr><th class="wort" lang="de">das Werkzeug</th><td>hier: etwas, das du im Kurs gelernt hast, z. B. Prozent, WENN oder Zellen färben</td></tr>
       </tbody>
     </table>
   </details>
@@ -81,19 +85,20 @@
     <h2><span class="step-no">1</span> Die Hoodie-Bestellung <span class="chip">3 Min</span></h2>
     <p class="lead">👕 Die Schülerfirma verkauft Abschluss-Hoodies für 25 € pro Stück. Im Angebot steht: <strong>ab 20 Stück 10 % Mengenrabatt</strong>. Paula macht das Büro. Die Formel für den Rabatt hat sie aus dem letzten Jahr übernommen.</p>
     <div id="calc1"></div>
-    <p><strong>Überleg:</strong> Die 9b bestellt genau 20 Hoodies. Was zeigt D7?</p>
+    <p>In D6 steht Paulas Formel: <code>=WENN(B6&gt;$B$1;C6*$B$2;0)</code>. Sie zieht die Formel nach unten bis D8.</p>
+    <p><strong>Überleg:</strong> Die 9b bestellt genau 20 Hoodies. Was zeigt dann D7?</p>
     <div class="choices" id="predict">
       <button type="button" class="choice" data-v="50">50,00 €</button>
       <button type="button" class="choice" data-v="0">0,00 €</button>
       <button type="button" class="choice" data-v="wert">#WERT!</button>
     </div>
     <p class="fb" id="fb1" aria-live="polite"></p>
-    <p class="note">🏁 Heute prüfst du, welche Werkzeuge aus Klasse 9 sitzen. Dann setzt du sie zusammen ein – wie im Büro. Nach den Aufgaben in Calc wartet ein Minispiel auf dich.</p>
+    <p class="note">🏁 Heute prüfst du, welche Werkzeuge aus Klasse 9 du noch kannst. Dann setzt du sie zusammen ein – wie im Büro. Nach den Aufgaben in Calc wartet ein Minispiel auf dich.</p>
   </section>
 
   <!-- 2 · Werkzeugkiste: eine Aufgabe zu jeder Lektion, am Ende die Liste zum Wiederholen -->
   <section class="card wdh" id="wdh" data-tab="Werkzeugkiste" data-wait>
-    <h2><span class="step-no">2</span> 🧰 Was sitzt? <span class="chip">7 Min</span></h2>
+    <h2><span class="step-no">2</span> 🧰 Was kannst du noch? <span class="chip">10 Min</span></h2>
     <p class="lead">Sieben Aufgaben, eine zu jeder Lektion aus Klasse 9. Es zählt dein <strong>erster</strong> Versuch. Am Ende siehst du, was du noch wiederholen solltest.</p>
     <div id="wdh-box"></div>
   </section>
@@ -109,10 +114,10 @@
         <tbody>
           <tr><td>Wie viel sind 10 %?</td><td><a href="../k9/02-prozentrechnung.html">Prozent</a></td><td><code>=C6*10%</code> oder <code>=C6*$B$2</code></td></tr>
           <tr><td>Ja oder nein? Ein Wort als Antwort</td><td><a href="../k9/03-wenn.html">WENN mit Text</a></td><td><code>=WENN(F6="nein";"mahnen";"")</code></td></tr>
-          <tr><td>Je nach Fall anders rechnen</td><td><a href="../k9/04-wenn-rechnen.html">WENN rechnet</a></td><td><code>=WENN(E6&gt;=150;0;6,9)</code></td></tr>
-          <tr><td>Die Grenze kann sich ändern</td><td><a href="../k9/05-wenn-grenzen.html">Grenze in eigener Zelle, mit $</a></td><td><code>=WENN(B6&gt;=$B$1;…;…)</code></td></tr>
-          <tr><td>Soll auf einen Blick auffallen</td><td><a href="../k9/06-bedingte-formatierung.html">Calc färbt selbst</a></td><td>Format → Bedingte Formatierung → Bedingung … → Weitere Regeln …</td></tr>
-          <tr><td>Mehrere Farben oder Text färben</td><td><a href="../k9/07-bedingte-formatierung-2.html">Ampel und Text</a></td><td>Zellwert ist · gleich · <code>"nein"</code></td></tr>
+          <tr><td>Je nach Fall anders rechnen</td><td><a href="../k9/04-wenn-rechnen.html">WENN mit Zahl</a></td><td><code>=WENN(B6&gt;=20;C6*10%;0)</code></td></tr>
+          <tr><td>Die Grenze kann sich ändern</td><td><a href="../k9/05-wenn-grenzen.html">Grenze in eigener Zelle, mit $</a></td><td><code>=WENN(B6&gt;=$B$1;C6*$B$2;0)</code></td></tr>
+          <tr><td>Etwas soll auffallen</td><td><a href="../k9/06-bedingte-formatierung.html">Calc färbt: eine Farbe</a></td><td>Format → Bedingte Formatierung → Bedingung … → Weitere Regeln …<br>Bei einem Wort: Zellwert ist · gleich · <code>"nein"</code></td></tr>
+          <tr><td>Mehrere Farben, z. B. rot, gelb, grün</td><td><a href="../k9/07-bedingte-formatierung-2.html">Ampel: mehrere Farben</a></td><td>Für jede Farbe eine Bedingung. Die strengste kommt zuerst.</td></tr>
           <tr><td>Etwas stimmt nicht</td><td><a href="../k9/01-fehlerdetektiv.html">Fehlerdetektiv</a></td><td>Zelle anklicken, Formel lesen, Ursache suchen</td></tr>
         </tbody>
       </table>
@@ -125,7 +130,7 @@
           <tr><td>„ab 20“ mit <code>&gt;</code> geschrieben</td><td>✘ Wer genau 20 hat, bekommt keinen Rabatt.</td><td>„ab 20“ heißt <code>&gt;=</code>, „über 20“ heißt <code>&gt;</code></td></tr>
           <tr><td>die Grenze in der Formel steht: <code>=WENN(B6&gt;=20;…)</code></td><td>✘ Ändert sich die Grenze, musst du jede Formel ändern.</td><td>Grenze in eine eigene Zelle, in der Formel mit <code>$</code></td></tr>
           <tr><td>Text ohne Anführungszeichen: <code>=WENN(…;Rabatt;…)</code></td><td>✘ Calc zeigt <code>#NAME?</code></td><td><code>"Rabatt"</code> in Anführungszeichen</td></tr>
-          <tr><td>eine Zahl in Anführungszeichen: <code>"0"</code></td><td>✘ Das ist Text. Damit kann Calc nicht weiterrechnen.</td><td><code>0</code> ohne Anführungszeichen</td></tr>
+          <tr><td>eine Zahl in Anführungszeichen: <code>"0"</code></td><td>✘ Das ist Text. Eine <code>SUMME</code> zählt Text nicht mit.</td><td><code>0</code> ohne Anführungszeichen</td></tr>
         </tbody>
       </table>
     </div>
@@ -274,7 +279,7 @@ document.addEventListener("DOMContentLoaded", () => {
     Register.done("problem");
     feedback(fb1, (ok ? T("✔ Genau!") + " " : "") +
       T("D7 zeigt <strong>0,00 €</strong>. In der Formel steht <code>&gt;</code> – „mehr als 20“. Die 9b hat genau 20 und bekommt keinen Rabatt, obwohl es im Angebot steht.") + " " +
-      T("Ein falsches Zeichen – 50 € und eine verärgerte Klasse. Darum prüfst du jetzt deine Werkzeuge."), ok ? "ok" : "hint");
+      T("Ein falsches Zeichen, und die 9b zahlt 50 € zu viel. Darum prüfst du jetzt deine Werkzeuge."), ok ? "ok" : "hint");
   });
 
   /* ---------- 3 · Erklär-Animation: Paula baut die Liste neu ---------- */
@@ -288,7 +293,7 @@ document.addEventListener("DOMContentLoaded", () => {
     steps: [
       { say: "Oben stehen die festen Werte in eigenen Zellen: Rabatt ab 20 Stück, 10 % Rabatt, 25 € pro Hoodie.",
         run: async (h) => { h.mark(["B1", "B2", "B3"]); } },
-      { say: "Betrag = Stück · Preis. Der Preis bekommt ein <code>$</code>, damit er beim Ziehen bleibt. (Klasse 8)",
+      { say: "Betrag = Stück · Preis. Der Preis bekommt ein <code>$</code>, damit er beim Ziehen fest bleibt.",
         run: async (h) => { await h.type("C6", "=B6*$B$3"); await h.fill("C6", ["C7", "C8", "C9"]); } },
       { say: "Rabatt nur ab 20 Stück: Calc muss entscheiden – <strong>WENN</strong>. Die Grenze steht in B1, also <code>$B$1</code>.",
         run: async (h) => { await h.zeile("D6", "=WENN(B6>=$B$1;"); h.zeileMark(">="); } },
@@ -298,9 +303,9 @@ document.addEventListener("DOMContentLoaded", () => {
         run: async (h) => { await h.zeile("D6", "=WENN(B6>=$B$1;C6*$B$2;0)"); await h.enter("D6"); await h.fill("D6", ["D7", "D8", "D9"]); h.select("D7"); h.mark(["D7"]); } },
       { say: "zu zahlen = Betrag − Rabatt. Eintippen, runterziehen – fertig gerechnet.",
         run: async (h) => { await h.type("E6", "=C6-D6"); await h.fill("E6", ["E7", "E8", "E9"]); } },
-      { say: "In Spalte F trägt Paula ein, wer bezahlt hat. Alle „nein“ sollen rot werden: Format → Bedingte Formatierung → Bedingung … → Weitere Regeln … Zellwert ist · gleich · <code>\"nein\"</code> → Schlecht.", knopf: "✎ OK ▶",
+      { say: "Jedes „nein“ soll rot werden. Paula markiert F6 bis F9: Format → Bedingte Formatierung → Bedingung … → Weitere Regeln … Zellwert ist · gleich · <code>\"nein\"</code> · Vorlage Schlecht (rot).", knopf: "✎ OK ▶",
         run: async (h) => { h.mark(bezahlt); } },
-      { say: "Calc färbt selbst. Text steht im Dialog in Anführungszeichen – wie bei WENN.",
+      { say: "Calc färbt selbst. Text steht auch im Fenster in Anführungszeichen – wie bei WENN.",
         run: async (h) => { Regeln.apply(h.c, bezahlt, rot); h.flash(["F7", "F9"]); await h.wait(500); } },
       { say: "Die 9b bezahlt. Paula tippt <strong>ja</strong> – und das Rot verschwindet von selbst.",
         run: async (h) => { Regeln.apply(h.c, bezahlt, rot); await h.type("F7", "ja"); Regeln.apply(h.c, bezahlt, rot); } },
@@ -315,39 +320,41 @@ document.addEventListener("DOMContentLoaded", () => {
   /* ---------- 4 · Training: Welches Werkzeug? ---------- */
   const fb2 = document.getElementById("fb2");
   const WZ = [
-    ["fehler", "🔍 Fehlerdetektiv"], ["prozent", "% Prozent"], ["text", "❓ WENN mit Text"], ["rechnen", "🔀 WENN rechnet"],
-    ["grenze", "📌 Grenze mit $"], ["farbe", "🎨 Calc färbt selbst"], ["ampel", "🚦 Ampel und Text"],
+    ["fehler", "🔍 Fehlerdetektiv"], ["prozent", "% Prozent"], ["text", "❓ WENN mit Text"], ["rechnen", "🔀 WENN mit Zahl"],
+    ["grenze", "📌 Grenze mit $"], ["farbe", "🎨 Calc färbt: eine Farbe"], ["ampel", "🚦 Ampel: mehrere Farben"],
   ];
   // ok: richtige Werkzeuge (das erste ist das beste) · bsp: so sieht es aus · miss: Hinweise für naheliegende falsche Wahl
   const AUFTRAG = [
     { text: "Eine Kundin fragt: Wie viel sind 15 % Rabatt auf 480 €?", ok: ["prozent"],
-      bsp: "Anteil vom Ganzen: <code>=B2*15%</code> = 72,00 €. Es gibt nichts zu entscheiden – also kein WENN.",
+      bsp: "Ein Anteil vom Ganzen. Stehen die 480 € in B2, heißt die Formel <code>=B2*15%</code>. Das sind 72,00 €. Es gibt nichts zu entscheiden – also kein WENN.",
       miss: { rechnen: "WENN brauchst du nur, wenn Calc zwischen zwei Fällen entscheiden muss. Hier gibt es nur einen Fall.",
         text: "WENN brauchst du nur, wenn Calc zwischen zwei Fällen entscheiden muss. Hier gibt es nur einen Fall." } },
-    { text: "In Spalte G soll der Versand stehen: ab 150 € kostenlos (0 €), sonst 6,90 €.", ok: ["rechnen", "grenze"],
-      bsp: "Zwei Fälle, die Antwort ist eine Zahl: <code>=WENN(E6&gt;=150;0;6,9)</code> – noch besser mit der 150 in einer eigenen Zelle.",
-      miss: { text: "Die Antwort ist eine Zahl, kein Wort. Zahlen schreibst du ohne Anführungszeichen – WENN rechnet.",
-        prozent: "Hier geht es nicht um einen Anteil. Calc muss entscheiden: 0 € oder 6,90 €." } },
-    { text: "Neben jeder Klasse soll „Rabatt“ oder „kein Rabatt“ stehen.", ok: ["text", "grenze"],
-      bsp: "Zwei Fälle, die Antwort ist ein Wort: <code>=WENN(B6&gt;=$B$1;\"Rabatt\";\"kein Rabatt\")</code>",
-      miss: { rechnen: "Hier wird nichts gerechnet. Die Antwort ist ein Wort – in Anführungszeichen.",
-        farbe: "Färben schreibt kein Wort in die Zelle. Dafür brauchst du WENN." } },
-    { text: "Die Chefin will die Rabatt-Grenze vielleicht von 20 auf 25 ändern – und dann nur eine einzige Zelle anfassen.", ok: ["grenze"],
-      bsp: "Die Grenze steht in B1. In der Formel: <code>$B$1</code>. Ändert sich die Grenze, änderst du nur B1.",
-      miss: { text: "WENN stimmt – aber steht die 20 in der Formel, musst du jede Formel ändern. Die Grenze gehört in eine eigene Zelle.",
-        rechnen: "WENN stimmt – aber steht die 20 in der Formel, musst du jede Formel ändern. Die Grenze gehört in eine eigene Zelle." } },
-    { text: "Alle Bestellungen über 500 € sollen grün werden – auch wenn sich eine Zahl ändert.", ok: ["farbe", "ampel"],
-      bsp: "Format → Bedingte Formatierung → Bedingung … → Weitere Regeln …: Zellwert ist · größer als · 500 → Gut.",
-      miss: { grenze: "Eine Grenze gibt es: 500. Aber der Auftrag will eine Farbe.", text: "WENN schreibt ein Ergebnis in die Zelle. Färben kann WENN nicht.", rechnen: "WENN schreibt ein Ergebnis in die Zelle. Färben kann WENN nicht." } },
+    { text: "In Spalte G soll die Anzahlung stehen. Kostet die Bestellung 300 € oder mehr, zahlt die Klasse 50 € sofort, sonst 0 €.", ok: ["rechnen", "grenze"],
+      bsp: "Zwei Fälle, die Antwort ist eine Zahl: <code>=WENN(E6&gt;=300;50;0)</code> – noch besser mit der 300 in einer eigenen Zelle.",
+      auch: "Die 300 steht in einer eigenen Zelle, zum Beispiel in B1: <code>=WENN(E6&gt;=$B$1;50;0)</code>. Das ist ein WENN mit Zahl.",
+      miss: { text: "WENN stimmt. Aber was soll in der Zelle stehen: ein Wort oder eine Zahl?",
+        prozent: "Hier geht es nicht um einen Anteil. Calc muss entscheiden: 50 € oder 0 €." } },
+    { text: "Neben jeder Klasse soll „liefern“ oder „abholen“ stehen. Geliefert wird ab 30 Stück.", ok: ["text", "grenze"],
+      bsp: "Zwei Fälle, die Antwort ist ein Wort: <code>=WENN(B6&gt;=30;\"liefern\";\"abholen\")</code> – noch besser mit der 30 in einer eigenen Zelle.",
+      auch: "Die 30 steht in einer eigenen Zelle, zum Beispiel in B1: <code>=WENN(B6&gt;=$B$1;\"liefern\";\"abholen\")</code>. Das ist ein WENN mit Text.",
+      miss: { rechnen: "WENN stimmt. Aber was soll in der Zelle stehen: ein Wort oder eine Zahl?",
+        farbe: "Färben schreibt kein Wort in die Zelle. Welches Werkzeug kann das?", ampel: "Färben schreibt kein Wort in die Zelle. Welches Werkzeug kann das?" } },
+    { text: "Die Chefin entscheidet jede Woche neu, ab wie viel Stück es Rabatt gibt. Paula will dann nur eine einzige Zelle ändern.", ok: ["grenze"],
+      bsp: "Die Zahl steht zum Beispiel in B1. In jeder Formel steht dann <code>$B$1</code>. Paula ändert nur B1.",
+      miss: { text: "WENN stimmt. Aber steht die Zahl in der Formel, muss Paula jede Formel ändern. Wo kann die Zahl sonst stehen?",
+        rechnen: "WENN stimmt. Aber steht die Zahl in der Formel, muss Paula jede Formel ändern. Wo kann die Zahl sonst stehen?" } },
+    { text: "Alle Bestellungen mit mehr als 30 Stück sollen grün werden – auch wenn sich eine Stückzahl ändert.", ok: ["farbe"],
+      bsp: "Format → Bedingte Formatierung → Bedingung … → Weitere Regeln …: Zellwert ist · größer als · 30 · Vorlage Gut (grün).",
+      miss: { ampel: "Färben stimmt. Aber wie viele Farben will der Auftrag?", grenze: "Eine Grenze gibt es: 30. Aber der Auftrag will eine Farbe.", text: "WENN schreibt ein Ergebnis in die Zelle. Färben kann WENN nicht.", rechnen: "WENN schreibt ein Ergebnis in die Zelle. Färben kann WENN nicht." } },
     { text: "In E8 steht #WERT!. Paula weiß nicht, warum.", ok: ["fehler"],
       bsp: "E8 anklicken und die Formel lesen: Mit welchen Zellen rechnet sie? In einer steht Text, z. B. „17 Stück“.",
-      miss: {} },
-    { text: "Die Spalte „bezahlt?“ zeigt ja oder nein. Alle „nein“ sollen rot werden.", ok: ["ampel", "farbe"],
-      bsp: "Zellwert ist · gleich · <code>\"nein\"</code> → Schlecht. Text steht im Dialog in Anführungszeichen.",
-      miss: { text: "WENN schreibt ein Ergebnis in die Zelle. Färben kann WENN nicht." } },
-    { text: "Hoodies im Lager: unter 10 Stück rot, unter 30 gelb, sonst grün.", ok: ["ampel"],
-      bsp: "Drei Bedingungen – die strengste zuerst: kleiner als 10 → rot · kleiner als 30 → gelb · sonst grün.",
-      miss: { farbe: "Färben stimmt – aber eine Farbe reicht hier nicht. Drei Farben sind eine Ampel. Die strengste Bedingung kommt zuerst." } },
+      miss: { farbe: "Die Farbe ändert nichts am Fehler. Was muss Paula zuerst herausfinden?", ampel: "Die Farbe ändert nichts am Fehler. Was muss Paula zuerst herausfinden?", text: "Noch eine Rechnung hilft hier nicht. Was muss Paula zuerst herausfinden?", rechnen: "Noch eine Rechnung hilft hier nicht. Was muss Paula zuerst herausfinden?", prozent: "Noch eine Rechnung hilft hier nicht. Was muss Paula zuerst herausfinden?", grenze: "Noch eine Rechnung hilft hier nicht. Was muss Paula zuerst herausfinden?" } },
+    { text: "Die Größe XXL gibt es nicht mehr. In der Spalte „Größe“ soll jedes „XXL“ rot werden.", ok: ["farbe"],
+      bsp: "Zellwert ist · gleich · <code>\"XXL\"</code> · Vorlage Schlecht (rot). Text steht auch im Fenster in Anführungszeichen.",
+      miss: { ampel: "Färben stimmt. Aber wie viele Farben will der Auftrag?", text: "WENN schreibt ein Ergebnis in die Zelle. Färben kann WENN nicht." } },
+    { text: "Wie viele Hoodies sind noch da? Unter 10 Stück rot, unter 30 gelb, sonst grün.", ok: ["ampel"],
+      bsp: "Drei Bedingungen – die strengste zuerst: kleiner als 10 → rot · kleiner als 30 → gelb · größer oder gleich 30 → grün.",
+      miss: { farbe: "Färben stimmt. Aber wie viele Farben will der Auftrag?" } },
   ];
   const WEG = {
     fehler: "Hier ist nichts kaputt. Gesucht ist ein Werkzeug zum Rechnen oder Färben.",
@@ -385,11 +392,11 @@ document.addEventListener("DOMContentLoaded", () => {
     b.classList.add("right");
     const auch = a.ok.length > 1 && key !== a.ok[0] ? " " + T("Auch gut!") : "";
     if (k < AUFTRAG.length - 1) {
-      feedback(fb2, T("✔ Richtig!") + auch + " " + T(a.bsp), "ok");
+      feedback(fb2, T("✔ Richtig!") + auch + " " + T(auch && a.auch ? a.auch : a.bsp), "ok");
       weiter.hidden = false;
       weiter.focus();
     } else {
-      feedback(fb2, T("✔ Richtig!") + auch + " " + T(a.bsp) + "<br>" + T("🏆 Alle acht geschafft! Du weißt, welches Werkzeug in welchen Auftrag gehört."), "ok");
+      feedback(fb2, T("✔ Richtig!") + auch + " " + T(auch && a.auch ? a.auch : a.bsp) + "<br>" + T("🏆 Alle acht geschafft! Du weißt, welches Werkzeug in welchen Auftrag gehört."), "ok");
       if (!fertig) { fertig = true; Register.done("training"); }
     }
   });
@@ -398,42 +405,54 @@ document.addEventListener("DOMContentLoaded", () => {
 
   /* ---------- 5 · Kurz-Check ---------- */
   const fragen = [
-    { q: "Im Angebot steht: Rabatt <strong>ab 20 Stück</strong>. Welche Frage stellt WENN?",
-      options: ["<code>B6&gt;=20</code>", "<code>B6&gt;20</code>", "<code>B6=20</code>"], right: 0,
-      why: "„ab 20“ heißt: 20 zählt mit. Das ist <code>&gt;=</code>.",
-      miss: [null, "Dann bekommt die Klasse mit genau 20 keinen Rabatt.", "Dann bekommen nur Klassen mit genau 20 Rabatt – nicht die mit 24."] },
-    { q: "Wie rechnest du 10 % Rabatt vom Betrag in C6?",
-      options: ["<code>=C6*10%</code>", "<code>=C6*10</code>", "<code>=C6+10%</code>"], right: 0,
-      why: "Rabatt = Betrag · Prozentsatz. Das % gehört dazu.",
-      miss: [null, "Das wäre das Zehnfache vom Betrag – ein sehr teurer Rabatt.", "Plus 10 % macht den Betrag nicht kleiner. Der Rabatt ist ein Anteil: mal."] },
-    { q: "Welche Formel schreibt „mahnen“, wenn in F6 „nein“ steht?",
-      options: ["<code>=WENN(F6=\"nein\";\"mahnen\";\"\")</code>", "<code>=WENN(F6=nein;mahnen;\"\")</code>", "<code>=WENN(F6&gt;\"nein\";\"mahnen\";\"\")</code>"], right: 0,
+    { q: "In B6 steht die Stückzahl. <strong>Mindestens 12 Stück</strong>: Dann gibt es ein Poster dazu. Welche Frage stellt WENN?",
+      options: ["<code>B6&gt;=12</code>", "<code>B6&gt;12</code>", "<code>B6=12</code>"], right: 0,
+      why: "„mindestens 12“ heißt: 12 zählt mit. Das ist <code>&gt;=</code>.",
+      miss: [null, "Und wer genau 12 bestellt? Der geht dann leer aus.", "Und wer 24 bestellt? Der geht dann leer aus."] },
+    { q: "Die Schülerfirma gibt 5 % vom Betrag in C6 an das Tierheim. Wie rechnest du das aus?",
+      options: ["<code>=C6*5%</code>", "<code>=C6*5</code>", "<code>=C6-5%</code>"], right: 0,
+      why: "Anteil = Betrag · Prozentsatz. Das % gehört dazu.",
+      miss: [null, "Das wäre fünfmal so viel wie der ganze Betrag.", "Gesucht ist ein Teil vom Betrag. Welches Rechenzeichen passt dazu?"] },
+    { q: "Welche Formel schreibt „einpacken“, wenn in G6 „bezahlt“ steht?",
+      options: ["<code>=WENN(G6=\"bezahlt\";<wbr>\"einpacken\";<wbr>\"\")</code>", "<code>=WENN(G6=bezahlt;<wbr>einpacken;<wbr>\"\")</code>", "<code>=WENN(G6&gt;\"bezahlt\";<wbr>\"einpacken\";<wbr>\"\")</code>"], right: 0,
       why: "Text steht in Anführungszeichen – in der Frage und im Ergebnis.",
-      miss: [null, "Ohne Anführungszeichen sucht Calc nach einem Namen und zeigt #NAME?.", "Bei Text fragst du mit = (gleich), nicht mit größer als."] },
-    { q: "Die Grenze steht in B1. Welche Formel in D6 kannst du nach unten ziehen?",
-      options: ["<code>=WENN(B6&gt;=$B$1;C6*10%;0)</code>", "<code>=WENN(B6&gt;=B1;C6*10%;0)</code>", "<code>=WENN($B$6&gt;=$B$1;C6*10%;0)</code>"], right: 0,
-      why: "B6 soll beim Ziehen mitwandern, die Grenze B1 nicht. Darum bekommt nur B1 das $.",
-      miss: [null, "Beim Ziehen wird aus B1 dann B2, B3 … – dort steht keine Grenze.", "Mit $B$6 fragt jede Zeile nach der 9a."] },
-    { q: "In C8 steht <code>#WERT!</code>. In B8 steht <code>17 Stück</code>. Was tust du?",
-      options: ["In B8 nur <code>17</code> tippen", "Die Formel in C8 löschen", "Spalte C breiter ziehen"], right: 0,
-      why: "„17 Stück“ ist Text. Mit Text kann Calc nicht rechnen. Tipp nur die Zahl.",
-      miss: [null, "Die Formel ist richtig. Die Ursache steckt in B8.", "Bei ### hilft breiter ziehen. #WERT! heißt: Text in der Rechnung."] },
-    { q: "Bestellungen über 500 € sollen grün werden – auch wenn sich eine Zahl ändert. Was nimmst du?",
-      options: ["Format → Bedingte Formatierung → Bedingung … → Weitere Regeln …", "Hintergrundfarbe von Hand", "<code>=WENN(C6&gt;500;\"grün\";\"\")</code>"], right: 0,
-      why: "Die bedingte Formatierung prüft jedes Mal neu und färbt selbst.",
-      miss: [null, "Von Hand gefärbt bleibt grün, auch wenn der Betrag kleiner wird.", "WENN schreibt das Wort „grün“ in die Zelle – färben kann es nicht."] },
-    { q: "Ampel im Lager: rot unter 10, gelb unter 30. Welche Bedingung steht oben?",
-      options: ["kleiner als 10 → rot", "kleiner als 30 → gelb", "egal"], right: 0,
+      miss: [null, "So zeigt Calc #NAME?. Was fehlt um die Wörter?", "Ein Wort ist nicht „größer als“ ein anderes. Wie fragst du, ob es das gleiche Wort ist?"] },
+    { q: "In B4 steht die Stückzahl, in E1 die Grenze. Welche Formel in C4 kannst du nach unten ziehen?",
+      options: ["<code>=WENN(B4&gt;=$E$1;<wbr>\"Poster\";<wbr>\"\")</code>", "<code>=WENN(B4&gt;=E1;<wbr>\"Poster\";<wbr>\"\")</code>", "<code>=WENN($B$4&gt;=$E$1;<wbr>\"Poster\";<wbr>\"\")</code>"], right: 0,
+      why: "B4 soll beim Ziehen mitwandern, die Grenze in E1 nicht. Darum bekommt nur E1 das $.",
+      miss: [null, "Eine Zeile tiefer steht dann E2 in der Formel. Dort ist keine Grenze.", "Dann fragt jede Zeile nach der Klasse in Zeile 4."] },
+    { q: "In E9 steht <code>#WERT!</code>. E9 rechnet mit B9, und dort steht <code>24 Stk.</code> Was tust du?",
+      options: ["In B9 nur <code>24</code> tippen", "Die Formel in E9 löschen", "Spalte E breiter ziehen"], right: 0,
+      why: "„24 Stk.“ ist Text. Mit diesem Text kann Calc nicht rechnen. Tipp nur die Zahl.",
+      miss: [null, "Die Formel ist richtig. Womit rechnet sie?", "Das hilft, wenn Calc ### zeigt."] },
+    { q: "D10 ist durch eine bedingte Formatierung grün: „größer als 0“. Jetzt wird D10 zu 0. Was passiert?",
+      options: ["Das Grün verschwindet von selbst", "D10 bleibt grün, bis du die Farbe löschst", "D10 zeigt einen Fehlerwert"], right: 0,
+      why: "Die bedingte Formatierung prüft jedes Mal neu. 0 ist nicht größer als 0.",
+      miss: [null, "So ist es, wenn du von Hand färbst. Hier färbt Calc.", "Die 0 ist eine ganz normale Zahl. Es geht nur um die Farbe."] },
+    { q: "Geld in der Kasse: unter 50 € rot, unter 100 € gelb. Welche Bedingung kommt an die erste Stelle?",
+      options: ["kleiner als 50 → rot", "kleiner als 100 → gelb", "Die Reihenfolge ist egal"], right: 0,
       why: "Calc nimmt die erste Bedingung, die passt. Die strengste kommt zuerst.",
-      miss: [null, "Dann sind 5 Stück gelb: 5 ist ja auch kleiner als 30. Die erste passende Bedingung gewinnt.", "Nicht egal: Calc nimmt die erste Bedingung, die passt."] },
-    { q: "Ab 150 € kein Versand, sonst 6,90 €. Was steht im Sonst-Teil?",
-      options: ["<code>6,9</code>", "<code>\"6,90 €\"</code>", "<code>0</code>"], right: 0,
-      why: "Eine Zahl ohne Anführungszeichen und ohne €. Das € kommt über das Format.",
-      miss: [null, "In Anführungszeichen ist es Text – damit kann Calc nicht weiterrechnen.", "0 € gilt ab 150 € – das ist der Dann-Teil."] },
-    { q: "Die 9d hat 5 € zu viel bezahlt. In D9 steht −5 €. Die Formel <code>=WENN(…;\"bezahlt\";\"offen\")</code> soll „bezahlt“ zeigen. Welche Frage kommt vorne hinein?",
+      miss: [null, "Probier es mit 20 €: Das ist auch kleiner als 100. Welche Farbe kommt dann?", "Calc nimmt die erste Bedingung, die passt. Probier beide Reihenfolgen mit 20 €."] },
+    { q: "Unter 10 Stück kostet der Aufdruck 15 € extra, sonst nichts. Was steht im Dann-Teil? <code>=WENN(B6&lt;10; … ; … )</code>",
+      options: ["<code>15</code>", "<code>\"15 €\"</code>", "<code>0</code>"], right: 0,
+      why: "Eine Zahl, ohne Anführungszeichen und ohne €. Das € kommt über das Format.",
+      miss: [null, "In Anführungszeichen ist es Text. Zählt eine SUMME das mit?", "Für wen gilt der Dann-Teil: für kleine oder für große Bestellungen?"] },
+    { q: "In D9 steht, wie viele Hoodies noch fehlen. Es kamen 5 zu viel: D9 zeigt −5. Die Formel <code>=WENN(…;\"komplett\";\"fehlt noch\")</code> soll „komplett“ zeigen. Welche Frage kommt vorne hinein?",
       options: ["<code>D9&lt;=0</code>", "<code>D9=0</code>", "<code>D9&gt;0</code>"], right: 0,
       why: "0 oder weniger heißt: Es fehlt nichts mehr. Das ist <code>&lt;=</code>.",
-      miss: [null, "−5 ist nicht gleich 0. Die 9d würde „offen“ zeigen.", "−5 ist nicht größer als 0. Dann zeigt diese Formel „offen“."] },
+      miss: [null, "Ist −5 gleich 0? Was zeigt die Formel dann?", "Ist −5 größer als 0? Was zeigt die Formel dann?"] },
+    { q: "In 30 Formeln steht <code>$B$1</code>, die Grenze. Die Grenze steigt von 20 auf 25. Was änderst du?",
+      options: ["Nur die Zahl in B1", "Alle 30 Formeln", "Die erste Formel, dann ziehst du sie neu"], right: 0,
+      why: "Alle Formeln schauen in B1 nach. Darum steht die Grenze in einer eigenen Zelle.",
+      miss: [null, "In den Formeln steht keine 20. Woher kommt die Grenze?", "In der Formel steht keine 20. Woher kommt die Grenze?"] },
+    { q: "Ein lauter Fehler zeigt einen Fehlerwert. Ein leiser Fehler sieht richtig aus. Welcher Fehler ist leise?",
+      options: ["Die Summe vergisst die letzte Zeile", "In C8 steht <code>#WERT!</code>", "In D6 steht <code>#NAME?</code>"], right: 0,
+      why: "Calc zeigt eine normale Zahl, aber sie ist falsch. Darum liest du bei einer Kontrolle auch die Formeln.",
+      miss: [null, "Den siehst du sofort. Gesucht ist ein Fehler, den man leicht übersieht.", "Den siehst du sofort. Gesucht ist ein Fehler, den man leicht übersieht."] },
+    { q: "In E9 hat jemand 300 getippt, statt eine Formel zu schreiben. Jetzt steigt der Preis. Was zeigt E9?",
+      options: ["Immer noch 300", "Den neuen Betrag", "<code>#WERT!</code>"], right: 0,
+      why: "Eine getippte Zahl rechnet nicht mit. Nur Formeln ändern sich von selbst.",
+      miss: [null, "Dafür müsste E9 wissen, wie gerechnet wird. Was steht in E9?", "300 ist eine normale Zahl. Calc merkt den Fehler nicht."] },
   ];
   // Kurz-Check: zufällige Runden aus allen Fragen
   kurzCheck(document.getElementById("quiz"), fragen, { onDone: () => Register.done("check") });
@@ -464,11 +483,12 @@ document.addEventListener("DOMContentLoaded", () => {
       why: "„25 Euro“ ist Text. Mit Text kann Calc nicht rechnen. Tipp nur 25 – das € kommt über das Format.",
       miss: [null, "<code>=A2*B2</code> ist richtig. Die Ursache steckt in einer Zelle, mit der sie rechnet.", "Ist eine Spalte zu schmal, zeigt Calc ###."] },
     { type: "tippen", href: "../k9/02-prozentrechnung.html", title: "2 · Prozentrechnung",
-      q: "Die 9a bekommt 10 % Rabatt. Rechne den Rabatt in € in B2 aus.",
+      q: "Die 9a bekommt 10 % Rabatt. Wie viel Euro sind das? Schreib eine Formel in B2.",
       table: { cols: 2, rows: 2, cells: { A1: "Betrag", B1: "Rabatt", A2: 600 },
         styles: { A1: "head", B1: "head" }, formats: { A: "eur", B: "eur" } },
       cell: "B2", solution: "=A2*10%",
-      check: Wdh.checks.formel({ refs: ["A2"], value: 60, bad: { "%/100": "Mit % brauchst du kein /100: <code>=A2*10%</code>" } }),
+      check: (c, raw, v, item) => raw.startsWith("=") && !raw.replace(/\$/g, "").includes("A2") ? "Nimm die Zelle A2 statt der 600. Nur die Prozent darfst du in die Formel tippen."
+        : /\*10$|^=10\*/.test(raw) ? "Das ist zehnmal so viel wie der Betrag. Was fehlt hinter der 10?" : Wdh.checks.formel({ refs: ["A2"], value: 60, bad: { "%/100": "Mit dem Zeichen % brauchst du kein /100 mehr." } })(c, raw, v, item),
       why: "Rabatt = Betrag · Prozentsatz: 600 € · 10 % = 60,00 €." },
     { type: "tippen", href: "../k9/03-wenn.html", title: "3 · WENN 1",
       q: "Ist noch Geld offen? Schreib in B2 mit WENN: Ist A2 größer als 0, dann „offen“, sonst „bezahlt“.",
@@ -476,7 +496,7 @@ document.addEventListener("DOMContentLoaded", () => {
         styles: { A1: "head", B1: "head" }, formats: { A: "eur" } },
       cell: "B2", solution: "=WENN(A2>0;\"offen\";\"bezahlt\")",
       check: Wdh.checks.wenn({ cell: "A2", at: "B2", cases: [[50, "offen"], [0, "bezahlt"]] }),
-      why: "<code>=WENN(A2&gt;0;\"offen\";\"bezahlt\")</code> – Text steht in Anführungszeichen." },
+      why: "Zwei Fälle, zwei Wörter. Text steht in Anführungszeichen." },
     { type: "tippen", href: "../k9/04-wenn-rechnen.html", title: "4 · WENN 2",
       q: "Ab 150 € ist der Versand kostenlos (0), sonst kostet er 6,90 €. Schreib die Formel in B2.",
       table: { cols: 2, rows: 2, cells: { A1: "Bestellwert", B1: "Versand", A2: 120 },
@@ -484,24 +504,24 @@ document.addEventListener("DOMContentLoaded", () => {
       cell: "B2", solution: "=WENN(A2>=150;0;6,9)",
       check: Wdh.checks.wenn({ cell: "A2", at: "B2", number: true, cases: [[120, 6.9], [100, 6.9], [150, 0], [200, 0]],
         edge: [150, "Bei genau 150 € kostet es bei dir noch Versand. „ab 150“ heißt <code>&gt;=</code>."] }),
-      why: "<code>=WENN(A2&gt;=150;0;6,9)</code> – Zahlen ohne Anführungszeichen." },
+      why: "„ab 150“ zählt die 150 mit. Zahlen stehen ohne Anführungszeichen." },
     { type: "tippen", href: "../k9/05-wenn-grenzen.html", title: "5 · WENN 3",
-      q: "Die Grenze steht in B1. Schreib in B3 „Rabatt“, wenn A3 mindestens so groß ist, sonst „kein Rabatt“. Die Formel soll man nach unten ziehen können.",
+      q: "Die Grenze steht in B1. Ist A3 mindestens so groß wie die Grenze, soll in B3 „Rabatt“ stehen, sonst „kein Rabatt“. Schreib die Formel so, dass man sie nach unten ziehen kann.",
       table: { cols: 2, rows: 3, cells: { A1: "Rabatt ab", B1: 20, A2: "Stück", B2: "Rabatt?", A3: 24 },
         styles: { A1: "label", B1: "fix", A2: "head", B2: "head" } },
       cell: "B3", solution: "=WENN(A3>=$B$1;\"Rabatt\";\"kein Rabatt\")",
       check: Wdh.checks.wenn({ cell: "A3", at: "B3", fix: "B1", cases: [[24, "Rabatt"], [20, "Rabatt"], [15, "kein Rabatt"]],
         edge: [20, "Bei genau 20 Stück gibt es bei dir keinen Rabatt. „mindestens“ heißt <code>&gt;=</code>."] }),
-      why: "<code>=WENN(A3&gt;=$B$1;\"Rabatt\";\"kein Rabatt\")</code> – die Grenze mit $." },
+      why: "Die Grenze bekommt das $. So bleibt sie beim Ziehen in B1." },
     { type: "wahl", href: "../k9/06-bedingte-formatierung.html", title: "6 · Bedingte Formatierung 1",
       q: "Alle Bestellungen über 500 € sollen grün werden – auch wenn sich später eine Zahl ändert. Was nimmst du?",
       options: ["Format → Bedingte Formatierung → Bedingung … → Weitere Regeln …", "Hintergrundfarbe von Hand", "<code>=WENN(C6&gt;500;\"grün\";\"\")</code>"], right: 0,
       why: "Die bedingte Formatierung prüft jedes Mal neu und färbt selbst.",
       miss: [null, "Von Hand gefärbt bleibt grün, auch wenn der Betrag kleiner wird.", "WENN schreibt das Wort „grün“ in die Zelle – färben kann es nicht."] },
     { type: "wahl", href: "../k9/07-bedingte-formatierung-2.html", title: "7 · Bedingte Formatierung 2",
-      q: "In Spalte F steht „ja“ oder „nein“. Alle „nein“ sollen rot werden. Was steht im Dialog?",
+      q: "In Spalte F steht „ja“ oder „nein“. Alle „nein“ sollen rot werden. Was stellst du im Fenster ein?",
       options: ["Zellwert ist · gleich · <code>\"nein\"</code>", "Zellwert ist · gleich · <code>nein</code>", "Zellwert ist · kleiner als · <code>0</code>"], right: 0,
-      why: "Text steht im Dialog in Anführungszeichen – wie bei WENN.",
+      why: "Text steht auch im Fenster in Anführungszeichen – wie bei WENN.",
       miss: [null, "Ohne Anführungszeichen erkennt Calc den Text nicht – und färbt nichts.", "„nein“ ist keine Zahl. Hier geht es um Text."] },
   ];
   window.w09Kiste = KISTE;
