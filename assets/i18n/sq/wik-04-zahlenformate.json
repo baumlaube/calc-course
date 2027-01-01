@@ -162,8 +162,6 @@
  "Die Zahl noch einmal tippen": "E shkruaj numrin edhe një herë",
  "Die Zahl löschen": "E fshij numrin",
  "Die Zahl passt nicht in die Spalte. Sie ist noch da.": "Numri nuk hyn në kolonë. Ai është ende aty.",
- "Die Zahl ist noch da. Sie hat nur zu wenig …?": "Numri është ende aty. Vetëm se nuk ka mjaft …?",
- "Die Zahl ist richtig. Sie hat nur zu wenig …?": "Numri është i saktë. Vetëm se nuk ka mjaft …?",
  "Mia ändert bei A2 den Format-Code von TT.MM.JJJJ in NNN. Was passiert?": "Mia ndryshon te A2 kodin e formatit nga <code>TT.MM.JJJJ</code> në <code>NNN</code>. Çfarë ndodh?",
  "Nur das Aussehen ändert sich": "Ndryshon vetëm pamja",
  "Calc löscht das Datum": "Calc e fshin datën",
@@ -193,7 +191,6 @@
  "ein Datum: Mittwoch, 15. September 2027": "një datë: e mërkurë (Mittwoch), 15 shtator 2027",
  "Mi, 15.09.": "Mi, 15.09.",
  "eine Uhrzeit: Viertel nach 8 am Morgen": "një orë: tetë e një çerek në mëngjes",
- "die Postleitzahl 06108 von Halle, aber ohne die 0 vorne": "kodi postar 06108 i qytetit Halle, por pa 0 përpara",
  "Das ist das Ziel. Ins Feld gehört der Code dafür. Nimm Zeichen aus der Tabelle, zum Beispiel TT oder 0.": "Ky është qëllimi. Në fushë duhet kodi për të. Merr shenja nga tabela, për shembull TT ose 0.",
  "In Calc auf Deutsch steht T für den Tag und J für das Jahr.": "Në Calc gjermanisht, T do të thotë ditë (Tag) dhe J do të thotë vit (Jahr).",
  "Ein Anführungszeichen fehlt. Vor dem Text steht eins und nach dem Text auch.": "Mungon një thonjëz. Një është para tekstit dhe një pas tekstit.",
@@ -221,5 +218,8 @@
  "#WERT! kommt, wenn Calc mit Text plus oder mal rechnen soll. SUMME überspringt Text einfach.": "<code>#WERT!</code> del kur Calc duhet të mbledhë ose të shumëzojë me tekst. SUMME e kapërcen thjesht tekstin.",
  "die Zahl 25": "numri 25",
  "die Zahl 2480": "numri 2480",
- "Die Tabelle mit den Format-Codes ansehen": "Shiko tabelën me kodet e formatit"
+ "Die Tabelle mit den Format-Codes ansehen": "Shiko tabelën me kodet e formatit",
+ "die Postleitzahl von Halle. Aber die 0 vorne fehlt.": "kodi postar i qytetit Halle. Por mungon 0 përpara.",
+ "Die Zahl ist noch da. Was fehlt ihr?": "Numri është ende aty. Çfarë i mungon?",
+ "Die Zahl ist richtig. Was fehlt ihr?": "Numri është i saktë. Çfarë i mungon?"
 }

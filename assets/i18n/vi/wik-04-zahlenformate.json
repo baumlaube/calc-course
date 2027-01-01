@@ -162,8 +162,6 @@
  "Die Zahl noch einmal tippen": "Gõ lại con số",
  "Die Zahl löschen": "Xóa con số",
  "Die Zahl passt nicht in die Spalte. Sie ist noch da.": "Con số không vừa trong cột. Nó vẫn còn đó.",
- "Die Zahl ist noch da. Sie hat nur zu wenig …?": "Con số vẫn còn đó. Nó chỉ không có đủ …?",
- "Die Zahl ist richtig. Sie hat nur zu wenig …?": "Con số đúng rồi. Nó chỉ không có đủ …?",
  "Mia ändert bei A2 den Format-Code von TT.MM.JJJJ in NNN. Was passiert?": "Ở A2, Mia đổi mã định dạng từ <code>TT.MM.JJJJ</code> thành <code>NNN</code>. Điều gì xảy ra?",
  "Nur das Aussehen ändert sich": "Chỉ hình thức thay đổi",
  "Calc löscht das Datum": "Calc xóa ngày đó",
@@ -193,7 +191,6 @@
  "ein Datum: Mittwoch, 15. September 2027": "một ngày: thứ Tư (Mittwoch), ngày 15 tháng Chín 2027",
  "Mi, 15.09.": "Mi, 15.09.",
  "eine Uhrzeit: Viertel nach 8 am Morgen": "một giờ: 8 giờ 15 buổi sáng",
- "die Postleitzahl 06108 von Halle, aber ohne die 0 vorne": "mã bưu điện 06108 của Halle, nhưng không có 0 ở đầu",
  "Das ist das Ziel. Ins Feld gehört der Code dafür. Nimm Zeichen aus der Tabelle, zum Beispiel TT oder 0.": "Đó là mục tiêu. Trong ô phải là mã của nó. Hãy dùng các ký hiệu trong bảng, ví dụ TT hoặc 0.",
  "In Calc auf Deutsch steht T für den Tag und J für das Jahr.": "Trong Calc tiếng Đức, T nghĩa là ngày (Tag) và J nghĩa là năm (Jahr).",
  "Ein Anführungszeichen fehlt. Vor dem Text steht eins und nach dem Text auch.": "Thiếu một dấu ngoặc kép. Có một dấu trước chữ và một dấu sau chữ.",
@@ -221,5 +218,8 @@
  "#WERT! kommt, wenn Calc mit Text plus oder mal rechnen soll. SUMME überspringt Text einfach.": "<code>#WERT!</code> hiện ra khi Calc phải cộng hoặc nhân với chữ. SUMME chỉ đơn giản bỏ qua chữ.",
  "die Zahl 25": "số 25",
  "die Zahl 2480": "số 2480",
- "Die Tabelle mit den Format-Codes ansehen": "Xem bảng các mã định dạng"
+ "Die Tabelle mit den Format-Codes ansehen": "Xem bảng các mã định dạng",
+ "die Postleitzahl von Halle. Aber die 0 vorne fehlt.": "mã bưu điện của Halle. Nhưng thiếu số 0 ở đầu.",
+ "Die Zahl ist noch da. Was fehlt ihr?": "Con số vẫn còn đó. Nó thiếu gì?",
+ "Die Zahl ist richtig. Was fehlt ihr?": "Con số đúng rồi. Nó thiếu gì?"
 }

@@ -162,8 +162,6 @@
  "Die Zahl noch einmal tippen": "عدد را دوباره تایپ می‌کنم",
  "Die Zahl löschen": "عدد را پاک می‌کنم",
  "Die Zahl passt nicht in die Spalte. Sie ist noch da.": "عدد در ستون جا نمی‌شود. ولی هنوز هست.",
- "Die Zahl ist noch da. Sie hat nur zu wenig …?": "عدد هنوز هست. فقط چه چیزی برایش کم است …؟",
- "Die Zahl ist richtig. Sie hat nur zu wenig …?": "عدد درست است. فقط چه چیزی برایش کم است …؟",
  "Mia ändert bei A2 den Format-Code von TT.MM.JJJJ in NNN. Was passiert?": "میا در ‏A2 کد قالب را از ‏<code>TT.MM.JJJJ</code> به ‏<code>NNN</code> تغییر می‌دهد. چه می‌شود؟",
  "Nur das Aussehen ändert sich": "فقط ظاهر تغییر می‌کند",
  "Calc löscht das Datum": "‏Calc تاریخ را پاک می‌کند",
@@ -193,7 +191,6 @@
  "ein Datum: Mittwoch, 15. September 2027": "یک تاریخ: چهارشنبه (‏Mittwoch)، ‏15 سپتامبر ‏2027",
  "Mi, 15.09.": "⁦Mi, 15.09.⁩",
  "eine Uhrzeit: Viertel nach 8 am Morgen": "یک ساعت: هشت و ربع صبح",
- "die Postleitzahl 06108 von Halle, aber ohne die 0 vorne": "کد پستی ‏06108 شهر ‏Halle، ولی بدون ‏0 در ابتدا",
  "Das ist das Ziel. Ins Feld gehört der Code dafür. Nimm Zeichen aus der Tabelle, zum Beispiel TT oder 0.": "این هدف است. در خانه باید کدِ آن نوشته شود. از نشانه‌های جدول استفاده کن، مثلاً ‏TT یا ‏0.",
  "In Calc auf Deutsch steht T für den Tag und J für das Jahr.": "در ‏Calc آلمانی ‏T یعنی روز (‏Tag) و ‏J یعنی سال (‏Jahr).",
  "Ein Anführungszeichen fehlt. Vor dem Text steht eins und nach dem Text auch.": "یک علامت گیومه کم است. یکی پیش از متن و یکی بعد از متن می‌آید.",
@@ -221,5 +218,8 @@
  "#WERT! kommt, wenn Calc mit Text plus oder mal rechnen soll. SUMME überspringt Text einfach.": "‏<code>#WERT!</code> وقتی می‌آید که ‏Calc باید متن را جمع یا ضرب کند. ‏SUMME از روی متن به‌سادگی رد می‌شود.",
  "die Zahl 25": "عدد ‏25",
  "die Zahl 2480": "عدد ‏2480",
- "Die Tabelle mit den Format-Codes ansehen": "دیدن جدول کدهای قالب"
+ "Die Tabelle mit den Format-Codes ansehen": "دیدن جدول کدهای قالب",
+ "die Postleitzahl von Halle. Aber die 0 vorne fehlt.": "کد پستی شهر ‏Halle. ولی ‏0 ابتدای آن کم است.",
+ "Die Zahl ist noch da. Was fehlt ihr?": "عدد هنوز هست. چه چیزی کم دارد؟",
+ "Die Zahl ist richtig. Was fehlt ihr?": "عدد درست است. چه چیزی کم دارد؟"
 }

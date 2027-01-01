@@ -162,8 +162,6 @@
  "Die Zahl noch einmal tippen": "Upišem broj još jednom",
  "Die Zahl löschen": "Izbrišem broj",
  "Die Zahl passt nicht in die Spalte. Sie ist noch da.": "Broj ne stane u kolonu. Ali još je tu.",
- "Die Zahl ist noch da. Sie hat nur zu wenig …?": "Broj je još tu. Samo nema dovoljno …?",
- "Die Zahl ist richtig. Sie hat nur zu wenig …?": "Broj je tačan. Samo nema dovoljno …?",
  "Mia ändert bei A2 den Format-Code von TT.MM.JJJJ in NNN. Was passiert?": "Mia kod A2 mijenja kod formata iz <code>TT.MM.JJJJ</code> u <code>NNN</code>. Šta se desi?",
  "Nur das Aussehen ändert sich": "Mijenja se samo izgled",
  "Calc löscht das Datum": "Calc briše datum",
@@ -193,7 +191,6 @@
  "ein Datum: Mittwoch, 15. September 2027": "datum: srijeda (Mittwoch), 15. septembar 2027",
  "Mi, 15.09.": "Mi, 15.09.",
  "eine Uhrzeit: Viertel nach 8 am Morgen": "vrijeme: osam i petnaest ujutro",
- "die Postleitzahl 06108 von Halle, aber ohne die 0 vorne": "poštanski broj 06108 grada Halle, ali bez 0 naprijed",
  "Das ist das Ziel. Ins Feld gehört der Code dafür. Nimm Zeichen aus der Tabelle, zum Beispiel TT oder 0.": "To je cilj. U polje ide kod za njega. Uzmi znakove iz tabele, na primjer TT ili 0.",
  "In Calc auf Deutsch steht T für den Tag und J für das Jahr.": "U njemačkom Calcu T znači dan (Tag), a J znači godina (Jahr).",
  "Ein Anführungszeichen fehlt. Vor dem Text steht eins und nach dem Text auch.": "Nedostaje jedan navodnik. Jedan stoji prije teksta i jedan poslije teksta.",
@@ -221,5 +218,8 @@
  "#WERT! kommt, wenn Calc mit Text plus oder mal rechnen soll. SUMME überspringt Text einfach.": "<code>#WERT!</code> dolazi kad Calc treba sabirati ili množiti s tekstom. SUMME jednostavno preskače tekst.",
  "die Zahl 25": "broj 25",
  "die Zahl 2480": "broj 2480",
- "Die Tabelle mit den Format-Codes ansehen": "Pogledaj tabelu s kodovima formata"
+ "Die Tabelle mit den Format-Codes ansehen": "Pogledaj tabelu s kodovima formata",
+ "die Postleitzahl von Halle. Aber die 0 vorne fehlt.": "poštanski broj grada Halle. Ali nedostaje 0 naprijed.",
+ "Die Zahl ist noch da. Was fehlt ihr?": "Broj je još tu. Šta mu nedostaje?",
+ "Die Zahl ist richtig. Was fehlt ihr?": "Broj je tačan. Šta mu nedostaje?"
 }

@@ -162,8 +162,6 @@
  "Die Zahl noch einmal tippen": "أكتب الرقم مرة أخرى",
  "Die Zahl löschen": "أحذف الرقم",
  "Die Zahl passt nicht in die Spalte. Sie ist noch da.": "الرقم لا يتّسع في العمود. لكنه ما زال موجودًا.",
- "Die Zahl ist noch da. Sie hat nur zu wenig …?": "الرقم ما زال موجودًا. لكن ليس لديه ما يكفي من …؟",
- "Die Zahl ist richtig. Sie hat nur zu wenig …?": "الرقم صحيح. لكن ليس لديه ما يكفي من …؟",
  "Mia ändert bei A2 den Format-Code von TT.MM.JJJJ in NNN. Was passiert?": "تغيّر ميا في ‏A2 رمز التنسيق من ‏<code>TT.MM.JJJJ</code> إلى ‏<code>NNN</code>. ماذا يحدث؟",
  "Nur das Aussehen ändert sich": "يتغيّر الشكل فقط",
  "Calc löscht das Datum": "يحذف ‏Calc التاريخ",
@@ -193,7 +191,6 @@
  "ein Datum: Mittwoch, 15. September 2027": "تاريخ: الأربعاء (‏Mittwoch)، ‏15 سبتمبر ‏2027",
  "Mi, 15.09.": "⁦Mi, 15.09.⁩",
  "eine Uhrzeit: Viertel nach 8 am Morgen": "وقت: الثامنة والربع صباحًا",
- "die Postleitzahl 06108 von Halle, aber ohne die 0 vorne": "الرمز البريدي ‏06108 لمدينة ‏Halle، لكن بدون ‏0 في البداية",
  "Das ist das Ziel. Ins Feld gehört der Code dafür. Nimm Zeichen aus der Tabelle, zum Beispiel TT oder 0.": "هذا هو الهدف. في الحقل يجب أن يكون الرمز الخاص به. استعمل علامات من الجدول، مثلًا ‏TT أو ‏0.",
  "In Calc auf Deutsch steht T für den Tag und J für das Jahr.": "في ‏Calc بالألمانية يعني ‏T اليوم (‏Tag) ويعني ‏J السنة (‏Jahr).",
  "Ein Anführungszeichen fehlt. Vor dem Text steht eins und nach dem Text auch.": "تنقص علامة تنصيص. توجد واحدة قبل النص وواحدة بعد النص.",
@@ -221,5 +218,8 @@
  "#WERT! kommt, wenn Calc mit Text plus oder mal rechnen soll. SUMME überspringt Text einfach.": "‏<code>#WERT!</code> يأتي عندما يجب على ‏Calc أن يجمع أو يضرب نصًا. أما ‏SUMME فيتخطّى النص ببساطة.",
  "die Zahl 25": "الرقم ‏25",
  "die Zahl 2480": "الرقم ‏2480",
- "Die Tabelle mit den Format-Codes ansehen": "عرض الجدول مع رموز التنسيق"
+ "Die Tabelle mit den Format-Codes ansehen": "عرض الجدول مع رموز التنسيق",
+ "die Postleitzahl von Halle. Aber die 0 vorne fehlt.": "الرمز البريدي لمدينة ‏Halle. لكن ‏0 في البداية ناقص.",
+ "Die Zahl ist noch da. Was fehlt ihr?": "الرقم ما زال موجودًا. ماذا ينقصه؟",
+ "Die Zahl ist richtig. Was fehlt ihr?": "الرقم صحيح. ماذا ينقصه؟"
 }

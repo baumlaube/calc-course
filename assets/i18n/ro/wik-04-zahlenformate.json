@@ -162,8 +162,6 @@
  "Die Zahl noch einmal tippen": "Scriu numărul încă o dată",
  "Die Zahl löschen": "Șterg numărul",
  "Die Zahl passt nicht in die Spalte. Sie ist noch da.": "Numărul nu încape în coloană. E tot acolo.",
- "Die Zahl ist noch da. Sie hat nur zu wenig …?": "Numărul e tot acolo. Doar că nu are destul …?",
- "Die Zahl ist richtig. Sie hat nur zu wenig …?": "Numărul e corect. Doar că nu are destul …?",
  "Mia ändert bei A2 den Format-Code von TT.MM.JJJJ in NNN. Was passiert?": "Mia schimbă la A2 codul de format din <code>TT.MM.JJJJ</code> în <code>NNN</code>. Ce se întâmplă?",
  "Nur das Aussehen ändert sich": "Se schimbă doar aspectul",
  "Calc löscht das Datum": "Calc șterge data",
@@ -193,7 +191,6 @@
  "ein Datum: Mittwoch, 15. September 2027": "o dată: miercuri (Mittwoch), 15 septembrie 2027",
  "Mi, 15.09.": "Mi, 15.09.",
  "eine Uhrzeit: Viertel nach 8 am Morgen": "o oră: opt și un sfert dimineața",
- "die Postleitzahl 06108 von Halle, aber ohne die 0 vorne": "codul poștal 06108 din Halle, dar fără 0 în față",
  "Das ist das Ziel. Ins Feld gehört der Code dafür. Nimm Zeichen aus der Tabelle, zum Beispiel TT oder 0.": "Aceasta e ținta. În câmp trebuie codul pentru ea. Ia semne din tabel, de exemplu TT sau 0.",
  "In Calc auf Deutsch steht T für den Tag und J für das Jahr.": "În Calc în germană, T înseamnă zi (Tag), iar J înseamnă an (Jahr).",
  "Ein Anführungszeichen fehlt. Vor dem Text steht eins und nach dem Text auch.": "Lipsesc ghilimelele într-o parte. Ele stau și înainte de text, și după text.",
@@ -221,5 +218,8 @@
  "#WERT! kommt, wenn Calc mit Text plus oder mal rechnen soll. SUMME überspringt Text einfach.": "<code>#WERT!</code> apare când Calc trebuie să adune sau să înmulțească cu text. SUMME sare pur și simplu peste text.",
  "die Zahl 25": "numărul 25",
  "die Zahl 2480": "numărul 2480",
- "Die Tabelle mit den Format-Codes ansehen": "Vezi tabelul cu codurile de format"
+ "Die Tabelle mit den Format-Codes ansehen": "Vezi tabelul cu codurile de format",
+ "die Postleitzahl von Halle. Aber die 0 vorne fehlt.": "codul poștal din Halle. Dar lipsește 0 din față.",
+ "Die Zahl ist noch da. Was fehlt ihr?": "Numărul e tot acolo. Ce îi lipsește?",
+ "Die Zahl ist richtig. Was fehlt ihr?": "Numărul e corect. Ce îi lipsește?"
 }

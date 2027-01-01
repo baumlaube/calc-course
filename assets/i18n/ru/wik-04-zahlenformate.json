@@ -162,8 +162,6 @@
  "Die Zahl noch einmal tippen": "Ввожу число ещё раз",
  "Die Zahl löschen": "Удаляю число",
  "Die Zahl passt nicht in die Spalte. Sie ist noch da.": "Число не помещается в столбец. Оно всё ещё там.",
- "Die Zahl ist noch da. Sie hat nur zu wenig …?": "Число всё ещё там. Ему только не хватает …?",
- "Die Zahl ist richtig. Sie hat nur zu wenig …?": "Число правильное. Ему только не хватает …?",
  "Mia ändert bei A2 den Format-Code von TT.MM.JJJJ in NNN. Was passiert?": "Миа меняет в A2 код формата с <code>TT.MM.JJJJ</code> на <code>NNN</code>. Что произойдёт?",
  "Nur das Aussehen ändert sich": "Изменится только вид",
  "Calc löscht das Datum": "Calc удалит дату",
@@ -193,7 +191,6 @@
  "ein Datum: Mittwoch, 15. September 2027": "дата: среда (Mittwoch), 15 сентября 2027",
  "Mi, 15.09.": "Mi, 15.09.",
  "eine Uhrzeit: Viertel nach 8 am Morgen": "время: четверть девятого утра",
- "die Postleitzahl 06108 von Halle, aber ohne die 0 vorne": "почтовый индекс 06108 города Halle, но без 0 впереди",
  "Das ist das Ziel. Ins Feld gehört der Code dafür. Nimm Zeichen aus der Tabelle, zum Beispiel TT oder 0.": "Это цель. А в поле нужно ввести код для неё. Возьми знаки из таблицы, например TT или 0.",
  "In Calc auf Deutsch steht T für den Tag und J für das Jahr.": "В немецком Calc буква T означает день (Tag), а J – год (Jahr).",
  "Ein Anführungszeichen fehlt. Vor dem Text steht eins und nach dem Text auch.": "Не хватает одной кавычки. Одна стоит перед текстом и одна после текста.",
@@ -221,5 +218,8 @@
  "#WERT! kommt, wenn Calc mit Text plus oder mal rechnen soll. SUMME überspringt Text einfach.": "<code>#WERT!</code> появляется, когда Calc должен складывать или умножать текст. SUMME просто пропускает текст.",
  "die Zahl 25": "число 25",
  "die Zahl 2480": "число 2480",
- "Die Tabelle mit den Format-Codes ansehen": "Посмотреть таблицу с кодами формата"
+ "Die Tabelle mit den Format-Codes ansehen": "Посмотреть таблицу с кодами формата",
+ "die Postleitzahl von Halle. Aber die 0 vorne fehlt.": "почтовый индекс города Halle. Но 0 впереди не хватает.",
+ "Die Zahl ist noch da. Was fehlt ihr?": "Число всё ещё там. Чего ему не хватает?",
+ "Die Zahl ist richtig. Was fehlt ihr?": "Число правильное. Чего ему не хватает?"
 }

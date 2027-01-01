@@ -162,8 +162,6 @@
  "Die Zahl noch einmal tippen": "Sayıyı bir daha yazarım",
  "Die Zahl löschen": "Sayıyı silerim",
  "Die Zahl passt nicht in die Spalte. Sie ist noch da.": "Sayı sütuna sığmıyor. Ama hâlâ orada.",
- "Die Zahl ist noch da. Sie hat nur zu wenig …?": "Sayı hâlâ orada. Sadece yeterince … yok?",
- "Die Zahl ist richtig. Sie hat nur zu wenig …?": "Sayı doğru. Sadece yeterince … yok?",
  "Mia ändert bei A2 den Format-Code von TT.MM.JJJJ in NNN. Was passiert?": "Mia A2'de biçim kodunu <code>TT.MM.JJJJ</code> yerine <code>NNN</code> yapıyor. Ne olur?",
  "Nur das Aussehen ändert sich": "Sadece görünüş değişir",
  "Calc löscht das Datum": "Calc tarihi siler",
@@ -193,7 +191,6 @@
  "ein Datum: Mittwoch, 15. September 2027": "bir tarih: Çarşamba (Mittwoch), 15 Eylül 2027",
  "Mi, 15.09.": "Mi, 15.09.",
  "eine Uhrzeit: Viertel nach 8 am Morgen": "bir saat: sabah sekizi çeyrek geçiyor",
- "die Postleitzahl 06108 von Halle, aber ohne die 0 vorne": "Halle şehrinin posta kodu 06108, ama baştaki 0 olmadan",
  "Das ist das Ziel. Ins Feld gehört der Code dafür. Nimm Zeichen aus der Tabelle, zum Beispiel TT oder 0.": "Bu hedef. Alana onun kodu yazılır. Tablodaki işaretleri kullan, örneğin TT veya 0.",
  "In Calc auf Deutsch steht T für den Tag und J für das Jahr.": "Almanca Calc'ta T gün (Tag), J ise yıl (Jahr) demektir.",
  "Ein Anführungszeichen fehlt. Vor dem Text steht eins und nach dem Text auch.": "Bir tırnak işareti eksik. Metinden önce bir tane, metinden sonra da bir tane olur.",
@@ -221,5 +218,8 @@
  "#WERT! kommt, wenn Calc mit Text plus oder mal rechnen soll. SUMME überspringt Text einfach.": "<code>#WERT!</code>, Calc metinle toplama veya çarpma yapmak zorunda kalınca çıkar. SUMME metni sadece atlar.",
  "die Zahl 25": "25 sayısı",
  "die Zahl 2480": "2480 sayısı",
- "Die Tabelle mit den Format-Codes ansehen": "Biçim kodları tablosuna bak"
+ "Die Tabelle mit den Format-Codes ansehen": "Biçim kodları tablosuna bak",
+ "die Postleitzahl von Halle. Aber die 0 vorne fehlt.": "Halle şehrinin posta kodu. Ama baştaki 0 eksik.",
+ "Die Zahl ist noch da. Was fehlt ihr?": "Sayı hâlâ orada. Neyi eksik?",
+ "Die Zahl ist richtig. Was fehlt ihr?": "Sayı doğru. Neyi eksik?"
 }

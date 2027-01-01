@@ -162,8 +162,6 @@
  "Die Zahl noch einmal tippen": "Вводжу число ще раз",
  "Die Zahl löschen": "Видаляю число",
  "Die Zahl passt nicht in die Spalte. Sie ist noch da.": "Число не вміщується в стовпець. Воно ще там.",
- "Die Zahl ist noch da. Sie hat nur zu wenig …?": "Число ще там. Йому лише бракує …?",
- "Die Zahl ist richtig. Sie hat nur zu wenig …?": "Число правильне. Йому лише бракує …?",
  "Mia ändert bei A2 den Format-Code von TT.MM.JJJJ in NNN. Was passiert?": "Міа змінює в A2 код формату з <code>TT.MM.JJJJ</code> на <code>NNN</code>. Що станеться?",
  "Nur das Aussehen ändert sich": "Зміниться тільки вигляд",
  "Calc löscht das Datum": "Calc видалить дату",
@@ -193,7 +191,6 @@
  "ein Datum: Mittwoch, 15. September 2027": "дата: середа (Mittwoch), 15 вересня 2027",
  "Mi, 15.09.": "Mi, 15.09.",
  "eine Uhrzeit: Viertel nach 8 am Morgen": "час: чверть на дев'яту ранку",
- "die Postleitzahl 06108 von Halle, aber ohne die 0 vorne": "поштовий індекс 06108 міста Halle, але без 0 спереду",
  "Das ist das Ziel. Ins Feld gehört der Code dafür. Nimm Zeichen aus der Tabelle, zum Beispiel TT oder 0.": "Це ціль. А в поле треба ввести код для неї. Візьми знаки з таблиці, наприклад TT або 0.",
  "In Calc auf Deutsch steht T für den Tag und J für das Jahr.": "У німецькому Calc літера T означає день (Tag), а J – рік (Jahr).",
  "Ein Anführungszeichen fehlt. Vor dem Text steht eins und nach dem Text auch.": "Бракує однієї лапки. Одна стоїть перед текстом і одна після тексту.",
@@ -221,5 +218,8 @@
  "#WERT! kommt, wenn Calc mit Text plus oder mal rechnen soll. SUMME überspringt Text einfach.": "<code>#WERT!</code> з'являється, коли Calc має додавати або множити текст. SUMME просто пропускає текст.",
  "die Zahl 25": "число 25",
  "die Zahl 2480": "число 2480",
- "Die Tabelle mit den Format-Codes ansehen": "Подивитися таблицю з кодами формату"
+ "Die Tabelle mit den Format-Codes ansehen": "Подивитися таблицю з кодами формату",
+ "die Postleitzahl von Halle. Aber die 0 vorne fehlt.": "поштовий індекс міста Halle. Але 0 спереду бракує.",
+ "Die Zahl ist noch da. Was fehlt ihr?": "Число ще там. Чого йому бракує?",
+ "Die Zahl ist richtig. Was fehlt ihr?": "Число правильне. Чого йому бракує?"
 }

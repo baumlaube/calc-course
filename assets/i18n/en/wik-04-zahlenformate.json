@@ -162,8 +162,6 @@
  "Die Zahl noch einmal tippen": "Type the number again",
  "Die Zahl löschen": "Delete the number",
  "Die Zahl passt nicht in die Spalte. Sie ist noch da.": "The number does not fit into the column. It is still there.",
- "Die Zahl ist noch da. Sie hat nur zu wenig …?": "The number is still there. It just does not have enough …?",
- "Die Zahl ist richtig. Sie hat nur zu wenig …?": "The number is right. It just does not have enough …?",
  "Mia ändert bei A2 den Format-Code von TT.MM.JJJJ in NNN. Was passiert?": "In A2 Mia changes the format code from <code>TT.MM.JJJJ</code> to <code>NNN</code>. What happens?",
  "Nur das Aussehen ändert sich": "Only the look changes",
  "Calc löscht das Datum": "Calc deletes the date",
@@ -193,7 +191,6 @@
  "ein Datum: Mittwoch, 15. September 2027": "a date: Wednesday (Mittwoch), 15 September 2027",
  "Mi, 15.09.": "Mi, 15.09.",
  "eine Uhrzeit: Viertel nach 8 am Morgen": "a time: quarter past 8 in the morning",
- "die Postleitzahl 06108 von Halle, aber ohne die 0 vorne": "the postcode 06108 of Halle, but without the 0 in front",
  "Das ist das Ziel. Ins Feld gehört der Code dafür. Nimm Zeichen aus der Tabelle, zum Beispiel TT oder 0.": "That is the goal. The field needs the code for it. Use signs from the table, for example TT or 0.",
  "In Calc auf Deutsch steht T für den Tag und J für das Jahr.": "In German Calc, T stands for the day (Tag) and J for the year (Jahr).",
  "Ein Anführungszeichen fehlt. Vor dem Text steht eins und nach dem Text auch.": "A quotation mark is missing. There is one before the text and one after the text.",
@@ -221,5 +218,8 @@
  "#WERT! kommt, wenn Calc mit Text plus oder mal rechnen soll. SUMME überspringt Text einfach.": "<code>#WERT!</code> comes when Calc has to do plus or times with text. SUMME simply skips text.",
  "die Zahl 25": "the number 25",
  "die Zahl 2480": "the number 2480",
- "Die Tabelle mit den Format-Codes ansehen": "Look at the table with the format codes"
+ "Die Tabelle mit den Format-Codes ansehen": "Look at the table with the format codes",
+ "die Postleitzahl von Halle. Aber die 0 vorne fehlt.": "the postcode of Halle. But the 0 in front is missing.",
+ "Die Zahl ist noch da. Was fehlt ihr?": "The number is still there. What is it missing?",
+ "Die Zahl ist richtig. Was fehlt ihr?": "The number is right. What is it missing?"
 }

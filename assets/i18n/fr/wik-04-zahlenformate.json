@@ -162,8 +162,6 @@
  "Die Zahl noch einmal tippen": "Taper le nombre encore une fois",
  "Die Zahl löschen": "Supprimer le nombre",
  "Die Zahl passt nicht in die Spalte. Sie ist noch da.": "Le nombre ne tient pas dans la colonne. Il est toujours là.",
- "Die Zahl ist noch da. Sie hat nur zu wenig …?": "Le nombre est toujours là. Il n'a juste pas assez de …?",
- "Die Zahl ist richtig. Sie hat nur zu wenig …?": "Le nombre est juste. Il n'a juste pas assez de …?",
  "Mia ändert bei A2 den Format-Code von TT.MM.JJJJ in NNN. Was passiert?": "Mia change en A2 le code de format de <code>TT.MM.JJJJ</code> en <code>NNN</code>. Que se passe-t-il ?",
  "Nur das Aussehen ändert sich": "Seul l'aspect change",
  "Calc löscht das Datum": "Calc supprime la date",
@@ -193,7 +191,6 @@
  "ein Datum: Mittwoch, 15. September 2027": "une date : mercredi (Mittwoch) 15 septembre 2027",
  "Mi, 15.09.": "Mi, 15.09.",
  "eine Uhrzeit: Viertel nach 8 am Morgen": "une heure : 8 heures et quart du matin",
- "die Postleitzahl 06108 von Halle, aber ohne die 0 vorne": "le code postal 06108 de Halle, mais sans le 0 devant",
  "Das ist das Ziel. Ins Feld gehört der Code dafür. Nimm Zeichen aus der Tabelle, zum Beispiel TT oder 0.": "Ça, c'est l'objectif. Dans le champ, il faut le code pour l'obtenir. Prends des signes du tableau, par exemple TT ou 0.",
  "In Calc auf Deutsch steht T für den Tag und J für das Jahr.": "Dans Calc en allemand, T veut dire jour (Tag) et J veut dire année (Jahr).",
  "Ein Anführungszeichen fehlt. Vor dem Text steht eins und nach dem Text auch.": "Il manque un guillemet. Il y en a un avant le texte et un après le texte.",
@@ -221,5 +218,8 @@
  "#WERT! kommt, wenn Calc mit Text plus oder mal rechnen soll. SUMME überspringt Text einfach.": "<code>#WERT!</code> arrive quand Calc doit additionner ou multiplier du texte. SUMME saute simplement le texte.",
  "die Zahl 25": "le nombre 25",
  "die Zahl 2480": "le nombre 2480",
- "Die Tabelle mit den Format-Codes ansehen": "Voir le tableau des codes de format"
+ "Die Tabelle mit den Format-Codes ansehen": "Voir le tableau des codes de format",
+ "die Postleitzahl von Halle. Aber die 0 vorne fehlt.": "le code postal de Halle. Mais il manque le 0 devant.",
+ "Die Zahl ist noch da. Was fehlt ihr?": "Le nombre est toujours là. Que lui manque-t-il ?",
+ "Die Zahl ist richtig. Was fehlt ihr?": "Le nombre est juste. Que lui manque-t-il ?"
 }

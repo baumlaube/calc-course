@@ -162,8 +162,6 @@
  "Die Zahl noch einmal tippen": "Escribir el número otra vez",
  "Die Zahl löschen": "Borrar el número",
  "Die Zahl passt nicht in die Spalte. Sie ist noch da.": "El número no cabe en la columna. Todavía está ahí.",
- "Die Zahl ist noch da. Sie hat nur zu wenig …?": "El número todavía está ahí. Solo que no tiene suficiente …?",
- "Die Zahl ist richtig. Sie hat nur zu wenig …?": "El número está bien. Solo que no tiene suficiente …?",
  "Mia ändert bei A2 den Format-Code von TT.MM.JJJJ in NNN. Was passiert?": "Mia cambia en A2 el código de formato de <code>TT.MM.JJJJ</code> a <code>NNN</code>. ¿Qué pasa?",
  "Nur das Aussehen ändert sich": "Solo cambia el aspecto",
  "Calc löscht das Datum": "Calc borra la fecha",
@@ -193,7 +191,6 @@
  "ein Datum: Mittwoch, 15. September 2027": "una fecha: miércoles (Mittwoch), 15 de septiembre de 2027",
  "Mi, 15.09.": "Mi, 15.09.",
  "eine Uhrzeit: Viertel nach 8 am Morgen": "una hora: las 8 y cuarto de la mañana",
- "die Postleitzahl 06108 von Halle, aber ohne die 0 vorne": "el código postal 06108 de Halle, pero sin el 0 delante",
  "Das ist das Ziel. Ins Feld gehört der Code dafür. Nimm Zeichen aus der Tabelle, zum Beispiel TT oder 0.": "Ese es el objetivo. En el campo va el código para conseguirlo. Usa signos de la tabla, por ejemplo TT o 0.",
  "In Calc auf Deutsch steht T für den Tag und J für das Jahr.": "En Calc en alemán, T significa día (Tag) y J significa año (Jahr).",
  "Ein Anführungszeichen fehlt. Vor dem Text steht eins und nach dem Text auch.": "Falta una comilla. Hay una antes del texto y otra después del texto.",
@@ -221,5 +218,8 @@
  "#WERT! kommt, wenn Calc mit Text plus oder mal rechnen soll. SUMME überspringt Text einfach.": "<code>#WERT!</code> sale cuando Calc tiene que sumar o multiplicar con texto. SUMME simplemente se salta el texto.",
  "die Zahl 25": "el número 25",
  "die Zahl 2480": "el número 2480",
- "Die Tabelle mit den Format-Codes ansehen": "Ver la tabla con los códigos de formato"
+ "Die Tabelle mit den Format-Codes ansehen": "Ver la tabla con los códigos de formato",
+ "die Postleitzahl von Halle. Aber die 0 vorne fehlt.": "el código postal de Halle. Pero falta el 0 delante.",
+ "Die Zahl ist noch da. Was fehlt ihr?": "El número todavía está ahí. ¿Qué le falta?",
+ "Die Zahl ist richtig. Was fehlt ihr?": "El número está bien. ¿Qué le falta?"
 }
