@@ -149,7 +149,7 @@
   <section class="card" id="training" data-tab="Training" data-wait>
     <h2><span class="step-no">4</span> Training: Die Format-Werkstatt <span class="chip">7 Min</span></h2>
     <p class="lead">💪 Hier gibt es das Feld <strong>Format-Code</strong> wie in Calc. Tipp einen Code und schau auf die Vorschau. Sieht sie genauso aus wie das Ziel? Dann klick auf OK. Es sind sechs Aufträge.</p>
-    <details class="fw-hilfe"><summary>Die Tabelle mit den Format-Codes ansehen</summary><p class="note">Deine Aufträge sind ein bisschen anders als die Beispiele.</p><div id="codes2"></div></details>
+    <details class="fw-hilfe"><summary><span class="t">Die Tabelle mit den Format-Codes ansehen</span></summary><p class="note">Deine Aufträge sind ein bisschen anders als die Beispiele.</p><div id="codes2"></div></details>
     <div id="werkstatt"></div>
     <p class="fb" id="fb2" aria-live="polite"></p>
   </section>
@@ -373,7 +373,7 @@ document.addEventListener("DOMContentLoaded", () => {
       tipp: "Für die Zahl steht im Code eine 0. Was brauchst du bei Text?" },
     { v: 2480, was: "die Zahl 2480", ziel: "2.480,00 €", p: [12.5, "12,50 €"],
       tipp: "Drei Teile: Zahl mit Tausenderpunkt, Komma mit zwei Stellen, €-Zeichen." },
-    { v: 6108, was: "die Postleitzahl 06108 von Halle, aber ohne die 0 vorne", ziel: "06108", p: [867, "00867"],
+    { v: 6108, was: "die Postleitzahl von Halle. Aber die 0 vorne fehlt.", ziel: "06108", p: [867, "00867"],
       tipp: "Jede 0 im Code ist eine Stelle, die immer da ist. Wie viele Stellen hat eine Postleitzahl?" },
   ];
   // Die Code-Tabelle aus dem Reiter davor noch einmal zum Aufklappen
@@ -495,7 +495,7 @@ document.addEventListener("DOMContentLoaded", () => {
     { q: "Eine Zelle zeigt <code>###</code>. Das Format soll so bleiben. Was tust du?",
       options: ["Die Spalte breiter ziehen", "Die Zahl noch einmal tippen", "Die Zahl löschen"], right: 0,
       why: "Die Zahl passt nicht in die Spalte. Sie ist noch da.",
-      miss: [null, "Die Zahl ist noch da. Sie hat nur zu wenig …?", "Die Zahl ist richtig. Sie hat nur zu wenig …?"] },
+      miss: [null, "Die Zahl ist noch da. Was fehlt ihr?", "Die Zahl ist richtig. Was fehlt ihr?"] },
     { q: "Mia ändert bei A2 den Format-Code von <code>TT.MM.JJJJ</code> in <code>NNN</code>. Was passiert?",
       options: ["Nur das Aussehen ändert sich", "Calc löscht das Datum", "Aus der Zahl wird ein Text"], right: 0,
       why: "A2 zeigt jetzt den Wochentag, zum Beispiel Montag. In der Zelle steht weiter dasselbe Datum.",
