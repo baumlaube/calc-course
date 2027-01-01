@@ -22,10 +22,10 @@
 <link rel="icon" href="../favicon.ico" sizes="any">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-<link rel="stylesheet" href="../assets/kurs.css?v=daf24a1569">
+<link rel="stylesheet" href="../assets/kurs.css?v=075a33f27a">
 <script src="../assets/i18n.js?v=86a573a20b" data-page="wik-05-datenliste" data-langs="de,en,uk,ar,ru,tr,fa,ro,sq,pl,vi,fr,es,bs"></script>
 <script src="../assets/kurs.js?v=a328b4052c"></script>
-<script src="../assets/minicalc.js?v=e4f60c14cf" defer></script>
+<script src="../assets/minicalc.js?v=bbef6f8c7e" defer></script>
 <script src="../assets/wdh.js?v=e9e8225ef1" defer></script>
 <script src="../assets/register.js?v=a024714ac2" defer></script>
 <script src="../assets/anim.js?v=7348d88fa2" defer></script>
@@ -49,7 +49,7 @@
     <h1>Saubere Datenliste – fit für den Seriendruck</h1>
     <div class="meta">
       <span class="chip">WiK · Klasse 9 und 10</span>
-      <span class="chip">⏱ ca. 20 Minuten</span>
+      <span class="chip">⏱ ca. 30 Minuten</span>
       <span class="chip">Vorwissen: Klasse 8</span>
     </div>
   </section>
@@ -61,12 +61,14 @@
     <table class="plain">
       <tbody>
         <tr><th class="wort" lang="de">die Datenliste <small>die Datenlisten</small></th><td>eine Tabelle, in der jede Zeile eine Person oder eine Sache ist</td></tr>
-        <tr><th class="wort" lang="de">die Kopfzeile</th><td>die erste Zeile mit den Namen der Spalten</td></tr>
+        <tr><th class="wort" lang="de">die Kopfzeile</th><td>die Zeile mit den Spaltennamen. Sie muss ganz oben stehen</td></tr>
         <tr><th class="wort" lang="de">der Spaltenname <small>die Spaltennamen</small></th><td>das Wort oben in der Spalte, z. B. <code>Vorname</code></td></tr>
         <tr><th class="wort" lang="de">der Datensatz <small>die Datensätze</small></th><td>alle Angaben zu einer Person in einer Zeile</td></tr>
         <tr><th class="wort" lang="de">der Seriendruck</th><td>Writer macht aus jeder Zeile der Liste einen eigenen Brief</td></tr>
-        <tr><th class="wort" lang="de">das Leerzeichen <small>die Leerzeichen</small></th><td>der leere Platz zwischen zwei Wörtern</td></tr>
-        <tr><th class="wort" lang="de">das Hochkomma</th><td>das Zeichen <code>'</code>. Davor getippt wird eine Zahl zu Text: <code>'01067</code></td></tr>
+        <tr><th class="wort" lang="de">die Datenquelle</th><td>die Liste, aus der Writer die Namen und Adressen holt</td></tr>
+        <tr><th class="wort" lang="de">das Feld <small>die Felder</small></th><td>eine Stelle im Brief, an der Writer etwas aus der Liste einsetzt, z. B. den Vornamen</td></tr>
+        <tr><th class="wort" lang="de">das Leerzeichen <small>die Leerzeichen</small></th><td>der leere Platz zwischen zwei Wörtern. Am Ende einer Zelle sieht man ihn nicht</td></tr>
+        <tr><th class="wort" lang="de">das Hochkomma</th><td>das Zeichen <code>'</code>. Tippst du es vor eine Zahl, wird sie Text: <code>'01067</code>. Es liegt auf der Taste neben dem Ä, mit Umschalt</td></tr>
       </tbody>
     </table>
   </details>
@@ -77,8 +79,9 @@
   <section class="card" id="problem" data-tab="Start" data-wait>
     <h2><span class="step-no">1</span> Der Serienbrief <span class="chip">3 Min</span></h2>
     <p class="lead">✉️ Writer schreibt einen Brief an jede Person aus dieser Liste. Für die Anrede fragt Writer: Steht bei Geschlecht genau <strong>w</strong>? Dann „Sehr geehrte Frau …“, sonst „Sehr geehrter Herr …“. Du musst nichts eintippen.</p>
-    <div class="bild-wrap" id="bild1"></div>
-    <p><strong>Überleg:</strong> Was steht im Brief an Sofia Novak (Zeile 6)?</p>
+    <p class="note nur-schmal">↔ Die Liste ist breiter als dein Bildschirm. Schieb sie mit dem Finger nach links.</p>
+    <div class="bild-wrap eng" id="bild1"></div>
+    <p><strong>Überleg:</strong> Was steht im Brief an Sofia Novak (Zeile 4)?</p>
     <div class="choices" id="predict">
       <button type="button" class="choice" data-v="frau">Sehr geehrte Frau Novak</button>
       <button type="button" class="choice" data-v="herr">Sehr geehrter Herr Novak</button>
@@ -96,46 +99,58 @@
   </section>
 
   <!-- 2 · Erklärung als Animation -->
-  <section class="card" id="erklaerung" data-tab="Kopfzeile" data-wait>
-    <h2><span class="step-no">2</span> Die Kopfzeile <span class="chip">5 Min</span></h2>
-    <div id="anim1"></div>
-    <div class="rule">Writer liest die <strong>Zeile 1</strong> als Kopfzeile. Aus jedem Spaltennamen wird ein Feld im Brief.<br>Ein kleiner Fehler in der Kopfzeile – und das Feld bleibt leer.</div>
-    <h3 class="sub">So ist die Kopfzeile richtig</h3>
-    <ul>
-      <li>Die Kopfzeile steht in <strong>Zeile 1</strong>. Darüber steht nichts, auch keine Überschrift.</li>
-      <li>Jede Spalte hat einen Namen. Kein Name kommt doppelt vor.</li>
-      <li>Keine Leerzeichen – auch nicht am Ende: <code>Vorname</code>, nicht <code>Vor name</code>.</li>
-      <li>Keine Umlaute, kein ß, keine Sonderzeichen: <code>Strasse</code> statt <code>Straße</code>. Der Unterstrich ist erlaubt: <code>PLZ_Ort</code>.</li>
-    </ul>
-    <h3 class="sub">Und darunter</h3>
-    <ul>
-      <li>Jede Zeile ist ein Datensatz. Keine leeren Zeilen, keine Summe darunter.</li>
-      <li>In einer Spalte immer genau dieselbe Schreibweise: <code>w</code> – nicht <code>W</code>, <code>weiblich</code> oder <code>w </code> mit Leerzeichen.</li>
-      <li>PLZ mit 0 vorne als Text: <code>'01067</code></li>
-    </ul>
-    <p class="note">⚠ Ist die Liste schon mit Writer verbunden, ändere die Spaltennamen nicht mehr. Sonst finden die Felder im Brief nichts.</p>
+  <section class="card" id="erklaerung" data-tab="So geht's" data-wait>
+    <h2><span class="step-no">2</span> Liste aufräumen <span class="chip">5 Min</span></h2>
+    <div id="anim1" class="eng"></div>
+    <div class="rule">Jede Zeile unter den Spaltennamen wird <strong>ein Brief</strong>. Jeder Spaltenname wird <strong>ein Feld</strong> im Brief.<br>Der Brief sucht genau diesen Namen. Ein kleiner Unterschied, und das Feld bleibt leer.</div>
+    <h3 class="sub">Regeln für eine saubere Liste</h3>
+    <div class="tbl-scroll">
+      <table class="plain eng">
+        <thead><tr><th>Regel</th><th>✘ So nicht</th><th>✔ So</th></tr></thead>
+        <tbody>
+          <tr><td>Die Spaltennamen stehen in Zeile 1.</td><td>eine Überschrift darüber</td><td>nichts darüber</td></tr>
+          <tr><td>Im Spaltennamen stehen nur A bis Z, Ziffern und <code>_</code>. Kein ä, ö, ü oder ß.</td><td><code>Vor name</code><br><code>Straße</code><br><code>Handy-Nr.</code></td><td><code>Vorname</code><br><code>Strasse</code><br><code>Handy_Nr</code></td></tr>
+          <tr><td>Jede Spalte hat einen eigenen Namen.</td><td>zweimal <code>Name</code></td><td><code>Vorname</code><br><code>Nachname</code></td></tr>
+          <tr><td>Jede Zeile ist ein Datensatz.</td><td>leere Zeilen, eine Summe darunter</td><td>nur Personen</td></tr>
+          <tr><td>In einer Spalte gibt es nur eine Schreibweise.</td><td><code>W</code><br><code>weiblich</code></td><td><code>w</code></td></tr>
+          <tr><td>Eine Nummer mit 0 vorne ist Text.</td><td><code>1067</code></td><td><code>'01067</code></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note">Die Regel für Buchstaben gilt nur für Spaltennamen. In den Zeilen darunter schreibst du ganz normal: Lindenstraße 4.</p>
+    <p class="note">🗑 Eine Zeile ganz löschen: Rechtsklick auf die Zeilennummer links → <strong>Zeilen löschen</strong>. Alles darunter rutscht nach oben.</p>
+    <p class="note">⚠ Benutzt ein Brief die Liste schon? Dann ändere die Spaltennamen nicht mehr. Der Brief sucht noch den alten Namen.</p>
   </section>
 
   <!-- 3 · Training: Fehler finden -->
   <section class="card" id="ausprobieren" data-tab="Fehlerjagd" data-wait>
     <h2><span class="step-no">3</span> Fehlerjagd <span class="chip">4 Min</span></h2>
-    <p class="lead">🔍 In dieser Liste stecken <strong>7 Fehler</strong>. Klick die Zellen an, in denen ein Fehler steckt. Schau auch in die Eingabezeile! Ein Punkt <code>·</code> am Ende heißt dort: Da steht ein Leerzeichen.</p>
-    <div id="calc2"></div>
+    <p class="lead">🔍 In dieser Liste stecken <strong>7 Fehler</strong>. Klick die Zellen an, in denen ein Fehler steckt. Schau dabei auch in die Eingabezeile: Dort zeigen wir dir ein Leerzeichen am Ende als Punkt <code>·</code>.</p>
+    <p class="note nur-schmal">↔ Die Liste ist breiter als dein Bildschirm. Schieb sie mit dem Finger nach links.</p>
+    <div id="calc2" class="eng"></div>
     <p class="fb" id="fb2" aria-live="polite"></p>
   </section>
 
-  <!-- 4 · Kurz-Check -->
+  <!-- 4 · Selbst reparieren -->
+  <section class="card" id="reparieren" data-tab="Reparieren" data-wait>
+    <h2><span class="step-no">4</span> Jetzt reparierst du <span class="chip">3 Min</span></h2>
+    <p class="lead">🔧 In dieser Liste sind <strong>5 Zellen</strong> falsch. Klick eine Zelle an, tipp den richtigen Inhalt und drück Enter. Gelb heißt nur: Hier darfst du tippen.</p>
+    <div id="calc3" class="eng"></div>
+    <p class="fb" id="fb3" aria-live="polite"></p>
+  </section>
+
+  <!-- 5 · Kurz-Check -->
   <section class="card" id="check" data-tab="Kurz-Check" data-wait>
-    <h2><span class="step-no">4</span> Kurz-Check <span class="chip">2 Min</span></h2>
+    <h2><span class="step-no">5</span> Kurz-Check <span class="chip">2 Min</span></h2>
     <p class="lead">Vier Fragen. Hast du es verstanden? Dann geht es in Calc weiter.</p>
     <div id="quiz"></div>
   </section>
 
   </div>
 
-  <!-- 5 · In Calc -->
+  <!-- 6 · In Calc -->
   <section class="card calc-block" id="ueben">
-    <h2><span class="step-no">5</span> Jetzt in LibreOffice Calc <span class="chip">8 Min</span></h2>
+    <h2><span class="step-no">6</span> Jetzt in LibreOffice Calc <span class="chip">10 Min</span></h2>
     <p class="lead">Jede Aufgabe ist eine eigene Datei. Oben in der Datei steht <strong>✔ FERTIG!</strong>, wenn alles stimmt. Zeig es deiner Lehrkraft.</p>
     <h3 class="sub"><span class="badge basis">Pflicht</span> Das machen alle</h3>
     <div class="dl">
@@ -148,7 +163,18 @@
         <span><strong>Lösung</strong><small>Erst selbst probieren, dann vergleichen!</small></span>
       </a>
     </div>
-    <p class="note">Die Datei hat zwei Blätter: Auf „Aufgabe“ steht, was zu tun ist. Die Liste steht auf „Adressen“ – unten links auf den Reiter klicken. Die fertige Liste ist die Datenquelle für den <a href="https://it.herrseibert.de/kommunikation/seriendruck/">Seriendruck im WiK-Kurs</a>.</p>
+    <h3 class="sub"><span class="badge plus">Plus</span> Nur wenn du mit Pflicht fertig bist</h3>
+    <div class="dl plus">
+      <a href="../downloads/w05-datenliste-2.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Aufgabe 2 · Helferliste aufräumen</strong><small>w05-datenliste-2.ods</small></span>
+      </a>
+      <a class="sol" href="../downloads/w05-datenliste-2-LOESUNG.ods" download>
+        <span class="ico" aria-hidden="true">ODS</span>
+        <span><strong>Lösung</strong><small>Erst selbst probieren, dann vergleichen!</small></span>
+      </a>
+    </div>
+    <p class="note">Jede Datei hat zwei Blätter: Auf „Aufgabe“ steht, was zu tun ist. Die Liste steht auf dem zweiten Blatt. Klick dafür unten links auf seinen Namen. Die fertige Adressliste ist die Datenquelle für den <a href="https://it.herrseibert.de/kommunikation/seriendruck/">Seriendruck im WiK-Kurs</a>.</p>
   </section>
 
   <!-- ★ · Minispiel: geht erst auf, wenn Kurz-Check und alle Pflichtaufgaben erledigt sind (register.js) -->
@@ -162,11 +188,12 @@
   <section class="card merke print-keep" id="merke">
     <h2>Merke (Hefteintrag)</h2>
     <ul>
-      <li>Die Kopfzeile steht in <strong>Zeile 1</strong>. Darüber steht nichts.</li>
-      <li>Spaltennamen ohne Leerzeichen, Umlaute, ß und Sonderzeichen: <code>Strasse</code>, <code>PLZ_Ort</code>.</li>
-      <li>Jede Spalte hat einen Namen. Jede Zeile ist ein Datensatz, ohne leere Zeilen.</li>
+      <li>Jede Zeile unter den Spaltennamen wird ein Brief, jeder Spaltenname ein Feld im Brief.</li>
+      <li>Die Spaltennamen stehen in <strong>Zeile 1</strong>. Darüber steht nichts.</li>
+      <li>In Spaltennamen nur A bis Z, Ziffern und <code>_</code>, kein ä, ö, ü oder ß: <code>Strasse</code>, <code>PLZ_Ort</code>.</li>
+      <li>Jede Spalte hat einen eigenen Namen. Keine leeren Zeilen, nichts unter der Liste.</li>
       <li>In einer Spalte immer dieselbe Schreibweise: <code>w</code> oder <code>m</code>.</li>
-      <li>PLZ mit 0 vorne als Text tippen: <code>'01067</code></li>
+      <li>Eine Nummer mit 0 vorne als Text tippen: <code>'01067</code></li>
     </ul>
     <div class="btn-row"><button class="btn secondary" type="button" onclick="window.print()">🖨 Merke drucken</button></div>
   </section>
@@ -191,7 +218,7 @@ document.addEventListener("DOMContentLoaded", () => {
     ["w", "Lea", "Brandl", "Lindenstraße 4", 86150, "Augsburg"],
     ["m", "Emre", "Kaya", "Hauptstraße 12", 89407, "Dillingen"],
     [],
-    ["W", "Sofia", "Novak", "Bahnhofstraße 7a", 1067, "Dresden"],
+    ["W", "Sofia", "Novak", "Seestraße 7a", 1067, "Dresden"],
     ["m", "Jonas", "Weber", "Am Anger 3", 80331, "München"],
     ["w ", "Amira", "Haddad", "Gartenweg 15", 86199, "Augsburg"],
     ["m", "Luca", "Rossi", "Kirchplatz 2", 90402, "Nürnberg"],
@@ -206,7 +233,9 @@ document.addEventListener("DOMContentLoaded", () => {
   /* ---------- 1 · Start: Was steht im Brief an Sofia? ---------- */
   const fb1 = document.getElementById("fb1");
   const bild1 = document.getElementById("bild1");
-  Kurs.bild(bild1, { cols: 6, rows: 9, cells: zellen(LISTE), styles: Object.assign({ A1: "label" }, kopfStil(2)) });
+  const START = [["Geschlecht", "Vorname", "Nachname", "Strasse", "PLZ", "Ort"], ["w", "Lea", "Brandl", "Lindenstraße 4", "86150", "Augsburg"],
+    ["m", "Emre", "Kaya", "Hauptstraße 12", "89407", "Dillingen"], ["W", "Sofia", "Novak", "Seestraße 7a", "01067", "Dresden"], ["m", "Jonas", "Weber", "Am Anger 3", "80331", "München"]];
+  Kurs.bild(bild1, { cols: 6, rows: 5, cells: zellen(START), styles: kopfStil(1) });
   const predict = document.getElementById("predict");
   predict.addEventListener("click", (ev) => {
     const b = ev.target.closest(".choice");
@@ -214,10 +243,10 @@ document.addEventListener("DOMContentLoaded", () => {
     predict.querySelectorAll(".choice").forEach((x) => { x.disabled = true; });
     predict.querySelector('[data-v="herr"]').classList.add("right");
     if (b.dataset.v !== "herr") b.classList.add("wrong");
-    Kurs.bild(bild1, { cols: 6, rows: 9, cells: zellen(LISTE), styles: Object.assign({ A1: "label" }, kopfStil(2)), mark: "A6" });
+    Kurs.bild(bild1, { cols: 6, rows: 5, cells: zellen(START), styles: kopfStil(1), mark: "A4" });
     Register.done("problem");
     feedback(fb1, (b.dataset.v === "herr" ? T("✔ Genau – leider!") + " " : "") +
-      T("In A6 steht <strong>W</strong> – groß. Writer fragt genau nach <strong>w</strong>. Für Writer ist W etwas anderes. Also kommt „Sehr geehrter Herr Novak“. Peinlich!") + " " +
+      T("In A4 steht <strong>W</strong>, groß geschrieben. Writer fragt genau nach <strong>w</strong>. Für Writer ist W etwas anderes. Also kommt „Sehr geehrter Herr Novak“. Peinlich!") + " " +
       T("Writer meldet keinen Fehler. Es macht einfach, was in der Liste steht."), b.dataset.v === "herr" ? "ok" : "hint");
   });
 
@@ -230,7 +259,7 @@ document.addEventListener("DOMContentLoaded", () => {
       const t = h.c.tds[x + z];
       if (!t) continue;
       t.classList.toggle("head", z === r);
-      t.classList.toggle("label", r === 2 && z === 1 && x === "A");
+      t.classList.toggle("titel", r === 2 && z === 1 && x === "A");
     }
   };
   // Problem zeigen: rot umrandet, an der Tabelle ändert sich noch nichts. Reparieren erst beim nächsten Klick.
@@ -243,43 +272,43 @@ document.addEventListener("DOMContentLoaded", () => {
     ["Geschlecht", "Vorname", "Nachname", "Strasse", "PLZ", "Ort"],
     ["w", "Lea", "Brandl", "Lindenstraße 4", 86150, "Augsburg"],
     ["m", "Emre", "Kaya", "Hauptstraße 12", 89407, "Dillingen"],
-    ["w", "Sofia", "Novak", "Bahnhofstraße 7a", "'01067", "Dresden"],
+    ["w", "Sofia", "Novak", "Seestraße 7a", "'01067", "Dresden"],
     ["m", "Jonas", "Weber", "Am Anger 3", 80331, "München"],
     ["w", "Amira", "Haddad", "Gartenweg 15", 86199, "Augsburg"],
     ["m", "Luca", "Rossi", "Kirchplatz 2", 90402, "Nürnberg"],
   ];
   const FIX = "✎ Reparieren ▶";
   Anim(document.getElementById("anim1"), {
-    calc: { cols: 6, rows: 9, cells: zellen(LISTE), styles: Object.assign({ A1: "label" }, kopfStil(2)), formats: { E: "plain" }, select: "A1" },
-    intro: "Schau zu: So wird aus der Liste eine saubere Datenquelle. Erst siehst du jeden Fehler rot, dann reparierst du ihn mit einem Klick. Klick auf Start.",
+    calc: { cols: 6, rows: 9, cells: zellen(LISTE), styles: Object.assign({ A1: "titel" }, kopfStil(2)), formats: { E: "plain" }, select: "A1" },
+    intro: "So sah die Liste ganz am Anfang aus. Schau zu, wie daraus eine saubere Liste wird. Erst siehst du jeden Fehler rot, dann reparierst du ihn mit einem Klick. Klick auf Start.",
     steps: [
       { say: "<strong>Fehler 1:</strong> Writer liest Zeile 1 als Kopfzeile. Hier steht aber eine Überschrift.", knopf: FIX,
         run: async (h) => { leeren(h); h.select("A1"); rot(h, zeile(1)); } },
       { say: "Die Überschrift muss weg. In Calc: Rechtsklick auf die Zeilennummer 1 → Zeilen löschen. Alles rutscht nach oben.",
         run: async (h) => { await h.wait(500); leeren(h); schiebeHoch(h, 1, 9); kopf(h, 1); h.select("A1"); gruen(h, zeile(1)); h.flash(zeile(1)); await h.wait(700); } },
-      { say: "<strong>Fehler 2:</strong> Schau dir die Spaltennamen an. „Vor name“ hat ein Leerzeichen. „Straße“ hat ein ß.", knopf: FIX,
+      { say: "<strong>Fehler 2:</strong> Schau dir die Spaltennamen an. „Vor name“ hat ein Leerzeichen, „Straße“ hat ein ß. Solche Zeichen können Ärger machen.", knopf: FIX,
         run: async (h) => { leeren(h); rot(h, ["B1", "D1"]); h.select("B1"); } },
-      { say: "Spaltennamen ohne Leerzeichen, ohne Umlaute, ohne ß: Vorname und Strasse.",
+      { say: "Mit Buchstaben von A bis Z bist du immer sicher: Vorname und Strasse.",
         run: async (h) => { leeren(h); await h.wait(500); await h.type("B1", "Vorname"); await h.type("D1", "Strasse"); gruen(h, ["B1", "D1"]); } },
-      { say: "<strong>Fehler 3:</strong> Gemein! In E1 steht „PLZ “ – mit Leerzeichen am Ende. In der Zelle sieht man es nicht. Und F1 ist leer.", knopf: FIX,
+      { say: "<strong>Fehler 3:</strong> Gemein! In E1 steht „PLZ “ – mit Leerzeichen am Ende. In der Zelle sieht man es nicht, aber der Brief sucht PLZ und findet nichts. Und F1 ist leer.", knopf: FIX,
         run: async (h) => { leeren(h); rot(h, ["E1", "F1"]); h.select("E1"); } },
-      { say: "Das Leerzeichen kommt weg. Und jede Spalte braucht einen Namen: Ort.",
+      { say: "Das Leerzeichen hinter PLZ kommt weg. Und jede Spalte braucht einen Namen: Ort.",
         run: async (h) => { leeren(h); await h.wait(500); await h.type("E1", "PLZ"); await h.type("F1", "Ort"); gruen(h, ["E1", "F1"]); } },
-      { say: "<strong>Fehler 4:</strong> Zeile 4 ist leer. Writer würde daraus einen leeren Brief machen.", knopf: FIX,
+      { say: "<strong>Fehler 4:</strong> Zeile 4 ist leer. Writer macht auch daraus einen Brief: „Sehr geehrter Herr“, ohne Namen und Adresse.", knopf: FIX,
         run: async (h) => { leeren(h); rot(h, zeile(4)); h.select("A4"); } },
       { say: "Die leere Zeile wird gelöscht. Alles darunter rutscht nach oben.",
         run: async (h) => { await h.wait(500); leeren(h); schiebeHoch(h, 4, 9); h.flash(zeile(4)); await h.wait(500); } },
       { say: "<strong>Fehler 5:</strong> In Spalte A steht „W“ (groß) und „w “ (mit Leerzeichen). Writer fragt aber genau nach w.", knopf: FIX,
         run: async (h) => { leeren(h); rot(h, ["A4", "A6"]); h.select("A4"); } },
-      { say: "Überall genau w – klein und ohne Leerzeichen.",
+      { say: "Bei allen Frauen steht jetzt genau w: klein und ohne Leerzeichen.",
         run: async (h) => { leeren(h); await h.wait(500); await h.type("A4", "w"); await h.type("A6", "w"); gruen(h, ["A4", "A6"]); } },
-      { say: "<strong>Fehler 6:</strong> Sofia wohnt in 01067 Dresden. Calc hat die 0 vorne verschluckt: Da steht 1067.", knopf: FIX,
+      { say: "<strong>Fehler 6:</strong> Eine PLZ hat immer 5 Ziffern. Bei Sofia stehen nur 4. Sie wohnt in 01067 Dresden, aber Calc hat die 0 vorne weggelassen.", knopf: FIX,
         run: async (h) => { leeren(h); rot(h, ["E4"]); h.select("E4"); } },
-      { say: "Mit Hochkomma davor ist die PLZ Text – die 0 bleibt stehen. Die Liste ist fertig! ✔", knopf: "⇄ Vorher ▶",
+      { say: "Mit einem Hochkomma davor ist die PLZ Text. Dann bleibt die 0 stehen. Die Liste ist fertig! ✔", knopf: "⇄ Vorher ▶",
         run: async (h) => { leeren(h); await h.wait(500); await h.type("E4", "'01067"); gruen(h, ["E4"]); } },
       { say: "<strong>Zum Vergleich – vorher:</strong> So sah die Liste am Anfang aus. Rot sind alle Fehler.", knopf: "⇄ Nachher ▶",
         run: async (h) => { leeren(h); setze(h, LISTE); kopf(h, 2); rot(h, [...zeile(1), "B2", "D2", "E2", "F2", ...zeile(5), "A6", "A8", "E6"]); h.select("A1"); } },
-      { say: "<strong>Und nachher:</strong> Kopfzeile in Zeile 1, keine Leerzeichen, kein ß, keine Lücken, überall dieselbe Schreibweise. So klappt der Seriendruck.",
+      { say: "<strong>Und nachher:</strong> Die Spaltennamen stehen in Zeile 1, ohne Leerzeichen und ohne ß. Keine Zeile ist leer, und jede Frau hat genau w. So klappt der Seriendruck.",
         run: async (h) => { leeren(h); setze(h, SAUBER); kopf(h, 1); gruen(h, [...zeile(1), "A4", "A6", "E4"]); h.select("A1"); } },
     ],
     onDone: () => Register.done("erklaerung"),
@@ -291,35 +320,42 @@ document.addEventListener("DOMContentLoaded", () => {
     ["Elternbrief 9b"],
     ["Geschlecht", "Vorname", "Nach-name", "Straße", "PLZ", "Ort "],
     ["m", "Ben", "Fischer", "Ringstraße 8", 86150, "Augsburg"],
-    ["weiblich", "Nora", "Schmid", "Ulmer Straße 21", 89312, "Günzburg"],
+    ["weiblich", "Nora", "Schmid", "Ulmer Weg 21", 89312, "Günzburg"],
     ["w", "Mila", "Petrovic", "Lechweg 5", 86157, "Augsburg"],
     [],
     ["m", "Yusuf", "Demir", "Brunnenweg 1", 4109, "Leipzig"],
     ["w", "Hanna", "Berger", "Rosenstraße 9", 89407, "Dillingen"],
   ];
-  const FEHLER = [
-    { cells: zeile(1), text: "Eine Überschrift über der Kopfzeile. Writer hält sie für die Kopfzeile – sie muss weg." },
-    { cells: ["C2"], text: "Ein Bindestrich im Spaltennamen. Besser: <code>Nachname</code>." },
-    { cells: ["D2"], text: "Ein ß im Spaltennamen. Besser: <code>Strasse</code>." },
-    { cells: ["F2"], text: "„Ort “ hat ein Leerzeichen am Ende! Man sieht es nur in der Eingabezeile." },
-    { cells: ["A4"], text: "„weiblich“ statt <code>w</code>. Writer fragt genau nach w." },
-    { cells: zeile(6), text: "Eine leere Zeile. Daraus macht Writer einen leeren Brief." },
-    { cells: ["E7"], text: "Die 0 fehlt: Leipzig hat die PLZ 04109. Als Text tippen: <code>'04109</code>." },
+  const FEHLER = [   // text: Erklärung nach dem Fund · tipp: wo man suchen kann, wenn es nicht weitergeht
+    { cells: zeile(1), text: "Über den Spaltennamen steht eine Überschrift. Writer hält sie für die Kopfzeile. Sie muss weg.", tipp: "Tipp: Was liest Writer als Kopfzeile?" },
+    { cells: ["C2"], text: "Im Spaltennamen ist ein Bindestrich. In einer Bedingung liest Writer ihn als Minus. Besser: <code>Nachname</code>.", tipp: "Tipp: Lies jeden Spaltennamen Zeichen für Zeichen." },
+    { cells: ["D2"], text: "Im Spaltennamen ist ein ß. Besser: <code>Strasse</code>.", tipp: "Tipp: Lies jeden Spaltennamen Zeichen für Zeichen." },
+    { cells: ["F2"], text: "„Ort “ hat ein Leerzeichen am Ende. Man sieht es nur in der Eingabezeile.", tipp: "Tipp: Klick jeden Spaltennamen an und schau in die Eingabezeile." },
+    { cells: ["A4"], text: "Hier steht „weiblich“ statt <code>w</code>. Writer fragt genau nach w.", tipp: "Tipp: Vergleich die Einträge in Spalte A." },
+    { cells: zeile(6), text: "Die Zeile ist leer. Writer macht auch daraus einen Brief, ohne Namen.", tipp: "Tipp: Ist jede Zeile ein Datensatz?" },
+    { cells: ["E7"], text: "Die PLZ hat nur 4 Ziffern. Leipzig hat 04109. Als Text tippen: <code>'04109</code>.", tipp: "Tipp: Zähl die Ziffern in Spalte E." },
   ];
+  let daneben = 0;   // Klicks auf richtige Zellen seit dem letzten Fund
   const gefunden = new Set();
   let los = false;   // beim Öffnen noch nichts bewerten
   const calc2 = new MiniCalc(document.getElementById("calc2"), {
-    cols: 6, rows: 8, cells: zellen(JAGD), styles: Object.assign({ A1: "label" }, kopfStil(2)), formats: { E: "plain" }, editable: [], select: "A2",
+    cols: 6, rows: 8, cells: zellen(JAGD), styles: Object.assign({ A1: "titel" }, kopfStil(2)), formats: { E: "plain" }, editable: [], select: "A2",
     onSelect: (c, a) => {
       if (/ $/.test(c.getRaw(a))) setTimeout(() => { if (c.sel === a) c.input.value = c.getRaw(a).replace(/ $/, "·"); }, 0);
       if (!los) { feedback(fb2, T(`Gefunden: ${gefunden.size} von ${FEHLER.length}`), "info"); return; }
       const i = FEHLER.findIndex((f) => f.cells.includes(a));
-      if (i < 0) { feedback(fb2, a + ": " + T("Hier ist alles in Ordnung.") + " " + T(`Gefunden: ${gefunden.size} von ${FEHLER.length}`), "info"); return; }
+      if (i < 0) {
+        const offen = FEHLER.find((f, k) => !gefunden.has(k));
+        const hilfe = ++daneben % 3 === 0 && offen ? "<br>" + T(offen.tipp) : "";
+        feedback(fb2, a + ": " + T(/^D[3-8]$/.test(a) && /ß/.test(c.getRaw(a)) ? "Hier ist alles in Ordnung. Das ß stört nur im Spaltennamen." : "Hier ist alles in Ordnung.") + " " + T(`Gefunden: ${gefunden.size} von ${FEHLER.length}`) + hilfe, hilfe ? "hint" : "info");
+        return;
+      }
+      daneben = 0;
       const neu = !gefunden.has(i);
       gefunden.add(i);
       FEHLER[i].cells.forEach((x) => { if (c.tds[x]) c.tds[x].classList.add("gefunden"); });
       if (gefunden.size === FEHLER.length) {
-        feedback(fb2, "✔ " + T(FEHLER[i].text) + "<br>" + T("🏆 Alle 7 Fehler gefunden! Du bist ein echter Listen-Detektiv."), "ok");
+        feedback(fb2, "✔ " + T(FEHLER[i].text) + "<br>" + T("🏆 Alle 7 Fehler gefunden!"), "ok");
         Register.done("ausprobieren");
       } else feedback(fb2, (neu ? "✔ " : "") + T(FEHLER[i].text) + " " + T(`Gefunden: ${gefunden.size} von ${FEHLER.length}`), neu ? "ok" : "info");
     },
@@ -327,42 +363,99 @@ document.addEventListener("DOMContentLoaded", () => {
 
   los = true;
 
-  /* ---------- 4 · Kurz-Check ---------- */
-  const check = [
-    { q: "Welcher Spaltenname ist gut für den Seriendruck?",
+  /* ---------- 4 · Selbst reparieren ---------- */
+  const fb3 = document.getElementById("fb3");
+  const KAPUTT = { A1: "Nach name", B1: "Geschlecht", C1: "PLZ", D1: "Wohn-Ort",
+    A2: "Krüger", B2: "w", C2: 86150, D2: "Augsburg", A3: "Popescu", B3: "weiblich", C3: 1307, D3: "Dresden",
+    A4: "Wagner", B4: "m", C4: 86199, D4: "Augsburg", A5: "Arslan", B5: "M", C5: 89407, D5: "Dillingen" };
+  const name = (v) => /^[A-Za-z0-9_]+$/.test(v);
+  const ZIEL = {   // Zelle → passt(Eingabe), sonst Hinweis
+    A1: { ok: (v) => name(v) && /name/i.test(v), tipp: (v) => (/ /.test(v) ? "Im Spaltennamen ist noch ein Leerzeichen, vielleicht am Ende." : name(v) ? "Der Name passt nicht zum Inhalt der Spalte." : "Nimm nur Buchstaben von A bis Z.") },
+    D1: { ok: (v) => name(v) && /ort|stadt/i.test(v), tipp: (v) => (/-/.test(v) ? "Im Spaltennamen ist noch ein Bindestrich." : / /.test(v) ? "Im Spaltennamen ist noch ein Leerzeichen, vielleicht am Ende." : name(v) ? "Der Name passt nicht zum Inhalt der Spalte." : "Nimm nur Buchstaben von A bis Z.") },
+    B3: { ok: (v) => v === "w", tipp: () => "Vergleich mit B2: Ist es genau dasselbe Zeichen?" },
+    C3: { ok: (v) => v === "'01307", tipp: (v) => (/^['´`’‘]/.test(v) && v[0] !== "'" ? "Das ist ein anderes Zeichen. Das Hochkomma liegt auf der Taste neben dem Ä, mit Umschalt."
+      : v.trim() === "01307" ? "Calc macht wieder 1307 daraus. Was tippst du vor die 0, damit es Text wird?" : "Die PLZ ist 01307. Die 0 vorne soll stehen bleiben.") },
+    B5: { ok: (v) => v === "m", tipp: () => "Vergleich mit B4: Ist es genau dasselbe Zeichen?" },
+  };
+  let alt3 = {};
+  const probiert = new Set();   // Zellen, die schon jemand geändert hat
+  const calc3 = new MiniCalc(document.getElementById("calc3"), {
+    cols: 4, rows: 5, cells: KAPUTT, styles: { A1: "head", B1: "head", C1: "head", D1: "head" }, formats: { C: "plain" },
+    editable: Object.keys(KAPUTT), select: "A2", leerzeichen: true,
+    actions: [{ label: "↺ Zurücksetzen", secondary: true, onClick: (c) => { c.reset(); } }],
+  });
+  const stand3 = () => Object.fromEntries(Object.keys(KAPUTT).map((a) => [a, String(calc3.getRaw(a))]));
+  alt3 = stand3();
+  calc3.on((c, src) => {
+    const neu = stand3();
+    const a = src === "edit" ? c.zuletzt.a : Object.keys(neu).find((x) => neu[x] !== alt3[x]);
+    const text = src === "edit" ? c.zuletzt.text : neu[a];   // so getippt
+    alt3 = neu;
+    if (src === "reset") { probiert.clear(); fb3.className = "fb"; fb3.innerHTML = ""; return; }
+    if (!a) return;
+    probiert.add(a);
+    const falsch = Object.keys(ZIEL).filter((x) => !ZIEL[x].ok(neu[x])), fehlt = falsch.length;
+    const nochmal = falsch.find((x) => x !== a && probiert.has(x));
+    const kaputt = Object.keys(KAPUTT).find((x) => !ZIEL[x] && neu[x] !== String(KAPUTT[x]));
+    if (kaputt) { feedback(fb3, T(`${kaputt} war schon richtig. Tipp dort wieder: ${KAPUTT[kaputt]}`), "hint"); return; }
+    if (!fehlt) { feedback(fb3, T("✔ Alle 5 Zellen repariert! Genau so machst du es gleich in Calc."), "ok"); Register.done("reparieren"); return; }
+    if (!ZIEL[a] || ZIEL[a].ok(neu[a])) feedback(fb3, T(`✔ ${a} stimmt. Noch falsch: ${fehlt} von 5`) + (nochmal ? "<br>" + nochmal + ": " + T(ZIEL[nochmal].tipp(neu[nochmal])) : ""), "ok");
+    else feedback(fb3, a + ": " + T(neu[a].trim() ? ZIEL[a].tipp(text) : "Die Zelle ist jetzt leer. Tipp den richtigen Inhalt."), "hint");
+  });
+
+  /* ---------- 5 · Kurz-Check ---------- */
+  const rettung = [
+    { q: "Welcher Spaltenname ist für den Seriendruck am sichersten?",
       options: ["<code>Straße</code>", "<code>Strasse</code>", "<code>Str.</code>"], right: 1,
-      why: "Keine Umlaute, kein ß, keine Sonderzeichen wie den Punkt.",
-      miss: ["Das ß macht beim Seriendruck Ärger. Schreib ss.", null, "Der Punkt ist ein Sonderzeichen. Schreib das Wort aus."] },
-    { q: "Über der Liste steht in Zeile 1 die Überschrift „Adressliste“. Was liest Writer als Kopfzeile?",
-      options: ["Zeile 1 mit der Überschrift", "Zeile 2 mit den Spaltennamen", "Writer findet die Kopfzeile selbst"], right: 0,
-      why: "Writer nimmt immer Zeile 1. Darum darf darüber nichts stehen.",
-      miss: [null, "Writer sucht nicht. Es nimmt einfach Zeile 1.", "Writer sucht nicht. Es nimmt einfach Zeile 1."] },
-    { q: "Writer fragt: Steht bei Geschlecht genau <code>w</code>? Bei welchem Eintrag klappt das?",
+      why: "Nur Buchstaben von A bis Z: So bist du immer sicher.",
+      miss: ["Ein ß kann Ärger machen. Nimm nur Buchstaben von A bis Z.", null, "Der Punkt ist ein Sonderzeichen. Er macht in einer Bedingung Ärger."] },
+    { q: "In Zeile 1 steht die Überschrift „Adressliste“, in Zeile 2 stehen die Spaltennamen. Was liest Writer als Kopfzeile?",
+      options: ["Zeile 1", "Zeile 2", "keine von beiden"], right: 0,
+      why: "Writer nimmt immer Zeile 1. Darum darf über den Spaltennamen nichts stehen.",
+      miss: [null, "Writer sucht die Spaltennamen nicht. Es nimmt immer dieselbe Zeile.", "Eine Zeile nimmt Writer immer als Kopfzeile. Es prüft nicht, was darin steht."] },
+    { q: "Writer fragt: Steht bei Geschlecht genau <code>w</code>? Bei welchem Eintrag ist die Antwort Ja?",
       options: ["<code>W</code>", "<code>w</code>", "<code>weiblich</code>"], right: 1,
       why: "Nur genau dieselbe Schreibweise passt. Groß und klein zählt.",
-      miss: ["W ist groß. Für Writer ist das etwas anderes als w.", null, "„weiblich“ ist nicht w. Eine Spalte – eine Schreibweise."] },
-    { q: "Du tippst <code>01067</code> in eine Zelle. Was zeigt Calc?",
+      miss: ["Das ist ein großes W. Für Writer ist das etwas anderes.", null, "Das Wort bedeutet dasselbe, aber Writer vergleicht nur die Zeichen."] },
+    { q: "Du tippst <code>01067</code> in eine leere Zelle und drückst Enter. Was zeigt Calc?",
       options: ["<code>01067</code>", "<code>1067</code>", "<code>#WERT!</code>"], right: 1,
-      why: "Calc liest eine Zahl. Eine 0 vorne fällt bei Zahlen weg. Mit Hochkomma wird es Text: <code>'01067</code>.",
-      miss: ["Calc macht daraus eine Zahl. Die 0 vorne fällt weg.", null, "Es kommt kein Fehler. Calc macht eine Zahl daraus – ohne 0."] },
-  ];
-
-  /* ---------- ★ · Minispiel als Belohnung ---------- */
-  const rettung = check.concat([
+      why: "Calc liest eine Zahl. Bei Zahlen fällt die 0 vorne weg.",
+      miss: ["Calc hält die Eingabe für eine Zahl. Was passiert mit einer 0 ganz vorne?", null, "Calc meldet keinen Fehler. Es hält die Eingabe für eine Zahl."] },
+    { q: "Welche Eingabe zeigt in der Zelle <code>01067</code>?",
+      options: ["<code>'01067</code>", "<code>=01067</code>", "<code>01067</code>"], right: 0,
+      why: "Mit dem Hochkomma davor ist es Text. Dann bleibt die 0 stehen.",
+      miss: [null, "Mit = beginnt eine Rechnung. Calc rechnet dann mit der Zahl.", "So liest Calc eine Zahl und lässt die 0 vorne weg."] },
     { q: "Welcher Spaltenname hat einen Fehler?",
       options: ["<code>Vorname</code>", "<code>Vor name</code>", "<code>PLZ_Ort</code>"], right: 1,
-      why: "Keine Leerzeichen im Spaltennamen. Der Unterstrich ist erlaubt." },
-    { q: "Mitten in der Liste ist eine leere Zeile. Was macht Writer daraus?",
-      options: ["Nichts, Writer überspringt sie", "Einen leeren Brief", "Eine Fehlermeldung"], right: 1,
-      why: "Jede Zeile wird ein Brief – auch eine leere." },
-    { q: "In E1 steht „PLZ “ mit Leerzeichen am Ende. Wie findest du es?",
-      options: ["Die Zelle genau ansehen", "In die Eingabezeile klicken: Der Cursor steht nicht direkt hinter dem Z", "Calc zeigt eine Fehlermeldung"], right: 1,
-      why: "In der Zelle sieht man es nicht. In der Eingabezeile steht der Cursor hinter dem Leerzeichen." },
-    { q: "Die Liste ist schon mit Writer verbunden. Darfst du „Vorname“ in „Name“ ändern?",
-      options: ["Ja, kein Problem", "Lieber nicht – das Feld im Brief findet sonst nichts", "Nur in Großbuchstaben"], right: 1,
-      why: "Der Brief sucht die Spalte „Vorname“. Heißt sie anders, bleibt das Feld leer." },
-  ]);
-  // Kurz-Check: zufällige Runden aus allen Fragen (Kurz-Check + Rettungsfragen)
+      why: "Im Spaltennamen soll kein Leerzeichen sein. Der Unterstrich ist erlaubt.",
+      miss: ["Der Name hat nur Buchstaben von A bis Z. Er ist gut.", null, "Das Zeichen _ heißt Unterstrich. Es ist erlaubt."] },
+    { q: "Mitten in der Liste ist eine leere Zeile. Was macht Writer damit?",
+      options: ["Writer überspringt sie", "Writer macht einen Brief ohne Namen", "Writer meldet einen Fehler"], right: 1,
+      why: "Aus jeder Zeile unter den Spaltennamen wird ein Brief, auch aus einer leeren.",
+      miss: ["Writer prüft nicht, ob etwas in der Zeile steht.", null, "Writer meldet nichts. Es arbeitet einfach Zeile für Zeile."] },
+    { q: "In E1 steht „PLZ “ mit einem Leerzeichen am Ende. Du klickst E1 einmal an. Wo kannst du das Leerzeichen finden?",
+      options: ["in der Zelle", "in der Eingabezeile", "an einer Fehlermeldung"], right: 1,
+      why: "Klick in die Eingabezeile, ganz rechts. Der Cursor steht dann nicht direkt hinter dem Z.",
+      miss: ["In der Zelle sehen „PLZ“ und „PLZ “ gleich aus.", null, "Calc meldet hier keinen Fehler. Ein Leerzeichen ist erlaubt."] },
+    { q: "Ein Brief benutzt deine Liste schon. Du änderst den Spaltennamen „Vorname“ in „Rufname“. Was druckt Writer jetzt an dieser Stelle?",
+      options: ["den Rufnamen", "nichts", "den Nachnamen"], right: 1,
+      why: "Der Brief sucht weiter die Spalte „Vorname“. Die gibt es nicht mehr.",
+      miss: ["Der Brief merkt nicht, dass du den Namen geändert hast. Wonach sucht er?", null, "Writer nimmt keine andere Spalte. Es sucht genau den alten Namen."] },
+    { q: "In der Liste stehen 6 Personen. Direkt darunter steht noch eine Zeile: „Anzahl: 6“. Wie viele Briefe macht Writer?",
+      options: ["6", "7", "1"], right: 1,
+      why: "Aus jeder Zeile unter der Kopfzeile wird ein Brief. Darum gehört nichts unter die Liste.",
+      miss: ["Zähl die Zeilen unter der Kopfzeile. Writer weiß nicht, was eine Person ist.", null, "Writer macht für jede Zeile einen eigenen Brief."] },
+    { q: "Was steht in einem Datensatz?",
+      options: ["alle Angaben zu einer Person", "alle Nachnamen", "alle Spaltennamen"], right: 0,
+      why: "Ein Datensatz ist eine Zeile: Geschlecht, Name und Adresse einer Person.",
+      miss: [null, "Alle Nachnamen stehen in einer Spalte. Ein Datensatz ist eine Zeile.", "Die Spaltennamen stehen in der Kopfzeile. Die Datensätze kommen darunter."] },
+    { q: "Zwei Spalten heißen „Name“: eine für Lea, Emre …, eine für Brandl, Kaya … Was machst du?",
+      options: ["nichts ändern", "eine Spalte löschen", "beide umbenennen"], right: 2,
+      why: "Zum Beispiel Vorname und Nachname. Dann weiß man im Brief, welches Feld man nimmt.",
+      miss: ["Im Brief weißt du dann nicht, welches Feld „Name“ du brauchst.", "Dann fehlen die Vornamen oder die Nachnamen im Brief.", null] },
+  ];
+
+  // Kurz-Check: zufällige Runden. Dieselben Fragen sind im Minispiel die Rettungsfragen.
   kurzCheck(document.getElementById("quiz"), rettung, { onDone: () => Register.done("check") });
   Spiel(document.getElementById("spiel1"), { key: "w05", minuten: 5, nachfuellen: "check", after: "ueben", fragen: rettung });
 });
@@ -382,7 +475,7 @@ document.addEventListener("DOMContentLoaded", () => {
       table: { cols: 2, rows: 2, cells: { A1: "Ort", B1: "PLZ", A2: "Augsburg", B2: 86150 }, styles: { A1: "head", B1: "head" }, formats: { B: "plain" }, select: "B2" },
       options: ["nur Augsburg", "nur 86150", "beides"], right: 0,
       why: "Augsburg steht links: Text. 86150 steht rechts: eine Zahl.",
-      miss: [null, "86150 steht rechts. Das ist eine Zahl.", "86150 steht rechts. Das ist eine Zahl."] },
+      miss: [null, "Auf welcher Seite der Zelle steht 86150? Und was steht dort: Zahlen oder Text?", "Auf welcher Seite der Zelle steht 86150? Und was steht dort: Zahlen oder Text?"] },
   ], { onDone: () => Register.done("wdh") });
 });
 </script>

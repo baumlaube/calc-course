@@ -764,6 +764,16 @@ details.woerter td { text-align: start; }
 .fw-hilfe { margin: 0 0 12px; }
 .fw-hilfe summary { cursor: pointer; font-weight: 600; color: var(--accent); }
 @media (max-width: 520px) { table.eng { font-size: 14px; } table.eng th, table.eng td { padding-left: 4px; padding-right: 4px; } table.eng code { padding-left: 2px; padding-right: 2px; font-size: 12px; } }
+/* Überschrift über einer Liste: läuft wie in Calc über die leeren Nachbarzellen */
+.mc-grid td.titel, table.bild td.titel { font-weight: 700; max-width: 0; overflow: visible; white-space: nowrap; }
+.nur-schmal { display: none; }
+@media (max-width: 520px) { .nur-schmal { display: block; } }
+/* Breite Tabellen (sechs Spalten) am Handy enger: Klasse eng am Kasten */
+@media (max-width: 520px) {
+  .eng .mc-grid, .eng table.bild { font-size: 11.5px; }
+  .eng .mc-grid td, .eng table.bild td { min-width: 0; padding-left: 3px; padding-right: 3px; }
+  .eng .mc-grid th, .eng table.bild th { min-width: 0; font-size: 11px; padding-left: 2px; padding-right: 2px; }
+}
 @media (max-width: 520px) { .fw-row { grid-template-columns: 1fr; gap: 4px; } }
 
 /* Papier (WiK 08 Drucken 2): kleine Druckvorschau – ein A4-Blatt mit Kopf- und Fußzeile wie in Calc.

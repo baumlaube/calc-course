@@ -519,7 +519,7 @@
      *         formats:{C:"eur", B2:"eur"}, editable:["C5"], select:"C5", actions:[{label, onClick, touch}], onChange,
      *         drag: true (Ausfüllkästchen ziehen, Strg+D/Strg+R), fillable:["D6:D9"] (zusätzliche Zielzellen),
      *         leerOk: true (kein „← leer!“, wenn eine leere Zelle in der Formel richtig ist) }
-     * Ausfüllen geht nur in Zellen aus editable oder fillable. actions mit touch: true sieht man nur auf Touch-Geräten.
+     * leerzeichen: true lässt ein Leerzeichen am Ende eines Textes stehen (wik/05). Ausfüllen geht nur in Zellen aus editable oder fillable. actions mit touch: true sieht man nur auf Touch-Geräten.
      * Mehrere Blätter wie in Calc: sheets:[{name, cells, styles, formats, editable}], sheet:"Januar" (Start) – dann gelten
      * cells/styles/formats/editable je Blatt, unten erscheinen Reiter. Bezüge wie $Januar.B8; tippt man eine Formel und
      * klickt einen Reiter, kann man auf dem anderen Blatt Zellen anklicken (Calc schreibt $Januar.B8), Enter springt zurück.
@@ -786,6 +786,8 @@
     commit() {
       if (!this.editable.has(this.sel)) return;
       let v = this.input.value.trim();
+      this.zuletzt = { a: this.sel, text: this.input.value };   // so getippt, auch wenn Calc etwas anderes daraus macht (01307 → 1307)
+      if (this.o.leerzeichen && v && !v.startsWith("=") && !this.numRe.test(v)) v = this.input.value;   // wie Calc: Leerzeichen am Ende bleibt stehen
       if (v.startsWith("=")) v = fixFormula(v);
       // Wie Calc 24.2 (nachgemessen): Hat die Zelle schon das %-Format, wird aus getippten 40 gleich „40%“.
       else if (this.numRe.test(v) && /^pct/.test(this.o.formats[this.sel] || this.o.formats[this.sel[0]] || "")) v += " %";
