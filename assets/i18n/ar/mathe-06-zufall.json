@@ -167,7 +167,7 @@
  "Eine Wahrscheinlichkeit von 0 % heißt: Das ist unmöglich. 100 % heißt: Das ist sicher.": "الاحتمال ⁦0 %⁩ يعني: هذا مستحيل. ⁦100 %⁩ يعني: هذا مؤكد.",
  "Teil 1: Elfmeter, Lose und Würfel": "الجزء ⁦1⁩: ركلات الجزاء وأوراق اليانصيب والنرد",
  "⚽ Emre und Lina haben Elfmeter geübt. Wer soll im Finale schießen? Beim Fest danach gibt es eine Kiste mit Losen, und nebenan wird gewürfelt.": "⚽ إمره ولينا تدرّبا على ركلات الجزاء. من يجب أن يسدّد في النهائي؟ في الحفلة بعد ذلك يوجد صندوق فيه أوراق يانصيب، وبجانبه يرمون النرد.",
- "ODS ★ Expedition · Gleicher Geburtstagm06-zufall-expedition.ods · wie viele Personen müssen da sein?": "<span aria-hidden=\"true\" class=\"ico\">‏ODS</span> <span><strong>★ رحلة استكشاف · نفس يوم الميلاد</strong><small>⁦m06-zufall-expedition.ods⁩ · كم شخصًا يجب أن يكون موجودًا؟</small></span>",
+ "ODS ★ Expedition · Gleicher Geburtstagm06-zufall-expedition.ods · wie viele Personen müssen da sein?": "<span aria-hidden=\"true\" class=\"ico\">ODS</span> <span><strong>★ رحلة استكشاف · نفس يوم الميلاد</strong><small>⁦m06-zufall-expedition.ods⁩ · كم شخصًا يجب أن يكون موجودًا؟</small></span>",
  "Relative Häufigkeit heißt: Das ist passiert. Anzahl (C2) geteilt durch alle Versuche (C8): =C2/$C$8": "التكرار النسبي يعني: هذا ما حدث. عدد المرات (⁦C2⁩) مقسومًا على كل المحاولات (⁦C8⁩): ‏<code>=C2/$C$8</code>",
  "Je mehr Versuche, desto näher liegen beide meist zusammen.": "كلما زادت المحاولات، اقترب الاثنان غالبًا من بعضهما.",
  "Würfeln: =ZUFALLSBEREICH(1;6) · Zählen: =ZÄHLENWENN($A$2:$A$11;B2) (A2 bis A11: alle Würfe, B2: die gesuchte Zahl)": "رمي النرد: ‏<code>=ZUFALLSBEREICH(1;6)</code> · العدّ: ‏<code>=ZÄHLENWENN($A$2:$A$11;B2)</code> (من ⁦A2⁩ إلى ⁦A11⁩: كل الرميات، ⁦B2⁩: العدد المطلوب)",
