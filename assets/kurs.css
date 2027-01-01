@@ -765,7 +765,7 @@ details.woerter td { text-align: start; }
 .fw-hilfe summary { cursor: pointer; font-weight: 600; color: var(--accent); }
 @media (max-width: 520px) { table.eng { font-size: 14px; } table.eng th, table.eng td { padding-left: 4px; padding-right: 4px; } table.eng code { padding-left: 2px; padding-right: 2px; font-size: 12px; } }
 /* Überschrift über einer Liste: läuft wie in Calc über die leeren Nachbarzellen */
-.mc-grid td.titel, table.bild td.titel { font-weight: 700; max-width: 0; overflow: visible; white-space: nowrap; }
+.mc-grid td.titel, table.bild td.titel { font-weight: 700; max-width: 0; overflow: visible; white-space: nowrap; position: relative; z-index: 1; }
 .nur-schmal { display: none; }
 @media (max-width: 520px) { .nur-schmal { display: block; } }
 /* Breite Tabellen (sechs Spalten) am Handy enger: Klasse eng am Kasten */
