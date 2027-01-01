@@ -109,7 +109,6 @@
  "Arbeitszeit = Ende − Beginn − Pause, z. B. =C4-B4-D4": "Working time = end − start − break, e.g. <code>=C4-B4-D4</code>",
  "Calc zeigt eine Kommazahl? Rechtsklick → Zellen formatieren … → Zahlen → Benutzerdefiniert → Format-Code HH:MM": "Calc shows a decimal number? Right-click → Zellen formatieren … → Zahlen → Benutzerdefiniert → Format-Code <code>HH:MM</code>",
  "Calc speichert eine Uhrzeit als Teil vom Tag: 12:00 ist 0,5. Mal 24 werden daraus Stunden: =E4*24": "Calc stores a time as a part of the day: 12:00 is 0,5. Times 24 turns it into hours: <code>=E4*24</code>",
- "Lohn = Stunden · Stundenlohn, z. B. =F4*$B$1. In F4 stehen die Stunden, nicht die Uhrzeit. Sonst ist der Lohn viel zu klein.": "Pay = hours · hourly wage, e.g. <code>=F4*$B$1</code>. F4 contains the hours, not the time. Otherwise the pay is much too small.",
  "Montag: Beginn 9:30, Ende 15:30, Pause 0:30. Deniz tippt immer mit Doppelpunkt. Daran erkennt Calc eine Uhrzeit.": "Monday: start 9:30, end 15:30, break 0:30. Deniz always types with a <strong>colon</strong>. That is how Calc recognises a time.",
  "Calc zeigt 0,229…?! Calc speichert Zeit als Teil vom Tag: 24 Stunden sind 1, also 12 Stunden 0,5. 5½ Stunden sind 0,229… vom Tag.": "Calc shows <strong>0,229…</strong>?! Calc stores time as a <strong>part of the day</strong>: 24 hours are 1, so 12 hours are 0,5. 5½ hours are 0,229… of the day.",
  "Deniz markiert E4 bis E8. Rechtsklick → Zellen formatieren … → Zahlen → Benutzerdefiniert. Ins Feld Format-Code tippt Deniz HH:MM: Stunden und Minuten. Jetzt steht da 05:30.": "Deniz selects E4 to E8. Right-click → Zellen formatieren … → Zahlen → Benutzerdefiniert. In the field Format-Code Deniz types <code>HH:MM</code>: hours and minutes. Now it says 05:30.",
@@ -219,5 +218,6 @@
  "Calc speichert 06:00 als 0,25. Mal 24 sind das 6 Stunden.": "Calc stores 06:00 as 0,25. Times 24 that is 6 hours.",
  "Jetzt du": "Now it's your turn",
  "Format-Code": "Format-Code (format code)",
- "Ende": "Ende (end)"
+ "Ende": "Ende (end)",
+ "Lohn = Stunden · Stundenlohn, z. B. =F4*$B$1. In F4 stehen die Stunden (5,5). Mit der Arbeitszeit aus E4 (05:30) wird der Lohn viel zu klein.": "Pay = hours · hourly wage, e.g. <code>=F4*$B$1</code>. F4 contains the hours (5,5). With the working time from E4 (05:30) the pay becomes much too small."
 }

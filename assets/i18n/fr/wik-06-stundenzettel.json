@@ -109,7 +109,6 @@
  "Arbeitszeit = Ende − Beginn − Pause, z. B. =C4-B4-D4": "Temps de travail = fin − début − pause, p. ex. <code>=C4-B4-D4</code>",
  "Calc zeigt eine Kommazahl? Rechtsklick → Zellen formatieren … → Zahlen → Benutzerdefiniert → Format-Code HH:MM": "Calc affiche un nombre décimal ? Clic droit → Zellen formatieren … → Zahlen → Benutzerdefiniert → Format-Code <code>HH:MM</code>",
  "Calc speichert eine Uhrzeit als Teil vom Tag: 12:00 ist 0,5. Mal 24 werden daraus Stunden: =E4*24": "Calc enregistre une heure comme une partie de la journée : 12:00, c'est 0,5. Fois 24, cela donne des heures : <code>=E4*24</code>",
- "Lohn = Stunden · Stundenlohn, z. B. =F4*$B$1. In F4 stehen die Stunden, nicht die Uhrzeit. Sonst ist der Lohn viel zu klein.": "Salaire = heures · salaire horaire, p. ex. <code>=F4*$B$1</code>. En F4, il y a le nombre d'heures, pas l'heure de la montre. Sinon, le salaire est beaucoup trop petit.",
  "Montag: Beginn 9:30, Ende 15:30, Pause 0:30. Deniz tippt immer mit Doppelpunkt. Daran erkennt Calc eine Uhrzeit.": "Lundi : début 9:30, fin 15:30, pause 0:30. Deniz tape toujours avec un <strong>deux-points</strong>. C'est comme ça que Calc reconnaît une heure.",
  "Calc zeigt 0,229…?! Calc speichert Zeit als Teil vom Tag: 24 Stunden sind 1, also 12 Stunden 0,5. 5½ Stunden sind 0,229… vom Tag.": "Calc affiche <strong>0,229…</strong> ?! Calc enregistre le temps comme une <strong>partie de la journée</strong> : 24 heures font 1, donc 12 heures font 0,5. 5½ heures font 0,229… de la journée.",
  "Deniz markiert E4 bis E8. Rechtsklick → Zellen formatieren … → Zahlen → Benutzerdefiniert. Ins Feld Format-Code tippt Deniz HH:MM: Stunden und Minuten. Jetzt steht da 05:30.": "Deniz sélectionne E4 à E8. Clic droit → Zellen formatieren … → Zahlen → Benutzerdefiniert. Dans le champ Format-Code, Deniz tape <code>HH:MM</code> : heures et minutes. Maintenant, il y a 05:30.",
@@ -219,5 +218,6 @@
  "Calc speichert 06:00 als 0,25. Mal 24 sind das 6 Stunden.": "Calc enregistre 06:00 comme 0,25. Fois 24, cela fait 6 heures.",
  "Jetzt du": "À toi maintenant",
  "Format-Code": "Format-Code (code de format)",
- "Ende": "Ende (fin)"
+ "Ende": "Ende (fin)",
+ "Lohn = Stunden · Stundenlohn, z. B. =F4*$B$1. In F4 stehen die Stunden (5,5). Mit der Arbeitszeit aus E4 (05:30) wird der Lohn viel zu klein.": "Salaire = heures · salaire horaire, p. ex. <code>=F4*$B$1</code>. En F4, il y a les heures (5,5). Avec le temps de travail de E4 (05:30), le salaire devient beaucoup trop petit."
 }

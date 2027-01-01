@@ -109,7 +109,6 @@
  "Arbeitszeit = Ende − Beginn − Pause, z. B. =C4-B4-D4": "زمان کار = پایان − شروع − استراحت، مثلاً ‏<code>=C4-B4-D4</code>",
  "Calc zeigt eine Kommazahl? Rechtsklick → Zellen formatieren … → Zahlen → Benutzerdefiniert → Format-Code HH:MM": "‏Calc عدد اعشاری نشان می‌دهد؟ کلیک راست ← ⁦Zellen formatieren …⁩ ← ‏Zahlen ← ‏Benutzerdefiniert ← ⁦Format-Code⁩ ‏<code>HH:MM</code>",
  "Calc speichert eine Uhrzeit als Teil vom Tag: 12:00 ist 0,5. Mal 24 werden daraus Stunden: =E4*24": "‏Calc یک ساعت را به صورت بخشی از روز ذخیره می‌کند: ⁦12:00⁩ یعنی ⁦0,5⁩. با ضرب در ‏24 به ساعت‌ها تبدیل می‌شود: ‏<code>=E4*24</code>",
- "Lohn = Stunden · Stundenlohn, z. B. =F4*$B$1. In F4 stehen die Stunden, nicht die Uhrzeit. Sonst ist der Lohn viel zu klein.": "دستمزد = ساعت‌ها · دستمزد ساعتی، مثلاً ‏<code>=F4*$B$1</code>. در ‏F4 تعداد ساعت‌ها است، نه ساعتِ روز. وگرنه دستمزد خیلی کم می‌شود.",
  "Montag: Beginn 9:30, Ende 15:30, Pause 0:30. Deniz tippt immer mit Doppelpunkt. Daran erkennt Calc eine Uhrzeit.": "دوشنبه: شروع ⁦9:30⁩، پایان ⁦15:30⁩، استراحت ⁦0:30⁩. دنیز همیشه با <strong>دونقطه</strong> می‌نویسد. ‏Calc از روی آن ساعت را می‌شناسد.",
  "Calc zeigt 0,229…?! Calc speichert Zeit als Teil vom Tag: 24 Stunden sind 1, also 12 Stunden 0,5. 5½ Stunden sind 0,229… vom Tag.": "‏Calc <strong>⁦0,229…⁩</strong> نشان می‌دهد؟! ‏Calc زمان را به صورت <strong>بخشی از روز</strong> ذخیره می‌کند: ‏24 ساعت برابر ‏1 است، پس ‏12 ساعت برابر ⁦0,5⁩ است. ⁦5½⁩ ساعت برابر ⁦0,229…⁩ از روز است.",
  "Deniz markiert E4 bis E8. Rechtsklick → Zellen formatieren … → Zahlen → Benutzerdefiniert. Ins Feld Format-Code tippt Deniz HH:MM: Stunden und Minuten. Jetzt steht da 05:30.": "دنیز ‏E4 تا ‏E8 را انتخاب می‌کند. کلیک راست ← ⁦Zellen formatieren …⁩ ← ‏Zahlen ← ‏Benutzerdefiniert. در خانهٔ ⁦Format-Code⁩ دنیز می‌نویسد ‏<code>HH:MM</code>: ساعت و دقیقه. حالا نوشته شده ⁦05:30⁩.",
@@ -219,5 +218,6 @@
  "Calc speichert 06:00 als 0,25. Mal 24 sind das 6 Stunden.": "‏Calc ⁦06:00⁩ را به صورت ⁦0,25⁩ ذخیره می‌کند. با ضرب در ‏24 می‌شود ‏6 ساعت.",
  "Jetzt du": "حالا نوبت توست",
  "Format-Code": "⁦Format-Code⁩ (کد قالب)",
- "Ende": "‏Ende (پایان)"
+ "Ende": "‏Ende (پایان)",
+ "Lohn = Stunden · Stundenlohn, z. B. =F4*$B$1. In F4 stehen die Stunden (5,5). Mit der Arbeitszeit aus E4 (05:30) wird der Lohn viel zu klein.": "دستمزد = ساعت‌ها · دستمزد ساعتی، مثلاً ‏<code>=F4*$B$1</code>. در ‏F4 ساعت‌ها (⁦5,5⁩) هستند. با زمان کار از ‏E4 (⁦05:30⁩) دستمزد خیلی کم می‌شود."
 }

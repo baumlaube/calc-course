@@ -109,7 +109,6 @@
  "Arbeitszeit = Ende − Beginn − Pause, z. B. =C4-B4-D4": "Çalışma süresi = bitiş − başlangıç − mola, ör. <code>=C4-B4-D4</code>",
  "Calc zeigt eine Kommazahl? Rechtsklick → Zellen formatieren … → Zahlen → Benutzerdefiniert → Format-Code HH:MM": "Calc ondalık sayı mı gösteriyor? Sağ tık → Zellen formatieren … → Zahlen → Benutzerdefiniert → Format-Code <code>HH:MM</code>",
  "Calc speichert eine Uhrzeit als Teil vom Tag: 12:00 ist 0,5. Mal 24 werden daraus Stunden: =E4*24": "Calc bir saati günün bir parçası olarak kaydeder: 12:00, 0,5'tir. 24 ile çarpınca saat olur: <code>=E4*24</code>",
- "Lohn = Stunden · Stundenlohn, z. B. =F4*$B$1. In F4 stehen die Stunden, nicht die Uhrzeit. Sonst ist der Lohn viel zu klein.": "Ücret = saat · saatlik ücret, ör. <code>=F4*$B$1</code>. F4'te çalışılan saatler var, günün saati değil. Yoksa ücret çok küçük çıkar.",
  "Montag: Beginn 9:30, Ende 15:30, Pause 0:30. Deniz tippt immer mit Doppelpunkt. Daran erkennt Calc eine Uhrzeit.": "Pazartesi: başlangıç 9:30, bitiş 15:30, mola 0:30. Deniz hep <strong>iki nokta</strong> ile yazar. Calc saati böyle tanır.",
  "Calc zeigt 0,229…?! Calc speichert Zeit als Teil vom Tag: 24 Stunden sind 1, also 12 Stunden 0,5. 5½ Stunden sind 0,229… vom Tag.": "Calc <strong>0,229…</strong> gösteriyor?! Calc zamanı <strong>günün bir parçası</strong> olarak kaydeder: 24 saat 1'dir, yani 12 saat 0,5'tir. 5½ saat günün 0,229…'udur.",
  "Deniz markiert E4 bis E8. Rechtsklick → Zellen formatieren … → Zahlen → Benutzerdefiniert. Ins Feld Format-Code tippt Deniz HH:MM: Stunden und Minuten. Jetzt steht da 05:30.": "Deniz E4 ile E8 arasını seçiyor. Sağ tık → Zellen formatieren … → Zahlen → Benutzerdefiniert. Deniz Format-Code alanına <code>HH:MM</code> yazıyor: saat ve dakika. Şimdi 05:30 yazıyor.",
@@ -219,5 +218,6 @@
  "Calc speichert 06:00 als 0,25. Mal 24 sind das 6 Stunden.": "Calc 06:00'ı 0,25 olarak kaydeder. 24 ile çarpınca 6 saat eder.",
  "Jetzt du": "Şimdi sıra sende",
  "Format-Code": "Format-Code (biçim kodu)",
- "Ende": "Ende (bitiş)"
+ "Ende": "Ende (bitiş)",
+ "Lohn = Stunden · Stundenlohn, z. B. =F4*$B$1. In F4 stehen die Stunden (5,5). Mit der Arbeitszeit aus E4 (05:30) wird der Lohn viel zu klein.": "Ücret = saat · saatlik ücret, ör. <code>=F4*$B$1</code>. F4'te saatler (5,5) var. E4'teki çalışma süresiyle (05:30) ücret çok küçük çıkar."
 }

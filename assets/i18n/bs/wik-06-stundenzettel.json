@@ -109,7 +109,6 @@
  "Arbeitszeit = Ende − Beginn − Pause, z. B. =C4-B4-D4": "Radno vrijeme = kraj − početak − pauza, npr. <code>=C4-B4-D4</code>",
  "Calc zeigt eine Kommazahl? Rechtsklick → Zellen formatieren … → Zahlen → Benutzerdefiniert → Format-Code HH:MM": "Calc pokazuje decimalni broj? Desni klik → Zellen formatieren … → Zahlen → Benutzerdefiniert → Format-Code <code>HH:MM</code>",
  "Calc speichert eine Uhrzeit als Teil vom Tag: 12:00 ist 0,5. Mal 24 werden daraus Stunden: =E4*24": "Calc sprema vrijeme kao dio dana: 12:00 je 0,5. Puta 24 to postaju sati: <code>=E4*24</code>",
- "Lohn = Stunden · Stundenlohn, z. B. =F4*$B$1. In F4 stehen die Stunden, nicht die Uhrzeit. Sonst ist der Lohn viel zu klein.": "Plata = sati · plata po satu, npr. <code>=F4*$B$1</code>. U F4 stoji broj sati, a ne vrijeme na satu. Inače je plata mnogo premala.",
  "Montag: Beginn 9:30, Ende 15:30, Pause 0:30. Deniz tippt immer mit Doppelpunkt. Daran erkennt Calc eine Uhrzeit.": "Ponedjeljak: početak 9:30, kraj 15:30, pauza 0:30. Deniz uvijek piše s <strong>dvotačkom</strong>. Po tome Calc prepoznaje vrijeme.",
  "Calc zeigt 0,229…?! Calc speichert Zeit als Teil vom Tag: 24 Stunden sind 1, also 12 Stunden 0,5. 5½ Stunden sind 0,229… vom Tag.": "Calc pokazuje <strong>0,229…</strong>?! Calc sprema vrijeme kao <strong>dio dana</strong>: 24 sata su 1, dakle 12 sati je 0,5. 5½ sati je 0,229… dana.",
  "Deniz markiert E4 bis E8. Rechtsklick → Zellen formatieren … → Zahlen → Benutzerdefiniert. Ins Feld Format-Code tippt Deniz HH:MM: Stunden und Minuten. Jetzt steht da 05:30.": "Deniz označi E4 do E8. Desni klik → Zellen formatieren … → Zahlen → Benutzerdefiniert. U polje Format-Code Deniz upiše <code>HH:MM</code>: sati i minute. Sada stoji 05:30.",
@@ -219,5 +218,6 @@
  "Calc speichert 06:00 als 0,25. Mal 24 sind das 6 Stunden.": "Calc sprema 06:00 kao 0,25. Puta 24 to je 6 sati.",
  "Jetzt du": "Sada ti",
  "Format-Code": "Format-Code (kod formata)",
- "Ende": "Ende (kraj)"
+ "Ende": "Ende (kraj)",
+ "Lohn = Stunden · Stundenlohn, z. B. =F4*$B$1. In F4 stehen die Stunden (5,5). Mit der Arbeitszeit aus E4 (05:30) wird der Lohn viel zu klein.": "Plata = sati · plata po satu, npr. <code>=F4*$B$1</code>. U F4 stoje sati (5,5). S radnim vremenom iz E4 (05:30) plata ispadne mnogo premala."
 }

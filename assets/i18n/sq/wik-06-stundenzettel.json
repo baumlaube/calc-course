@@ -109,7 +109,6 @@
  "Arbeitszeit = Ende − Beginn − Pause, z. B. =C4-B4-D4": "Koha e punës = mbarimi − fillimi − pushimi, p.sh. <code>=C4-B4-D4</code>",
  "Calc zeigt eine Kommazahl? Rechtsklick → Zellen formatieren … → Zahlen → Benutzerdefiniert → Format-Code HH:MM": "Calc tregon një numër dhjetor? Klik i djathtë → Zellen formatieren … → Zahlen → Benutzerdefiniert → Format-Code <code>HH:MM</code>",
  "Calc speichert eine Uhrzeit als Teil vom Tag: 12:00 ist 0,5. Mal 24 werden daraus Stunden: =E4*24": "Calc e ruan një orar si pjesë të ditës: 12:00 është 0,5. Herë 24 bëhen orë: <code>=E4*24</code>",
- "Lohn = Stunden · Stundenlohn, z. B. =F4*$B$1. In F4 stehen die Stunden, nicht die Uhrzeit. Sonst ist der Lohn viel zu klein.": "Paga = orët · paga për orë, p.sh. <code>=F4*$B$1</code>. Në F4 janë orët e punuara, jo orari. Përndryshe paga është shumë e vogël.",
  "Montag: Beginn 9:30, Ende 15:30, Pause 0:30. Deniz tippt immer mit Doppelpunkt. Daran erkennt Calc eine Uhrzeit.": "E hënë: fillimi 9:30, mbarimi 15:30, pushimi 0:30. Denizi shkruan gjithmonë me <strong>dy pika</strong>. Kështu Calc e njeh një orar.",
  "Calc zeigt 0,229…?! Calc speichert Zeit als Teil vom Tag: 24 Stunden sind 1, also 12 Stunden 0,5. 5½ Stunden sind 0,229… vom Tag.": "Calc tregon <strong>0,229…</strong>?! Calc e ruan kohën si <strong>pjesë të ditës</strong>: 24 orë janë 1, pra 12 orë janë 0,5. 5½ orë janë 0,229… e ditës.",
  "Deniz markiert E4 bis E8. Rechtsklick → Zellen formatieren … → Zahlen → Benutzerdefiniert. Ins Feld Format-Code tippt Deniz HH:MM: Stunden und Minuten. Jetzt steht da 05:30.": "Denizi shënon E4 deri E8. Klik i djathtë → Zellen formatieren … → Zahlen → Benutzerdefiniert. Në fushën Format-Code Denizi shkruan <code>HH:MM</code>: orë dhe minuta. Tani shkruan 05:30.",
@@ -219,5 +218,6 @@
  "Calc speichert 06:00 als 0,25. Mal 24 sind das 6 Stunden.": "Calc e ruan 06:00 si 0,25. Herë 24 janë 6 orë.",
  "Jetzt du": "Tani e ke ti radhën",
  "Format-Code": "Format-Code (kodi i formatit)",
- "Ende": "Ende (mbarimi)"
+ "Ende": "Ende (mbarimi)",
+ "Lohn = Stunden · Stundenlohn, z. B. =F4*$B$1. In F4 stehen die Stunden (5,5). Mit der Arbeitszeit aus E4 (05:30) wird der Lohn viel zu klein.": "Paga = orët · paga për orë, p.sh. <code>=F4*$B$1</code>. Në F4 janë orët (5,5). Me kohën e punës nga E4 (05:30) paga del shumë e vogël."
 }

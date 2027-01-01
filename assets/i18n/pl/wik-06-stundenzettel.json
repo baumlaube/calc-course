@@ -109,7 +109,6 @@
  "Arbeitszeit = Ende − Beginn − Pause, z. B. =C4-B4-D4": "Czas pracy = koniec − początek − przerwa, np. <code>=C4-B4-D4</code>",
  "Calc zeigt eine Kommazahl? Rechtsklick → Zellen formatieren … → Zahlen → Benutzerdefiniert → Format-Code HH:MM": "Calc pokazuje liczbę dziesiętną? Prawy klik → Zellen formatieren … → Zahlen → Benutzerdefiniert → Format-Code <code>HH:MM</code>",
  "Calc speichert eine Uhrzeit als Teil vom Tag: 12:00 ist 0,5. Mal 24 werden daraus Stunden: =E4*24": "Calc zapisuje godzinę jako część dnia: 12:00 to 0,5. Razy 24 daje godziny: <code>=E4*24</code>",
- "Lohn = Stunden · Stundenlohn, z. B. =F4*$B$1. In F4 stehen die Stunden, nicht die Uhrzeit. Sonst ist der Lohn viel zu klein.": "Wynagrodzenie = godziny · stawka godzinowa, np. <code>=F4*$B$1</code>. W F4 jest liczba godzin, a nie godzina na zegarze. Inaczej wynagrodzenie jest o wiele za małe.",
  "Montag: Beginn 9:30, Ende 15:30, Pause 0:30. Deniz tippt immer mit Doppelpunkt. Daran erkennt Calc eine Uhrzeit.": "Poniedziałek: początek 9:30, koniec 15:30, przerwa 0:30. Deniz zawsze pisze z <strong>dwukropkiem</strong>. Po tym Calc poznaje godzinę.",
  "Calc zeigt 0,229…?! Calc speichert Zeit als Teil vom Tag: 24 Stunden sind 1, also 12 Stunden 0,5. 5½ Stunden sind 0,229… vom Tag.": "Calc pokazuje <strong>0,229…</strong>?! Calc zapisuje czas jako <strong>część dnia</strong>: 24 godziny to 1, czyli 12 godzin to 0,5. 5½ godziny to 0,229… dnia.",
  "Deniz markiert E4 bis E8. Rechtsklick → Zellen formatieren … → Zahlen → Benutzerdefiniert. Ins Feld Format-Code tippt Deniz HH:MM: Stunden und Minuten. Jetzt steht da 05:30.": "Deniz zaznacza E4 do E8. Prawy klik → Zellen formatieren … → Zahlen → Benutzerdefiniert. W polu Format-Code Deniz wpisuje <code>HH:MM</code>: godziny i minuty. Teraz jest tam 05:30.",
@@ -219,5 +218,6 @@
  "Calc speichert 06:00 als 0,25. Mal 24 sind das 6 Stunden.": "Calc zapisuje 06:00 jako 0,25. Razy 24 to 6 godzin.",
  "Jetzt du": "Teraz ty",
  "Format-Code": "Format-Code (kod formatu)",
- "Ende": "Ende (koniec)"
+ "Ende": "Ende (koniec)",
+ "Lohn = Stunden · Stundenlohn, z. B. =F4*$B$1. In F4 stehen die Stunden (5,5). Mit der Arbeitszeit aus E4 (05:30) wird der Lohn viel zu klein.": "Wynagrodzenie = godziny · stawka godzinowa, np. <code>=F4*$B$1</code>. W F4 są godziny (5,5). Z czasem pracy z E4 (05:30) wynagrodzenie wychodzi o wiele za małe."
 }

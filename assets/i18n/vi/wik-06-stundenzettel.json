@@ -109,7 +109,6 @@
  "Arbeitszeit = Ende − Beginn − Pause, z. B. =C4-B4-D4": "Thời gian làm việc = kết thúc − bắt đầu − nghỉ, ví dụ <code>=C4-B4-D4</code>",
  "Calc zeigt eine Kommazahl? Rechtsklick → Zellen formatieren … → Zahlen → Benutzerdefiniert → Format-Code HH:MM": "Calc hiện một số thập phân? Nhấp phải → Zellen formatieren … → Zahlen → Benutzerdefiniert → Format-Code <code>HH:MM</code>",
  "Calc speichert eine Uhrzeit als Teil vom Tag: 12:00 ist 0,5. Mal 24 werden daraus Stunden: =E4*24": "Calc lưu giờ như một phần của ngày: 12:00 là 0,5. Nhân 24 thì thành số giờ: <code>=E4*24</code>",
- "Lohn = Stunden · Stundenlohn, z. B. =F4*$B$1. In F4 stehen die Stunden, nicht die Uhrzeit. Sonst ist der Lohn viel zu klein.": "Tiền lương = số giờ · lương theo giờ, ví dụ <code>=F4*$B$1</code>. Trong F4 là số giờ, không phải giờ trên đồng hồ. Nếu không thì tiền lương quá nhỏ.",
  "Montag: Beginn 9:30, Ende 15:30, Pause 0:30. Deniz tippt immer mit Doppelpunkt. Daran erkennt Calc eine Uhrzeit.": "Thứ Hai: bắt đầu 9:30, kết thúc 15:30, nghỉ 0:30. Deniz luôn gõ với <strong>dấu hai chấm</strong>. Nhờ đó Calc nhận ra giờ.",
  "Calc zeigt 0,229…?! Calc speichert Zeit als Teil vom Tag: 24 Stunden sind 1, also 12 Stunden 0,5. 5½ Stunden sind 0,229… vom Tag.": "Calc hiện <strong>0,229…</strong>?! Calc lưu thời gian như <strong>một phần của ngày</strong>: 24 giờ là 1, vậy 12 giờ là 0,5. 5½ giờ là 0,229… của ngày.",
  "Deniz markiert E4 bis E8. Rechtsklick → Zellen formatieren … → Zahlen → Benutzerdefiniert. Ins Feld Format-Code tippt Deniz HH:MM: Stunden und Minuten. Jetzt steht da 05:30.": "Deniz chọn E4 đến E8. Nhấp phải → Zellen formatieren … → Zahlen → Benutzerdefiniert. Vào ô Format-Code, Deniz gõ <code>HH:MM</code>: giờ và phút. Bây giờ hiện 05:30.",
@@ -219,5 +218,6 @@
  "Calc speichert 06:00 als 0,25. Mal 24 sind das 6 Stunden.": "Calc lưu 06:00 là 0,25. Nhân 24 thì được 6 giờ.",
  "Jetzt du": "Đến lượt bạn",
  "Format-Code": "Format-Code (mã định dạng)",
- "Ende": "Ende (kết thúc)"
+ "Ende": "Ende (kết thúc)",
+ "Lohn = Stunden · Stundenlohn, z. B. =F4*$B$1. In F4 stehen die Stunden (5,5). Mit der Arbeitszeit aus E4 (05:30) wird der Lohn viel zu klein.": "Tiền lương = số giờ · lương theo giờ, ví dụ <code>=F4*$B$1</code>. Trong F4 là số giờ (5,5). Nếu dùng thời gian làm việc trong E4 (05:30) thì tiền lương quá nhỏ."
 }

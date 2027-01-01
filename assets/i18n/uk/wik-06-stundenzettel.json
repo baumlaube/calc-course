@@ -109,7 +109,6 @@
  "Arbeitszeit = Ende − Beginn − Pause, z. B. =C4-B4-D4": "Робочий час = кінець − початок − перерва, напр. <code>=C4-B4-D4</code>",
  "Calc zeigt eine Kommazahl? Rechtsklick → Zellen formatieren … → Zahlen → Benutzerdefiniert → Format-Code HH:MM": "Calc показує десятковий дріб? Права кнопка → Zellen formatieren … → Zahlen → Benutzerdefiniert → Format-Code <code>HH:MM</code>",
  "Calc speichert eine Uhrzeit als Teil vom Tag: 12:00 ist 0,5. Mal 24 werden daraus Stunden: =E4*24": "Calc зберігає час як частину дня: 12:00 – це 0,5. Помножене на 24, це стає годинами: <code>=E4*24</code>",
- "Lohn = Stunden · Stundenlohn, z. B. =F4*$B$1. In F4 stehen die Stunden, nicht die Uhrzeit. Sonst ist der Lohn viel zu klein.": "Зарплата = години · погодинна оплата, напр. <code>=F4*$B$1</code>. У F4 стоять години, а не час. Інакше зарплата занадто мала.",
  "Montag: Beginn 9:30, Ende 15:30, Pause 0:30. Deniz tippt immer mit Doppelpunkt. Daran erkennt Calc eine Uhrzeit.": "Понеділок: початок 9:30, кінець 15:30, перерва 0:30. Деніз завжди пише з <strong>двокрапкою</strong>. Так Calc розпізнає час.",
  "Calc zeigt 0,229…?! Calc speichert Zeit als Teil vom Tag: 24 Stunden sind 1, also 12 Stunden 0,5. 5½ Stunden sind 0,229… vom Tag.": "Calc показує <strong>0,229…</strong>?! Calc зберігає час як <strong>частину дня</strong>: 24 години – це 1, отже 12 годин – це 0,5. 5½ години – це 0,229… дня.",
  "Deniz markiert E4 bis E8. Rechtsklick → Zellen formatieren … → Zahlen → Benutzerdefiniert. Ins Feld Format-Code tippt Deniz HH:MM: Stunden und Minuten. Jetzt steht da 05:30.": "Деніз виділяє E4 до E8. Права кнопка → Zellen formatieren … → Zahlen → Benutzerdefiniert. У поле Format-Code Деніз вводить <code>HH:MM</code>: години і хвилини. Тепер там стоїть 05:30.",
@@ -219,5 +218,6 @@
  "Calc speichert 06:00 als 0,25. Mal 24 sind das 6 Stunden.": "Calc зберігає 06:00 як 0,25. Помножене на 24, це 6 годин.",
  "Jetzt du": "Тепер ти",
  "Format-Code": "Format-Code (код формату)",
- "Ende": "Ende (кінець)"
+ "Ende": "Ende (кінець)",
+ "Lohn = Stunden · Stundenlohn, z. B. =F4*$B$1. In F4 stehen die Stunden (5,5). Mit der Arbeitszeit aus E4 (05:30) wird der Lohn viel zu klein.": "Зарплата = години · погодинна оплата, напр. <code>=F4*$B$1</code>. У F4 стоять години (5,5). З робочим часом з E4 (05:30) зарплата стає занадто малою."
 }
