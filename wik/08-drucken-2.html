@@ -391,7 +391,7 @@ document.addEventListener("DOMContentLoaded", () => {
   ws.innerHTML =
     '<div class="dw">' +
     '<p class="dw-auftrag"></p>' +
-    '<div class="dw-menue" lang="de"><div class="dw-leiste">' + MENUE.map(([n], i) => `<button type="button" data-m="${i}">${n}</button>`).join("") + '</div><div class="dw-liste" hidden></div></div>' +
+    '<div class="dw-menue" lang="de" dir="ltr"><div class="dw-leiste">' + MENUE.map(([n], i) => `<button type="button" data-m="${i}">${n}</button>`).join("") + '</div><div class="dw-liste" hidden></div></div>' +
     '<div class="dw-dlg" hidden role="group" aria-label="' + esc(T("Seitenvorlage")) + '">' +
     '<p class="dw-titel">' + T("Seitenvorlage: Standard") + "</p>" +
     '<div class="dw-reiter" role="tablist">' +
