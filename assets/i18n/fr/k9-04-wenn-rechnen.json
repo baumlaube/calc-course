@@ -4,7 +4,7 @@
  "Klasse 9 · Baustein 4": "9e année · Unité 4",
  "Teil 2 von 3 zu WENN": "Partie 2 sur 3 sur WENN (SI)",
  "Statt \"Ja\" und \"Nein\" darf eine Zahl oder eine Rechnung stehen.Zahlen und Rechnungen ohne Anführungszeichen.": "À la place de <code>\"Ja\"</code> et <code>\"Nein\"</code>, il peut y avoir un <strong>nombre</strong> ou un <strong>calcul</strong>.<br/>Nombres et calculs <strong>sans</strong> guillemets.",
- "⚠ \"4,95\" in Anführungszeichen wäre Text. Damit kann Calc nicht weiterrechnen.": "⚠ <code>\"4,95\"</code> entre guillemets serait du texte. Calc ne peut pas calculer avec.",
+ "⚠ \"4,95\" in Anführungszeichen wäre Text. Eine SUMME zählt Text nicht mit.": "⚠ <code>\"4,95\"</code> entre guillemets serait du texte. <code>SUMME</code> ne compte pas le texte.",
  "Statt \"Ja\" und \"Nein\" darf eine Zahl oder eine Rechnung stehen.": "À la place de <code>\"Ja\"</code> et <code>\"Nein\"</code>, il peut y avoir un nombre ou un calcul.",
  "Die Frage ist dieselbe wie bei WENN 1: Ist Lisa jünger als 18? Ja – aber statt „Ja“ steht im Dann-Teil die Zahl 8.": "La question est la même que dans WENN 1 : <strong>Lisa a-t-elle moins de 18 ans ?</strong> Oui – mais au lieu de « Ja », la partie Dann contient le nombre <strong>8</strong>.",
  "Tom ist 18, nicht jünger. Für ihn kommt der Sonst-Teil: 10 €.": "Tom a 18 ans, pas moins. Pour lui, c'est la partie Sonst : 10 €.",

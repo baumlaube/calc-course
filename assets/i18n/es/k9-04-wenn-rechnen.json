@@ -4,7 +4,7 @@
  "Klasse 9 · Baustein 4": "9.º curso · Unidad 4",
  "Teil 2 von 3 zu WENN": "Parte 2 de 3 sobre WENN (SI)",
  "Statt \"Ja\" und \"Nein\" darf eine Zahl oder eine Rechnung stehen.Zahlen und Rechnungen ohne Anführungszeichen.": "En lugar de <code>\"Ja\"</code> y <code>\"Nein\"</code> puede haber un <strong>número</strong> o un <strong>cálculo</strong>.<br/>Números y cálculos <strong>sin</strong> comillas.",
- "⚠ \"4,95\" in Anführungszeichen wäre Text. Damit kann Calc nicht weiterrechnen.": "⚠ <code>\"4,95\"</code> entre comillas sería texto. Calc no puede calcular con él.",
+ "⚠ \"4,95\" in Anführungszeichen wäre Text. Eine SUMME zählt Text nicht mit.": "⚠ <code>\"4,95\"</code> entre comillas sería texto. <code>SUMME</code> no cuenta el texto.",
  "Statt \"Ja\" und \"Nein\" darf eine Zahl oder eine Rechnung stehen.": "En lugar de <code>\"Ja\"</code> y <code>\"Nein\"</code> puede haber un número o un cálculo.",
  "Die Frage ist dieselbe wie bei WENN 1: Ist Lisa jünger als 18? Ja – aber statt „Ja“ steht im Dann-Teil die Zahl 8.": "La pregunta es la misma que en WENN 1: <strong>¿tiene Lisa menos de 18?</strong> Sí, pero en lugar de «Ja», la parte Dann contiene el número <strong>8</strong>.",
  "Tom ist 18, nicht jünger. Für ihn kommt der Sonst-Teil: 10 €.": "Tom tiene 18, no menos. Para él vale la parte Sonst: 10 €.",

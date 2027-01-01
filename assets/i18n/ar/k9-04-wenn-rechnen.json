@@ -4,7 +4,7 @@
  "Klasse 9 · Baustein 4": "الصف 9 · الوحدة 4",
  "Teil 2 von 3 zu WENN": "الجزء 2 من 3 عن WENN (إذا)",
  "Statt \"Ja\" und \"Nein\" darf eine Zahl oder eine Rechnung stehen.Zahlen und Rechnungen ohne Anführungszeichen.": "بدل <code>\"Ja\"</code> و<code>\"Nein\"</code> يمكن أن يوجد <strong>رقم</strong> أو <strong>عملية حسابية</strong>.<br/>الأرقام والعمليات الحسابية <strong>بدون</strong> علامات تنصيص.",
- "⚠ \"4,95\" in Anführungszeichen wäre Text. Damit kann Calc nicht weiterrechnen.": "⚠ <code>\"4,95\"</code> بين علامتي تنصيص سيكون نصًا. Calc لا يستطيع الحساب به.",
+ "⚠ \"4,95\" in Anführungszeichen wäre Text. Eine SUMME zählt Text nicht mit.": "⚠ ‏<code>\"4,95\"</code> بين علامتي تنصيص سيكون نصًا. ‏<code>SUMME</code> لا تحسب النص.",
  "Statt \"Ja\" und \"Nein\" darf eine Zahl oder eine Rechnung stehen.": "بدل <code>\"Ja\"</code> و<code>\"Nein\"</code> يمكن أن يوجد رقم أو عملية حسابية.",
  "Die Frage ist dieselbe wie bei WENN 1: Ist Lisa jünger als 18? Ja – aber statt „Ja“ steht im Dann-Teil die Zahl 8.": "السؤال نفسه كما في WENN 1: <strong>هل ليزا أصغر من 18؟</strong> نعم – لكن بدل «Ja» يوجد في جزء Dann الرقم <strong>8</strong>.",
  "Tom ist 18, nicht jünger. Für ihn kommt der Sonst-Teil: 10 €.": "عمر توم 18، ليس أصغر. له ينطبق جزء Sonst: ⁦10 €⁩.",

@@ -4,7 +4,7 @@
  "Klasse 9 · Baustein 4": "Klasa 9 · Njësia 4",
  "Teil 2 von 3 zu WENN": "Pjesa 2 nga 3 për WENN (NËSE)",
  "Statt \"Ja\" und \"Nein\" darf eine Zahl oder eine Rechnung stehen.Zahlen und Rechnungen ohne Anführungszeichen.": "Në vend të <code>\"Ja\"</code> dhe <code>\"Nein\"</code> mund të jetë një <strong>numër</strong> ose një <strong>llogaritje</strong>.<br/>Numrat dhe llogaritjet <strong>pa</strong> thonjëza.",
- "⚠ \"4,95\" in Anführungszeichen wäre Text. Damit kann Calc nicht weiterrechnen.": "⚠ <code>\"4,95\"</code> në thonjëza do të ishte tekst. Calc nuk mund të llogarisë me të.",
+ "⚠ \"4,95\" in Anführungszeichen wäre Text. Eine SUMME zählt Text nicht mit.": "⚠ <code>\"4,95\"</code> në thonjëza do të ishte tekst. <code>SUMME</code> nuk e numëron tekstin.",
  "Statt \"Ja\" und \"Nein\" darf eine Zahl oder eine Rechnung stehen.": "Në vend të <code>\"Ja\"</code> dhe <code>\"Nein\"</code> mund të jetë një numër ose një llogaritje.",
  "Die Frage ist dieselbe wie bei WENN 1: Ist Lisa jünger als 18? Ja – aber statt „Ja“ steht im Dann-Teil die Zahl 8.": "Pyetja është e njëjtë si te WENN 1: <strong>A është Lisa nën 18 vjeç?</strong> Po – por në vend të „Ja” në pjesën Dann është numri <strong>8</strong>.",
  "Tom ist 18, nicht jünger. Für ihn kommt der Sonst-Teil: 10 €.": "Tomi është 18 vjeç, jo më i ri. Për të vlen pjesa Sonst: 10 €.",

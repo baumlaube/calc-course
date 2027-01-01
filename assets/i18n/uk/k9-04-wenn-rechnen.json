@@ -4,7 +4,7 @@
  "Klasse 9 · Baustein 4": "9 клас · Модуль 4",
  "Teil 2 von 3 zu WENN": "Частина 2 з 3 про WENN (ЯКЩО)",
  "Statt \"Ja\" und \"Nein\" darf eine Zahl oder eine Rechnung stehen.Zahlen und Rechnungen ohne Anführungszeichen.": "Замість <code>\"Ja\"</code> і <code>\"Nein\"</code> може стояти <strong>число</strong> або <strong>обчислення</strong>.<br/>Числа й обчислення – <strong>без</strong> лапок.",
- "⚠ \"4,95\" in Anführungszeichen wäre Text. Damit kann Calc nicht weiterrechnen.": "⚠ <code>\"4,95\"</code> у лапках було б текстом. З ним Calc не може рахувати.",
+ "⚠ \"4,95\" in Anführungszeichen wäre Text. Eine SUMME zählt Text nicht mit.": "⚠ <code>\"4,95\"</code> у лапках було б текстом. <code>SUMME</code> текст не враховує.",
  "Statt \"Ja\" und \"Nein\" darf eine Zahl oder eine Rechnung stehen.": "Замість <code>\"Ja\"</code> і <code>\"Nein\"</code> може стояти число або обчислення.",
  "Die Frage ist dieselbe wie bei WENN 1: Ist Lisa jünger als 18? Ja – aber statt „Ja“ steht im Dann-Teil die Zahl 8.": "Запитання те саме, що у WENN 1: <strong>Ліза молодша за 18?</strong> Так – але замість «Ja» у частині Dann стоїть число <strong>8</strong>.",
  "Tom ist 18, nicht jünger. Für ihn kommt der Sonst-Teil: 10 €.": "Том має 18 років, він не молодший. Для нього діє частина Sonst: 10 €.",

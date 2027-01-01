@@ -4,7 +4,7 @@
  "Klasse 9 · Baustein 4": "Klasa 9 · Jednostka 4",
  "Teil 2 von 3 zu WENN": "Część 2 z 3 o WENN (JEŻELI)",
  "Statt \"Ja\" und \"Nein\" darf eine Zahl oder eine Rechnung stehen.Zahlen und Rechnungen ohne Anführungszeichen.": "Zamiast <code>\"Ja\"</code> i <code>\"Nein\"</code> może być <strong>liczba</strong> albo <strong>obliczenie</strong>.<br/>Liczby i obliczenia <strong>bez</strong> cudzysłowu.",
- "⚠ \"4,95\" in Anführungszeichen wäre Text. Damit kann Calc nicht weiterrechnen.": "⚠ <code>\"4,95\"</code> w cudzysłowie byłoby tekstem. Calc nie może z nim liczyć.",
+ "⚠ \"4,95\" in Anführungszeichen wäre Text. Eine SUMME zählt Text nicht mit.": "⚠ <code>\"4,95\"</code> w cudzysłowie byłoby tekstem. <code>SUMME</code> nie wlicza tekstu.",
  "Statt \"Ja\" und \"Nein\" darf eine Zahl oder eine Rechnung stehen.": "Zamiast <code>\"Ja\"</code> i <code>\"Nein\"</code> może być liczba albo obliczenie.",
  "Die Frage ist dieselbe wie bei WENN 1: Ist Lisa jünger als 18? Ja – aber statt „Ja“ steht im Dann-Teil die Zahl 8.": "Pytanie jest takie samo jak w WENN 1: <strong>Czy Lisa ma mniej niż 18 lat?</strong> Tak – ale zamiast „Ja” w części Dann jest liczba <strong>8</strong>.",
  "Tom ist 18, nicht jünger. Für ihn kommt der Sonst-Teil: 10 €.": "Tom ma 18 lat, nie mniej. U niego obowiązuje część Sonst: 10 €.",
