@@ -397,7 +397,7 @@
   // „20%“ oder „20 %“ tippen ergibt wie in Calc die Zahl 0,2 im Prozentformat
   const PCT_RE = /^-?\d+(?:,\d+)?\s*%$/;
   const DATE_RE = /^\d{1,2}\.\d{1,2}\.\d{2,4}$/;   // 24.12.2026 wird wie in Calc ein Datum
-  const TIME_RE = /^\d{1,2}:\d{2}(?::\d{2})?$/;   // 16:30 wird wie in Calc eine Uhrzeit (Teil vom Tag)
+  const TIME_RE = /^\d{1,4}:\d{2}(?::\d{2})?$/;   // 16:30 wird wie in Calc eine Uhrzeit (Teil vom Tag)
   const fmtNum = new Intl.NumberFormat("de-DE", { maximumFractionDigits: 6 });
 
   /* Eigene Formatcodes wie in Calc (deutsche Oberfläche, getestet mit LibreOffice 24.2):
@@ -609,6 +609,8 @@
         // wie Calc: Hat die Zelle ein Datums-/Zeitformat, zeigt die Eingabezeile Datum bzw. Uhrzeit statt der Zahl
         const f = this.o.formats[a] || this.o.formats[a[0]];
         if (f && f.startsWith("code:") && isDtCode(f.slice(5))) {
+          // reines Zeitformat ab einem Tag: Stunden laufen weiter (30 → 720:00:00, gemessen in 24.2)
+          if (r >= 1 && /H/i.test(f) && !/[TJ]/i.test(f.slice(5))) return formatCode(r, "[HH]:MM:SS");
           const t = [];
           if (r >= 1) t.push(formatCode(r, "TT.MM.JJJJ"));
           if (r % 1) t.push(formatCode(r, "HH:MM:SS"));
