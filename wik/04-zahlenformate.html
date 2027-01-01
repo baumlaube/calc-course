@@ -22,13 +22,15 @@
 <link rel="icon" href="../favicon.ico" sizes="any">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-<link rel="stylesheet" href="../assets/kurs.css?v=57c075b15b">
+<link rel="stylesheet" href="../assets/kurs.css?v=daf24a1569">
 <script src="../assets/i18n.js?v=86a573a20b" data-page="wik-04-zahlenformate" data-langs="de,en,uk,ar,ru,tr,fa,ro,sq,pl,vi,fr,es,bs"></script>
 <script src="../assets/kurs.js?v=a328b4052c"></script>
 <script src="../assets/minicalc.js?v=e4f60c14cf" defer></script>
 <script src="../assets/wdh.js?v=e9e8225ef1" defer></script>
 <script src="../assets/register.js?v=a024714ac2" defer></script>
 <script src="../assets/anim.js?v=7348d88fa2" defer></script>
+<link rel="stylesheet" href="../assets/bausteine.css?v=1f42610f18">
+<script src="../assets/bausteine.js?v=0591025c46" defer></script>
 <script src="../assets/spiel.js?v=fe2328845f" defer></script>
 <script src="../assets/spiel-schiffe.js?v=49bdb45bca" defer></script>
 <script src="../assets/spiel-sudoku.js?v=67fb0d6351" defer></script>
@@ -61,9 +63,9 @@
     <table class="plain">
       <tbody>
         <tr><th class="wort" lang="de">das Format <small>die Formate</small></th><td>wie eine Zahl aussieht: mit €, mit Komma, als Datum. Die Zahl selbst bleibt gleich.</td></tr>
-        <tr><th class="wort" lang="de">der Format-Code</th><td>kurze Buchstaben und Zeichen, die sagen, wie die Zahl aussehen soll, z. B. <code>TT.MM.JJJJ</code></td></tr>
+        <tr><th class="wort" lang="de">der Format-Code</th><td>ein paar Buchstaben und Zeichen. Sie sagen Calc, wie die Zahl aussehen soll, z. B. <code>TT.MM.JJJJ</code></td></tr>
         <tr><th class="wort" lang="de">benutzerdefiniert</th><td>selbst festgelegt – du bestimmst, wie es aussieht</td></tr>
-        <tr><th class="wort" lang="de">die Vorschau</th><td>zeigt im Fenster schon vorher, wie die Zahl aussehen wird</td></tr>
+        <tr><th class="wort" lang="de">die Vorschau</th><td>zeigt im Fenster „Zellen formatieren“ schon vorher, wie die Zahl aussehen wird</td></tr>
         <tr><th class="wort" lang="de">der Wochentag <small>die Wochentage</small></th><td>Montag, Dienstag, Mittwoch …</td></tr>
         <tr><th class="wort" lang="de">die Nachhilfe</th><td>Hilfe beim Lernen, oft gegen Geld</td></tr>
         <tr><th class="wort" lang="de">die Rechnung <small>die Rechnungen</small></th><td>ein Blatt, auf dem steht, wofür und wie viel jemand bezahlen muss</td></tr>
@@ -77,9 +79,9 @@
   <!-- 1 · Einstieg mit Vorhersage -->
   <section class="card" id="problem" data-tab="Start" data-wait>
     <h2><span class="step-no">1</span> Die Nachhilfe-Liste <span class="chip">3 Min</span></h2>
-    <p class="lead">📚 Mia ist in der 10. Klasse und gibt einem Fünftklässler Nachhilfe in Mathe. Im März waren es 45, 60, 45 und 90 Minuten. In C6 steht diese Formel. Du musst nichts eintippen.</p>
+    <p class="lead">📚 Mia ist in der 10. Klasse und gibt einem Fünftklässler Nachhilfe in Mathe. Im März waren es 45, 60, 45 und 90 Minuten. In C6 steht eine Formel. Du musst nichts eintippen.</p>
     <div class="bild-wrap" id="bild1"></div>
-    <p><strong>Überleg:</strong> Was zeigt C6?</p>
+    <p><strong>Überleg:</strong> Schau dir die Spalte Dauer genau an. Was zeigt C6, wenn Calc die Formel ausrechnet?</p>
     <div class="choices" id="predict">
       <button type="button" class="choice" data-v="240">240 Min.</button>
       <button type="button" class="choice" data-v="180">180 Min.</button>
@@ -99,71 +101,73 @@
 
   <!-- 2 · Erklärung als Animation -->
   <section class="card" id="erklaerung" data-tab="Format-Code" data-wait>
-    <h2><span class="step-no">2</span> Der Format-Code <span class="chip">10 Min</span></h2>
+    <h2><span class="step-no">2</span> Der Format-Code <span class="chip">8 Min</span></h2>
     <div id="anim1"></div>
-    <div class="rule">Das Format ändert nur das <strong>Aussehen</strong>, nicht den Wert.<br>Rechtsklick → Zellen formatieren … → Zahlen → Benutzerdefiniert → <strong>Format-Code</strong></div>
-    <ul>
-      <li>Tipp nur die Zahl. Das „Min.“ oder das „€“ macht das Format.</li>
-      <li>Im Fenster zeigt die <strong>Vorschau</strong> sofort, wie es aussieht. Erst dann OK.</li>
-      <li>Ganze Spalte auf einmal: oben auf den Spaltenkopf klicken, dann formatieren.</li>
-    </ul>
+    <div class="rule">Das Format ändert nur das <strong>Aussehen</strong>, nicht den Wert.<br>Calc rechnet immer mit der Zahl in der Zelle.</div>
     <h3 class="sub">Die wichtigsten Format-Codes</h3>
-    <p class="lead">Beispiel: Montag, 1. März 2027, 16:30 Uhr</p>
+    <p class="lead">Beispiel für Datum und Uhrzeit: Montag, 1. März 2027, 16:30 Uhr</p>
     <div class="tbl-scroll">
-      <table class="plain codes">
+      <table class="plain codes eng">
         <thead><tr><th>Format-Code</th><th>Calc zeigt</th><th>Was heißt das?</th></tr></thead>
         <tbody>
           <tr><td><code>TT.MM.JJJJ</code></td><td>01.03.2027</td><td>Tag, Monat, Jahr</td></tr>
-          <tr><td><code>T.M.JJ</code></td><td>1.3.27</td><td>kurz: ohne 0 vorne, Jahr zweistellig</td></tr>
+          <tr><td><code>T.M.JJ</code></td><td>1.3.27</td><td>kurz: ohne 0 vorne, das Jahr mit zwei Ziffern</td></tr>
           <tr><td><code>NN, TT.MM.</code></td><td>Mo, 01.03.</td><td>NN: Wochentag kurz</td></tr>
           <tr><td><code>NNN</code></td><td>Montag</td><td>NNN: Wochentag lang</td></tr>
           <tr><td><code>MMMM JJJJ</code></td><td>März 2027</td><td>MMMM: Monat als Wort</td></tr>
           <tr><td><code>HH:MM</code></td><td>16:30</td><td>Stunden : Minuten. MM nach HH sind Minuten.</td></tr>
-          <tr><td><code>0,00</code></td><td>45,00</td><td>jede 0 nach dem Komma: eine Stelle</td></tr>
-          <tr><td><code>#.##0,00 €</code></td><td>1.234,50 €</td><td>Tausenderpunkt, Cent, Euro</td></tr>
-          <tr><td><code>0 "Min."</code></td><td>45 Min.</td><td>Text steht in Anführungszeichen</td></tr>
+          <tr><td><code>0,00</code></td><td>45,00</td><td>jede 0 nach dem Komma ist eine Stelle</td></tr>
+          <tr><td><code>#.##0,00 €</code></td><td>1.234,50 €</td><td><code>#.##0</code> macht den Tausenderpunkt, <code>,00</code> die Cent. An der Stelle von <code>#</code> steht nur etwas, wenn die Zahl groß genug ist.</td></tr>
+          <tr><td><code>0 "Min."</code></td><td>45 Min.</td><td>Die 0 steht für die Zahl in der Zelle. Text steht in Anführungszeichen.</td></tr>
           <tr><td><code>00000</code></td><td>01067</td><td>immer 5 Stellen, z. B. Postleitzahl</td></tr>
         </tbody>
       </table>
     </div>
-    <h3 class="sub">Fallen</h3>
+  </section>
+
+  <!-- 3 · Der Weg in Calc -->
+  <section class="card" id="weg" data-tab="Der Weg" data-wait>
+    <h2><span class="step-no">3</span> Der Weg in Calc <span class="chip">4 Min</span></h2>
+    <p class="lead">So stellst du ein eigenes Format ein. Es gilt für alle Zellen, die du vorher markiert hast.</p>
+    <div id="ordnen"></div>
+    <h3 class="sub">Das geht oft schief</h3>
     <div class="tbl-scroll">
-      <table class="plain">
+      <table class="plain eng">
         <thead><tr><th>Wenn du …</th><th>passiert das:</th><th>So ist es richtig</th></tr></thead>
         <tbody>
-          <tr><td><code>60 Min.</code> in die Zelle tippst</td><td>✘ Text: steht links, SUMME zählt ihn nicht mit</td><td>Nur <code>60</code> tippen. Das Format macht „Min.“ dazu.</td></tr>
-          <tr><td>als Format-Code <code>0 Min.</code> tippst</td><td>✘ Calc versteht den Code nicht: M ist für Calc ein Monat.</td><td>Text in Anführungszeichen: <code>0 "Min."</code></td></tr>
-          <tr><td><code>01067</code> eintippst</td><td>✘ Calc macht <code>1067</code> daraus. Die 0 vorne ist weg.</td><td>Format-Code <code>00000</code></td></tr>
-          <tr><td>mit <code>0,00 €</code> den Wert 2,456 zeigst</td><td>Die Zelle zeigt 2,46 €, Calc rechnet aber mit 2,456.</td><td>Das Format rundet nur die Anzeige.</td></tr>
-          <tr><td><code>###</code> in der Zelle siehst</td><td>Die Zahl passt nicht in die Spalte.</td><td>Spalte breiter ziehen.</td></tr>
+          <tr><td><code>60 Min.</code> in die Zelle tippst</td><td>✘ Das ist Text. Er steht links, SUMME zählt ihn nicht mit. Bei <code>+</code> und <code>*</code> kommt <code>#WERT!</code></td><td>Nur <code>60</code> tippen. Das Format macht „Min.“ dazu.</td></tr>
+          <tr><td>als Format-Code <code>0 Min.</code> tippst</td><td>✘ Calc versteht den Code nicht. M steht für Monat oder Minute.</td><td>Text in Anführungszeichen: <code>0 "Min."</code></td></tr>
+          <tr><td><code>01067</code> eintippst</td><td>✘ Calc macht <code>1067</code> daraus. Die 0 vorne ist weg.</td><td>Gib der Zelle den Format-Code <code>00000</code>.</td></tr>
+          <tr><td>2,456 mit dem Code <code>0,00 €</code> formatierst</td><td>Die Zelle zeigt 2,46 €. Calc rechnet aber weiter mit 2,456.</td><td>Kein Fehler. Das Format rundet nur die Anzeige.</td></tr>
+          <tr><td><code>###</code> in der Zelle siehst</td><td>Die Zahl passt nicht in die Spalte.</td><td>Zieh die Spalte breiter.</td></tr>
         </tbody>
       </table>
     </div>
   </section>
 
-  <!-- 3 · Training -->
+  <!-- 4 · Training -->
   <section class="card" id="training" data-tab="Training" data-wait>
-    <h2><span class="step-no">3</span> Training: Die Format-Werkstatt <span class="chip">7 Min</span></h2>
-    <p class="lead">💪 Das ist das Feld <strong>Format-Code</strong> aus Calc. Tipp einen Format-Code, bis die Vorschau genauso aussieht wie das Ziel. Sechs Aufträge.</p>
-    <p class="note">Die Tabelle „Die wichtigsten Format-Codes“ im Reiter davor hilft dir.</p>
+    <h2><span class="step-no">4</span> Training: Die Format-Werkstatt <span class="chip">7 Min</span></h2>
+    <p class="lead">💪 Hier gibt es das Feld <strong>Format-Code</strong> wie in Calc. Tipp einen Code und schau auf die Vorschau. Sieht sie genauso aus wie das Ziel? Dann klick auf OK. Es sind sechs Aufträge.</p>
+    <details class="fw-hilfe"><summary>Die Tabelle mit den Format-Codes ansehen</summary><p class="note">Deine Aufträge sind ein bisschen anders als die Beispiele.</p><div id="codes2"></div></details>
     <div id="werkstatt"></div>
     <p class="fb" id="fb2" aria-live="polite"></p>
   </section>
 
-  <!-- 4 · Kurz-Check -->
+  <!-- 5 · Kurz-Check -->
   <section class="card" id="check" data-tab="Kurz-Check" data-wait>
-    <h2><span class="step-no">4</span> Kurz-Check <span class="chip">3 Min</span></h2>
+    <h2><span class="step-no">5</span> Kurz-Check <span class="chip">3 Min</span></h2>
     <p class="lead">Vier Fragen. Hast du es verstanden? Dann geht es in Calc weiter.</p>
     <div id="quiz"></div>
   </section>
 
   </div>
 
-  <!-- 5 · In Calc -->
+  <!-- 6 · In Calc -->
   <section class="card calc-block" id="ueben">
-    <h2><span class="step-no">5</span> Jetzt in LibreOffice Calc <span class="chip">40 Min</span></h2>
-    <p class="lead">Jede Aufgabe ist eine eigene Datei. Oben in der Datei steht <strong>✔ FERTIG!</strong>, wenn alles stimmt. Zeig es deiner Lehrkraft.</p>
-    <p class="note">Ob deine Zellen richtig <strong>aussehen</strong>, kann die Datei nicht prüfen. Vergleich selbst mit dem Vorbild in der Datei.</p>
+    <h2><span class="step-no">6</span> Jetzt in LibreOffice Calc <span class="chip">40 Min</span></h2>
+    <p class="lead">Jede Aufgabe ist eine eigene Datei. Oben in der Datei steht <strong>✔ FERTIG!</strong>, wenn Zahlen und Formeln stimmen. Zeig es deiner Lehrkraft.</p>
+    <p class="note">Du hast formatiert, aber die Kontrolle merkt es nicht? Drück <strong>F9</strong>, dann rechnet Calc neu. Ob ein Wort wie „Min.“ dahintersteht, kann die Datei nicht prüfen. Schau selbst nach, bevor du deine Lehrkraft holst.</p>
     <h3 class="sub">🎬 So geht es in Calc</h3>
     <figure class="video">
       <video controls playsinline muted preload="metadata" src="../videos/w04-format-code.mp4"></video>
@@ -239,10 +243,10 @@
     <h2>Merke (Hefteintrag)</h2>
     <ul>
       <li>Das Format ändert nur das Aussehen. Der Wert bleibt gleich, und Calc rechnet mit dem Wert.</li>
-      <li>Eigenes Format: Rechtsklick → Zellen formatieren … → Zahlen → Benutzerdefiniert → Format-Code.</li>
+      <li>Eigenes Format: Zellen markieren, Rechtsklick → Zellen formatieren … → Zahlen → Benutzerdefiniert → Format-Code.</li>
       <li>Datum: <code>TT.MM.JJJJ</code> · Wochentag: <code>NN</code> (Mo) oder <code>NNN</code> (Montag) · Uhrzeit: <code>HH:MM</code></li>
       <li>Beträge: <code>#.##0,00 €</code> · Text in Anführungszeichen: <code>0 "Min."</code></li>
-      <li>Tipp nur die Zahl. Getippter Text wie „60 Min.“ wird nicht mitgerechnet.</li>
+      <li>Tipp nur die Zahl. „60 Min.“ selbst getippt ist Text, und SUMME zählt ihn nicht mit.</li>
     </ul>
     <div class="btn-row"><button class="btn secondary" type="button" onclick="window.print()">🖨 Merke drucken</button></div>
   </section>
@@ -297,7 +301,8 @@ document.addEventListener("DOMContentLoaded", () => {
       styles: STIL, formats: FERTIG, select: "C3" });
     Register.done("problem");
     feedback(fb1, (ok ? T("✔ Genau!") + " " : "") +
-      T("C6 zeigt nur <strong>180 Min.</strong> In C3 hat Mia „60 Min.“ selbst getippt. Das ist Text: Er steht links, und SUMME zählt ihn nicht mit.") + " " +
+      (b.dataset.v === "240" ? T("240 wäre richtig, wenn alle vier Zellen Zahlen wären.") + " " : b.dataset.v === "fehler" ? T("#WERT! kommt, wenn Calc mit Text plus oder mal rechnen soll. SUMME überspringt Text einfach.") + " " : "") +
+      T("C6 zeigt nur <strong>180 Min.</strong> In C3 hat Mia auch das „Min.“ selbst getippt. Dann ist es Text: Er steht links, und SUMME zählt ihn nicht mit. In C2 steht nur 45, das „Min.“ zeigt Calc dazu.") + " " +
       T("Klick C2 und C3 an und vergleich oben die Eingabezeile."), ok ? "ok" : "hint");
   });
 
@@ -306,50 +311,73 @@ document.addEventListener("DOMContentLoaded", () => {
   const SP = (col) => [2, 3, 4, 5].map((r) => col + r);
   Anim(document.getElementById("anim1"), {
     calc: { cols: 4, rows: 6, cells: LISTE, styles: STIL, formats: { A: "plain", B: "plain", C: "plain", D: "plain" }, select: "A1" },
-    intro: "Mia hat aus Versehen alle Formate gelöscht. Jetzt siehst du die Zahlen, mit denen Calc wirklich rechnet. Klick auf Start.",
+    intro: "Mia hat C3 schon repariert, dort steht jetzt nur die Zahl 60. Aber dann hat sie aus Versehen alle Formate gelöscht. Klick auf Start.",
     steps: [
-      { say: "Mias Nachhilfe-Liste vom März: Datum, Beginn, Dauer, Betrag. Nur Zahlen – aber was bedeuten sie?",
+      { say: "Mias Nachhilfe-Liste vom März: Datum, Beginn, Dauer, Betrag. Ohne Formate siehst du die Zahlen, mit denen Calc wirklich rechnet. Aber was bedeuten sie?",
         run: async (h) => { h.mark(["A2", "B2", "C2", "D2"]); } },
-      { say: "<mark>A2</mark> zeigt 46447. Das ist ein Datum! Für Calc ist ein Datum eine Zahl: die Tage seit dem 30.12.1899.",
+      { say: "<mark>A2</mark> zeigt 46447. Das ist ein Datum! Calc zählt die Tage seit dem 30.12.1899. Darum ist jedes Datum für Calc eine Zahl.",
         run: async (h) => { h.select("A2"); h.mark(["A2"]); } },
-      { say: "<mark>B2</mark> zeigt 0,6875. Das ist eine Uhrzeit: ein Teil vom Tag. 0,5 ist 12 Uhr mittags, 0,6875 ist 16:30 Uhr.",
+      { say: "<mark>B2</mark> zeigt 0,6875. Das ist eine Uhrzeit. Ein ganzer Tag ist 1. Ein halber Tag ist 0,5, also 12 Uhr mittags. 0,6875 ist 16:30 Uhr.",
         run: async (h) => { h.select("B2"); h.mark(["B2"]); } },
       { say: "Mia markiert A2 bis A5. Rechtsklick → Zellen formatieren … → Zahlen → Benutzerdefiniert. Ins Feld <strong>Format-Code</strong> tippt sie <code>TT.MM.JJJJ</code>.", knopf: "✎ OK ▶",
         run: async (h) => { h.select("A2"); h.mark(SP("A")); } },
       { say: "Jetzt steht da <strong>01.03.2027</strong>. TT ist der Tag, MM der Monat, JJJJ das Jahr. Die Punkte stehen einfach dazwischen.",
         run: async (h) => { await h.format(SP("A"), "TT.MM.JJJJ"); } },
-      { say: "Mia will auch den Wochentag sehen. Neuer Format-Code: <code>NN, TT.MM.</code> – NN ist der Wochentag kurz: Mo, Mi.",
+      { say: "Mia will lieber den Wochentag sehen, dafür ohne Jahr. Neuer Format-Code: <code>NN, TT.MM.</code> – NN ist der Wochentag kurz: Mo, Mi.",
         run: async (h) => { await h.format(SP("A"), "NN, TT.MM."); } },
-      { say: "Spalte B, Uhrzeit: <code>HH:MM</code>. HH sind die Stunden. MM nach HH sind die Minuten.",
+      { say: "Spalte B, Uhrzeit: <code>HH:MM</code>. HH sind die Stunden. Nach HH bedeutet MM Minuten, nicht Monat.",
         run: async (h) => { h.select("B2"); await h.format(SP("B"), "HH:MM"); } },
-      { say: "Spalte C, Dauer: <code>0 \"Min.\"</code>. Die 0 ist die Zahl. Text wie Min. steht in Anführungszeichen.",
+      { say: "Spalte C, Dauer: <code>0 \"Min.\"</code>. Die 0 steht für die Zahl in der Zelle. Text wie Min. steht in Anführungszeichen.",
         run: async (h) => { h.select("C2"); await h.format(SP("C").concat("C6"), '0 "Min."'); } },
-      { say: "Spalte D, Betrag: <code>#.##0,00 €</code>. Tausenderpunkt, zwei Stellen nach dem Komma, dann das €.",
+      { say: "Spalte D, Betrag: <code>#.##0,00 €</code>. <code>#.##0</code> setzt ab 1000 einen Tausenderpunkt. Bei kleinen Zahlen bleibt die Stelle von # leer. <code>,00</code> sind zwei Stellen für die Cent. Dann kommt das €.",
         run: async (h) => { h.select("D2"); await h.format(SP("D").concat("D6"), "#.##0,00 €"); } },
       { say: "Schau auf <mark>C2</mark>: Die Zelle zeigt 45 Min. Oben in der Eingabezeile steht nur 45. Das Format ändert nur das Aussehen.",
         run: async (h) => { h.select("C2"); h.mark(["C2"]); } },
       { say: "Darum rechnet SUMME weiter richtig: <mark>C6</mark> 240 Min. und <mark>D6</mark> 64,00 €.",
         run: async (h) => { h.select("C6"); h.flash(["C6", "D6"]); } },
-      { say: "Jetzt die Falle: Mia tippt in C3 selbst <code>60 Min.</code> ein. Schau auf C3 und C6.", knopf: "✎ Ändern ▶",
+      { say: "Was passiert, wenn Mia „Min.“ selbst tippt? Sie schreibt in C3 <code>60 Min.</code> Schau auf C3 und C6.", knopf: "✎ Ändern ▶",
         run: async (h) => { h.select("C3"); h.mark(["C3", "C6"]); } },
       { say: "Text! „60 Min.“ steht jetzt links. SUMME zählt Text nicht mit: C6 zeigt nur noch 180 Min.",
         run: async (h) => { await h.wait(400); await h.type("C3", "60 Min."); h.select("C6"); rot(h, ["C3", "C6"]); } },
       { say: "Richtig ist: nur die Zahl <code>60</code> tippen. Das „Min.“ macht das Format. C6 zeigt wieder 240 Min. ✔",
-        run: async (h) => { await h.type("C3", "60"); h.select("C6"); h.flash(["C6"]); } },
+        run: async (h) => { ["C3", "C6"].forEach((a) => h.c.tds[a] && h.c.tds[a].classList.remove("problem")); await h.type("C3", "60"); h.select("C6"); h.flash(["C6"]); } },
     ],
     onDone: () => Register.done("erklaerung"),
   });
 
-  /* ---------- 3 · Training: Format-Werkstatt (wie das Feld Format-Code mit Vorschau) ---------- */
+  /* ---------- 3 · Der Weg in Calc: Schritte ordnen ---------- */
+  Bausteine.reihenfolge(document.getElementById("ordnen"), {
+    aufgabe: "Mia will C2 bis C5 mit „Min.“ sehen. Was macht sie zuerst, was danach?",
+    schritte: [
+      "Die Zellen <strong>C2 bis C5</strong> markieren",
+      "Rechtsklick auf die markierten Zellen → <strong>Zellen formatieren …</strong>",
+      "Im Reiter <strong>Zahlen</strong> auf <strong>Benutzerdefiniert</strong> klicken",
+      "Den Code ins Feld <strong>Format-Code</strong> tippen",
+      "Die <strong>Vorschau</strong> passt: auf <strong>OK</strong> klicken",
+    ],
+    ok: "✔ Richtig! Alle vier Zellen haben jetzt das gleiche Format. Die Zahlen darin sind gleich geblieben.",
+    onDone: () => Register.done("weg"),
+  });
+
+  /* ---------- 4 · Training: Format-Werkstatt (wie das Feld Format-Code mit Vorschau) ---------- */
   const fb2 = document.getElementById("fb2");
+  // Andere Beispiele als in der Tabelle: Der Code muss selbst gebaut werden. p = zweiter Wert, damit niemand das Ziel abschreibt.
   const AUFTRAG = [
-    { v: 46447, was: "ein Datum: Montag, 1. März 2027", ziel: "01.03.2027", p: [46448, "02.03.2027"], tipp: "Tag, Monat, Jahr: TT, MM, JJJJ – mit Punkten dazwischen." },
-    { v: 46447, was: "dasselbe Datum", ziel: "Mo, 01.03.", p: [46448, "Di, 02.03."], tipp: "Der Wochentag kurz ist NN. Komma und Leerzeichen tippst du einfach mit." },
-    { v: 0.6875, was: "eine Uhrzeit: 0,6875 vom Tag", ziel: "16:30", p: [0.5, "12:00"], tipp: "Stunden HH, Minuten MM – dazwischen ein Doppelpunkt." },
-    { v: 45, was: "die Zahl 45", ziel: "45 Min.", p: [60, "60 Min."], tipp: "Die 0 steht für die Zahl. Text wie Min. kommt in Anführungszeichen." },
-    { v: 1234.5, was: "die Zahl 1234,5", ziel: "1.234,50 €", p: [2000, "2.000,00 €"], tipp: "Tausenderpunkt: #.##0 – zwei Stellen nach dem Komma: ,00 – dann €." },
-    { v: 1067, was: "die Postleitzahl von Dresden: 1067", ziel: "01067", p: [867, "00867"], tipp: "Jede 0 ist eine Stelle, die immer da ist. Eine Postleitzahl hat 5 Stellen." },
+    { v: 46645, was: "ein Datum: Mittwoch, 15. September 2027", ziel: "15.09.2027", p: [46447, "01.03.2027"],
+      tipp: "Drei Teile: Tag, Monat, Jahr. Dazwischen stehen Punkte. Wie viele Ziffern hat das Jahr im Ziel?" },
+    { v: 46645, was: "dasselbe Datum", ziel: "Mi, 15.09.", p: [46447, "Mo, 01.03."],
+      tipp: "Vorne steht der Wochentag kurz. Komma und Leerzeichen tippst du einfach mit. Das Jahr fehlt." },
+    { v: 0.34375, was: "eine Uhrzeit: Viertel nach 8 am Morgen", ziel: "08:15 Uhr", p: [0.6875, "16:30 Uhr"],
+      tipp: "Zwei Teile: zuerst der Code für die Uhrzeit, dann das Wort Uhr. „Uhr“ ist Text." },
+    { v: 25, was: "die Zahl 25", ziel: "25 Punkte", p: [7, "7 Punkte"],
+      tipp: "Für die Zahl steht im Code eine 0. Was brauchst du bei Text?" },
+    { v: 2480, was: "die Zahl 2480", ziel: "2.480,00 €", p: [12.5, "12,50 €"],
+      tipp: "Drei Teile: Zahl mit Tausenderpunkt, Komma mit zwei Stellen, €-Zeichen." },
+    { v: 6108, was: "die Postleitzahl 06108 von Halle, aber ohne die 0 vorne", ziel: "06108", p: [867, "00867"],
+      tipp: "Jede 0 im Code ist eine Stelle, die immer da ist. Wie viele Stellen hat eine Postleitzahl?" },
   ];
+  // Die Code-Tabelle aus dem Reiter davor noch einmal zum Aufklappen
+  document.getElementById("codes2").appendChild(document.querySelector("#erklaerung .codes").parentElement.cloneNode(true));
   const ws = document.getElementById("werkstatt");
   ws.innerHTML =
     '<div class="fw" role="group" aria-label="Format-Werkstatt">' +
@@ -359,110 +387,130 @@ document.addEventListener("DOMContentLoaded", () => {
     '<div class="fw-row"><label class="fw-lab" for="fwCode">' + T("Format-Code") + '</label>' +
     '<input id="fwCode" class="fw-code" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" lang="de"></div>' +
     '<div class="fw-row"><span class="fw-lab">' + T("Vorschau") + '</span><span class="fw-box fw-vorschau" aria-live="polite"></span></div>' +
-    '<div class="btn-row"><button type="button" class="btn secondary fw-tipp">' + T("💡 Tipp") + '</button>' +
+    '<div class="btn-row"><button type="button" class="btn fw-ok">OK</button>' +
+    '<button type="button" class="btn secondary fw-tipp">' + T("💡 Tipp") + '</button>' +
     '<button type="button" class="btn fw-weiter" hidden>' + T("Nächster Auftrag ▶") + '</button></div>' +
     "</div>";
-  const nr = ws.querySelector(".fw-nr"), wert = ws.querySelector(".fw-wert"), ziel = ws.querySelector(".fw-ziel"),
+  const nr = ws.querySelector(".fw-nr"), wert = ws.querySelector(".fw-wert"), ziel = ws.querySelector(".fw-ziel"), okBtn = ws.querySelector(".fw-ok"),
     inp = ws.querySelector(".fw-code"), vor = ws.querySelector(".fw-vorschau"), weiter = ws.querySelector(".fw-weiter"), tippBtn = ws.querySelector(".fw-tipp");
-  let k = 0, geschafft = 0, fertig = false;
+  let k = 0, fertig = false;
   const zeige = () => {
     const a = AUFTRAG[k];
     nr.textContent = T(`Auftrag ${k + 1} von ${AUFTRAG.length}`);
     wert.innerHTML = "<code>" + String(a.v).replace(".", ",") + "</code> – " + esc(T(a.was));
     ziel.textContent = a.ziel;
     inp.value = ""; vor.textContent = ""; vor.classList.remove("gleich");
-    weiter.hidden = true; inp.disabled = false;
+    weiter.hidden = true; okBtn.hidden = tippBtn.hidden = false; inp.disabled = false;
     fb2.classList.remove("show");
   };
-  const pruefe = () => {
-    const a = AUFTRAG[k];
-    const code = inp.value.replace(/[„“”]/g, '"');   // Tablet-Anführungszeichen wie in Calc
-    if (!code.trim()) { vor.textContent = ""; fb2.classList.remove("show"); return; }
-    let out;
-    try { out = MiniCalc.formatCode(a.v, code); } catch (e) {
-      vor.textContent = "";
-      const m = e && e.message;
-      feedback(fb2, "✘ " + (m === "quote" ? T("Ein Anführungszeichen fehlt: Text steht zwischen zwei \" \".")
-        : m === "mixed" ? T("Datums-Buchstaben und 0 passen nicht zusammen. Nimm das eine oder das andere.")
-        : T("Calc versteht diesen Code nicht. Text wie Min. gehört in Anführungszeichen: \"Min.\"")), "hint");
-      return;
+  const lies = () => inp.value.replace(/[„“”]/g, '"').trim();   // Tablet-Anführungszeichen wie in Calc
+  const zeigt = (v, code) => { try { return MiniCalc.formatCode(v, code); } catch (e) { return e; } };
+  // Beim Tippen ändert sich nur die Vorschau, wie im Fenster von Calc. Eine Rückmeldung kommt erst mit OK.
+  inp.addEventListener("input", () => {
+    const out = lies() ? zeigt(AUFTRAG[k].v, lies()) : "";
+    vor.textContent = typeof out === "string" ? out : "";
+    fb2.classList.remove("show");
+  });
+  const hinweisZu = (a, code, out) => {
+    if (code === a.ziel) return T("Das ist das Ziel. Ins Feld gehört der Code dafür. Nimm Zeichen aus der Tabelle, zum Beispiel TT oder 0.");
+    if (k < 2 && /[DY]/i.test(code)) return T("In Calc auf Deutsch steht T für den Tag und J für das Jahr.");
+    if (typeof out !== "string") {
+      const m = out && out.message;
+      return m === "quote" ? T("Ein Anführungszeichen fehlt. Vor dem Text steht eins und nach dem Text auch.")
+        : T("Calc versteht den Code nicht. Ein Wort muss in Anführungszeichen stehen, sonst liest Calc die Buchstaben als Datum oder Uhrzeit.");
     }
-    vor.textContent = out;
-    // Gilt der Code auch für andere Werte? "45 Min." ganz in Anführungszeichen wäre immer 45 Min.
-    let probe = "";
-    try { probe = MiniCalc.formatCode(a.p[0], code); } catch (e) { /* bleibt leer */ }
-    if (out === a.ziel && probe !== a.p[1]) {
-      vor.classList.remove("gleich");
-      feedback(fb2, "✘ " + T("Das passt nur für diesen einen Wert. Schreib den Wert nicht ab, sondern nimm die Platzhalter.") + " 💡 " + T(a.tipp), "hint");
-      return;
-    }
-    if (out === a.ziel) {
-      vor.classList.add("gleich");
-      inp.disabled = true;
-      if (k === geschafft) geschafft++;
-      if (k < AUFTRAG.length - 1) { weiter.hidden = false; feedback(fb2, T("✔ Genau wie das Ziel!") + " " + T(`Format-Code: ${code}`), "ok"); weiter.focus(); }
-      else {
-        feedback(fb2, T("🏆 Alle sechs geschafft! Du kannst Datum, Uhrzeit, Beträge und Text formatieren – die Zahlen dahinter bleiben gleich."), "ok");
-        if (!fertig) { fertig = true; Register.done("training"); }
-      }
-      return;
-    }
-    vor.classList.remove("gleich");
-    let hinweis = "";
-    if (k === 1 && /[A-Z][a-z]+tag|woch/.test(out)) hinweis = T("NN gibt Mo, NNN gibt Montag.");
-    else if (k === 2 && /^\d\d:\d\d$/.test(out)) hinweis = T("Fast: Stehen die Stunden vorne?");
-    else if (k === 4 && !out.includes(".") && out.includes("€")) hinweis = T("Es fehlt noch der Tausenderpunkt: #.##0");
-    else if (k === 4 && !out.includes(",")) hinweis = T("Es fehlen die Cent: ,00 nach der 0.");
-    else if (k === 5 && out.length < 5) hinweis = T("Zu wenig Stellen. Eine Postleitzahl hat immer 5.");
-    if (hinweis) feedback(fb2, "✘ " + hinweis, "hint");
-    else fb2.classList.remove("show");
+    if (out === a.ziel && !/[1-9]/.test(code)) return T(`Hier passt es. Aber bei anderen Zahlen stehen vorne zu viele Nullen: „${zeigt(a.p[0], code)}“.`);
+    if (out === a.ziel) return T("Das passt nur für diese eine Zahl. Schreib die Zahl nicht in den Code. Nimm eine 0 oder Buchstaben wie TT dafür.");
+    if (k === 0 && /^\d\d\.\d\d\.\d\d$/.test(out)) return T("Fast! Das Jahr soll vier Ziffern haben.");
+    if (k === 1 && /^Mittwoch/.test(out)) return T("Fast! Der Wochentag soll kurz sein. Nimm einen Buchstaben weniger.");
+    if (k === 1 && /2027|27$/.test(out)) return T("Im Ziel steht kein Jahr.");
+    if (k === 1 && !/^Mi/.test(out)) return T("Vorne fehlt der Wochentag.");
+    if (k === 2 && /08:15$/.test(out)) return T("Fast! Dahinter fehlt noch das Wort Uhr.");
+    if (k === 2 && /8:15 ?Uhr$/.test(out)) return T("Fast! Vergleich die Stunden und das Leerzeichen genau mit dem Ziel.");
+    if (k === 3 && out === "25Punkte") return T("Fast! Zwischen Zahl und Wort fehlt ein Leerzeichen.");
+    if (k === 3 && !/25/.test(out)) return T("Die Zahl fehlt. Welches Zeichen steht im Code für die Zahl?");
+    if (k === 4 && !out.includes("€")) return T("Das €-Zeichen fehlt noch.");
+    if (k === 4 && !out.includes(".")) return T("Der Tausenderpunkt fehlt noch. Die Tabelle über dem Auftrag hilft dir.");
+    if (k === 4 && !out.includes(",")) return T("Die Cent fehlen noch: zwei Stellen nach dem Komma.");
+    if (k === 5 && /^\d+$/.test(out)) return T(`Deine Vorschau hat ${out.length} Stellen. Zähl die Stellen im Ziel.`);
+    return T("Die Vorschau sieht noch nicht aus wie das Ziel. Vergleich Zeichen für Zeichen.");
   };
-  inp.addEventListener("input", pruefe);
-  weiter.addEventListener("click", () => { k = Math.min(k + 1, AUFTRAG.length - 1); zeige(); inp.focus(); });
+  const pruefe = () => {
+    const a = AUFTRAG[k], code = lies();
+    if (inp.disabled) return;
+    if (!code) { feedback(fb2, T("Tipp zuerst einen Code in das Feld."), "info"); return; }
+    const out = zeigt(a.v, code);
+    if (out !== a.ziel || zeigt(a.p[0], code) !== a.p[1]) { feedback(fb2, "✘ " + hinweisZu(a, code, out), "hint"); inp.focus({ preventScroll: true }); return; }
+    vor.classList.add("gleich");
+    inp.disabled = true; okBtn.hidden = tippBtn.hidden = true;
+    if (k < AUFTRAG.length - 1) {
+      weiter.hidden = false;
+      feedback(fb2, T("✔ Genau wie das Ziel!") + " " + T("Die Zahl in der Zelle ist gleich geblieben."), "ok");
+      weiter.focus({ preventScroll: true });
+    } else {
+      feedback(fb2, T("🏆 Alle sechs geschafft! Du kannst Datum, Uhrzeit, Beträge und Zahlen mit einem Wort dahinter formatieren. Die Zahlen in den Zellen bleiben gleich."), "ok");
+      if (!fertig) { fertig = true; Register.done("training"); }
+    }
+  };
+  okBtn.addEventListener("click", pruefe);
+  inp.addEventListener("keydown", (ev) => { if (ev.key === "Enter") { ev.preventDefault(); pruefe(); } });
+  weiter.addEventListener("click", () => { k = Math.min(k + 1, AUFTRAG.length - 1); zeige(); inp.focus({ preventScroll: true }); });
   tippBtn.addEventListener("click", () => feedback(fb2, "💡 " + T(AUFTRAG[k].tipp), "info"));
   zeige();
 
-  /* ---------- 4 · Kurz-Check ---------- */
-  const check = [
+  /* ---------- 5 · Kurz-Check: zufällige Runden, dieselben Fragen auch im Minispiel ---------- */
+  const fragen = [
     { q: "C2 zeigt <strong>45 Min.</strong> Der Format-Code ist <code>0 \"Min.\"</code>. Womit rechnet Calc?",
-      options: ["Mit 45", "Mit „45 Min.“", "Mit 0"], right: 0,
-      why: "Das Format ändert nur das Aussehen. In der Zelle steht die Zahl 45 – damit rechnet Calc.",
-      miss: [null, "„Min.“ kommt nur vom Format. Gerechnet wird mit der Zahl 45.", "Die 0 im Format-Code steht für die Zahl. Gerechnet wird mit 45."] },
-    { q: "Mia tippt <code>60 Min.</code> in eine Zelle. Was macht SUMME damit?",
-      options: ["Sie rechnet mit 60", "Sie zählt die Zelle nicht mit", "Sie zeigt 60 Min."], right: 1,
-      why: "Getippt ist es Text. Text zählt SUMME nicht mit. Richtig: nur 60 tippen, das Format macht „Min.“.",
-      miss: ["Mit „Min.“ getippt ist es Text, keine Zahl.", null, "SUMME rechnet nur mit Zahlen. „60 Min.“ ist Text."] },
-    { q: "Welcher Format-Code zeigt <strong>Mo, 01.03.</strong>?",
-      options: ["<code>NN, TT.MM.</code>", "<code>TT.MM.JJJJ</code>", "<code>NNN, TT.MM.</code>"], right: 0,
-      why: "NN ist der Wochentag kurz (Mo), TT der Tag, MM der Monat.",
-      miss: [null, "Das zeigt 01.03.2027 – ohne Wochentag.", "NNN zeigt den Wochentag lang: Montag."] },
-    { q: "In der Zelle steht 1067. Der Format-Code ist <code>00000</code>. Was zeigt Calc?",
-      options: ["1067", "01067", "00000"], right: 1,
-      why: "Jede 0 ist eine Stelle, die immer da ist. Fünf Nullen: fünf Stellen. So bleibt die Postleitzahl richtig.",
-      miss: ["Fünf Nullen heißt: immer fünf Stellen. Vorne kommt eine 0 dazu.", null, "Die Nullen sind Platzhalter für die Zahl 1067."] },
-  ];
-
-  /* ---------- ★ · Minispiel als Belohnung ---------- */
-  const rettung = check.concat([
-    { q: "Wo tippst du einen eigenen Format-Code ein?",
-      options: ["Rechtsklick → Zellen formatieren … → Zahlen → Benutzerdefiniert → Format-Code", "Direkt in die Zelle", "In die Eingabezeile oben"], right: 0,
-      why: "Im Fenster Zellen formatieren, Reiter Zahlen. Die Vorschau zeigt sofort, wie es aussieht." },
-    { q: "Was zeigt der Format-Code <code>HH:MM</code> bei 0,6875?",
-      options: ["16:30", "06:87", "0,69"], right: 0,
-      why: "Eine Uhrzeit ist ein Teil vom Tag. 0,6875 vom Tag ist 16:30 Uhr. MM nach HH sind Minuten." },
-    { q: "Eine Zelle zeigt 2,46 € (Format <code>0,00 €</code>). Drin steht 2,456. Womit rechnet Calc weiter?",
+      options: ["Mit der Zahl 45", "Mit dem Text „45 Min.“", "Mit der 0 aus dem Code"], right: 0,
+      why: "Das Format ändert nur das Aussehen. In der Zelle steht die Zahl 45, damit rechnet Calc.",
+      miss: [null, "„Min.“ kommt nur vom Format. Was steht oben in der Eingabezeile?", "Die 0 im Code steht nur für die Zahl. Was steht wirklich in der Zelle?"] },
+    { q: "In C2 bis C4 stehen die Zahlen 45, 30 und 15. In C5 tippt Mia selbst <code>60 Min.</code> ein. Was zeigt <code>=SUMME(C2:C5)</code>?",
+      options: ["90", "150", "<code>#WERT!</code>"], right: 0,
+      why: "„60 Min.“ ist getippter Text. SUMME zählt nur die drei Zahlen zusammen: 45 + 30 + 15 = 90.",
+      miss: [null, "Dann wäre auch C5 eine Zahl. Was macht SUMME mit Text?", "Den Fehler gibt es bei <code>+</code> und <code>*</code>. Was macht SUMME mit Text?"] },
+    { q: "Welcher Format-Code zeigt <strong>Do, 20.05.</strong>?",
+      options: ["<code>NN, TT.MM.</code>", "<code>NNN, TT.MM.</code>", "<code>TT, NN.MM.</code>"], right: 0,
+      why: "NN ist der Wochentag kurz, TT der Tag, MM der Monat.",
+      miss: [null, "Damit steht da „Donnerstag, 20.05.“. Gesucht ist der kurze Wochentag.", "Hier ist etwas vertauscht. Welche Buchstaben stehen für den Wochentag?"] },
+    { q: "In der Zelle steht 867. Der Format-Code ist <code>00000</code>. Was zeigt Calc?",
+      options: ["<code>00867</code>", "<code>867</code>", "<code>86700</code>"], right: 0,
+      why: "Jede 0 ist eine Stelle, die immer da ist. Fünf Nullen heißt: fünf Stellen. Vorne füllt Calc mit 0 auf.",
+      miss: [null, "Zähl die Nullen im Code. Wie viele Stellen zeigt Calc immer?", "Das wäre eine andere Zahl. Das Format ändert den Wert nie."] },
+    { q: "Wo stellst du für eine Zelle einen eigenen Format-Code ein?",
+      options: ["Im Fenster „Zellen formatieren“", "Oben in der Eingabezeile", "Direkt in der Zelle"], right: 0,
+      why: "Rechtsklick → Zellen formatieren … → Zahlen → Benutzerdefiniert. Dort ist das Feld Format-Code mit der Vorschau.",
+      miss: [null, "Dort steht der Inhalt der Zelle. Das Format stellst du woanders ein.", "Dann steht der Code als Inhalt in der Zelle. Das Format stellst du woanders ein."] },
+    { q: "In einer Zelle steht 0,5. Der Format-Code ist <code>HH:MM</code>. Was zeigt Calc?",
+      options: ["12:00", "00:50", "05:00"], right: 0,
+      why: "Ein ganzer Tag ist 1. Die Hälfte davon ist 12 Uhr mittags.",
+      miss: [null, "0,5 sind nicht 50 Minuten. Ein ganzer Tag ist 1. Was ist dann 0,5?", "0,5 sind nicht 5 Stunden. Ein ganzer Tag ist 1. Was ist dann 0,5?"] },
+    { q: "In A1 steht 2,456. Mit dem Format <code>0,00 €</code> zeigt die Zelle 2,46 €. Womit rechnet <code>=A1*1000</code>?",
       options: ["Mit 2,456", "Mit 2,46", "Mit 2"], right: 0,
-      why: "Das Format rundet nur die Anzeige. Gerechnet wird mit dem echten Wert 2,456." },
-    { q: "Warum geht der Format-Code <code>0 Min.</code> nicht?",
-      options: ["Text muss in Anführungszeichen: 0 \"Min.\"", "Min. ist zu lang", "Nach der 0 darf nichts kommen"], right: 0,
-      why: "Ohne Anführungszeichen hält Calc das M für einen Monat. Text immer in \" \"." },
-    { q: "Eine Zelle zeigt <code>###</code>. Was ist los?",
-      options: ["Die Zahl passt nicht in die Spalte", "Die Formel ist falsch", "Die Zahl ist gelöscht"], right: 0,
-      why: "Die Spalte ist zu schmal. Zieh sie breiter – dann siehst du die Zahl." },
-  ]);
-  // Kurz-Check: zufällige Runden aus allen Fragen (Kurz-Check + Rettungsfragen)
-  kurzCheck(document.getElementById("quiz"), rettung, { onDone: () => Register.done("check") });
-  Spiel(document.getElementById("spiel1"), { key: "w04", minuten: 5, nachfuellen: "check", after: "ueben", fragen: rettung });
+      why: "Das Format rundet nur die Anzeige. Calc rechnet mit dem Wert in der Zelle.",
+      miss: [null, "Das ist nur die Anzeige. Ändert ein Format den Wert?", "Das Format schneidet nichts ab. Welche Zahl steht wirklich in A1?"] },
+    { q: "Calc versteht den Format-Code <code>0 Stück</code> nicht. Was fehlt?",
+      options: ["Anführungszeichen um das Wort", "Noch eine 0 für die Zahl", "Ein Punkt nach dem Wort"], right: 0,
+      why: "Der Code heißt <code>0 \"Stück\"</code>. Ohne Anführungszeichen hält Calc das S für Sekunden.",
+      miss: [null, "Eine 0 reicht für jede Zahl. Schau dir das Wort an.", "Der Punkt hilft nicht. Wie erkennt Calc, dass etwas Text ist?"] },
+    { q: "Eine Zelle zeigt <code>###</code>. Das Format soll so bleiben. Was tust du?",
+      options: ["Die Spalte breiter ziehen", "Die Zahl noch einmal tippen", "Die Zahl löschen"], right: 0,
+      why: "Die Zahl passt nicht in die Spalte. Sie ist noch da.",
+      miss: [null, "Die Zahl ist noch da. Sie hat nur zu wenig …?", "Die Zahl ist richtig. Sie hat nur zu wenig …?"] },
+    { q: "Mia ändert bei A2 den Format-Code von <code>TT.MM.JJJJ</code> in <code>NNN</code>. Was passiert?",
+      options: ["Nur das Aussehen ändert sich", "Calc löscht das Datum", "Aus der Zahl wird ein Text"], right: 0,
+      why: "A2 zeigt jetzt den Wochentag, zum Beispiel Montag. In der Zelle steht weiter dasselbe Datum.",
+      miss: [null, "Klick in Gedanken auf A2. Was steht oben in der Eingabezeile?", "Es sieht aus wie Text. Aber was steht oben in der Eingabezeile?"] },
+    { q: "Was bedeutet <code>MM</code> in <code>TT.MM.JJJJ</code> und was in <code>HH:MM</code>?",
+      options: ["Zuerst Monat, dann Minuten", "Zuerst Minuten, dann Monat", "Beide Male Monat"], right: 0,
+      why: "Nach TT ist MM der Monat. Nach HH sind es die Minuten.",
+      miss: [null, "Genau umgekehrt. Was steht bei einem Datum in der Mitte?", "Bei einer Uhrzeit gibt es keinen Monat. Was kommt nach den Stunden?"] },
+    { q: "Du willst 1250 als <strong>1.250,00 €</strong> sehen und damit rechnen. Was machst du?",
+      options: ["1250 tippen und die Zelle formatieren", "<code>1.250 Euro</code> in die Zelle tippen", "Die Spalte breiter ziehen"], right: 0,
+      why: "Du tippst nur die Zahl. Punkt, Komma und € macht der Format-Code <code>#.##0,00 €</code>.",
+      miss: [null, "Mit dem Wort Euro ist es Text. Kann Calc damit rechnen?", "Das hilft bei ###. Hier soll die Zahl anders aussehen."] },
+  ];
+  kurzCheck(document.getElementById("quiz"), fragen, { onDone: () => Register.done("check") });
+  Spiel(document.getElementById("spiel1"), { key: "w04", minuten: 5, nachfuellen: "check", after: "ueben", fragen });
 });
 </script>
 <script>
@@ -475,7 +523,7 @@ document.addEventListener("DOMContentLoaded", () => {
       why: "Nur die Zahl mit Komma. Das € kommt beim Formatieren dazu.",
       miss: [null, "Mit „Euro“ wird es Text. Calc kann damit nicht rechnen.", "In Calc ist das Komma das Dezimalzeichen, nicht der Punkt."] },
     { type: "tippen", from: "aus Klasse 8", href: "../k8/02-erste-formeln.html",
-      q: "Mia gibt 3 Stunden Nachhilfe für 16 € pro Stunde. Rechne in B3 den Betrag mit einer Formel.",
+      q: "Mia gibt 3 Stunden Nachhilfe für 16 € pro Stunde. Rechne in B3 den Betrag mit einer Formel. Nimm die Zellen, keine getippten Zahlen.",
       table: { cols: 2, rows: 3, cells: { A1: "Stunden", B1: 3, A2: "Preis pro Stunde", B2: 16, A3: "Betrag" },
         styles: { A3: "label" }, formats: { B2: "eur", B3: "eur" } },
       cell: "B3", solution: "=B1*B2",

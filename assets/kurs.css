@@ -761,6 +761,9 @@ details.woerter td { text-align: start; }
 .fw-box { display: block; min-height: 1.6em; padding: 8px 12px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); font-size: 18px; text-align: right; font-variant-numeric: tabular-nums; }
 .fw-ziel { border-style: dashed; font-weight: 700; }
 .fw-vorschau.gleich { border: 2px solid var(--basis); background: var(--ok-bg); color: var(--ok-fg); font-weight: 700; }
+.fw-hilfe { margin: 0 0 12px; }
+.fw-hilfe summary { cursor: pointer; font-weight: 600; color: var(--accent); }
+@media (max-width: 520px) { table.eng { font-size: 14px; } table.eng th, table.eng td { padding-left: 4px; padding-right: 4px; } table.eng code { padding-left: 2px; padding-right: 2px; font-size: 12px; } }
 @media (max-width: 520px) { .fw-row { grid-template-columns: 1fr; gap: 4px; } }
 
 /* Papier (WiK 08 Drucken 2): kleine Druckvorschau – ein A4-Blatt mit Kopf- und Fußzeile wie in Calc.
