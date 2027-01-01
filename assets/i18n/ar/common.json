@@ -525,9 +525,9 @@
  "Anfangsbestand": "Anfangsbestand (الرصيد الافتتاحي)",
  "Die Tabelle mit den Überschriften": "الجدول مع العناوين",
  "Nur die Zahlen": "الأرقام فقط",
- "das Blatt Papier, das aus dem Drucker kommt": "ورقة الطباعة التي تخرج من الطابعة",
- "zeigt am Bildschirm, wie das Blatt gedruckt aussehen wird": "تُظهر على الشاشة كيف ستبدو الورقة عند الطباعة",
- "das Fenster mit allen Einstellungen für die gedruckte Seite": "النافذة التي فيها كل إعدادات الصفحة المطبوعة",
+ "das Blatt Papier, das aus dem Drucker kommt": "<strong>المطبوعة</strong> – ورقة الطباعة التي تخرج من الطابعة",
+ "zeigt am Bildschirm, wie das Blatt gedruckt aussehen wird": "<strong>معاينة الطباعة</strong> – تُظهر على الشاشة كيف ستبدو الورقة عند الطباعة",
+ "das Fenster mit allen Einstellungen für die gedruckte Seite": "<strong>نمط الصفحة</strong> – النافذة التي فيها كل إعدادات الصفحة المطبوعة",
  "Was du in der Seitenvorlage einstellst, kann die Datei nicht prüfen. Darum gibt es Fragen, die du nur mit der Druckvorschau beantworten kannst, und eine Checkliste.": "ما تضبطه في Seitenvorlage لا يستطيع الملف التحقق منه. لذلك هناك أسئلة لا تجيب عنها إلا بمعاينة الطباعة، وقائمة تحقق.",
  "Zoom macht nur die Tabelle am Bildschirm größer oder kleiner.": "Zoom يكبّر أو يصغّر الجدول على الشاشة فقط.",
  "💡 Gut zu wissen": "💡 من المفيد أن تعرف",
@@ -706,5 +706,7 @@
  "Tipp zuerst einen Code in das Feld.": "اكتب أولًا رمزًا في الحقل.",
  "7 Jetzt in LibreOffice Calc 45 Min": "<span class=\"step-no\">‏7</span> الآن في ⁦LibreOffice Calc⁩ <span class=\"chip\">‏45 دقيقة</span>",
  "Jede Aufgabe ist eine eigene Datei. Bei Aufgabe 1 bis 3 steht oben ✔ FERTIG!, wenn alles stimmt. Zeig es deiner Lehrkraft.": "كل مهمة ملف مستقل. في المهام من ‏1 إلى ‏3 يظهر في الأعلى <strong>✔ FERTIG!</strong> (جاهز) عندما يكون كل شيء صحيحًا. أرِه لمعلمتك أو معلمك.",
- "Ohne Doppelpunkt sind das für Calc 30 Tage.": "من دون نقطتين هذه بالنسبة إلى ‏Calc ‏30 يومًا."
+ "Ohne Doppelpunkt sind das für Calc 30 Tage.": "من دون نقطتين هذه بالنسبة إلى ‏Calc ‏30 يومًا.",
+ "Die Formel löschen und neu tippen": "أحذف الصيغة وأكتبها من جديد",
+ "Sortieren …": "Sortieren … (فرز …)"
 }

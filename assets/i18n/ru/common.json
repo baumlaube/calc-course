@@ -525,9 +525,9 @@
  "Anfangsbestand": "Anfangsbestand (начальный остаток)",
  "Die Tabelle mit den Überschriften": "Таблицу с заголовками",
  "Nur die Zahlen": "Только числа",
- "das Blatt Papier, das aus dem Drucker kommt": "лист бумаги, который выходит из принтера",
- "zeigt am Bildschirm, wie das Blatt gedruckt aussehen wird": "показывает на экране, как лист будет выглядеть напечатанным",
- "das Fenster mit allen Einstellungen für die gedruckte Seite": "окно со всеми настройками для печатной страницы",
+ "das Blatt Papier, das aus dem Drucker kommt": "<strong>распечатка</strong> – лист бумаги, который выходит из принтера",
+ "zeigt am Bildschirm, wie das Blatt gedruckt aussehen wird": "<strong>предпросмотр печати</strong> – показывает на экране, как лист будет выглядеть напечатанным",
+ "das Fenster mit allen Einstellungen für die gedruckte Seite": "<strong>стиль страницы</strong> – окно со всеми настройками для печатной страницы",
  "Was du in der Seitenvorlage einstellst, kann die Datei nicht prüfen. Darum gibt es Fragen, die du nur mit der Druckvorschau beantworten kannst, und eine Checkliste.": "Что ты настраиваешь в Seitenvorlage, файл проверить не может. Поэтому есть вопросы, на которые можно ответить только с предпросмотром, и чек-лист.",
  "Zoom macht nur die Tabelle am Bildschirm größer oder kleiner.": "Zoom только увеличивает или уменьшает таблицу на экране.",
  "💡 Gut zu wissen": "💡 Полезно знать",
@@ -706,5 +706,7 @@
  "Tipp zuerst einen Code in das Feld.": "Сначала введи код в поле.",
  "7 Jetzt in LibreOffice Calc 45 Min": "<span class=\"step-no\">7</span> Теперь в LibreOffice Calc <span class=\"chip\">45 мин</span>",
  "Jede Aufgabe ist eine eigene Datei. Bei Aufgabe 1 bis 3 steht oben ✔ FERTIG!, wenn alles stimmt. Zeig es deiner Lehrkraft.": "Каждое задание – это отдельный файл. В заданиях 1–3 вверху стоит <strong>✔ FERTIG!</strong> (готово), если всё правильно. Покажи это учительнице или учителю.",
- "Ohne Doppelpunkt sind das für Calc 30 Tage.": "Без двоеточия для Calc это 30 дней."
+ "Ohne Doppelpunkt sind das für Calc 30 Tage.": "Без двоеточия для Calc это 30 дней.",
+ "Die Formel löschen und neu tippen": "Удаляю формулу и ввожу заново",
+ "Sortieren …": "Sortieren … (Сортировка …)"
 }

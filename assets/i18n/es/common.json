@@ -525,9 +525,9 @@
  "Anfangsbestand": "Anfangsbestand (saldo inicial)",
  "Die Tabelle mit den Überschriften": "La tabla con los títulos",
  "Nur die Zahlen": "Solo los números",
- "das Blatt Papier, das aus dem Drucker kommt": "la hoja de papel que sale de la impresora",
- "zeigt am Bildschirm, wie das Blatt gedruckt aussehen wird": "muestra en la pantalla cómo se verá la hoja impresa",
- "das Fenster mit allen Einstellungen für die gedruckte Seite": "la ventana con todos los ajustes para la página impresa",
+ "das Blatt Papier, das aus dem Drucker kommt": "<strong>impresión</strong> – la hoja de papel que sale de la impresora",
+ "zeigt am Bildschirm, wie das Blatt gedruckt aussehen wird": "<strong>vista previa</strong> – muestra en la pantalla cómo se verá la hoja impresa",
+ "das Fenster mit allen Einstellungen für die gedruckte Seite": "<strong>estilo de página</strong> – la ventana con todos los ajustes para la página impresa",
  "Was du in der Seitenvorlage einstellst, kann die Datei nicht prüfen. Darum gibt es Fragen, die du nur mit der Druckvorschau beantworten kannst, und eine Checkliste.": "Lo que ajustas en la Seitenvorlage no lo puede comprobar el archivo. Por eso hay preguntas que solo puedes responder con la vista previa, y una lista de control.",
  "Zoom macht nur die Tabelle am Bildschirm größer oder kleiner.": "Zoom solo hace la tabla más grande o más pequeña en la pantalla.",
  "💡 Gut zu wissen": "💡 Es bueno saberlo",
@@ -706,5 +706,7 @@
  "Tipp zuerst einen Code in das Feld.": "Primero escribe un código en el campo.",
  "7 Jetzt in LibreOffice Calc 45 Min": "<span class=\"step-no\">7</span> Ahora en LibreOffice Calc <span class=\"chip\">45 min</span>",
  "Jede Aufgabe ist eine eigene Datei. Bei Aufgabe 1 bis 3 steht oben ✔ FERTIG!, wenn alles stimmt. Zeig es deiner Lehrkraft.": "Cada tarea es un archivo propio. En las tareas 1 a 3 pone arriba <strong>✔ FERTIG!</strong> (terminado) cuando todo está bien. Enséñaselo a tu profe.",
- "Ohne Doppelpunkt sind das für Calc 30 Tage.": "Sin dos puntos, para Calc son 30 días."
+ "Ohne Doppelpunkt sind das für Calc 30 Tage.": "Sin dos puntos, para Calc son 30 días.",
+ "Die Formel löschen und neu tippen": "Borrar la fórmula y teclearla de nuevo",
+ "Sortieren …": "Sortieren … (ordenar)"
 }

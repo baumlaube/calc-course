@@ -525,9 +525,9 @@
  "Anfangsbestand": "Anfangsbestand (početno stanje)",
  "Die Tabelle mit den Überschriften": "Tabelu sa naslovima",
  "Nur die Zahlen": "Samo brojeve",
- "das Blatt Papier, das aus dem Drucker kommt": "list papira koji izlazi iz štampača",
- "zeigt am Bildschirm, wie das Blatt gedruckt aussehen wird": "pokazuje na ekranu kako će list izgledati kad se odštampa",
- "das Fenster mit allen Einstellungen für die gedruckte Seite": "prozor sa svim postavkama za odštampanu stranicu",
+ "das Blatt Papier, das aus dem Drucker kommt": "<strong>ispis</strong> – list papira koji izlazi iz štampača",
+ "zeigt am Bildschirm, wie das Blatt gedruckt aussehen wird": "<strong>pregled prije štampanja</strong> – pokazuje na ekranu kako će list izgledati kad se odštampa",
+ "das Fenster mit allen Einstellungen für die gedruckte Seite": "<strong>stil stranice</strong> – prozor sa svim postavkama za odštampanu stranicu",
  "Was du in der Seitenvorlage einstellst, kann die Datei nicht prüfen. Darum gibt es Fragen, die du nur mit der Druckvorschau beantworten kannst, und eine Checkliste.": "Ono što podesiš u Seitenvorlage datoteka ne može provjeriti. Zato postoje pitanja na koja odgovaraš samo uz pregled prije štampanja, i lista za provjeru.",
  "Zoom macht nur die Tabelle am Bildschirm größer oder kleiner.": "Zoom samo povećava ili smanjuje tabelu na ekranu.",
  "💡 Gut zu wissen": "💡 Dobro je znati",
@@ -706,5 +706,7 @@
  "Tipp zuerst einen Code in das Feld.": "Prvo upiši kod u polje.",
  "7 Jetzt in LibreOffice Calc 45 Min": "<span class=\"step-no\">7</span> Sada u LibreOffice Calcu <span class=\"chip\">45 min</span>",
  "Jede Aufgabe ist eine eigene Datei. Bei Aufgabe 1 bis 3 steht oben ✔ FERTIG!, wenn alles stimmt. Zeig es deiner Lehrkraft.": "Svaki zadatak je posebna datoteka. Kod zadataka 1 do 3 gore stoji <strong>✔ FERTIG!</strong> (gotovo) kad je sve tačno. Pokaži to nastavnici ili nastavniku.",
- "Ohne Doppelpunkt sind das für Calc 30 Tage.": "Bez dvotačke je to za Calc 30 dana."
+ "Ohne Doppelpunkt sind das für Calc 30 Tage.": "Bez dvotačke je to za Calc 30 dana.",
+ "Die Formel löschen und neu tippen": "Izbrišem formulu i upišem je ponovo",
+ "Sortieren …": "Sortieren … (sortiraj)"
 }

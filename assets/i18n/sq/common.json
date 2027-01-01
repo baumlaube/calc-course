@@ -525,9 +525,9 @@
  "Anfangsbestand": "Anfangsbestand (gjendja fillestare)",
  "Die Tabelle mit den Überschriften": "Tabelën me titujt",
  "Nur die Zahlen": "Vetëm numrat",
- "das Blatt Papier, das aus dem Drucker kommt": "fleta e letrës që del nga printeri",
- "zeigt am Bildschirm, wie das Blatt gedruckt aussehen wird": "tregon në ekran si do të duket fleta e printuar",
- "das Fenster mit allen Einstellungen für die gedruckte Seite": "dritarja me të gjitha cilësimet për faqen e printuar",
+ "das Blatt Papier, das aus dem Drucker kommt": "<strong>printimi</strong> – fleta e letrës që del nga printeri",
+ "zeigt am Bildschirm, wie das Blatt gedruckt aussehen wird": "<strong>parapamja e printimit</strong> – tregon në ekran si do të duket fleta e printuar",
+ "das Fenster mit allen Einstellungen für die gedruckte Seite": "<strong>stili i faqes</strong> – dritarja me të gjitha cilësimet për faqen e printuar",
  "Was du in der Seitenvorlage einstellst, kann die Datei nicht prüfen. Darum gibt es Fragen, die du nur mit der Druckvorschau beantworten kannst, und eine Checkliste.": "Atë që cilëson në Seitenvorlage skedari nuk mund ta kontrollojë. Prandaj ka pyetje që i përgjigjesh vetëm me parapamjen, dhe një listë kontrolli.",
  "Zoom macht nur die Tabelle am Bildschirm größer oder kleiner.": "Zoom vetëm e zmadhon ose e zvogëlon tabelën në ekran.",
  "💡 Gut zu wissen": "💡 Mirë ta dish",
@@ -706,5 +706,7 @@
  "Tipp zuerst einen Code in das Feld.": "Shkruaj së pari një kod në fushë.",
  "7 Jetzt in LibreOffice Calc 45 Min": "<span class=\"step-no\">7</span> Tani në LibreOffice Calc <span class=\"chip\">45 min</span>",
  "Jede Aufgabe ist eine eigene Datei. Bei Aufgabe 1 bis 3 steht oben ✔ FERTIG!, wenn alles stimmt. Zeig es deiner Lehrkraft.": "Çdo detyrë është një skedar më vete. Te detyrat 1 deri 3 lart del <strong>✔ FERTIG!</strong> (gati) kur gjithçka është e saktë. Tregoja mësueses ose mësuesit.",
- "Ohne Doppelpunkt sind das für Calc 30 Tage.": "Pa dy pika këto për Calc janë 30 ditë."
+ "Ohne Doppelpunkt sind das für Calc 30 Tage.": "Pa dy pika këto për Calc janë 30 ditë.",
+ "Die Formel löschen und neu tippen": "E fshij formulën dhe e shkruaj përsëri",
+ "Sortieren …": "Sortieren … (Rendit …)"
 }

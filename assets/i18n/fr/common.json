@@ -525,9 +525,9 @@
  "Anfangsbestand": "Anfangsbestand (solde de départ)",
  "Die Tabelle mit den Überschriften": "Le tableau avec les titres",
  "Nur die Zahlen": "Seulement les nombres",
- "das Blatt Papier, das aus dem Drucker kommt": "la feuille de papier qui sort de l'imprimante",
- "zeigt am Bildschirm, wie das Blatt gedruckt aussehen wird": "montre à l'écran à quoi ressemblera la feuille imprimée",
- "das Fenster mit allen Einstellungen für die gedruckte Seite": "la fenêtre avec tous les réglages pour la page imprimée",
+ "das Blatt Papier, das aus dem Drucker kommt": "<strong>impression</strong> – la feuille de papier qui sort de l'imprimante",
+ "zeigt am Bildschirm, wie das Blatt gedruckt aussehen wird": "<strong>aperçu avant impression</strong> – montre à l'écran à quoi ressemblera la feuille imprimée",
+ "das Fenster mit allen Einstellungen für die gedruckte Seite": "<strong>style de page</strong> – la fenêtre avec tous les réglages pour la page imprimée",
  "Was du in der Seitenvorlage einstellst, kann die Datei nicht prüfen. Darum gibt es Fragen, die du nur mit der Druckvorschau beantworten kannst, und eine Checkliste.": "Ce que tu règles dans la Seitenvorlage, le fichier ne peut pas le vérifier. C'est pourquoi il y a des questions auxquelles tu réponds seulement avec l'aperçu avant impression, et une liste de contrôle.",
  "Zoom macht nur die Tabelle am Bildschirm größer oder kleiner.": "Zoom agrandit ou réduit seulement le tableau à l'écran.",
  "💡 Gut zu wissen": "💡 Bon à savoir",
@@ -706,5 +706,7 @@
  "Tipp zuerst einen Code in das Feld.": "Tape d'abord un code dans le champ.",
  "7 Jetzt in LibreOffice Calc 45 Min": "<span class=\"step-no\">7</span> Maintenant dans LibreOffice Calc <span class=\"chip\">45 min</span>",
  "Jede Aufgabe ist eine eigene Datei. Bei Aufgabe 1 bis 3 steht oben ✔ FERTIG!, wenn alles stimmt. Zeig es deiner Lehrkraft.": "Chaque exercice est un fichier à part. Pour les exercices 1 à 3, il y a <strong>✔ FERTIG!</strong> (terminé) en haut quand tout est juste. Montre-le à ta prof ou à ton prof.",
- "Ohne Doppelpunkt sind das für Calc 30 Tage.": "Sans deux-points, ce sont 30 jours pour Calc."
+ "Ohne Doppelpunkt sind das für Calc 30 Tage.": "Sans deux-points, ce sont 30 jours pour Calc.",
+ "Die Formel löschen und neu tippen": "Effacer la formule et la taper de nouveau",
+ "Sortieren …": "Sortieren … (trier)"
 }

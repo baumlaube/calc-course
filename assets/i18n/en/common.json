@@ -525,9 +525,9 @@
  "Anfangsbestand": "Anfangsbestand (opening balance)",
  "Die Tabelle mit den Überschriften": "The table with the headings",
  "Nur die Zahlen": "Only the numbers",
- "das Blatt Papier, das aus dem Drucker kommt": "the sheet of paper that comes out of the printer",
- "zeigt am Bildschirm, wie das Blatt gedruckt aussehen wird": "shows on the screen how the page will look when printed",
- "das Fenster mit allen Einstellungen für die gedruckte Seite": "the window with all settings for the printed page",
+ "das Blatt Papier, das aus dem Drucker kommt": "<strong>printout</strong> – the sheet of paper that comes out of the printer",
+ "zeigt am Bildschirm, wie das Blatt gedruckt aussehen wird": "<strong>print preview</strong> – shows on the screen how the page will look when printed",
+ "das Fenster mit allen Einstellungen für die gedruckte Seite": "<strong>page style</strong> – the window with all settings for the printed page",
  "Was du in der Seitenvorlage einstellst, kann die Datei nicht prüfen. Darum gibt es Fragen, die du nur mit der Druckvorschau beantworten kannst, und eine Checkliste.": "The file cannot check what you set in the Seitenvorlage. That is why there are questions you can only answer with the print preview, and a checklist.",
  "Zoom macht nur die Tabelle am Bildschirm größer oder kleiner.": "Zoom only makes the table on the screen bigger or smaller.",
  "💡 Gut zu wissen": "💡 Good to know",
@@ -706,5 +706,7 @@
  "Tipp zuerst einen Code in das Feld.": "First type a code into the field.",
  "7 Jetzt in LibreOffice Calc 45 Min": "<span class=\"step-no\">7</span> Now in LibreOffice Calc <span class=\"chip\">45 min</span>",
  "Jede Aufgabe ist eine eigene Datei. Bei Aufgabe 1 bis 3 steht oben ✔ FERTIG!, wenn alles stimmt. Zeig es deiner Lehrkraft.": "Each task is a file of its own. In tasks 1 to 3 it says <strong>✔ FERTIG!</strong> (done) at the top when everything is right. Show it to your teacher.",
- "Ohne Doppelpunkt sind das für Calc 30 Tage.": "Without a colon that is 30 days for Calc."
+ "Ohne Doppelpunkt sind das für Calc 30 Tage.": "Without a colon that is 30 days for Calc.",
+ "Die Formel löschen und neu tippen": "Delete the formula and type it again",
+ "Sortieren …": "Sortieren … (Sort …)"
 }

@@ -525,9 +525,9 @@
  "Anfangsbestand": "Anfangsbestand (açılış bakiyesi)",
  "Die Tabelle mit den Überschriften": "Başlıklarla birlikte tabloyu",
  "Nur die Zahlen": "Sadece sayıları",
- "das Blatt Papier, das aus dem Drucker kommt": "yazıcıdan çıkan kâğıt",
- "zeigt am Bildschirm, wie das Blatt gedruckt aussehen wird": "sayfanın basıldığında nasıl görüneceğini ekranda gösterir",
- "das Fenster mit allen Einstellungen für die gedruckte Seite": "basılan sayfa için tüm ayarların olduğu pencere",
+ "das Blatt Papier, das aus dem Drucker kommt": "<strong>çıktı</strong> – yazıcıdan çıkan kâğıt",
+ "zeigt am Bildschirm, wie das Blatt gedruckt aussehen wird": "<strong>baskı önizleme</strong> – sayfanın basıldığında nasıl görüneceğini ekranda gösterir",
+ "das Fenster mit allen Einstellungen für die gedruckte Seite": "<strong>sayfa biçemi</strong> – basılan sayfa için tüm ayarların olduğu pencere",
  "Was du in der Seitenvorlage einstellst, kann die Datei nicht prüfen. Darum gibt es Fragen, die du nur mit der Druckvorschau beantworten kannst, und eine Checkliste.": "Seitenvorlage'de ne ayarladığını dosya kontrol edemez. Bu yüzden sadece baskı önizlemeyle cevaplayabileceğin sorular ve bir kontrol listesi var.",
  "Zoom macht nur die Tabelle am Bildschirm größer oder kleiner.": "Zoom sadece ekrandaki tabloyu büyütür veya küçültür.",
  "💡 Gut zu wissen": "💡 Bilmekte fayda var",
@@ -706,5 +706,7 @@
  "Tipp zuerst einen Code in das Feld.": "Önce alana bir kod yaz.",
  "7 Jetzt in LibreOffice Calc 45 Min": "<span class=\"step-no\">7</span> Şimdi LibreOffice Calc'ta <span class=\"chip\">45 dk</span>",
  "Jede Aufgabe ist eine eigene Datei. Bei Aufgabe 1 bis 3 steht oben ✔ FERTIG!, wenn alles stimmt. Zeig es deiner Lehrkraft.": "Her görev ayrı bir dosya. Görev 1–3'te her şey doğruysa üstte <strong>✔ FERTIG!</strong> (bitti) yazar. Bunu öğretmenine göster.",
- "Ohne Doppelpunkt sind das für Calc 30 Tage.": "İki nokta olmadan bu Calc için 30 gündür."
+ "Ohne Doppelpunkt sind das für Calc 30 Tage.": "İki nokta olmadan bu Calc için 30 gündür.",
+ "Die Formel löschen und neu tippen": "Formülü siler, yeniden yazarım",
+ "Sortieren …": "Sortieren … (sırala)"
 }

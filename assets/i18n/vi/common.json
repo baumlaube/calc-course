@@ -525,9 +525,9 @@
  "Anfangsbestand": "Anfangsbestand (số dư đầu kỳ)",
  "Die Tabelle mit den Überschriften": "Bảng cùng với tiêu đề",
  "Nur die Zahlen": "Chỉ các con số",
- "das Blatt Papier, das aus dem Drucker kommt": "tờ giấy đi ra từ máy in",
- "zeigt am Bildschirm, wie das Blatt gedruckt aussehen wird": "cho thấy trên màn hình tờ giấy sẽ trông thế nào khi in",
- "das Fenster mit allen Einstellungen für die gedruckte Seite": "cửa sổ có tất cả cài đặt cho trang in",
+ "das Blatt Papier, das aus dem Drucker kommt": "<strong>bản in</strong> – tờ giấy đi ra từ máy in",
+ "zeigt am Bildschirm, wie das Blatt gedruckt aussehen wird": "<strong>xem trước khi in</strong> – cho thấy trên màn hình tờ giấy sẽ trông thế nào khi in",
+ "das Fenster mit allen Einstellungen für die gedruckte Seite": "<strong>kiểu trang</strong> – cửa sổ có tất cả cài đặt cho trang in",
  "Was du in der Seitenvorlage einstellst, kann die Datei nicht prüfen. Darum gibt es Fragen, die du nur mit der Druckvorschau beantworten kannst, und eine Checkliste.": "Những gì bạn cài trong Seitenvorlage thì tệp không kiểm tra được. Vì thế có những câu hỏi chỉ trả lời được bằng xem trước khi in, và một danh sách kiểm tra.",
  "Zoom macht nur die Tabelle am Bildschirm größer oder kleiner.": "Zoom chỉ phóng to hoặc thu nhỏ bảng trên màn hình.",
  "💡 Gut zu wissen": "💡 Nên biết",
@@ -706,5 +706,7 @@
  "Tipp zuerst einen Code in das Feld.": "Trước hết hãy gõ một mã vào ô.",
  "7 Jetzt in LibreOffice Calc 45 Min": "<span class=\"step-no\">7</span> Bây giờ trong LibreOffice Calc <span class=\"chip\">45 phút</span>",
  "Jede Aufgabe ist eine eigene Datei. Bei Aufgabe 1 bis 3 steht oben ✔ FERTIG!, wenn alles stimmt. Zeig es deiner Lehrkraft.": "Mỗi bài là một tệp riêng. Ở bài 1 đến 3, phía trên hiện <strong>✔ FERTIG!</strong> (xong) khi mọi thứ đều đúng. Hãy cho giáo viên xem.",
- "Ohne Doppelpunkt sind das für Calc 30 Tage.": "Không có dấu hai chấm thì với Calc đó là 30 ngày."
+ "Ohne Doppelpunkt sind das für Calc 30 Tage.": "Không có dấu hai chấm thì với Calc đó là 30 ngày.",
+ "Die Formel löschen und neu tippen": "Xóa công thức và gõ lại",
+ "Sortieren …": "Sortieren … (sắp xếp)"
 }

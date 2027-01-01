@@ -525,9 +525,9 @@
  "Anfangsbestand": "Anfangsbestand (sold inițial)",
  "Die Tabelle mit den Überschriften": "Tabelul cu titlurile",
  "Nur die Zahlen": "Doar numerele",
- "das Blatt Papier, das aus dem Drucker kommt": "foaia de hârtie care iese din imprimantă",
- "zeigt am Bildschirm, wie das Blatt gedruckt aussehen wird": "arată pe ecran cum va arăta foaia tipărită",
- "das Fenster mit allen Einstellungen für die gedruckte Seite": "fereastra cu toate setările pentru pagina tipărită",
+ "das Blatt Papier, das aus dem Drucker kommt": "<strong>tipăritură</strong> – foaia de hârtie care iese din imprimantă",
+ "zeigt am Bildschirm, wie das Blatt gedruckt aussehen wird": "<strong>previzualizare</strong> – arată pe ecran cum va arăta foaia tipărită",
+ "das Fenster mit allen Einstellungen für die gedruckte Seite": "<strong>stil de pagină</strong> – fereastra cu toate setările pentru pagina tipărită",
  "Was du in der Seitenvorlage einstellst, kann die Datei nicht prüfen. Darum gibt es Fragen, die du nur mit der Druckvorschau beantworten kannst, und eine Checkliste.": "Ce setezi în Seitenvorlage fișierul nu poate verifica. De aceea există întrebări la care răspunzi doar cu previzualizarea, și o listă de verificare.",
  "Zoom macht nur die Tabelle am Bildschirm größer oder kleiner.": "Zoom doar mărește sau micșorează tabelul pe ecran.",
  "💡 Gut zu wissen": "💡 E bine de știut",
@@ -706,5 +706,7 @@
  "Tipp zuerst einen Code in das Feld.": "Scrie întâi un cod în câmp.",
  "7 Jetzt in LibreOffice Calc 45 Min": "<span class=\"step-no\">7</span> Acum în LibreOffice Calc <span class=\"chip\">45 min</span>",
  "Jede Aufgabe ist eine eigene Datei. Bei Aufgabe 1 bis 3 steht oben ✔ FERTIG!, wenn alles stimmt. Zeig es deiner Lehrkraft.": "Fiecare sarcină e un fișier separat. La sarcinile 1–3 apare sus <strong>✔ FERTIG!</strong> (gata) când totul e corect. Arată-i profesoarei sau profesorului.",
- "Ohne Doppelpunkt sind das für Calc 30 Tage.": "Fără două puncte, pentru Calc sunt 30 de zile."
+ "Ohne Doppelpunkt sind das für Calc 30 Tage.": "Fără două puncte, pentru Calc sunt 30 de zile.",
+ "Die Formel löschen und neu tippen": "Șterg formula și o scriu din nou",
+ "Sortieren …": "Sortieren … (Sortare)"
 }
