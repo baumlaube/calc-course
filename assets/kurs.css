@@ -836,6 +836,12 @@ details.woerter td { text-align: start; }
 .calc-dlg .ok { text-align: right; padding: 0 12px 10px; }
 .calc-dlg .ok span { display: inline-block; border: 1px solid var(--line); border-radius: 6px; padding: 2px 16px; background: var(--surface-2); }
 .calc-dlg.meldung .b::before { content: "⚠ "; color: #c62828; font-weight: 700; }
+.calc-dlg .ok { cursor: pointer; }
+.rg { direction: ltr; text-align: left; margin-top: 12px; }
+.rg p { margin: 6px 0; }
+.rg .rg-reg { font-weight: 700; margin-top: 12px; padding-top: 8px; border-top: 1px solid var(--line); }
+.rg .fw-row[hidden] { display: none; }
+.rg textarea.fw-code { resize: vertical; }
 
 /* Formatieren wie im Büro (WiK 01): Fett, Hintergrundfarbe, Umrandung wie in Calc · Format-Werkstatt */
 .mc-grid td.f-fett { font-weight: 700; }
