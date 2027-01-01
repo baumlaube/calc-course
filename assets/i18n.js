@@ -39,8 +39,8 @@
     .replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&quot;/g, '"').replace(/\s+/g, " ").trim();
   let dict = null, patterns = [];
 
-  // Arabisch, Persisch: Eine Angabe wie „50 m“ ohne Übersetzung bleibt links nach rechts, sonst steht dort „m 50“
-  const MASS = /^\d[\d.,]* ?[a-z]{1,3}[²³]?$/i;
+  // Arabisch, Persisch: Eine Angabe wie „50 m“, „0,80 €“ oder „19 %“ ohne Übersetzung bleibt links nach rechts, sonst steht dort „m 50“
+  const MASS = /^[-−+]?\d[\d.,]*[ \u00a0]?(?:[a-z]{1,3}[²³]?|€|%)$/i;
   /** Übersetzt einen Text oder HTML-Schnipsel. Unbekanntes bleibt deutsch. */
   function T(html) {
     if (!dict || html === null || html === undefined) return html;
