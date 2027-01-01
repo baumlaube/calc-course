@@ -61,7 +61,7 @@
     <table class="plain">
       <tbody>
         <tr><th class="wort" lang="de">der Ferienjob</th><td>Arbeit für Geld in den Schulferien, z. B. in einer Eisdiele</td></tr>
-        <tr><th class="wort" lang="de">der Stundenzettel</th><td>eine Liste: An welchem Tag hast du von wann bis wann gearbeitet?</td></tr>
+        <tr><th class="wort" lang="de">der Stunden&shy;zettel</th><td>eine Liste: An welchem Tag hast du von wann bis wann gearbeitet?</td></tr>
         <tr><th class="wort" lang="de">der Beginn · das Ende</th><td>Wann fängt die Arbeit an? Wann hört sie auf? Zum Beispiel 9:30 bis 15:30</td></tr>
         <tr><th class="wort" lang="de">die Pause</th><td>Zeit zum Ausruhen und Essen. Sie zählt nicht zur Arbeitszeit.</td></tr>
         <tr><th class="wort" lang="de">die Arbeitszeit</th><td>wie lange du wirklich gearbeitet hast: Ende − Beginn − Pause</td></tr>
@@ -81,9 +81,9 @@
     <div id="calc1" class="eng"></div>
     <p><strong>Überleg:</strong> Was zeigt D3?</p>
     <div class="choices" id="predict">
-      <button type="button" class="choice" data-v="42">42,00 €</button>
-      <button type="button" class="choice" data-v="175">1,75 €</button>
-      <button type="button" class="choice" data-v="36">36,00 €</button>
+      <button type="button" class="choice" data-v="42"><span dir="ltr">42,00 €</span></button>
+      <button type="button" class="choice" data-v="175"><span dir="ltr">1,75 €</span></button>
+      <button type="button" class="choice" data-v="36"><span dir="ltr">36,00 €</span></button>
     </div>
     <p class="fb" id="fb1" aria-live="polite"></p>
     <p class="note">🏁 Heute rechnest du mit Uhrzeiten: Arbeitszeit, Wochenstunden und Lohn – so wie auf einem echten Stundenzettel. Nach den Aufgaben in Calc wartet ein Minispiel auf dich.</p>
@@ -240,7 +240,7 @@
       <li>Arbeitszeit = Ende − Beginn − Pause, z. B. <code>=C4-B4-D4</code></li>
       <li>Calc zeigt eine Kommazahl? Rechtsklick → Zellen formatieren … → Zahlen → Benutzerdefiniert → Format-Code <code>HH:MM</code></li>
       <li>Calc speichert eine Uhrzeit als Teil vom Tag: 12:00 ist 0,5. Mal 24 werden daraus Stunden: <code>=E4*24</code></li>
-      <li>Lohn = Stunden · Stundenlohn, z. B. <code>=F4*$B$1</code>. In F4 stehen die Stunden, nicht die Uhrzeit. Sonst ist der Lohn viel zu klein.</li>
+      <li>Lohn = Stunden · Stundenlohn, z. B. <code>=F4*$B$1</code>. In F4 stehen die Stunden (5,5). Mit der Arbeitszeit aus E4 (05:30) wird der Lohn viel zu klein.</li>
       <li>Eine Summe über 24 Stunden braucht den Format-Code <code>[HH]:MM</code>.</li>
       <li>45 Minuten sind 0,75 Stunden, nicht 0,45. Schreib deine Zeiten auf und prüf deinen Lohn nach.</li>
     </ul>
