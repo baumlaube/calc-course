@@ -46,8 +46,14 @@
 .calc-dlg .wahl { font-weight: 700; color: var(--accent); }
 .lab-zeile { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 6px 0; }
 .lab-zeile select { font: inherit; padding: 6px 8px; border-radius: 8px; border: 1px solid var(--line); background: var(--surface); color: var(--text); }
-.lab-dlg { border: 1px solid var(--line); border-radius: 10px; padding: 8px 12px; margin: 8px 0; background: var(--surface-2); }
-.lab-dlg[hidden], .lab-filter[hidden] { display: none; }
+.lab-dlg { border: 2px solid var(--accent); border-radius: 10px; padding: 8px 12px; margin: 8px 0; background: var(--surface-2); }
+.lab-dlg { direction: ltr; text-align: left; }
+.lab-dlg[hidden] { display: none; }
+.lab-dlg label { display: flex; gap: 8px; align-items: center; padding: 3px 0; cursor: pointer; }
+.lab-dlg .liste { max-height: 210px; overflow: auto; margin: 6px 0; }
+.lab-dlg input[type=text] { font: inherit; width: 70px; padding: 6px 8px; border-radius: 8px; border: 1px solid var(--line); background: var(--surface); color: var(--text); }
+.lab-status { direction: ltr; text-align: left; margin: 4px 0 0; padding: 3px 10px; font-size: 14px; background: var(--surface-2); border: 1px solid var(--line); border-radius: 6px; }
+#calc2 td.af { cursor: pointer; }
 .wz-fall { margin: 0 0 10px; padding: 10px 12px; border-left: 4px solid var(--accent); background: var(--surface-2); border-radius: 8px; }
 .wz-wahl { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 8px; margin: 12px 0; }
 .wz-wahl .choice { text-align: left; }
@@ -80,12 +86,12 @@
     <table class="plain">
       <tbody>
         <tr><th class="wort" lang="de">sortieren</th><td>in eine Reihenfolge bringen: nach Größe oder nach dem Alphabet</td></tr>
-        <tr><th class="wort" lang="de">aufsteigend</th><td>klein → groß. Bei Text: A bis Z.</td></tr>
-        <tr><th class="wort" lang="de">absteigend</th><td>groß → klein. Bei Text: Z bis A.</td></tr>
+        <tr><th class="wort" lang="de">aufsteigend</th><td>von klein nach groß: Die kleinste Zahl steht oben in der Liste. Bei Text: A bis Z.</td></tr>
+        <tr><th class="wort" lang="de">absteigend</th><td>von groß nach klein: Die größte Zahl steht oben in der Liste. Bei Text: Z bis A.</td></tr>
         <tr><th class="wort" lang="de">der Sortierschlüssel</th><td>die Spalte, nach der Calc sortiert. Schlüssel 2 zählt nur, wenn Schlüssel 1 gleich ist.</td></tr>
         <tr><th class="wort" lang="de">filtern</th><td>nur die Zeilen zeigen, die du brauchst. Die anderen werden versteckt.</td></tr>
         <tr><th class="wort" lang="de">der AutoFilter</th><td>kleine Pfeile in der Überschrift. Damit setzt du Häkchen: Was soll man sehen?</td></tr>
-        <tr><th class="wort" lang="de">der Standardfilter</th><td>Filter mit Bedingung, z. B. Runden &gt;= 20. Er kann auch zwei Bedingungen.</td></tr>
+        <tr><th class="wort" lang="de">der Standardfilter</th><td>Filter mit einem Vergleich, z. B. Runden &gt;= 24. Er kann auch zwei Bedingungen auf einmal prüfen.</td></tr>
         <tr><th class="wort" lang="de">die Bedingung</th><td>das, was stimmen muss: Feldname, Vergleich und Wert</td></tr>
         <tr><th class="wort" lang="de">versteckt</th><td>nicht zu sehen, aber noch da – nicht gelöscht</td></tr>
         <tr><th class="wort" lang="de">der Datensatz</th><td>eine Zeile in der Liste, z. B. alles über eine Läuferin</td></tr>
@@ -99,13 +105,13 @@
   <!-- 1 · Einstieg mit Vorhersage -->
   <section class="card" id="problem" data-tab="Start" data-wait>
     <h2><span class="step-no">1</span> Wer ist am weitesten gelaufen? <span class="chip">3 Min</span></h2>
-    <p class="lead">🏃 Die 9. Klassen sind für die Schule gelaufen. Lea aus der SMV hat die Liste. Tom hilft ihr: Er markiert <strong>nur die Spalte D</strong> und klickt <strong>Daten → Absteigend sortieren</strong>. Calc fragt nach – Tom klickt „Aktuelle Auswahl“.</p>
+    <p class="lead">🏃 Die 9. Klassen sind beim Sponsorenlauf gelaufen, für Geld in ihre Klassenkassen. Lea aus der Schülermitverantwortung (SMV) hat die Liste. Tom soll sie nach den Runden ordnen. Er markiert <strong>nur die Spalte D</strong> und klickt <strong>Daten → Absteigend sortieren</strong>. Calc fragt: „Erweiterte Auswahl“ oder „Aktuelle Auswahl“? Tom klickt „Aktuelle Auswahl“.</p>
     <div id="calc1"></div>
-    <p><strong>Überleg:</strong> Was passiert?</p>
+    <p><strong>Überleg:</strong> Was ist danach mit der Liste?</p>
     <div class="choices" id="predict">
-      <button type="button" class="choice" data-v="ok">Alles richtig – die meisten Runden stehen oben.</button>
+      <button type="button" class="choice" data-v="ok">Alles passt: Oben steht, wer am meisten gelaufen ist.</button>
       <button type="button" class="choice" data-v="kaputt">Die Runden passen nicht mehr zu den Namen.</button>
-      <button type="button" class="choice" data-v="nix">Calc sortiert gar nicht.</button>
+      <button type="button" class="choice" data-v="nix">Nichts ändert sich. Calc sortiert nicht.</button>
     </div>
     <p class="fb" id="fb1" aria-live="polite"></p>
     <p class="note">🏁 Heute lernst du, wie du lange Listen richtig sortierst und nur das zeigst, was du brauchst. Nach den Aufgaben in Calc wartet ein Minispiel auf dich.</p>
@@ -131,9 +137,9 @@
           <tr><td>die größte Zahl oben – oder Namen von Z bis A</td><td>eine Zelle in der Spalte → <strong>Daten → Absteigend sortieren</strong></td></tr>
           <tr><td>nach zwei Spalten sortieren</td><td><strong>Daten → Sortieren …</strong> → Sortierschlüssel 1, Sortierschlüssel 2</td></tr>
           <tr><td>nur bestimmte Zeilen sehen</td><td><strong>Daten → AutoFilter</strong> → Pfeil → Häkchen setzen → OK</td></tr>
-          <tr><td>mit einem Vergleich filtern, z. B. mindestens 20 Runden</td><td><strong>Daten → Weitere Filter → Standardfilter …</strong> → Feldname Runden · Bedingung &gt;= · Wert 20</td></tr>
+          <tr><td>mit einem Vergleich filtern, z. B. mindestens 24 Runden</td><td><strong>Daten → Weitere Filter → Standardfilter …</strong> → Feldname Runden · Bedingung &gt;= · Wert 24<br>Für „höchstens 24“ nimmst du &lt;=.</td></tr>
           <tr><td>zwei Bedingungen auf einmal</td><td>im Standardfilter in der zweiten Zeile: Operator <strong>UND</strong> (beide müssen stimmen) oder <strong>ODER</strong> (eine reicht)</td></tr>
-          <tr><td>den Filter ausmachen</td><td>noch einmal <strong>Daten → AutoFilter</strong> – oder <strong>Daten → Weitere Filter → Filter zurücksetzen</strong></td></tr>
+          <tr><td>den Filter ausmachen</td><td>AutoFilter: noch einmal <strong>Daten → AutoFilter</strong><br>Standardfilter: <strong>Daten → Weitere Filter → Filter zurücksetzen</strong></td></tr>
           <tr><td>die alte Reihenfolge zurück</td><td>gleich danach: <kbd>Strg</kbd>+<kbd>Z</kbd>. Später: nach der Spalte Nr aufsteigend sortieren.</td></tr>
         </tbody>
       </table>
@@ -146,18 +152,18 @@
           <tr><td>nur eine Spalte markierst und sortierst</td><td>Calc fragt nach. Bei „Aktuelle Auswahl“ ✘ passen die Zeilen nicht mehr zusammen.</td><td>nur eine Zelle anklicken – oder „Erweiterte Auswahl“</td></tr>
           <tr><td>eine leere Zeile in der Liste hast</td><td>✘ Calc sortiert nur bis zur leeren Zeile. Der Rest bleibt unten stehen.</td><td>leere Zeilen löschen – eine <a href="05-datenliste.html">saubere Liste</a></td></tr>
           <tr><td>die Summe direkt unter die Liste schreibst</td><td>✘ Die Summe wird mitsortiert. Bei Absteigend rutscht sie nach oben und zeigt #BEZUG!</td><td>eine leere Zeile zwischen Liste und Summe</td></tr>
-          <tr><td>eine Zahl als Text tippst (sie steht links)</td><td>✘ Sie steht beim Sortieren hinter allen Zahlen, ganz unten.</td><td>eine echte Zahl – sie steht rechts in der Zelle</td></tr>
-          <tr><td>„mindestens 20“ mit &gt; filterst</td><td>✘ Wer genau 20 hat, fehlt.</td><td>&gt;= 20</td></tr>
-          <tr><td>mit dem AutoFilter für einen Seriendruck filterst</td><td>✘ Writer sieht auch die versteckten Zeilen – und schreibt allen einen Brief.</td><td>Standardfilter mit „Ergebnisse ausgeben nach“ in ein eigenes Blatt</td></tr>
+          <tr><td>eine Zahl als Text tippst (sie steht links)</td><td>✘ Calc sortiert sie nicht bei den Zahlen ein. Aufsteigend steht sie ganz unten, absteigend ganz oben.</td><td>eine echte Zahl – sie steht rechts in der Zelle</td></tr>
+          <tr><td>„mindestens 24“ mit &gt; filterst</td><td>✘ Wer genau 24 hat, fehlt.</td><td>&gt;= 24</td></tr>
+          <tr><td>mit dem AutoFilter für einen Seriendruck filterst</td><td>✘ Writer sieht auch die versteckten Zeilen – und schreibt allen einen Brief.</td><td>Standardfilter mit „Ergebnisse kopieren nach“ in ein eigenes Blatt</td></tr>
         </tbody>
       </table>
     </div>
     <div class="wissen" id="gut-zu-wissen">
       <h3 class="sub">💡 Gut zu wissen</h3>
       <ul>
-        <li>Unten links in der Statusleiste zeigt Calc, wie viele Zeilen übrig sind, z. B. „9 von 30 Datensätze gefunden“.</li>
+        <li>Unten links in der Statusleiste zeigt Calc, wie viele Zeilen übrig sind, z. B. „2 von 8 Datensätze gefunden“.</li>
         <li>Am Pfeil siehst du, wo gefiltert ist: Er sieht anders aus als die anderen Pfeile.</li>
-        <li>Der Pfeil kann mehr: Oben im Menü stehen „Aufsteigend sortieren“ und „Absteigend sortieren“. „Höchste 10“ zeigt die zehn größten Zahlen.</li>
+        <li>Der Pfeil kann mehr: Oben stehen dort „Aufsteigend sortieren“ und „Absteigend sortieren“. Unter „Nach Bedingung filtern“ gibt es „Höchste 10“: Das zeigt die zehn größten Zahlen.</li>
         <li>Eine Spalte <strong>Nr</strong> mit einer laufenden Nummer ist praktisch: Nach Nr aufsteigend sortiert, ist die alte Reihenfolge wieder da.</li>
         <li>Das kennst du aus dem Online-Shop: sortieren nach Preis, filtern nach Größe.</li>
         <li>Für den Seriendruck brauchst du die Auswahl in einem eigenen Blatt. Wie es in Writer weitergeht, zeigt der WiK-Kurs: <a href="https://it.herrseibert.de/kommunikation/seriendruck/04-auswaehlen-sortieren.html">Seriendruck · Auswählen, Sortieren, Etiketten ↗</a></li>
@@ -165,18 +171,15 @@
     </div>
   </section>
 
-  <!-- 4 · Training -->
-  <section class="card" id="training" data-tab="Training" data-wait>
-    <h2><span class="step-no">4</span> Training <span class="chip">10 Min</span></h2>
-    <h3 class="sub">Teil 1: Das Sortier-Labor</h3>
-    <p class="lead">💪 Lea braucht die Liste fünfmal anders. Klick eine Zelle an und nimm die Knöpfe unter der Tabelle.</p>
+  <!-- 4 · Jetzt du: Sortier-Labor -->
+  <section class="card" id="jetzt" data-tab="Jetzt du" data-wait>
+    <h2><span class="step-no">4</span> Jetzt du: das Sortier-Labor <span class="chip">8 Min</span></h2>
+    <p class="lead">✍ Sechs Wünsche für Leas Liste. Klick in die Tabelle und nimm die Knöpfe darunter. Sie heißen wie im Menü <strong>Daten</strong>.</p>
     <ol class="fragen" id="tasks2"></ol>
-    <div class="lab-zeile lab-filter" id="labFilter" hidden><span>▾ Pfeil bei Klasse:</span>
-      <select id="filter2" aria-label="AutoFilter Klasse"><option value="">Alle</option><option>9a</option><option>9b</option><option>9c</option></select>
-    </div>
     <div id="calc2"></div>
+    <p class="lab-status" id="labStatus" hidden></p>
     <div class="lab-dlg" id="labDlg" hidden>
-      <strong>Sortieren …</strong>
+      <strong>Sortierung</strong>
       <div class="lab-zeile"><span>Sortierschlüssel 1</span>
         <select id="k1" aria-label="Sortierschlüssel 1"><option value="A">Nr</option><option value="B">Name</option><option value="C">Klasse</option><option value="D">Runden</option></select>
         <select id="d1" aria-label="Richtung 1"><option value="1">Aufsteigend</option><option value="-1">Absteigend</option></select>
@@ -185,30 +188,47 @@
         <select id="k2" aria-label="Sortierschlüssel 2"><option value="">- undefiniert -</option><option value="A">Nr</option><option value="B">Name</option><option value="C">Klasse</option><option value="D">Runden</option></select>
         <select id="d2" aria-label="Richtung 2"><option value="1">Aufsteigend</option><option value="-1">Absteigend</option></select>
       </div>
-      <div class="btn-row"><button type="button" class="btn" id="dlgOk">OK</button><button type="button" class="btn secondary" id="dlgAb">Abbrechen</button></div>
+      <div class="btn-row"><button type="button" class="btn" id="dlgOk">OK</button><button type="button" class="btn secondary" data-zu>Abbrechen</button></div>
+    </div>
+    <div class="lab-dlg" id="labAuto" hidden>
+      <strong id="autoTitel"></strong>
+      <div class="liste" id="autoListe"></div>
+      <div class="btn-row"><button type="button" class="btn" id="autoOk">OK</button><button type="button" class="btn secondary" data-zu>Abbrechen</button></div>
+    </div>
+    <div class="lab-dlg" id="labStd" hidden>
+      <strong>Standardfilter</strong>
+      <div class="lab-zeile">
+        <label>Feldname <select id="sFeld"><option value="">- keiner -</option><option value="A">Nr</option><option value="B">Name</option><option value="C">Klasse</option><option value="D">Runden</option></select></label>
+        <label>Bedingung <select id="sOp"><option>=</option><option>&lt;</option><option>&gt;</option><option>&lt;=</option><option>&gt;=</option><option>&lt;&gt;</option></select></label>
+        <label>Wert <input type="text" id="sWert" autocomplete="off"></label>
+      </div>
+      <div class="btn-row"><button type="button" class="btn" id="stdOk">OK</button><button type="button" class="btn secondary" data-zu>Abbrechen</button></div>
     </div>
     <p class="fb" id="fb2" aria-live="polite"></p>
-    <div id="teil2" hidden>
-      <h3 class="sub">Teil 2: Welches Werkzeug?</h3>
-      <p class="lead">📋 Alle wollen etwas von Leas Liste. Was nimmt Lea in Calc?</p>
-      <div id="werkzeug"></div>
-      <p class="fb" id="fb3" aria-live="polite"></p>
-    </div>
+    <div class="choices" id="werIst" hidden><button type="button" class="choice" data-n="Fatma">Fatma</button><button type="button" class="choice" data-n="Chiara">Chiara</button><button type="button" class="choice" data-n="Ida">Ida</button></div>
   </section>
 
-  <!-- 5 · Kurz-Check -->
+  <!-- 5 · Training: Welches Werkzeug? -->
+  <section class="card" id="training" data-tab="Training" data-wait>
+    <h2><span class="step-no">5</span> Training: Welches Werkzeug? <span class="chip">4 Min</span></h2>
+    <p class="lead">💪 Alle wollen etwas von Leas Liste. Was nimmt Lea in Calc?</p>
+    <div id="werkzeug"></div>
+    <p class="fb" id="fb3" aria-live="polite"></p>
+  </section>
+
+  <!-- 6 · Kurz-Check -->
   <section class="card" id="check" data-tab="Kurz-Check" data-wait>
-    <h2><span class="step-no">5</span> Kurz-Check <span class="chip">3 Min</span></h2>
+    <h2><span class="step-no">6</span> Kurz-Check <span class="chip">3 Min</span></h2>
     <p class="lead">Vier Fragen. Hast du es verstanden? Dann geht es in Calc weiter.</p>
     <div id="quiz"></div>
   </section>
 
   </div>
 
-  <!-- 6 · In Calc -->
+  <!-- 7 · In Calc -->
   <section class="card calc-block" id="ueben">
-    <h2><span class="step-no">6</span> Jetzt in LibreOffice Calc <span class="chip">40 Min</span></h2>
-    <p class="lead">Jede Aufgabe ist eine eigene Datei mit der Liste vom Sponsorenlauf: 30 Läufer. Oben stehen die Fragen, darunter die Liste. Oben in der Datei steht <strong>✔ FERTIG!</strong>, wenn alles stimmt. Zeig es deiner Lehrkraft.</p>
+    <h2><span class="step-no">7</span> Jetzt in LibreOffice Calc <span class="chip">40 Min</span></h2>
+    <p class="lead">Jede Aufgabe ist eine eigene Datei mit einer neuen, längeren Liste vom Sponsorenlauf: 30 Läufer. Oben stehen die Fragen, darunter die Liste. Ganz oben erscheint <strong>✔ FERTIG!</strong>, wenn alles stimmt. Zeig es deiner Lehrkraft.</p>
     <h3 class="sub">🎬 So geht es in Calc</h3>
     <figure class="video">
       <video controls playsinline muted preload="metadata" src="../videos/w14-sortieren-filtern.mp4"></video>
@@ -261,7 +281,7 @@
       <div class="dl frei">
         <a href="../downloads/w14-sortieren-filtern-expedition.ods" download>
           <span class="ico" aria-hidden="true">ODS</span>
-          <span><strong>★ Expedition · Urkunden für den Seriendruck</strong><small>w14-sortieren-filtern-expedition.ods · neu: Ergebnisse ausgeben nach</small></span>
+          <span><strong>★ Expedition · Urkunden für den Seriendruck</strong><small>w14-sortieren-filtern-expedition.ods · neu: Ergebnisse kopieren nach</small></span>
         </a>
         <a class="sol" href="../downloads/w14-sortieren-filtern-expedition-LOESUNG.ods" download>
           <span class="ico" aria-hidden="true">ODS</span>
@@ -286,8 +306,8 @@
       <li>Nie nur eine Spalte sortieren. Fragt Calc nach: <strong>„Erweiterte Auswahl“</strong>.</li>
       <li>Nach zwei Spalten: <strong>Daten → Sortieren …</strong> → Sortierschlüssel 1 und 2.</li>
       <li>Filtern: <strong>Daten → AutoFilter</strong> → Pfeil in der Überschrift → Häkchen setzen.</li>
-      <li>Gefilterte Zeilen sind nur versteckt. Filter aus: noch einmal <strong>Daten → AutoFilter</strong>.</li>
-      <li>Mit Vergleich oder zwei Bedingungen: <strong>Daten → Weitere Filter → Standardfilter …</strong></li>
+      <li>Die anderen Zeilen sind nur versteckt. Filter aus: noch einmal <strong>Daten → AutoFilter</strong>.</li>
+      <li>Mit Vergleich oder zwei Bedingungen: <strong>Daten → Weitere Filter → Standardfilter …</strong> Filter aus: <strong>Daten → Weitere Filter → Filter zurücksetzen</strong>.</li>
     </ul>
     <div class="btn-row"><button class="btn secondary" type="button" onclick="window.print()">🖨 Merke drucken</button></div>
   </section>
@@ -355,7 +375,7 @@ document.addEventListener("DOMContentLoaded", () => {
   let box = null;
   const auf = (h, rows) => schreib(h.c, rows);
   const pfeile = (h, an, aktiv) => ["A1", "B1", "C1", "D1"].forEach((a) => { h.c.tds[a].classList.toggle("af", an); h.c.tds[a].classList.toggle("an", an && a === aktiv); });
-  const zeig = (h, klasse) => { for (let r = 2; r <= 9; r++) zeile(h.c, r).classList.toggle("weg", !!klasse && h.c.get("C" + r) !== klasse); };
+  const zeig = (h, passt) => { for (let r = 2; r <= 9; r++) zeile(h.c, r).classList.toggle("weg", !!passt && !passt(r)); };
   const NACH_RUNDEN = sortiert(LISTE, [[3, -1]]);
   const NACH_KLASSE = sortiert(LISTE, [[2, 1], [3, -1]]);
   const flashAlle = (h) => h.flash(Array.from({ length: 8 }, (_, i) => COLS.map((col) => col + (i + 2))).flat());
@@ -364,7 +384,7 @@ document.addEventListener("DOMContentLoaded", () => {
     intro: "Lea ordnet die Liste vom Sponsorenlauf. Klick auf Start.",
     steps: [
       { say: "Die Liste ist nach der Startnummer <strong>Nr</strong> geordnet. Lea will die meisten Runden oben.",
-        run: async (h) => { box = animEl.querySelector(".anim-calc"); zu(box); h.mark(["D2", "D3", "D4", "D5", "D6", "D7", "D8", "D9"]); await h.wait(300); } },
+        run: async (h) => { box = animEl.querySelector(".anim-calc"); zu(box); h.mark(["A1", "D1"]); await h.wait(300); } },
       { say: "Sie klickt <strong>eine</strong> Zelle in der Spalte Runden an. D2 reicht – Calc findet die ganze Liste selbst.",
         run: async (h) => { h.select("D2"); h.flash(["D2"]); await h.wait(400); } },
       { say: "Menü <strong>Daten → Absteigend sortieren</strong> …", knopf: "Klick ▶",
@@ -373,157 +393,222 @@ document.addEventListener("DOMContentLoaded", () => {
         run: async (h) => { zu(box); await h.wait(300); auf(h, NACH_RUNDEN); flashAlle(h); h.select("D2"); } },
       { say: "Jetzt für die Klassenleitungen: erst nach Klasse – und in jeder Klasse die meisten Runden oben. Das geht mit <strong>Daten → Sortieren …</strong>", knopf: "OK ▶",
         run: async (h) => { await h.wait(300);
-          fenster(box, "Sortieren", '<div><strong>Sortierschlüssel 1</strong><span class="feld wahl">Klasse</span> ◉ Aufsteigend ○ Absteigend</div>' +
+          fenster(box, "Sortierung", '<div><strong>Sortierschlüssel 1</strong><span class="feld wahl">Klasse</span> ◉ Aufsteigend ○ Absteigend</div>' +
             '<div><strong>Sortierschlüssel 2</strong><span class="feld wahl">Runden</span> ○ Aufsteigend ◉ Absteigend</div>'); } },
-      { say: "Erst alle 9a, dann 9b, dann 9c. In jeder Klasse steht der Beste oben. <strong>Sortierschlüssel 2</strong> zählt nur, wenn Schlüssel 1 gleich ist – also innerhalb einer Klasse.",
+      { say: "Erst alle 9a, dann 9b, dann 9c. In jeder Klasse stehen die meisten Runden oben. <strong>Sortierschlüssel 2</strong> zählt nur, wenn Schlüssel 1 gleich ist – also innerhalb einer Klasse.",
         run: async (h) => { zu(box); await h.wait(300); auf(h, NACH_KLASSE); flashAlle(h); await h.wait(500); h.mark(["B2", "B5", "B7"]); } },
       { say: "Frau Kaya will nur ihre 9b sehen. <strong>Daten → AutoFilter</strong>: In jeder Überschrift erscheint ein Pfeil.",
         run: async (h) => { await h.wait(300); pfeile(h, true, ""); h.flash(["A1", "B1", "C1", "D1"]); } },
       { say: "Pfeil bei Klasse → Häkchen nur bei <strong>9b</strong> → OK.", knopf: "OK ▶",
         run: async (h) => { await h.wait(300); h.select("C1");
-          fenster(box, "Klasse ▾", '<div class="cb aus">☐ 9a</div><div class="cb neu">☑ 9b</div><div class="cb aus">☐ 9c</div>'); } },
+          fenster(box, "Klasse ▾", '<div class="cb aus">☐ Alle</div><div class="cb aus">☐ 9a</div><div class="cb neu">☑ 9b</div><div class="cb aus">☐ 9c</div>'); } },
       { say: "Nur noch die 9b. Schau auf die Zeilennummern links: 2, 3, 4, 7, 8, 9 fehlen. Die Zeilen sind <strong>versteckt</strong> – nicht gelöscht.",
-        run: async (h) => { zu(box); await h.wait(300); zeig(h, "9b"); pfeile(h, true, "C1"); } },
+        run: async (h) => { zu(box); await h.wait(300); zeig(h, (r) => h.c.get("C" + r) === "9b"); pfeile(h, true, "C1"); } },
       { say: "Filter aus: noch einmal <strong>Daten → AutoFilter</strong>. Die Pfeile sind weg, alle Zeilen sind wieder da.",
-        run: async (h) => { await h.wait(400); zeig(h, ""); pfeile(h, false, ""); flashAlle(h); } },
-      { say: "Und die alte Reihenfolge? Eine Zelle in <strong>Nr</strong> anklicken → <strong>Aufsteigend sortieren</strong>. Darum hat die Liste eine Nummer. 🎉",
-        run: async (h) => { h.select("A2"); await h.wait(500); auf(h, LISTE); flashAlle(h); } },
+        run: async (h) => { await h.wait(400); zeig(h, null); pfeile(h, false, ""); flashAlle(h); } },
+      { say: "Ein T-Shirt bekommen alle mit <strong>mindestens 24</strong> Runden. Für so einen Vergleich gibt es den Standardfilter: <strong>Daten → Weitere Filter → Standardfilter …</strong>", knopf: "OK ▶",
+        run: async (h) => { await h.wait(300); h.select("D2");
+          fenster(box, "Standardfilter", '<div>Feldname <span class="feld wahl">Runden</span></div><div>Bedingung <span class="feld wahl">&gt;=</span></div><div>Wert <span class="feld wahl">24</span></div>'); } },
+      { say: "Vier bekommen ein T-Shirt. Auch Hamza mit genau 24 Runden ist dabei. Dafür sorgt das <strong>=</strong> in &gt;=.",
+        run: async (h) => { zu(box); await h.wait(300); zeig(h, (r) => h.c.get("D" + r) >= 24); h.mark(["D8"]); } },
+      { say: "Zum Schluss alles wie am Anfang: <strong>Daten → Weitere Filter → Filter zurücksetzen</strong>. Dann eine Zelle in <strong>Nr</strong> anklicken → <strong>Aufsteigend sortieren</strong>. Darum hat jede Zeile eine Nummer. 🎉",
+        run: async (h) => { zeig(h, null); await h.wait(600); h.select("A2"); await h.wait(500); auf(h, LISTE); flashAlle(h); } },
     ],
     onDone: () => Register.done("erklaerung"),
   });
 
-  /* ---------- 4 · Training, Teil 1: Das Sortier-Labor ---------- */
+  /* ---------- 4 · Jetzt du: das Sortier-Labor ----------
+     Nachgemessen an LibreOffice 24.2: Sortieren ordnet auch die versteckten Zeilen und der Filter bleibt. Zweimal sortieren ist stabil.
+     AutoFilter-Pfeile an lassen einen Standardfilter stehen, Pfeile aus heben jeden Filter auf. */
   const LAB = LISTE.concat([[9, "Lina", "9a", 26], [10, "Ida", "9b", 22], [11, "Jonas", "9a", 9], [12, "Kerem", "9c", 29]]);
-  const NL = LAB.length;
-  const fb2 = document.getElementById("fb2"), list = document.getElementById("tasks2"), sel = document.getElementById("filter2");
-  const labFilter = document.getElementById("labFilter"), dlg = document.getElementById("labDlg");
-  let af = false, t = 0, gewaehlt = false, teil1 = false;
+  const NL = LAB.length, $ = (id) => document.getElementById(id);
+  const fb2 = $("fb2"), list = $("tasks2"), status = $("labStatus");
+  const FENSTER = ["labDlg", "labAuto", "labStd"].map($);
+  let af = false, t = 0, gewaehlt = false, haken = {}, std = null, autoSp = "C";
   const gleich = (rows, keys) => JSON.stringify(rows) === JSON.stringify(sortiert(rows, keys));
+  const passt = (r) => COLS.every((col, j) => !haken[col] || haken[col].includes(String(r[j]))) && (!std || std.test(r));
+  const gefiltert = () => !!std || Object.keys(haken).length > 0;
+  const zeigt = (wer) => { const da = lies(c2, NL).filter(passt).map((r) => r[0]).sort(); return JSON.stringify(da) === JSON.stringify(LAB.filter(wer).map((r) => r[0]).sort()); };
+  const nur9b = () => zeigt((r) => r[2] === "9b"), ab22 = () => zeigt((r) => r[3] >= 22);
   const TASKS = [
-    { q: "Die meisten Runden oben – für die Urkunden.", ok: (r) => gleich(r, [[3, -1]]) && !sel.value },
-    { q: "Für die Mappe: Namen von A bis Z.", ok: (r) => gleich(r, [[1, 1]]) && !sel.value },
-    { q: "Frau Kaya will nur ihre <strong>9b</strong> sehen. Wer ist dort die meisten Runden gelaufen?", ok: () => af && sel.value === "9b" && gewaehlt },
-    { q: "Filter aus. Dann: erst nach Klasse, 9a ganz oben – und in jeder Klasse die meisten Runden oben.", ok: (r) => gleich(r, [[2, 1], [3, -1]]) && !sel.value },
-    { q: "Alles wieder wie am Anfang: nach Nr aufsteigend.", ok: (r) => gleich(r, [[0, 1]]) && !sel.value },
+    { q: "Die meisten Runden sollen oben stehen.", ok: (r) => gleich(r, [[3, -1]]) && !gefiltert() },
+    { q: "Die Namen sollen von A bis Z gehen.", ok: (r) => gleich(r, [[1, 1]]) && !gefiltert() },
+    { q: "Frau Kaya will nur ihre <strong>9b</strong> sehen. Wer ist dort die meisten Runden gelaufen?", ok: () => nur9b() && gewaehlt },
+    { q: "Alle sollen wieder da sein. Oben steht die 9a, dann kommen die 9b und die 9c. In jeder Klasse stehen die meisten Runden oben.", ok: (r) => gleich(r, [[2, 1], [3, -1]]) && !gefiltert() },
+    { q: "Eine Medaille bekommen alle mit <strong>mindestens 22 Runden</strong>. Zeig nur diese Zeilen.", ok: () => ab22() },
+    { q: "Alle Zeilen sollen wieder da sein, nach Nr geordnet.", ok: (r) => gleich(r, [[0, 1]]) && !gefiltert() },
   ];
   const paint = () => {
-    list.innerHTML = TASKS.map((x, i) => `<li class="${i < t ? "ok" : ""}"><span class="fr-st">${i < t ? "✔" : i === t ? "▶" : "○"}</span> <span class="t">${T(x.q)}</span>` +
-      (i === 2 && t === 2 && af && sel.value === "9b" ? '<div class="choices" style="margin:6px 0 0">' + ["Fatma", "Chiara", "Ida"].map((n) => `<button type="button" class="choice" data-n="${n}">${n}</button>`).join("") + "</div>" : "") + "</li>").join("");
+    $("werIst").hidden = !(t === 2 && nur9b());
+    list.innerHTML = TASKS.map((x, i) => `<li class="${i < t ? "ok" : ""}"><span class="fr-st">${i < t ? "✔" : i === t ? "▶" : "○"}</span> ${i + 1}. <span class="t">${T(x.q)}</span>` + "</li>").join("");
   };
-  const c2 = new MiniCalc(document.getElementById("calc2"), {
-    cols: 4, rows: NL + 1, editable: [], cells: zellen(LAB), styles: HEAD, select: "D2",
+  const schliess = () => FENSTER.forEach((d) => { d.hidden = true; });
+  const oeffne = (d) => { schliess(); d.hidden = false; d.scrollIntoView({ behavior: "smooth", block: "nearest" }); };
+  const von = (c) => { t = 0; gewaehlt = false; af = false; haken = {}; std = null; schliess(); schreib(c, LAB); filtern(); paint(); fb2.className = "fb"; };
+  const c2 = new MiniCalc($("calc2"), {
+    cols: 4, rows: NL + 1, editable: [], cells: zellen(LAB), styles: HEAD, select: "A2",
     actions: [
-      { label: "↑ Aufsteigend sortieren", onClick: (c) => knopf(c, 1) },
-      { label: "↓ Absteigend sortieren", onClick: (c) => knopf(c, -1) },
-      { label: "Sortieren …", secondary: true, onClick: () => { dlg.hidden = false; } },
-      { label: "AutoFilter", secondary: true, onClick: () => { af = !af; if (!af) sel.value = ""; labFilter.hidden = !af; filtern(); pruef("af"); } },
-      { label: "↺ Zurücksetzen", secondary: true, onClick: (c) => { t = 0; gewaehlt = false; af = false; sel.value = ""; labFilter.hidden = true; dlg.hidden = true; schreib(c, LAB); filtern(); paint(); fb2.className = "fb"; } },
+      { label: "Aufsteigend sortieren", secondary: true, onClick: (c) => knopf(c, 1) },
+      { label: "Absteigend sortieren", secondary: true, onClick: (c) => knopf(c, -1) },
+      { label: "Sortieren …", secondary: true, onClick: () => oeffne(FENSTER[0]) },
+      { label: "AutoFilter", secondary: true, onClick: () => { schliess(); af = !af; if (!af) { haken = {}; std = null; } filtern(); pruef("af"); } },
+      { label: "Standardfilter …", secondary: true, onClick: () => oeffne(FENSTER[2]) },
+      { label: "Filter zurücksetzen", secondary: true, onClick: () => { schliess(); haken = {}; std = null; filtern(); pruef("weg"); } },
+      { label: "↺ Von vorn", secondary: true, onClick: von },
     ],
   });
   const filtern = () => {
-    for (let r = 2; r <= NL + 1; r++) zeile(c2, r).classList.toggle("weg", !!sel.value && c2.get("C" + r) !== sel.value);
-    ["A1", "B1", "C1", "D1"].forEach((a) => { c2.tds[a].classList.toggle("af", af); c2.tds[a].classList.toggle("an", af && a === "C1" && !!sel.value); });
+    const rows = lies(c2, NL); let n = 0;
+    rows.forEach((r, i) => { const da = passt(r); n += da; zeile(c2, i + 2).classList.toggle("weg", !da); });
+    COLS.forEach((col) => { const k = c2.tds[col + "1"].classList; k.toggle("af", af); k.toggle("an", af && (!!haken[col] || (!!std && std.col === col))); });
+    status.hidden = !gefiltert();
+    status.textContent = `${n} von ${NL} Datensätze gefunden`;
   };
-  const sortier = (keys) => { schreib(c2, sortiert(lies(c2, NL), keys)); filtern(); };
+  const sortier = (keys) => { schliess(); schreib(c2, sortiert(lies(c2, NL), keys)); filtern(); };
   function knopf(c, d) {
-    const col = (c.sel || "D2").replace(/[0-9]/g, "");
+    const col = (c.sel || "A2").replace(/[0-9]/g, "");
     sortier([[COLS.indexOf(col), d]]);
     pruef("sort", col, d);
   }
-  document.getElementById("dlgOk").addEventListener("click", () => {
-    const keys = [[COLS.indexOf(document.getElementById("k1").value), Number(document.getElementById("d1").value)]];
-    const k2 = document.getElementById("k2").value;
-    if (k2) keys.push([COLS.indexOf(k2), Number(document.getElementById("d2").value)]);
-    dlg.hidden = true;
+  FENSTER.forEach((d) => d.querySelector("[data-zu]").addEventListener("click", schliess));
+  $("dlgOk").addEventListener("click", () => {
+    const keys = [[COLS.indexOf($("k1").value), Number($("d1").value)]], k2 = $("k2").value;
+    if (k2) keys.push([COLS.indexOf(k2), Number($("d2").value)]);
     sortier(keys);
     pruef("dlg", null, null, keys);
   });
-  document.getElementById("dlgAb").addEventListener("click", () => { dlg.hidden = true; });
-  sel.addEventListener("change", () => { filtern(); pruef("filter"); });
-  list.addEventListener("click", (ev) => {
+  /* AutoFilter: Klick auf den Pfeil in der Überschrift öffnet die Liste mit Häkchen */
+  $("calc2").addEventListener("click", (ev) => {
+    const td = ev.target.closest("td.af");
+    if (!td || td.getBoundingClientRect().right - ev.clientX > 30) return;
+    autoSp = td.dataset.a[0];
+    const j = COLS.indexOf(autoSp), werte = [...new Set(LAB.map((r) => r[j]))].sort(vergleich).map(String), an = haken[autoSp] || werte;
+    $("autoTitel").textContent = KOPF[autoSp + "1"] + " ▾";
+    $("autoListe").innerHTML = `<label><input type="checkbox" data-alle> Alle</label>` + werte.map((w) => `<label><input type="checkbox" value="${w}"${an.includes(w) ? " checked" : ""}> ${w}</label>`).join("");
+    haekchen();
+    oeffne(FENSTER[1]);
+  });
+  const kaestchen = () => [...$("autoListe").querySelectorAll("input[value]")];
+  const haekchen = () => { const k = kaestchen(), n = k.filter((x) => x.checked).length, alle = $("autoListe").querySelector("[data-alle]"); alle.checked = n === k.length; alle.indeterminate = n > 0 && n < k.length; $("autoOk").disabled = !n; };
+  $("autoListe").addEventListener("change", (ev) => { if (ev.target.matches("[data-alle]")) kaestchen().forEach((x) => { x.checked = ev.target.checked; }); haekchen(); });
+  $("autoOk").addEventListener("click", () => {
+    const k = kaestchen(), an = k.filter((x) => x.checked).map((x) => x.value);
+    if (an.length === k.length) delete haken[autoSp]; else haken[autoSp] = an;
+    std = null; schliess(); filtern(); pruef("filter");
+  });
+  /* Standardfilter: eine Bedingung */
+  $("labStd").addEventListener("input", () => { fb2.className = "fb"; });
+  const OPS = { "=": (v) => v === 0, "<": (v) => v < 0, ">": (v) => v > 0, "<=": (v) => v <= 0, ">=": (v) => v >= 0, "<>": (v) => v !== 0 };
+  const stdOk = () => {
+    const col = $("sFeld").value, op = $("sOp").value, w = $("sWert").value.trim();
+    if (!col || !w) { feedback(fb2, T(!col ? "Im Standardfilter fehlt noch der <strong>Feldname</strong>: Nach welcher Spalte willst du filtern?" : "Im Standardfilter fehlt noch der <strong>Wert</strong>."), "hint"); return; }
+    const j = COLS.indexOf(col), zahl = typeof LAB[0][j] === "number", wert = zahl ? Number(w.replace(",", ".")) : w.toLowerCase();
+    haken = {}; std = { col, op, w, test: (r) => (zahl && isNaN(wert) ? op === "<>" : OPS[op](zahl ? r[j] - wert : String(r[j]).toLowerCase().localeCompare(wert, "de"))) };
+    schliess(); filtern(); pruef("std");
+  };
+  $("stdOk").addEventListener("click", stdOk);
+  $("sWert").addEventListener("keydown", (ev) => { if (ev.key === "Enter") { ev.preventDefault(); stdOk(); } });
+  $("werIst").addEventListener("click", (ev) => {
     const b = ev.target.closest(".choice");
     if (!b || t !== 2) return;
     if (b.dataset.n === "Chiara") { gewaehlt = true; pruef("wahl"); }
     else feedback(fb2, T("Schau genau: Wer hat in der 9b die meisten Runden? Vergleich die Zahlen in Spalte D."), "hint");
   });
   const LOB = [
-    "✔ Die meisten Runden oben – und alle Namen passen noch zu ihren Runden.",
+    "✔ Die meisten Runden stehen oben, und alle Namen passen noch zu ihren Runden.",
     "✔ Von A bis Z. Bei Text heißt aufsteigend: nach dem Alphabet.",
-    "✔ Chiara mit 27 Runden. Die anderen Zeilen sind nur versteckt – schau auf die Zeilennummern!",
-    "✔ Erst 9a, dann 9b, dann 9c – und in jeder Klasse der Beste oben.",
-    "✔ Die alte Reihenfolge ist zurück.",
+    "✔ Chiara mit 27 Runden. Die anderen Zeilen sind nur versteckt.",
+    "✔ Erst 9a, dann 9b, dann 9c. In jeder Klasse stehen die meisten Runden oben.",
+    "✔ Sieben bekommen eine Medaille. Auch Ida mit genau 22 Runden ist dabei.",
+    "✔ Alle sind wieder da, in der alten Reihenfolge.",
   ];
+  const erstAus = () => (std ? "Es fehlen noch Zeilen. Mach erst den Filter aus: Klick auf <strong>Filter zurücksetzen</strong>." : "Es fehlen noch Zeilen. Mach erst den Filter aus: Klick noch einmal auf <strong>AutoFilter</strong>.");
   function pruef(was, col, d, keys) {
     const rows = lies(c2, NL);
     if (t < TASKS.length && TASKS[t].ok(rows)) {
       const msg = T(LOB[t]);
       t += 1;
       paint();
-      if (t === TASKS.length) {
-        feedback(fb2, msg + "<br>" + T("🏆 Fünf Wünsche, fünfmal die richtige Ordnung! Weiter mit Teil 2 ↓"), "ok");
-        if (!teil1) { teil1 = true; const t2 = document.getElementById("teil2"); t2.hidden = false; t2.scrollIntoView({ behavior: "smooth", block: "start" }); }
-      } else feedback(fb2, msg + " " + T(`Nächster Wunsch: Nr. ${t + 1}.`), "ok");
+      if (t === TASKS.length) { feedback(fb2, msg + "<br>" + T("🏆 Sechs Wünsche erfüllt!"), "ok"); Register.done("jetzt"); }
+      else feedback(fb2, msg + " " + `<br><strong>${T("Nächster Wunsch")} ${t + 1}:</strong> ` + T(TASKS[t].q), "ok");
       return;
     }
     paint();
-    let tipp = "";
+    let tipp = "", art = "hint";
+    const sort = was === "sort" || was === "dlg";
     if (t === 0 || t === 1) {
-      const ziel = t === 0 ? ["D", -1] : ["B", 1];
-      if (sel.value) tipp = "Mach erst den Filter aus: beim Pfeil „Alle“ wählen.";
-      else if (was === "sort" && col !== ziel[0]) tipp = t === 0 ? "Klick zuerst eine Zelle in Spalte <strong>D</strong> (Runden) an." : "Klick zuerst eine Zelle in Spalte <strong>B</strong> (Name) an.";
-      else if (was === "sort") tipp = t === 0 ? "Aufsteigend: Jetzt stehen die wenigsten Runden oben. Die meisten oben heißt <strong>absteigend</strong>." : "Z bis A ist absteigend. A bis Z heißt <strong>aufsteigend</strong>.";
-      else if (was === "dlg") tipp = "Das geht auch mit Sortieren … – aber schau, welche Spalte und welche Richtung.";
+      const ziel = t === 0 ? "D" : "B";
+      if (gefiltert()) tipp = erstAus();
+      else if (was === "sort" && col !== ziel) tipp = t === 0 ? "Jetzt ist die Liste nach einer anderen Spalte geordnet. Klick zuerst eine Zelle in der Spalte <strong>Runden</strong> an." : "Jetzt ist die Liste nach einer anderen Spalte geordnet. Klick zuerst eine Zelle in der Spalte <strong>Name</strong> an.";
+      else if (was === "sort") tipp = t === 0 ? "Die Spalte stimmt. Aber jetzt stehen die wenigsten Runden oben." : "Die Spalte stimmt. Aber jetzt steht das Z oben.";
+      else if (was === "dlg") tipp = "Schau ins Fenster Sortierung: Stimmen die Spalte und die Richtung?";
+      else if (was === "af") tipp = "Der AutoFilter versteckt Zeilen. Hier sollst du die Liste nur ordnen.";
     } else if (t === 2) {
-      if (!af) tipp = "Erst die Pfeile: Klick auf <strong>AutoFilter</strong>.";
-      else if (sel.value && sel.value !== "9b") tipp = "Beim Pfeil nur <strong>9b</strong> wählen.";
-      else if (sel.value === "9b") { feedback(fb2, T("Nur noch die 9b – die anderen Zeilen sind versteckt. Schau auf die Zeilennummern: Es fehlen welche! Wer ist am meisten gelaufen?"), "info"); return; }
-      else tipp = "Jetzt beim Pfeil (über der Tabelle) <strong>9b</strong> wählen.";
+      if (nur9b()) { tipp = "Nur noch die 9b ist da. Schau links auf die Zeilennummern: Es fehlen welche! Wer ist am meisten gelaufen? Klick unten auf den Namen."; art = "info"; }
+      else if (sort) tipp = "Sortieren ändert nur die Reihenfolge. Die anderen Klassen sind noch da. Nimm einen Filter.";
+      else if (gefiltert()) tipp = "Das ist nicht genau die 9b. Klick noch einmal auf den Pfeil bei <strong>Klasse</strong>: Nur bei 9b soll ein Häkchen sein.";
+      else if (af) { tipp = "In jeder Überschrift ist jetzt ein kleiner Pfeil ▾. Klick auf den Pfeil bei <strong>Klasse</strong> und lass nur das Häkchen bei 9b."; art = "info"; }
+      else tipp = "Der Filter ist aus. Klick auf <strong>AutoFilter</strong>, dann kommen die Pfeile.";
     } else if (t === 3) {
-      if (sel.value) tipp = "Mach erst den Filter aus: beim Pfeil „Alle“ wählen – oder noch einmal auf AutoFilter.";
-      else if (was === "af" || was === "filter") { feedback(fb2, T("Alle Zeilen sind wieder da. Jetzt sortieren: erst Klasse, dann Runden."), "info"); return; }
-      else if (was === "sort" && col === "C" && d === 1) tipp = "Die Klassen stimmen. Aber in jeder Klasse soll der Beste oben stehen – dafür brauchst du <strong>Sortieren …</strong> mit zwei Schlüsseln.";
-      else if (was === "sort") tipp = "Hier reicht ein Knopf nicht. Nimm <strong>Sortieren …</strong>: Schlüssel 1 Klasse, Schlüssel 2 Runden.";
-      else if (was === "dlg" && keys && keys.length < 2) tipp = "Dir fehlt <strong>Sortierschlüssel 2</strong>: Runden, absteigend.";
-      else if (was === "dlg") tipp = "Fast. Schlüssel 1: Klasse <strong>aufsteigend</strong>. Schlüssel 2: Runden <strong>absteigend</strong>.";
+      if (gefiltert()) tipp = erstAus();
+      else if (!sort) { tipp = "Alle Zeilen sind wieder da. Jetzt ordnen: Du brauchst zwei Spalten, erst die Klasse, dann die Runden."; art = "info"; }
+      else if (gleich(rows, [[2, 1]]) && was === "dlg" && keys.length > 1) tipp = "Die Klassen stimmen. Jetzt prüf bei Sortierschlüssel 2 die Spalte und die Richtung.";
+      else if (gleich(rows, [[2, 1]])) tipp = "Die Klassen stimmen. Aber in jeder Klasse sollen die meisten Runden oben stehen. Dafür brauchst du <strong>Sortieren …</strong> mit zwei Schlüsseln.";
+      else if (was === "sort") tipp = "Hier geht es um zwei Spalten. Nimm <strong>Sortieren …</strong> mit Sortierschlüssel 1 und 2.";
+      else if (keys.length < 2) tipp = "Ein Schlüssel reicht nicht. Wonach soll Calc in jeder Klasse ordnen?";
+      else if (keys[0][0] !== 2) tipp = "Die Klassen sind noch gemischt. Welche Spalte gehört zu Sortierschlüssel 1?";
+      else tipp = "Schau ins Fenster Sortierung: Wer soll oben stehen? Prüf bei beiden Schlüsseln die Richtung.";
     } else if (t === 4) {
-      if (sel.value) tipp = "Mach erst den Filter aus: beim Pfeil „Alle“ wählen.";
-      else if (was === "sort" || was === "dlg") tipp = "Eine Zelle in Spalte <strong>A</strong> (Nr) anklicken → <strong>Aufsteigend</strong>.";
+      if (was === "std" && std.col === "D" && std.op === ">" && std.w === "22") tipp = "Fast! Ida hat genau 22 Runden. Siehst du sie noch? „Mindestens 22“ heißt: 22 zählt mit.";
+      else if (was === "std") tipp = "Das sind nicht die Richtigen. Lies den Filter wie einen Satz: Feldname, Bedingung, Wert.";
+      else if (was === "filter" && haken.D) tipp = "Mit Häkchen musst du jede Zahl einzeln suchen. Der <strong>Standardfilter …</strong> kann vergleichen.";
+      else if (was === "filter") tipp = "Hier geht es um die Runden. Der <strong>Standardfilter …</strong> kann Zahlen vergleichen.";
+      else if (sort) tipp = "Sortieren ändert nur die Reihenfolge. Du sollst aber Zeilen verstecken.";
+      else if (was === "af" || was === "weg") tipp = "Für einen Vergleich wie „mindestens“ nimmst du den <strong>Standardfilter …</strong>";
+    } else if (t === 5) {
+      if (gefiltert()) tipp = erstAus();
+      else if (sort) tipp = "Alle Zeilen sind da. Aber die 1 steht noch nicht oben in der Spalte Nr.";
+      else { tipp = "Alle Zeilen sind wieder da. Jetzt fehlt noch die alte Reihenfolge."; art = "info"; }
     }
-    if (tipp) feedback(fb2, T(tipp), "hint");
+    if (tipp) feedback(fb2, T(tipp), art);
   }
   paint();
 
-  /* ---------- 4 · Training, Teil 2: Welches Werkzeug? ---------- */
+  /* ---------- 5 · Training: Welches Werkzeug? ---------- */
   const fb3 = document.getElementById("fb3");
   const WZ = [
-    ["auf", "↑ Aufsteigend sortieren"],
-    ["ab", "↓ Absteigend sortieren"],
-    ["zwei", "⇅ Sortieren … mit zwei Sortierschlüsseln"],
-    ["auto", "▾ AutoFilter mit Häkchen"],
-    ["std", "🔍 Standardfilter … mit Bedingung"],
+    ["auf", "Aufsteigend sortieren"],
+    ["ab", "Absteigend sortieren"],
+    ["zwei", "Sortieren … mit zwei Sortierschlüsseln"],
+    ["auto", "AutoFilter mit Häkchen"],
+    ["std", "Standardfilter … mit einem Vergleich"],
   ];
   const WAS = {
-    auf: "Aufsteigend: die kleinste Zahl oben, Namen von A bis Z.",
-    ab: "Absteigend: die größte Zahl oben.",
-    zwei: "Mit zwei Schlüsseln sortierst du nach zwei Spalten.",
+    auf: "Aufsteigend heißt: die kleinste Zahl oben, Namen von A bis Z.",
+    ab: "Absteigend heißt: die größte Zahl oben, Namen von Z bis A.",
+    zwei: "Mit zwei Schlüsseln ordnest du nach zwei Spalten.",
     auto: "Der AutoFilter zeigt nur die Zeilen, die du anhakst.",
-    std: "Der Standardfilter filtert mit einer Bedingung, z. B. &gt;= 25.",
+    std: "Der Standardfilter zeigt nur die Zeilen, bei denen der Vergleich stimmt.",
   };
   const FAELLE = [
-    { text: "Der Hausmeister: „Wer ist am wenigsten gelaufen? Der soll ganz oben stehen.“", ok: ["auf"] },
-    { text: "Die Schülerzeitung: „Wir drucken die Besten – die meisten Runden zuerst.“", ok: ["ab"] },
-    { text: "Herr Yilmaz: „Jede Klasse für sich – und in jeder Klasse die Namen von A bis Z.“", ok: ["zwei"] },
+    { text: "Herr Yilmaz: „Erst die 9a, dann die 9b, dann die 9c. In jeder Klasse die Namen von A bis Z.“", ok: ["zwei"],
+      extra: { auf: "Damit ordnest du nur nach einer Spalte. Herr Yilmaz will zwei Dinge.", auto: "Der AutoFilter ordnet nicht. Er versteckt Zeilen." } },
+    { text: "Die Schülerzeitung: „Wir drucken alle Namen. Wer die meisten Runden hat, steht zuerst.“", ok: ["ab"] },
+    { text: "Die Schulleiterin: „Eine Urkunde bekommen alle mit mindestens 30 Runden. Zeig mir nur diese.“", ok: ["std"],
+      extra: { auto: "Mit Häkchen musst du jede Zahl einzeln suchen. Es gibt etwas, das vergleichen kann.", ab: "Dann stehen sie zwar oben. Aber alle anderen sind auch noch zu sehen." } },
     { text: "Frau Kaya: „Ich will nur meine 9b sehen.“", ok: ["auto", "std"] },
-    { text: "Die Schulleiterin: „Eine Urkunde bekommen alle mit mindestens 25 Runden.“", ok: ["std"],
-      extra: { auto: "Mit Häkchen müsstest du jede Zahl ab 25 einzeln anhaken. Ein Vergleich wie &gt;= 25 geht mit dem Standardfilter." } },
+    { text: "Das Sekretariat: „Bitte nach der Startnummer geordnet, die 1 zuerst.“", ok: ["auf"] },
+    { text: "Die Sportlehrerin: „Zeig mir nur die 9a und die 9c. Die 9b kommt später dran.“", ok: ["auto", "std"] },
   ];
   const wz = document.getElementById("werkzeug");
   wz.innerHTML = '<p class="wz-fall"></p><div class="wz-wahl">' + WZ.map(([k, l]) => `<button type="button" class="choice" data-k="${k}">${T(l)}</button>`).join("") + "</div>" +
     '<div class="btn-row"><button type="button" class="btn wz-weiter" hidden>' + T("Nächster Wunsch ▶") + "</button></div>";
   const fallEl = wz.querySelector(".wz-fall"), weiter = wz.querySelector(".wz-weiter");
-  let f = 0, fertig = false;
+  /* Wer danebentippt, bekommt den Wunsch am Ende noch einmal – so hilft blindes Durchklicken nicht */
+  let reihe = FAELLE.map((_, i) => i), daneben = false, fertig = false;
   const zeigeFall = () => {
-    fallEl.innerHTML = "<strong>" + T(`Wunsch ${f + 1} von ${FAELLE.length}`) + ":</strong> " + T(FAELLE[f].text);
+    daneben = false;
+    fallEl.innerHTML = "<strong>" + T(reihe.length === 1 ? "Letzter Wunsch" : `Noch ${reihe.length} Wünsche`) + ":</strong> " + T(FAELLE[reihe[0]].text);
     wz.querySelectorAll(".wz-wahl .choice").forEach((b) => { b.disabled = false; b.classList.remove("right", "wrong"); });
     weiter.hidden = true;
     fb3.classList.remove("show");
@@ -531,77 +616,80 @@ document.addEventListener("DOMContentLoaded", () => {
   wz.querySelector(".wz-wahl").addEventListener("click", (ev) => {
     const b = ev.target.closest(".choice");
     if (!b || b.disabled) return;
-    const k = b.dataset.k, F = FAELLE[f];
+    const k = b.dataset.k, F = FAELLE[reihe[0]];
     if (F.ok.includes(k)) {
       b.classList.add("right");
       wz.querySelectorAll(".wz-wahl .choice").forEach((x) => { x.disabled = true; });
       let msg = T("✔ Genau!") + " " + T(WAS[k]);
-      if (f === 3) msg += " " + T(k === "auto" ? "Der Standardfilter ginge auch – mit Häkchen ist es schneller." : "Geht auch – mit dem AutoFilter ist es schneller: ein Häkchen bei 9b.");
-      if (f < FAELLE.length - 1) { feedback(fb3, msg, "ok"); weiter.hidden = false; weiter.focus(); }
+      if (F.ok.length > 1) msg += " " + T(k === "auto" ? "Der Standardfilter geht auch. Mit Häkchen ist es schneller." : "Das geht. Mit dem AutoFilter ist es schneller.");
+      if (daneben) { reihe.push(reihe[0]); msg += "<br>" + T("Dieser Wunsch kommt am Ende noch einmal."); }
+      reihe.shift();
+      if (reihe.length) { feedback(fb3, msg, "ok"); weiter.hidden = false; }
       else {
         feedback(fb3, msg + "<br>" + T("🏆 Alle Wünsche erfüllt! Du weißt, wann du sortierst und wann du filterst."), "ok");
         if (!fertig) { fertig = true; Register.done("training"); }
       }
     } else {
+      daneben = true;
       b.classList.add("wrong");
       b.disabled = true;
-      const warum = F.extra && F.extra[k] ? T(F.extra[k]) : T(WAS[k]) + " " + T("Aber das ist hier nicht gefragt.");
-      feedback(fb3, "✘ " + warum + " " + T("Lies den Wunsch noch einmal."), "hint");
+      const warum = F.extra && F.extra[k] ? T(F.extra[k]) : T(WAS[k]) + " " + T("Passt das zum Wunsch?");
+      feedback(fb3, "✘ " + warum, "hint");
     }
   });
-  weiter.addEventListener("click", () => { f = Math.min(f + 1, FAELLE.length - 1); zeigeFall(); });
+  weiter.addEventListener("click", zeigeFall);
   zeigeFall();
 
-  /* ---------- 5 · Kurz-Check ---------- */
+  /* ---------- 6 · Kurz-Check ---------- */
   const fragen = [
-    { q: "Du willst nach Runden sortieren. Was markierst du?",
-      options: ["Eine Zelle in der Spalte Runden", "Die ganze Spalte Runden", "Nichts – Calc weiß es"], right: 0,
-      why: "Eine Zelle reicht. Calc findet die ganze Liste und nimmt alle Spalten mit.",
-      miss: [null, "Dann fragt Calc nach – und bei „Aktuelle Auswahl“ passen die Zeilen nicht mehr zusammen.", "Calc muss wissen, nach welcher Spalte. Darum klickst du eine Zelle darin an."] },
-    { q: "„Absteigend“ bei Runden heißt …",
-      options: ["die meisten Runden oben", "die wenigsten Runden oben", "nach dem Alphabet"], right: 0,
-      why: "Absteigend: von groß nach klein.",
-      miss: [null, "Das ist aufsteigend: von klein nach groß.", "Nach dem Alphabet sortierst du Text, z. B. die Namen."] },
-    { q: "Bei Namen heißt „aufsteigend“ …",
-      options: ["A bis Z", "Z bis A", "kurze Namen zuerst"], right: 0,
-      why: "Bei Text sortiert Calc nach dem Alphabet. Aufsteigend: A oben.",
-      miss: [null, "Z bis A ist absteigend.", "Die Länge zählt nicht – nur das Alphabet."] },
-    { q: "Calc fragt: „Erweiterte Auswahl“ oder „Aktuelle Auswahl“? Was klickst du?",
-      options: ["Erweiterte Auswahl", "Aktuelle Auswahl", "Egal"], right: 0,
-      why: "Dann nimmt Calc die ganze Liste mit. Die Zeilen bleiben zusammen.",
-      miss: [null, "Dann sortiert Calc nur die markierte Spalte – die Zeilen werden zerrissen.", "Nein: Bei „Aktuelle Auswahl“ passen die Zeilen nicht mehr zusammen."] },
-    { q: "Nach dem Filtern fehlen die Zeilennummern 3, 4 und 7. Sind die Zeilen gelöscht?",
-      options: ["Nein, nur versteckt", "Ja, gelöscht", "Ja, aber Strg+Z holt sie zurück"], right: 0,
-      why: "Ein Filter versteckt nur. Filter aus – alles ist wieder da.",
-      miss: [null, "Ein Filter löscht nichts. Mach ihn aus, dann siehst du alle Zeilen.", "Du musst nichts rückgängig machen. Filter aus reicht."] },
-    { q: "Erst nach Klasse, in jeder Klasse die meisten Runden oben. Wie?",
-      options: ["Daten → Sortieren … mit Sortierschlüssel 1 und 2", "Erst die Klasse sortieren, danach die Runden", "Mit dem AutoFilter"], right: 0,
-      why: "Sortierschlüssel 1: Klasse aufsteigend. Sortierschlüssel 2: Runden absteigend.",
-      miss: [null, "Dann ordnet Calc am Ende nach Runden. Die Klassen sind wieder gemischt.", "Der AutoFilter versteckt Zeilen – er ordnet nicht nach zwei Spalten."] },
-    { q: "Wann zählt Sortierschlüssel 2?",
-      options: ["Nur wenn Schlüssel 1 gleich ist", "Immer zuerst", "Nie"], right: 0,
-      why: "Zum Beispiel innerhalb einer Klasse: Erst wenn die Klasse gleich ist, entscheiden die Runden.",
-      miss: [null, "Zuerst zählt Schlüssel 1.", "Er zählt – innerhalb von Schlüssel 1."] },
-    { q: "Wie machst du den AutoFilter wieder aus?",
-      options: ["Noch einmal Daten → AutoFilter", "Die versteckten Zeilen löschen", "Die Datei schließen"], right: 0,
-      why: "Ein zweiter Klick auf Daten → AutoFilter macht die Pfeile weg. Alle Zeilen sind wieder da.",
-      miss: [null, "Bloß nicht – dann sind die Daten weg.", "Beim Öffnen ist der Filter wieder da. Mach ihn im Menü aus."] },
-    { q: "Nur wer <strong>mindestens</strong> 20 Runden hat. Welche Bedingung im Standardfilter?",
-      options: ["Runden &gt;= 20", "Runden &gt; 20", "Runden = 20"], right: 0,
-      why: "„mindestens 20“ heißt: 20 zählt mit. Wie bei WENN: &gt;=.",
-      miss: [null, "Dann fehlt, wer genau 20 hat.", "Dann siehst du nur, wer genau 20 hat."] },
-    { q: "Klasse 9a <strong>und</strong> mindestens 20 Runden. Welcher Operator?",
-      options: ["UND", "ODER"], right: 0,
-      why: "UND: Beide Bedingungen müssen stimmen.",
-      miss: [null, "ODER: Eine reicht. Dann siehst du alle aus der 9a und alle mit mindestens 20 Runden."] },
-    { q: "Direkt unter der Liste steht die Summe – ohne leere Zeile. Du sortierst nach Runden, absteigend. Was passiert?",
-      options: ["Die Summe wird mitsortiert und rutscht nach oben", "Die Summe bleibt unten", "Calc fragt nach"], right: 0,
-      why: "Calc hält die Summenzeile für einen Datensatz. Lass eine leere Zeile zwischen Liste und Summe.",
-      miss: [null, "Leider nicht – ohne leere Zeile gehört sie für Calc zur Liste.", "Calc fragt nicht. Es sortiert sie einfach mit."] },
-    { q: "Für den Seriendruck sollen nur die Läufer mit Urkunde in Writer. Reicht der AutoFilter?",
-      options: ["Nein – Writer sieht auch versteckte Zeilen", "Ja, Writer sieht nur, was sichtbar ist"], right: 0,
-      why: "Darum: Standardfilter mit „Ergebnisse ausgeben nach“ in ein eigenes Blatt. Mit diesem Blatt verbindest du Writer.",
-      miss: [null, "Leider nicht. Versteckt ist nicht gelöscht – Writer schreibt allen."] },
+    { q: "Du willst eine Liste nach der Spalte Punkte sortieren. Was klickst du am besten an, bevor du auf Daten → Absteigend sortieren klickst?",
+      options: ["eine Zelle in der Spalte Punkte", "den Spaltenkopf, damit die ganze Spalte markiert ist", "irgendeine Zelle in der Liste"], right: 0,
+      why: "Eine Zelle reicht. Calc findet die ganze Liste selbst und nimmt alle Spalten mit.",
+      miss: [null, "Dann fragt Calc nach: nur diese Spalte oder mehr? Ein falscher Klick, und die Zeilen passen nicht mehr zusammen.", "Woher soll Calc dann wissen, nach welcher Spalte du ordnen willst?"] },
+    { q: "Du sortierst nach Punkten, absteigend. Wer steht dann oben in der Liste?",
+      options: ["wer die meisten Punkte hat", "wer die wenigsten Punkte hat", "wer zuerst eingetragen wurde"], right: 0,
+      why: "Absteigend heißt: von groß nach klein. Die größte Zahl steht oben.",
+      miss: [null, "Absteigend heißt: Die Zahlen werden nach unten immer kleiner. Womit fängt die Liste dann an?", "Nach dem Sortieren zählt die alte Reihenfolge nicht mehr."] },
+    { q: "In der Liste stehen Zeynep, Anton und Tim. Du sortierst die Namen aufsteigend. Wer steht dann oben in der Liste?",
+      options: ["Anton", "Zeynep", "Tim"], right: 0,
+      why: "Bei Text sortiert Calc nach dem Alphabet. Aufsteigend: A steht oben.",
+      miss: [null, "Bei Text geht aufsteigend durch das Alphabet, von vorn nach hinten.", "Tim beginnt mit T. Welcher Name steht im Alphabet weiter vorn?"] },
+    { q: "Du hast nur eine Spalte markiert und sortierst. Calc fragt nach. Was klickst du, damit die Zeilen zusammenbleiben?",
+      options: ["Erweiterte Auswahl", "Aktuelle Auswahl", "Egal, beides sortiert gleich"], right: 0,
+      why: "Dann nimmt Calc die ganze Liste mit. Jede Zeile bleibt zusammen.",
+      miss: [null, "Die aktuelle Auswahl ist das, was du gerade markiert hast. Was passiert mit den Spalten daneben?", "Denk an Tom vom Anfang: Bei ihm passte danach nichts mehr zusammen."] },
+    { q: "Nach dem Filtern siehst du links die Zeilennummern 1, 2, 5, 6 und 8. Was ist mit den Zeilen 3, 4 und 7?",
+      options: ["Sie sind noch da, aber versteckt.", "Sie sind gelöscht.", "Sie sind leer."], right: 0,
+      why: "Ein Filter versteckt nur. Filter aus, und alles ist wieder da.",
+      miss: [null, "Denk an die 9b: Was war, als Lea den Filter wieder ausgemacht hat?", "Eine leere Zeile würdest du sehen. Hier springen die Zeilennummern."] },
+    { q: "Erst alle aus der 5a, dann alle aus der 5b. In jeder Klasse gehen die Namen von A bis Z. Was machst du?",
+      options: ["Daten → Sortieren … mit zwei Sortierschlüsseln", "die Liste nach Klasse sortieren, danach noch einmal nach Name", "mit dem AutoFilter die 5a anhaken"], right: 0,
+      why: "Sortierschlüssel 1 ist die Klasse, Sortierschlüssel 2 der Name.",
+      miss: [null, "Beim zweiten Sortieren ordnet Calc die ganze Liste neu. Was passiert dann mit den Klassen?", "Dann siehst du die 5b nicht mehr. Beide Klassen sollen da sein."] },
+    { q: "Eine Adressliste: Sortierschlüssel 1 ist der Ort, Sortierschlüssel 2 die Straße. Wann schaut Calc auf die Straße?",
+      options: ["wenn der Ort gleich ist", "immer zuerst", "nur wenn die Straße gleich ist"], right: 0,
+      why: "Zuerst ordnet Calc nach dem Ort. Nur bei gleichem Ort entscheidet die Straße.",
+      miss: [null, "Die Schlüssel haben Nummern. Welcher kommt zuerst dran?", "Wenn die Straßen gleich sind, hilft die Straße beim Ordnen nicht."] },
+    { q: "Der AutoFilter ist an. Du willst wieder alle Zeilen sehen. Was machst du?",
+      options: ["noch einmal Daten → AutoFilter", "die Liste nach Nr sortieren", "die Datei speichern und neu öffnen"], right: 0,
+      why: "Der zweite Klick macht die Pfeile weg. Alle Zeilen sind wieder da.",
+      miss: [null, "Sortieren ändert nur die Reihenfolge. Kommen so die fehlenden Zeilen zurück?", "Calc speichert den Filter mit. Nach dem Öffnen fehlen die Zeilen immer noch."] },
+    { q: "Du willst nur sehen, wer <strong>mindestens</strong> 15 Punkte hat. Welche Bedingung passt im Standardfilter?",
+      options: ["Punkte &gt;= 15", "Punkte &gt; 15", "Punkte = 15"], right: 0,
+      why: "„Mindestens 15“ heißt: 15 zählt mit. Das ist wie bei WENN.",
+      miss: [null, "Lena hat genau 15 Punkte. Siehst du sie mit dieser Bedingung?", "Lena hat 18 Punkte. Siehst du sie mit dieser Bedingung?"] },
+    { q: "Im Standardfilter steht: Klasse = 5a <strong>UND</strong> Fahrrad = ja. Wen siehst du danach?",
+      options: ["Mia aus der 5a, mit Fahrrad", "Tom aus der 5a, ohne Fahrrad", "Eda aus der 5b, mit Fahrrad"], right: 0,
+      why: "UND heißt: Beide Bedingungen müssen stimmen.",
+      miss: [null, "Die Klasse passt. Und die andere Bedingung?", "Das Fahrrad passt. Und die andere Bedingung?"] },
+    { q: "Direkt unter der Liste steht die Summe, ohne leere Zeile dazwischen. Du sortierst die Liste. Was passiert mit der Summe?",
+      options: ["Calc sortiert sie mit.", "Sie bleibt immer unten.", "Calc löscht sie."], right: 0,
+      why: "Calc hält die Summe für eine Zeile der Liste. Lass darum eine leere Zeile dazwischen.",
+      miss: [null, "Woran soll Calc merken, dass diese Zeile nicht zur Liste gehört?", "Beim Sortieren löscht Calc nichts. Aber wo steht die Summe danach?"] },
+    { q: "Mit dem AutoFilter zeigst du nur die 5a. Dann machst du mit dieser Tabelle in Writer einen Seriendruck. Wer bekommt einen Brief?",
+      options: ["alle aus der Liste", "nur die 5a", "niemand"], right: 0,
+      why: "Writer sieht auch die versteckten Zeilen. Darum kopierst du die Auswahl mit dem Standardfilter in ein eigenes Blatt: „Ergebnisse kopieren nach“.",
+      miss: [null, "Der Filter versteckt die anderen nur in Calc. Sieht Writer das auch?", "Writer liest die Tabelle ganz normal. Aber welche Zeilen liest es?"] },
   ];
   // Kurz-Check: zufällige Runden aus allen Fragen
   kurzCheck(document.getElementById("quiz"), fragen, { onDone: () => Register.done("check") });
@@ -613,9 +701,9 @@ document.addEventListener("DOMContentLoaded", () => {
 document.addEventListener("DOMContentLoaded", () => {
   Wdh(document.getElementById("wdh-box"), [
     { type: "wahl", from: "aus Klasse 8", href: "../k8/01-erste-schritte.html",
-      q: "In D5 steht die Zahl 12 – aber links in der Zelle. Was ist los?",
-      options: ["Das ist Text, keine echte Zahl", "Die Zahl ist zu groß", "Alles in Ordnung"], right: 0,
-      why: "Echte Zahlen stehen rechts. Mit Text kann Calc nicht rechnen – und beim Sortieren landet er hinter allen Zahlen.",
+      q: "Du tippst 12 in D5. Die 12 steht danach links in der Zelle. Was ist los?",
+      options: ["Das ist Text, keine echte Zahl", "Die 12 ist zu groß", "Alles in Ordnung"], right: 0,
+      why: "Echte Zahlen stehen rechts. Steht die 12 links, ist sie für Calc ein Text. Dann kommt sie beim Sortieren an die falsche Stelle.",
       miss: [null, "Die Größe ist egal. Links steht Text, rechts eine Zahl.", "Eine echte Zahl steht rechts in der Zelle."] },
     { type: "wahl", from: "aus Lektion 3", href: "../k9/03-wenn.html",
       q: "„mindestens 20 Runden“ – welcher Vergleich passt?",
@@ -625,7 +713,7 @@ document.addEventListener("DOMContentLoaded", () => {
     { type: "wahl", from: "aus WiK", href: "05-datenliste.html",
       q: "Was gehört zu einer sauberen Liste?",
       options: ["Oben eine Zeile mit Überschriften, keine leeren Zeilen dazwischen", "Leere Zeilen zwischen den Klassen – das ist übersichtlicher", "Eine Überschrift über alle Spalten, verbunden"], right: 0,
-      why: "Nur dann findet Calc die ganze Liste – heute beim Sortieren und Filtern.",
+      why: "So findet Calc die ganze Liste. Das brauchst du heute beim Sortieren und Filtern.",
       miss: [null, "An einer leeren Zeile hört die Liste für Calc auf.", "Verbundene Zellen stören. Jede Spalte braucht ihre eigene Überschrift."] },
   ], { onDone: () => Register.done("wdh") });
 });
