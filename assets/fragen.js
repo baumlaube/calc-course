@@ -31,7 +31,7 @@
     const calc = new MiniCalc(el, {
       cols: opts.cols, rows: opts.rows, cells: opts.cells, styles: opts.styles || {}, formats: opts.formats || {},
       decimal: opts.decimal || "comma", editable: tasks.map((t) => t.cell), select: opts.select || tasks[0].cell,
-      drag: !!opts.drag,
+      drag: !!opts.drag, leerOk: !!opts.leerOk,
       actions: [{ label: T("↺ Zurücksetzen"), secondary: true, onClick: (c) => { solved.clear(); c.reset(); paint(); fbEl.className = "fb"; } }],
     });
     function paint() {
